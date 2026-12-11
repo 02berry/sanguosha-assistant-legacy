@@ -1,0 +1,554 @@
+{
+  "stage": 538,
+  "title": "正道之争",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=138",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g538_c7_on_table": {
+      "region": [
+        0.4588541666666667,
+        0.3907407407407407,
+        0.5348958333333333,
+        0.5027777777777778
+      ],
+      "template": "ui/stage538/g538_c7_on_table.png",
+      "max_distance": 0.095
+    },
+    "g538_c7_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7342592592592593,
+        0.16666666666666666,
+        0.812962962962963
+      ],
+      "template": "ui/stage538/g538_c7_raised.png",
+      "max_distance": 0.058
+    },
+    "g538_c7_ready_no_armor": {
+      "region": [
+        0.07447916666666667,
+        0.7527777777777778,
+        0.16666666666666666,
+        0.8305555555555556
+      ],
+      "template": "ui/stage538/g538_c7_ready_no_armor.png",
+      "max_distance": 0.058
+    },
+    "g538_d5_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7342592592592593,
+        0.2708333333333333,
+        0.812962962962963
+      ],
+      "template": "ui/stage538/g538_d5_raised.png",
+      "max_distance": 0.058
+    },
+    "g538_d5_ready": {
+      "region": [
+        0.17135416666666667,
+        0.7638888888888888,
+        0.26458333333333334,
+        0.8324074074074074
+      ],
+      "template": "ui/stage538/g538_d5_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g538_d6_retained": {
+      "region": [
+        0.17864583333333334,
+        0.7527777777777778,
+        0.2708333333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/stage538/g538_d6_retained.png",
+      "max_distance": 0.058
+    },
+    "g538_give_d2_raised": {
+      "region": [
+        0.28229166666666666,
+        0.7342592592592593,
+        0.37447916666666664,
+        0.812962962962963
+      ],
+      "template": "ui/stage538/g538_give_d2_raised.png",
+      "max_distance": 0.058
+    },
+    "g538_give_d2_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7527777777777778,
+        0.37447916666666664,
+        0.8305555555555556
+      ],
+      "template": "ui/stage538/g538_give_d2_ready.png",
+      "max_distance": 0.058
+    },
+    "g538_give_s2_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7342592592592593,
+        0.2708333333333333,
+        0.812962962962963
+      ],
+      "template": "ui/stage538/g538_give_s2_raised.png",
+      "max_distance": 0.058
+    },
+    "g538_give_s2_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7527777777777778,
+        0.2708333333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/stage538/g538_give_s2_ready.png",
+      "max_distance": 0.058
+    },
+    "g538_h5_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7342592592592593,
+        0.16666666666666666,
+        0.812962962962963
+      ],
+      "template": "ui/stage538/g538_h5_raised.png",
+      "max_distance": 0.058
+    },
+    "g538_h5_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7527777777777778,
+        0.16666666666666666,
+        0.8305555555555556
+      ],
+      "template": "ui/stage538/g538_h5_ready.png",
+      "max_distance": 0.058
+    },
+    "g538_hide_armor_already_removed": {
+      "region": [
+        0.23020833333333332,
+        0.5361111111111111,
+        0.30052083333333335,
+        0.6768518518518518
+      ],
+      "template": "ui/stage538/g538_hide_armor_already_removed.png",
+      "max_distance": 0.083
+    },
+    "g538_hide_armor_slot_s2": {
+      "region": [
+        0.22760416666666666,
+        0.5157407407407407,
+        0.315625,
+        0.7055555555555556
+      ],
+      "template": "ui/stage538/g538_hide_armor_slot_s2.png",
+      "max_distance": 0.083
+    },
+    "g538_hide_first_back": {
+      "region": [
+        0.128125,
+        0.27037037037037037,
+        0.20989583333333334,
+        0.46111111111111114
+      ],
+      "template": "ui/stage538/g538_hide_first_back.png",
+      "max_distance": 0.082
+    },
+    "g538_hide_give_prompt": {
+      "region": [
+        0.35208333333333336,
+        0.7083333333333334,
+        0.6390625,
+        0.7444444444444445
+      ],
+      "template": "ui/stage538/g538_hide_give_prompt.png",
+      "max_distance": 0.1
+    },
+    "g538_hide_panel_title": {
+      "region": [
+        0.42239583333333336,
+        0.15925925925925927,
+        0.5921875,
+        0.21388888888888888
+      ],
+      "template": "ui/stage538/g538_hide_panel_title.png",
+      "max_distance": 0.085
+    },
+    "g538_hide_second_back": {
+      "region": [
+        0.221875,
+        0.2657407407407407,
+        0.3140625,
+        0.46111111111111114
+      ],
+      "template": "ui/stage538/g538_hide_second_back.png",
+      "max_distance": 0.082
+    },
+    "g538_mvp_dongzhao": {
+      "region": [
+        0.5364583333333334,
+        0.17222222222222222,
+        0.8765625,
+        0.37777777777777777
+      ],
+      "template": "ui/stage538/g538_mvp_dongzhao.png",
+      "max_distance": 0.115
+    },
+    "g538_played_d5": {
+      "region": [
+        0.46041666666666664,
+        0.39351851851851855,
+        0.5364583333333334,
+        0.5027777777777778
+      ],
+      "template": "ui/stage538/g538_played_d5.png",
+      "max_distance": 0.085
+    },
+    "g538_played_h5": {
+      "region": [
+        0.46041666666666664,
+        0.39351851851851855,
+        0.5364583333333334,
+        0.5027777777777778
+      ],
+      "template": "ui/stage538/g538_played_h5.png",
+      "max_distance": 0.085
+    },
+    "g538_xunyu_dead": {
+      "region": [
+        0.46927083333333336,
+        0.06296296296296296,
+        0.546875,
+        0.27037037037037037
+      ],
+      "template": "ui/stage538/g538_xunyu_dead.png",
+      "max_distance": 0.115
+    },
+    "g538_xunyu_dying_text": {
+      "region": [
+        0.3229166666666667,
+        0.7111111111111111,
+        0.6729166666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage538/g538_xunyu_dying_text.png",
+      "max_distance": 0.11
+    },
+    "g538_xunyu_rescue": {
+      "region": [
+        0.478125,
+        0.11203703703703703,
+        0.5338541666666666,
+        0.21388888888888888
+      ],
+      "template": "ui/stage538/g538_xunyu_rescue.png",
+      "max_distance": 0.1
+    },
+    "g538_xunyu_selected_d5": {
+      "region": [
+        0.5510416666666667,
+        0.26851851851851855,
+        0.571875,
+        0.3435185185185185
+      ],
+      "template": "ui/stage538/g538_xunyu_selected_d5.png",
+      "max_distance": 0.095
+    },
+    "g538_xunyu_selected_h5": {
+      "region": [
+        0.55,
+        0.2657407407407407,
+        0.571875,
+        0.3435185185185185
+      ],
+      "template": "ui/stage538/g538_xunyu_selected_h5.png",
+      "max_distance": 0.095
+    },
+    "g538_xunyu_selected_invasion": {
+      "region": [
+        0.55,
+        0.2657407407407407,
+        0.571875,
+        0.3435185185185185
+      ],
+      "template": "ui/stage538/g538_xunyu_selected_invasion.png",
+      "max_distance": 0.095
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g538_native_ready_3_of_4": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 4
+      }
+    },
+    "g538_native_selected_3_of_4": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 4
+      }
+    },
+    "g538_native_ready_3_of_3": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g538_native_selected_3_of_3": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选第二槽方块5瞒天过海",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g538_d5_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g538_d5_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g538_d5_ready"
+        ]
+      ]
+    },
+    {
+      "label": "核对谋荀彧已自动选中，确定用方块5瞒天过海",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g538_d5_raised",
+        "g538_xunyu_selected_d5"
+      ]
+    },
+    {
+      "label": "取谋荀彧唯一手牌方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.17447916666666666,
+        0.33611111111111114
+      ],
+      "expect": [
+        "table_picker_timer",
+        "table_picker_first_hand_full"
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      }
+    },
+    {
+      "label": "3/4 点方块2闪交给谋荀彧",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g538_played_d5",
+        "g538_native_ready_3_of_4"
+      ],
+      "fixed_hand_slot": {
+        "slot": 3,
+        "count": 4
+      }
+    },
+    {
+      "label": "确定把方块2闪交给谋荀彧",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g538_played_d5",
+        "g538_native_selected_3_of_4"
+      ]
+    },
+    {
+      "label": "选首槽红桃5瞒天过海",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g538_h5_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g538_h5_ready"
+      ]
+    },
+    {
+      "label": "核对谋荀彧已自动选中，确定用红桃5瞒天过海",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g538_h5_raised",
+        "g538_xunyu_selected_h5"
+      ]
+    },
+    {
+      "label": "取谋荀彧装备区的黑桃2藤甲",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.2760416666666667,
+        0.5925925925925926
+      ],
+      "expect": [
+        "table_picker_timer",
+        "table_picker_armor_full"
+      ],
+      "fixed_picker_slot": {
+        "area": "equipment",
+        "slot": "armor"
+      }
+    },
+    {
+      "label": "3/3 点黑桃2藤甲交给谋荀彧",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g538_played_h5",
+        "g538_native_ready_3_of_3"
+      ],
+      "fixed_hand_slot": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    {
+      "label": "确定把黑桃2藤甲交给谋荀彧",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g538_played_h5",
+        "g538_native_selected_3_of_3"
+      ]
+    },
+    {
+      "label": "选首槽梅花7南蛮入侵，保留方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g538_c7_ready_no_armor",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g538_c7_ready_no_armor",
+        "g538_d6_retained"
+      ]
+    },
+    {
+      "label": "确定使用梅花7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g538_c7_raised",
+        "g538_xunyu_selected_invasion"
+      ]
+    },
+    {
+      "label": "取消谋荀彧救援，若已阵亡则直接等待结算",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g538_xunyu_rescue",
+        "g538_xunyu_dying_text",
+        "g538_c7_on_table"
+      ],
+      "skip_if": [
+        [
+          "g538_xunyu_dead"
+        ],
+        [
+          "g538_mvp_dongzhao"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

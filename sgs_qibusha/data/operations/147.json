@@ -1,0 +1,307 @@
+{
+  "stage": 147,
+  "source": "https://www.bilibili.com/video/BV1JHXMBREqH/?p=7",
+  "stage_name": "置死后生",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有龙方角色",
+  "player": "张春华",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "用♥2火攻指定左侧虎方队友界黄盖。他展示♦J闪，选自己的♦2闪弃置。确认伤逝摸♥3桃，立即以此桃救濒死的界黄盖，再确认伤逝摸到♥Q过河拆桥，等待界黄盖诈降。",
+      "source_seconds": [
+        2,
+        14
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻指定左侧虎方队友界黄盖",
+            "target": "左侧虎方队友界黄盖"
+          },
+          "evidence": "用♥2火攻指定左侧虎方队友界黄盖"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦2闪"
+            ],
+            "instruction": "选自己的♦2闪弃置"
+          },
+          "evidence": "选自己的♦2闪弃置"
+        },
+        {
+          "op": "confirm",
+          "value": "确认伤逝摸♥3桃",
+          "evidence": "确认伤逝摸♥3桃"
+        },
+        {
+          "op": "confirm",
+          "value": "确认伤逝",
+          "evidence": "再确认伤逝摸到♥Q过河拆桥"
+        },
+        {
+          "op": "wait",
+          "value": "等待界黄盖诈降",
+          "evidence": "等待界黄盖诈降"
+        }
+      ],
+      "postcondition": "他展示♦J闪。摸到♥Q过河拆桥。等待界黄盖诈降",
+      "unresolved": [
+        {
+          "source_text": "立即以此桃救濒死的界黄盖",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♠J铁索连环同时选左上卧龙诸葛和右上谋·陈宫。确认伤逝摸到♠4雷杀，等待其余角色多次无懈可击全部结算，两个敌人应均已横置。",
+      "source_seconds": [
+        15,
+        35
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环同时选左上卧龙诸葛和右上谋·陈宫",
+            "target": "左上卧龙诸葛和右上谋·陈宫"
+          },
+          "evidence": "用♠J铁索连环同时选左上卧龙诸葛和右上谋·陈宫"
+        },
+        {
+          "op": "confirm",
+          "value": "确认伤逝",
+          "evidence": "确认伤逝摸到♠4雷杀"
+        },
+        {
+          "op": "wait",
+          "value": "等待其余角色多次无懈可击全部结算",
+          "evidence": "等待其余角色多次无懈可击全部结算"
+        }
+      ],
+      "postcondition": "摸到♠4雷杀。等待其余角色多次无懈可击全部结算。两个敌人应均已横置"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♥Q过河拆桥指定左上卧龙诸葛，确认伤逝摸到♣Q借刀杀人。弃卧龙诸葛唯一的手牌♦Q桃。",
+      "source_seconds": [
+        35,
+        41
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥Q过河拆桥",
+            "intent": "用",
+            "instruction": "用♥Q过河拆桥指定左上卧龙诸葛",
+            "target": "左上卧龙诸葛"
+          },
+          "evidence": "用♥Q过河拆桥指定左上卧龙诸葛"
+        },
+        {
+          "op": "confirm",
+          "value": "确认伤逝",
+          "evidence": "确认伤逝摸到♣Q借刀杀人"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃卧龙诸葛唯一的手牌♦Q桃",
+            "cards": [
+              "♦Q桃"
+            ],
+            "zone": "手牌"
+          },
+          "evidence": "弃卧龙诸葛唯一的手牌♦Q桃"
+        }
+      ],
+      "postcondition": "摸到♣Q借刀杀人"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♣Q借刀杀人先选左侧队友界黄盖，再选卧龙诸葛。确认伤逝摸到♦3顺手牵羊，等界黄盖使用♥4火杀，伤害传给谋·陈宫并触发智迟。",
+      "source_seconds": [
+        42,
+        53
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣Q借刀杀人",
+            "intent": "用",
+            "instruction": "用♣Q借刀杀人先选左侧队友界黄盖",
+            "target": "左侧队友界黄盖"
+          },
+          "evidence": "用♣Q借刀杀人先选左侧队友界黄盖"
+        },
+        {
+          "op": "select_target",
+          "value": "卧龙诸葛",
+          "evidence": "再选卧龙诸葛"
+        },
+        {
+          "op": "confirm",
+          "value": "确认伤逝",
+          "evidence": "确认伤逝摸到♦3顺手牵羊"
+        },
+        {
+          "op": "wait",
+          "value": "等界黄盖使用♥4火杀",
+          "evidence": "等界黄盖使用♥4火杀"
+        }
+      ],
+      "postcondition": "摸到♦3顺手牵羊。等界黄盖使用♥4火杀。伤害传给谋·陈宫并触发智迟"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用♦3顺手牵羊指定界黄盖，确认伤逝摸到♦A决斗，从其装备区拿♠6青釭剑并装备，替换自己的古锭刀。实录短暂选起雷杀后收回，实际先出顺手。",
+      "source_seconds": [
+        53,
+        60
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♦3顺手牵羊指定界黄盖",
+            "target": "界黄盖"
+          },
+          "evidence": "用♦3顺手牵羊指定界黄盖"
+        },
+        {
+          "op": "confirm",
+          "value": "确认伤逝",
+          "evidence": "确认伤逝摸到♦A决斗"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "从其装备区拿♠6青釭剑并装备",
+            "cards": [
+              "♠6青釭剑"
+            ],
+            "zone": "装备区"
+          },
+          "evidence": "从其装备区拿♠6青釭剑并装备"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠6青釭剑",
+            "intent": "装备"
+          },
+          "evidence": "从其装备区拿♠6青釭剑并装备"
+        }
+      ],
+      "postcondition": "摸到♦A决斗。替换自己的古锭刀"
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "用♠4雷杀指定右上谋·陈宫，确认伤逝获得♦7杀。等青釭剑和绝情结算，谋·陈宫濒死时取消求桃。",
+      "source_seconds": [
+        60,
+        72
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "用",
+            "instruction": "用♠4雷杀指定右上谋·陈宫",
+            "target": "右上谋·陈宫"
+          },
+          "evidence": "用♠4雷杀指定右上谋·陈宫"
+        },
+        {
+          "op": "confirm",
+          "value": "确认伤逝",
+          "evidence": "确认伤逝获得♦7杀"
+        },
+        {
+          "op": "wait",
+          "value": "等青釭剑和绝情结算",
+          "evidence": "等青釭剑和绝情结算"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "谋·陈宫濒死时取消求桃",
+          "when": "谋·陈宫濒死"
+        }
+      ],
+      "postcondition": "获得♦7杀。等青釭剑和绝情结算"
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "用♦A决斗指定卧龙诸葛。他先出♦8杀，选择手中的♦7杀响应，确认随后出现的伤逝提示。等卧龙诸葛进入濒死，取消求桃，等待通关。",
+      "source_seconds": [
+        72,
+        90
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗指定卧龙诸葛",
+            "target": "卧龙诸葛"
+          },
+          "evidence": "用♦A决斗指定卧龙诸葛"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦7杀"
+            ],
+            "instruction": "选择手中的♦7杀响应"
+          },
+          "evidence": "选择手中的♦7杀响应"
+        },
+        {
+          "op": "confirm",
+          "value": "确认随后出现的伤逝提示",
+          "evidence": "确认随后出现的伤逝提示"
+        },
+        {
+          "op": "wait",
+          "value": "等卧龙诸葛进入濒死",
+          "evidence": "等卧龙诸葛进入濒死"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "他先出♦8杀。等卧龙诸葛进入濒死。等待通关"
+    }
+  ]
+}

@@ -1,0 +1,774 @@
+{
+  "stage": 263,
+  "title": "箭无虚发",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=63",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g263_ancient_blade_equipped": {
+      "region": [
+        0.9041666666666667,
+        0.8805555555555555,
+        0.9729166666666667,
+        0.9166666666666666
+      ],
+      "template": "ui/stage263/g263_ancient_blade_equipped.png",
+      "max_distance": 0.11
+    },
+    "g263_club3_slash_raised": {
+      "region": [
+        0.2838541666666667,
+        0.7342592592592593,
+        0.37604166666666666,
+        0.7814814814814814
+      ],
+      "template": "ui/stage263/g263_club3_slash_raised.png",
+      "max_distance": 0.07
+    },
+    "g263_club3_slash_ready": {
+      "region": [
+        0.2838541666666667,
+        0.7555555555555555,
+        0.37604166666666666,
+        0.8333333333333334
+      ],
+      "template": "ui/stage263/g263_club3_slash_ready.png",
+      "max_distance": 0.075
+    },
+    "g263_club4_slash_raised": {
+      "region": [
+        0.28072916666666664,
+        0.7342592592592593,
+        0.3734375,
+        0.7814814814814814
+      ],
+      "template": "ui/stage263/g263_club4_slash_raised.png",
+      "max_distance": 0.07
+    },
+    "g263_club4_slash_ready": {
+      "region": [
+        0.28072916666666664,
+        0.7555555555555555,
+        0.3734375,
+        0.8333333333333334
+      ],
+      "template": "ui/stage263/g263_club4_slash_ready.png",
+      "max_distance": 0.075
+    },
+    "g263_gained_spade_a_lightning": {
+      "region": [
+        0.5958333333333333,
+        0.7574074074074074,
+        0.6880208333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage263/g263_gained_spade_a_lightning.png",
+      "max_distance": 0.07
+    },
+    "g263_harvest_crossbow_kept": {
+      "region": [
+        0.40625,
+        0.2212962962962963,
+        0.49114583333333334,
+        0.43703703703703706
+      ],
+      "template": "ui/stage263/g263_harvest_crossbow_kept.png",
+      "max_distance": 0.075
+    },
+    "g263_harvest_panel": {
+      "region": [
+        0.42083333333333334,
+        0.15092592592592594,
+        0.6010416666666667,
+        0.20092592592592592
+      ],
+      "template": "ui/stage263/g263_harvest_panel.png",
+      "max_distance": 0.075
+    },
+    "g263_harvest_spade_a_lightning": {
+      "region": [
+        0.5041666666666667,
+        0.21851851851851853,
+        0.5921875,
+        0.4398148148148148
+      ],
+      "template": "ui/stage263/g263_harvest_spade_a_lightning.png",
+      "max_distance": 0.07
+    },
+    "g263_heart3_harvest_raised": {
+      "region": [
+        0.28229166666666666,
+        0.7342592592592593,
+        0.37447916666666664,
+        0.7814814814814814
+      ],
+      "template": "ui/stage263/g263_heart3_harvest_raised.png",
+      "max_distance": 0.07
+    },
+    "g263_heart3_harvest_raised_live0614f": {
+      "region": [
+        0.26979166666666665,
+        0.7444444444444445,
+        0.3651041666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage263/g263_heart3_harvest_raised_live0614f.png",
+      "max_distance": 0.084
+    },
+    "g263_heart3_harvest_ready": {
+      "region": [
+        0.26927083333333335,
+        0.7638888888888888,
+        0.35989583333333336,
+        0.8333333333333334
+      ],
+      "template": "ui/stage263/g263_heart3_harvest_ready_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g263_lingcao_defeat_stamp": {
+      "region": [
+        0.45625,
+        0.03148148148148148,
+        0.5421875,
+        0.2861111111111111
+      ],
+      "template": "ui/stage263/g263_lingcao_defeat_stamp.png",
+      "max_distance": 0.1
+    },
+    "g263_lingcao_dying_prompt": {
+      "region": [
+        0.38697916666666665,
+        0.7138888888888889,
+        0.5734375,
+        0.7425925925925926
+      ],
+      "template": "ui/stage263/g263_lingcao_dying_prompt.png",
+      "max_distance": 0.065
+    },
+    "g263_lingcao_no_cards": {
+      "region": [
+        0.4401041666666667,
+        0.2916666666666667,
+        0.46458333333333335,
+        0.32592592592592595
+      ],
+      "template": "ui/stage263/g263_lingcao_no_cards.png",
+      "max_distance": 0.12
+    },
+    "g263_lingcao_selected": {
+      "region": [
+        0.428125,
+        0.06018518518518518,
+        0.4484375,
+        0.29907407407407405
+      ],
+      "selected_glow": 0.06
+    },
+    "g263_poxi_club_a_crossbow": {
+      "region": [
+        0.5015625,
+        0.18703703703703703,
+        0.5864583333333333,
+        0.39351851851851855
+      ],
+      "template": "ui/stage263/g263_poxi_club_a_crossbow.png",
+      "max_distance": 0.075
+    },
+    "g263_poxi_club_a_crossbow_selected": {
+      "region": [
+        0.49270833333333336,
+        0.16944444444444445,
+        0.590625,
+        0.18518518518518517
+      ],
+      "template": "ui/stage263/g263_poxi_club_a_crossbow_selected.png",
+      "max_distance": 0.067
+    },
+    "g263_poxi_club_a_crossbow_unselected": {
+      "region": [
+        0.49270833333333336,
+        0.16944444444444445,
+        0.590625,
+        0.18518518518518517
+      ],
+      "template": "ui/stage263/g263_poxi_club_a_crossbow_unselected.png",
+      "max_distance": 0.06
+    },
+    "g263_poxi_confirm": {
+      "region": [
+        0.32395833333333335,
+        0.7083333333333334,
+        0.4354166666666667,
+        0.7314814814814815
+      ],
+      "template": "ui/stage263/g263_poxi_confirm.png",
+      "max_distance": 0.075
+    },
+    "g263_poxi_diamond_j_jink": {
+      "region": [
+        0.29791666666666666,
+        0.18703703703703703,
+        0.3828125,
+        0.39351851851851855
+      ],
+      "template": "ui/stage263/g263_poxi_diamond_j_jink.png",
+      "max_distance": 0.075
+    },
+    "g263_poxi_diamond_j_jink_selected": {
+      "region": [
+        0.2890625,
+        0.16944444444444445,
+        0.38697916666666665,
+        0.18518518518518517
+      ],
+      "template": "ui/stage263/g263_poxi_diamond_j_jink_selected.png",
+      "max_distance": 0.067
+    },
+    "g263_poxi_diamond_j_jink_unselected": {
+      "region": [
+        0.2890625,
+        0.16944444444444445,
+        0.38697916666666665,
+        0.18518518518518517
+      ],
+      "template": "ui/stage263/g263_poxi_diamond_j_jink_unselected.png",
+      "max_distance": 0.06
+    },
+    "g263_poxi_heart2_jink": {
+      "region": [
+        0.4015625,
+        0.18703703703703703,
+        0.4869791666666667,
+        0.39351851851851855
+      ],
+      "template": "ui/stage263/g263_poxi_heart2_jink.png",
+      "max_distance": 0.075
+    },
+    "g263_poxi_heart2_jink_selected": {
+      "region": [
+        0.3932291666666667,
+        0.16944444444444445,
+        0.49114583333333334,
+        0.18518518518518517
+      ],
+      "template": "ui/stage263/g263_poxi_heart2_jink_selected.png",
+      "max_distance": 0.067
+    },
+    "g263_poxi_heart2_jink_unselected": {
+      "region": [
+        0.3932291666666667,
+        0.16944444444444445,
+        0.49114583333333334,
+        0.18518518518518517
+      ],
+      "template": "ui/stage263/g263_poxi_heart2_jink_unselected.png",
+      "max_distance": 0.06
+    },
+    "g263_poxi_panel": {
+      "region": [
+        0.46041666666666664,
+        0.09907407407407408,
+        0.55,
+        0.14074074074074075
+      ],
+      "template": "ui/stage263/g263_poxi_panel.png",
+      "max_distance": 0.07
+    },
+    "g263_poxi_skill": {
+      "region": [
+        0.7796875,
+        0.8277777777777777,
+        0.8458333333333333,
+        0.8907407407407407
+      ],
+      "template": "ui/stage263/g263_poxi_skill.png",
+      "max_distance": 0.085
+    },
+    "g263_poxi_skill_selected": {
+      "region": [
+        0.7796875,
+        0.8277777777777777,
+        0.8458333333333333,
+        0.8907407407407407
+      ],
+      "template": "ui/stage263/g263_poxi_skill_selected.png",
+      "max_distance": 0.09
+    },
+    "g263_poxi_spade3_wine": {
+      "region": [
+        0.19375,
+        0.18703703703703703,
+        0.2786458333333333,
+        0.39351851851851855
+      ],
+      "template": "ui/stage263/g263_poxi_spade3_wine.png",
+      "max_distance": 0.075
+    },
+    "g263_poxi_spade3_wine_selected": {
+      "region": [
+        0.18489583333333334,
+        0.16944444444444445,
+        0.2833333333333333,
+        0.18518518518518517
+      ],
+      "template": "ui/stage263/g263_poxi_spade3_wine_selected.png",
+      "max_distance": 0.067
+    },
+    "g263_poxi_spade3_wine_unselected": {
+      "region": [
+        0.18489583333333334,
+        0.16944444444444445,
+        0.2833333333333333,
+        0.18518518518518517
+      ],
+      "template": "ui/stage263/g263_poxi_spade3_wine_unselected.png",
+      "max_distance": 0.06
+    },
+    "g263_spade_a_ancient_blade_raised": {
+      "region": [
+        0.07708333333333334,
+        0.7342592592592593,
+        0.16979166666666667,
+        0.7814814814814814
+      ],
+      "template": "ui/stage263/g263_spade_a_ancient_blade_raised.png",
+      "max_distance": 0.07
+    },
+    "g263_spade_a_ancient_blade_ready": {
+      "region": [
+        0.07708333333333334,
+        0.7555555555555555,
+        0.16979166666666667,
+        0.8333333333333334
+      ],
+      "template": "ui/stage263/g263_spade_a_ancient_blade_ready.png",
+      "max_distance": 0.075
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g263_harvest_native_own_pick": {
+      "region": [
+        0.45989583333333334,
+        0.5212962962962963,
+        0.5442708333333334,
+        0.5509259259259259
+      ],
+      "template": "ui/stage263/official_harvest_own_pick.png",
+      "max_distance": 0.3,
+      "panel_owner": true,
+      "reference_capture": {
+        "run": "20261203_204952_0f3f7b",
+        "frame": "stage_263_last.png"
+      }
+    },
+    "g263_harvest_native_timer": {
+      "countdown_layout": "shared_pick"
+    },
+    "g263_harvest_native_right_full": {
+      "region": [
+        0.5078125,
+        0.22962962962962963,
+        0.5875,
+        0.27870370370370373
+      ],
+      "min_brightness": 0.58
+    },
+    "g263_native_poxi_reference": {
+      "region": [
+        0.465625,
+        0.09814814814814815,
+        0.5359375,
+        0.1425925925925926
+      ],
+      "template": "ui/stage263/official_poxi_title.png",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "20261203_210055_cac906",
+        "frame": "stage_263_last.png"
+      }
+    },
+    "g263_fixed_1_6_flat": {
+      "hand_slot_ready": {
+        "count": 6,
+        "slot": 1
+      }
+    },
+    "g263_fixed_1_6_up": {
+      "hand_slot_selected": {
+        "count": 6,
+        "slot": 1
+      }
+    },
+    "g263_fixed_3_5_flat": {
+      "hand_slot_ready": {
+        "count": 5,
+        "slot": 3
+      }
+    },
+    "g263_fixed_3_5_up": {
+      "hand_slot_selected": {
+        "count": 5,
+        "slot": 3
+      }
+    },
+    "g263_fixed_3_4_flat": {
+      "hand_slot_ready": {
+        "count": 4,
+        "slot": 3
+      }
+    },
+    "g263_fixed_3_4_up": {
+      "hand_slot_selected": {
+        "count": 4,
+        "slot": 3
+      }
+    },
+    "g263_native_poxi_countdown": {
+      "countdown_layout": "card_picker_confirm"
+    },
+    "g263_native_poxi_green": {
+      "region": [
+        0.328125,
+        0.7194444444444444,
+        0.4322916666666667,
+        0.7657407407407407
+      ],
+      "green_button": 0.25
+    },
+    "g263_native_poxi_opponent_4_selected": {
+      "region": [
+        0.5125,
+        0.17222222222222222,
+        0.5770833333333333,
+        0.18333333333333332
+      ],
+      "selected_glow": 0.1
+    },
+    "g263_native_poxi_opponent_4_available": {
+      "region": [
+        0.5125,
+        0.17222222222222222,
+        0.5770833333333333,
+        0.18333333333333332
+      ],
+      "unselected_glow": 0.1
+    },
+    "g263_native_poxi_opponent_3_selected": {
+      "region": [
+        0.41041666666666665,
+        0.17222222222222222,
+        0.475,
+        0.18333333333333332
+      ],
+      "selected_glow": 0.1
+    },
+    "g263_native_poxi_opponent_3_available": {
+      "region": [
+        0.41041666666666665,
+        0.17222222222222222,
+        0.475,
+        0.18333333333333332
+      ],
+      "unselected_glow": 0.1
+    },
+    "g263_native_poxi_opponent_2_selected": {
+      "region": [
+        0.30833333333333335,
+        0.17222222222222222,
+        0.3729166666666667,
+        0.18333333333333332
+      ],
+      "selected_glow": 0.1
+    },
+    "g263_native_poxi_opponent_2_available": {
+      "region": [
+        0.30833333333333335,
+        0.17222222222222222,
+        0.3729166666666667,
+        0.18333333333333332
+      ],
+      "unselected_glow": 0.1
+    },
+    "g263_native_poxi_opponent_1_selected": {
+      "region": [
+        0.20625,
+        0.17222222222222222,
+        0.2708333333333333,
+        0.18333333333333332
+      ],
+      "selected_glow": 0.1
+    },
+    "g263_native_poxi_opponent_1_available": {
+      "region": [
+        0.20625,
+        0.17222222222222222,
+        0.2708333333333333,
+        0.18333333333333332
+      ],
+      "unselected_glow": 0.1
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择红桃3五谷丰登",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g263_heart3_harvest_ready",
+      "expect": [
+        "g263_heart3_harvest_ready",
+        "battle_idle",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "确认使用五谷丰登",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g263_heart3_harvest_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g263_heart3_harvest_raised_live0614f"
+        ]
+      ]
+    },
+    {
+      "label": "取右侧黑桃A闪电，把梅花A诸葛连弩留给凌操",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.5489583333333333,
+        0.3351851851851852
+      ],
+      "expect": [
+        "g263_harvest_native_timer",
+        "g263_harvest_native_own_pick",
+        "g263_harvest_native_right_full"
+      ],
+      "auxiliary": [
+        "g263_harvest_spade_a_lightning",
+        "g263_harvest_panel",
+        "g263_harvest_crossbow_kept"
+      ]
+    },
+    {
+      "label": "点魄袭，等待自动选中唯一对手凌操",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g263_poxi_skill",
+      "expect": [
+        "g263_poxi_skill",
+        "battle_idle",
+        "g263_gained_spade_a_lightning"
+      ]
+    },
+    {
+      "label": "核对上方凌操已自动选中，确认发动魄袭",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g263_poxi_skill_selected",
+        "g263_lingcao_selected"
+      ]
+    },
+    {
+      "skill": "魄袭",
+      "picks": [
+        {
+          "row": "opponent",
+          "slot": 4,
+          "card": "梅花A诸葛连弩"
+        },
+        {
+          "row": "opponent",
+          "slot": 3,
+          "card": "红桃2闪"
+        },
+        {
+          "row": "opponent",
+          "slot": 2,
+          "card": "方块J闪"
+        },
+        {
+          "row": "opponent",
+          "slot": 1,
+          "card": "黑桃3酒"
+        }
+      ],
+      "auxiliary": [
+        "g263_native_poxi_reference"
+      ]
+    },
+    {
+      "label": "1/6 黑桃A古锭刀",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "g263_fixed_1_6_flat",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g263_fixed_1_6_flat"
+      ],
+      "auxiliary": [
+        "g263_spade_a_ancient_blade_ready"
+      ]
+    },
+    {
+      "label": "装备古锭刀",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g263_fixed_1_6_up"
+      ],
+      "auxiliary": [
+        "g263_spade_a_ancient_blade_raised"
+      ]
+    },
+    {
+      "label": "3/5 梅花3杀",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "g263_fixed_3_5_flat",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g263_fixed_3_5_flat"
+      ],
+      "auxiliary": [
+        "g263_club3_slash_ready",
+        "g263_lingcao_no_cards",
+        "g263_ancient_blade_equipped"
+      ]
+    },
+    {
+      "label": "确认对空手凌操使用梅花3杀",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g263_fixed_3_5_up",
+        "g263_lingcao_selected"
+      ],
+      "auxiliary": [
+        "g263_club3_slash_raised"
+      ]
+    },
+    {
+      "label": "3/4 梅花4杀",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "g263_fixed_3_4_flat",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g263_fixed_3_4_flat"
+      ],
+      "auxiliary": [
+        "g263_club4_slash_ready",
+        "g263_lingcao_no_cards"
+      ]
+    },
+    {
+      "label": "确认对空手凌操使用梅花4杀",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g263_fixed_3_4_up",
+        "g263_lingcao_selected"
+      ],
+      "auxiliary": [
+        "g263_club4_slash_raised"
+      ]
+    },
+    {
+      "label": "取消救援凌操并等待其阵亡",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_countdown",
+        "guide_cancel",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "g263_lingcao_defeat_stamp"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g263_lingcao_dying_prompt"
+      ]
+    }
+  ]
+}

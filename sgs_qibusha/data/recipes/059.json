@@ -1,0 +1,227 @@
+{
+  "stage": 59,
+  "title": "善使兵器",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1TjXWB5Esp/?p=9",
+  "locators": {
+    "s59_sun_selected": {
+      "region": [
+        0.559375,
+        0.21203703703703702,
+        0.575,
+        0.2712962962962963
+      ],
+      "selected_glow": 0.15
+    },
+    "s59_diamond6_in_first_slot": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.08697916666666666,
+        0.7972222222222223
+      ],
+      "template": "ui/guide59_diamond6.png",
+      "max_distance": 0.04
+    },
+    "s59_diamond8_in_first_slot": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.08697916666666666,
+        0.7972222222222223
+      ],
+      "template": "ui/guide59_diamond8.png",
+      "max_distance": 0.04
+    },
+    "s59_diamond9_in_first_slot": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.08697916666666666,
+        0.7972222222222223
+      ],
+      "template": "ui/guide59_diamond9.png",
+      "max_distance": 0.04
+    }
+  },
+  "actions": [
+    {
+      "label": "选择黑桃Q丈八蛇矛",
+      "expect": [
+        "battle_idle"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4666666666666667,
+        0.8740740740740741
+      ]
+    },
+    {
+      "label": "确认黑桃Q丈八蛇矛",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 0.52,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "点右下丈八蛇矛技能",
+      "expect": [
+        "battle_idle"
+      ],
+      "settle": 0.24,
+      "timeout": 12,
+      "tap": [
+        0.8057291666666667,
+        0.7759259259259259
+      ]
+    },
+    {
+      "label": "选手牌第一张方块2闪",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.11979166666666667,
+        0.8740740740740741
+      ]
+    },
+    {
+      "label": "再选第二张方块J闪",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.20677083333333332,
+        0.8740740740740741
+      ]
+    },
+    {
+      "label": "丈八转换杀并指定唯一对手孙权，确认",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 0.95,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择手牌第3张方块A诸葛连弩",
+      "expect": [
+        "battle_idle"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.29322916666666665,
+        0.8740740740740741
+      ]
+    },
+    {
+      "label": "确认手牌第3张方块A诸葛连弩",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 0.78,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择方块7杀攻击孙权",
+      "expect": [
+        "battle_idle"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.20677083333333332,
+        0.8740740740740741
+      ]
+    },
+    {
+      "label": "确认方块7杀攻击孙权",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 0.52,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择方块6杀攻击孙权",
+      "expect": [
+        "battle_idle",
+        "s59_diamond6_in_first_slot"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.10885416666666667,
+        0.8740740740740741
+      ]
+    },
+    {
+      "label": "确认方块6杀攻击孙权",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "s59_sun_selected"
+      ],
+      "settle": 0.52,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择方块8杀攻击孙权",
+      "expect": [
+        "battle_idle",
+        "s59_diamond8_in_first_slot"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.10885416666666667,
+        0.8740740740740741
+      ]
+    },
+    {
+      "label": "确认方块8杀攻击孙权",
+      "expect": [
+        "battle_active_confirm",
+        "s59_sun_selected"
+      ],
+      "settle": 0.52,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择方块9杀最后攻击孙权",
+      "expect": [
+        "battle_idle",
+        "s59_diamond9_in_first_slot"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.10885416666666667,
+        0.8740740740740741
+      ]
+    },
+    {
+      "label": "确认方块9杀最后攻击孙权",
+      "expect": [
+        "battle_active_confirm",
+        "s59_sun_selected"
+      ],
+      "settle": 0,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "stage": 169,
+  "source": "https://www.bilibili.com/video/BV193XTBkEmb/?p=9",
+  "stage_name": "宅心仁厚",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀所有反贼",
+  "player": "曹冲",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "等最左魏延打♣7南蛮入侵。出现出杀提示时点取消，保留手里的♠4雷杀。曹冲受伤时确认称象，选♠5青龙偃月刀和♠5绝影并确定。",
+      "source_seconds": [
+        1,
+        8
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等最左魏延打♣7南蛮入侵",
+          "evidence": "等最左魏延打♣7南蛮入侵"
+        },
+        {
+          "op": "cancel",
+          "value": "出现出杀提示时点取消",
+          "evidence": "出现出杀提示时点取消"
+        },
+        {
+          "op": "confirm",
+          "value": "确认称象",
+          "evidence": "曹冲受伤时确认称象",
+          "when": "曹冲受伤"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♠5青龙偃月刀",
+              "♠5绝影"
+            ],
+            "instruction": "选♠5青龙偃月刀和♠5绝影"
+          },
+          "evidence": "选♠5青龙偃月刀和♠5绝影"
+        },
+        {
+          "op": "confirm",
+          "value": "并确定",
+          "evidence": "选♠5青龙偃月刀和♠5绝影并确定"
+        }
+      ],
+      "postcondition": "等最左魏延打♣7南蛮入侵。保留手里的♠4雷杀"
+    },
+    {
+      "source_step": 2,
+      "pattern": "observe",
+      "source_text": "南蛮将伤到最右主公星·周不疑时，用手牌♠5绝影确认仁心，使曹冲翻面。随后用手牌♠5青龙偃月刀确认保护正上庞统的第二次仁心，使曹冲翻回。保留装备区♦K紫骍。",
+      "source_seconds": [
+        8,
+        13
+      ],
+      "inputs": [],
+      "postcondition": "使曹冲翻面。使曹冲翻回。保留装备区♦K紫骍",
+      "unresolved": [
+        {
+          "source_text": "用手牌♠5绝影确认仁心",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "随后用手牌♠5青龙偃月刀确认保护正上庞统的第二次仁心",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "南蛮将伤到最右主公星·周不疑时",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "进入曹冲回合，等摸到♠K南蛮入侵、♣Q无懈可击。使用♠K南蛮入侵，只在将对星·周不疑生效时出♣Q无懈可击。保护庞统的仁心和他的濒死求桃均取消，等待他以涅槃复活并获得三张铁索连环。",
+      "source_seconds": [
+        13,
+        23
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等摸到♠K南蛮入侵、♣Q无懈可击",
+          "evidence": "等摸到♠K南蛮入侵、♣Q无懈可击"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠K南蛮入侵",
+            "intent": "使用",
+            "instruction": "使用♠K南蛮入侵"
+          },
+          "evidence": "使用♠K南蛮入侵"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣Q无懈可击",
+            "intent": "出",
+            "instruction": "出♣Q无懈可击"
+          },
+          "evidence": "只在将对星·周不疑生效时出♣Q无懈可击",
+          "when": "只在将对星·周不疑生效"
+        },
+        {
+          "op": "cancel",
+          "value": "保护庞统的仁心和他的濒死求桃均取消",
+          "evidence": "保护庞统的仁心和他的濒死求桃均取消"
+        },
+        {
+          "op": "wait",
+          "value": "等待他以涅槃复活并获得三张铁索连环",
+          "evidence": "等待他以涅槃复活并获得三张铁索连环"
+        }
+      ],
+      "postcondition": "进入曹冲回合。等摸到♠K南蛮入侵、♣Q无懈可击。等待他以涅槃复活并获得三张铁索连环"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♦3顺手牵羊指定正上庞统，从手牌区三张铁索中拿中间的♠Q铁索连环。用它横置庞统与曹冲自己。",
+      "source_seconds": [
+        23,
+        30
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♦3顺手牵羊指定正上庞统",
+            "target": "正上庞统"
+          },
+          "evidence": "用♦3顺手牵羊指定正上庞统"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "从手牌区三张铁索中拿中间的♠Q铁索连环",
+            "cards": [
+              "♠Q铁索连环"
+            ],
+            "zone": "手牌区"
+          },
+          "evidence": "从手牌区三张铁索中拿中间的♠Q铁索连环"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "用它横置庞统与曹冲自己",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用♠4雷杀打庞统。雷伤传回曹冲时确认称象，将♥A万箭齐发、♠3顺手牵羊、♦4火杀、♣5雷杀四张全部移入获得区并确认。",
+      "source_seconds": [
+        30,
+        35
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "用",
+            "instruction": "用♠4雷杀打庞统",
+            "target": "庞统"
+          },
+          "evidence": "用♠4雷杀打庞统"
+        },
+        {
+          "op": "confirm",
+          "value": "确认称象",
+          "evidence": "雷伤传回曹冲时确认称象",
+          "when": "雷伤传回曹冲"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "将♥A万箭齐发、♠3顺手牵羊、♦4火杀、♣5雷杀四张全部移入获得区并确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "用♠3顺手牵羊指定最左魏延，取其装备区♦A诸葛连弩并装备。先用♣5雷杀打魏延，等魏延用掉♦2闪，再用♦4火杀打庞统。",
+      "source_seconds": [
+        35,
+        46
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♠3顺手牵羊指定最左魏延",
+            "target": "最左魏延"
+          },
+          "evidence": "用♠3顺手牵羊指定最左魏延"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "取其装备区♦A诸葛连弩并装备",
+            "cards": [
+              "♦A诸葛连弩"
+            ],
+            "zone": "装备区"
+          },
+          "evidence": "取其装备区♦A诸葛连弩并装备"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备"
+          },
+          "evidence": "取其装备区♦A诸葛连弩并装备"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣5雷杀",
+            "intent": "用",
+            "instruction": "用♣5雷杀打魏延",
+            "target": "魏延"
+          },
+          "evidence": "先用♣5雷杀打魏延"
+        },
+        {
+          "op": "wait",
+          "value": "等魏延用掉♦2闪",
+          "evidence": "等魏延用掉♦2闪"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦4火杀",
+            "intent": "用",
+            "instruction": "用♦4火杀打庞统",
+            "target": "庞统"
+          },
+          "evidence": "再用♦4火杀打庞统"
+        }
+      ],
+      "postcondition": "等魏延用掉♦2闪"
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "用♥A万箭齐发。用装备区♦K紫骍确认对星·周不疑发动仁心，保留诸葛连弩。取消庞统濒死求桃，等其阵亡及摸到♠A闪电、♥Q闪电、♠7南蛮入侵。",
+      "source_seconds": [
+        46,
+        61
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥A万箭齐发",
+            "intent": "用",
+            "instruction": "用♥A万箭齐发"
+          },
+          "evidence": "用♥A万箭齐发"
+        },
+        {
+          "op": "cancel",
+          "value": "取消庞统濒死求桃",
+          "evidence": "取消庞统濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等其阵亡及摸到♠A闪电、♥Q闪电、♠7南蛮入侵",
+          "evidence": "等其阵亡及摸到♠A闪电、♥Q闪电、♠7南蛮入侵"
+        }
+      ],
+      "postcondition": "保留诸葛连弩。等其阵亡及摸到♠A闪电、♥Q闪电、♠7南蛮入侵",
+      "unresolved": [
+        {
+          "source_text": "用装备区♦K紫骍确认对星·周不疑发动仁心",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 8,
+      "pattern": "source_sequence",
+      "source_text": "用♠7南蛮入侵。对星·周不疑用装备区♦A诸葛连弩确认仁心。对魏延的仁心提示和求桃都取消，等魏延阵亡并通关。",
+      "source_seconds": [
+        61,
+        75
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠7南蛮入侵",
+            "intent": "用",
+            "instruction": "用♠7南蛮入侵"
+          },
+          "evidence": "用♠7南蛮入侵"
+        },
+        {
+          "op": "cancel",
+          "value": "对魏延的仁心提示和求桃都取消",
+          "evidence": "对魏延的仁心提示和求桃都取消"
+        },
+        {
+          "op": "wait",
+          "value": "等魏延阵亡并通关",
+          "evidence": "等魏延阵亡并通关"
+        }
+      ],
+      "postcondition": "等魏延阵亡并通关",
+      "unresolved": [
+        {
+          "source_text": "对星·周不疑用装备区♦A诸葛连弩确认仁心",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,988 @@
+{
+  "stage": 30,
+  "title": "谋羽取荆",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fuQUBwESd/?p=10",
+  "locators": {
+    "s30_objective": {
+      "region": [
+        0.033854166666666664,
+        0.06851851851851852,
+        0.16458333333333333,
+        0.14351851851851852
+      ],
+      "template": "ui/stage30/s30_objective.png",
+      "max_distance": 0.08
+    },
+    "s30_axe_equipped": {
+      "region": [
+        0.89375,
+        0.887962962962963,
+        0.9833333333333333,
+        0.9194444444444444
+      ],
+      "template": "ui/stage30/s30_axe_equipped.png",
+      "max_distance": 0.09
+    },
+    "s30_crossbow_equipped": {
+      "region": [
+        0.9140625,
+        0.8916666666666667,
+        0.9760416666666667,
+        0.9138888888888889
+      ],
+      "template": "ui/stage30/s30_crossbow_equipped.png",
+      "max_distance": 0.07
+    },
+    "s30_self_2hp": {
+      "region": [
+        0.8635416666666667,
+        0.8731481481481481,
+        0.8859375,
+        0.9685185185185186
+      ],
+      "template": "ui/stage30/s30_self_2hp.png",
+      "max_distance": 0.084
+    },
+    "s30_zhou_portrait": {
+      "region": [
+        0.0515625,
+        0.24537037037037038,
+        0.071875,
+        0.32407407407407407
+      ],
+      "template": "ui/stage30/s30_zhou_portrait.png",
+      "max_distance": 0.092
+    },
+    "s30_guan_portrait": {
+      "region": [
+        0.29270833333333335,
+        0.06296296296296296,
+        0.31302083333333336,
+        0.14537037037037037
+      ],
+      "template": "ui/stage30/s30_guan_portrait.png",
+      "max_distance": 0.095
+    },
+    "s30_ping_portrait": {
+      "region": [
+        0.5802083333333333,
+        0.06296296296296296,
+        0.6005208333333333,
+        0.14537037037037037
+      ],
+      "template": "ui/stage30/s30_ping_portrait.png",
+      "max_distance": 0.095
+    },
+    "s30_self_portrait": {
+      "region": [
+        0.8682291666666667,
+        0.7055555555555556,
+        0.8869791666666667,
+        0.7703703703703704
+      ],
+      "template": "ui/stage30/s30_self_portrait.png",
+      "max_distance": 0.092
+    },
+    "s30_zhou_dead": {
+      "region": [
+        0.06145833333333333,
+        0.24074074074074073,
+        0.1484375,
+        0.48148148148148145
+      ],
+      "template": "ui/stage30/s30_zhou_dead.png",
+      "max_distance": 0.09
+    },
+    "s30_ping_dead": {
+      "region": [
+        0.5932291666666667,
+        0.06018518518518518,
+        0.6932291666666667,
+        0.3055555555555556
+      ],
+      "template": "ui/stage30/s30_ping_dead.png",
+      "max_distance": 0.09
+    },
+    "s30_rescue_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage30/s30_rescue_cancel.png",
+      "max_distance": 0.09
+    },
+    "s30_lianying": {
+      "region": [
+        0.3854166666666667,
+        0.7138888888888889,
+        0.6145833333333334,
+        0.7490740740740741
+      ],
+      "template": "ui/stage30/s30_lianying.png",
+      "max_distance": 0.095
+    },
+    "s30_zhou_dying_prompt": {
+      "region": [
+        0.3307291666666667,
+        0.7138888888888889,
+        0.671875,
+        0.7490740740740741
+      ],
+      "template": "ui/stage30/s30_zhou_dying_prompt.png",
+      "max_distance": 0.095
+    },
+    "s30_ping_dying_prompt": {
+      "region": [
+        0.3307291666666667,
+        0.7138888888888889,
+        0.671875,
+        0.7490740740740741
+      ],
+      "template": "ui/stage30/s30_ping_dying_prompt.png",
+      "max_distance": 0.095
+    },
+    "s30_guan_dying_prompt": {
+      "region": [
+        0.3307291666666667,
+        0.7138888888888889,
+        0.671875,
+        0.7490740740740741
+      ],
+      "template": "ui/stage30/s30_guan_dying_prompt.png",
+      "max_distance": 0.095
+    },
+    "s30_show_prompt": {
+      "region": [
+        0.2390625,
+        0.7138888888888889,
+        0.7578125,
+        0.7481481481481481
+      ],
+      "template": "ui/stage30/s30_show_prompt.png",
+      "max_distance": 0.095
+    },
+    "s30_discard_prompt": {
+      "region": [
+        0.2578125,
+        0.7138888888888889,
+        0.7473958333333334,
+        0.7481481481481481
+      ],
+      "template": "ui/stage30/s30_discard_prompt.png",
+      "max_distance": 0.095
+    },
+    "s30_lianying_1_context": {
+      "region": [
+        0.4296875,
+        0.375,
+        0.5729166666666666,
+        0.6018518518518519
+      ],
+      "template": "ui/stage30/s30_lianying_1_context.png",
+      "max_distance": 0.068
+    },
+    "s30_lianying_2_context": {
+      "region": [
+        0.4296875,
+        0.375,
+        0.5729166666666666,
+        0.6018518518518519
+      ],
+      "template": "ui/stage30/s30_lianying_2_context.png",
+      "max_distance": 0.068
+    },
+    "s30_lianying_3_context": {
+      "region": [
+        0.4296875,
+        0.375,
+        0.5729166666666666,
+        0.6018518518518519
+      ],
+      "template": "ui/stage30/s30_lianying_3_context.png",
+      "max_distance": 0.068
+    },
+    "s30_lianying_4_context": {
+      "region": [
+        0.4296875,
+        0.375,
+        0.5729166666666666,
+        0.6018518518518519
+      ],
+      "template": "ui/stage30/s30_lianying_4_context.png",
+      "max_distance": 0.068
+    },
+    "s30_lianying_5_context": {
+      "region": [
+        0.4296875,
+        0.375,
+        0.5729166666666666,
+        0.6018518518518519
+      ],
+      "template": "ui/stage30/s30_lianying_5_context.png",
+      "max_distance": 0.068
+    },
+    "s30_lianying_6_context": {
+      "region": [
+        0.4296875,
+        0.375,
+        0.5729166666666666,
+        0.6018518518518519
+      ],
+      "template": "ui/stage30/s30_lianying_6_context.png",
+      "max_distance": 0.068
+    },
+    "s30_hand_0": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage30/s30_hand_0.png",
+      "max_distance": 0.053
+    },
+    "s30_hand_1": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage30/s30_hand_1.png",
+      "max_distance": 0.053
+    },
+    "s30_hand_2": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage30/s30_hand_2.png",
+      "max_distance": 0.053
+    },
+    "s30_hand_3": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage30/s30_hand_3.png",
+      "max_distance": 0.053
+    },
+    "s30_hand_4": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage30/s30_hand_4.png",
+      "max_distance": 0.053
+    },
+    "s30_zhou_at_third_lianying": {
+      "region": [
+        0.07916666666666666,
+        0.2972222222222222,
+        0.13854166666666667,
+        0.4398148148148148
+      ],
+      "template": "ui/stage30/s30_zhou_at_third_lianying.png",
+      "max_distance": 0.16
+    },
+    "s30_zhou_rescue_portrait": {
+      "region": [
+        0.07916666666666666,
+        0.2972222222222222,
+        0.13854166666666667,
+        0.4398148148148148
+      ],
+      "template": "ui/stage30/s30_zhou_rescue_portrait.png",
+      "max_distance": 0.16
+    },
+    "s30_axe_d5_ready": {
+      "hand_template": "ui/stage30/s30_axe_d5_label.png",
+      "hand_state": "ready"
+    },
+    "s30_axe_d5_raised": {
+      "hand_template": "ui/stage30/s30_axe_d5_label.png",
+      "hand_state": "raised"
+    },
+    "s30_peach_dq_ready": {
+      "hand_template": "ui/stage30/s30_peach_dq_label.png",
+      "hand_state": "ready"
+    },
+    "s30_peach_dq_raised": {
+      "hand_template": "ui/stage30/s30_peach_dq_label.png",
+      "hand_state": "raised"
+    },
+    "s30_crossbow_da_ready": {
+      "hand_template": "ui/stage30/s30_crossbow_da_label.png",
+      "hand_state": "ready"
+    },
+    "s30_crossbow_da_raised": {
+      "hand_template": "ui/stage30/s30_crossbow_da_label.png",
+      "hand_state": "raised"
+    },
+    "s30_slash_d7_ready": {
+      "hand_template": "ui/stage30/s30_slash_d7_label.png",
+      "hand_state": "ready"
+    },
+    "s30_slash_d7_raised": {
+      "hand_template": "ui/stage30/s30_slash_d7_label.png",
+      "hand_state": "raised"
+    },
+    "s30_slash_d8_ready": {
+      "hand_template": "ui/stage30/s30_slash_d8_label.png",
+      "hand_state": "ready"
+    },
+    "s30_slash_d8_raised": {
+      "hand_template": "ui/stage30/s30_slash_d8_label.png",
+      "hand_state": "raised"
+    },
+    "s30_fire_h2_ready": {
+      "hand_template": "ui/stage30/s30_fire_h2_label.png",
+      "hand_state": "ready"
+    },
+    "s30_fire_h2_raised": {
+      "hand_template": "ui/stage30/s30_fire_h2_label.png",
+      "hand_state": "raised"
+    },
+    "s30_jink_dj_ready": {
+      "hand_template": "ui/stage30/s30_jink_dj_label.png",
+      "hand_state": "ready"
+    },
+    "s30_jink_dj_raised": {
+      "hand_template": "ui/stage30/s30_jink_dj_label.png",
+      "hand_state": "raised"
+    },
+    "s30_barbarian_s7_ready": {
+      "hand_template": "ui/stage30/s30_barbarian_s7_label.png",
+      "hand_state": "ready"
+    },
+    "s30_barbarian_s7_raised": {
+      "hand_template": "ui/stage30/s30_barbarian_s7_label.png",
+      "hand_state": "raised"
+    },
+    "s30_slash_d9_ready": {
+      "hand_template": "ui/stage30/s30_slash_d9_label.png",
+      "hand_state": "ready"
+    },
+    "s30_slash_d9_raised": {
+      "hand_template": "ui/stage30/s30_slash_d9_label.png",
+      "hand_state": "raised"
+    },
+    "s30_slash_d10_ready": {
+      "hand_template": "ui/stage30/s30_slash_d10_label.png",
+      "hand_state": "ready"
+    },
+    "s30_slash_d10_raised": {
+      "hand_template": "ui/stage30/s30_slash_d10_label.png",
+      "hand_state": "raised"
+    },
+    "s30_zhou_selected": {
+      "region": [
+        0.035416666666666666,
+        0.31296296296296294,
+        0.0515625,
+        0.4074074074074074
+      ],
+      "selected_glow": 0.08
+    },
+    "s30_guan_selected": {
+      "region": [
+        0.28072916666666664,
+        0.12777777777777777,
+        0.29739583333333336,
+        0.2064814814814815
+      ],
+      "selected_glow": 0.08
+    },
+    "s30_ping_selected": {
+      "region": [
+        0.5661458333333333,
+        0.125,
+        0.58125,
+        0.2074074074074074
+      ],
+      "selected_glow": 0.08
+    },
+    "s30_self_selected": {
+      "region": [
+        0.8505208333333333,
+        0.7685185185185185,
+        0.8661458333333333,
+        0.850925925925926
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "第30关 · 选择方块5贯石斧",
+      "tap": "s30_axe_d5_ready",
+      "expect": [
+        "s30_objective",
+        "battle_idle",
+        "s30_axe_d5_ready",
+        "s30_hand_3",
+        "card_slash_diamond_6_ready"
+      ],
+      "settle": 0.08,
+      "timeout": 23
+    },
+    {
+      "label": "第30关 · 确认装备贯石斧",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_axe_d5_raised"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 选择方块Q桃回血",
+      "tap": "s30_peach_dq_ready",
+      "expect": [
+        "s30_objective",
+        "battle_idle",
+        "s30_peach_dq_ready",
+        "s30_hand_2",
+        "s30_axe_equipped"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 确认用桃回复体力",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_peach_dq_raised"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 选择方块6杀",
+      "tap": "card_slash_diamond_6_ready",
+      "expect": [
+        "s30_objective",
+        "battle_idle",
+        "card_slash_diamond_6_ready",
+        "s30_hand_1",
+        "s30_axe_equipped"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 方块6杀指定最左周仓",
+      "expect": [
+        "s30_objective",
+        "battle_disabled_confirm",
+        "card_slash_diamond_6_raised",
+        "s30_zhou_portrait"
+      ],
+      "settle": 0.08,
+      "timeout": 12,
+      "seat": "left"
+    },
+    {
+      "label": "第30关 · 确认方块6杀用于周仓",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "s30_zhou_selected"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 确认第一次连营摸到方块A诸葛连弩",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_lianying",
+        "s30_hand_0",
+        "s30_lianying_1_context",
+        "s30_axe_equipped"
+      ],
+      "settle": 1.1,
+      "timeout": 17
+    },
+    {
+      "label": "第30关 · 选择方块A诸葛连弩",
+      "tap": "s30_crossbow_da_ready",
+      "expect": [
+        "s30_objective",
+        "battle_idle",
+        "s30_crossbow_da_ready",
+        "s30_hand_1",
+        "s30_axe_equipped"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 确认连弩替换贯石斧",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_crossbow_da_raised"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 确认第二次连营摸到方块7杀",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_lianying",
+        "s30_hand_0",
+        "s30_lianying_2_context"
+      ],
+      "settle": 1.1,
+      "timeout": 17
+    },
+    {
+      "label": "第30关 · 选择方块7杀",
+      "tap": "s30_slash_d7_ready",
+      "expect": [
+        "s30_objective",
+        "battle_idle",
+        "s30_slash_d7_ready",
+        "s30_hand_1",
+        "s30_crossbow_equipped"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 方块7杀再次指定最左周仓",
+      "expect": [
+        "s30_objective",
+        "battle_disabled_confirm",
+        "s30_slash_d7_raised",
+        "s30_zhou_portrait"
+      ],
+      "settle": 0.08,
+      "timeout": 12,
+      "seat": "left"
+    },
+    {
+      "label": "第30关 · 确认方块7杀用于周仓",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_slash_d7_raised",
+        "s30_zhou_selected"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 确认第三次连营摸到方块9酒",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_lianying",
+        "s30_hand_0",
+        "s30_lianying_3_context",
+        "s30_crossbow_equipped",
+        "s30_zhou_at_third_lianying"
+      ],
+      "settle": 1.1,
+      "timeout": 17
+    },
+    {
+      "label": "第30关 · 周仓求一个桃时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s30_objective",
+        "battle_disabled_confirm",
+        "s30_zhou_dying_prompt",
+        "s30_rescue_cancel",
+        "s30_zhou_rescue_portrait"
+      ],
+      "settle": 1.55,
+      "timeout": 26
+    },
+    {
+      "label": "第30关 · 周仓阵亡后选方块9酒",
+      "tap": "card_wine_diamond_9_ready",
+      "expect": [
+        "s30_objective",
+        "battle_idle",
+        "card_wine_diamond_9_ready",
+        "s30_zhou_dead",
+        "s30_hand_4",
+        "s30_slash_d8_ready",
+        "s30_fire_h2_ready"
+      ],
+      "settle": 0.08,
+      "timeout": 32
+    },
+    {
+      "label": "第30关 · 确认饮用方块9酒",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "card_wine_diamond_9_raised"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 选择红桃2火攻",
+      "tap": "s30_fire_h2_ready",
+      "expect": [
+        "s30_objective",
+        "battle_idle",
+        "s30_fire_h2_ready",
+        "s30_hand_3",
+        "s30_slash_d8_ready"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 火攻指定右下陆逊本人",
+      "expect": [
+        "s30_objective",
+        "battle_disabled_confirm",
+        "s30_fire_h2_raised",
+        "s30_self_portrait"
+      ],
+      "settle": 0.08,
+      "timeout": 12,
+      "seat": "self"
+    },
+    {
+      "label": "第30关 · 确认火攻用于自己",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_fire_h2_raised",
+        "s30_self_selected"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 在展示提示中选择方块J闪",
+      "tap": "s30_jink_dj_ready",
+      "expect": [
+        "s30_objective",
+        "battle_disabled_confirm",
+        "s30_jink_dj_ready",
+        "s30_show_prompt",
+        "s30_hand_2"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 确认展示方块J闪",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_jink_dj_raised",
+        "s30_show_prompt"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 在同花色提示中选择方块J闪",
+      "tap": "s30_jink_dj_ready",
+      "expect": [
+        "s30_objective",
+        "battle_disabled_confirm",
+        "s30_jink_dj_ready",
+        "s30_discard_prompt",
+        "s30_hand_2"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 确认弃置方块J闪",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_jink_dj_raised",
+        "s30_discard_prompt"
+      ],
+      "settle": 1.2,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 自伤结算后选择方块8杀",
+      "tap": "s30_slash_d8_ready",
+      "expect": [
+        "s30_objective",
+        "battle_idle",
+        "s30_slash_d8_ready",
+        "s30_hand_1",
+        "s30_self_2hp",
+        "s30_crossbow_equipped"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 方块8杀指定左上界关羽",
+      "expect": [
+        "s30_objective",
+        "battle_disabled_confirm",
+        "s30_slash_d8_raised",
+        "s30_guan_portrait",
+        "s30_zhou_dead"
+      ],
+      "settle": 0.08,
+      "timeout": 12,
+      "seat": "northwest"
+    },
+    {
+      "label": "第30关 · 确认方块8酒杀用于界关羽",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_slash_d8_raised",
+        "s30_guan_selected"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 确认第四次连营摸到方块A决斗",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_lianying",
+        "s30_hand_0",
+        "s30_lianying_4_context",
+        "s30_zhou_dead"
+      ],
+      "settle": 1.1,
+      "timeout": 17
+    },
+    {
+      "label": "第30关 · 选择方块A决斗",
+      "tap": "card_duel_diamond_a_ready",
+      "expect": [
+        "s30_objective",
+        "battle_idle",
+        "card_duel_diamond_a_ready",
+        "s30_hand_1"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 决斗指定右上关平",
+      "expect": [
+        "s30_objective",
+        "battle_disabled_confirm",
+        "card_duel_diamond_a_raised",
+        "s30_ping_portrait"
+      ],
+      "settle": 0.08,
+      "timeout": 12,
+      "seat": "northeast"
+    },
+    {
+      "label": "第30关 · 确认方块A决斗用于关平",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "card_duel_diamond_a_raised",
+        "s30_ping_selected"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 确认第五次连营摸到黑桃7南蛮入侵",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_lianying",
+        "s30_hand_0",
+        "s30_lianying_5_context"
+      ],
+      "settle": 1.1,
+      "timeout": 17
+    },
+    {
+      "label": "第30关 · 选择黑桃7南蛮入侵",
+      "tap": "s30_barbarian_s7_ready",
+      "expect": [
+        "s30_objective",
+        "battle_idle",
+        "s30_barbarian_s7_ready",
+        "s30_hand_1"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 确认使用南蛮入侵",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_barbarian_s7_raised"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 确认第六次连营摸到方块9杀",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_lianying",
+        "s30_hand_0",
+        "s30_lianying_6_context"
+      ],
+      "settle": 1.1,
+      "timeout": 17
+    },
+    {
+      "label": "第30关 · 关平求一个桃时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s30_objective",
+        "battle_disabled_confirm",
+        "s30_ping_dying_prompt",
+        "s30_rescue_cancel",
+        "s30_zhou_dead"
+      ],
+      "settle": 1.55,
+      "timeout": 26
+    },
+    {
+      "label": "第30关 · 关平阵亡后选择方块10杀",
+      "tap": "s30_slash_d10_ready",
+      "expect": [
+        "s30_objective",
+        "battle_idle",
+        "s30_slash_d10_ready",
+        "s30_ping_dead",
+        "s30_hand_4",
+        "s30_slash_d9_ready"
+      ],
+      "settle": 0.08,
+      "timeout": 32
+    },
+    {
+      "label": "第30关 · 方块10杀指定左上界关羽",
+      "expect": [
+        "s30_objective",
+        "battle_disabled_confirm",
+        "s30_slash_d10_raised",
+        "s30_guan_portrait"
+      ],
+      "settle": 0.08,
+      "timeout": 12,
+      "seat": "northwest"
+    },
+    {
+      "label": "第30关 · 确认方块10杀用于界关羽",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_slash_d10_raised",
+        "s30_guan_selected"
+      ],
+      "settle": 1.25,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 选择余下的方块9杀",
+      "tap": "s30_slash_d9_ready",
+      "expect": [
+        "s30_objective",
+        "battle_idle",
+        "s30_slash_d9_ready",
+        "s30_ping_dead",
+        "s30_hand_3"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 方块9杀再次指定左上界关羽",
+      "expect": [
+        "s30_objective",
+        "battle_disabled_confirm",
+        "s30_slash_d9_raised",
+        "s30_guan_portrait"
+      ],
+      "settle": 0.08,
+      "timeout": 12,
+      "seat": "northwest"
+    },
+    {
+      "label": "第30关 · 确认方块9杀用于界关羽",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s30_objective",
+        "battle_active_confirm",
+        "s30_slash_d9_raised",
+        "s30_guan_selected"
+      ],
+      "settle": 1.24,
+      "timeout": 12
+    },
+    {
+      "label": "第30关 · 界关羽求一个桃时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s30_objective",
+        "battle_disabled_confirm",
+        "s30_guan_dying_prompt",
+        "s30_rescue_cancel"
+      ],
+      "settle": 1.55,
+      "timeout": 26
+    }
+  ],
+  "table_size": 5
+}

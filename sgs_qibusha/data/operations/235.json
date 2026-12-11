@@ -1,0 +1,247 @@
+{
+  "stage": 235,
+  "source": "https://www.bilibili.com/video/BV1rtXvBvE4u/?p=5",
+  "stage_name": "私心饰非",
+  "difficulty": "噩梦",
+  "objective": "一回合内取得内奸胜利",
+  "player": "郭图逢纪",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "pick_from_zone",
+      "source_text": "等左上主公袁绍用乱击转出第一轮万箭齐发。张郃出闪后，自己确认饰非，选择张郃两张背面牌中的右侧牌，弃♦2闪并成功出闪。",
+      "source_seconds": [
+        0,
+        7
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等左上主公袁绍用乱击转出第一轮万箭齐发",
+          "evidence": "等左上主公袁绍用乱击转出第一轮万箭齐发"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "zone": null,
+            "instruction": "选择张郃两张背面牌中的右侧牌"
+          },
+          "evidence": "选择张郃两张背面牌中的右侧牌"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♦2闪并成功出闪",
+            "cards": [
+              "♦2闪"
+            ]
+          },
+          "evidence": "弃♦2闪并成功出闪"
+        }
+      ],
+      "postcondition": "等左上主公袁绍用乱击转出第一轮万箭齐发。自己确认饰非",
+      "unresolved": [
+        {
+          "source_text": "张郃出闪后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "等袁绍使用第二轮万箭齐发。在自己响应时再次确认饰非。右侧曹操的两张背面手牌选左侧，弃掉♥Q过河拆桥并成功出闪。",
+      "source_seconds": [
+        6,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等袁绍使用第二轮万箭齐发",
+          "evidence": "等袁绍使用第二轮万箭齐发"
+        },
+        {
+          "op": "confirm",
+          "value": "确认饰非",
+          "evidence": "在自己响应时再次确认饰非",
+          "when": "在自己响应"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃掉♥Q过河拆桥并成功出闪",
+            "cards": [
+              "♥Q过河拆桥"
+            ]
+          },
+          "evidence": "弃掉♥Q过河拆桥并成功出闪"
+        }
+      ],
+      "postcondition": "等袁绍使用第二轮万箭齐发",
+      "unresolved": [
+        {
+          "source_text": "右侧曹操的两张背面手牌选左侧",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "observe",
+      "source_text": "等夏侯惇和曹操结算万箭、刚烈。随后袁绍使用南蛮入侵，左侧张郃进入濒死时放弃救援。",
+      "source_seconds": [
+        14,
+        30
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等夏侯惇和曹操结算万箭、刚烈",
+          "evidence": "等夏侯惇和曹操结算万箭、刚烈"
+        }
+      ],
+      "postcondition": "等夏侯惇和曹操结算万箭、刚烈",
+      "unresolved": [
+        {
+          "source_text": "随后袁绍使用南蛮入侵",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "左侧张郃进入濒死时放弃救援",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "observe",
+      "source_text": "南蛮结算到自己时，使用原有的♦6杀。等曹操受伤、夏侯惇刚烈结算结束。",
+      "source_seconds": [
+        29,
+        38
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等曹操受伤、夏侯惇刚烈结算结束",
+          "evidence": "等曹操受伤、夏侯惇刚烈结算结束",
+          "when": "南蛮结算到自己时"
+        }
+      ],
+      "postcondition": "使用原有的♦6杀。等曹操受伤、夏侯惇刚烈结算结束"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "进入自己的出牌阶段，确认急攻。用♦A决斗打右侧曹操并取消其求桃，等待三张击杀奖励。",
+      "source_seconds": [
+        37,
+        45
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认急攻",
+          "evidence": "确认急攻"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗打右侧曹操",
+            "target": "右侧曹操"
+          },
+          "evidence": "用♦A决斗打右侧曹操并取消其求桃"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其求桃",
+          "evidence": "用♦A决斗打右侧曹操并取消其求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待三张击杀奖励",
+          "evidence": "等待三张击杀奖励"
+        }
+      ],
+      "postcondition": "进入自己的出牌阶段。等待三张击杀奖励"
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "用新摸到的黑色A决斗打右上夏侯惇，并取消其濒死救援，等待第二次击杀奖励。",
+      "source_seconds": [
+        44,
+        55
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "黑色A决斗",
+            "intent": "用",
+            "instruction": "用新摸到的黑色A决斗打右上夏侯惇",
+            "target": "右上夏侯惇"
+          },
+          "evidence": "用新摸到的黑色A决斗打右上夏侯惇"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其濒死救援",
+          "evidence": "并取消其濒死救援"
+        },
+        {
+          "op": "wait",
+          "value": "等待第二次击杀奖励",
+          "evidence": "等待第二次击杀奖励"
+        }
+      ],
+      "postcondition": "等待第二次击杀奖励"
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "喝新摸到的♦9酒并装备手里的♠A古锭刀，再用♦7杀指定最后空手的左上袁绍。放弃求桃，等待内奸胜利。",
+      "source_seconds": [
+        54,
+        68
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "喝",
+            "instruction": "喝新摸到的♦9酒并装备手里的♠A古锭刀"
+          },
+          "evidence": "喝新摸到的♦9酒并装备手里的♠A古锭刀"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀指定最后空手的左上袁绍",
+            "target": "最后空手的左上袁绍"
+          },
+          "evidence": "再用♦7杀指定最后空手的左上袁绍"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃求桃",
+          "evidence": "放弃求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待内奸胜利",
+          "evidence": "等待内奸胜利"
+        }
+      ],
+      "postcondition": "等待内奸胜利"
+    }
+  ]
+}

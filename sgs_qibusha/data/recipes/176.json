@@ -1,0 +1,975 @@
+{
+  "stage": 176,
+  "title": "游说刘璋",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1YUX5BhEDs/?p=6",
+  "locators": {
+    "g176_club_a_duel_in_first_phase_prompt": {
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.1609375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage176/official_7a6d5def620d2f145a0c2beb.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261203_101649_6deda1",
+        "frame": "club_duel_pick.png"
+      }
+    },
+    "g176_club_duel_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g176_club_duel_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g176_diamond_five_axe_phase_prompt": {
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.1609375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage176/g176_diamond_five_axe_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g176_diamond_two_jink_obtained": {
+      "region": [
+        0.3703125,
+        0.762962962962963,
+        0.4552083333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage176/g176_diamond_two_jink_obtained.png",
+      "max_distance": 0.081
+    },
+    "g176_diamond_two_jink_obtained_phase_prompt": {
+      "region": [
+        0.3703125,
+        0.762962962962963,
+        0.4552083333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage176/g176_diamond_two_jink_obtained_phase_prompt.png",
+      "max_distance": 0.081
+    },
+    "g176_diamond_two_jink_ready_to_discard_phase_prompt": {
+      "region": [
+        0.17395833333333333,
+        0.762962962962963,
+        0.259375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage176/official_e026da1321a7895b618998a6.png",
+      "max_distance": 0.066,
+      "reference_capture": {
+        "run": "20261203_101649_6deda1",
+        "frame": "fire_jink_pick.png"
+      }
+    },
+    "g176_fire_discard_prompt": {
+      "region": [
+        0.3125,
+        0.7111111111111111,
+        0.6859375,
+        0.7398148148148148
+      ],
+      "template": "ui/stage176/g176_fire_discard_prompt.png",
+      "max_distance": 0.085
+    },
+    "g176_fire_jink_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g176_fire_jink_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g176_fire_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 4
+      }
+    },
+    "g176_fire_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 4
+      }
+    },
+    "g176_harvest_menu_title": {
+      "region": [
+        0.42083333333333334,
+        0.3277777777777778,
+        0.5848958333333333,
+        0.375
+      ],
+      "template": "ui/stage176/g176_harvest_menu_title.png",
+      "max_distance": 0.088
+    },
+    "g176_harvest_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 4
+      }
+    },
+    "g176_harvest_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 4
+      }
+    },
+    "g176_harvest_spade_a_duel": {
+      "region": [
+        0.4546875,
+        0.3962962962962963,
+        0.54375,
+        0.6018518518518519
+      ],
+      "template": "ui/stage176/g176_harvest_spade_a_duel.png",
+      "max_distance": 0.088
+    },
+    "g176_heart_three_harvest": {
+      "region": [
+        0.27239583333333334,
+        0.762962962962963,
+        0.3572916666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage176/g176_heart_three_harvest.png",
+      "max_distance": 0.07
+    },
+    "g176_heart_three_harvest_phase_prompt": {
+      "region": [
+        0.27239583333333334,
+        0.762962962962963,
+        0.3572916666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage176/official_b2178eafe18827e1e413004a.png",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261203_101649_6deda1",
+        "frame": "harvest_pick.png"
+      }
+    },
+    "g176_heart_two_fire": {
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.1609375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage176/g176_heart_two_fire.png",
+      "max_distance": 0.072
+    },
+    "g176_heart_two_fire_phase_prompt": {
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.1609375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage176/official_e44542530514752ef9d70b7d.png",
+      "max_distance": 0.072,
+      "reference_capture": {
+        "run": "20261203_101649_6deda1",
+        "frame": "fire_pick.png"
+      }
+    },
+    "g176_jian_yong_selected": {
+      "region": [
+        0.9828125,
+        0.8305555555555556,
+        0.9979166666666667,
+        0.937037037037037
+      ],
+      "selected_glow": 0.075
+    },
+    "g176_jian_yong_unselected": {
+      "region": [
+        0.9828125,
+        0.8305555555555556,
+        0.9979166666666667,
+        0.937037037037037
+      ],
+      "unselected_glow": 0.075
+    },
+    "g176_liu_zhang_dead": {
+      "region": [
+        0.45,
+        0.06759259259259259,
+        0.5395833333333333,
+        0.2972222222222222
+      ],
+      "template": "ui/stage176/g176_liu_zhang_dead.png",
+      "max_distance": 0.094
+    },
+    "g176_liu_zhang_dying_phase_prompt": {
+      "region": [
+        0.334375,
+        0.7111111111111111,
+        0.6640625,
+        0.7398148148148148
+      ],
+      "template": "ui/stage176/g176_liu_zhang_dying_phase_prompt.png",
+      "max_distance": 0.085
+    },
+    "g176_liu_zhang_selected": {
+      "region": [
+        0.5583333333333333,
+        0.18703703703703703,
+        0.5734375,
+        0.29907407407407405
+      ],
+      "selected_glow": 0.058
+    },
+    "g176_liu_zhang_unselected": {
+      "region": [
+        0.5583333333333333,
+        0.18703703703703703,
+        0.5734375,
+        0.29907407407407405
+      ],
+      "unselected_glow": 0.058
+    },
+    "g176_native_pindian_left_empty": {
+      "region": [
+        0.40625,
+        0.3037037037037037,
+        0.48072916666666665,
+        0.34074074074074073
+      ],
+      "max_brightness": 0.42
+    },
+    "g176_native_pindian_left_filled": {
+      "region": [
+        0.40625,
+        0.3037037037037037,
+        0.48072916666666665,
+        0.34074074074074073
+      ],
+      "min_brightness": 0.55
+    },
+    "g176_native_pindian_red": {
+      "countdown_layout": "single_row_picker_confirm"
+    },
+    "g176_native_pindian_reward_countdown": {
+      "countdown_layout": "pindian_reward"
+    },
+    "g176_native_zongshi_cyan_prompt": {
+      "region": [
+        0.4234375,
+        0.7092592592592593,
+        0.46822916666666664,
+        0.7407407407407407
+      ],
+      "template": "ui/stage176/official_de5a2781d8e127ef3e5af4f9.png",
+      "max_distance": 0.42,
+      "cyan_text": true,
+      "reference_capture": {
+        "run": "20261203_101649_6deda1",
+        "frame": "zongshi_confirm.png"
+      }
+    },
+    "g176_one_card_left_phase_prompt": {
+      "region": [
+        0.8114583333333333,
+        0.9638888888888889,
+        0.8307291666666666,
+        0.9925925925925926
+      ],
+      "template": "ui/stage176/g176_one_card_left_phase_prompt.png",
+      "max_distance": 0.053
+    },
+    "g176_pindian_axe_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 4
+      }
+    },
+    "g176_pindian_axe_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 4
+      }
+    },
+    "g176_pindian_confirm_off": {
+      "region": [
+        0.44583333333333336,
+        0.5703703703703704,
+        0.5541666666666667,
+        0.6277777777777778
+      ],
+      "template": "ui/stage176/g176_pindian_confirm_off.png",
+      "max_distance": 0.077
+    },
+    "g176_pindian_diamond2_dodge_cyan_region": {
+      "region": [
+        0.5848958333333333,
+        0.31851851851851853,
+        0.6510416666666666,
+        0.3861111111111111
+      ],
+      "min_brightness": 0.5
+    },
+    "g176_pindian_empty_left": {
+      "region": [
+        0.3958333333333333,
+        0.32314814814814813,
+        0.48541666666666666,
+        0.5074074074074074
+      ],
+      "template": "ui/stage176/g176_pindian_empty_left.png",
+      "max_distance": 0.073
+    },
+    "g176_pindian_title_before_pick": {
+      "region": [
+        0.45729166666666665,
+        0.22407407407407406,
+        0.546875,
+        0.2657407407407407
+      ],
+      "template": "ui/stage176/g176_pindian_title_before_pick.png",
+      "max_distance": 0.101
+    },
+    "g176_qiaoshuo_offer_phase_prompt": {
+      "region": [
+        0.13072916666666667,
+        0.7111111111111111,
+        0.8734375,
+        0.7398148148148148
+      ],
+      "template": "ui/stage176/g176_qiaoshuo_offer_phase_prompt.png",
+      "max_distance": 0.092
+    },
+    "g176_qiaoshuo_remove_target_phase_prompt": {
+      "region": [
+        0.20572916666666666,
+        0.7111111111111111,
+        0.7942708333333334,
+        0.7398148148148148
+      ],
+      "template": "ui/stage176/g176_qiaoshuo_remove_target_phase_prompt.png",
+      "max_distance": 0.091
+    },
+    "g176_spade_a_duel_in_first_phase_prompt": {
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.1609375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage176/official_0a2f5ef64579c1ade2b347a6.png",
+      "max_distance": 0.065,
+      "reference_capture": {
+        "run": "20261203_101649_6deda1",
+        "frame": "spade_duel_pick.png"
+      }
+    },
+    "g176_spade_a_duel_in_fourth": {
+      "region": [
+        0.3703125,
+        0.762962962962963,
+        0.4552083333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage176/g176_spade_a_duel_in_fourth.png",
+      "max_distance": 0.07
+    },
+    "g176_spade_a_duel_in_fourth_phase_prompt": {
+      "region": [
+        0.3703125,
+        0.762962962962963,
+        0.4552083333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage176/official_f11ce917c6b7bbb9b160bf59.png",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261203_101649_6deda1",
+        "frame": "fire_pick.png"
+      }
+    },
+    "g176_spade_a_duel_in_second_phase_prompt": {
+      "region": [
+        0.17395833333333333,
+        0.762962962962963,
+        0.259375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage176/official_db1b36eb99db710eb2216937.png",
+      "max_distance": 0.068,
+      "reference_capture": {
+        "run": "20261203_101649_6deda1",
+        "frame": "club_duel_confirm.png"
+      }
+    },
+    "g176_spade_duel_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g176_spade_duel_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g176_spade_duel_second_slot_available": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage176/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_101649_6deda1",
+        "frame": "liu_zhang_dying_decline.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "出牌开始时确认简雍的巧说邀请",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g176_qiaoshuo_offer_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g176_liu_zhang_selected"
+        ],
+        [
+          "g176_native_pindian_red",
+          "g176_native_pindian_left_empty"
+        ],
+        [
+          "g176_native_pindian_reward_countdown",
+          "g176_native_pindian_left_filled",
+          "g176_pindian_axe_pick_slot_selected"
+        ],
+        [
+          "g176_native_pindian_red",
+          "g176_native_pindian_left_filled",
+          "g176_pindian_axe_pick_slot_selected"
+        ],
+        [
+          "g176_native_pindian_reward_countdown",
+          "g176_native_zongshi_cyan_prompt",
+          "g176_pindian_diamond2_dodge_cyan_region"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "刘璋自动选中后确认巧说拼点",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g176_liu_zhang_selected"
+      ],
+      "skip_if": [
+        [
+          "g176_native_pindian_red",
+          "g176_native_pindian_left_empty"
+        ],
+        [
+          "g176_native_pindian_reward_countdown",
+          "g176_native_pindian_left_filled",
+          "g176_pindian_axe_pick_slot_selected"
+        ],
+        [
+          "g176_native_pindian_red",
+          "g176_native_pindian_left_filled",
+          "g176_pindian_axe_pick_slot_selected"
+        ],
+        [
+          "g176_native_pindian_reward_countdown",
+          "g176_native_zongshi_cyan_prompt",
+          "g176_pindian_diamond2_dodge_cyan_region"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "巧说拼点选择方块5贯石斧",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "g176_native_pindian_red",
+        "g176_native_pindian_left_empty",
+        "g176_pindian_axe_pick_slot_available"
+      ],
+      "expect_any": [
+        [
+          "g176_native_pindian_red",
+          "g176_native_pindian_left_empty",
+          "g176_pindian_title_before_pick",
+          "g176_pindian_empty_left",
+          "g176_pindian_confirm_off",
+          "g176_diamond_five_axe_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g176_native_pindian_reward_countdown",
+          "g176_native_pindian_left_filled",
+          "g176_pindian_axe_pick_slot_selected"
+        ],
+        [
+          "g176_native_pindian_red",
+          "g176_native_pindian_left_filled",
+          "g176_pindian_axe_pick_slot_selected"
+        ],
+        [
+          "g176_native_pindian_reward_countdown",
+          "g176_native_zongshi_cyan_prompt",
+          "g176_pindian_diamond2_dodge_cyan_region"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "面板中确认方块5贯石斧作为拼点牌",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.5,
+        0.6175925925925926
+      ],
+      "expect": [
+        "g176_native_pindian_reward_countdown",
+        "g176_native_pindian_left_filled",
+        "g176_pindian_axe_pick_slot_selected"
+      ],
+      "expect_any": [
+        [
+          "g176_native_pindian_red",
+          "g176_native_pindian_left_filled",
+          "g176_pindian_axe_pick_slot_selected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g176_native_pindian_reward_countdown",
+          "g176_native_zongshi_cyan_prompt",
+          "g176_pindian_diamond2_dodge_cyan_region"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认纵适收取刘璋方块2闪",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.5,
+        0.6194444444444445
+      ],
+      "expect": [
+        "g176_native_pindian_reward_countdown",
+        "g176_native_zongshi_cyan_prompt",
+        "g176_pindian_diamond2_dodge_cyan_region"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g176_diamond_two_jink_obtained",
+        "g176_heart_three_harvest"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选手中红桃3五谷丰登",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "expect": [
+        "g176_harvest_pick_slot_available",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g176_heart_three_harvest_phase_prompt",
+        "g176_diamond_two_jink_obtained_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g176_heart_three_harvest_phase_prompt",
+          "g176_diamond_two_jink_obtained_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g176_harvest_pick_slot_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用红桃3五谷丰登",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g176_harvest_pick_slot_selected"
+      ]
+    },
+    {
+      "label": "点刘璋作为要移出的五谷目标",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.496875,
+        0.1824074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g176_qiaoshuo_remove_target_phase_prompt",
+        "g176_liu_zhang_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g176_qiaoshuo_remove_target_phase_prompt",
+          "g176_liu_zhang_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认把刘璋从五谷目标中移除",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g176_qiaoshuo_remove_target_phase_prompt",
+        "g176_liu_zhang_selected"
+      ]
+    },
+    {
+      "label": "拿取五谷面板里的黑桃A决斗",
+      "timeout": 14,
+      "settle": 0,
+      "tap": "g176_harvest_spade_a_duel",
+      "expect": [
+        "g176_harvest_menu_title",
+        "g176_harvest_spade_a_duel"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g176_spade_a_duel_in_fourth",
+        "g176_heart_two_fire"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择红桃2火攻",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "g176_fire_pick_slot_available",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g176_heart_two_fire_phase_prompt",
+        "g176_spade_a_duel_in_fourth_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g176_heart_two_fire_phase_prompt",
+          "g176_spade_a_duel_in_fourth_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g176_fire_pick_slot_selected",
+          "g176_liu_zhang_unselected",
+          "g176_jian_yong_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g176_fire_pick_slot_selected",
+          "g176_liu_zhang_unselected",
+          "g176_jian_yong_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g176_fire_pick_slot_selected",
+          "g176_liu_zhang_selected",
+          "g176_jian_yong_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选中正上刘璋作为火攻目标",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.496875,
+        0.1824074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g176_fire_pick_slot_selected",
+        "g176_liu_zhang_unselected",
+        "g176_jian_yong_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g176_fire_pick_slot_selected",
+          "g176_liu_zhang_unselected",
+          "g176_jian_yong_selected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g176_fire_pick_slot_selected",
+          "g176_liu_zhang_selected",
+          "g176_jian_yong_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "仅在刘璋选中并核对本人未选中时确认火攻",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g176_fire_pick_slot_selected",
+        "g176_liu_zhang_selected",
+        "g176_jian_yong_unselected"
+      ]
+    },
+    {
+      "label": "选第二格的方块2闪响应火攻",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "g176_fire_jink_pick_slot_available",
+        "battle_disabled_confirm",
+        "g176_fire_discard_prompt",
+        "g176_diamond_two_jink_ready_to_discard_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g176_fire_discard_prompt",
+          "g176_diamond_two_jink_ready_to_discard_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g176_fire_jink_pick_slot_selected",
+          "g176_fire_discard_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃方块2闪触发火伤",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g176_fire_jink_pick_slot_selected",
+        "g176_fire_discard_prompt"
+      ]
+    },
+    {
+      "label": "先选首格梅花A决斗",
+      "timeout": 14,
+      "settle": 0,
+      "unless": [
+        "g176_club_duel_pick_slot_selected"
+      ],
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "g176_club_duel_pick_slot_available",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g176_club_a_duel_in_first_phase_prompt",
+        "g176_spade_a_duel_in_second_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g176_club_a_duel_in_first_phase_prompt",
+          "g176_spade_a_duel_in_second_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g176_club_duel_pick_slot_selected",
+          "g176_liu_zhang_selected",
+          "g176_spade_a_duel_in_second_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对刘璋使用梅花A决斗",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g176_club_duel_pick_slot_selected",
+        "g176_liu_zhang_selected",
+        "g176_spade_a_duel_in_second_phase_prompt"
+      ]
+    },
+    {
+      "label": "再选仅存的黑桃A决斗",
+      "timeout": 14,
+      "settle": 0,
+      "unless": [
+        "g176_spade_duel_pick_slot_selected",
+        "g176_spade_duel_second_slot_available"
+      ],
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "g176_spade_duel_pick_slot_available",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g176_spade_a_duel_in_first_phase_prompt",
+        "g176_one_card_left_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g176_spade_a_duel_in_first_phase_prompt",
+          "g176_one_card_left_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g176_spade_duel_pick_slot_selected",
+          "g176_liu_zhang_selected",
+          "g176_one_card_left_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对刘璋使用黑桃A决斗",
+      "timeout": 14,
+      "settle": 0,
+      "unless": [
+        "g176_spade_duel_second_slot_available"
+      ],
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g176_spade_duel_pick_slot_selected",
+        "g176_liu_zhang_selected",
+        "g176_one_card_left_phase_prompt"
+      ]
+    },
+    {
+      "label": "刘璋濒死求桃时取消",
+      "timeout": 14,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g176_liu_zhang_dying_phase_prompt"
+      ],
+      "skip_if": [
+        "g176_liu_zhang_dead"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [],
+  "status": "replay_ready"
+}

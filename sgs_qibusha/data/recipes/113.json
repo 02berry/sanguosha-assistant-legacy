@@ -1,0 +1,1211 @@
+{
+  "stage": 113,
+  "title": "好施为善",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1iuX8BVEHd/?p=3",
+  "locators": {
+    "g113_claw_yellow_horse": {
+      "region": [
+        0.4234375,
+        0.3453703703703704,
+        0.5067708333333333,
+        0.44907407407407407
+      ],
+      "template": "ui/stage113/official_c950e3edc25cff6f12433498.png",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261203_022517_948b31",
+        "frame": "14_discard_claw_yellow.png"
+      }
+    },
+    "g113_clubq_nullification_raised": {
+      "hand_template": "ui/stage113/clubq_nullification_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_clubq_nullification_ready": {
+      "hand_template": "ui/stage113/clubq_nullification_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_collateral_prompt": {
+      "region": [
+        0.2552083333333333,
+        0.712037037037037,
+        0.6567708333333333,
+        0.7342592592592593
+      ],
+      "template": "ui/stage113/collateral_prompt.png",
+      "max_distance": 0.075
+    },
+    "g113_diamond6_slash_raised": {
+      "hand_template": "ui/stage113/diamond6_slash_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_diamond6_slash_ready": {
+      "hand_template": "ui/stage113/diamond6_slash_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_diamond7_slash_raised": {
+      "hand_template": "ui/stage113/diamond7_slash_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_diamond7_slash_ready": {
+      "hand_template": "ui/stage113/diamond7_slash_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_haoshi_gift_prompt": {
+      "region": [
+        0.33958333333333335,
+        0.712037037037037,
+        0.5927083333333333,
+        0.7342592592592593
+      ],
+      "template": "ui/stage113/haoshi_gift_prompt.png",
+      "max_distance": 0.068
+    },
+    "g113_haoshi_prompt": {
+      "region": [
+        0.20260416666666667,
+        0.7175925925925926,
+        0.28802083333333334,
+        0.7425925925925926
+      ],
+      "template": "ui/stage112/haoshi_phrase_native.png",
+      "max_distance": 0.042
+    },
+    "g113_heart10_slash_raised": {
+      "hand_template": "ui/stage113/heart10_slash_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_heart10_slash_ready": {
+      "hand_template": "ui/stage113/heart10_slash_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_heart7_draw2_raised": {
+      "hand_template": "ui/stage113/heart7_draw2_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_heart7_draw2_ready": {
+      "hand_template": "ui/stage113/heart7_draw2_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_kirin_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "g113_native_haoshi_gift_prompt": {
+      "region": [
+        0.31354166666666666,
+        0.7111111111111111,
+        0.4270833333333333,
+        0.725925925925926
+      ],
+      "template": "ui/stage113/g113_native_haoshi_gift_prompt.png",
+      "max_distance": 0.09
+    },
+    "g113_native_kirin_skill_prompt": {
+      "region": [
+        0.29010416666666666,
+        0.7129629629629629,
+        0.440625,
+        0.7444444444444445
+      ],
+      "template": "ui/stage113/official_502ba45536b51266814c2ec8.png",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261203_022517_948b31",
+        "frame": "13_qilin_bow.png"
+      }
+    },
+    "g113_pangde_selected_collateral_1": {
+      "region": [
+        0.921875,
+        0.3537037037037037,
+        0.9364583333333333,
+        0.47685185185185186
+      ],
+      "template": "ui/stage113/pangde_selected_collateral_1.png",
+      "max_distance": 0.086
+    },
+    "g113_pangde_selected_collateral_1_clear": {
+      "region": [
+        0.921875,
+        0.3537037037037037,
+        0.9364583333333333,
+        0.47685185185185186
+      ],
+      "unselected_glow": 0.035
+    },
+    "g113_pangde_selected_collateral_1_glow": {
+      "region": [
+        0.921875,
+        0.3537037037037037,
+        0.9364583333333333,
+        0.47685185185185186
+      ],
+      "selected_glow": 0.035
+    },
+    "g113_pangde_selected_collateral_2": {
+      "region": [
+        0.921875,
+        0.3537037037037037,
+        0.9364583333333333,
+        0.47685185185185186
+      ],
+      "template": "ui/stage113/pangde_selected_collateral_2.png",
+      "max_distance": 0.086
+    },
+    "g113_pangde_selected_collateral_2_clear": {
+      "region": [
+        0.921875,
+        0.3537037037037037,
+        0.9364583333333333,
+        0.47685185185185186
+      ],
+      "unselected_glow": 0.035
+    },
+    "g113_pangde_selected_collateral_2_glow": {
+      "region": [
+        0.921875,
+        0.3537037037037037,
+        0.9364583333333333,
+        0.47685185185185186
+      ],
+      "selected_glow": 0.035
+    },
+    "g113_pangde_selected_haoshi": {
+      "region": [
+        0.921875,
+        0.3537037037037037,
+        0.9369791666666667,
+        0.47685185185185186
+      ],
+      "template": "ui/stage113/pangde_selected_haoshi.png",
+      "max_distance": 0.095
+    },
+    "g113_pangde_selected_haoshi_clear": {
+      "region": [
+        0.921875,
+        0.3537037037037037,
+        0.9369791666666667,
+        0.47685185185185186
+      ],
+      "unselected_glow": 0.035
+    },
+    "g113_pangde_selected_haoshi_glow": {
+      "region": [
+        0.921875,
+        0.3537037037037037,
+        0.9369791666666667,
+        0.47685185185185186
+      ],
+      "selected_glow": 0.035
+    },
+    "g113_qilin_bow_prompt": {
+      "region": [
+        0.33697916666666666,
+        0.712037037037037,
+        0.6536458333333334,
+        0.7342592592592593
+      ],
+      "template": "ui/stage113/qilin_bow_prompt.png",
+      "max_distance": 0.066
+    },
+    "g113_qilin_bow_title": {
+      "region": [
+        0.43072916666666666,
+        0.25277777777777777,
+        0.5682291666666667,
+        0.2898148148148148
+      ],
+      "template": "ui/stage113/official_d1d4201592dbbfc5cfec6250.png",
+      "max_distance": 0.077,
+      "reference_capture": {
+        "run": "20261203_022517_948b31",
+        "frame": "14_discard_claw_yellow.png"
+      }
+    },
+    "g113_reforge_button": {
+      "region": [
+        0.2755208333333333,
+        0.6259259259259259,
+        0.37864583333333335,
+        0.687962962962963
+      ],
+      "template": "ui/stage113/reforge_button.png",
+      "max_distance": 0.066
+    },
+    "g113_slot_1_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g113_slot_1_of_4_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 4
+      }
+    },
+    "g113_slot_2_of_2_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g113_slot_3_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g113_slot_3_of_6_raised": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 6
+      }
+    },
+    "g113_slot_4_of_6_raised": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 6
+      }
+    },
+    "g113_slot_6_of_6_raised": {
+      "hand_slot_selected": {
+        "slot": 6,
+        "count": 6
+      }
+    },
+    "g113_spadej_chain_raised": {
+      "hand_template": "ui/stage113/spadej_chain_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_spadej_chain_ready": {
+      "hand_template": "ui/stage113/spadej_chain_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_spadek_collateral_raised": {
+      "hand_template": "ui/stage113/spadek_collateral_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_spadek_collateral_ready": {
+      "hand_template": "ui/stage113/spadek_collateral_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_spadeq_collateral_raised": {
+      "hand_template": "ui/stage113/spadeq_collateral_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_spadeq_collateral_ready": {
+      "hand_template": "ui/stage113/spadeq_collateral_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g113_zhangchangpu_dead": {
+      "region": [
+        0.0078125,
+        0.25925925925925924,
+        0.10364583333333334,
+        0.5268518518518519
+      ],
+      "template": "ui/stage113/zhangchangpu_dead.png",
+      "max_distance": 0.08
+    },
+    "g113_zhangchangpu_dying": {
+      "region": [
+        0.35,
+        0.712037037037037,
+        0.6239583333333333,
+        0.7351851851851852
+      ],
+      "template": "ui/stage113/zhangchangpu_dying.png",
+      "max_distance": 0.065
+    },
+    "g113_zhangchangpu_selected": {
+      "region": [
+        0.09947916666666666,
+        0.31203703703703706,
+        0.11197916666666667,
+        0.44907407407407407
+      ],
+      "template": "ui/stage113/zhangchangpu_selected.png",
+      "max_distance": 0.1
+    },
+    "g113_zhangchangpu_selected_clear": {
+      "region": [
+        0.09947916666666666,
+        0.31203703703703706,
+        0.11197916666666667,
+        0.44907407407407407
+      ],
+      "unselected_glow": 0.035
+    },
+    "g113_zhangchangpu_selected_collateral_1": {
+      "region": [
+        0.09947916666666666,
+        0.3138888888888889,
+        0.1109375,
+        0.44907407407407407
+      ],
+      "template": "ui/stage113/zhangchangpu_selected_collateral_1.png",
+      "max_distance": 0.085
+    },
+    "g113_zhangchangpu_selected_collateral_1_clear": {
+      "region": [
+        0.09947916666666666,
+        0.3138888888888889,
+        0.1109375,
+        0.44907407407407407
+      ],
+      "unselected_glow": 0.035
+    },
+    "g113_zhangchangpu_selected_collateral_1_glow": {
+      "region": [
+        0.09947916666666666,
+        0.3138888888888889,
+        0.1109375,
+        0.44907407407407407
+      ],
+      "selected_glow": 0.035
+    },
+    "g113_zhangchangpu_selected_collateral_2": {
+      "region": [
+        0.09947916666666666,
+        0.3138888888888889,
+        0.1109375,
+        0.44907407407407407
+      ],
+      "template": "ui/stage113/zhangchangpu_selected_collateral_2.png",
+      "max_distance": 0.085
+    },
+    "g113_zhangchangpu_selected_collateral_2_clear": {
+      "region": [
+        0.09947916666666666,
+        0.3138888888888889,
+        0.1109375,
+        0.44907407407407407
+      ],
+      "unselected_glow": 0.035
+    },
+    "g113_zhangchangpu_selected_collateral_2_glow": {
+      "region": [
+        0.09947916666666666,
+        0.3138888888888889,
+        0.1109375,
+        0.44907407407407407
+      ],
+      "selected_glow": 0.035
+    },
+    "g113_zhangchangpu_selected_glow": {
+      "region": [
+        0.09947916666666666,
+        0.31203703703703706,
+        0.11197916666666667,
+        0.44907407407407407
+      ],
+      "selected_glow": 0.035
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage113/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_022517_948b31",
+        "frame": "23_decline_rescue.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "确认发动好施",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g113_haoshi_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g113_haoshi_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选♦7杀交给庞德",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": "g113_diamond7_slash_ready",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g113_native_haoshi_gift_prompt",
+        "g113_diamond7_slash_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g113_haoshi_gift_prompt",
+          "g113_diamond7_slash_ready"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g113_native_haoshi_gift_prompt",
+          "g113_diamond7_slash_ready"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g113_haoshi_gift_prompt",
+          "g113_diamond7_slash_ready"
+        ]
+      ]
+    },
+    {
+      "label": "选♦6杀交给庞德",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": "g113_diamond6_slash_ready",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g113_native_haoshi_gift_prompt",
+        "g113_slot_4_of_6_raised",
+        "g113_diamond6_slash_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g113_haoshi_gift_prompt",
+          "g113_slot_4_of_6_raised",
+          "g113_diamond6_slash_ready"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g113_native_haoshi_gift_prompt",
+          "g113_slot_4_of_6_raised",
+          "g113_diamond6_slash_ready"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g113_haoshi_gift_prompt",
+          "g113_diamond7_slash_raised",
+          "g113_diamond6_slash_ready"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g113_native_haoshi_gift_prompt",
+          "g113_diamond7_slash_raised",
+          "g113_diamond6_slash_ready"
+        ]
+      ]
+    },
+    {
+      "label": "选♣Q无懈可击交给庞德",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": "g113_clubq_nullification_ready",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g113_native_haoshi_gift_prompt",
+        "g113_slot_3_of_6_raised",
+        "g113_slot_4_of_6_raised",
+        "g113_clubq_nullification_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g113_haoshi_gift_prompt",
+          "g113_slot_3_of_6_raised",
+          "g113_slot_4_of_6_raised",
+          "g113_clubq_nullification_ready"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g113_native_haoshi_gift_prompt",
+          "g113_slot_3_of_6_raised",
+          "g113_slot_4_of_6_raised",
+          "g113_clubq_nullification_ready"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g113_haoshi_gift_prompt",
+          "g113_diamond6_slash_raised",
+          "g113_diamond7_slash_raised",
+          "g113_clubq_nullification_ready"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g113_native_haoshi_gift_prompt",
+          "g113_diamond6_slash_raised",
+          "g113_diamond7_slash_raised",
+          "g113_clubq_nullification_ready"
+        ]
+      ]
+    },
+    {
+      "label": "指定最右界庞德收取三张牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g113_native_haoshi_gift_prompt",
+        "g113_slot_3_of_6_raised",
+        "g113_slot_4_of_6_raised",
+        "g113_slot_6_of_6_raised",
+        "g113_pangde_selected_haoshi_clear"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g113_haoshi_gift_prompt",
+          "g113_slot_3_of_6_raised",
+          "g113_slot_4_of_6_raised",
+          "g113_slot_6_of_6_raised",
+          "g113_pangde_selected_haoshi_clear"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g113_native_haoshi_gift_prompt",
+          "g113_slot_3_of_6_raised",
+          "g113_slot_4_of_6_raised",
+          "g113_slot_6_of_6_raised",
+          "g113_pangde_selected_haoshi_clear"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g113_haoshi_gift_prompt",
+          "g113_diamond6_slash_raised",
+          "g113_diamond7_slash_raised",
+          "g113_clubq_nullification_raised",
+          "g113_pangde_selected_haoshi_clear"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g113_native_haoshi_gift_prompt",
+          "g113_diamond6_slash_raised",
+          "g113_diamond7_slash_raised",
+          "g113_clubq_nullification_raised",
+          "g113_pangde_selected_haoshi_clear"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g113_haoshi_gift_prompt",
+          "g113_pangde_selected_haoshi_glow",
+          "g113_slot_3_of_6_raised",
+          "g113_slot_4_of_6_raised",
+          "g113_slot_6_of_6_raised"
+        ],
+        [
+          "battle_active_confirm",
+          "g113_haoshi_gift_prompt",
+          "g113_pangde_selected_haoshi",
+          "g113_diamond6_slash_raised",
+          "g113_diamond7_slash_raised",
+          "g113_clubq_nullification_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认把两张杀和无懈交给界庞德",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g113_native_haoshi_gift_prompt",
+        "g113_pangde_selected_haoshi_glow",
+        "g113_slot_3_of_6_raised",
+        "g113_slot_4_of_6_raised",
+        "g113_slot_6_of_6_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g113_haoshi_gift_prompt",
+          "g113_pangde_selected_haoshi_glow",
+          "g113_slot_3_of_6_raised",
+          "g113_slot_4_of_6_raised",
+          "g113_slot_6_of_6_raised"
+        ],
+        [
+          "battle_active_confirm",
+          "g113_native_haoshi_gift_prompt",
+          "g113_pangde_selected_haoshi_glow",
+          "g113_slot_3_of_6_raised",
+          "g113_slot_4_of_6_raised",
+          "g113_slot_6_of_6_raised"
+        ],
+        [
+          "battle_active_confirm",
+          "g113_haoshi_gift_prompt",
+          "g113_pangde_selected_haoshi",
+          "g113_diamond6_slash_raised",
+          "g113_diamond7_slash_raised",
+          "g113_clubq_nullification_raised"
+        ],
+        [
+          "battle_active_confirm",
+          "g113_native_haoshi_gift_prompt",
+          "g113_pangde_selected_haoshi",
+          "g113_diamond6_slash_raised",
+          "g113_diamond7_slash_raised",
+          "g113_clubq_nullification_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选♠J铁索连环",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": "g113_spadej_chain_ready",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g113_spadej_chain_ready",
+        "g113_heart7_draw2_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g113_spadej_chain_ready",
+          "g113_heart7_draw2_ready"
+        ]
+      ]
+    },
+    {
+      "label": "点重铸，保留♥7无中生有",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.2760416666666667,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_recast",
+        "g113_slot_3_of_3_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_recast",
+          "g113_spadej_chain_raised"
+        ],
+        [
+          "g113_reforge_button",
+          "g113_spadej_chain_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选♥7无中生有",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": "g113_heart7_draw2_ready",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g113_heart7_draw2_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g113_heart7_draw2_ready"
+        ]
+      ]
+    },
+    {
+      "label": "确认无中生有，摸到两张借刀杀人",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g113_slot_1_of_3_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g113_heart7_draw2_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选♥10杀",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": "g113_heart10_slash_ready",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g113_heart10_slash_ready",
+        "g113_spadek_collateral_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g113_heart10_slash_ready",
+          "g113_spadek_collateral_ready"
+        ]
+      ]
+    },
+    {
+      "label": "指定左侧主公张昌蒲",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g113_slot_1_of_4_raised",
+        "g113_zhangchangpu_selected_clear"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g113_heart10_slash_raised",
+          "g113_zhangchangpu_selected_clear"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g113_slot_1_of_4_raised",
+          "g113_zhangchangpu_selected_glow"
+        ],
+        [
+          "battle_active_confirm",
+          "g113_heart10_slash_raised",
+          "g113_zhangchangpu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♥10杀指定张昌蒲",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g113_slot_1_of_4_raised",
+        "g113_zhangchangpu_selected_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g113_heart10_slash_raised",
+          "g113_zhangchangpu_selected"
+        ]
+      ]
+    },
+    {
+      "label": "确认发动麒麟弓",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g113_native_kirin_skill_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g113_qilin_bow_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "弃掉左侧♥K爪黄飞电，保留大宛",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4703125,
+        0.45555555555555555
+      ],
+      "expect": [
+        "g113_kirin_picker_countdown",
+        "g113_qilin_bow_title",
+        "g113_claw_yellow_horse"
+      ],
+      "expect_any": [
+        [
+          "g113_qilin_bow_title",
+          "g113_claw_yellow_horse"
+        ]
+      ]
+    },
+    {
+      "label": "选第1张黑色借刀杀人",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": "g113_spadek_collateral_ready",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g113_spadek_collateral_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g113_spadek_collateral_ready"
+        ]
+      ]
+    },
+    {
+      "label": "先选最右界庞德作为出杀者",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g113_slot_3_of_3_raised",
+        "g113_pangde_selected_collateral_1_clear"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g113_spadek_collateral_raised",
+          "g113_collateral_prompt",
+          "g113_pangde_selected_collateral_1_clear"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g113_slot_3_of_3_raised",
+          "g113_collateral_prompt",
+          "g113_pangde_selected_collateral_1_glow"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g113_spadek_collateral_raised",
+          "g113_collateral_prompt",
+          "g113_pangde_selected_collateral_1"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选最左主公张昌蒲作为受杀者",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g113_slot_3_of_3_raised",
+        "g113_pangde_selected_collateral_1_glow",
+        "g113_zhangchangpu_selected_collateral_1_clear"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g113_spadek_collateral_raised",
+          "g113_collateral_prompt",
+          "g113_pangde_selected_collateral_1",
+          "g113_zhangchangpu_selected_collateral_1_clear"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g113_slot_3_of_3_raised",
+          "g113_collateral_prompt",
+          "g113_pangde_selected_collateral_1_glow",
+          "g113_zhangchangpu_selected_collateral_1_glow"
+        ],
+        [
+          "battle_active_confirm",
+          "g113_spadek_collateral_raised",
+          "g113_collateral_prompt",
+          "g113_pangde_selected_collateral_1",
+          "g113_zhangchangpu_selected_collateral_1"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认借刀杀人，等界庞德按顺序对张昌蒲出杀",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g113_slot_3_of_3_raised",
+        "g113_pangde_selected_collateral_1_glow",
+        "g113_zhangchangpu_selected_collateral_1_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g113_spadek_collateral_raised",
+          "g113_collateral_prompt",
+          "g113_pangde_selected_collateral_1",
+          "g113_zhangchangpu_selected_collateral_1"
+        ]
+      ]
+    },
+    {
+      "label": "选第2张黑色借刀杀人",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": "g113_spadeq_collateral_ready",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g113_spadeq_collateral_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g113_spadeq_collateral_ready"
+        ]
+      ]
+    },
+    {
+      "label": "先选最右界庞德作为出杀者",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g113_slot_2_of_2_raised",
+        "g113_pangde_selected_collateral_2_clear"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g113_spadeq_collateral_raised",
+          "g113_collateral_prompt",
+          "g113_pangde_selected_collateral_2_clear"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g113_slot_2_of_2_raised",
+          "g113_collateral_prompt",
+          "g113_pangde_selected_collateral_2_glow"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g113_spadeq_collateral_raised",
+          "g113_collateral_prompt",
+          "g113_pangde_selected_collateral_2"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选最左主公张昌蒲作为受杀者",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g113_slot_2_of_2_raised",
+        "g113_pangde_selected_collateral_2_glow",
+        "g113_zhangchangpu_selected_collateral_2_clear"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g113_spadeq_collateral_raised",
+          "g113_collateral_prompt",
+          "g113_pangde_selected_collateral_2",
+          "g113_zhangchangpu_selected_collateral_2_clear"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g113_slot_2_of_2_raised",
+          "g113_collateral_prompt",
+          "g113_pangde_selected_collateral_2_glow",
+          "g113_zhangchangpu_selected_collateral_2_glow"
+        ],
+        [
+          "battle_active_confirm",
+          "g113_spadeq_collateral_raised",
+          "g113_collateral_prompt",
+          "g113_pangde_selected_collateral_2",
+          "g113_zhangchangpu_selected_collateral_2"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认借刀杀人，等界庞德按顺序对张昌蒲出杀",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g113_slot_2_of_2_raised",
+        "g113_pangde_selected_collateral_2_glow",
+        "g113_zhangchangpu_selected_collateral_2_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g113_spadeq_collateral_raised",
+          "g113_collateral_prompt",
+          "g113_pangde_selected_collateral_2",
+          "g113_zhangchangpu_selected_collateral_2"
+        ]
+      ]
+    },
+    {
+      "label": "取消张昌蒲求桃，保留♥3桃",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g113_zhangchangpu_dying"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g113_zhangchangpu_dying"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g113_zhangchangpu_dead"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g113_clubq_nullification_raised",
+    "g113_clubq_nullification_ready",
+    "g113_diamond6_slash_raised",
+    "g113_diamond6_slash_ready",
+    "g113_diamond7_slash_raised",
+    "g113_diamond7_slash_ready",
+    "g113_heart10_slash_raised",
+    "g113_heart10_slash_ready",
+    "g113_heart7_draw2_raised",
+    "g113_heart7_draw2_ready",
+    "g113_spadej_chain_raised",
+    "g113_spadej_chain_ready",
+    "g113_spadek_collateral_raised",
+    "g113_spadek_collateral_ready",
+    "g113_spadeq_collateral_raised",
+    "g113_spadeq_collateral_ready"
+  ]
+}

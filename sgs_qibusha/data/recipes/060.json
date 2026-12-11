@@ -1,0 +1,415 @@
+{
+  "stage": 60,
+  "title": "巾帼胜须眉",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1TjXWB5Esp/?p=10",
+  "locators": {
+    "g60_axe_diamond_5_ready": {
+      "hand_template": "ui/stage60/g60_axe_diamond_5.png",
+      "hand_state": "ready",
+      "rank_distance": 0.057,
+      "face_distance": 0.07
+    },
+    "g60_axe_diamond_5_raised": {
+      "hand_template": "ui/stage60/g60_axe_diamond_5.png",
+      "hand_state": "raised",
+      "rank_distance": 0.057,
+      "face_distance": 0.07
+    },
+    "g60_ancient_spade_a_ready": {
+      "hand_template": "ui/stage60/g60_ancient_spade_a.png",
+      "hand_state": "ready",
+      "rank_distance": 0.057,
+      "face_distance": 0.07
+    },
+    "g60_ancient_spade_a_raised": {
+      "hand_template": "ui/stage60/g60_ancient_spade_a.png",
+      "hand_state": "raised",
+      "rank_distance": 0.057,
+      "face_distance": 0.07
+    },
+    "g60_crossbow_diamond_a_ready": {
+      "hand_template": "ui/stage60/g60_crossbow_diamond_a.png",
+      "hand_state": "ready",
+      "rank_distance": 0.057,
+      "face_distance": 0.07
+    },
+    "g60_crossbow_diamond_a_raised": {
+      "hand_template": "ui/stage60/g60_crossbow_diamond_a.png",
+      "hand_state": "raised",
+      "rank_distance": 0.057,
+      "face_distance": 0.07
+    },
+    "g60_slash_diamond_6_ready": {
+      "hand_template": "ui/stage60/g60_slash_diamond_6.png",
+      "hand_state": "ready",
+      "rank_distance": 0.049,
+      "face_distance": 0.064
+    },
+    "g60_slash_diamond_6_raised": {
+      "hand_template": "ui/stage60/g60_slash_diamond_6.png",
+      "hand_state": "raised",
+      "rank_distance": 0.049,
+      "face_distance": 0.064
+    },
+    "g60_slash_diamond_7_ready": {
+      "hand_template": "ui/stage60/g60_slash_diamond_7.png",
+      "hand_state": "ready",
+      "rank_distance": 0.049,
+      "face_distance": 0.064
+    },
+    "g60_slash_diamond_7_raised": {
+      "hand_template": "ui/stage60/g60_slash_diamond_7.png",
+      "hand_state": "raised",
+      "rank_distance": 0.049,
+      "face_distance": 0.064
+    },
+    "g60_slash_diamond_8_ready": {
+      "hand_template": "ui/stage60/diamond_8_native_0012.png",
+      "hand_state": "ready",
+      "rank_distance": 0.033,
+      "face_distance": 0.065
+    },
+    "g60_slash_diamond_8_raised": {
+      "hand_template": "ui/stage60/diamond_8_native_0012.png",
+      "hand_state": "raised",
+      "rank_distance": 0.033,
+      "face_distance": 0.065
+    },
+    "g60_slash_diamond_9_ready": {
+      "hand_template": "ui/stage60/diamond_9_native_0012.png",
+      "hand_state": "ready",
+      "rank_distance": 0.033,
+      "face_distance": 0.065
+    },
+    "g60_slash_diamond_9_raised": {
+      "hand_template": "ui/stage60/diamond_9_native_0012.png",
+      "hand_state": "raised",
+      "rank_distance": 0.033,
+      "face_distance": 0.065
+    },
+    "g60_axe_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g60_xiaoji_prompt": {
+      "template": "ui/stage60/g60_xiaoji_prompt.png",
+      "region": [
+        0.4114583333333333,
+        0.7092592592592593,
+        0.546875,
+        0.7305555555555555
+      ],
+      "max_distance": 0.082
+    },
+    "g60_lvbu_rescue": {
+      "template": "ui/stage60/g60_lvbu_rescue.png",
+      "region": [
+        0.3640625,
+        0.7092592592592593,
+        0.5427083333333333,
+        0.7305555555555555
+      ],
+      "max_distance": 0.092
+    },
+    "g60_xiaoji_three_slashes": {
+      "region": [
+        0.07135416666666666,
+        0.7592592592592593,
+        0.3109375,
+        0.8083333333333333
+      ],
+      "template": "ui/stage60/g60_xiaoji_three_slashes_native_2353.png",
+      "max_distance": 0.081
+    },
+    "g60_slash_diamond_8_first": {
+      "region": [
+        0.075,
+        0.7657407407407407,
+        0.1453125,
+        0.825925925925926
+      ],
+      "template": "ui/stage60/g60_slash_diamond_8_first.png",
+      "max_distance": 0.072
+    },
+    "g60_slash_diamond_9_second": {
+      "region": [
+        0.1734375,
+        0.7657407407407407,
+        0.24375,
+        0.825925925925926
+      ],
+      "template": "ui/stage60/g60_slash_diamond_9_second.png",
+      "max_distance": 0.072
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "选择方块5贯石斧",
+      "expect": [
+        "battle_idle",
+        "g60_axe_diamond_5_ready",
+        "g60_ancient_spade_a_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g60_axe_diamond_5_ready"
+    },
+    {
+      "label": "确认装备方块5贯石斧",
+      "expect": [
+        "g60_axe_confirm",
+        "g60_axe_diamond_5_raised"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g60_axe_confirm"
+    },
+    {
+      "label": "选择黑桃A古锭刀替换贯石斧",
+      "expect": [
+        "battle_idle",
+        "g60_ancient_spade_a_ready",
+        "g60_crossbow_diamond_a_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g60_ancient_spade_a_ready"
+    },
+    {
+      "label": "确认黑桃A古锭刀替换贯石斧",
+      "expect": [
+        "battle_active_confirm",
+        "g60_ancient_spade_a_raised"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "手动枭姬时确认第一轮摸牌",
+      "expect": [
+        "battle_active_confirm",
+        "g60_xiaoji_prompt"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g60_slash_diamond_6_ready",
+          "g60_slash_diamond_7_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择方块6杀，自动锁定唯一目标吕布",
+      "expect": [
+        "battle_idle",
+        "g60_slash_diamond_6_ready",
+        "g60_slash_diamond_7_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g60_slash_diamond_6_ready"
+    },
+    {
+      "label": "方块6杀确认攻击吕布，由古锭刀增伤",
+      "expect": [
+        "battle_active_confirm",
+        "g60_slash_diamond_6_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择方块A诸葛连弩替换古锭刀",
+      "expect": [
+        "battle_idle",
+        "g60_crossbow_diamond_a_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g60_crossbow_diamond_a_ready"
+    },
+    {
+      "label": "确认装备方块A诸葛连弩",
+      "expect": [
+        "battle_active_confirm",
+        "g60_crossbow_diamond_a_raised"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "手动枭姬时确认第二轮摸牌",
+      "expect": [
+        "battle_active_confirm",
+        "g60_xiaoji_prompt"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g60_slash_diamond_7_ready",
+          "g60_slash_diamond_8_ready",
+          "g60_slash_diamond_9_ready"
+        ],
+        [
+          "battle_idle",
+          "g60_xiaoji_three_slashes"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择方块7杀，自动锁定吕布",
+      "expect": [
+        "battle_idle",
+        "g60_slash_diamond_7_ready",
+        "g60_slash_diamond_8_ready",
+        "g60_slash_diamond_9_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g60_slash_diamond_7_ready"
+    },
+    {
+      "label": "方块7杀确认攻击吕布",
+      "expect": [
+        "battle_active_confirm",
+        "g60_slash_diamond_7_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择方块8杀，自动锁定吕布",
+      "expect": [
+        "battle_idle",
+        "g60_slash_diamond_8_first",
+        "g60_slash_diamond_9_second"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.10885416666666667,
+        0.8731481481481481
+      ]
+    },
+    {
+      "label": "方块8杀确认攻击吕布",
+      "expect": [
+        "battle_active_confirm",
+        "g60_slash_diamond_8_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择方块9杀，自动锁定吕布",
+      "expect": [
+        "battle_idle",
+        "g60_slash_diamond_9_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g60_slash_diamond_9_ready"
+    },
+    {
+      "label": "方块9杀确认攻击吕布",
+      "expect": [
+        "battle_active_confirm",
+        "g60_slash_diamond_9_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "仅在吕布濒死提示可见时取消救援",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g60_lvbu_rescue"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [
+    "g60_axe_diamond_5_raised",
+    "g60_axe_diamond_5_ready",
+    "g60_crossbow_diamond_a_raised",
+    "g60_crossbow_diamond_a_ready",
+    "g60_slash_diamond_6_raised",
+    "g60_slash_diamond_6_ready",
+    "g60_slash_diamond_7_raised",
+    "g60_slash_diamond_7_ready"
+  ]
+}

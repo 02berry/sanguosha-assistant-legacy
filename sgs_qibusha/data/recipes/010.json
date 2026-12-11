@@ -1,0 +1,254 @@
+{
+  "stage": 10,
+  "title": "未敢忘国",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fvD3BREvN/?p=10",
+  "locators": {
+    "s10_observe_prompt": {
+      "region": [
+        0.3026041666666667,
+        0.7129629629629629,
+        0.7041666666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage10/s10_observe_prompt.png",
+      "max_distance": 0.07
+    },
+    "s10_observe_panel": {
+      "region": [
+        0.4640625,
+        0.0787037037037037,
+        0.5515625,
+        0.125
+      ],
+      "template": "ui/stage10/s10_observe_panel.png",
+      "max_distance": 0.07
+    },
+    "s10_observe_commit": {
+      "region": [
+        0.44947916666666665,
+        0.7212962962962963,
+        0.5489583333333333,
+        0.7685185185185185
+      ],
+      "template": "ui/stage10/s10_observe_commit.png",
+      "max_distance": 0.06
+    },
+    "s10_huang": {
+      "region": [
+        0.9083333333333333,
+        0.22407407407407406,
+        0.9609375,
+        0.3175925925925926
+      ],
+      "template": "ui/stage10/s10_huang.png",
+      "max_distance": 0.08
+    },
+    "s10_dismantle_ready": {
+      "hand_template": "ui/stage10/s10_dismantle_label.png",
+      "hand_state": "ready"
+    },
+    "s10_dismantle_raised": {
+      "hand_template": "ui/stage10/s10_dismantle_label.png",
+      "hand_state": "raised"
+    },
+    "s10_snatch_ready": {
+      "hand_template": "ui/stage10/s10_snatch_label.png",
+      "hand_state": "ready"
+    },
+    "s10_snatch_raised": {
+      "hand_template": "ui/stage10/s10_snatch_label.png",
+      "hand_state": "raised"
+    },
+    "s10_order_slash_1": {
+      "hand_template": "ui/hand/card_slash_club_2.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 1
+      }
+    },
+    "s10_order_slash_2": {
+      "hand_template": "ui/hand/card_slash_club_2.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 2
+      }
+    },
+    "s10_order_dismantle_1": {
+      "hand_template": "ui/stage10/s10_dismantle_label.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 1
+      }
+    },
+    "s10_order_dismantle_2": {
+      "hand_template": "ui/stage10/s10_dismantle_label.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 2
+      }
+    },
+    "s10_order_snatch_3": {
+      "hand_template": "ui/stage10/s10_snatch_label.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 3
+      }
+    },
+    "s10_order_snatch_4": {
+      "hand_template": "ui/stage10/s10_snatch_label.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 4
+      }
+    },
+    "s10_order_wine_3": {
+      "hand_template": "ui/hand/card_wine_diamond_9.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 3
+      }
+    },
+    "s10_order_wine_4": {
+      "hand_template": "ui/hand/card_wine_diamond_9.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 4
+      }
+    },
+    "s10_huang_selected": {
+      "region": [
+        0.8557291666666667,
+        0.31203703703703706,
+        0.8682291666666667,
+        0.475
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "第10关 · 确认发动观星",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_plus",
+        "battle_active_confirm",
+        "s10_observe_prompt"
+      ],
+      "settle": 0.4
+    },
+    {
+      "label": "第10关 · 把第二张红桃Q过河拆桥拖到牌堆顶首位",
+      "swipe": {
+        "start": [
+          0.44166666666666665,
+          0.2851851851851852
+        ],
+        "end": [
+          0.33177083333333335,
+          0.2777777777777778
+        ],
+        "milliseconds": 640
+      },
+      "expect": [
+        "s10_observe_panel",
+        "s10_order_slash_1",
+        "s10_order_dismantle_2",
+        "s10_order_snatch_3",
+        "s10_order_wine_4"
+      ],
+      "settle": 0.5
+    },
+    {
+      "label": "第10关 · 把第四张方块9酒拖到第三位",
+      "swipe": {
+        "start": [
+          0.6598958333333333,
+          0.2851851851851852
+        ],
+        "end": [
+          0.5505208333333333,
+          0.2777777777777778
+        ],
+        "milliseconds": 640
+      },
+      "expect": [
+        "s10_observe_panel",
+        "s10_order_dismantle_1",
+        "s10_order_slash_2",
+        "s10_order_snatch_3",
+        "s10_order_wine_4"
+      ],
+      "settle": 0.5
+    },
+    {
+      "label": "第10关 · 核对四张顶牌后确认观星",
+      "tap": "s10_observe_commit",
+      "expect": [
+        "s10_observe_panel",
+        "s10_observe_commit",
+        "s10_order_dismantle_1",
+        "s10_order_slash_2",
+        "s10_order_wine_3",
+        "s10_order_snatch_4"
+      ],
+      "settle": 1.1
+    },
+    {
+      "label": "第10关 · 出方块9酒 · 选牌",
+      "tap": "card_wine_diamond_9_ready",
+      "expect": [
+        "battle_idle",
+        "card_wine_diamond_9_ready",
+        "card_slash_club_2_ready"
+      ]
+    },
+    {
+      "label": "第10关 · 出方块9酒 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_wine_diamond_9_raised"
+      ],
+      "settle": 0.8
+    },
+    {
+      "label": "第10关 · 对SP黄月英使用梅花2杀 · 选牌",
+      "tap": "card_slash_club_2_ready",
+      "expect": [
+        "battle_idle",
+        "card_slash_club_2_ready"
+      ]
+    },
+    {
+      "label": "第10关 · 对SP黄月英使用梅花2杀 · 指定目标",
+      "tap": [
+        0.9286458333333333,
+        0.375
+      ],
+      "expect": [
+        "card_slash_club_2_raised",
+        "battle_disabled_confirm",
+        "s10_huang"
+      ]
+    },
+    {
+      "label": "第10关 · 对SP黄月英使用梅花2杀 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_club_2_raised",
+        "s10_huang_selected"
+      ],
+      "settle": 0.9
+    }
+  ]
+}

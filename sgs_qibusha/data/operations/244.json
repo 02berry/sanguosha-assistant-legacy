@@ -1,0 +1,254 @@
+{
+  "stage": 244,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=44",
+  "stage_name": "蓄势待发",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "神郭嘉",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "cancel",
+      "source_text": "左侧沮授的闪电开始判定时取消用手里♠Q无懈可击，让它以♠5青龙偃月刀命中。等沮授存活并继续行动。",
+      "source_seconds": [
+        0,
+        8
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消用手里♠Q无懈可击",
+          "evidence": "左侧沮授的闪电开始判定时取消用手里♠Q无懈可击",
+          "when": "左侧沮授的闪电开始判定"
+        },
+        {
+          "op": "wait",
+          "value": "等沮授存活并继续行动",
+          "evidence": "等沮授存活并继续行动"
+        }
+      ],
+      "postcondition": "等沮授存活并继续行动",
+      "unresolved": [
+        {
+          "source_text": "让它以♠5青龙偃月刀命中",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "cancel",
+      "source_text": "沮授第一张♠7南蛮入侵结算期间保留无懈，自己的出杀提示点取消。右侧界伊籍第一次濒死时放弃求桃，让他的救援流程自行结算。第二张♠K南蛮开始后，依然取消对自己或蔡邕的无懈询问。",
+      "source_seconds": [
+        7,
+        29
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "自己的出杀提示点取消",
+          "evidence": "自己的出杀提示点取消"
+        },
+        {
+          "op": "wait",
+          "value": "让他的救援流程自行结算",
+          "evidence": "让他的救援流程自行结算"
+        }
+      ],
+      "postcondition": "让他的救援流程自行结算",
+      "unresolved": [
+        {
+          "source_text": "沮授第一张♠7南蛮入侵结算期间保留无懈",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "右侧界伊籍第一次濒死时放弃求桃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "第二张♠K南蛮开始后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "依然取消对自己或蔡邕的无懈询问",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "第二张南蛮即将对右侧界伊籍生效时，使用保留的♠Q无懈可击保护主公。自己回合天翊觉醒，授予佐幸时选择自己。",
+      "source_seconds": [
+        28,
+        39
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠Q无懈可击",
+            "intent": "使用",
+            "instruction": "使用保留的♠Q无懈可击保护主公"
+          },
+          "evidence": "使用保留的♠Q无懈可击保护主公",
+          "when": "第二张南蛮即将对右侧界伊籍生效时"
+        },
+        {
+          "op": "select_target",
+          "value": "自己",
+          "evidence": "授予佐幸时选择自己",
+          "when": "授予佐幸"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "自己回合天翊觉醒",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "select_target",
+      "source_text": "用辉逝并选择自己，摸♣2至♣5四张杀。再用慧识，♣6杀与♣7杀判定后选择留给自己。",
+      "source_seconds": [
+        46,
+        63
+      ],
+      "inputs": [
+        {
+          "op": "select_target",
+          "value": "留给自己",
+          "evidence": "♣6杀与♣7杀判定后选择留给自己",
+          "when": "♣6杀与♣7杀判定"
+        }
+      ],
+      "postcondition": "摸♣2至♣5四张杀",
+      "unresolved": [
+        {
+          "source_text": "用辉逝并选择自己",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "再用慧识",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "发动佐幸，选虚拟过河拆桥指定左侧沮授，拆他的♠5绝影。然后用♦3顺手牵羊拿他装备区♦A诸葛连弩并装备。",
+      "source_seconds": [
+        70,
+        81
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "佐幸",
+          "evidence": "发动佐幸"
+        },
+        {
+          "op": "select_target",
+          "value": "虚拟过河拆桥指定左侧沮授",
+          "evidence": "选虚拟过河拆桥指定左侧沮授"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "拆他的♠5绝影",
+            "cards": [
+              "♠5绝影"
+            ]
+          },
+          "evidence": "拆他的♠5绝影"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♦3顺手牵羊拿他装备区♦A诸葛连弩并装备"
+          },
+          "evidence": "然后用♦3顺手牵羊拿他装备区♦A诸葛连弩并装备"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 6,
+      "pattern": "observe",
+      "source_text": "对左侧沮授依次用♣2、♣3、♣4、♣5四张杀。♣2被其手中闪挡下，♣4后蔡邕会用桃救沮授，继续用♣5并放弃出现的求桃，等沮授阵亡。",
+      "source_seconds": [
+        80,
+        100
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等沮授阵亡",
+          "evidence": "等沮授阵亡"
+        }
+      ],
+      "postcondition": "等沮授阵亡",
+      "unresolved": [
+        {
+          "source_text": "对左侧沮授依次用♣2、♣3、♣4、♣5四张杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "♣2被其手中闪挡下",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "♣4后蔡邕会用桃救沮授",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "继续用♣5并放弃出现的求桃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 7,
+      "pattern": "cancel",
+      "source_text": "对正上蔡邕连续打♣6杀和♣7杀。第一张引出其闪，第二张击杀。放弃蔡邕的濒死救援，保留南蛮，等通关。",
+      "source_seconds": [
+        99,
+        113
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "放弃蔡邕的濒死救援",
+          "evidence": "放弃蔡邕的濒死救援"
+        },
+        {
+          "op": "wait",
+          "value": "等通关",
+          "evidence": "等通关"
+        }
+      ],
+      "postcondition": "保留南蛮。等通关",
+      "unresolved": [
+        {
+          "source_text": "对正上蔡邕连续打♣6杀和♣7杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "第一张引出其闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "第二张击杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,856 @@
+{
+  "stage": 420,
+  "title": "追杀曹贼",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=20",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g420_borrow_two_role_prompt": {
+      "region": [
+        0.16875,
+        0.7138888888888889,
+        0.8265625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage420/g420_borrow_two_role_prompt.png",
+      "max_distance": 0.078
+    },
+    "g420_caocao_already_iron_marked": {
+      "region": [
+        0.615625,
+        0.18703703703703703,
+        0.7151041666666667,
+        0.23425925925925925
+      ],
+      "template": "ui/stage420/g420_caocao_already_iron_marked.png",
+      "max_distance": 0.09
+    },
+    "g420_caocao_confirmed_dead": {
+      "region": [
+        0.615625,
+        0.05740740740740741,
+        0.7213541666666666,
+        0.29444444444444445
+      ],
+      "template": "ui/stage420/g420_caocao_confirmed_dead.png",
+      "max_distance": 0.107
+    },
+    "g420_caocao_orange_duel_target": {
+      "region": [
+        0.5979166666666667,
+        0.26851851851851855,
+        0.7416666666666667,
+        0.35185185185185186
+      ],
+      "template": "ui/stage420/g420_caocao_orange_duel_target.png",
+      "max_distance": 0.101
+    },
+    "g420_caocao_orange_second_borrow_target": {
+      "region": [
+        0.5979166666666667,
+        0.26851851851851855,
+        0.7416666666666667,
+        0.35185185185185186
+      ],
+      "template": "ui/stage420/g420_caocao_orange_second_borrow_target.png",
+      "max_distance": 0.101
+    },
+    "g420_caocao_peach_two_request": {
+      "region": [
+        0.3536458333333333,
+        0.7138888888888889,
+        0.6494791666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage420/g420_caocao_peach_two_request.png",
+      "max_distance": 0.078
+    },
+    "g420_caocao_stays_first_slash_target": {
+      "region": [
+        0.5979166666666667,
+        0.26851851851851855,
+        0.7416666666666667,
+        0.35185185185185186
+      ],
+      "template": "ui/stage420/g420_caocao_stays_first_slash_target.png",
+      "max_distance": 0.101
+    },
+    "g420_choose_duel_opponent": {
+      "region": [
+        0.1921875,
+        0.7138888888888889,
+        0.8104166666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage420/g420_choose_duel_opponent.png",
+      "max_distance": 0.078
+    },
+    "g420_club_q_borrow_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage420/g420_club_q_borrow_raised.png",
+      "max_distance": 0.072
+    },
+    "g420_club_q_borrow_raised_both": {
+      "region": [
+        0.17864583333333334,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage420/g420_club_q_borrow_raised_both.png",
+      "max_distance": 0.072
+    },
+    "g420_club_q_borrow_raised_first": {
+      "region": [
+        0.17864583333333334,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage420/g420_club_q_borrow_raised_first.png",
+      "max_distance": 0.072
+    },
+    "g420_club_q_borrow_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage420/g420_club_q_borrow_ready.png",
+      "max_distance": 0.072
+    },
+    "g420_diamond6_slash_final_hand_card": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage420/g420_diamond6_slash_final_hand_card.png",
+      "max_distance": 0.072
+    },
+    "g420_diamond6_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage420/g420_diamond6_slash_raised.png",
+      "max_distance": 0.072
+    },
+    "g420_diamond6_slash_raised_both_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage420/g420_diamond6_slash_raised_both_selected.png",
+      "max_distance": 0.072
+    },
+    "g420_diamond6_slash_raised_cao_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage420/g420_diamond6_slash_raised_cao_selected.png",
+      "max_distance": 0.072
+    },
+    "g420_diamond9_wine": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage420/g420_diamond9_wine.png",
+      "max_distance": 0.072
+    },
+    "g420_diamond9_wine_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage420/g420_diamond9_wine_raised.png",
+      "max_distance": 0.072
+    },
+    "g420_diamond_a_duel_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage420/g420_diamond_a_duel_raised.png",
+      "max_distance": 0.072
+    },
+    "g420_diamond_a_duel_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage420/g420_diamond_a_duel_ready.png",
+      "max_distance": 0.072
+    },
+    "g420_diamond_a_duel_up_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage420/g420_diamond_a_duel_up_selected.png",
+      "max_distance": 0.072
+    },
+    "g420_diamond_q_fangtian_raised": {
+      "region": [
+        0.38645833333333335,
+        0.7444444444444445,
+        0.4786458333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage420/g420_diamond_q_fangtian_raised.png",
+      "max_distance": 0.072
+    },
+    "g420_diamond_q_fangtian_ready": {
+      "region": [
+        0.38645833333333335,
+        0.7574074074074074,
+        0.4786458333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage420/g420_diamond_q_fangtian_ready.png",
+      "max_distance": 0.072
+    },
+    "g420_diamond_q_peach": {
+      "region": [
+        0.38645833333333335,
+        0.7574074074074074,
+        0.4786458333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage420/g420_diamond_q_peach.png",
+      "max_distance": 0.072
+    },
+    "g420_diamond_q_peach_raised": {
+      "region": [
+        0.38645833333333335,
+        0.7444444444444445,
+        0.4786458333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage420/g420_diamond_q_peach_raised.png",
+      "max_distance": 0.072
+    },
+    "g420_diamond_q_peach_step2_0231": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4635416666666667,
+        0.8324074074074074
+      ],
+      "template": "ui/stage420/g420_diamond_q_peach_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g420_fangtian_equipped_before_duel": {
+      "region": [
+        0.8786458333333333,
+        0.8722222222222222,
+        0.9828125,
+        0.924074074074074
+      ],
+      "template": "ui/stage420/g420_fangtian_equipped_before_duel.png",
+      "max_distance": 0.104
+    },
+    "g420_fangtian_slash_up_to_two_targets": {
+      "region": [
+        0.26979166666666665,
+        0.7138888888888889,
+        0.7375,
+        0.7425925925925926
+      ],
+      "template": "ui/stage420/g420_fangtian_slash_up_to_two_targets.png",
+      "max_distance": 0.078
+    },
+    "g420_first_slash_target_caocao": {
+      "region": [
+        0.5979166666666667,
+        0.26851851851851855,
+        0.7416666666666667,
+        0.35185185185185186
+      ],
+      "template": "ui/stage420/g420_first_slash_target_caocao.png",
+      "max_distance": 0.101
+    },
+    "g420_first_tiejie_caocao_without_iron_mark": {
+      "region": [
+        0.6114583333333333,
+        0.24444444444444444,
+        0.7182291666666667,
+        0.3277777777777778
+      ],
+      "template": "ui/stage420/g420_first_tiejie_caocao_without_iron_mark.png",
+      "max_distance": 0.099
+    },
+    "g420_self_fangtian_equipped": {
+      "region": [
+        0.8786458333333333,
+        0.8722222222222222,
+        0.9828125,
+        0.924074074074074
+      ],
+      "template": "ui/stage420/g420_self_fangtian_equipped.png",
+      "max_distance": 0.104
+    },
+    "g420_tiejie_confirm_prompt": {
+      "region": [
+        0.4119791666666667,
+        0.7138888888888889,
+        0.590625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage420/g420_tiejie_confirm_prompt.png",
+      "max_distance": 0.078
+    },
+    "g420_tiejie_first_spade7_slash_judgment": {
+      "region": [
+        0.4708333333333333,
+        0.2601851851851852,
+        0.5703125,
+        0.4898148148148148
+      ],
+      "template": "ui/stage420/g420_tiejie_first_spade7_slash_judgment.png",
+      "max_distance": 0.103
+    },
+    "g420_tiejie_second_spade3_wine_judgment": {
+      "region": [
+        0.4708333333333333,
+        0.2601851851851852,
+        0.5703125,
+        0.4898148148148148
+      ],
+      "template": "ui/stage420/g420_tiejie_second_spade3_wine_judgment.png",
+      "max_distance": 0.102
+    },
+    "g420_xuchu_confirmed_dead": {
+      "region": [
+        0.27708333333333335,
+        0.05185185185185185,
+        0.3796875,
+        0.29444444444444445
+      ],
+      "template": "ui/stage420/g420_xuchu_confirmed_dead.png",
+      "max_distance": 0.106
+    },
+    "g420_xuchu_holds_fangtian": {
+      "region": [
+        0.26979166666666665,
+        0.23425925925925925,
+        0.3859375,
+        0.28425925925925927
+      ],
+      "template": "ui/stage420/g420_xuchu_holds_fangtian.png",
+      "max_distance": 0.102
+    },
+    "g420_xuchu_orange_first_wielder": {
+      "region": [
+        0.2609375,
+        0.26851851851851855,
+        0.403125,
+        0.35185185185185186
+      ],
+      "template": "ui/stage420/g420_xuchu_orange_first_wielder.png",
+      "max_distance": 0.101
+    },
+    "g420_xuchu_orange_through_borrow_two_targets": {
+      "region": [
+        0.2609375,
+        0.26851851851851855,
+        0.403125,
+        0.35185185185185186
+      ],
+      "template": "ui/stage420/g420_xuchu_orange_through_borrow_two_targets.png",
+      "max_distance": 0.101
+    },
+    "g420_xuchu_peach_one_request": {
+      "region": [
+        0.3536458333333333,
+        0.7138888888888889,
+        0.6520833333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage420/g420_xuchu_peach_one_request.png",
+      "max_distance": 0.078
+    },
+    "g420_xuchu_second_slash_target": {
+      "region": [
+        0.2609375,
+        0.26851851851851855,
+        0.403125,
+        0.35185185185185186
+      ],
+      "template": "ui/stage420/g420_xuchu_second_slash_target.png",
+      "max_distance": 0.101
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "点第四槽方块Q桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.43020833333333336,
+        0.8675925925925926
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g420_diamond_q_peach"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g420_diamond_q_peach_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "确认自疗，消耗方块Q桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g420_diamond_q_peach_raised"
+      ]
+    },
+    {
+      "label": "点第二槽梅花Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.22239583333333332,
+        0.8675925925925926
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g420_club_q_borrow_ready"
+      ]
+    },
+    {
+      "label": "借刀第一目标选左上持方天画戟的许褚",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.3328125,
+        0.17407407407407408
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g420_club_q_borrow_raised",
+        "g420_borrow_two_role_prompt",
+        "g420_xuchu_holds_fangtian"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g420_club_q_borrow_raised_first",
+          "g420_borrow_two_role_prompt",
+          "g420_xuchu_orange_first_wielder"
+        ],
+        [
+          "battle_active_confirm",
+          "g420_borrow_two_role_prompt",
+          "g420_xuchu_orange_through_borrow_two_targets",
+          "g420_caocao_orange_second_borrow_target"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "借刀第二目标选右上曹操",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6713541666666667,
+        0.17407407407407408
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g420_club_q_borrow_raised_first",
+        "g420_borrow_two_role_prompt",
+        "g420_xuchu_orange_first_wielder"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g420_borrow_two_role_prompt",
+          "g420_xuchu_orange_through_borrow_two_targets",
+          "g420_caocao_orange_second_borrow_target"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认持戟许褚在先、挨杀曹操在后",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g420_club_q_borrow_raised_both",
+        "g420_borrow_two_role_prompt",
+        "g420_xuchu_orange_through_borrow_two_targets",
+        "g420_caocao_orange_second_borrow_target"
+      ]
+    },
+    {
+      "label": "点借刀得到的第四槽方块Q方天画戟",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.43020833333333336,
+        0.8675925925925926
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g420_diamond_q_fangtian_ready"
+      ]
+    },
+    {
+      "label": "装备方块Q方天画戟",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g420_diamond_q_fangtian_raised"
+      ]
+    },
+    {
+      "label": "方天画戟装备后点首槽方块A决斗",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.11979166666666667,
+        0.8648148148148148
+      ],
+      "expect": [
+        "g420_diamond_a_duel_ready",
+        "g420_fangtian_equipped_before_duel"
+      ]
+    },
+    {
+      "label": "决斗选择右上曹操",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6713541666666667,
+        0.17407407407407408
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g420_diamond_a_duel_raised",
+        "g420_choose_duel_opponent",
+        "g420_self_fangtian_equipped"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g420_diamond_a_duel_up_selected",
+          "g420_choose_duel_opponent",
+          "g420_caocao_orange_duel_target"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对曹操橙框，确认决斗",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g420_diamond_a_duel_up_selected",
+        "g420_choose_duel_opponent",
+        "g420_caocao_orange_duel_target"
+      ]
+    },
+    {
+      "label": "点第二槽方块9酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.22239583333333332,
+        0.8675925925925926
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g420_diamond9_wine"
+      ]
+    },
+    {
+      "label": "确定喝酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g420_diamond9_wine_raised"
+      ]
+    },
+    {
+      "label": "点手中仅余的方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.11822916666666666,
+        0.8675925925925926
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g420_diamond6_slash_final_hand_card"
+      ]
+    },
+    {
+      "label": "画戟第一目标先选右上曹操",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6713541666666667,
+        0.17407407407407408
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g420_diamond6_slash_raised",
+        "g420_fangtian_slash_up_to_two_targets"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g420_diamond6_slash_raised_cao_selected",
+          "g420_fangtian_slash_up_to_two_targets",
+          "g420_first_slash_target_caocao"
+        ],
+        [
+          "battle_active_confirm",
+          "g420_diamond6_slash_raised_both_selected",
+          "g420_fangtian_slash_up_to_two_targets",
+          "g420_caocao_stays_first_slash_target",
+          "g420_xuchu_second_slash_target"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "画戟第二目标再选左上许褚",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.3328125,
+        0.17407407407407408
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g420_diamond6_slash_raised_cao_selected",
+        "g420_fangtian_slash_up_to_two_targets",
+        "g420_first_slash_target_caocao"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g420_diamond6_slash_raised_both_selected",
+          "g420_fangtian_slash_up_to_two_targets",
+          "g420_caocao_stays_first_slash_target",
+          "g420_xuchu_second_slash_target"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对曹操与许褚均有橙框后提交方天双目标杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g420_diamond6_slash_raised_both_selected",
+        "g420_fangtian_slash_up_to_two_targets",
+        "g420_caocao_stays_first_slash_target",
+        "g420_xuchu_second_slash_target"
+      ]
+    },
+    {
+      "label": "第一次铁骑针对曹操，确认发动",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g420_tiejie_confirm_prompt",
+        "g420_first_tiejie_caocao_without_iron_mark"
+      ],
+      "skip_if": [
+        [
+          "g420_tiejie_first_spade7_slash_judgment"
+        ],
+        [
+          "battle_active_confirm",
+          "g420_tiejie_confirm_prompt",
+          "g420_caocao_already_iron_marked"
+        ],
+        [
+          "g420_tiejie_second_spade3_wine_judgment"
+        ],
+        [
+          "g420_caocao_peach_two_request"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹操已经过铁骑判定，第二次对许褚发动",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g420_tiejie_confirm_prompt",
+        "g420_caocao_already_iron_marked"
+      ],
+      "skip_if": [
+        [
+          "g420_tiejie_second_spade3_wine_judgment"
+        ],
+        [
+          "g420_caocao_peach_two_request"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取消右上曹操求两个桃",
+      "timeout": 30,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g420_caocao_peach_two_request"
+      ],
+      "skip_if": [
+        [
+          "g420_caocao_confirmed_dead"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认曹操已经阵亡，取消左上许褚求桃",
+      "timeout": 30,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g420_xuchu_peach_one_request",
+        "g420_caocao_confirmed_dead"
+      ],
+      "skip_if": [
+        [
+          "g420_xuchu_confirmed_dead",
+          "g420_caocao_confirmed_dead"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

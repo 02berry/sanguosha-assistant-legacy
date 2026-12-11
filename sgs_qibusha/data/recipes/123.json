@@ -1,0 +1,163 @@
+{
+  "stage": 123,
+  "title": "大智若愚",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fvD3BREvN/?p=123",
+  "locators": {
+    "g123_wine_9_dark": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage123/g123_wine_9_dark.png",
+      "max_distance": 0.082
+    },
+    "g123_fire_4_dark_in_slot2": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage123/g123_fire_4_dark_in_slot2.png",
+      "max_distance": 0.082
+    },
+    "g123_wine_9_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage123/g123_wine_9_raised.png",
+      "max_distance": 0.082
+    },
+    "g123_fire_4_ready_in_slot1": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage123/g123_fire_4_ready_in_slot1.png",
+      "max_distance": 0.082
+    },
+    "g123_hetaihou_dying": {
+      "region": [
+        0.34010416666666665,
+        0.11018518518518519,
+        0.36666666666666664,
+        0.1962962962962963
+      ],
+      "template": "ui/stage123/g123_hetaihou_dying.png",
+      "max_distance": 0.16
+    },
+    "g123_hetaihou_vine": {
+      "region": [
+        0.32135416666666666,
+        0.24722222222222223,
+        0.4046875,
+        0.2851851851851852
+      ],
+      "template": "ui/stage123/g123_hetaihou_vine.png",
+      "max_distance": 0.14
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "刘禅在开局放权询问按取消",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g123_wine_9_dark",
+        "g123_fire_4_dark_in_slot2"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g123_wine_9_raised",
+          "g123_fire_4_dark_in_slot2"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认自动抬起的方块9酒，救刘禅",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g123_wine_9_raised",
+        "g123_fire_4_dark_in_slot2"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "把首槽红桃4火杀拖至左上何太后",
+      "expect": [
+        "battle_idle",
+        "g123_fire_4_ready_in_slot1",
+        "g123_hetaihou_vine"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "swipe": {
+        "start": [
+          0.1109375,
+          0.8740740740740741
+        ],
+        "end": [
+          0.3578125,
+          0.15925925925925927
+        ],
+        "milliseconds": 480
+      }
+    },
+    {
+      "label": "何太后濒死询问仍在时按取消",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g123_hetaihou_dying"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

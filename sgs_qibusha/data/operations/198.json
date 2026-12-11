@@ -1,0 +1,138 @@
+{
+  "stage": 198,
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=9",
+  "stage_name": "颍川陈氏",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "陈群",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "等待初始诸葛连弩和摸牌。发动定品，弃♦2闪，选陈群自己。判出黑色♠2杀后摸到♦7、♦8、♦9三张杀。",
+      "source_seconds": [
+        1,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待初始诸葛连弩和摸牌",
+          "evidence": "等待初始诸葛连弩和摸牌"
+        },
+        {
+          "op": "activate_skill",
+          "value": "定品",
+          "evidence": "发动定品"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♦2闪",
+            "cards": [
+              "♦2闪"
+            ]
+          },
+          "evidence": "弃♦2闪"
+        },
+        {
+          "op": "select_target",
+          "value": "陈群自己",
+          "evidence": "选陈群自己"
+        }
+      ],
+      "postcondition": "等待初始诸葛连弩和摸牌。判出黑色♠2杀后摸到♦7、♦8、♦9三张杀"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "保留诸葛连弩，依次用♦7杀、♦8杀、♦9杀、♦6杀打正上吕布。取消求桃并等待通关.",
+      "source_seconds": [
+        6,
+        18
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "依次用♦7杀、♦8杀、♦9杀、♦6杀打正上吕布",
+            "cards": [
+              "♦7杀",
+              "♦8杀",
+              "♦9杀",
+              "♦6杀"
+            ],
+            "literal_order": true,
+            "target": "正上吕布"
+          },
+          "evidence": "依次用♦7杀、♦8杀、♦9杀、♦6杀打正上吕布"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦8杀",
+            "intent": "用",
+            "instruction": "依次用♦7杀、♦8杀、♦9杀、♦6杀打正上吕布",
+            "cards": [
+              "♦7杀",
+              "♦8杀",
+              "♦9杀",
+              "♦6杀"
+            ],
+            "literal_order": true,
+            "target": "正上吕布"
+          },
+          "evidence": "依次用♦7杀、♦8杀、♦9杀、♦6杀打正上吕布"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9杀",
+            "intent": "用",
+            "instruction": "依次用♦7杀、♦8杀、♦9杀、♦6杀打正上吕布",
+            "cards": [
+              "♦7杀",
+              "♦8杀",
+              "♦9杀",
+              "♦6杀"
+            ],
+            "literal_order": true,
+            "target": "正上吕布"
+          },
+          "evidence": "依次用♦7杀、♦8杀、♦9杀、♦6杀打正上吕布"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "依次用♦7杀、♦8杀、♦9杀、♦6杀打正上吕布",
+            "cards": [
+              "♦7杀",
+              "♦8杀",
+              "♦9杀",
+              "♦6杀"
+            ],
+            "literal_order": true,
+            "target": "正上吕布"
+          },
+          "evidence": "依次用♦7杀、♦8杀、♦9杀、♦6杀打正上吕布"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃并等待通关."
+        },
+        {
+          "op": "wait",
+          "value": "等待通关.",
+          "evidence": "取消求桃并等待通关."
+        }
+      ],
+      "postcondition": "保留诸葛连弩。等待通关."
+    }
+  ]
+}

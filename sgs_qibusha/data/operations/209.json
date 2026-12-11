@@ -1,0 +1,164 @@
+{
+  "stage": 209,
+  "source": "https://www.bilibili.com/video/BV1P5XhBfEm7/?p=9",
+  "stage_name": "言必有中",
+  "difficulty": "困难",
+  "objective": "一轮内击杀地主",
+  "player": "顾雍",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "observe",
+      "source_text": "第一次慎行选四张闪中靠右的♦2闪、♦3闪，摸到♥5赤兔。",
+      "source_seconds": [
+        1,
+        4
+      ],
+      "inputs": [],
+      "postcondition": "摸到♥5赤兔",
+      "unresolved": [
+        {
+          "source_text": "第一次慎行选四张闪中靠右的♦2闪、♦3闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "第二次慎行弃剩下的♦2闪和♦J闪，摸到♦6杀。装备♥5赤兔。",
+      "source_seconds": [
+        3,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥5赤兔",
+            "intent": "装备",
+            "instruction": "装备♥5赤兔"
+          },
+          "evidence": "装备♥5赤兔"
+        }
+      ],
+      "postcondition": "摸到♦6杀",
+      "unresolved": [
+        {
+          "source_text": "第二次慎行弃剩下的♦2闪和♦J闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♦6杀打左上地主关羽。第三次慎行选择已装的♣A白银狮子及♥5赤兔，弃掉后摸到一张♦4闪。",
+      "source_seconds": [
+        5,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打左上地主关羽",
+            "target": "左上地主关羽"
+          },
+          "evidence": "用♦6杀打左上地主关羽"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃掉后摸到一张♦4闪",
+            "cards": [
+              "♦4闪"
+            ]
+          },
+          "evidence": "弃掉后摸到一张♦4闪"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "第三次慎行选择已装的♣A白银狮子及♥5赤兔",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "点结束出牌。确认秉壹展示唯一的♦4闪，等角色选择界面出现后，选右侧队友甘宁并确认。",
+      "source_seconds": [
+        9,
+        16
+      ],
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "点结束出牌",
+          "evidence": "点结束出牌"
+        },
+        {
+          "op": "confirm",
+          "value": "确认秉壹展示唯一的♦4闪",
+          "evidence": "确认秉壹展示唯一的♦4闪"
+        },
+        {
+          "op": "wait",
+          "value": "等角色选择界面出现后",
+          "evidence": "等角色选择界面出现后"
+        },
+        {
+          "op": "select_target",
+          "value": "右侧队友甘宁",
+          "evidence": "选右侧队友甘宁"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "选右侧队友甘宁并确认"
+        }
+      ],
+      "postcondition": "等角色选择界面出现后"
+    },
+    {
+      "source_step": 5,
+      "pattern": "cancel",
+      "source_text": "等甘宁以奇袭拆掉关羽的♥K爪黄飞电和♦Q桃，再由他用♦8杀收尾。取消关羽求桃并等待通关。",
+      "source_seconds": [
+        15,
+        29
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等甘宁以奇袭拆掉关羽的♥K爪黄飞电和♦Q桃",
+          "evidence": "等甘宁以奇袭拆掉关羽的♥K爪黄飞电和♦Q桃"
+        },
+        {
+          "op": "cancel",
+          "value": "取消关羽求桃",
+          "evidence": "取消关羽求桃并等待通关"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "取消关羽求桃并等待通关"
+        }
+      ],
+      "postcondition": "等甘宁以奇袭拆掉关羽的♥K爪黄飞电和♦Q桃。等待通关",
+      "unresolved": [
+        {
+          "source_text": "再由他用♦8杀收尾",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

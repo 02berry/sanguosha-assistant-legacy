@@ -1,0 +1,145 @@
+{
+  "stage": 196,
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=7",
+  "stage_name": "勇略破局",
+  "difficulty": "普通",
+  "objective": "一轮内击杀所有反贼",
+  "player": "韩浩史涣",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "用♥7无中生有，摸到♠3杀和♦6杀。",
+      "source_seconds": [
+        1,
+        3
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7无中生有",
+            "intent": "用",
+            "instruction": "用♥7无中生有"
+          },
+          "evidence": "用♥7无中生有"
+        }
+      ],
+      "postcondition": "摸到♠3杀和♦6杀"
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "用♦6杀打正上高览，将其打到1体力。",
+      "source_seconds": [
+        2,
+        5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打正上高览",
+            "target": "正上高览"
+          },
+          "evidence": "用♦6杀打正上高览"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "将其打到1体力",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "结束出牌。在弃牌阶段弃♠3杀，保留♠2杀。确认慎断，在慎断选牌中选刚弃的♠3杀，将其当兵粮寸断放到高览的判定区。",
+      "source_seconds": [
+        4,
+        8
+      ],
+      "phase": "discard",
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "结束出牌",
+          "evidence": "结束出牌"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♠3杀",
+            "cards": [
+              "♠3杀"
+            ]
+          },
+          "evidence": "在弃牌阶段弃♠3杀",
+          "when": "在弃牌阶段"
+        },
+        {
+          "op": "confirm",
+          "value": "确认慎断",
+          "evidence": "确认慎断"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "instruction": "将其当兵粮寸断放到高览的判定区",
+            "candidate": "其",
+            "as": "兵粮寸断放到高览的判定区"
+          },
+          "evidence": "将其当兵粮寸断放到高览的判定区"
+        }
+      ],
+      "postcondition": "保留♠2杀",
+      "unresolved": [
+        {
+          "source_text": "在慎断选牌中选刚弃的♠3杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "高览准备判定时确认勇略，选判定区的兵粮寸断弃置，等勇略的虚拟杀结算。取消高览求桃并等通关。",
+      "source_seconds": [
+        7,
+        17
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认勇略",
+          "evidence": "高览准备判定时确认勇略",
+          "when": "高览准备判定"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "zone": "判定区",
+            "instruction": "选判定区的兵粮寸断弃置"
+          },
+          "evidence": "选判定区的兵粮寸断弃置"
+        },
+        {
+          "op": "wait",
+          "value": "等勇略的虚拟杀结算",
+          "evidence": "等勇略的虚拟杀结算"
+        },
+        {
+          "op": "cancel",
+          "value": "取消高览求桃并等通关",
+          "evidence": "取消高览求桃并等通关"
+        }
+      ],
+      "postcondition": "等勇略的虚拟杀结算"
+    }
+  ]
+}

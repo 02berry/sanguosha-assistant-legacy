@@ -1,0 +1,781 @@
+{
+  "stage": 152,
+  "title": "秘计退敌",
+  "requires_manual": true,
+  "source": "https://www.bilibili.com/video/BV1wqXTBdEpW/?p=2",
+  "locators": {
+    "g152_d2_autoraised": {
+      "region": [
+        0.07447916666666667,
+        0.7509259259259259,
+        0.153125,
+        0.8268518518518518
+      ],
+      "template": "ui/guide/g152_d2_autoraised.png",
+      "max_distance": 0.09
+    },
+    "g152_d8_on_table_phase_prompt": {
+      "region": [
+        0.46041666666666664,
+        0.39444444444444443,
+        0.5375,
+        0.49444444444444446
+      ],
+      "template": "ui/stage152/g152_d8_on_table_phase_prompt.png",
+      "max_distance": 0.108
+    },
+    "g152_d8_ready_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage152/g152_d8_ready_phase_prompt.png",
+      "max_distance": 0.075,
+      "tap_point": [
+        0.20729166666666668,
+        0.875
+      ]
+    },
+    "g152_diamond2_jink_panel_phase_prompt": {
+      "region": [
+        0.11979166666666667,
+        0.25462962962962965,
+        0.2078125,
+        0.36574074074074076
+      ],
+      "template": "ui/stage152/g152_diamond2_jink_panel_phase_prompt.png",
+      "max_distance": 0.11
+    },
+    "g152_dismantle_hand_title_phase_prompt": {
+      "region": [
+        0.07864583333333333,
+        0.2657407407407407,
+        0.115625,
+        0.47129629629629627
+      ],
+      "template": "ui/stage152/g152_dismantle_hand_title_phase_prompt.png",
+      "max_distance": 0.1
+    },
+    "g152_dismantle_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g152_dismantle_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g152_dismantle_title_phase_prompt": {
+      "region": [
+        0.42239583333333336,
+        0.15833333333333333,
+        0.5958333333333333,
+        0.2101851851851852
+      ],
+      "template": "ui/stage152/g152_dismantle_title_phase_prompt.png",
+      "max_distance": 0.095
+    },
+    "g152_duel_next_hand_slot_empty": {
+      "region": [
+        0.18385416666666668,
+        0.762962962962963,
+        0.2520833333333333,
+        0.774074074074074
+      ],
+      "max_brightness": 0.6
+    },
+    "g152_duel_ready_phase_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage152/g152_duel_ready_phase_prompt.png",
+      "max_distance": 0.075,
+      "tap_point": [
+        0.10885416666666667,
+        0.875
+      ]
+    },
+    "g152_duel_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g152_hq_raised_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage152/g152_hq_raised_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g152_hq_ready_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage152/g152_hq_ready_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g152_knife_next_hand_slot_empty": {
+      "region": [
+        0.3802083333333333,
+        0.762962962962963,
+        0.4484375,
+        0.774074074074074
+      ],
+      "max_brightness": 0.6
+    },
+    "g152_knife_on_table_phase_prompt": {
+      "region": [
+        0.46041666666666664,
+        0.39444444444444443,
+        0.5375,
+        0.49444444444444446
+      ],
+      "template": "ui/stage152/g152_knife_on_table_phase_prompt.png",
+      "max_distance": 0.108
+    },
+    "g152_knife_ready_phase_prompt": {
+      "region": [
+        0.2713541666666667,
+        0.7638888888888888,
+        0.35,
+        0.8398148148148148
+      ],
+      "template": "ui/stage152/g152_knife_ready_phase_prompt.png",
+      "max_distance": 0.075,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ]
+    },
+    "g152_knife_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g152_machao_dying_phase_prompt": {
+      "region": [
+        0.47604166666666664,
+        0.10925925925925926,
+        0.5114583333333333,
+        0.2074074074074074
+      ],
+      "template": "ui/stage152/g152_machao_dying_phase_prompt.png",
+      "max_distance": 0.12
+    },
+    "g152_machao_rescue_phase_prompt": {
+      "region": [
+        0.37864583333333335,
+        0.7092592592592593,
+        0.5973958333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage152/g152_machao_rescue_phase_prompt.png",
+      "max_distance": 0.105
+    },
+    "g152_machao_selected": {
+      "region": [
+        0.4296875,
+        0.09351851851851851,
+        0.44166666666666665,
+        0.24074074074074073
+      ],
+      "selected_glow": 0.062
+    },
+    "g152_miji_black_club3_phase_prompt": {
+      "region": [
+        0.4765625,
+        0.2657407407407407,
+        0.5614583333333333,
+        0.3675925925925926
+      ],
+      "template": "ui/stage152/g152_miji_black_club3_phase_prompt.png",
+      "max_distance": 0.1
+    },
+    "g152_miji_give_phase_prompt": {
+      "region": [
+        0.3375,
+        0.6018518518518519,
+        0.48072916666666665,
+        0.6925925925925925
+      ],
+      "template": "ui/stage152/g152_miji_give_phase_prompt.png",
+      "max_distance": 0.1
+    },
+    "g152_miji_keep_phase_prompt": {
+      "region": [
+        0.5145833333333333,
+        0.6018518518518519,
+        0.6598958333333333,
+        0.6925925925925925
+      ],
+      "template": "ui/stage152/g152_miji_keep_phase_prompt.png",
+      "max_distance": 0.1
+    },
+    "g152_miji_prompt": {
+      "region": [
+        0.296875,
+        0.7111111111111111,
+        0.6536458333333334,
+        0.7453703703703703
+      ],
+      "template": "ui/guide/g152_miji_prompt.png",
+      "max_distance": 0.1
+    },
+    "g152_miji_title_phase_prompt": {
+      "region": [
+        0.45625,
+        0.16203703703703703,
+        0.5578125,
+        0.225
+      ],
+      "template": "ui/stage152/g152_miji_title_phase_prompt.png",
+      "max_distance": 0.1
+    },
+    "g152_mvp_finish": {
+      "region": [
+        0.53125,
+        0.2361111111111111,
+        0.8546875,
+        0.3972222222222222
+      ],
+      "template": "ui/guide/g152_mvp_finish.png",
+      "max_distance": 0.15
+    },
+    "g152_native_machao_dodge_prompt": {
+      "region": [
+        0.5416666666666666,
+        0.7111111111111111,
+        0.6458333333333334,
+        0.7453703703703703
+      ],
+      "template": "ui/stage152/g152_native_machao_dodge_prompt.png",
+      "max_distance": 0.075
+    },
+    "g152_native_machao_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.4713541666666667,
+          0.10462962962962963,
+          0.5270833333333333,
+          0.2361111111111111
+        ]
+      }
+    },
+    "g152_native_miji_cyan": {
+      "region": [
+        0.3770833333333333,
+        0.7129629629629629,
+        0.421875,
+        0.7453703703703703
+      ],
+      "template": "ui/stage152/g152_native_miji_cyan.png",
+      "max_distance": 0.27,
+      "cyan_text": true
+    },
+    "g152_native_single_dodge_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g152_native_zhenlie_cyan": {
+      "region": [
+        0.45625,
+        0.6537037037037037,
+        0.49635416666666665,
+        0.687962962962963
+      ],
+      "template": "ui/stage152/g152_native_zhenlie_cyan.png",
+      "max_distance": 0.28,
+      "cyan_text": true
+    },
+    "g152_slash_next_hand_slot_empty": {
+      "region": [
+        0.28177083333333336,
+        0.762962962962963,
+        0.35,
+        0.774074074074074
+      ],
+      "max_brightness": 0.6
+    },
+    "g152_slash_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g152_tieqi_dodge_prompt": {
+      "region": [
+        0.3645833333333333,
+        0.7101851851851851,
+        0.6015625,
+        0.7453703703703703
+      ],
+      "template": "ui/guide/g152_tieqi_dodge_prompt.png",
+      "max_distance": 0.11
+    },
+    "g152_wine_on_table_phase_prompt": {
+      "region": [
+        0.5005208333333333,
+        0.3925925925925926,
+        0.5796875,
+        0.49444444444444446
+      ],
+      "template": "ui/stage152/g152_wine_on_table_phase_prompt.png",
+      "max_distance": 0.108
+    },
+    "g152_wine_raised_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage152/g152_wine_raised_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g152_wine_ready_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage152/g152_wine_ready_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g152_wine_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g152_wine_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g152_zhenlie_lower_judgment_countdown": {
+      "countdown_layout": "judgment"
+    },
+    "g152_zhenlie_prompt_phase_prompt": {
+      "region": [
+        0.371875,
+        0.6462962962962963,
+        0.63125,
+        0.6953703703703704
+      ],
+      "template": "ui/stage152/g152_zhenlie_prompt_phase_prompt.png",
+      "max_distance": 0.085
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage152/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_062835_18e1b8",
+        "frame": "dying_machao_cancel.png"
+      }
+    },
+    "packed_unique_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "packed_unique_picker_first_full": {
+      "region": [
+        0.12864583333333332,
+        0.25,
+        0.21458333333333332,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.6
+    },
+    "packed_unique_picker_second_empty": {
+      "region": [
+        0.23020833333333332,
+        0.25,
+        0.31614583333333335,
+        0.2916666666666667
+      ],
+      "max_brightness": 0.48
+    }
+  },
+  "actions": [
+    {
+      "label": "确认自动抬起的正确响应牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g152_native_single_dodge_selected",
+        "g152_native_machao_dodge_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "g152_native_single_dodge_selected",
+          "battle_active_confirm",
+          "g152_tieqi_dodge_prompt",
+          "g152_d2_autoraised"
+        ]
+      ]
+    },
+    {
+      "label": "对应技能询问时确认",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g152_native_miji_cyan"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g152_miji_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "只点对应判定面板的取消",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "judgment_lower_cancel",
+      "expect": [
+        "g152_zhenlie_lower_judgment_countdown",
+        "judgment_lower_cancel",
+        "g152_native_zhenlie_cyan",
+        "g152_miji_black_club3_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "g152_zhenlie_lower_judgment_countdown",
+          "g152_miji_title_phase_prompt",
+          "g152_miji_black_club3_phase_prompt",
+          "g152_zhenlie_prompt_phase_prompt",
+          "judgment_lower_cancel"
+        ]
+      ]
+    },
+    {
+      "label": "按技能选项身份点击指定按钮",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.5833333333333334,
+        0.6527777777777778
+      ],
+      "expect": [
+        "battle_countdown",
+        "g152_miji_give_phase_prompt",
+        "g152_miji_keep_phase_prompt"
+      ]
+    },
+    {
+      "label": "选择手牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 5,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g152_dismantle_slot_ready",
+        "g152_hq_ready_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g152_dismantle_slot_selected",
+          "g152_hq_raised_phase_prompt",
+          "g152_machao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用选中的牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g152_dismantle_slot_selected",
+        "g152_hq_raised_phase_prompt",
+        "g152_machao_selected"
+      ]
+    },
+    {
+      "label": "点击指定面板的指定牌槽",
+      "timeout": 12,
+      "settle": 0.12,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "g152_dismantle_title_phase_prompt",
+        "packed_unique_picker_countdown",
+        "packed_unique_picker_first_full",
+        "packed_unique_picker_second_empty"
+      ],
+      "expect_any": [
+        [
+          "g152_dismantle_title_phase_prompt",
+          "g152_dismantle_hand_title_phase_prompt",
+          "g152_diamond2_jink_panel_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g152_wine_slot_ready",
+          "g152_wine_ready_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择手牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g152_wine_slot_ready",
+        "g152_wine_ready_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g152_wine_slot_selected",
+          "g152_wine_raised_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用选中的牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g152_wine_slot_selected",
+        "g152_wine_raised_phase_prompt"
+      ]
+    },
+    {
+      "label": "选择手牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g152_knife_ready_phase_prompt",
+        "g152_knife_next_hand_slot_empty"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g152_knife_slot_selected",
+          "g152_knife_next_hand_slot_empty"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g152_wine_on_table_phase_prompt"
+      ]
+    },
+    {
+      "label": "确认使用选中的牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g152_knife_slot_selected",
+        "g152_knife_next_hand_slot_empty"
+      ]
+    },
+    {
+      "label": "选择手牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g152_d8_ready_phase_prompt",
+        "g152_slash_next_hand_slot_empty"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g152_slash_slot_selected",
+          "g152_slash_next_hand_slot_empty",
+          "g152_machao_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g152_knife_on_table_phase_prompt"
+      ]
+    },
+    {
+      "label": "确认使用选中的牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g152_slash_slot_selected",
+        "g152_slash_next_hand_slot_empty",
+        "g152_machao_selected"
+      ]
+    },
+    {
+      "label": "选择手牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g152_duel_ready_phase_prompt",
+        "g152_duel_next_hand_slot_empty"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g152_duel_slot_selected",
+          "g152_duel_next_hand_slot_empty",
+          "g152_machao_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g152_d8_on_table_phase_prompt"
+      ]
+    },
+    {
+      "label": "确认使用选中的牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g152_duel_slot_selected",
+        "g152_duel_next_hand_slot_empty",
+        "g152_machao_selected"
+      ]
+    },
+    {
+      "label": "提示仍在时取消，已到后继则跳过",
+      "timeout": 26,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g152_native_machao_seat_dying"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g152_machao_rescue_phase_prompt",
+          "g152_machao_dying_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ],
+        [
+          "g152_mvp_finish"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

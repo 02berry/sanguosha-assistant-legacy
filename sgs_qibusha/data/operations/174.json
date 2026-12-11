@@ -1,0 +1,204 @@
+{
+  "stage": 174,
+  "source": "https://www.bilibili.com/video/BV1YUX5BhEDs/?p=4",
+  "stage_name": "龙吟无畏",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "关平",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "装备♠2寒冰剑，使用♦6杀打正上孙权。龙吟提示时弃♣Q借刀杀人，补到♠Q丈八蛇矛。",
+      "source_seconds": [
+        1,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠2寒冰剑",
+            "intent": "装备",
+            "instruction": "装备♠2寒冰剑"
+          },
+          "evidence": "装备♠2寒冰剑"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "使用",
+            "instruction": "使用♦6杀打正上孙权",
+            "target": "正上孙权"
+          },
+          "evidence": "使用♦6杀打正上孙权"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♣Q借刀杀人",
+            "cards": [
+              "♣Q借刀杀人"
+            ]
+          },
+          "evidence": "龙吟提示时弃♣Q借刀杀人",
+          "when": "龙吟提示"
+        }
+      ],
+      "postcondition": "补到♠Q丈八蛇矛"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "确认寒冰剑，依次弃孙权唯一的背面手牌♦Q桃、装备区♣2仁王盾。装备♠Q丈八蛇矛替换寒冰剑。",
+      "source_seconds": [
+        5,
+        11
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认寒冰剑",
+          "evidence": "确认寒冰剑"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠Q丈八蛇矛",
+            "intent": "装备",
+            "instruction": "装备♠Q丈八蛇矛替换寒冰剑"
+          },
+          "evidence": "装备♠Q丈八蛇矛替换寒冰剑"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "依次弃孙权唯一的背面手牌♦Q桃、装备区♣2仁王盾",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "发动丈八蛇矛，选一张♦2闪和♦3闪转为红色杀，指定孙权。龙吟时弃手里♠2雌雄双股剑，补到♦4闪。保留丈八蛇矛。",
+      "source_seconds": [
+        10,
+        17
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "丈八蛇矛",
+          "evidence": "发动丈八蛇矛"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦2闪",
+              "♦3闪",
+              "红色杀"
+            ],
+            "instruction": "选一张♦2闪和♦3闪转为红色杀"
+          },
+          "evidence": "选一张♦2闪和♦3闪转为红色杀"
+        },
+        {
+          "op": "select_target",
+          "value": "孙权",
+          "evidence": "指定孙权"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃手里♠2雌雄双股剑",
+            "cards": [
+              "♠2雌雄双股剑"
+            ]
+          },
+          "evidence": "龙吟时弃手里♠2雌雄双股剑",
+          "when": "龙吟"
+        }
+      ],
+      "postcondition": "补到♦4闪。保留丈八蛇矛"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "再次发动丈八蛇矛，把剩余♦2闪和♦4闪转为红色杀打孙权。龙吟时弃装备区的♠Q丈八蛇矛，补到♣2杀。",
+      "source_seconds": [
+        17,
+        21
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "丈八蛇矛",
+          "evidence": "再次发动丈八蛇矛"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "instruction": "把剩余♦2闪和♦4闪转为红色杀打孙权",
+            "candidate": "剩余♦2闪和♦4闪",
+            "as": "红色杀打孙权",
+            "cards": [
+              "♦2闪",
+              "♦4闪"
+            ]
+          },
+          "evidence": "把剩余♦2闪和♦4闪转为红色杀打孙权"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃装备区的♠Q丈八蛇矛",
+            "cards": [
+              "♠Q丈八蛇矛"
+            ],
+            "zone": "装备区"
+          },
+          "evidence": "龙吟时弃装备区的♠Q丈八蛇矛",
+          "when": "龙吟"
+        }
+      ],
+      "postcondition": "补到♣2杀"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "打出♣2杀指定孙权。取消孙权的求桃，等待通关。",
+      "source_seconds": [
+        21,
+        30
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣2杀",
+            "intent": "打出",
+            "instruction": "打出♣2杀指定孙权",
+            "target": "孙权"
+          },
+          "evidence": "打出♣2杀指定孙权"
+        },
+        {
+          "op": "cancel",
+          "value": "取消孙权的求桃",
+          "evidence": "取消孙权的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

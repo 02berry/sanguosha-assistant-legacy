@@ -1,0 +1,191 @@
+{
+  "stage": 271,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=71",
+  "stage_name": "宴诛权臣",
+  "difficulty": "困难",
+  "objective": "第二个回合结束前击杀所有反贼",
+  "player": "孙休",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "等左侧忠臣刘禅发动【放权】。孙休获得首个出牌窗口后，打黑色Q【铁索连环】，选上方持【青釭剑】的反贼和右侧诸葛瑾，确认两人横置。",
+      "source_seconds": [
+        8,
+        18
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等左侧忠臣刘禅发动【放权】",
+          "evidence": "等左侧忠臣刘禅发动【放权】"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "黑色Q【铁索连环】",
+            "intent": "打",
+            "instruction": "打黑色Q【铁索连环】"
+          },
+          "evidence": "打黑色Q【铁索连环】"
+        },
+        {
+          "op": "select_target",
+          "value": "上方持【青釭剑】的反贼和右侧诸葛瑾",
+          "evidence": "选上方持【青釭剑】的反贼和右侧诸葛瑾"
+        }
+      ],
+      "postcondition": "等左侧忠臣刘禅发动【放权】。确认两人横置",
+      "unresolved": [
+        {
+          "source_text": "孙休获得首个出牌窗口后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "发动【宴诛】指定左侧刘禅，获得其【藤甲】与 ♠A【古锭刀】。依次装备古锭刀和藤甲。",
+      "source_seconds": [
+        20.5,
+        33
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "宴诛",
+          "evidence": "发动【宴诛】指定左侧刘禅"
+        },
+        {
+          "op": "select_target",
+          "value": "左侧刘禅",
+          "evidence": "指定左侧刘禅"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "古锭刀",
+            "intent": "装备",
+            "instruction": "依次装备古锭刀和藤甲"
+          },
+          "evidence": "依次装备古锭刀和藤甲"
+        }
+      ],
+      "postcondition": "获得其【藤甲】与 ♠A【古锭刀】"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "结束出牌，发动【兴学】只选自己。摸到 ♦2【闪】后，按置于牌堆顶的提示选 ♦9【酒】确认。第二次行动应摸回 ♦9酒和 ♥4【火杀】，♦2闪仍留手。",
+      "source_seconds": [
+        35,
+        43
+      ],
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "结束出牌",
+          "evidence": "结束出牌"
+        },
+        {
+          "op": "activate_skill",
+          "value": "兴学",
+          "evidence": "发动【兴学】只选自己"
+        },
+        {
+          "op": "select_target",
+          "value": "自己",
+          "evidence": "只选自己"
+        }
+      ],
+      "postcondition": "摸到 ♦2【闪】后",
+      "unresolved": [
+        {
+          "source_text": "按置于牌堆顶的提示选 ♦9【酒】确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "第二次行动应摸回 ♦9酒和 ♥4【火杀】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "♦2闪仍留手",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "喝 ♦9【酒】，再用 ♥4【火杀】打向上方手牌为0、装备青釭剑的反贼。等古锭刀加伤，求桃时取消。",
+      "source_seconds": [
+        44,
+        53
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9【酒】",
+            "intent": "喝",
+            "instruction": "喝 ♦9【酒】"
+          },
+          "evidence": "喝 ♦9【酒】"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥4【火杀】",
+            "intent": "用",
+            "instruction": "用 ♥4【火杀】打向上方手牌为0、装备青釭剑的反贼",
+            "target": "向上方手牌为0、装备青釭剑的反贼"
+          },
+          "evidence": "再用 ♥4【火杀】打向上方手牌为0、装备青釭剑的反贼"
+        },
+        {
+          "op": "wait",
+          "value": "等古锭刀加伤",
+          "evidence": "等古锭刀加伤"
+        },
+        {
+          "op": "cancel",
+          "value": "取消",
+          "evidence": "求桃时取消",
+          "when": "求桃"
+        }
+      ],
+      "postcondition": "等古锭刀加伤"
+    },
+    {
+      "source_step": 5,
+      "pattern": "confirm",
+      "source_text": "等待火焰通过铁索传至右侧诸葛瑾；出现求桃提示时取消，确认两名反贼先后阵亡。",
+      "source_seconds": [
+        53,
+        71
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待火焰通过铁索传至右侧诸葛瑾",
+          "evidence": "等待火焰通过铁索传至右侧诸葛瑾"
+        },
+        {
+          "op": "confirm",
+          "value": "确认两名反贼先后阵亡",
+          "evidence": "确认两名反贼先后阵亡"
+        }
+      ],
+      "postcondition": "等待火焰通过铁索传至右侧诸葛瑾",
+      "unresolved": [
+        {
+          "source_text": "出现求桃提示时取消",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

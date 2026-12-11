@@ -1,0 +1,707 @@
+{
+  "stage": 198,
+  "title": "颍川陈氏",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=9",
+  "locators": {
+    "g198_chenqun_native_edge_selected": {
+      "region": [
+        0.990625,
+        0.7685185185185185,
+        0.9984375,
+        0.9888888888888889
+      ],
+      "selected_glow": 0.12
+    },
+    "g198_chenqun_video_edge_selected": {
+      "region": [
+        0.93125,
+        0.7685185185185185,
+        0.9416666666666667,
+        0.9888888888888889
+      ],
+      "selected_glow": 0.085
+    },
+    "g198_count_1_native_phase_prompt": {
+      "region": [
+        0.8098958333333334,
+        0.9592592592592593,
+        0.8255208333333334,
+        0.9888888888888889
+      ],
+      "template": "ui/stage198/official_2eba3b3cca1407aee9c36fd7.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261203_131151_b807a4",
+        "frame": "slash_last_confirm.png"
+      }
+    },
+    "g198_count_1_video_phase_prompt": {
+      "region": [
+        0.7526041666666666,
+        0.9592592592592593,
+        0.7682291666666666,
+        0.9888888888888889
+      ],
+      "template": "ui/stage198/g198_count_1_video_phase_prompt.png",
+      "max_distance": 0.085
+    },
+    "g198_count_2_native_phase_prompt": {
+      "region": [
+        0.8098958333333334,
+        0.9592592592592593,
+        0.8255208333333334,
+        0.9888888888888889
+      ],
+      "template": "ui/stage198/official_d8a4284e906dac55d9080936.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261203_131151_b807a4",
+        "frame": "slash_third_confirm.png"
+      }
+    },
+    "g198_count_2_video_phase_prompt": {
+      "region": [
+        0.7526041666666666,
+        0.9592592592592593,
+        0.7682291666666666,
+        0.9888888888888889
+      ],
+      "template": "ui/stage198/g198_count_2_video_phase_prompt.png",
+      "max_distance": 0.085
+    },
+    "g198_count_3_native_phase_prompt": {
+      "region": [
+        0.8098958333333334,
+        0.9592592592592593,
+        0.8255208333333334,
+        0.9888888888888889
+      ],
+      "template": "ui/stage198/official_d643058baa6e42c5529673ad.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261203_131151_b807a4",
+        "frame": "slash_second_confirm.png"
+      }
+    },
+    "g198_count_3_video_phase_prompt": {
+      "region": [
+        0.7526041666666666,
+        0.9592592592592593,
+        0.7682291666666666,
+        0.9888888888888889
+      ],
+      "template": "ui/stage198/g198_count_3_video_phase_prompt.png",
+      "max_distance": 0.085
+    },
+    "g198_count_4_native_phase_prompt": {
+      "region": [
+        0.8098958333333334,
+        0.9592592592592593,
+        0.8255208333333334,
+        0.9888888888888889
+      ],
+      "template": "ui/stage198/official_9bfb34d4512ebba4fc1f8f4c.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261203_131151_b807a4",
+        "frame": "slash_first_confirm.png"
+      }
+    },
+    "g198_count_4_video_phase_prompt": {
+      "region": [
+        0.7526041666666666,
+        0.9592592592592593,
+        0.7682291666666666,
+        0.9888888888888889
+      ],
+      "template": "ui/stage198/g198_count_4_video_phase_prompt.png",
+      "max_distance": 0.085
+    },
+    "g198_dingpin_d2_raised_slot_selected": {
+      "region": [
+        0.1734375,
+        0.7481481,
+        0.2520833,
+        0.8240741
+      ],
+      "template": "ui/stage198/g198_dingpin_d2_raised_slot_selected.png",
+      "max_distance": 0.073,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 2
+      },
+      "recorded_slot_selected": true
+    },
+    "g198_dingpin_d2_ready_slot_available": {
+      "region": [
+        0.1734375,
+        0.7638889,
+        0.2520833,
+        0.8398148
+      ],
+      "template": "ui/stage198/official_78ac2f4032b350dca4d67c0f.png",
+      "max_distance": 0.073,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 2
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_131151_b807a4",
+        "frame": "dingpin_pick.png"
+      }
+    },
+    "g198_dingpin_prompt": {
+      "region": [
+        0.3588542,
+        0.712963,
+        0.6489583,
+        0.7472222
+      ],
+      "template": "ui/stage198/dingpin_prompt.png",
+      "max_distance": 0.11
+    },
+    "g198_dingpin_prompt_live0614d": {
+      "region": [
+        0.17604166666666668,
+        0.7138888888888889,
+        0.81875,
+        0.7481481481481481
+      ],
+      "template": "ui/stage198/g198_dingpin_prompt_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g198_dingpin_prompt_step2_0231": {
+      "region": [
+        0.20833333333333334,
+        0.7166666666666667,
+        0.5109375,
+        0.7444444444444445
+      ],
+      "template": "ui/stage198/official_3369a9d60bce9197fbc68490.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_131151_b807a4",
+        "frame": "dingpin_pick.png"
+      }
+    },
+    "g198_dingpin_skill": {
+      "region": [
+        0.7682291666666666,
+        0.8277777777777777,
+        0.8458333333333333,
+        0.9
+      ],
+      "template": "ui/stage198/official_0a65e52e59e2e9654bda530b.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_131151_b807a4",
+        "frame": "dingpin_activate.png"
+      }
+    },
+    "g198_lvbu_spent_lower_hp_phase_prompt": {
+      "region": [
+        0.44427083333333334,
+        0.25092592592592594,
+        0.453125,
+        0.2833333333333333
+      ],
+      "template": "ui/stage198/g198_lvbu_spent_lower_hp_phase_prompt.png",
+      "max_distance": 0.09
+    },
+    "g198_rescue_prompt": {
+      "region": [
+        0.3682292,
+        0.712963,
+        0.625,
+        0.7472222
+      ],
+      "template": "ui/stage198/rescue_prompt.png",
+      "max_distance": 0.11
+    },
+    "g198_second_slot_empty": {
+      "region": [
+        0.1739583,
+        0.7685185,
+        0.253125,
+        0.837037
+      ],
+      "template": "ui/stage198/second_slot_empty.png",
+      "max_distance": 0.075
+    },
+    "g198_slash_d6_raised_rank_slot_selected": {
+      "region": [
+        0.075,
+        0.7509259,
+        0.1015625,
+        0.8166667
+      ],
+      "template": "ui/stage198/g198_slash_d6_raised_rank_slot_selected.png",
+      "max_distance": 0.041,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 1
+      },
+      "recorded_slot_selected": true
+    },
+    "g198_slash_d6_ready_rank_slot_available": {
+      "region": [
+        0.075,
+        0.7638889,
+        0.1015625,
+        0.8314815
+      ],
+      "template": "ui/stage198/official_5165051490882dc70814e7e3.png",
+      "max_distance": 0.041,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 1
+      },
+      "recorded_slot_selected": false,
+      "reference_capture": {
+        "run": "20261203_131151_b807a4",
+        "frame": "slash_last_pick.png"
+      }
+    },
+    "g198_slash_d7_raised_rank_slot_selected": {
+      "region": [
+        0.1729167,
+        0.7509259,
+        0.19375,
+        0.787037
+      ],
+      "template": "ui/stage198/g198_slash_d7_raised_rank_slot_selected.png",
+      "max_distance": 0.041,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4
+      },
+      "recorded_slot_selected": true
+    },
+    "g198_slash_d7_ready_rank_slot_available": {
+      "region": [
+        0.1744792,
+        0.7648148,
+        0.1880208,
+        0.7935185
+      ],
+      "template": "ui/stage198/g198_slash_d7_ready_rank_slot_available.png",
+      "max_distance": 0.041,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4
+      },
+      "recorded_slot_selected": false
+    },
+    "g198_slash_d8_raised_rank_slot_selected": {
+      "region": [
+        0.1729167,
+        0.7509259,
+        0.19375,
+        0.787037
+      ],
+      "template": "ui/stage198/g198_slash_d8_raised_rank_slot_selected.png",
+      "max_distance": 0.041,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 3
+      },
+      "recorded_slot_selected": true
+    },
+    "g198_slash_d8_ready_rank_slot_available": {
+      "region": [
+        0.1744792,
+        0.7648148,
+        0.1880208,
+        0.7935185
+      ],
+      "template": "ui/stage198/g198_slash_d8_ready_rank_slot_available.png",
+      "max_distance": 0.041,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 3
+      },
+      "recorded_slot_selected": false
+    },
+    "g198_slash_d9_raised_rank_slot_selected": {
+      "region": [
+        0.1729167,
+        0.7509259,
+        0.19375,
+        0.787037
+      ],
+      "template": "ui/stage198/g198_slash_d9_raised_rank_slot_selected.png",
+      "max_distance": 0.041,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 2
+      },
+      "recorded_slot_selected": true
+    },
+    "g198_slash_d9_ready_rank_slot_available": {
+      "region": [
+        0.1744792,
+        0.7648148,
+        0.1880208,
+        0.7935185
+      ],
+      "template": "ui/stage198/g198_slash_d9_ready_rank_slot_available.png",
+      "max_distance": 0.041,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 2
+      },
+      "recorded_slot_selected": false
+    },
+    "g198_top_selected": {
+      "region": [
+        0.42083333333333334,
+        0.12222222222222222,
+        0.4375,
+        0.24074074074074073
+      ],
+      "selected_glow": 0.09
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage198/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_131151_b807a4",
+        "frame": "dingpin_pick.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "点出牌阶段的定品技能",
+      "timeout": 12,
+      "settle": 0,
+      "tap": "g198_dingpin_skill",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g198_dingpin_skill"
+      ]
+    },
+    {
+      "label": "为定品选择方块2闪",
+      "timeout": 12,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g198_dingpin_prompt",
+        "g198_dingpin_d2_ready_slot_available"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g198_dingpin_prompt_step2_0231",
+          "g198_dingpin_d2_ready_slot_available"
+        ],
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g198_dingpin_prompt_live0614d",
+          "g198_dingpin_d2_ready_slot_available"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g198_dingpin_prompt",
+          "g198_dingpin_d2_raised_slot_selected",
+          "g198_chenqun_native_edge_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g198_dingpin_prompt",
+          "g198_dingpin_d2_raised_slot_selected",
+          "g198_chenqun_video_edge_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g198_dingpin_prompt_step2_0231",
+          "g198_dingpin_d2_raised_slot_selected",
+          "g198_chenqun_native_edge_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g198_dingpin_prompt_step2_0231",
+          "g198_dingpin_d2_raised_slot_selected",
+          "g198_chenqun_video_edge_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g198_dingpin_prompt_live0614d",
+          "g198_dingpin_d2_raised_slot_selected",
+          "g198_chenqun_native_edge_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g198_dingpin_prompt_live0614d",
+          "g198_dingpin_d2_raised_slot_selected",
+          "g198_chenqun_video_edge_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认用方块2闪对陈群自己定品",
+      "timeout": 12,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g198_dingpin_prompt",
+        "g198_dingpin_d2_raised_slot_selected",
+        "g198_chenqun_native_edge_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g198_dingpin_prompt",
+          "g198_dingpin_d2_raised_slot_selected",
+          "g198_chenqun_video_edge_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g198_dingpin_prompt_step2_0231",
+          "g198_dingpin_d2_raised_slot_selected",
+          "g198_chenqun_native_edge_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g198_dingpin_prompt_step2_0231",
+          "g198_dingpin_d2_raised_slot_selected",
+          "g198_chenqun_video_edge_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g198_dingpin_prompt_live0614d",
+          "g198_dingpin_d2_raised_slot_selected",
+          "g198_chenqun_native_edge_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g198_dingpin_prompt_live0614d",
+          "g198_dingpin_d2_raised_slot_selected",
+          "g198_chenqun_video_edge_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择方块7杀",
+      "timeout": 12,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g198_slash_d7_ready_rank_slot_available",
+        "g198_count_4_native_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g198_slash_d7_ready_rank_slot_available",
+          "g198_count_4_video_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "确认使用方块7杀指定正上吕布",
+      "timeout": 12,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g198_slash_d7_raised_rank_slot_selected",
+        "g198_top_selected",
+        "g198_count_4_native_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g198_slash_d7_raised_rank_slot_selected",
+          "g198_top_selected",
+          "g198_count_4_video_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选择方块8杀",
+      "timeout": 12,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g198_slash_d8_ready_rank_slot_available",
+        "g198_count_3_native_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g198_slash_d8_ready_rank_slot_available",
+          "g198_count_3_video_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "确认使用方块8杀指定正上吕布",
+      "timeout": 12,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g198_slash_d8_raised_rank_slot_selected",
+        "g198_top_selected",
+        "g198_count_3_native_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g198_slash_d8_raised_rank_slot_selected",
+          "g198_top_selected",
+          "g198_count_3_video_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选择方块9杀",
+      "timeout": 12,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g198_slash_d9_ready_rank_slot_available",
+        "g198_lvbu_spent_lower_hp_phase_prompt",
+        "g198_count_2_native_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g198_slash_d9_ready_rank_slot_available",
+          "g198_lvbu_spent_lower_hp_phase_prompt",
+          "g198_count_2_video_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "确认使用方块9杀指定正上吕布",
+      "timeout": 12,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g198_slash_d9_raised_rank_slot_selected",
+        "g198_top_selected",
+        "g198_count_2_native_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g198_slash_d9_raised_rank_slot_selected",
+          "g198_top_selected",
+          "g198_count_2_video_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选择方块6杀",
+      "timeout": 12,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g198_slash_d6_ready_rank_slot_available",
+        "g198_second_slot_empty",
+        "g198_count_1_native_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g198_slash_d6_ready_rank_slot_available",
+          "g198_second_slot_empty",
+          "g198_count_1_video_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "确认使用方块6杀指定正上吕布",
+      "timeout": 12,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g198_slash_d6_raised_rank_slot_selected",
+        "g198_top_selected",
+        "g198_count_1_native_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g198_slash_d6_raised_rank_slot_selected",
+          "g198_top_selected",
+          "g198_count_1_video_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "取消吕布求桃",
+      "timeout": 12,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g198_rescue_prompt"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [],
+  "status": "replay_ready"
+}

@@ -1,0 +1,170 @@
+{
+  "stage": 110,
+  "title": "南蛮魁首",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1ajX8BBEyT/?p=10",
+  "locators": {
+    "g110_nullify_raised": {
+      "hand_template": "ui/stage9/s9_nullify_club_q_label.png",
+      "hand_state": "auto_raised"
+    },
+    "g110_dismantle_ready": {
+      "hand_template": "ui/stage28/s28_heart_dismantle_label.png",
+      "hand_state": "ready"
+    },
+    "g110_dismantle_panel": {
+      "region": [
+        0.421875,
+        0.1574074074074074,
+        0.578125,
+        0.21296296296296297
+      ],
+      "template": "ui/stage27/s27_dismantle_title.png",
+      "max_distance": 0.09
+    },
+    "g110_dilu_a": {
+      "text": [
+        "的卢"
+      ],
+      "region": [
+        0.29,
+        0.47,
+        0.5,
+        0.57
+      ],
+      "scale": 1.4
+    },
+    "g110_draw_phase": {
+      "template": "ui/g110_draw_phase.png",
+      "max_distance": 0.098,
+      "region": [
+        0.0125,
+        0.5907407407407408,
+        0.07083333333333333,
+        0.6240740740740741
+      ]
+    },
+    "g110_round_ignore": {
+      "template": "ui/g110_round_ignore.png",
+      "max_distance": 0.105,
+      "region": [
+        0.19479166666666667,
+        0.6240740740740741,
+        0.31875,
+        0.687037037037037
+      ]
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "魏延顺手木鹿大王时取消出♣Q无懈",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g110_nullify_raised"
+      ],
+      "settle": 0.65,
+      "timeout": 22,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ]
+    },
+    {
+      "label": "确认无懈保护右上木鹿大王",
+      "expect": [
+        "battle_active_confirm",
+        "g110_round_ignore",
+        "g110_nullify_raised"
+      ],
+      "settle": 0.64,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "乐不思蜀红判，摸牌阶段取消再起",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g110_draw_phase"
+      ],
+      "settle": 0.6,
+      "timeout": 26,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g110_dismantle_ready"
+      ]
+    },
+    {
+      "label": "将♥Q过河拆桥拖到左上魏延",
+      "expect": [
+        "battle_idle",
+        "g110_dismantle_ready"
+      ],
+      "settle": 0.5,
+      "timeout": 16,
+      "swipe": {
+        "start": [
+          0.31666666666666665,
+          0.8740740740740741
+        ],
+        "end": [
+          0.3609375,
+          0.15925925925925927
+        ],
+        "milliseconds": 260
+      }
+    },
+    {
+      "label": "拆魏延装备区第三槽黑5的卢",
+      "expect": [
+        "g110_dismantle_panel",
+        "g110_dilu_a"
+      ],
+      "settle": 0.55,
+      "timeout": 12,
+      "tap": [
+        0.38333333333333336,
+        0.6157407407407407
+      ],
+      "skip_if": [
+        "battle_idle",
+        "card_slash_diamond_6_ready"
+      ]
+    },
+    {
+      "label": "将♦6杀拖到左上魏延完成最后一击",
+      "expect": [
+        "battle_idle",
+        "card_slash_diamond_6_ready"
+      ],
+      "settle": 0,
+      "timeout": 16,
+      "swipe": {
+        "start": [
+          0.11875,
+          0.8740740740740741
+        ],
+        "end": [
+          0.3609375,
+          0.15925925925925927
+        ],
+        "milliseconds": 260
+      }
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "stage": 150,
+  "source": "https://www.bilibili.com/video/BV1JHXMBREqH/?p=10",
+  "stage_name": "汉中扬威",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼和内奸",
+  "player": "曹彰",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "摸牌阶段发动将驰，选择少摸牌且杀次数+1，摸到♦6杀。",
+      "source_seconds": [
+        1,
+        5
+      ],
+      "phase": "draw",
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "将驰",
+          "evidence": "摸牌阶段发动将驰",
+          "when": "摸牌阶段"
+        },
+        {
+          "op": "choose_option",
+          "value": "选择少摸牌且杀次数+1",
+          "evidence": "选择少摸牌且杀次数+1"
+        }
+      ],
+      "postcondition": "摸到♦6杀"
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "先用♣7南蛮入侵，等所有角色结算，包括最右廖化的伏枥。再次进入可出牌状态后装备♠A古锭刀。",
+      "source_seconds": [
+        6,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "用",
+            "instruction": "用♣7南蛮入侵"
+          },
+          "evidence": "先用♣7南蛮入侵"
+        },
+        {
+          "op": "wait",
+          "value": "等所有角色结算",
+          "evidence": "等所有角色结算"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "装备",
+            "instruction": "装备♠A古锭刀"
+          },
+          "evidence": "再次进入可出牌状态后装备♠A古锭刀",
+          "when": "进入可出牌状态"
+        }
+      ],
+      "postcondition": "等所有角色结算。包括最右廖化的伏枥"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♦6杀攻击最右廖化，取消其求桃。等阵亡奖励摸到♦7杀、♦8杀、♦A诸葛连弩。",
+      "source_seconds": [
+        15,
+        26
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀攻击最右廖化",
+            "target": "最右廖化"
+          },
+          "evidence": "用♦6杀攻击最右廖化"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其求桃",
+          "evidence": "取消其求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等阵亡奖励摸到♦7杀、♦8杀、♦A诸葛连弩",
+          "evidence": "等阵亡奖励摸到♦7杀、♦8杀、♦A诸葛连弩"
+        }
+      ],
+      "postcondition": "等阵亡奖励摸到♦7杀、♦8杀、♦A诸葛连弩"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♦8杀攻击最左吴班，让古锭刀先打出2点伤害。然后装备♦A诸葛连弩替换古锭刀，用♦7杀再打吴班。取消其求桃并等阵亡奖励。",
+      "source_seconds": [
+        26,
+        37
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦8杀",
+            "intent": "用",
+            "instruction": "用♦8杀攻击最左吴班",
+            "target": "最左吴班"
+          },
+          "evidence": "用♦8杀攻击最左吴班"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♦A诸葛连弩替换古锭刀"
+          },
+          "evidence": "然后装备♦A诸葛连弩替换古锭刀"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀再打吴班",
+            "target": "吴班"
+          },
+          "evidence": "用♦7杀再打吴班"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其求桃并等阵亡奖励",
+          "evidence": "取消其求桃并等阵亡奖励"
+        }
+      ],
+      "postcondition": "让古锭刀先打出2点伤害"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "对右上内奸刘封依次用♦9杀、♦A决斗和♣A决斗。濒死时取消求桃，等通关。",
+      "source_seconds": [
+        37,
+        51
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9杀",
+            "target": "右上内奸刘封",
+            "instruction": "对右上内奸刘封依次用♦9杀、♦A决斗和♣A决斗"
+          },
+          "evidence": "对右上内奸刘封依次用♦9杀、♦A决斗和♣A决斗"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "target": "右上内奸刘封",
+            "instruction": "对右上内奸刘封依次用♦9杀、♦A决斗和♣A决斗"
+          },
+          "evidence": "对右上内奸刘封依次用♦9杀、♦A决斗和♣A决斗"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣A决斗",
+            "target": "右上内奸刘封",
+            "instruction": "对右上内奸刘封依次用♦9杀、♦A决斗和♣A决斗"
+          },
+          "evidence": "对右上内奸刘封依次用♦9杀、♦A决斗和♣A决斗"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "濒死时取消求桃",
+          "when": "濒死"
+        },
+        {
+          "op": "wait",
+          "value": "等通关",
+          "evidence": "等通关"
+        }
+      ],
+      "postcondition": "等通关"
+    }
+  ]
+}

@@ -1,0 +1,1562 @@
+{
+  "stage": 183,
+  "title": "骑射之道",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1vTXDBNEUe/?p=3",
+  "locators": {
+    "g183_borrow_blackq_available_as_fuel": {
+      "region": [
+        0.25416666666666665,
+        0.7685185185185185,
+        0.3302083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/stage183/g183_borrow_blackq_available_as_fuel.png",
+      "max_distance": 0.07,
+      "tap_point": [
+        0.2875,
+        0.875
+      ]
+    },
+    "g183_borrow_blackq_raised_for_fire": {
+      "region": [
+        0.2453125,
+        0.7425925925925926,
+        0.28958333333333336,
+        0.8361111111111111
+      ],
+      "template": "ui/stage183/g183_borrow_blackq_raised_for_fire.png",
+      "max_distance": 0.061
+    },
+    "g183_borrow_blackq_raised_for_fire_phase_prompt": {
+      "region": [
+        0.2453125,
+        0.7425925925925926,
+        0.28958333333333336,
+        0.8361111111111111
+      ],
+      "template": "ui/stage183/g183_borrow_blackq_raised_for_fire_phase_prompt.png",
+      "max_distance": 0.061
+    },
+    "g183_chain_j_confirm_raised_phase_prompt": {
+      "region": [
+        0.4671875,
+        0.75,
+        0.5432291666666667,
+        0.8305555555555556
+      ],
+      "template": "ui/stage183/official_f3bcf12f502b8201d2d99100.png",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261203_110247_4a2f2f",
+        "frame": "s183_09.png"
+      }
+    },
+    "g183_chain_j_first_raised": {
+      "region": [
+        0.4671875,
+        0.75,
+        0.5432291666666667,
+        0.8305555555555556
+      ],
+      "template": "ui/stage183/g183_chain_j_first_raised.png",
+      "max_distance": 0.07
+    },
+    "g183_chain_j_first_raised_phase_prompt": {
+      "region": [
+        0.4671875,
+        0.75,
+        0.5432291666666667,
+        0.8305555555555556
+      ],
+      "template": "ui/stage183/official_f3bcf12f502b8201d2d99100.png",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261203_110247_4a2f2f",
+        "frame": "s183_08.png"
+      }
+    },
+    "g183_chain_j_first_ready": {
+      "region": [
+        0.4671875,
+        0.7685185185185185,
+        0.5432291666666667,
+        0.8490740740740741
+      ],
+      "template": "ui/stage183/g183_chain_j_first_ready.png",
+      "max_distance": 0.07,
+      "tap_point": [
+        0.5020833333333333,
+        0.875
+      ]
+    },
+    "g183_chain_q_confirm_selected_phase_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.75,
+        0.346875,
+        0.8305555555555556
+      ],
+      "template": "ui/stage183/official_9d66830a5d7e77a86ec8643e.png",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261203_110247_4a2f2f",
+        "frame": "s183_17.png"
+      }
+    },
+    "g183_chain_q_in_slot6_while_chain_j_ready_phase_prompt": {
+      "region": [
+        0.5651041666666666,
+        0.7685185185185185,
+        0.6416666666666667,
+        0.8490740740740741
+      ],
+      "template": "ui/stage183/g183_chain_q_in_slot6_while_chain_j_ready_phase_prompt.png",
+      "max_distance": 0.07
+    },
+    "g183_chain_q_ready_only_after_fire": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/stage183/g183_chain_q_ready_only_after_fire.png",
+      "max_distance": 0.07,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ]
+    },
+    "g183_chain_q_selected": {
+      "region": [
+        0.2708333333333333,
+        0.75,
+        0.346875,
+        0.8305555555555556
+      ],
+      "template": "ui/stage183/g183_chain_q_selected.png",
+      "max_distance": 0.07
+    },
+    "g183_chain_q_selected_phase_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.75,
+        0.346875,
+        0.8305555555555556
+      ],
+      "template": "ui/stage183/g183_chain_q_selected_phase_prompt.png",
+      "max_distance": 0.07
+    },
+    "g183_chain_q_shifted_after_first_chain_phase_prompt": {
+      "region": [
+        0.4671875,
+        0.7685185185185185,
+        0.5432291666666667,
+        0.8490740740740741
+      ],
+      "template": "ui/stage183/official_4684f5d9e4840fbad5d561bc.png",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261203_110247_4a2f2f",
+        "frame": "s183_10.png"
+      }
+    },
+    "g183_crossbow_available_to_discard": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/stage183/official_e961d515646fd860af72c62e.png",
+      "max_distance": 0.07,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_110247_4a2f2f",
+        "frame": "s183_13.png"
+      }
+    },
+    "g183_crossbow_received_by_duodao_live0614c_phase_prompt": {
+      "region": [
+        0.45989583333333334,
+        0.7648148148148148,
+        0.5296875,
+        0.8638888888888889
+      ],
+      "template": "ui/stage183/g183_crossbow_received_by_duodao_live0614c_phase_prompt.png",
+      "max_distance": 0.084
+    },
+    "g183_crossbow_received_by_duodao_phase_prompt": {
+      "region": [
+        0.46562499999999996,
+        0.7685185185185185,
+        0.5421875,
+        0.8490740740740741
+      ],
+      "template": "ui/stage183/g183_crossbow_received_by_duodao_phase_prompt.png",
+      "max_distance": 0.07
+    },
+    "g183_crossbow_selected_as_jiangqin_fire_fuel": {
+      "region": [
+        0.2635416666666667,
+        0.7425925925925926,
+        0.3015625,
+        0.8361111111111111
+      ],
+      "template": "ui/stage183/g183_crossbow_selected_as_jiangqin_fire_fuel.png",
+      "max_distance": 0.06
+    },
+    "g183_crossbow_selected_as_jiangqin_fire_fuel_phase_prompt": {
+      "region": [
+        0.2635416666666667,
+        0.7425925925925926,
+        0.3015625,
+        0.8361111111111111
+      ],
+      "template": "ui/stage183/g183_crossbow_selected_as_jiangqin_fire_fuel_phase_prompt.png",
+      "max_distance": 0.06
+    },
+    "g183_duel_da_reward_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/stage183/g183_duel_da_reward_ready.png",
+      "max_distance": 0.07,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ]
+    },
+    "g183_duodao_offer": {
+      "region": [
+        0.253125,
+        0.7166666666666667,
+        0.5260416666666666,
+        0.7444444444444445
+      ],
+      "template": "ui/stage183/official_6cb274759e9133b0093033f7.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_110247_4a2f2f",
+        "frame": "s183_02.png"
+      }
+    },
+    "g183_duodao_offer_phase_prompt": {
+      "region": [
+        0.253125,
+        0.7166666666666667,
+        0.5260416666666666,
+        0.7444444444444445
+      ],
+      "template": "ui/stage183/official_6cb274759e9133b0093033f7.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_110247_4a2f2f",
+        "frame": "s183_02.png"
+      }
+    },
+    "g183_equipped_silver_lion_available": {
+      "region": [
+        0.521875,
+        0.7601851851851852,
+        0.60625,
+        0.9
+      ],
+      "template": "ui/stage183/g183_equipped_silver_lion_available_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g183_fire_h2_confirm_raised_phase_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.75,
+        0.346875,
+        0.8305555555555556
+      ],
+      "template": "ui/stage183/official_9191d0a1dbda94b90128810f.png",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261203_110247_4a2f2f",
+        "frame": "s183_12.png"
+      }
+    },
+    "g183_fire_h2_raised": {
+      "region": [
+        0.2708333333333333,
+        0.75,
+        0.346875,
+        0.8305555555555556
+      ],
+      "template": "ui/stage183/g183_fire_h2_raised.png",
+      "max_distance": 0.07
+    },
+    "g183_fire_h2_raised_phase_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.75,
+        0.346875,
+        0.8305555555555556
+      ],
+      "template": "ui/stage183/official_c01b8a1a241329090b36e6d2.png",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261203_110247_4a2f2f",
+        "frame": "s183_11.png"
+      }
+    },
+    "g183_fire_h2_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/stage183/g183_fire_h2_ready.png",
+      "max_distance": 0.07,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ]
+    },
+    "g183_fire_h3_ready": {
+      "region": [
+        0.3880208333333333,
+        0.7685185185185185,
+        0.4640625,
+        0.8490740740740741
+      ],
+      "template": "ui/stage183/g183_fire_h3_ready.png",
+      "max_distance": 0.07,
+      "tap_point": [
+        0.415625,
+        0.875
+      ]
+    },
+    "g183_fire_h3_ready_live0614c_phase_prompt": {
+      "region": [
+        0.3802083333333333,
+        0.7638888888888888,
+        0.45416666666666666,
+        0.8611111111111112
+      ],
+      "template": "ui/stage183/g183_fire_h3_ready_live0614c_phase_prompt.png",
+      "max_distance": 0.084
+    },
+    "g183_fire_slash_h4_available": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/stage183/g183_fire_slash_h4_available.png",
+      "max_distance": 0.07,
+      "tap_point": [
+        0.20729166666666668,
+        0.875
+      ]
+    },
+    "g183_fire_slash_h4_confirm_selected_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.75,
+        0.24895833333333334,
+        0.8305555555555556
+      ],
+      "template": "ui/stage183/official_2a0345821b2ef55fb3786680.png",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261203_110247_4a2f2f",
+        "frame": "s183_20.png"
+      }
+    },
+    "g183_fire_slash_h4_selected": {
+      "region": [
+        0.17291666666666666,
+        0.75,
+        0.24895833333333334,
+        0.8305555555555556
+      ],
+      "template": "ui/stage183/g183_fire_slash_h4_selected.png",
+      "max_distance": 0.07
+    },
+    "g183_fire_slash_h4_selected_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.75,
+        0.24895833333333334,
+        0.8305555555555556
+      ],
+      "template": "ui/stage183/g183_fire_slash_h4_selected_phase_prompt.png",
+      "max_distance": 0.07
+    },
+    "g183_gongsun_chain_second_available": {
+      "region": [
+        0.44583333333333336,
+        0.044444444444444446,
+        0.5614583333333333,
+        0.32592592592592595
+      ],
+      "template": "ui/stage183/g183_gongsun_chain_second_available.png",
+      "max_distance": 0.142
+    },
+    "g183_gongsun_chain_selected_on_confirm_phase_prompt": {
+      "region": [
+        0.4635416666666667,
+        0.29907407407407405,
+        0.5395833333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage183/g183_gongsun_chain_selected_on_confirm_phase_prompt.png",
+      "max_distance": 0.069
+    },
+    "g183_gongsun_died": {
+      "region": [
+        0.4484375,
+        0.06759259259259259,
+        0.54375,
+        0.2861111111111111
+      ],
+      "template": "ui/stage183/g183_gongsun_died.png",
+      "max_distance": 0.104
+    },
+    "g183_gongsun_died_phase_prompt": {
+      "region": [
+        0.4484375,
+        0.06759259259259259,
+        0.54375,
+        0.2861111111111111
+      ],
+      "template": "ui/stage183/official_26676c9e003c64dd76b59fd5.png",
+      "max_distance": 0.104,
+      "reference_capture": {
+        "run": "20261203_110247_4a2f2f",
+        "frame": "s183_22.png"
+      }
+    },
+    "g183_gongsun_dying_portrait_phase_prompt": {
+      "region": [
+        0.46458333333333335,
+        0.0962962962962963,
+        0.5145833333333333,
+        0.19537037037037036
+      ],
+      "template": "ui/stage183/official_b15cf97cf9e1581318716151.png",
+      "max_distance": 0.149,
+      "reference_capture": {
+        "run": "20261203_110247_4a2f2f",
+        "frame": "s183_21.png"
+      }
+    },
+    "g183_gongsun_fire_slash_available": {
+      "region": [
+        0.44583333333333336,
+        0.044444444444444446,
+        0.5614583333333333,
+        0.32592592592592595
+      ],
+      "template": "ui/stage183/g183_gongsun_fire_slash_available.png",
+      "max_distance": 0.134
+    },
+    "g183_gongsun_fire_slash_selected_phase_prompt": {
+      "region": [
+        0.4635416666666667,
+        0.29907407407407405,
+        0.5395833333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage183/official_e26102649bd0043c5f1e54e1.png",
+      "max_distance": 0.069,
+      "reference_capture": {
+        "run": "20261203_110247_4a2f2f",
+        "frame": "s183_20.png"
+      }
+    },
+    "g183_gongsun_first_fire_phase_prompt": {
+      "region": [
+        0.44583333333333336,
+        0.044444444444444446,
+        0.5614583333333333,
+        0.32592592592592595
+      ],
+      "template": "ui/stage183/g183_gongsun_first_fire_phase_prompt.png",
+      "max_distance": 0.119
+    },
+    "g183_gongsun_outer_selected": {
+      "region": [
+        0.4296875,
+        0.07407407407407407,
+        0.43697916666666664,
+        0.2962962962962963
+      ],
+      "selected_glow": 0.055
+    },
+    "g183_gongsun_outer_unselected": {
+      "region": [
+        0.4296875,
+        0.07407407407407407,
+        0.43697916666666664,
+        0.2962962962962963
+      ],
+      "unselected_glow": 0.055
+    },
+    "g183_gongsun_shows_black": {
+      "region": [
+        0.26875,
+        0.7083333333333334,
+        0.7109375,
+        0.7296296296296296
+      ],
+      "template": "ui/stage183/g183_gongsun_shows_black.png",
+      "max_distance": 0.087
+    },
+    "g183_gongsun_shows_black_phase_prompt": {
+      "region": [
+        0.26875,
+        0.7083333333333334,
+        0.7109375,
+        0.7296296296296296
+      ],
+      "template": "ui/stage183/g183_gongsun_shows_black_phase_prompt.png",
+      "max_distance": 0.087
+    },
+    "g183_gongsun_zan_dying_phase_prompt": {
+      "region": [
+        0.35208333333333336,
+        0.7083333333333334,
+        0.4296875,
+        0.7296296296296296
+      ],
+      "template": "ui/stage183/g183_gongsun_zan_dying_phase_prompt.png",
+      "max_distance": 0.049
+    },
+    "g183_hand_before_11_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g183_hand_before_12_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g183_hand_before_16_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g183_hand_before_17_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g183_hand_before_19_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g183_hand_before_20_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g183_hand_before_7_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 5,
+        "count": 6,
+        "layout": "standard"
+      }
+    },
+    "g183_hand_before_8_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 5,
+        "count": 6,
+        "layout": "standard"
+      }
+    },
+    "g183_hand_before_9_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 5,
+        "count": 6,
+        "layout": "standard"
+      }
+    },
+    "g183_huangzhong_already_linked_phase_prompt": {
+      "region": [
+        0.049479166666666664,
+        0.2861111111111111,
+        0.15520833333333334,
+        0.3907407407407407
+      ],
+      "template": "ui/stage183/g183_huangzhong_already_linked_phase_prompt.png",
+      "max_distance": 0.092
+    },
+    "g183_huangzhong_chain_first_available": {
+      "region": [
+        0.049479166666666664,
+        0.22407407407407406,
+        0.1609375,
+        0.5055555555555555
+      ],
+      "template": "ui/stage183/g183_huangzhong_chain_first_available.png",
+      "max_distance": 0.147
+    },
+    "g183_huangzhong_chain_first_selected_phase_prompt": {
+      "region": [
+        0.06302083333333333,
+        0.4925925925925926,
+        0.1390625,
+        0.5416666666666666
+      ],
+      "template": "ui/stage183/g183_huangzhong_chain_first_selected_phase_prompt.png",
+      "max_distance": 0.069
+    },
+    "g183_huangzhong_chain_selected_on_confirm_phase_prompt": {
+      "region": [
+        0.06302083333333333,
+        0.4925925925925926,
+        0.1390625,
+        0.5416666666666666
+      ],
+      "template": "ui/stage183/g183_huangzhong_chain_selected_on_confirm_phase_prompt.png",
+      "max_distance": 0.069
+    },
+    "g183_huangzhong_duel_target_phase_prompt": {
+      "region": [
+        0.049479166666666664,
+        0.22407407407407406,
+        0.1609375,
+        0.5055555555555555
+      ],
+      "template": "ui/stage183/g183_huangzhong_duel_target_phase_prompt.png",
+      "max_distance": 0.12
+    },
+    "g183_huangzhong_dying_phase_prompt": {
+      "region": [
+        0.35625,
+        0.7083333333333334,
+        0.4265625,
+        0.7296296296296296
+      ],
+      "template": "ui/stage183/g183_huangzhong_dying_phase_prompt.png",
+      "max_distance": 0.049
+    },
+    "g183_huangzhong_dying_portrait_phase_prompt": {
+      "region": [
+        0.07604166666666666,
+        0.2916666666666667,
+        0.11979166666666667,
+        0.3851851851851852
+      ],
+      "template": "ui/stage183/g183_huangzhong_dying_portrait_phase_prompt.png",
+      "max_distance": 0.155
+    },
+    "g183_huangzhong_outer_selected": {
+      "region": [
+        0.057291666666666664,
+        0.5231481481481481,
+        0.14895833333333333,
+        0.5416666666666666
+      ],
+      "selected_glow": 0.055
+    },
+    "g183_huangzhong_outer_unselected": {
+      "region": [
+        0.057291666666666664,
+        0.5231481481481481,
+        0.14895833333333333,
+        0.5416666666666666
+      ],
+      "unselected_glow": 0.055
+    },
+    "g183_jiangqin_chain_available": {
+      "region": [
+        0.8479166666666667,
+        0.23425925925925925,
+        0.9604166666666667,
+        0.5055555555555555
+      ],
+      "template": "ui/stage183/g183_jiangqin_chain_available.png",
+      "max_distance": 0.185
+    },
+    "g183_jiangqin_chain_selected_phase_prompt": {
+      "region": [
+        0.8625,
+        0.4925925925925926,
+        0.9385416666666667,
+        0.5416666666666666
+      ],
+      "template": "ui/stage183/g183_jiangqin_chain_selected_phase_prompt.png",
+      "max_distance": 0.069
+    },
+    "g183_jiangqin_died": {
+      "region": [
+        0.859375,
+        0.2574074074074074,
+        0.9432291666666667,
+        0.47129629629629627
+      ],
+      "template": "ui/stage183/g183_jiangqin_died.png",
+      "max_distance": 0.105
+    },
+    "g183_jiangqin_died_phase_prompt": {
+      "region": [
+        0.859375,
+        0.2574074074074074,
+        0.9432291666666667,
+        0.47129629629629627
+      ],
+      "template": "ui/stage183/g183_jiangqin_died_phase_prompt.png",
+      "max_distance": 0.105
+    },
+    "g183_jiangqin_dying": {
+      "region": [
+        0.35208333333333336,
+        0.7083333333333334,
+        0.4265625,
+        0.7296296296296296
+      ],
+      "template": "ui/stage183/g183_jiangqin_dying.png",
+      "max_distance": 0.05
+    },
+    "g183_jiangqin_dying_phase_prompt": {
+      "region": [
+        0.35208333333333336,
+        0.7083333333333334,
+        0.4265625,
+        0.7296296296296296
+      ],
+      "template": "ui/stage183/g183_jiangqin_dying_phase_prompt.png",
+      "max_distance": 0.05
+    },
+    "g183_jiangqin_dying_portrait_phase_prompt": {
+      "region": [
+        0.8739583333333333,
+        0.30462962962962964,
+        0.9208333333333333,
+        0.4009259259259259
+      ],
+      "template": "ui/stage183/g183_jiangqin_dying_portrait_phase_prompt.png",
+      "max_distance": 0.132
+    },
+    "g183_jiangqin_fire_available": {
+      "region": [
+        0.8479166666666667,
+        0.23425925925925925,
+        0.9604166666666667,
+        0.5055555555555555
+      ],
+      "template": "ui/stage183/g183_jiangqin_fire_available.png",
+      "max_distance": 0.143
+    },
+    "g183_jiangqin_fire_selected_phase_prompt": {
+      "region": [
+        0.8625,
+        0.4925925925925926,
+        0.9385416666666667,
+        0.5416666666666666
+      ],
+      "template": "ui/stage183/g183_jiangqin_fire_selected_phase_prompt.png",
+      "max_distance": 0.069
+    },
+    "g183_jiangqin_linked_phase_prompt": {
+      "region": [
+        0.8520833333333333,
+        0.2972222222222222,
+        0.9578125,
+        0.39351851851851855
+      ],
+      "template": "ui/stage183/g183_jiangqin_linked_phase_prompt.png",
+      "max_distance": 0.103
+    },
+    "g183_jiangqin_outer_selected": {
+      "region": [
+        0.8619791666666666,
+        0.524074074074074,
+        0.9604166666666667,
+        0.5416666666666666
+      ],
+      "selected_glow": 0.055
+    },
+    "g183_jiangqin_outer_unselected": {
+      "region": [
+        0.8619791666666666,
+        0.524074074074074,
+        0.9604166666666667,
+        0.5416666666666666
+      ],
+      "unselected_glow": 0.055
+    },
+    "g183_jiangqin_shows_silver_lion": {
+      "region": [
+        0.28020833333333334,
+        0.7083333333333334,
+        0.73125,
+        0.7296296296296296
+      ],
+      "template": "ui/stage183/g183_jiangqin_shows_silver_lion.png",
+      "max_distance": 0.09
+    },
+    "g183_jiangqin_shows_silver_lion_phase_prompt": {
+      "region": [
+        0.28020833333333334,
+        0.7083333333333334,
+        0.73125,
+        0.7296296296296296
+      ],
+      "template": "ui/stage183/g183_jiangqin_shows_silver_lion_phase_prompt.png",
+      "max_distance": 0.09
+    },
+    "g183_keep_equipped_spear": {
+      "region": [
+        0.6046875,
+        0.7657407407407407,
+        0.6880208333333334,
+        0.8962962962962963
+      ],
+      "template": "ui/stage183/g183_keep_equipped_spear.png",
+      "max_distance": 0.084
+    },
+    "g183_keep_equipped_spear_phase_prompt": {
+      "region": [
+        0.6046875,
+        0.7657407407407407,
+        0.6880208333333334,
+        0.8962962962962963
+      ],
+      "template": "ui/stage183/g183_keep_equipped_spear_phase_prompt.png",
+      "max_distance": 0.084
+    },
+    "g183_keep_equipped_spear_step2_0231": {
+      "region": [
+        0.8958333333333334,
+        0.8888888888888888,
+        0.9875,
+        0.9314814814814815
+      ],
+      "template": "ui/stage183/g183_keep_equipped_spear_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g183_opening_fire_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 5,
+        "count": 8,
+        "layout": "standard"
+      }
+    },
+    "g183_silver_lion_selected_as_duodao_cost": {
+      "region": [
+        0.5130208333333334,
+        0.7425925925925926,
+        0.5598958333333334,
+        0.8231481481481482
+      ],
+      "template": "ui/stage183/g183_silver_lion_selected_as_duodao_cost.png",
+      "max_distance": 0.068
+    },
+    "g183_silver_lion_selected_as_duodao_cost_phase_prompt": {
+      "region": [
+        0.5130208333333334,
+        0.7425925925925926,
+        0.5598958333333334,
+        0.8231481481481482
+      ],
+      "template": "ui/stage183/g183_silver_lion_selected_as_duodao_cost_phase_prompt.png",
+      "max_distance": 0.068
+    },
+    "g183_silver_lion_selected_as_duodao_cost_step2_0231": {
+      "region": [
+        0.5197916666666667,
+        0.7435185185185185,
+        0.6135416666666667,
+        0.9037037037037037
+      ],
+      "template": "ui/stage183/g183_silver_lion_selected_as_duodao_cost_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g183_sixth_slot_empty_after_chain_j_phase_prompt": {
+      "region": [
+        0.5609375,
+        0.7787037037037037,
+        0.6385416666666667,
+        0.8962962962962963
+      ],
+      "template": "ui/stage183/g183_sixth_slot_empty_after_chain_j_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g183_third_slot_empty_after_chain_q_phase_prompt": {
+      "region": [
+        0.27239583333333334,
+        0.7842592592592592,
+        0.346875,
+        0.8962962962962963
+      ],
+      "template": "ui/stage183/g183_third_slot_empty_after_chain_q_phase_prompt.png",
+      "max_distance": 0.086
+    },
+    "g183_vine_black2_alongside_duel_reward_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/stage183/official_9c10439e401e43b0edde559a.png",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261203_110247_4a2f2f",
+        "frame": "s183_23.png"
+      }
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage183/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_110247_4a2f2f",
+        "frame": "s183_22.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "黄忠烈弓命中并出现夺刀提示后，选择装备区白银狮子",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g183_equipped_silver_lion_available",
+      "expect": [
+        "battle_disabled_confirm",
+        "g183_duodao_offer",
+        "g183_equipped_silver_lion_available"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g183_duodao_offer",
+        "g183_silver_lion_selected_as_duodao_cost",
+        "g183_keep_equipped_spear"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认以白银狮子支付夺刀，保留丈八蛇矛",
+      "timeout": 15,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g183_duodao_offer_phase_prompt",
+        "g183_silver_lion_selected_as_duodao_cost_phase_prompt",
+        "g183_keep_equipped_spear_phase_prompt",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g183_duodao_offer",
+          "g183_silver_lion_selected_as_duodao_cost_step2_0231",
+          "g183_keep_equipped_spear_step2_0231",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "夺到诸葛连弩且俭衣结算后，将第五槽红桃3火攻拖给正上公孙瓒",
+      "timeout": 15,
+      "settle": 0.12,
+      "swipe": {
+        "end": [
+          0.5036458333333333,
+          0.18518518518518517
+        ],
+        "milliseconds": 300,
+        "hand_slot": {
+          "slot": 5,
+          "count": 8,
+          "layout": "standard"
+        }
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g183_opening_fire_slot_ready",
+        "g183_fire_h3_ready",
+        "g183_crossbow_received_by_duodao_live0614c_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g183_fire_h3_ready",
+          "g183_crossbow_received_by_duodao_phase_prompt",
+          "g183_gongsun_first_fire_phase_prompt"
+        ],
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g183_fire_h3_ready_live0614c_phase_prompt",
+          "g183_crossbow_received_by_duodao_live0614c_phase_prompt",
+          "g183_gongsun_first_fire_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "公孙瓒展示黑色2杀时选第三槽黑色Q借刀支付火攻",
+      "timeout": 15,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 7,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g183_gongsun_shows_black_phase_prompt",
+        "g183_borrow_blackq_available_as_fuel"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g183_gongsun_shows_black",
+        "g183_borrow_blackq_raised_for_fire"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃借刀杀人，等待对公孙瓒的火攻和义从结算",
+      "timeout": 15,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g183_gongsun_shows_black_phase_prompt",
+        "g183_borrow_blackq_raised_for_fire_phase_prompt",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "公孙瓒火伤结算后选择第五槽J铁索连环",
+      "timeout": 15,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 5,
+        "count": 6,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g183_chain_q_in_slot6_while_chain_j_ready_phase_prompt",
+        "g183_chain_j_first_ready"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g183_chain_j_first_raised",
+        "g183_huangzhong_chain_first_available"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第一张铁索先选择最左黄忠",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g183_huangzhong_chain_first_available",
+      "expect": [
+        "battle_countdown",
+        "g183_hand_before_7_slot_selected",
+        "g183_huangzhong_outer_unselected",
+        "g183_gongsun_outer_unselected",
+        "battle_disabled_confirm",
+        "g183_chain_j_first_raised_phase_prompt",
+        "g183_huangzhong_chain_first_available"
+      ],
+      "expect_any": [
+        [
+          "g183_huangzhong_outer_unselected",
+          "g183_gongsun_outer_unselected",
+          "battle_disabled_confirm",
+          "g183_chain_j_first_raised_phase_prompt",
+          "g183_huangzhong_chain_first_available"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g183_hand_before_8_slot_selected",
+          "g183_huangzhong_outer_selected",
+          "g183_gongsun_outer_unselected",
+          "battle_active_confirm",
+          "g183_chain_j_first_raised_phase_prompt",
+          "g183_huangzhong_chain_first_selected_phase_prompt",
+          "g183_gongsun_chain_second_available"
+        ],
+        [
+          "g183_huangzhong_outer_selected",
+          "g183_gongsun_outer_unselected",
+          "battle_active_confirm",
+          "g183_chain_j_first_raised_phase_prompt",
+          "g183_huangzhong_chain_first_selected_phase_prompt",
+          "g183_gongsun_chain_second_available"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "黄忠已选中，第二目标点正上公孙瓒",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g183_gongsun_chain_second_available",
+      "expect": [
+        "battle_countdown",
+        "g183_hand_before_8_slot_selected",
+        "g183_huangzhong_outer_selected",
+        "g183_gongsun_outer_unselected",
+        "battle_active_confirm",
+        "g183_chain_j_first_raised_phase_prompt",
+        "g183_huangzhong_chain_first_selected_phase_prompt",
+        "g183_gongsun_chain_second_available"
+      ],
+      "expect_any": [
+        [
+          "g183_huangzhong_outer_selected",
+          "g183_gongsun_outer_unselected",
+          "battle_active_confirm",
+          "g183_chain_j_first_raised_phase_prompt",
+          "g183_huangzhong_chain_first_selected_phase_prompt",
+          "g183_gongsun_chain_second_available"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g183_hand_before_9_slot_selected",
+          "g183_huangzhong_outer_selected",
+          "g183_gongsun_outer_selected",
+          "g183_chain_j_confirm_raised_phase_prompt",
+          "g183_huangzhong_chain_selected_on_confirm_phase_prompt",
+          "g183_gongsun_chain_selected_on_confirm_phase_prompt",
+          "battle_active_confirm"
+        ],
+        [
+          "g183_huangzhong_outer_selected",
+          "g183_gongsun_outer_selected",
+          "g183_chain_j_confirm_raised_phase_prompt",
+          "g183_huangzhong_chain_selected_on_confirm_phase_prompt",
+          "g183_gongsun_chain_selected_on_confirm_phase_prompt",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "黄忠和公孙瓒均已选中后确认铁索",
+      "timeout": 15,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "g183_hand_before_9_slot_selected",
+        "g183_huangzhong_outer_selected",
+        "g183_gongsun_outer_selected",
+        "g183_chain_j_confirm_raised_phase_prompt",
+        "g183_huangzhong_chain_selected_on_confirm_phase_prompt",
+        "g183_gongsun_chain_selected_on_confirm_phase_prompt",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g183_huangzhong_outer_selected",
+          "g183_gongsun_outer_selected",
+          "g183_chain_j_confirm_raised_phase_prompt",
+          "g183_huangzhong_chain_selected_on_confirm_phase_prompt",
+          "g183_gongsun_chain_selected_on_confirm_phase_prompt",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "首张铁索结算后选第三槽红桃2火攻",
+      "timeout": 15,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 5,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g183_huangzhong_already_linked_phase_prompt",
+        "g183_chain_q_shifted_after_first_chain_phase_prompt",
+        "g183_sixth_slot_empty_after_chain_j_phase_prompt",
+        "g183_fire_h2_ready"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g183_fire_h2_raised",
+        "g183_jiangqin_fire_available"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "红桃2火攻选择最右蒋钦",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g183_jiangqin_fire_available",
+      "expect": [
+        "battle_countdown",
+        "g183_hand_before_11_slot_selected",
+        "g183_jiangqin_outer_unselected",
+        "battle_disabled_confirm",
+        "g183_fire_h2_raised_phase_prompt",
+        "g183_jiangqin_fire_available"
+      ],
+      "expect_any": [
+        [
+          "g183_jiangqin_outer_unselected",
+          "battle_disabled_confirm",
+          "g183_fire_h2_raised_phase_prompt",
+          "g183_jiangqin_fire_available"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g183_hand_before_12_slot_selected",
+          "g183_jiangqin_outer_selected",
+          "g183_fire_h2_confirm_raised_phase_prompt",
+          "g183_jiangqin_fire_selected_phase_prompt",
+          "battle_active_confirm"
+        ],
+        [
+          "g183_jiangqin_outer_selected",
+          "g183_fire_h2_confirm_raised_phase_prompt",
+          "g183_jiangqin_fire_selected_phase_prompt",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对最右蒋钦发动红桃2火攻",
+      "timeout": 15,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "g183_hand_before_12_slot_selected",
+        "g183_jiangqin_outer_selected",
+        "g183_fire_h2_confirm_raised_phase_prompt",
+        "g183_jiangqin_fire_selected_phase_prompt",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g183_jiangqin_outer_selected",
+          "g183_fire_h2_confirm_raised_phase_prompt",
+          "g183_jiangqin_fire_selected_phase_prompt",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "蒋钦展示白银狮子时，选择手中刚夺得的诸葛连弩",
+      "timeout": 15,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g183_jiangqin_shows_silver_lion_phase_prompt",
+        "g183_crossbow_available_to_discard"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g183_jiangqin_shows_silver_lion",
+        "g183_crossbow_selected_as_jiangqin_fire_fuel"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃置手中诸葛连弩作为火攻同色牌",
+      "timeout": 15,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g183_jiangqin_shows_silver_lion_phase_prompt",
+        "g183_crossbow_selected_as_jiangqin_fire_fuel_phase_prompt",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "火攻结算后选择第三槽Q铁索连环",
+      "timeout": 15,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g183_chain_q_ready_only_after_fire"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g183_chain_q_selected",
+        "g183_jiangqin_chain_available"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第二张铁索只选择最右蒋钦",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g183_jiangqin_chain_available",
+      "expect": [
+        "battle_countdown",
+        "g183_hand_before_16_slot_selected",
+        "g183_jiangqin_outer_unselected",
+        "battle_disabled_confirm",
+        "g183_chain_q_selected_phase_prompt",
+        "g183_jiangqin_chain_available"
+      ],
+      "expect_any": [
+        [
+          "g183_jiangqin_outer_unselected",
+          "battle_disabled_confirm",
+          "g183_chain_q_selected_phase_prompt",
+          "g183_jiangqin_chain_available"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g183_hand_before_17_slot_selected",
+          "g183_jiangqin_outer_selected",
+          "g183_chain_q_confirm_selected_phase_prompt",
+          "g183_jiangqin_chain_selected_phase_prompt",
+          "battle_active_confirm"
+        ],
+        [
+          "g183_jiangqin_outer_selected",
+          "g183_chain_q_confirm_selected_phase_prompt",
+          "g183_jiangqin_chain_selected_phase_prompt",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "蒋钦已选中，确认第二张铁索",
+      "timeout": 15,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "g183_hand_before_17_slot_selected",
+        "g183_jiangqin_outer_selected",
+        "g183_chain_q_confirm_selected_phase_prompt",
+        "g183_jiangqin_chain_selected_phase_prompt",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g183_jiangqin_outer_selected",
+          "g183_chain_q_confirm_selected_phase_prompt",
+          "g183_jiangqin_chain_selected_phase_prompt",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "蒋钦横置后选择第二槽红桃4火杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g183_jiangqin_linked_phase_prompt",
+        "g183_third_slot_empty_after_chain_q_phase_prompt",
+        "g183_fire_slash_h4_available"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g183_fire_slash_h4_selected",
+        "g183_gongsun_fire_slash_available"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "红桃4火杀选择正上公孙瓒",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g183_gongsun_fire_slash_available",
+      "expect": [
+        "battle_countdown",
+        "g183_hand_before_19_slot_selected",
+        "g183_gongsun_outer_unselected",
+        "battle_disabled_confirm",
+        "g183_fire_slash_h4_selected_phase_prompt",
+        "g183_gongsun_fire_slash_available"
+      ],
+      "expect_any": [
+        [
+          "g183_gongsun_outer_unselected",
+          "battle_disabled_confirm",
+          "g183_fire_slash_h4_selected_phase_prompt",
+          "g183_gongsun_fire_slash_available"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g183_hand_before_20_slot_selected",
+          "g183_gongsun_outer_selected",
+          "g183_fire_slash_h4_confirm_selected_phase_prompt",
+          "g183_gongsun_fire_slash_selected_phase_prompt",
+          "battle_active_confirm"
+        ],
+        [
+          "g183_gongsun_outer_selected",
+          "g183_fire_slash_h4_confirm_selected_phase_prompt",
+          "g183_gongsun_fire_slash_selected_phase_prompt",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对公孙瓒已选中后确认红桃4火杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "g183_hand_before_20_slot_selected",
+        "g183_gongsun_outer_selected",
+        "g183_fire_slash_h4_confirm_selected_phase_prompt",
+        "g183_gongsun_fire_slash_selected_phase_prompt",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g183_gongsun_outer_selected",
+          "g183_fire_slash_h4_confirm_selected_phase_prompt",
+          "g183_gongsun_fire_slash_selected_phase_prompt",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "公孙瓒濒死时取消求桃，等待杀忠扣牌和传导",
+      "timeout": 15,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "g183_gongsun_zan_dying_phase_prompt",
+        "battle_disabled_confirm",
+        "g183_gongsun_dying_portrait_phase_prompt",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g183_gongsun_died",
+        "g183_jiangqin_dying"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "公孙瓒已经阵亡，蒋钦濒死时取消求桃",
+      "timeout": 15,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "g183_jiangqin_dying_phase_prompt",
+        "battle_disabled_confirm",
+        "g183_gongsun_died_phase_prompt",
+        "g183_jiangqin_dying_portrait_phase_prompt",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g183_jiangqin_died",
+        "g183_duel_da_reward_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "蒋钦阵亡并补牌后，将第三槽方块A决斗拖给最左黄忠",
+      "timeout": 15,
+      "settle": 0.12,
+      "swipe": {
+        "end": [
+          0.10520833333333333,
+          0.3648148148148148
+        ],
+        "milliseconds": 380,
+        "hand_slot": {
+          "slot": 3,
+          "count": 3,
+          "layout": "standard"
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g183_jiangqin_died_phase_prompt",
+        "g183_duel_da_reward_ready",
+        "g183_vine_black2_alongside_duel_reward_phase_prompt",
+        "g183_huangzhong_duel_target_phase_prompt"
+      ]
+    },
+    {
+      "label": "黄忠濒死时取消求桃，等待通关称号",
+      "timeout": 15,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "g183_huangzhong_dying_phase_prompt",
+        "battle_disabled_confirm",
+        "g183_jiangqin_died_phase_prompt",
+        "g183_huangzhong_dying_portrait_phase_prompt",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [],
+  "status": "replay_ready"
+}

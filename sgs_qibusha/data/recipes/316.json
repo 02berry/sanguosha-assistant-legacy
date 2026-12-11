@@ -1,0 +1,830 @@
+{
+  "stage": 316,
+  "title": "双雄破曹",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=116",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g316_borrow_action_order": {
+      "region": [
+        0.1703125,
+        0.7111111111111111,
+        0.4046875,
+        0.7472222222222222
+      ],
+      "template": "ui/stage316/borrow_action_order.png",
+      "max_distance": 0.088
+    },
+    "g316_borrow_sword_sq": {
+      "region": [
+        0.3697916666666667,
+        0.7648148148148148,
+        0.4505208333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/stage316/borrow_sword_sq.png",
+      "max_distance": 0.084
+    },
+    "g316_borrow_sword_sq_up": {
+      "region": [
+        0.3697916666666667,
+        0.7490740740740741,
+        0.4505208333333333,
+        0.825
+      ],
+      "template": "ui/stage316/borrow_sword_sq_up.png",
+      "max_distance": 0.084
+    },
+    "g316_cao_dead": {
+      "region": [
+        0.4473958333333333,
+        0.06296296296296296,
+        0.5572916666666666,
+        0.29907407407407405
+      ],
+      "template": "ui/stage316/cao_dead.png",
+      "max_distance": 0.08
+    },
+    "g316_cao_dying_prompt": {
+      "region": [
+        0.36822916666666666,
+        0.7083333333333334,
+        0.6333333333333333,
+        0.7527777777777778
+      ],
+      "template": "ui/stage316/cao_dying_prompt.png",
+      "max_distance": 0.079
+    },
+    "g316_cao_selected": {
+      "region": [
+        0.428125,
+        0.13055555555555556,
+        0.4401041666666667,
+        0.2657407407407407
+      ],
+      "selected_glow": 0.13
+    },
+    "g316_convert_red_prompt": {
+      "region": [
+        0.4265625,
+        0.7111111111111111,
+        0.6171875,
+        0.75
+      ],
+      "template": "ui/stage316/convert_red_prompt.png",
+      "max_distance": 0.085
+    },
+    "g316_draw_offer": {
+      "region": [
+        0.09427083333333333,
+        0.7111111111111111,
+        0.2786458333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage316/draw_offer.png",
+      "max_distance": 0.095
+    },
+    "g316_draw_offer_step2_0231": {
+      "region": [
+        0.12395833333333334,
+        0.7166666666666667,
+        0.48541666666666666,
+        0.7444444444444445
+      ],
+      "template": "ui/stage316/g316_draw_offer_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g316_duel_jink_d2_ready": {
+      "region": [
+        0.075,
+        0.7648148148148148,
+        0.15572916666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage17/s17_dodge_diamond_2_label.png",
+      "max_distance": 0.084
+    },
+    "g316_duel_jink_d2_up": {
+      "region": [
+        0.075,
+        0.7490740740740741,
+        0.15572916666666667,
+        0.825
+      ],
+      "template": "ui/stage316/duel_jink_d2_up.png",
+      "max_distance": 0.084
+    },
+    "g316_duel_response_prompt": {
+      "region": [
+        0.35208333333333336,
+        0.7111111111111111,
+        0.6479166666666667,
+        0.75
+      ],
+      "template": "ui/stage316/duel_response_prompt.png",
+      "max_distance": 0.083
+    },
+    "g316_lightning_sa_raised": {
+      "region": [
+        0.1734375,
+        0.7490740740740741,
+        0.25416666666666665,
+        0.825
+      ],
+      "template": "ui/stage316/lightning_sa_raised.png",
+      "max_distance": 0.084
+    },
+    "g316_lightning_sa_second": {
+      "region": [
+        0.1734375,
+        0.7648148148148148,
+        0.25416666666666665,
+        0.8407407407407408
+      ],
+      "template": "ui/stage316/lightning_sa_second.png",
+      "max_distance": 0.084
+    },
+    "g316_lightning_sa_with_peach_raised": {
+      "region": [
+        0.1734375,
+        0.7490740740740741,
+        0.25416666666666665,
+        0.825
+      ],
+      "template": "ui/stage316/lightning_sa_with_peach_raised.png",
+      "max_distance": 0.084
+    },
+    "g316_opening_peach_dq_dark": {
+      "region": [
+        0.1734375,
+        0.7648148148148148,
+        0.25416666666666665,
+        0.8407407407407408
+      ],
+      "template": "ui/stage316/opening_peach_dq_dark.png",
+      "max_distance": 0.052
+    },
+    "g316_opening_peach_dq_dark_step2_0231": {
+      "region": [
+        0.17135416666666667,
+        0.7638888888888888,
+        0.2635416666666667,
+        0.8324074074074074
+      ],
+      "template": "ui/stage316/g316_opening_peach_dq_dark_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g316_own_dying_prompt": {
+      "region": [
+        0.3609375,
+        0.7111111111111111,
+        0.6390625,
+        0.75
+      ],
+      "template": "ui/stage316/own_dying_prompt.png",
+      "max_distance": 0.09
+    },
+    "g316_own_peach_dq_raised": {
+      "region": [
+        0.075,
+        0.7342592592592593,
+        0.15572916666666667,
+        0.8101851851851852
+      ],
+      "template": "ui/stage25/s25_peach_diamond_q_label.png",
+      "max_distance": 0.084
+    },
+    "g316_panel_spade_3_wine": {
+      "region": [
+        0.1203125,
+        0.39814814814814814,
+        0.20416666666666666,
+        0.5074074074074074
+      ],
+      "template": "ui/stage316/panel_spade_3_wine.png",
+      "max_distance": 0.065
+    },
+    "g316_peach_h3_first": {
+      "region": [
+        0.075,
+        0.7648148148148148,
+        0.15572916666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage316/peach_h3_first.png",
+      "max_distance": 0.084
+    },
+    "g316_peach_h3_raised": {
+      "region": [
+        0.075,
+        0.7490740740740741,
+        0.15572916666666667,
+        0.825
+      ],
+      "template": "ui/stage316/peach_h3_raised.png",
+      "max_distance": 0.084
+    },
+    "g316_self_selected_borrow": {
+      "region": [
+        0.853125,
+        0.9537037037037037,
+        0.9973958333333334,
+        0.9916666666666667
+      ],
+      "template": "ui/stage316/self_selected_borrow.png",
+      "max_distance": 0.095
+    },
+    "g316_shuangxiong_control": {
+      "region": [
+        0.7630208333333334,
+        0.8564814814814815,
+        0.8380208333333333,
+        0.924074074074074
+      ],
+      "template": "ui/stage316/shuangxiong_control.png",
+      "max_distance": 0.1
+    },
+    "g316_shuangxiong_title": {
+      "region": [
+        0.46770833333333334,
+        0.30462962962962964,
+        0.5572916666666666,
+        0.36203703703703705
+      ],
+      "template": "ui/stage316/shuangxiong_title.png",
+      "max_distance": 0.105
+    },
+    "g316_slash_d6_raised_duel": {
+      "region": [
+        0.1734375,
+        0.7490740740740741,
+        0.25416666666666665,
+        0.825
+      ],
+      "template": "ui/stage316/slash_d6_raised_duel.png",
+      "max_distance": 0.084
+    },
+    "g316_slash_d6_ready_duel": {
+      "region": [
+        0.1734375,
+        0.7648148148148148,
+        0.25416666666666665,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.084
+    },
+    "g316_slash_d6_second": {
+      "region": [
+        0.1734375,
+        0.7648148148148148,
+        0.25416666666666665,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.084
+    },
+    "g316_spear_combo_prompt": {
+      "region": [
+        0.3416666666666667,
+        0.7083333333333334,
+        0.6276041666666666,
+        0.75
+      ],
+      "template": "ui/stage316/spear_combo_prompt.png",
+      "max_distance": 0.087
+    },
+    "g316_spear_control": {
+      "region": [
+        0.7645833333333333,
+        0.7731481481481481,
+        0.8395833333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/stage316/spear_control.png",
+      "max_distance": 0.085
+    },
+    "g316_spear_equipping_prompt": {
+      "region": [
+        0.32864583333333336,
+        0.7083333333333334,
+        0.6375,
+        0.75
+      ],
+      "template": "ui/stage316/spear_equipping_prompt.png",
+      "max_distance": 0.09
+    },
+    "g316_spear_sq_fourth": {
+      "region": [
+        0.3697916666666667,
+        0.7648148148148148,
+        0.4505208333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/stage316/spear_sq_fourth.png",
+      "max_distance": 0.084
+    },
+    "g316_spear_sq_raised": {
+      "region": [
+        0.2713541666666667,
+        0.7490740740740741,
+        0.35208333333333336,
+        0.825
+      ],
+      "template": "ui/stage316/spear_sq_raised.png",
+      "max_distance": 0.084
+    },
+    "g316_spear_sq_third": {
+      "region": [
+        0.2713541666666667,
+        0.7648148148148148,
+        0.35208333333333336,
+        0.8407407407407408
+      ],
+      "template": "ui/stage316/spear_sq_third.png",
+      "max_distance": 0.084
+    },
+    "g316_take_duel_cards_prompt": {
+      "region": [
+        0.3625,
+        0.7111111111111111,
+        0.64375,
+        0.75
+      ],
+      "template": "ui/stage316/take_duel_cards_prompt.png",
+      "max_distance": 0.09
+    },
+    "g316_wine_prompt": {
+      "region": [
+        0.25833333333333336,
+        0.7083333333333334,
+        0.4588541666666667,
+        0.75
+      ],
+      "template": "ui/stage316/wine_prompt.png",
+      "max_distance": 0.075
+    },
+    "g316_wine_s3_fifth": {
+      "region": [
+        0.46822916666666664,
+        0.7648148148148148,
+        0.5489583333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/stage16/s16_wine_spade3_label.png",
+      "max_distance": 0.084
+    },
+    "g316_wine_s3_raised": {
+      "region": [
+        0.2713541666666667,
+        0.7490740740740741,
+        0.35208333333333336,
+        0.825
+      ],
+      "template": "ui/stage16/s16_wine_spade3_label.png",
+      "max_distance": 0.084
+    },
+    "g316_wine_s3_third": {
+      "region": [
+        0.2713541666666667,
+        0.7648148148148148,
+        0.35208333333333336,
+        0.8407407407407408
+      ],
+      "template": "ui/stage16/s16_wine_spade3_label.png",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g316_slash_d6_raised_duel__raised_slot_standard_2_4": {
+      "region": [
+        0.1734375,
+        0.7490740740740741,
+        0.25416666666666665,
+        0.825
+      ],
+      "template": "ui/stage316/slash_d6_raised_duel.png",
+      "max_distance": 0.084,
+      "recorded_slot_geometry": {
+        "count": 4,
+        "slot": 2,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328
+    },
+    "g316_lightning_sa_raised__raised_slot_standard_2_2": {
+      "region": [
+        0.1734375,
+        0.7490740740740741,
+        0.25416666666666665,
+        0.825
+      ],
+      "template": "ui/stage316/lightning_sa_raised.png",
+      "max_distance": 0.084,
+      "recorded_slot_geometry": {
+        "count": 2,
+        "slot": 2,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328
+    },
+    "g316_peach_h3_raised__raised_slot_standard_1_2": {
+      "region": [
+        0.075,
+        0.7490740740740741,
+        0.15572916666666667,
+        0.825
+      ],
+      "template": "ui/stage316/peach_h3_raised.png",
+      "max_distance": 0.084,
+      "recorded_slot_geometry": {
+        "count": 2,
+        "slot": 1,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g316_slash_d6_raised_duel__raised_slot_standard_2_4__native_pose": {
+      "hand_slot_selected": {
+        "count": 4,
+        "slot": 2,
+        "layout": "standard"
+      }
+    },
+    "g316_lightning_sa_raised__raised_slot_standard_2_2__native_pose": {
+      "hand_slot_selected": {
+        "count": 2,
+        "slot": 2,
+        "layout": "standard"
+      }
+    },
+    "g316_peach_h3_raised__raised_slot_standard_1_2__native_pose": {
+      "hand_slot_selected": {
+        "count": 2,
+        "slot": 1,
+        "layout": "standard"
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "摸牌阶段确认发动双雄",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g316_draw_offer",
+        "g316_opening_peach_dq_dark"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g316_draw_offer_step2_0231",
+          "g316_opening_peach_dq_dark_step2_0231"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g316_shuangxiong_title",
+          "g316_panel_spade_3_wine"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点击双雄面板左侧黑桃3酒",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g316_panel_spade_3_wine",
+      "expect": [
+        "g316_shuangxiong_title",
+        "g316_panel_spade_3_wine"
+      ]
+    },
+    {
+      "label": "点击右下双雄，将红牌转化决斗",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g316_shuangxiong_control",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g316_shuangxiong_control",
+        "g316_wine_s3_fifth"
+      ]
+    },
+    {
+      "label": "选择首槽方块2闪作为决斗",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g316_duel_jink_d2_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g316_convert_red_prompt",
+        "g316_duel_jink_d2_ready"
+      ]
+    },
+    {
+      "label": "曹操已选中，确认方块2闪转化的决斗",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g316_convert_red_prompt",
+        "g316_duel_jink_d2_up",
+        "g316_cao_selected"
+      ]
+    },
+    {
+      "label": "取消曹操决斗的打杀要求以保留方块6杀",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g316_duel_response_prompt",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g316_own_dying_prompt",
+          "g316_own_peach_dq_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对方块Q桃已抬起，确认自救",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g316_own_dying_prompt",
+        "g316_own_peach_dq_raised"
+      ]
+    },
+    {
+      "label": "确认取得曹操应战用的黑桃Q借刀和黑桃A闪电",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g316_take_duel_cards_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g316_borrow_sword_sq"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第四槽黑桃Q借刀杀人",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g316_borrow_sword_sq",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g316_borrow_sword_sq"
+      ]
+    },
+    {
+      "label": "核对曹操和自己两名目标，确定借刀",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g316_borrow_sword_sq_up",
+        "g316_borrow_action_order",
+        "g316_cao_selected",
+        "g316_self_selected_borrow"
+      ]
+    },
+    {
+      "label": "选择第三槽黑桃3酒留给最后一次杀",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g316_wine_s3_third",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g316_wine_s3_third"
+      ]
+    },
+    {
+      "label": "确认饮用黑桃3酒",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g316_wine_s3_raised",
+        "g316_wine_prompt"
+      ]
+    },
+    {
+      "label": "再开双雄，以保留酒的伤害加成",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g316_shuangxiong_control",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g316_shuangxiong_control",
+        "g316_slash_d6_second",
+        "g316_spear_sq_fourth"
+      ]
+    },
+    {
+      "label": "选择第二槽方块6杀作为双雄决斗",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g316_slash_d6_ready_duel",
+      "expect": [
+        "battle_disabled_confirm",
+        "g316_convert_red_prompt",
+        "g316_slash_d6_ready_duel"
+      ]
+    },
+    {
+      "label": "确定对曹操使用方块6杀转化的决斗",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g316_convert_red_prompt",
+        "g316_slash_d6_raised_duel",
+        "g316_cao_selected"
+      ]
+    },
+    {
+      "label": "选择第三槽黑桃Q丈八蛇矛",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g316_spear_sq_third",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g316_spear_sq_third"
+      ]
+    },
+    {
+      "label": "确定装备丈八蛇矛",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g316_spear_sq_raised",
+        "g316_spear_equipping_prompt"
+      ]
+    },
+    {
+      "label": "点击武器技能丈八矛",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g316_spear_control",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g316_spear_control"
+      ]
+    },
+    {
+      "label": "先选第二槽黑桃A闪电作为丈八材料",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g316_lightning_sa_second",
+      "expect": [
+        "battle_disabled_confirm",
+        "g316_spear_combo_prompt",
+        "g316_lightning_sa_second",
+        "g316_cao_selected"
+      ]
+    },
+    {
+      "label": "再选首槽红桃3桃作为丈八材料",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g316_peach_h3_first",
+      "expect": [
+        "battle_disabled_confirm",
+        "g316_spear_combo_prompt",
+        "g316_lightning_sa_raised",
+        "g316_peach_h3_first",
+        "g316_cao_selected"
+      ]
+    },
+    {
+      "label": "确认丈八的双色杀，消耗酒加伤",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g316_spear_combo_prompt",
+        "g316_lightning_sa_with_peach_raised",
+        "g316_peach_h3_raised",
+        "g316_cao_selected"
+      ]
+    },
+    {
+      "label": "取消曹操濒死救援或等客户端跳过",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g316_cao_dying_prompt"
+      ],
+      "skip_if": [
+        [
+          "g316_cao_dead"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

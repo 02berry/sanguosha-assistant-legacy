@@ -1,0 +1,960 @@
+{
+  "stage": 88,
+  "title": "神亭酣战",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1beXsBDEtr/?p=8",
+  "locators": {
+    "g88_arrow_after_compare": {
+      "region": [
+        0.2708333333333333,
+        0.762962962962963,
+        0.3484375,
+        0.8388888888888889
+      ],
+      "template": "ui/stage88/g88_arrow_after_compare.png",
+      "max_distance": 0.067
+    },
+    "g88_arrow_after_first_slash": {
+      "region": [
+        0.17291666666666666,
+        0.762962962962963,
+        0.25052083333333336,
+        0.8388888888888889
+      ],
+      "template": "ui/stage88/g88_arrow_after_first_slash.png",
+      "max_distance": 0.067
+    },
+    "g88_black_eight_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage88/g88_black_eight_raised.png",
+      "max_distance": 0.067
+    },
+    "g88_black_eight_rank": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.0890625,
+        0.8194444444444444
+      ],
+      "template": "ui/stage88/g88_black_eight_rank.png",
+      "max_distance": 0.061
+    },
+    "g88_black_eight_ready": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage88/g88_black_eight_ready.png",
+      "max_distance": 0.067
+    },
+    "g88_black_jack_raised_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage88/g88_black_jack_raised_selected.png",
+      "max_distance": 0.067
+    },
+    "g88_black_two_rank": {
+      "region": [
+        0.171875,
+        0.762962962962963,
+        0.190625,
+        0.8185185185185185
+      ],
+      "template": "ui/stage88/g88_black_two_rank.png",
+      "max_distance": 0.061
+    },
+    "g88_black_two_ready": {
+      "region": [
+        0.17291666666666666,
+        0.762962962962963,
+        0.25052083333333336,
+        0.8388888888888889
+      ],
+      "template": "ui/stage88/g88_black_two_ready.png",
+      "max_distance": 0.067
+    },
+    "g88_club_two_raised_settled": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.25052083333333336,
+        0.8240740740740741
+      ],
+      "template": "ui/stage88/g88_club_two_raised_settled.png",
+      "max_distance": 0.067
+    },
+    "g88_diamond_duel_confirm_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage88/g88_diamond_duel_confirm_raised.png",
+      "max_distance": 0.067
+    },
+    "g88_diamond_duel_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage88/g88_diamond_duel_raised.png",
+      "max_distance": 0.067
+    },
+    "g88_diamond_duel_ready": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage88/g88_diamond_duel_ready.png",
+      "max_distance": 0.067
+    },
+    "g88_duel_second_slot_empty": {
+      "region": [
+        0.17864583333333334,
+        0.8074074074074075,
+        0.19427083333333334,
+        0.8444444444444444
+      ],
+      "max_brightness": 0.54
+    },
+    "g88_duel_second_slot_present": {
+      "region": [
+        0.17864583333333334,
+        0.8074074074074075,
+        0.19427083333333334,
+        0.8444444444444444
+      ],
+      "min_brightness": 0.61
+    },
+    "g88_heart_archers_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage88/g88_heart_archers_raised.png",
+      "max_distance": 0.067
+    },
+    "g88_heart_archers_ready": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage88/g88_heart_archers_ready.png",
+      "max_distance": 0.067
+    },
+    "g88_slot_1_of_1_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g88_slot_1_of_2_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g88_slot_1_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g88_slot_2_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g88_sunce_defeated": {
+      "region": [
+        0.8890625,
+        0.25462962962962965,
+        0.9427083333333334,
+        0.49166666666666664
+      ],
+      "template": "ui/stage88/g88_sunce_defeated.png",
+      "max_distance": 0.093
+    },
+    "g88_sunce_selected": {
+      "region": [
+        0.859375,
+        0.5018518518518519,
+        0.9947916666666666,
+        0.5453703703703704
+      ],
+      "selected_glow": 0.053
+    },
+    "g88_sunce_unselected": {
+      "region": [
+        0.859375,
+        0.5018518518518519,
+        0.9947916666666666,
+        0.5453703703703704
+      ],
+      "unselected_glow": 0.053
+    },
+    "g88_ten_in_comparison": {
+      "region": [
+        0.3958333333333333,
+        0.3101851851851852,
+        0.48125,
+        0.3851851851851852
+      ],
+      "template": "ui/stage88/g88_ten_in_comparison.png",
+      "max_distance": 0.077
+    },
+    "g88_third_ten_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3484375,
+        0.8240740740740741
+      ],
+      "template": "ui/stage88/g88_third_ten_raised.png",
+      "max_distance": 0.067
+    },
+    "g88_third_ten_ready": {
+      "region": [
+        0.2708333333333333,
+        0.762962962962963,
+        0.3484375,
+        0.8388888888888889
+      ],
+      "template": "ui/stage88/g88_third_ten_ready.png",
+      "max_distance": 0.067
+    },
+    "g88_thunder_four_raised_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage88/g88_thunder_four_raised_selected.png",
+      "max_distance": 0.067
+    },
+    "g88_tianyi_active": {
+      "region": [
+        0.7765625,
+        0.8518518518518519,
+        0.8416666666666667,
+        0.9120370370370371
+      ],
+      "template": "ui/stage88/g88_tianyi_active.png",
+      "max_distance": 0.085
+    },
+    "g88_tianyi_button": {
+      "region": [
+        0.7765625,
+        0.8518518518518519,
+        0.8416666666666667,
+        0.9120370370370371
+      ],
+      "template": "ui/stage88/g88_tianyi_button.png",
+      "max_distance": 0.093
+    },
+    "g88_tianyi_confirm_active": {
+      "region": [
+        0.4473958333333333,
+        0.5824074074074074,
+        0.5567708333333333,
+        0.6472222222222223
+      ],
+      "template": "ui/stage88/g88_tianyi_confirm_active.png",
+      "max_distance": 0.075
+    },
+    "g88_tianyi_confirm_disabled": {
+      "region": [
+        0.4473958333333333,
+        0.5824074074074074,
+        0.5567708333333333,
+        0.6472222222222223
+      ],
+      "template": "ui/stage88/g88_tianyi_confirm_disabled.png",
+      "max_distance": 0.07
+    },
+    "g88_tianyi_target_prompt": {
+      "region": [
+        0.26875,
+        0.7157407407407408,
+        0.46041666666666664,
+        0.7435185185185185
+      ],
+      "template": "ui/stage88/g88_tianyi_target_prompt_native_0026.png",
+      "max_distance": 0.087
+    },
+    "g88_tianyi_target_prompt_before_0026": {
+      "region": [
+        0.32083333333333336,
+        0.7092592592592593,
+        0.590625,
+        0.7314814814814815
+      ],
+      "template": "ui/stage88/g88_tianyi_target_prompt.png",
+      "max_distance": 0.074
+    },
+    "g88_tianyi_title_before": {
+      "region": [
+        0.45729166666666665,
+        0.22314814814814815,
+        0.5578125,
+        0.2740740740740741
+      ],
+      "template": "ui/stage88/g88_tianyi_title_before.png",
+      "max_distance": 0.078
+    },
+    "g88_tianyi_title_selected": {
+      "region": [
+        0.45729166666666665,
+        0.24074074074074073,
+        0.5578125,
+        0.29074074074074074
+      ],
+      "template": "ui/stage88/g88_tianyi_title_selected.png",
+      "max_distance": 0.085
+    },
+    "g88_zhouyu_defeated": {
+      "region": [
+        0.46510416666666665,
+        0.06296296296296296,
+        0.5375,
+        0.26296296296296295
+      ],
+      "template": "ui/stage88/g88_zhouyu_defeated.png",
+      "max_distance": 0.082
+    },
+    "g88_zhouyu_selected": {
+      "region": [
+        0.43020833333333336,
+        0.0787037037037037,
+        0.4432291666666667,
+        0.287962962962963
+      ],
+      "selected_glow": 0.061
+    },
+    "g88_zhouyu_unselected": {
+      "region": [
+        0.43020833333333336,
+        0.0787037037037037,
+        0.4432291666666667,
+        0.287962962962963
+      ],
+      "unselected_glow": 0.061
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage88/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261202_235302_196cae",
+        "frame": "21_decline_sunce_dying.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "发动天义",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.8036458333333333,
+        0.8601851851851852
+      ],
+      "expect": [
+        "battle_idle",
+        "g88_tianyi_button",
+        "g88_third_ten_ready"
+      ]
+    },
+    {
+      "label": "天义指定正上周瑜",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g88_tianyi_active",
+        "g88_tianyi_target_prompt",
+        "g88_zhouyu_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g88_tianyi_active",
+          "g88_tianyi_target_prompt_before_0026",
+          "g88_zhouyu_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_tianyi_active",
+          "g88_zhouyu_selected",
+          "g88_tianyi_target_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_tianyi_active",
+          "g88_zhouyu_selected",
+          "g88_tianyi_target_prompt_before_0026"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认与周瑜拼点",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g88_tianyi_active",
+        "g88_zhouyu_selected",
+        "g88_tianyi_target_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_tianyi_active",
+          "g88_zhouyu_selected",
+          "g88_tianyi_target_prompt_before_0026"
+        ]
+      ]
+    },
+    {
+      "label": "拼点面板选择己方第3槽黑色10杀",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "slot": 3,
+        "count": 4
+      },
+      "expect": [
+        "g88_tianyi_title_before",
+        "g88_tianyi_confirm_disabled",
+        "g88_third_ten_ready"
+      ],
+      "skip_if": [
+        [
+          "g88_tianyi_title_selected",
+          "g88_tianyi_confirm_active",
+          "g88_ten_in_comparison",
+          "g88_third_ten_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "在拼点面板中央确定，赢过♦3闪",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.5,
+        0.6148148148148148
+      ],
+      "expect": [
+        "g88_tianyi_title_selected",
+        "g88_tianyi_confirm_active",
+        "g88_ten_in_comparison",
+        "g88_third_ten_raised"
+      ]
+    },
+    {
+      "label": "选黑色2杀",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g88_black_two_ready",
+        "g88_black_two_rank",
+        "g88_arrow_after_compare"
+      ]
+    },
+    {
+      "label": "指定右侧界孙策",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g88_slot_2_of_3_raised",
+        "g88_sunce_unselected",
+        "g88_zhouyu_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g88_club_two_raised_settled",
+          "g88_sunce_unselected",
+          "g88_zhouyu_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_slot_2_of_3_raised",
+          "g88_sunce_selected",
+          "g88_zhouyu_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_club_two_raised_settled",
+          "g88_sunce_selected",
+          "g88_zhouyu_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_slot_2_of_3_raised",
+          "g88_sunce_selected",
+          "g88_zhouyu_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_club_two_raised_settled",
+          "g88_sunce_selected",
+          "g88_zhouyu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "指定正上周瑜",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g88_slot_2_of_3_raised",
+        "g88_sunce_selected",
+        "g88_zhouyu_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_club_two_raised_settled",
+          "g88_sunce_selected",
+          "g88_zhouyu_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_slot_2_of_3_raised",
+          "g88_sunce_selected",
+          "g88_zhouyu_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_club_two_raised_settled",
+          "g88_sunce_selected",
+          "g88_zhouyu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认黑色2杀",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g88_slot_2_of_3_raised",
+        "g88_sunce_selected",
+        "g88_zhouyu_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_club_two_raised_settled",
+          "g88_sunce_selected",
+          "g88_zhouyu_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选黑色8杀",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g88_black_eight_ready",
+        "g88_black_eight_rank",
+        "g88_arrow_after_first_slash"
+      ]
+    },
+    {
+      "label": "指定右侧界孙策",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g88_slot_1_of_2_raised",
+        "g88_sunce_unselected",
+        "g88_zhouyu_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g88_black_eight_raised",
+          "g88_sunce_unselected",
+          "g88_zhouyu_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_slot_1_of_2_raised",
+          "g88_sunce_selected",
+          "g88_zhouyu_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_black_eight_raised",
+          "g88_sunce_selected",
+          "g88_zhouyu_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_slot_1_of_2_raised",
+          "g88_sunce_selected",
+          "g88_zhouyu_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_black_eight_raised",
+          "g88_sunce_selected",
+          "g88_zhouyu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "指定正上周瑜",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g88_slot_1_of_2_raised",
+        "g88_sunce_selected",
+        "g88_zhouyu_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_black_eight_raised",
+          "g88_sunce_selected",
+          "g88_zhouyu_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_slot_1_of_2_raised",
+          "g88_sunce_selected",
+          "g88_zhouyu_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_black_eight_raised",
+          "g88_sunce_selected",
+          "g88_zhouyu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认黑色8杀",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g88_slot_1_of_2_raised",
+        "g88_sunce_selected",
+        "g88_zhouyu_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_black_eight_raised",
+          "g88_sunce_selected",
+          "g88_zhouyu_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选♥A万箭齐发",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_idle",
+        "g88_heart_archers_ready"
+      ]
+    },
+    {
+      "label": "确认♥A万箭齐发",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g88_slot_1_of_1_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_heart_archers_raised"
+        ]
+      ]
+    },
+    {
+      "label": "周瑜求桃时取消",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g88_zhouyu_defeated",
+          "battle_idle",
+          "g88_diamond_duel_ready"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    },
+    {
+      "label": "选♦A决斗",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g88_zhouyu_defeated",
+        "g88_diamond_duel_ready"
+      ]
+    },
+    {
+      "label": "指定右侧界孙策",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g88_slot_1_of_3_raised",
+        "g88_zhouyu_defeated",
+        "g88_sunce_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g88_diamond_duel_raised",
+          "g88_zhouyu_defeated",
+          "g88_sunce_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_slot_1_of_3_raised",
+          "g88_zhouyu_defeated",
+          "g88_sunce_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_diamond_duel_confirm_raised",
+          "g88_zhouyu_defeated",
+          "g88_sunce_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♦A决斗",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g88_slot_1_of_3_raised",
+        "g88_zhouyu_defeated",
+        "g88_sunce_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_diamond_duel_confirm_raised",
+          "g88_zhouyu_defeated",
+          "g88_sunce_selected"
+        ]
+      ]
+    },
+    {
+      "label": "确认出♠4雷杀",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g88_slot_1_of_2_raised",
+        "g88_duel_second_slot_present"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_thunder_four_raised_selected",
+          "g88_duel_second_slot_present"
+        ]
+      ]
+    },
+    {
+      "label": "确定最后一张黑色J杀",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g88_slot_1_of_1_raised",
+        "g88_duel_second_slot_empty"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g88_black_jack_raised_selected",
+          "g88_duel_second_slot_empty"
+        ]
+      ]
+    },
+    {
+      "label": "界孙策求桃时取消，若两名反贼都已阵亡则跳过",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g88_sunce_defeated",
+          "g88_zhouyu_defeated"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

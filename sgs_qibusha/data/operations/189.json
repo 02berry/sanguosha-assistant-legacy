@@ -1,0 +1,164 @@
+{
+  "stage": 189,
+  "source": "https://www.bilibili.com/video/BV1vTXDBNEUe/?p=9",
+  "stage_name": "惴惴不安",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "伏皇后",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "cancel",
+      "source_text": "右上忠臣伏完第一次用♠7南蛮入侵，对曹操生效时点取消无懈。等待伏完救起左上的曹操、曹操通过奸雄收下♠7南蛮。涉及己方出杀的提示保留♠9杀，取消。",
+      "source_seconds": [
+        1,
+        9
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待伏完救起左上的曹操、曹操通过奸雄收下♠7南蛮",
+          "evidence": "等待伏完救起左上的曹操、曹操通过奸雄收下♠7南蛮"
+        },
+        {
+          "op": "cancel",
+          "value": "取消",
+          "evidence": "取消"
+        }
+      ],
+      "postcondition": "等待伏完救起左上的曹操、曹操通过奸雄收下♠7南蛮",
+      "unresolved": [
+        {
+          "source_text": "右上忠臣伏完第一次用♠7南蛮入侵",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "对曹操生效时点取消无懈",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "涉及己方出杀的提示保留♠9杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "伏完再用♠K南蛮入侵。对曹操即将生效时出♥A无懈可击。伏皇后自己被南蛮要求出杀时点取消，留下♠9杀。",
+      "source_seconds": [
+        9,
+        13
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥A无懈可击",
+            "target": "曹操即将生效时",
+            "instruction": "对曹操即将生效时出♥A无懈可击"
+          },
+          "evidence": "对曹操即将生效时出♥A无懈可击"
+        },
+        {
+          "op": "cancel",
+          "value": "伏皇后自己被南蛮要求出杀时点取消",
+          "evidence": "伏皇后自己被南蛮要求出杀时点取消"
+        }
+      ],
+      "postcondition": "留下♠9杀",
+      "unresolved": [
+        {
+          "source_text": "伏完再用♠K南蛮入侵",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "曹操回合开始，确认发动惴恐。选♠9杀拼点，赢过曹操的♠7南蛮。让曹操在只可指定自己的状态下结束回合。",
+      "source_seconds": [
+        13,
+        19
+      ],
+      "phase": "prepare",
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认发动惴恐",
+          "evidence": "确认发动惴恐"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♠9杀"
+            ],
+            "instruction": "选♠9杀拼点"
+          },
+          "evidence": "选♠9杀拼点"
+        },
+        {
+          "op": "wait",
+          "value": "让曹操在只可指定自己的状态下结束回合",
+          "evidence": "让曹操在只可指定自己的状态下结束回合"
+        }
+      ],
+      "postcondition": "让曹操在只可指定自己的状态下结束回合",
+      "unresolved": [
+        {
+          "source_text": "曹操回合开始",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "赢过曹操的♠7南蛮",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "己方摸到♦A决斗与♦6杀。先用决斗打左上曹操并等奸雄，再用♦6杀打曹操，取消其求桃并等待通关。",
+      "source_seconds": [
+        19,
+        33
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "决斗",
+            "intent": "用",
+            "instruction": "用决斗打左上曹操并等奸雄",
+            "target": "左上曹操并等奸雄"
+          },
+          "evidence": "先用决斗打左上曹操并等奸雄"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打曹操",
+            "target": "曹操"
+          },
+          "evidence": "再用♦6杀打曹操"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其求桃",
+          "evidence": "取消其求桃并等待通关"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "取消其求桃并等待通关"
+        }
+      ],
+      "postcondition": "己方摸到♦A决斗与♦6杀。等待通关"
+    }
+  ]
+}

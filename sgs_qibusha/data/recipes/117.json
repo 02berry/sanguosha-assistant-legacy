@@ -1,0 +1,1473 @@
+{
+  "stage": 117,
+  "title": "屯田日久",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1iuX8BVEHd/?p=7",
+  "locators": {
+    "g117_answer_diamond6_rank_prompt": {
+      "region": [
+        0.07552083333333333,
+        0.7564814814814815,
+        0.08854166666666667,
+        0.7805555555555556
+      ],
+      "template": "ui/stage117/g117_answer_diamond6_rank_prompt.png",
+      "max_distance": 0.075
+    },
+    "g117_answer_diamond7_rank_prompt": {
+      "region": [
+        0.07552083333333333,
+        0.7564814814814815,
+        0.08854166666666667,
+        0.7805555555555556
+      ],
+      "template": "ui/stage117/g117_answer_diamond7_rank_prompt.png",
+      "max_distance": 0.065
+    },
+    "g117_answer_diamond8_rank_prompt": {
+      "region": [
+        0.07552083333333333,
+        0.7564814814814815,
+        0.08854166666666667,
+        0.7805555555555556
+      ],
+      "template": "ui/stage117/g117_answer_diamond8_rank_prompt.png",
+      "max_distance": 0.075
+    },
+    "g117_club7_panel_second_spadek_prompt": {
+      "region": [
+        0.22239583333333332,
+        0.25925925925925924,
+        0.24322916666666666,
+        0.3194444444444444
+      ],
+      "template": "ui/stage117/g117_club7_panel_second_spadek_prompt.png",
+      "max_distance": 0.051
+    },
+    "g117_club7_settled_rank": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.28958333333333336,
+        0.7972222222222223
+      ],
+      "template": "ui/stage117/club7_settled_rank.png",
+      "max_distance": 0.068
+    },
+    "g117_field_second_card_prompt": {
+      "region": [
+        0.1796875,
+        0.7981481481481482,
+        0.20416666666666666,
+        0.825925925925926
+      ],
+      "min_brightness": 0.55
+    },
+    "g117_field_second_empty_prompt": {
+      "region": [
+        0.1796875,
+        0.7981481481481482,
+        0.20416666666666666,
+        0.825925925925926
+      ],
+      "max_brightness": 0.5
+    },
+    "g117_field_slot_1_of_1_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g117_field_slot_1_of_1_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g117_field_slot_2_of_2_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g117_field_slot_2_of_2_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g117_field_slot_2_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g117_field_slot_2_of_3_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g117_field_spade2_raised": {
+      "hand_template": "ui/stage117/field_spade2_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g117_field_spade2_ready": {
+      "hand_template": "ui/stage117/field_spade2_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g117_field_spade3_raised": {
+      "hand_template": "ui/stage117/field_spade3_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g117_field_spade3_ready": {
+      "hand_template": "ui/stage117/field_spade3_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g117_field_spade4_raised": {
+      "hand_template": "ui/stage117/field_spade4_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g117_field_spade4_ready": {
+      "hand_template": "ui/stage117/field_spade4_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g117_field_third_card_prompt": {
+      "region": [
+        0.28541666666666665,
+        0.7981481481481482,
+        0.30885416666666665,
+        0.8240740740740741
+      ],
+      "min_brightness": 0.67
+    },
+    "g117_field_third_empty_prompt": {
+      "region": [
+        0.28541666666666665,
+        0.7981481481481482,
+        0.30885416666666665,
+        0.8240740740740741
+      ],
+      "max_brightness": 0.64
+    },
+    "g117_invasion_club7_ready": {
+      "hand_template": "ui/stage117/invasion_club7_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.061,
+      "face_distance": 0.078
+    },
+    "g117_invasion_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g117_invasion_first_slot_club7": {
+      "region": [
+        0.12447916666666667,
+        0.26944444444444443,
+        0.20885416666666667,
+        0.3861111111111111
+      ],
+      "template": "ui/stage117/invasion_first_slot_club7.png",
+      "max_distance": 0.067
+    },
+    "g117_invasion_first_slot_spade7": {
+      "region": [
+        0.12447916666666667,
+        0.26944444444444443,
+        0.20885416666666667,
+        0.3861111111111111
+      ],
+      "template": "ui/stage117/invasion_first_slot_spade7.png",
+      "max_distance": 0.067
+    },
+    "g117_invasion_first_slot_spadek": {
+      "region": [
+        0.12447916666666667,
+        0.26944444444444443,
+        0.20885416666666667,
+        0.3861111111111111
+      ],
+      "template": "ui/stage117/invasion_first_slot_spadek.png",
+      "max_distance": 0.067
+    },
+    "g117_invasion_spade7_raised": {
+      "hand_template": "ui/stage117/invasion_spade7_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.061,
+      "face_distance": 0.078
+    },
+    "g117_invasion_spade7_ready": {
+      "hand_template": "ui/stage117/invasion_spade7_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.061,
+      "face_distance": 0.078
+    },
+    "g117_invasion_spadek_ready": {
+      "hand_template": "ui/stage117/invasion_spadek_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g117_jixi_field_prompt": {
+      "region": [
+        0.290625,
+        0.7129629629629629,
+        0.53125,
+        0.7351851851851852
+      ],
+      "template": "ui/stage117/jixi_field_prompt.png",
+      "max_distance": 0.074
+    },
+    "g117_jixi_hand_slot_3_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g117_jixi_hand_slot_4_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g117_jixi_skill": {
+      "region": [
+        0.8307291666666666,
+        0.8777777777777778,
+        0.8802083333333334,
+        0.9305555555555556
+      ],
+      "template": "ui/stage117/jixi_skill.png",
+      "max_distance": 0.086
+    },
+    "g117_native_field_one_count": {
+      "region": [
+        0.884375,
+        0.8435185185185186,
+        0.9333333333333333,
+        0.8722222222222222
+      ],
+      "template": "ui/stage117/g117_native_field_one_count.png",
+      "max_distance": 0.085
+    },
+    "g117_native_jixi_active_button": {
+      "region": [
+        0.7703125,
+        0.8398148148148148,
+        0.8442708333333333,
+        0.8907407407407407
+      ],
+      "template": "ui/stage117/g117_native_jixi_active_button.png",
+      "max_distance": 0.075
+    },
+    "g117_native_jixi_field_prompt": {
+      "region": [
+        0.1625,
+        0.712037037037037,
+        0.33958333333333335,
+        0.725925925925926
+      ],
+      "template": "ui/stage117/g117_native_jixi_field_prompt.png",
+      "max_distance": 0.09
+    },
+    "g117_native_second_invasion_prompt": {
+      "region": [
+        0.3484375,
+        0.7111111111111111,
+        0.5296875,
+        0.7287037037037037
+      ],
+      "template": "ui/stage117/g117_native_second_invasion_prompt.png",
+      "max_distance": 0.085
+    },
+    "g117_native_tuntian_skill_prompt": {
+      "region": [
+        0.22864583333333333,
+        0.7111111111111111,
+        0.47239583333333335,
+        0.725925925925926
+      ],
+      "template": "ui/stage117/g117_native_tuntian_skill_prompt.png",
+      "max_distance": 0.09
+    },
+    "g117_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "g117_picker_slot_1_full": {
+      "region": [
+        0.13177083333333334,
+        0.25462962962962965,
+        0.21770833333333334,
+        0.30185185185185187
+      ],
+      "min_brightness": 0.59
+    },
+    "g117_picker_slot_2_empty": {
+      "region": [
+        0.23385416666666667,
+        0.25462962962962965,
+        0.31979166666666664,
+        0.30185185185185187
+      ],
+      "max_brightness": 0.46
+    },
+    "g117_picker_slot_2_full": {
+      "region": [
+        0.23385416666666667,
+        0.25462962962962965,
+        0.31979166666666664,
+        0.30185185185185187
+      ],
+      "min_brightness": 0.59
+    },
+    "g117_picker_slot_3_empty": {
+      "region": [
+        0.3359375,
+        0.25462962962962965,
+        0.421875,
+        0.30185185185185187
+      ],
+      "max_brightness": 0.46
+    },
+    "g117_picker_slot_3_full": {
+      "region": [
+        0.3359375,
+        0.25462962962962965,
+        0.421875,
+        0.30185185185185187
+      ],
+      "min_brightness": 0.59
+    },
+    "g117_picker_slot_4_empty": {
+      "region": [
+        0.43802083333333336,
+        0.25462962962962965,
+        0.5239583333333333,
+        0.30185185185185187
+      ],
+      "max_brightness": 0.46
+    },
+    "g117_recording_invasion_response_prompt": {
+      "region": [
+        0.3640625,
+        0.7083333333333334,
+        0.5588541666666667,
+        0.7314814814814815
+      ],
+      "template": "ui/stage117/g117_recording_invasion_response_prompt.png",
+      "max_distance": 0.079
+    },
+    "g117_recording_response_green_prompt": {
+      "region": [
+        0.42552083333333335,
+        0.6361111111111111,
+        0.5192708333333333,
+        0.6824074074074075
+      ],
+      "template": "ui/stage117/g117_recording_response_green_prompt.png",
+      "max_distance": 0.09
+    },
+    "g117_response_second_card_prompt": {
+      "region": [
+        0.17760416666666667,
+        0.7712962962962963,
+        0.20572916666666666,
+        0.8203703703703704
+      ],
+      "min_brightness": 0.55
+    },
+    "g117_response_second_slot_empty_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.8407407407407408,
+        0.21041666666666667,
+        0.8925925925925926
+      ],
+      "max_brightness": 0.38
+    },
+    "g117_response_slot_1_of_1": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g117_response_slot_1_of_2": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g117_response_slot_1_of_3": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g117_slot_3_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g117_slot_3_of_4_raised": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 4
+      }
+    },
+    "g117_slot_3_of_5_raised": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 5
+      }
+    },
+    "g117_snatch_suit_rank_13_prompt": {
+      "region": [
+        0.11875,
+        0.25925925925925924,
+        0.140625,
+        0.3194444444444444
+      ],
+      "template": "ui/stage117/g117_snatch_suit_rank_13_prompt.png",
+      "max_distance": 0.052
+    },
+    "g117_snatch_suit_rank_17_prompt": {
+      "region": [
+        0.11875,
+        0.25925925925925924,
+        0.140625,
+        0.3194444444444444
+      ],
+      "template": "ui/stage117/g117_snatch_suit_rank_17_prompt.png",
+      "max_distance": 0.052
+    },
+    "g117_snatch_suit_rank_9_prompt": {
+      "region": [
+        0.11875,
+        0.25925925925925924,
+        0.140625,
+        0.3194444444444444
+      ],
+      "template": "ui/stage117/g117_snatch_suit_rank_9_prompt.png",
+      "max_distance": 0.052
+    },
+    "g117_snatch_title": {
+      "region": [
+        0.421875,
+        0.15648148148148147,
+        0.5729166666666666,
+        0.17777777777777778
+      ],
+      "template": "ui/stage117/snatch_title.png",
+      "max_distance": 0.072
+    },
+    "g117_spadek_settled_rank": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.28958333333333336,
+        0.7972222222222223
+      ],
+      "template": "ui/stage117/spadek_settled_rank.png",
+      "max_distance": 0.068
+    },
+    "g117_tuntian_prompt": {
+      "region": [
+        0.41770833333333335,
+        0.7129629629629629,
+        0.540625,
+        0.7324074074074074
+      ],
+      "template": "ui/stage117/tuntian_prompt.png",
+      "max_distance": 0.074
+    },
+    "g117_weiyan_dead": {
+      "region": [
+        0.28489583333333335,
+        0.05648148148148148,
+        0.35885416666666664,
+        0.29814814814814816
+      ],
+      "template": "ui/stage117/weiyan_dead.png",
+      "max_distance": 0.077
+    },
+    "g117_weiyan_dying_prompt": {
+      "region": [
+        0.36770833333333336,
+        0.7111111111111111,
+        0.5677083333333334,
+        0.7342592592592593
+      ],
+      "template": "ui/stage117/g117_weiyan_dying_prompt.png",
+      "max_distance": 0.068
+    },
+    "g117_west_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.34010416666666665,
+          0.10185185185185185,
+          0.37916666666666665,
+          0.22314814814814815
+        ]
+      }
+    },
+    "g117_zhurong_clear": {
+      "region": [
+        0.5989583333333334,
+        0.3287037037037037,
+        0.6901041666666666,
+        0.35833333333333334
+      ],
+      "unselected_glow": 0.045
+    },
+    "g117_zhurong_glow": {
+      "region": [
+        0.5989583333333334,
+        0.3287037037037037,
+        0.6901041666666666,
+        0.35833333333333334
+      ],
+      "selected_glow": 0.045
+    },
+    "g117_zhurong_selected": {
+      "region": [
+        0.73125,
+        0.08518518518518518,
+        0.7432291666666667,
+        0.27037037037037037
+      ],
+      "template": "ui/stage117/zhurong_selected.png",
+      "max_distance": 0.075
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage117/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_025555_716e0b",
+        "frame": "24_decline_rescue.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "第1次南蛮入侵，确认自动抬起的♦6杀",
+      "timeout": 15,
+      "settle": 0.18,
+      "unless": [
+        "g117_native_field_one_count"
+      ],
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g117_native_second_invasion_prompt",
+        "g117_response_slot_1_of_3",
+        "g117_answer_diamond6_rank_prompt",
+        "g117_response_second_card_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g117_recording_invasion_response_prompt",
+          "g117_answer_diamond6_rank_prompt",
+          "g117_response_second_card_prompt"
+        ],
+        [
+          "g117_recording_response_green_prompt",
+          "guide_cancel",
+          "g117_recording_invasion_response_prompt",
+          "g117_answer_diamond6_rank_prompt",
+          "g117_response_second_card_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "第1次确认屯田，等待黑色杀判定",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g117_native_tuntian_skill_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g117_tuntian_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g117_tuntian_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g117_native_second_invasion_prompt",
+          "g117_response_slot_1_of_2",
+          "g117_answer_diamond7_rank_prompt",
+          "g117_native_field_one_count",
+          "g117_response_second_card_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第2次南蛮入侵，确认自动抬起的♦7杀",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g117_native_second_invasion_prompt",
+        "g117_response_slot_1_of_2",
+        "g117_answer_diamond7_rank_prompt",
+        "g117_native_field_one_count",
+        "g117_response_second_card_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g117_recording_invasion_response_prompt",
+          "g117_answer_diamond7_rank_prompt",
+          "g117_response_second_card_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "第2次确认屯田，等待黑色杀判定",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g117_native_tuntian_skill_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g117_tuntian_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g117_tuntian_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g117_native_second_invasion_prompt",
+          "g117_response_slot_1_of_1",
+          "g117_answer_diamond8_rank_prompt",
+          "g117_response_second_slot_empty_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第3次南蛮入侵，确认自动抬起的♦8杀",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g117_native_second_invasion_prompt",
+        "g117_response_slot_1_of_1",
+        "g117_answer_diamond8_rank_prompt",
+        "g117_response_second_slot_empty_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g117_recording_invasion_response_prompt",
+          "g117_answer_diamond8_rank_prompt",
+          "g117_response_second_slot_empty_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "第3次确认屯田，等待黑色杀判定",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g117_native_tuntian_skill_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g117_tuntian_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g117_tuntian_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "g117_native_jixi_active_button"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第1次发动急袭，展开田牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.8083333333333333,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g117_native_jixi_active_button"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "g117_jixi_skill"
+        ],
+        [
+          "battle_idle",
+          "g117_jixi_skill"
+        ]
+      ]
+    },
+    {
+      "label": "选择黑色3杀的田",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g117_native_jixi_field_prompt",
+        "g117_field_slot_2_of_3_ready",
+        "g117_field_third_card_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_spade3_ready",
+          "g117_field_third_card_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "急袭选田后仍未选中时点右上祝融",
+      "timeout": 15,
+      "settle": 0.08,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g117_native_jixi_field_prompt",
+        "g117_field_slot_2_of_3_raised",
+        "g117_zhurong_clear",
+        "g117_field_third_card_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_spade3_raised",
+          "g117_zhurong_clear",
+          "g117_field_third_card_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g117_native_jixi_field_prompt",
+          "g117_field_slot_2_of_3_raised",
+          "g117_zhurong_glow",
+          "g117_field_third_card_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_slot_2_of_3_raised",
+          "g117_zhurong_glow",
+          "g117_field_third_card_prompt",
+          "g117_field_third_card_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_spade3_raised",
+          "g117_zhurong_selected",
+          "g117_field_third_card_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认视为顺手牵羊并指定已自动选中的祝融",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g117_native_jixi_field_prompt",
+        "g117_field_slot_2_of_3_raised",
+        "g117_zhurong_glow",
+        "g117_field_third_card_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_slot_2_of_3_raised",
+          "g117_zhurong_glow",
+          "g117_field_third_card_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_spade3_raised",
+          "g117_zhurong_selected",
+          "g117_field_third_card_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "从祝融手牌最左槽取得南蛮入侵",
+      "timeout": 15,
+      "settle": 0.18,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 3
+      },
+      "expect": [
+        "g117_picker_countdown",
+        "guide_snatch_title",
+        "g117_picker_slot_3_full",
+        "g117_picker_slot_4_empty"
+      ],
+      "expect_any": [
+        [
+          "g117_picker_countdown",
+          "g117_snatch_title",
+          "g117_invasion_first_slot_spade7",
+          "g117_snatch_suit_rank_9_prompt"
+        ],
+        [
+          "g117_snatch_title",
+          "g117_invasion_first_slot_spade7",
+          "g117_snatch_suit_rank_9_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "第2次发动急袭，展开田牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.8083333333333333,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g117_native_jixi_active_button",
+        "g117_jixi_hand_slot_3_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "g117_jixi_skill",
+          "g117_invasion_spade7_ready"
+        ],
+        [
+          "battle_idle",
+          "g117_jixi_skill",
+          "g117_invasion_spade7_ready"
+        ]
+      ]
+    },
+    {
+      "label": "选择黑色4杀的田",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g117_native_jixi_field_prompt",
+        "g117_field_slot_2_of_2_ready",
+        "g117_field_third_empty_prompt",
+        "g117_field_second_card_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_spade4_ready",
+          "g117_field_third_empty_prompt",
+          "g117_field_second_card_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "急袭选田后仍未选中时点右上祝融",
+      "timeout": 15,
+      "settle": 0.08,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g117_native_jixi_field_prompt",
+        "g117_field_slot_2_of_2_raised",
+        "g117_zhurong_clear",
+        "g117_field_third_empty_prompt",
+        "g117_field_second_card_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_spade4_raised",
+          "g117_zhurong_clear",
+          "g117_field_third_empty_prompt",
+          "g117_field_second_card_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g117_native_jixi_field_prompt",
+          "g117_field_slot_2_of_2_raised",
+          "g117_zhurong_glow",
+          "g117_field_third_empty_prompt",
+          "g117_field_second_card_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_slot_2_of_2_raised",
+          "g117_zhurong_glow",
+          "g117_field_third_empty_prompt",
+          "g117_field_second_card_prompt",
+          "g117_field_third_empty_prompt",
+          "g117_field_second_card_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_spade4_raised",
+          "g117_zhurong_selected",
+          "g117_field_third_empty_prompt",
+          "g117_field_second_card_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认视为顺手牵羊并指定已自动选中的祝融",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g117_native_jixi_field_prompt",
+        "g117_field_slot_2_of_2_raised",
+        "g117_zhurong_glow",
+        "g117_field_third_empty_prompt",
+        "g117_field_second_card_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_slot_2_of_2_raised",
+          "g117_zhurong_glow",
+          "g117_field_third_empty_prompt",
+          "g117_field_second_card_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_spade4_raised",
+          "g117_zhurong_selected",
+          "g117_field_third_empty_prompt",
+          "g117_field_second_card_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "从祝融手牌最左槽取得南蛮入侵",
+      "timeout": 15,
+      "settle": 0.18,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 2
+      },
+      "expect": [
+        "g117_picker_countdown",
+        "guide_snatch_title",
+        "g117_picker_slot_2_full",
+        "g117_picker_slot_3_empty"
+      ],
+      "expect_any": [
+        [
+          "g117_picker_countdown",
+          "g117_snatch_title",
+          "g117_invasion_first_slot_club7",
+          "g117_snatch_suit_rank_13_prompt",
+          "g117_club7_panel_second_spadek_prompt"
+        ],
+        [
+          "g117_snatch_title",
+          "g117_invasion_first_slot_club7",
+          "g117_snatch_suit_rank_13_prompt",
+          "g117_club7_panel_second_spadek_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "第3次发动急袭，展开田牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.8083333333333333,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g117_native_jixi_active_button",
+        "g117_jixi_hand_slot_4_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "g117_jixi_skill",
+          "g117_invasion_spade7_ready",
+          "g117_invasion_club7_ready"
+        ],
+        [
+          "battle_idle",
+          "g117_jixi_skill",
+          "g117_invasion_spade7_ready",
+          "g117_invasion_club7_ready"
+        ]
+      ]
+    },
+    {
+      "label": "选择黑色2杀的田",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g117_native_jixi_field_prompt",
+        "g117_field_slot_1_of_1_ready",
+        "g117_field_second_empty_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_spade2_ready",
+          "g117_field_second_empty_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "急袭选田后仍未选中时点右上祝融",
+      "timeout": 15,
+      "settle": 0.08,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g117_native_jixi_field_prompt",
+        "g117_field_slot_1_of_1_raised",
+        "g117_zhurong_clear",
+        "g117_field_second_empty_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_spade2_raised",
+          "g117_zhurong_clear",
+          "g117_field_second_empty_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g117_native_jixi_field_prompt",
+          "g117_field_slot_1_of_1_raised",
+          "g117_zhurong_glow",
+          "g117_field_second_empty_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_slot_1_of_1_raised",
+          "g117_zhurong_glow",
+          "g117_field_second_empty_prompt",
+          "g117_field_second_empty_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_spade2_raised",
+          "g117_zhurong_selected",
+          "g117_field_second_empty_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认视为顺手牵羊并指定已自动选中的祝融",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g117_native_jixi_field_prompt",
+        "g117_field_slot_1_of_1_raised",
+        "g117_zhurong_glow",
+        "g117_field_second_empty_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_slot_1_of_1_raised",
+          "g117_zhurong_glow",
+          "g117_field_second_empty_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g117_jixi_field_prompt",
+          "g117_field_spade2_raised",
+          "g117_zhurong_selected",
+          "g117_field_second_empty_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "从祝融手牌最左槽取得南蛮入侵",
+      "timeout": 15,
+      "settle": 0.18,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "g117_picker_countdown",
+        "guide_snatch_title",
+        "g117_picker_slot_1_full",
+        "g117_picker_slot_2_empty"
+      ],
+      "expect_any": [
+        [
+          "g117_picker_countdown",
+          "g117_snatch_title",
+          "g117_invasion_first_slot_spadek",
+          "g117_snatch_suit_rank_17_prompt"
+        ],
+        [
+          "g117_snatch_title",
+          "g117_invasion_first_slot_spadek",
+          "g117_snatch_suit_rank_17_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选第1张南蛮入侵",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 3,
+        "count": 5
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g117_invasion_spade7_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g117_invasion_spade7_ready"
+        ]
+      ]
+    },
+    {
+      "label": "确认使用第1张南蛮入侵，祝融由巨象免疫",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g117_slot_3_of_5_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g117_invasion_spade7_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选第2张南蛮入侵",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 3,
+        "count": 4
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g117_invasion_club7_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g117_invasion_club7_ready"
+        ]
+      ]
+    },
+    {
+      "label": "确认使用第2张南蛮入侵，祝融由巨象免疫",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g117_slot_3_of_4_raised"
+      ],
+      "expect_any": [
+        [
+          "g117_invasion_confirm",
+          "g117_club7_settled_rank"
+        ]
+      ]
+    },
+    {
+      "label": "选第3张南蛮入侵",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g117_invasion_spadek_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g117_invasion_spadek_ready"
+        ]
+      ]
+    },
+    {
+      "label": "确认使用第3张南蛮入侵，祝融由巨象免疫",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g117_slot_3_of_3_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g117_spadek_settled_rank"
+        ]
+      ]
+    },
+    {
+      "label": "取消魏延求桃，等待胜利",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g117_west_dying_response"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g117_weiyan_dying_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g117_weiyan_dying_prompt"
+        ]
+      ],
+      "skip_if": [
+        "g117_weiyan_dead"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g117_field_spade2_raised",
+    "g117_field_spade2_ready",
+    "g117_field_spade3_raised",
+    "g117_field_spade3_ready",
+    "g117_field_spade4_raised",
+    "g117_field_spade4_ready",
+    "g117_invasion_club7_ready",
+    "g117_invasion_spade7_raised",
+    "g117_invasion_spade7_ready",
+    "g117_invasion_spadek_ready"
+  ]
+}

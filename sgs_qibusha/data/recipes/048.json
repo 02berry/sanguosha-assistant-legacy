@@ -1,0 +1,505 @@
+{
+  "stage": 48,
+  "title": "倾国佳丽",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1EPg56AES1/?p=1",
+  "locators": {
+    "g48_incoming_slash_d7": {
+      "region": [
+        0.46041666666666664,
+        0.40555555555555556,
+        0.5348958333333333,
+        0.4675925925925926
+      ],
+      "template": "ui/stage48/incoming_slash_d7.png",
+      "max_distance": 0.085
+    },
+    "g48_dodge_request": {
+      "region": [
+        0.33541666666666664,
+        0.7111111111111111,
+        0.6494791666666667,
+        0.7314814814814815
+      ],
+      "template": "ui/stage48/dodge_request.png",
+      "max_distance": 0.109
+    },
+    "g48_qingguo_skill": {
+      "region": [
+        0.7677083333333333,
+        0.8398148148148148,
+        0.8432291666666667,
+        0.8907407407407407
+      ],
+      "template": "ui/stage48/qingguo_skill.png",
+      "max_distance": 0.11
+    },
+    "g48_qingguo_enabled": {
+      "region": [
+        0.7583333333333333,
+        0.8277777777777777,
+        0.8526041666666667,
+        0.9
+      ],
+      "template": "ui/stage48/qingguo_enabled.png",
+      "max_distance": 0.112
+    },
+    "g48_nullification_club_q_ready": {
+      "hand_template": "ui/stage48/nullification_club_q_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g48_nullification_converted_jink": {
+      "template": "ui/stage48/g48_nullification_converted_jink_official.png",
+      "max_distance": 0.084,
+      "region": [
+        0.2796875,
+        0.8324074074074074,
+        0.34375,
+        0.8851851851851852
+      ]
+    },
+    "g48_luoshen_start": {
+      "region": [
+        0.32135416666666666,
+        0.7129629629629629,
+        0.6770833333333334,
+        0.7361111111111112
+      ],
+      "template": "ui/stage48/luoshen_start.png",
+      "max_distance": 0.103
+    },
+    "g48_luoshen_title": {
+      "region": [
+        0.4630208333333333,
+        0.1712962962962963,
+        0.5463541666666667,
+        0.21944444444444444
+      ],
+      "template": "ui/stage48/luoshen_title.png",
+      "max_distance": 0.079
+    },
+    "g48_luoshen_continue_confirm": {
+      "region": [
+        0.44583333333333336,
+        0.5314814814814814,
+        0.5526041666666667,
+        0.5925925925925926
+      ],
+      "template": "ui/stage48/luoshen_continue_confirm.png",
+      "max_distance": 0.086
+    },
+    "g48_judged_sword_spade6": {
+      "region": [
+        0.47708333333333336,
+        0.26944444444444443,
+        0.5630208333333333,
+        0.32592592592592595
+      ],
+      "template": "ui/stage48/judged_sword_spade6.png",
+      "max_distance": 0.086
+    },
+    "g48_sword_spade6_ready": {
+      "hand_template": "ui/stage48/sword_spade6_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g48_sword_spade6_raised": {
+      "hand_template": "ui/stage48/sword_spade6_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g48_slash_club2_ready": {
+      "hand_template": "ui/stage48/slash_club2_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g48_sword_equipped": {
+      "region": [
+        0.8880208333333334,
+        0.8907407407407407,
+        0.9838541666666667,
+        0.9222222222222223
+      ],
+      "template": "ui/stage48/sword_equipped.png",
+      "max_distance": 0.096
+    },
+    "g48_daqiao_one_hand": {
+      "region": [
+        0.440625,
+        0.2935185185185185,
+        0.4609375,
+        0.33425925925925926
+      ],
+      "template": "ui/stage48/daqiao_one_hand.png",
+      "max_distance": 0.092
+    },
+    "g48_daqiao_no_hand": {
+      "region": [
+        0.44375,
+        0.2962962962962963,
+        0.4552083333333333,
+        0.33425925925925926
+      ],
+      "template": "ui/stage48/daqiao_no_hand_official.png",
+      "max_distance": 0.074
+    },
+    "g48_daqiao_target": {
+      "region": [
+        0.4375,
+        0.06851851851851852,
+        0.4578125,
+        0.14814814814814814
+      ],
+      "template": "ui/stage48/daqiao_target.png",
+      "max_distance": 0.084
+    },
+    "g48_daqiao_selected": {
+      "region": [
+        0.4265625,
+        0.11481481481481481,
+        0.4401041666666667,
+        0.19907407407407407
+      ],
+      "selected_glow": 0.065
+    },
+    "g48_dismantle_club3_ready": {
+      "hand_template": "ui/stage48/dismantle_club3_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g48_dismantle_title": {
+      "region": [
+        0.42864583333333334,
+        0.15925925925925927,
+        0.5703125,
+        0.21388888888888888
+      ],
+      "template": "ui/stage48/dismantle_title.png",
+      "max_distance": 0.085
+    },
+    "g48_dismantle_heartk_jink": {
+      "region": [
+        0.12916666666666668,
+        0.2564814814814815,
+        0.22135416666666666,
+        0.3277777777777778
+      ],
+      "template": "ui/stage48/dismantle_heartk_jink.png",
+      "max_distance": 0.078
+    },
+    "g48_dismantle_spade2_vine": {
+      "region": [
+        0.23489583333333333,
+        0.5064814814814815,
+        0.32395833333333335,
+        0.5861111111111111
+      ],
+      "template": "ui/stage48/dismantle_spade2_vine.png",
+      "max_distance": 0.074
+    },
+    "g48_crossbow_club_a_ready": {
+      "hand_template": "ui/stage48/crossbow_club_a_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g48_crossbow_club_a_raised": {
+      "hand_template": "ui/stage48/crossbow_club_a_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g48_fire_heart4_ready": {
+      "hand_template": "ui/stage48/fire_heart4_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g48_fire_heart4_raised": {
+      "hand_template": "ui/stage48/fire_heart4_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g48_thunder_spade4_ready": {
+      "hand_template": "ui/stage48/thunder_spade4_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g48_thunder_spade4_raised": {
+      "hand_template": "ui/stage48/thunder_spade4_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g48_daqiao_dying": {
+      "region": [
+        0.35572916666666665,
+        0.7138888888888889,
+        0.6333333333333333,
+        0.7342592592592593
+      ],
+      "template": "ui/stage48/daqiao_dying.png",
+      "max_distance": 0.107
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "方块7杀点名甄姬，点倾国",
+      "expect": [
+        "battle_disabled_confirm",
+        "g48_incoming_slash_d7",
+        "g48_dodge_request",
+        "g48_qingguo_skill"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "tap": "g48_qingguo_skill"
+    },
+    {
+      "label": "倾国中选择梅花Q无懈可击",
+      "expect": [
+        "battle_disabled_confirm",
+        "g48_incoming_slash_d7",
+        "g48_qingguo_enabled",
+        "g48_nullification_club_q_ready"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "tap": "g48_nullification_club_q_ready"
+    },
+    {
+      "label": "确认使用梅花Q无懈转换成的闪",
+      "expect": [
+        "battle_active_confirm",
+        "g48_nullification_converted_jink",
+        "g48_incoming_slash_d7"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "甄姬准备阶段确认洛神",
+      "expect": [
+        "battle_active_confirm",
+        "g48_luoshen_start"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g48_sword_spade6_ready",
+          "g48_fire_heart4_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "黑桃6青釭剑黑判，点面板内确定继续",
+      "expect": [
+        "g48_luoshen_title",
+        "g48_judged_sword_spade6",
+        "g48_luoshen_continue_confirm"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "tap": "g48_luoshen_continue_confirm",
+      "skip_if": [
+        [
+          "battle_idle",
+          "g48_sword_spade6_ready",
+          "g48_fire_heart4_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "乐不思蜀判定无效，点黑桃6青釭剑",
+      "expect": [
+        "battle_idle",
+        "g48_sword_spade6_ready"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "tap": "g48_sword_spade6_ready"
+    },
+    {
+      "label": "确认装备黑桃6青釭剑",
+      "expect": [
+        "battle_active_confirm",
+        "g48_sword_spade6_raised"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "把梅花2杀拖向正上界大乔，逼出一张闪",
+      "expect": [
+        "battle_idle",
+        "g48_sword_equipped",
+        "g48_slash_club2_ready",
+        "g48_daqiao_target"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "swipe": {
+        "start": "g48_slash_club2_ready",
+        "end": [
+          0.5,
+          0.1574074074074074
+        ],
+        "milliseconds": 350
+      }
+    },
+    {
+      "label": "把梅花3过河拆桥拖向界大乔",
+      "expect": [
+        "battle_idle",
+        "g48_daqiao_one_hand",
+        "g48_dismantle_club3_ready",
+        "g48_sword_equipped"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "swipe": {
+        "start": "g48_dismantle_club3_ready",
+        "end": [
+          0.5,
+          0.1574074074074074
+        ],
+        "milliseconds": 350
+      }
+    },
+    {
+      "label": "点上排红桃K闪，保留装在下排的藤甲",
+      "expect": [
+        "g48_dismantle_title",
+        "g48_dismantle_heartk_jink",
+        "g48_dismantle_spade2_vine"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "tap": [
+        0.17447916666666666,
+        0.3611111111111111
+      ]
+    },
+    {
+      "label": "选择梅花A诸葛连弩",
+      "expect": [
+        "battle_idle",
+        "g48_daqiao_no_hand",
+        "g48_crossbow_club_a_ready"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "tap": "g48_crossbow_club_a_ready"
+    },
+    {
+      "label": "确认用诸葛连弩换下青釭剑",
+      "expect": [
+        "battle_active_confirm",
+        "g48_crossbow_club_a_raised"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择红桃4火杀",
+      "expect": [
+        "battle_idle",
+        "g48_fire_heart4_ready",
+        "g48_daqiao_no_hand"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "tap": "g48_fire_heart4_ready"
+    },
+    {
+      "label": "确认红桃4火杀，藤甲使伤害加一",
+      "expect": [
+        "battle_active_confirm",
+        "g48_fire_heart4_raised",
+        "g48_daqiao_selected"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择黑桃4雷杀",
+      "expect": [
+        "battle_idle",
+        "g48_thunder_spade4_ready"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "tap": "g48_thunder_spade4_ready"
+    },
+    {
+      "label": "确认黑桃4雷杀击杀界大乔",
+      "expect": [
+        "battle_active_confirm",
+        "g48_thunder_spade4_raised",
+        "g48_daqiao_selected"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "只在界大乔濒死求1桃时取消救援",
+      "expect": [
+        "battle_disabled_confirm",
+        "g48_daqiao_dying",
+        "guide_cancel"
+      ],
+      "settle": 0.18,
+      "timeout": 23,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ]
+    }
+  ]
+}

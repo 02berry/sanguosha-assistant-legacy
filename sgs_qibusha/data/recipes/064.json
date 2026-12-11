@@ -1,0 +1,261 @@
+{
+  "stage": 64,
+  "title": "兄弟之战",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1jdXpBZEms/?p=4",
+  "locators": {
+    "g64_dismantle_panel": {
+      "template": "ui/stage64/g64_dismantle_panel.png",
+      "region": [
+        0.421875,
+        0.1537037037037037,
+        0.6015625,
+        0.2064814814814815
+      ],
+      "max_distance": 0.09
+    },
+    "g64_jink_heart_slot1": {
+      "region": [
+        0.12708333333333333,
+        0.25277777777777777,
+        0.1453125,
+        0.32314814814814813
+      ],
+      "template": "ui/stage64/g64_jink_heart_slot1_native_0026.png",
+      "max_distance": 0.065
+    },
+    "g64_jink_diamond_slot2": {
+      "region": [
+        0.23020833333333332,
+        0.25277777777777777,
+        0.25,
+        0.32314814814814813
+      ],
+      "template": "ui/stage64/g64_jink_diamond_slot2_native_0026.png",
+      "max_distance": 0.065
+    },
+    "g64_jink_diamond_slot1": {
+      "template": "ui/stage64/g64_jink_diamond_slot1.png",
+      "region": [
+        0.11979166666666667,
+        0.25925925925925924,
+        0.13802083333333334,
+        0.32407407407407407
+      ],
+      "max_distance": 0.026
+    },
+    "g64_yuanshao_rescue": {
+      "template": "ui/stage64/g64_yuanshao_rescue.png",
+      "region": [
+        0.36666666666666664,
+        0.7101851851851851,
+        0.5447916666666667,
+        0.7305555555555555
+      ],
+      "max_distance": 0.09
+    },
+    "g64_dismantle_heart_q_ready": {
+      "hand_template": "ui/stage64/g64_dismantle_heart_q.png",
+      "hand_state": "ready",
+      "rank_distance": 0.043,
+      "face_distance": 0.062
+    },
+    "g64_dismantle_heart_q_raised": {
+      "hand_template": "ui/stage64/g64_dismantle_heart_q.png",
+      "hand_state": "raised",
+      "rank_distance": 0.043,
+      "face_distance": 0.062
+    },
+    "g64_dismantle_club_3_ready": {
+      "hand_template": "ui/stage64/g64_dismantle_club_3.png",
+      "hand_state": "ready",
+      "rank_distance": 0.043,
+      "face_distance": 0.062
+    },
+    "g64_dismantle_club_3_raised": {
+      "hand_template": "ui/stage64/g64_dismantle_club_3.png",
+      "hand_state": "raised",
+      "rank_distance": 0.043,
+      "face_distance": 0.062
+    },
+    "g64_jink_diamond_slot1_native_0231": {
+      "region": [
+        0.12864583333333332,
+        0.2537037037037037,
+        0.22083333333333333,
+        0.35185185185185186
+      ],
+      "template": "ui/stage64/g64_jink_diamond_slot1_native_0231.png",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "选择红桃Q过河拆桥；单目标自动选中袁绍",
+      "expect": [
+        "battle_idle",
+        "g64_dismantle_heart_q_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g64_dismantle_heart_q_ready"
+    },
+    {
+      "label": "核对袁绍被选中，确认红桃Q过河拆桥",
+      "expect": [
+        "battle_active_confirm",
+        "g64_dismantle_heart_q_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "点过河拆桥面板第一格红桃2闪",
+      "expect": [
+        "g64_dismantle_panel",
+        "g64_jink_heart_slot1",
+        "g64_jink_diamond_slot2"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.16979166666666667,
+        0.36574074074074076
+      ]
+    },
+    {
+      "label": "选择梅花3过河拆桥",
+      "expect": [
+        "battle_idle",
+        "g64_dismantle_club_3_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g64_dismantle_club_3_ready"
+    },
+    {
+      "label": "核对袁绍被选中，确认梅花3过河拆桥",
+      "expect": [
+        "battle_active_confirm",
+        "g64_dismantle_club_3_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "点过河拆桥面板第一格方块2闪",
+      "expect": [
+        "g64_dismantle_panel",
+        "g64_jink_diamond_slot1"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.16979166666666667,
+        0.36574074074074076
+      ],
+      "expect_any": [
+        [
+          "g64_dismantle_panel",
+          "g64_jink_diamond_slot1_native_0231"
+        ]
+      ]
+    },
+    {
+      "label": "选择方块9酒",
+      "expect": [
+        "battle_idle",
+        "card_wine_diamond_9_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "card_wine_diamond_9_ready"
+    },
+    {
+      "label": "确认方块9酒",
+      "expect": [
+        "battle_active_confirm",
+        "card_wine_diamond_9_raised"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选方块6杀，自动指定袁绍",
+      "expect": [
+        "battle_idle",
+        "card_slash_diamond_6_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "card_slash_diamond_6_ready"
+    },
+    {
+      "label": "确认酒后用方块6杀攻击袁绍",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "仅在袁绍濒死提示中取消，保留方块Q桃",
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g64_yuanshao_rescue"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [
+    "g64_dismantle_club_3_raised",
+    "g64_dismantle_club_3_ready",
+    "g64_dismantle_heart_q_raised",
+    "g64_dismantle_heart_q_ready"
+  ]
+}

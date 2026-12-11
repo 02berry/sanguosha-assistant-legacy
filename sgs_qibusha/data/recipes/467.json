@@ -1,0 +1,524 @@
+{
+  "stage": 467,
+  "title": "三连击",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=67",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g467_club2_opening": {
+      "region": [
+        0.2713541666666667,
+        0.7648148148148148,
+        0.35,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_club_2.png",
+      "max_distance": 0.083
+    },
+    "g467_opening_dim_shensu": {
+      "region": [
+        0.075,
+        0.762962962962963,
+        0.15364583333333334,
+        0.8324074074074074
+      ],
+      "template": "ui/stage467/g467_opening_dim_shensu.png",
+      "max_distance": 0.067
+    },
+    "g467_renwang_in_panel": {
+      "region": [
+        0.215625,
+        0.49444444444444446,
+        0.3182291666666667,
+        0.7342592592592593
+      ],
+      "template": "ui/stage467/g467_renwang_in_panel.png",
+      "max_distance": 0.106
+    },
+    "g467_second_slot_empty": {
+      "region": [
+        0.17864583333333334,
+        0.7620370370370371,
+        0.25,
+        0.8240740740740741
+      ],
+      "template": "ui/stage467/g467_second_slot_empty.png",
+      "max_distance": 0.09
+    },
+    "g467_shensu_first_offer": {
+      "region": [
+        0.20885416666666667,
+        0.7037037037037037,
+        0.78125,
+        0.7472222222222222
+      ],
+      "template": "ui/stage467/g467_shensu_first_offer.png",
+      "max_distance": 0.105
+    },
+    "g467_shensu_first_offer_step2_0231": {
+      "region": [
+        0.2578125,
+        0.7175925925925926,
+        0.7380208333333333,
+        0.7435185185185185
+      ],
+      "template": "ui/stage467/g467_shensu_first_offer_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g467_shensu_second_offer": {
+      "region": [
+        0.20833333333333334,
+        0.7,
+        0.78125,
+        0.7453703703703703
+      ],
+      "template": "ui/stage467/g467_shensu_second_offer.png",
+      "max_distance": 0.106
+    },
+    "g467_slash_club2_ready": {
+      "region": [
+        0.2713541666666667,
+        0.7648148148148148,
+        0.35,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_club_2.png",
+      "max_distance": 0.083
+    },
+    "g467_slash_club2_selected": {
+      "region": [
+        0.2713541666666667,
+        0.75,
+        0.35,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_slash_club_2.png",
+      "max_distance": 0.083
+    },
+    "g467_slash_diamond6_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.083
+    },
+    "g467_slash_diamond6_selected": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.083
+    },
+    "g467_slash_diamond7_ready": {
+      "region": [
+        0.178125,
+        0.7648148148148148,
+        0.25677083333333334,
+        0.8407407407407408
+      ],
+      "template": "ui/stage467/g467_slash_diamond7_ready.png",
+      "max_distance": 0.091
+    },
+    "g467_slash_diamond7_selected": {
+      "region": [
+        0.178125,
+        0.75,
+        0.25677083333333334,
+        0.825925925925926
+      ],
+      "template": "ui/stage467/g467_slash_diamond7_selected.png",
+      "max_distance": 0.091
+    },
+    "g467_sunce_last_slash_selected": {
+      "region": [
+        0.4427083333333333,
+        0.3296296296296296,
+        0.5651041666666666,
+        0.34814814814814815
+      ],
+      "template": "ui/stage467/g467_sunce_last_slash_selected.png",
+      "max_distance": 0.067
+    },
+    "g467_sunce_rescue": {
+      "region": [
+        0.3453125,
+        0.7055555555555556,
+        0.5760416666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage467/g467_sunce_rescue.png",
+      "max_distance": 0.097
+    },
+    "g467_sunce_selected": {
+      "region": [
+        0.4739583333333333,
+        0.3296296296296296,
+        0.5286458333333334,
+        0.3472222222222222
+      ],
+      "selected_glow": 0.115
+    },
+    "g467_third_slot_empty_after_club2": {
+      "region": [
+        0.28177083333333336,
+        0.7620370370370371,
+        0.35260416666666666,
+        0.8185185185185185
+      ],
+      "template": "ui/stage467/g467_third_slot_empty_after_club2.png",
+      "max_distance": 0.078
+    },
+    "g467_tiaoxin_button": {
+      "region": [
+        0.7557291666666667,
+        0.8388888888888889,
+        0.8484375,
+        0.9120370370370371
+      ],
+      "template": "ui/stage467/g467_tiaoxin_button.png",
+      "max_distance": 0.088
+    },
+    "g467_tiaoxin_button_active": {
+      "region": [
+        0.7557291666666667,
+        0.8388888888888889,
+        0.8484375,
+        0.9120370370370371
+      ],
+      "template": "ui/stage467/g467_tiaoxin_button_active.png",
+      "max_distance": 0.092
+    },
+    "g467_tiaoxin_panel": {
+      "region": [
+        0.43072916666666666,
+        0.19907407407407407,
+        0.5614583333333333,
+        0.25462962962962965
+      ],
+      "template": "ui/stage467/g467_tiaoxin_panel.png",
+      "max_distance": 0.096
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g467_table_picker_skill_table_progress": {
+      "countdown_layout": "skill_card_picker"
+    },
+    "g467_table_picker_530_610_72_present": {
+      "region": [
+        0.23854166666666668,
+        0.4703703703703704,
+        0.31354166666666666,
+        0.5333333333333333
+      ],
+      "min_brightness": 0.52
+    },
+    "g467_slash_club2_selected__raised_slot_standard_3_3": {
+      "region": [
+        0.2713541666666667,
+        0.75,
+        0.35,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_slash_club_2.png",
+      "max_distance": 0.083,
+      "recorded_slot_geometry": {
+        "count": 3,
+        "slot": 3
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 516
+    },
+    "g467_slash_diamond7_selected__raised_slot_standard_2_2": {
+      "region": [
+        0.178125,
+        0.75,
+        0.25677083333333334,
+        0.825925925925926
+      ],
+      "template": "ui/stage467/g467_slash_diamond7_selected.png",
+      "max_distance": 0.091,
+      "recorded_slot_geometry": {
+        "count": 2,
+        "slot": 2
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328
+    },
+    "g467_slash_diamond6_selected__raised_slot_standard_1_1": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.083,
+      "recorded_slot_geometry": {
+        "count": 1,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g467_slash_club2_selected__raised_slot_standard_3_3__native_pose": {
+      "hand_slot_selected": {
+        "count": 3,
+        "slot": 3
+      }
+    },
+    "g467_slash_diamond7_selected__raised_slot_standard_2_2__native_pose": {
+      "hand_slot_selected": {
+        "count": 2,
+        "slot": 2
+      }
+    },
+    "g467_slash_diamond6_selected__raised_slot_standard_1_1__native_pose": {
+      "hand_slot_selected": {
+        "count": 1,
+        "slot": 1
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "神速第一段核对孙策已预选，确认跳过判定和摸牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g467_shensu_first_offer",
+        "g467_sunce_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g467_shensu_first_offer_step2_0231",
+          "g467_sunce_selected"
+        ]
+      ]
+    },
+    {
+      "label": "神速第二段点取消，保留出牌阶段",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g467_shensu_second_offer",
+        "g467_opening_dim_shensu"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g467_club2_opening",
+          "g467_tiaoxin_button"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点击夏侯霸的挑衅技能",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g467_tiaoxin_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g467_club2_opening",
+        "g467_tiaoxin_button"
+      ]
+    },
+    {
+      "label": "确认挑衅已自动选中的正上孙策",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g467_tiaoxin_button_active",
+        "g467_sunce_selected"
+      ]
+    },
+    {
+      "skill": "挑衅",
+      "take": [
+        {
+          "label": "挑衅弃置孙策装备区梅花2仁王盾",
+          "target": "孙策",
+          "card": "梅花2仁王盾",
+          "picker_slot": {
+            "area": "equipment",
+            "slot": "armor",
+            "layout": "skill_table"
+          }
+        }
+      ]
+    },
+    {
+      "label": "选择梅花2杀打孙策",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.30625,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g467_slash_club2_ready"
+      ]
+    },
+    {
+      "label": "确定梅花2杀打孙策",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g467_slash_club2_selected",
+        "g467_sunce_selected"
+      ]
+    },
+    {
+      "label": "选择方块7杀打孙策",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.2078125,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g467_slash_diamond7_ready"
+      ]
+    },
+    {
+      "label": "确定方块7杀打孙策",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g467_slash_diamond7_selected",
+        "g467_sunce_selected",
+        "g467_third_slot_empty_after_club2"
+      ]
+    },
+    {
+      "label": "选择方块6杀打孙策",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.109375,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g467_slash_diamond6_ready",
+        "g467_second_slot_empty"
+      ]
+    },
+    {
+      "label": "确定方块6杀打孙策",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g467_slash_diamond6_selected",
+        "g467_sunce_last_slash_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g467_slash_diamond6_selected",
+          "g467_sunce_selected"
+        ]
+      ]
+    },
+    {
+      "label": "孙策求桃仍停留时取消",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g467_sunce_rescue"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

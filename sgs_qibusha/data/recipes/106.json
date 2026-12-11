@@ -1,0 +1,1055 @@
+{
+  "stage": 106,
+  "title": "暴虐无道",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1ajX8BBEyT/?p=6",
+  "locators": {
+    "g106_archers_raised_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage106/g106_archers_raised_prompt.png",
+      "max_distance": 0.105
+    },
+    "g106_archers_ready_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage106/g106_archers_ready_prompt.png",
+      "max_distance": 0.105
+    },
+    "g106_chain_club10_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage106/g106_chain_club10_ready_reference_label.png",
+      "max_distance": 0.105
+    },
+    "g106_chain_club10_ready_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage106/g106_chain_club10_ready_prompt.png",
+      "max_distance": 0.105
+    },
+    "g106_club2_slash_ready_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage106/official_b43fb8b06b662779af4a3fe3.png",
+      "max_distance": 0.105,
+      "reference_capture": {
+        "run": "20261203_020013_b1c211",
+        "frame": "16_slash_huang.png"
+      }
+    },
+    "g106_club3_dismantle_ready_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage106/g106_club3_dismantle_ready_prompt.png",
+      "max_distance": 0.105
+    },
+    "g106_club7_nanman_ready_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage106/g106_club7_nanman_ready_prompt.png",
+      "max_distance": 0.105
+    },
+    "g106_dismantle_armor_slot_full": {
+      "region": [
+        0.2390625,
+        0.5194444444444445,
+        0.321875,
+        0.5425925925925926
+      ],
+      "min_brightness": 0.62
+    },
+    "g106_dismantle_panel_prompt": {
+      "region": [
+        0.415625,
+        0.16018518518518518,
+        0.5880208333333333,
+        0.21944444444444444
+      ],
+      "template": "ui/stage106/g106_dismantle_panel_prompt.png",
+      "max_distance": 0.1
+    },
+    "g106_dismantle_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "g106_dismantle_spadeq_for_wine_ready_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage106/g106_dismantle_spadeq_for_wine_ready_prompt.png",
+      "max_distance": 0.105
+    },
+    "g106_final_rescue_nanman_text": {
+      "region": [
+        0.33645833333333336,
+        0.38981481481481484,
+        0.6682291666666667,
+        0.49907407407407406
+      ],
+      "text": [
+        "南蛮入侵"
+      ],
+      "scale": 1.4
+    },
+    "g106_first_archers_arrow_left_prompt": {
+      "region": [
+        0.33645833333333336,
+        0.4166666666666667,
+        0.40989583333333335,
+        0.4777777777777778
+      ],
+      "template": "ui/stage106/g106_first_archers_arrow_left_prompt.png",
+      "max_distance": 0.1
+    },
+    "g106_first_rescue_borrow_card_text": {
+      "region": [
+        0.33645833333333336,
+        0.38981481481481484,
+        0.6682291666666667,
+        0.49907407407407406
+      ],
+      "text": [
+        "借刀杀人"
+      ],
+      "scale": 1.4
+    },
+    "g106_ganglie_redhorse_prompt": {
+      "region": [
+        0.47604166666666664,
+        0.26296296296296295,
+        0.5661458333333333,
+        0.32685185185185184
+      ],
+      "template": "ui/stage106/g106_ganglie_redhorse_prompt.png",
+      "max_distance": 0.09
+    },
+    "g106_huang_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.08958333333333333,
+          0.28888888888888886,
+          0.128125,
+          0.39537037037037037
+        ]
+      }
+    },
+    "g106_huang_dying_text": {
+      "region": [
+        0.2630208333333333,
+        0.700925925925926,
+        0.75,
+        0.7546296296296297
+      ],
+      "text": [
+        "黄月英生命危急"
+      ],
+      "scale": 1.4
+    },
+    "g106_huang_rescue_prompt": {
+      "region": [
+        0.3385416666666667,
+        0.712037037037037,
+        0.671875,
+        0.7416666666666667
+      ],
+      "template": "ui/stage106/g106_huang_rescue_prompt.png",
+      "max_distance": 0.115
+    },
+    "g106_jiuchi_material_text": {
+      "region": [
+        0.2630208333333333,
+        0.700925925925926,
+        0.75,
+        0.7546296296296297
+      ],
+      "text": [
+        "黑桃手牌当酒"
+      ],
+      "scale": 1.4
+    },
+    "g106_jiuchi_native_prompt": {
+      "region": [
+        0.3828125,
+        0.7148148148148148,
+        0.6197916666666666,
+        0.7472222222222222
+      ],
+      "template": "ui/stage106/official_24f71243bb6999250ece3a9c.png",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261203_020013_b1c211",
+        "frame": "15_confirm_wine.png"
+      }
+    },
+    "g106_jiuchi_prompt": {
+      "region": [
+        0.37083333333333335,
+        0.7111111111111111,
+        0.6234375,
+        0.7425925925925926
+      ],
+      "template": "ui/stage106/g106_jiuchi_prompt.png",
+      "max_distance": 0.12
+    },
+    "g106_jiuchi_wine_public_prompt": {
+      "region": [
+        0.4635416666666667,
+        0.41203703703703703,
+        0.5322916666666667,
+        0.512962962962963
+      ],
+      "template": "ui/stage106/official_0b80951d4aa49d8b9a93ff8d.png",
+      "max_distance": 0.13,
+      "reference_capture": {
+        "run": "20261203_020013_b1c211",
+        "frame": "16_slash_huang.png"
+      }
+    },
+    "g106_nanman_on_table_prompt": {
+      "region": [
+        0.4640625,
+        0.39444444444444443,
+        0.5333333333333333,
+        0.5009259259259259
+      ],
+      "template": "ui/stage106/g106_nanman_on_table_prompt.png",
+      "max_distance": 0.09
+    },
+    "g106_native_huang_selected": {
+      "region": [
+        0.06770833333333333,
+        0.5259259259259259,
+        0.15625,
+        0.5444444444444444
+      ],
+      "selected_glow": 0.075
+    },
+    "g106_native_huang_unselected": {
+      "region": [
+        0.06770833333333333,
+        0.5259259259259259,
+        0.15625,
+        0.5444444444444444
+      ],
+      "unselected_glow": 0.075
+    },
+    "g106_native_jiuchi_button_prompt": {
+      "region": [
+        0.7729166666666667,
+        0.8055555555555556,
+        0.840625,
+        0.8527777777777777
+      ],
+      "template": "ui/stage106/g106_native_jiuchi_button_prompt.png",
+      "max_distance": 0.1
+    },
+    "g106_peach_heart4_ready_prompt": {
+      "region": [
+        0.3692708333333333,
+        0.7648148148148148,
+        0.4479166666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage106/g106_peach_heart4_ready_prompt.png",
+      "max_distance": 0.105
+    },
+    "g106_second_archers_horse_prompt": {
+      "region": [
+        0.5083333333333333,
+        0.40925925925925927,
+        0.5833333333333334,
+        0.5583333333333333
+      ],
+      "template": "ui/stage106/g106_second_archers_horse_prompt.png",
+      "max_distance": 0.075
+    },
+    "g106_second_ganglie_judgment_title": {
+      "region": [
+        0.4661458333333333,
+        0.17222222222222222,
+        0.553125,
+        0.225
+      ],
+      "template": "ui/stage106/g106_second_ganglie_judgment_title.png",
+      "max_distance": 0.09
+    },
+    "g106_second_rescue_redhorse_text": {
+      "region": [
+        0.33645833333333336,
+        0.38981481481481484,
+        0.6682291666666667,
+        0.49907407407407406
+      ],
+      "text": [
+        "赤兔"
+      ],
+      "scale": 1.4
+    },
+    "g106_slot_1_of_2_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g106_slot_1_of_2_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g106_slot_1_of_3_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g106_slot_1_of_4_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 4
+      }
+    },
+    "g106_slot_1_of_4_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 4
+      }
+    },
+    "g106_slot_2_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g106_slot_2_of_4_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g106_slot_3_of_4_raised": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 4
+      }
+    },
+    "g106_slot_4_of_4_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g106_vine_armor_prompt": {
+      "region": [
+        0.22708333333333333,
+        0.5111111111111111,
+        0.31666666666666665,
+        0.7222222222222222
+      ],
+      "template": "ui/stage106/g106_vine_armor_prompt.png",
+      "max_distance": 0.095
+    },
+    "g106_vine_armor_text": {
+      "region": [
+        0.23072916666666668,
+        0.5074074074074074,
+        0.32135416666666666,
+        0.5796296296296296
+      ],
+      "text": [
+        "藤甲"
+      ],
+      "scale": 1.4
+    },
+    "g106_xiahou_dead": {
+      "region": [
+        0.4578125,
+        0.06666666666666667,
+        0.5458333333333333,
+        0.28888888888888886
+      ],
+      "template": "ui/stage106/g106_xiahou_dead.png",
+      "max_distance": 0.13
+    },
+    "g106_xiahou_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.48020833333333335,
+          0.10462962962962963,
+          0.5203125,
+          0.21203703703703702
+        ]
+      }
+    },
+    "g106_xiahou_dying_text": {
+      "region": [
+        0.2630208333333333,
+        0.700925925925926,
+        0.75,
+        0.7546296296296297
+      ],
+      "text": [
+        "夏侯惇生命危急"
+      ],
+      "scale": 1.4
+    },
+    "g106_xiahou_one_card_prompt": {
+      "region": [
+        0.44166666666666665,
+        0.2953703703703704,
+        0.45989583333333334,
+        0.3351851851851852
+      ],
+      "template": "ui/stage106/g106_xiahou_one_card_prompt.png",
+      "max_distance": 0.095
+    },
+    "g106_xiahou_rescue_prompt": {
+      "region": [
+        0.34375,
+        0.7064814814814815,
+        0.6447916666666667,
+        0.7416666666666667
+      ],
+      "template": "ui/stage106/g106_xiahou_rescue_prompt.png",
+      "max_distance": 0.09
+    },
+    "g106_xiahou_two_cards_prompt": {
+      "region": [
+        0.44166666666666665,
+        0.2953703703703704,
+        0.45989583333333334,
+        0.3351851851851852
+      ],
+      "template": "ui/stage106/g106_xiahou_two_cards_prompt.png",
+      "max_distance": 0.095
+    },
+    "g106_xiahou_zero_cards_prompt": {
+      "region": [
+        0.44166666666666665,
+        0.2953703703703704,
+        0.45989583333333334,
+        0.3351851851851852
+      ],
+      "template": "ui/stage106/g106_xiahou_zero_cards_prompt.png",
+      "max_distance": 0.095
+    },
+    "g98_dismantle_panel_title": {
+      "region": [
+        0.4234375,
+        0.16296296296296298,
+        0.5770833333333333,
+        0.2074074074074074
+      ],
+      "template": "ui/stage106/g98_dismantle_panel_title.png",
+      "max_distance": 0.087
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage106/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_020013_b1c211",
+        "frame": "17_decline_huang_rescue.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选红桃A万箭齐发",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g106_archers_ready_prompt"
+      ]
+    },
+    {
+      "label": "确定红桃A万箭齐发",
+      "timeout": 30,
+      "settle": 0.27,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g106_slot_2_of_4_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g106_archers_raised_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "取消雷击引发的第一次求桃",
+      "timeout": 15,
+      "settle": 0.27,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g106_xiahou_dying_response",
+        "g106_xiahou_two_cards_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_dying_response",
+          "g106_first_rescue_borrow_card_text"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_rescue_prompt",
+          "g106_xiahou_two_cards_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_rescue_prompt",
+          "g106_first_rescue_borrow_card_text"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_dying_text",
+          "g106_xiahou_two_cards_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_dying_text",
+          "g106_first_rescue_borrow_card_text"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_rescue_prompt",
+          "g106_first_archers_arrow_left_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g106_second_ganglie_judgment_title",
+          "g106_ganglie_redhorse_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_dying_response",
+          "g106_xiahou_one_card_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_dying_response",
+          "g106_second_rescue_redhorse_text"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_rescue_prompt",
+          "g106_xiahou_one_card_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_rescue_prompt",
+          "g106_second_rescue_redhorse_text"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_dying_text",
+          "g106_xiahou_one_card_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_dying_text",
+          "g106_second_rescue_redhorse_text"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_rescue_prompt",
+          "g106_second_archers_horse_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_idle",
+          "g106_club3_dismantle_ready_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取消万箭齐发后第二次求桃",
+      "timeout": 35,
+      "settle": 0.27,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g106_xiahou_dying_response",
+        "g106_xiahou_one_card_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_dying_response",
+          "g106_second_rescue_redhorse_text"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_rescue_prompt",
+          "g106_xiahou_one_card_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_rescue_prompt",
+          "g106_second_rescue_redhorse_text"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_dying_text",
+          "g106_xiahou_one_card_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_dying_text",
+          "g106_second_rescue_redhorse_text"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_rescue_prompt",
+          "g106_second_archers_horse_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "g106_club3_dismantle_ready_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择梅花3过河拆桥",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g106_club3_dismantle_ready_prompt"
+      ]
+    },
+    {
+      "label": "过河拆桥选择左侧SP黄月英",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g106_slot_2_of_3_raised",
+        "g106_native_huang_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g106_slot_2_of_3_raised",
+          "g106_native_huang_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定拆左侧SP黄月英",
+      "timeout": 15,
+      "settle": 0.27,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g106_slot_2_of_3_raised",
+        "g106_native_huang_selected"
+      ]
+    },
+    {
+      "label": "点装备区黑桃2藤甲",
+      "timeout": 15,
+      "settle": 0.27,
+      "picker_slot": {
+        "area": "equipment",
+        "slot": "armor"
+      },
+      "expect": [
+        "g106_dismantle_picker_countdown",
+        "g98_dismantle_panel_title",
+        "g106_dismantle_armor_slot_full"
+      ],
+      "expect_any": [
+        [
+          "g106_dismantle_picker_countdown",
+          "g98_dismantle_panel_title",
+          "g106_vine_armor_text"
+        ],
+        [
+          "g106_dismantle_picker_countdown",
+          "g98_dismantle_panel_title",
+          "g106_vine_armor_prompt"
+        ],
+        [
+          "g106_dismantle_picker_countdown",
+          "g106_dismantle_panel_prompt",
+          "g106_vine_armor_text"
+        ]
+      ]
+    },
+    {
+      "label": "选梅花7南蛮入侵",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g106_slot_1_of_2_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "g106_club7_nanman_ready_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "确定梅花7南蛮入侵",
+      "timeout": 15,
+      "settle": 0.27,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g106_slot_1_of_2_raised"
+      ]
+    },
+    {
+      "label": "取消南蛮后的界夏侯惇求桃",
+      "timeout": 15,
+      "settle": 0.27,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g106_xiahou_dying_response",
+        "g106_xiahou_zero_cards_prompt",
+        "g106_nanman_on_table_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_dying_response",
+          "g106_xiahou_zero_cards_prompt",
+          "g106_final_rescue_nanman_text"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_rescue_prompt",
+          "g106_xiahou_zero_cards_prompt",
+          "g106_nanman_on_table_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_rescue_prompt",
+          "g106_xiahou_zero_cards_prompt",
+          "g106_final_rescue_nanman_text"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_dying_text",
+          "g106_xiahou_zero_cards_prompt",
+          "g106_nanman_on_table_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_xiahou_dying_text",
+          "g106_xiahou_zero_cards_prompt",
+          "g106_final_rescue_nanman_text"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "g106_chain_club10_ready_prompt"
+        ],
+        [
+          "g106_xiahou_dead",
+          "battle_idle",
+          "g106_chain_club10_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择梅花10铁索连环",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "slot": 3,
+        "count": 4
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g106_chain_club10_ready_prompt"
+      ]
+    },
+    {
+      "label": "点击重铸铁索连环",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": "battle_recast",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "battle_recast",
+        "g106_slot_3_of_4_raised"
+      ]
+    },
+    {
+      "label": "点击酒池",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.8057291666666667,
+        0.8296296296296296
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g106_native_jiuchi_button_prompt",
+        "g106_peach_heart4_ready_prompt"
+      ]
+    },
+    {
+      "label": "酒池选择黑桃Q过河拆桥",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "slot": 1,
+        "count": 4
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g106_jiuchi_native_prompt",
+        "g106_slot_1_of_4_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_jiuchi_prompt",
+          "g106_dismantle_spadeq_for_wine_ready_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_jiuchi_material_text",
+          "g106_dismantle_spadeq_for_wine_ready_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "确认黑桃Q过河拆桥当酒",
+      "timeout": 15,
+      "settle": 0.27,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g106_jiuchi_native_prompt",
+        "g106_slot_1_of_4_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g106_jiuchi_prompt",
+          "g106_slot_1_of_4_raised"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g106_jiuchi_material_text",
+          "g106_slot_1_of_4_raised"
+        ]
+      ]
+    },
+    {
+      "label": "拖梅花2杀到左侧SP黄月英",
+      "timeout": 15,
+      "settle": 0.27,
+      "unless": [
+        "g106_slot_4_of_4_ready"
+      ],
+      "swipe": {
+        "end": [
+          0.109375,
+          0.3675925925925926
+        ],
+        "milliseconds": 280,
+        "hand_slot": {
+          "slot": 1,
+          "count": 3
+        }
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g106_slot_1_of_3_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "g106_club2_slash_ready_prompt",
+          "g106_jiuchi_wine_public_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "SP黄月英濒死，取消求桃并保留红桃4桃",
+      "timeout": 24,
+      "settle": 0.27,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g106_huang_dying_response"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_huang_rescue_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g106_huang_dying_text"
+        ]
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

@@ -1,0 +1,803 @@
+{
+  "stage": 433,
+  "title": "香消玉殒",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=33",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g433_borrow_order_prompt": {
+      "region": [
+        0.18229166666666666,
+        0.700925925925926,
+        0.8119791666666667,
+        0.7398148148148148
+      ],
+      "template": "ui/stage433/g433_borrow_order_prompt.png",
+      "max_distance": 0.076
+    },
+    "g433_c7_south_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage433/g433_c7_south_raised.png",
+      "max_distance": 0.049
+    },
+    "g433_c7_south_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage433/g433_c7_south_ready.png",
+      "max_distance": 0.052
+    },
+    "g433_c_q_borrow_raised_fourth": {
+      "region": [
+        0.38645833333333335,
+        0.7444444444444445,
+        0.4786458333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage433/g433_c_q_borrow_raised_fourth.png",
+      "max_distance": 0.048
+    },
+    "g433_c_q_borrow_ready_fifth": {
+      "region": [
+        0.490625,
+        0.7574074074074074,
+        0.5828125,
+        0.8361111111111111
+      ],
+      "template": "ui/stage433/g433_c_q_borrow_ready_fifth.png",
+      "max_distance": 0.053
+    },
+    "g433_c_q_borrow_ready_fourth": {
+      "region": [
+        0.38645833333333335,
+        0.7574074074074074,
+        0.4786458333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage433/g433_c_q_borrow_ready_fourth.png",
+      "max_distance": 0.05
+    },
+    "g433_cao_chun_dead": {
+      "region": [
+        0.2671875,
+        0.06018518518518518,
+        0.39739583333333334,
+        0.3101851851851852
+      ],
+      "template": "ui/stage433/g433_cao_chun_dead.png",
+      "max_distance": 0.109
+    },
+    "g433_cao_chun_no_cards_after_ice_sword": {
+      "region": [
+        0.2640625,
+        0.2861111111111111,
+        0.2994791666666667,
+        0.3388888888888889
+      ],
+      "template": "ui/stage433/g433_cao_chun_no_cards_after_ice_sword.png",
+      "max_distance": 0.065
+    },
+    "g433_cao_chun_rescue_prompt": {
+      "region": [
+        0.3390625,
+        0.7027777777777777,
+        0.6729166666666667,
+        0.7398148148148148
+      ],
+      "template": "ui/stage433/g433_cao_chun_rescue_prompt.png",
+      "max_distance": 0.066
+    },
+    "g433_cao_chun_victim_selected": {
+      "region": [
+        0.2609375,
+        0.2759259259259259,
+        0.403125,
+        0.3537037037037037
+      ],
+      "template": "ui/stage433/g433_cao_chun_victim_selected.png",
+      "max_distance": 0.082
+    },
+    "g433_cao_chun_victim_unselected": {
+      "region": [
+        0.2625,
+        0.27314814814814814,
+        0.403125,
+        0.3537037037037037
+      ],
+      "template": "ui/stage433/g433_cao_chun_victim_unselected.png",
+      "max_distance": 0.078
+    },
+    "g433_d3_snatch_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage433/g433_d3_snatch_raised.png",
+      "max_distance": 0.047
+    },
+    "g433_d3_snatch_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage433/g433_d3_snatch_ready.png",
+      "max_distance": 0.052
+    },
+    "g433_d3_snatch_ready_step2_0231": {
+      "region": [
+        0.07239583333333334,
+        0.7638888888888888,
+        0.16614583333333333,
+        0.8324074074074074
+      ],
+      "template": "ui/stage433/official_f6a3851320d738b14bb94800.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261204_105721_291559",
+        "frame": "stage_433_before_step_01.png"
+      }
+    },
+    "g433_d6_slash_disabled_at_xuancun": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage433/g433_d6_slash_disabled_at_xuancun.png",
+      "max_distance": 0.063
+    },
+    "g433_d6_slash_in_hand_row": {
+      "region": [
+        0.11614583333333334,
+        0.24722222222222223,
+        0.20989583333333334,
+        0.35185185185185186
+      ],
+      "template": "ui/stage433/g433_d6_slash_in_hand_row.png",
+      "max_distance": 0.06
+    },
+    "g433_d6_slash_raised_for_jijiang": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage433/g433_d6_slash_raised_for_jijiang.png",
+      "max_distance": 0.049
+    },
+    "g433_d6_slash_retained_after_south": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage433/g433_d6_slash_retained_after_south.png",
+      "max_distance": 0.049
+    },
+    "g433_d7_slash_ready_only_card": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage433/g433_d7_slash_ready_only_card.png",
+      "max_distance": 0.057
+    },
+    "g433_d7_slash_retained_during_jijiang": {
+      "region": [
+        0.28229166666666666,
+        0.7574074074074074,
+        0.37447916666666664,
+        0.8361111111111111
+      ],
+      "template": "ui/stage433/g433_d7_slash_retained_during_jijiang.png",
+      "max_distance": 0.05
+    },
+    "g433_d9_wine_disabled_at_xuancun": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage433/g433_d9_wine_disabled_at_xuancun.png",
+      "max_distance": 0.054
+    },
+    "g433_d9_wine_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage433/g433_d9_wine_raised.png",
+      "max_distance": 0.05
+    },
+    "g433_d9_wine_ready_after_sword": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage433/g433_d9_wine_ready_after_sword.png",
+      "max_distance": 0.052
+    },
+    "g433_d_a_duel_ready": {
+      "region": [
+        0.38645833333333335,
+        0.7574074074074074,
+        0.4786458333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage433/g433_d_a_duel_ready.png",
+      "max_distance": 0.051
+    },
+    "g433_h8_draw_two_raised": {
+      "region": [
+        0.38645833333333335,
+        0.7444444444444445,
+        0.4786458333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage433/g433_h8_draw_two_raised.png",
+      "max_distance": 0.046
+    },
+    "g433_h8_draw_two_ready": {
+      "region": [
+        0.38645833333333335,
+        0.7574074074074074,
+        0.4786458333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage433/g433_h8_draw_two_ready.png",
+      "max_distance": 0.051
+    },
+    "g433_ice_sword_in_equipment_row_stays": {
+      "region": [
+        0.11927083333333334,
+        0.5055555555555555,
+        0.20989583333333334,
+        0.637962962962963
+      ],
+      "template": "ui/stage433/g433_ice_sword_in_equipment_row_stays.png",
+      "max_distance": 0.064
+    },
+    "g433_liu_chan_holder_selected": {
+      "region": [
+        0.5994791666666667,
+        0.2814814814814815,
+        0.7458333333333333,
+        0.3537037037037037
+      ],
+      "template": "ui/stage433/g433_liu_chan_holder_selected.png",
+      "max_distance": 0.084
+    },
+    "g433_liu_chan_holder_unselected": {
+      "region": [
+        0.6010416666666667,
+        0.27870370370370373,
+        0.7458333333333333,
+        0.3537037037037037
+      ],
+      "template": "ui/stage433/g433_liu_chan_holder_unselected.png",
+      "max_distance": 0.075
+    },
+    "g433_liu_chan_jijiang_d6_slash_prompt": {
+      "region": [
+        0.240625,
+        0.700925925925926,
+        0.75625,
+        0.7398148148148148
+      ],
+      "template": "ui/stage433/g433_liu_chan_jijiang_d6_slash_prompt.png",
+      "max_distance": 0.073
+    },
+    "g433_liu_chan_selected_for_snatch": {
+      "region": [
+        0.5994791666666667,
+        0.27870370370370373,
+        0.7447916666666666,
+        0.35185185185185186
+      ],
+      "template": "ui/stage433/g433_liu_chan_selected_for_snatch.png",
+      "max_distance": 0.079
+    },
+    "g433_no_second_card_after_south": {
+      "region": [
+        0.17708333333333334,
+        0.762962962962963,
+        0.25625,
+        0.8333333333333334
+      ],
+      "template": "ui/stage433/g433_no_second_card_after_south.png",
+      "max_distance": 0.066
+    },
+    "g433_snatch_panel_title": {
+      "region": [
+        0.4265625,
+        0.13796296296296295,
+        0.5890625,
+        0.21388888888888888
+      ],
+      "template": "ui/stage433/g433_snatch_panel_title.png",
+      "max_distance": 0.079
+    },
+    "g433_xuancun_liu_chan_draw_offer": {
+      "region": [
+        0.309375,
+        0.7027777777777777,
+        0.690625,
+        0.7398148148148148
+      ],
+      "template": "ui/stage433/g433_xuancun_liu_chan_draw_offer.png",
+      "max_distance": 0.069
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g433_table_picker_standard_progress": {
+      "countdown_layout": "card_picker"
+    },
+    "g433_table_picker_335_363_72_present": {
+      "region": [
+        0.13697916666666668,
+        0.24166666666666667,
+        0.21197916666666666,
+        0.30462962962962964
+      ],
+      "min_brightness": 0.52
+    },
+    "ex_nihilo_standard_4_4_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "ex_nihilo_standard_4_4_selected": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g433_d3_snatch_raised__raised_slot_standard_1_2": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage433/g433_d3_snatch_raised.png",
+      "max_distance": 0.047,
+      "recorded_slot_geometry": {
+        "count": 2,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g433_c7_south_raised__raised_slot_standard_1_2": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage433/g433_c7_south_raised.png",
+      "max_distance": 0.049,
+      "recorded_slot_geometry": {
+        "count": 2,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g433_d9_wine_raised__raised_slot_standard_1_2": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage433/g433_d9_wine_raised.png",
+      "max_distance": 0.05,
+      "recorded_slot_geometry": {
+        "count": 2,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g433_d3_snatch_raised__raised_slot_standard_1_2__native_pose": {
+      "hand_slot_selected": {
+        "count": 2,
+        "slot": 1
+      }
+    },
+    "g433_c7_south_raised__raised_slot_standard_1_2__native_pose": {
+      "hand_slot_selected": {
+        "count": 2,
+        "slot": 1
+      }
+    },
+    "g433_d9_wine_raised__raised_slot_standard_1_2__native_pose": {
+      "hand_slot_selected": {
+        "count": 2,
+        "slot": 1
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择第一槽方块3顺手牵羊",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.1125,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g433_d3_snatch_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g433_d3_snatch_ready_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "核对顺手牵羊已自动选择右上刘禅后确定",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g433_d3_snatch_raised",
+        "g433_liu_chan_selected_for_snatch"
+      ]
+    },
+    {
+      "skill": "顺手牵羊",
+      "take": [
+        {
+          "label": "取上排刘禅手牌方块6杀，保留其寒冰剑",
+          "target": "刘禅",
+          "card": "方块6杀",
+          "picker_slot": {
+            "area": "hand",
+            "slot": 1,
+            "count": 1
+          },
+          "auxiliary": [
+            "g433_snatch_panel_title",
+            "g433_ice_sword_in_equipment_row_stays",
+            "g433_d6_slash_in_hand_row"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "顺到方块6杀后选择首槽梅花7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.1125,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g433_c7_south_ready"
+      ]
+    },
+    {
+      "label": "确认使用梅花7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g433_c7_south_raised"
+      ]
+    },
+    {
+      "label": "南蛮结算后结束出牌，保留方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g433_d6_slash_retained_after_south",
+        "g433_no_second_card_after_south"
+      ]
+    },
+    {
+      "label": "刘禅放权后确认悬存，让刘禅摸1张",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g433_xuancun_liu_chan_draw_offer",
+        "g433_d6_slash_disabled_at_xuancun",
+        "g433_d9_wine_disabled_at_xuancun"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g433_h8_draw_two_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "skill": "无中生有",
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "auxiliary": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g433_h8_draw_two_ready"
+      ]
+    },
+    {
+      "label": "将第四槽方块A决斗拖到左上曹纯并提交",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.4276041666666667,
+          0.8675925925925926
+        ],
+        "end": [
+          0.32708333333333334,
+          0.18703703703703703
+        ],
+        "milliseconds": 385
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g433_d_a_duel_ready",
+        "g433_c_q_borrow_ready_fifth"
+      ]
+    },
+    {
+      "label": "决斗结算后选第四槽梅花Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4244791666666667,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g433_c_q_borrow_ready_fourth"
+      ]
+    },
+    {
+      "label": "借刀先选持寒冰剑的上方靠右刘禅",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6713541666666667,
+        0.17407407407407408
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g433_borrow_order_prompt",
+        "g433_c_q_borrow_raised_fourth",
+        "g433_liu_chan_holder_unselected"
+      ],
+      "skip_if": [
+        [
+          "g433_borrow_order_prompt",
+          "g433_c_q_borrow_raised_fourth",
+          "g433_liu_chan_holder_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "借刀后选上方靠左曹纯为承受杀的目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.32708333333333334,
+        0.1824074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g433_borrow_order_prompt",
+        "g433_c_q_borrow_raised_fourth",
+        "g433_liu_chan_holder_selected",
+        "g433_cao_chun_victim_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g433_borrow_order_prompt",
+          "g433_c_q_borrow_raised_fourth",
+          "g433_liu_chan_holder_selected",
+          "g433_cao_chun_victim_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对刘禅与曹纯都已选中，按刘禅持剑出杀、曹纯承受的顺序提交",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g433_borrow_order_prompt",
+        "g433_c_q_borrow_raised_fourth",
+        "g433_liu_chan_holder_selected",
+        "g433_cao_chun_victim_selected"
+      ]
+    },
+    {
+      "label": "刘禅发动激将，核对已抬起首槽方块6杀，保留方块7杀后确定",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g433_liu_chan_jijiang_d6_slash_prompt",
+        "g433_d6_slash_raised_for_jijiang",
+        "g433_d7_slash_retained_during_jijiang"
+      ]
+    },
+    {
+      "label": "寒冰剑先弃曹纯加一马和桃，核对曹纯空手，选方块9酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.1125,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g433_d9_wine_ready_after_sword",
+        "g433_cao_chun_no_cards_after_ice_sword"
+      ]
+    },
+    {
+      "label": "确认使用方块9酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g433_d9_wine_raised"
+      ]
+    },
+    {
+      "label": "将余下的方块7杀拖到左上曹纯并提交酒杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.109375,
+          0.8648148148148148
+        ],
+        "end": [
+          0.3255208333333333,
+          0.18703703703703703
+        ],
+        "milliseconds": 350
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g433_d7_slash_ready_only_card",
+        "g433_cao_chun_no_cards_after_ice_sword"
+      ]
+    },
+    {
+      "label": "曹纯濒死时取消求桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g433_cao_chun_rescue_prompt",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g433_cao_chun_dead"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

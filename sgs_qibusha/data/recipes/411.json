@@ -1,0 +1,835 @@
+{
+  "stage": 411,
+  "title": "接任永安",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=11",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "s411_chendao_chain": {
+      "region": [
+        0.8765625,
+        0.7814814814814814,
+        0.971875,
+        0.8166666666666667
+      ],
+      "template": "ui/stage411/chendao_chain.png",
+      "max_distance": 0.14
+    },
+    "s411_chendao_selected": {
+      "region": [
+        0.8802083333333334,
+        0.9851851851851852,
+        0.9786458333333333,
+        0.9925925925925926
+      ],
+      "selected_glow": 0.11
+    },
+    "s411_chendao_unselected": {
+      "region": [
+        0.8802083333333334,
+        0.9851851851851852,
+        0.9786458333333333,
+        0.9925925925925926
+      ],
+      "unselected_glow": 0.11
+    },
+    "s411_diamond6_slash": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.105
+    },
+    "s411_diamond6_slash_final_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.105
+    },
+    "s411_diamond6_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.105
+    },
+    "s411_fire_suit_spade_lion_shown": {
+      "region": [
+        0.4791666666666667,
+        0.4074074074074074,
+        0.5520833333333334,
+        0.5
+      ],
+      "template": "ui/stage411/fire_suit_spade_lion_shown.png",
+      "max_distance": 0.075
+    },
+    "s411_heart2_fire_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage411/official_010615d2c77fb314b2b4d871.png",
+      "max_distance": 0.12,
+      "reference_capture": {
+        "run": "20261204_094903_e32ab9",
+        "frame": "stage_411_before_step_15.png"
+      }
+    },
+    "s411_heart2_fire_slot2": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage12/s12_fire_heart_2_label.png",
+      "max_distance": 0.105
+    },
+    "s411_hongyi_clear_yi": {
+      "region": [
+        0.5145833333333333,
+        0.6287037037037037,
+        0.6671875,
+        0.6861111111111111
+      ],
+      "template": "ui/stage411/official_da92b1cb29393342f622a633.png",
+      "max_distance": 0.12,
+      "reference_capture": {
+        "run": "20261204_094903_e32ab9",
+        "frame": "stage_411_before_step_01.png"
+      }
+    },
+    "s411_hongyi_draw_two": {
+      "region": [
+        0.33177083333333335,
+        0.6287037037037037,
+        0.4765625,
+        0.6861111111111111
+      ],
+      "template": "ui/stage411/official_eb3518a0ccde19e74b10e14b.png",
+      "max_distance": 0.13,
+      "reference_capture": {
+        "run": "20261204_094903_e32ab9",
+        "frame": "stage_411_before_step_01.png"
+      }
+    },
+    "s411_luoxian_chain": {
+      "region": [
+        0.4427083333333333,
+        0.14814814814814814,
+        0.55625,
+        0.18333333333333332
+      ],
+      "template": "ui/stage411/official_14361a4033118ba28b071056.png",
+      "max_distance": 0.14,
+      "reference_capture": {
+        "run": "20261204_094903_e32ab9",
+        "frame": "stage_411_before_step_13.png"
+      }
+    },
+    "s411_luoxian_dying_label": {
+      "region": [
+        0.48072916666666665,
+        0.12314814814814815,
+        0.5166666666666667,
+        0.21944444444444444
+      ],
+      "template": "ui/stage411/luoxian_dying_label.png",
+      "max_distance": 0.14
+    },
+    "s411_luoxian_dying_prompt": {
+      "region": [
+        0.3885416666666667,
+        0.7092592592592593,
+        0.6234375,
+        0.7472222222222222
+      ],
+      "template": "ui/stage411/official_3baeb5329c12514f51b85988.png",
+      "max_distance": 0.14,
+      "reference_capture": {
+        "run": "20261204_094903_e32ab9",
+        "frame": "stage_411_before_step_22.png"
+      }
+    },
+    "s411_luoxian_equipped_spade_a_lion": {
+      "region": [
+        0.234375,
+        0.5046296296296297,
+        0.31979166666666664,
+        0.6888888888888889
+      ],
+      "template": "ui/stage411/luoxian_equipped_spade_a_lion.png",
+      "max_distance": 0.12
+    },
+    "s411_luoxian_first_hand_d2_jink": {
+      "region": [
+        0.13125,
+        0.25277777777777777,
+        0.215625,
+        0.4074074074074074
+      ],
+      "template": "ui/stage411/luoxian_first_hand_d2_jink.png",
+      "max_distance": 0.135
+    },
+    "s411_luoxian_selected": {
+      "region": [
+        0.42916666666666664,
+        0.17592592592592593,
+        0.43854166666666666,
+        0.30277777777777776
+      ],
+      "selected_glow": 0.11
+    },
+    "s411_luoxian_unselected": {
+      "region": [
+        0.42916666666666664,
+        0.17592592592592593,
+        0.43854166666666666,
+        0.30277777777777776
+      ],
+      "unselected_glow": 0.11
+    },
+    "s411_self_fire_discard_same_suit": {
+      "region": [
+        0.36354166666666665,
+        0.7101851851851851,
+        0.6401041666666667,
+        0.7462962962962963
+      ],
+      "template": "ui/stage411/self_fire_discard_same_suit.png",
+      "max_distance": 0.101
+    },
+    "s411_self_fire_show_own_card": {
+      "region": [
+        0.3859375,
+        0.7092592592592593,
+        0.6119791666666666,
+        0.7453703703703703
+      ],
+      "template": "ui/stage411/official_aa7bdccc2dd987cc9bcc9e85.png",
+      "max_distance": 0.12,
+      "reference_capture": {
+        "run": "20261204_094903_e32ab9",
+        "frame": "stage_411_before_step_17.png"
+      }
+    },
+    "s411_self_fire_table": {
+      "region": [
+        0.4588541666666667,
+        0.3925925925925926,
+        0.5364583333333334,
+        0.5018518518518519
+      ],
+      "template": "ui/stage411/self_fire_table.png",
+      "max_distance": 0.13
+    },
+    "s411_snatch_title": {
+      "region": [
+        0.4234375,
+        0.1574074074074074,
+        0.5953125,
+        0.21666666666666667
+      ],
+      "template": "ui/stage411/official_e6ed8d8f5ef12a4badc9e027.png",
+      "max_distance": 0.13,
+      "reference_capture": {
+        "run": "20261204_094903_e32ab9",
+        "frame": "stage_411_before_step_06.png"
+      }
+    },
+    "s411_spade2_vine_raised": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage204/vine_spade2_ready.png",
+      "max_distance": 0.11
+    },
+    "s411_spade2_vine_slot4": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage204/vine_spade2_ready.png",
+      "max_distance": 0.11
+    },
+    "s411_spade3_snatch_raised_slot5": {
+      "region": [
+        0.46770833333333334,
+        0.7481481481481481,
+        0.5463541666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage411/spade3_snatch_raised_slot5.png",
+      "max_distance": 0.12
+    },
+    "s411_spade3_snatch_slot5": {
+      "region": [
+        0.46770833333333334,
+        0.7648148148148148,
+        0.5614583333333333,
+        0.8324074074074074
+      ],
+      "template": "ui/stage411/official_b3eb8ee74195740556a33458.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261204_094903_e32ab9",
+        "frame": "stage_411_before_step_04.png"
+      }
+    },
+    "s411_spade_a_lion_auto_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage411/spade_a_lion_auto_raised.png",
+      "max_distance": 0.15
+    },
+    "s411_spade_a_lion_discardable": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage411/spade_a_lion_discardable.png",
+      "max_distance": 0.109
+    },
+    "s411_spade_a_lion_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage411/spade_a_lion_raised.png",
+      "max_distance": 0.118
+    },
+    "s411_spade_a_lion_slot2": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage411/spade_a_lion_slot2.png",
+      "max_distance": 0.125
+    },
+    "s411_spade_a_lion_slot4": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage411/spade_a_lion_slot4.png",
+      "max_distance": 0.11
+    },
+    "s411_spade_a_lion_slot5": {
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.5463541666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage411/spade_a_lion_slot5.png",
+      "max_distance": 0.059
+    },
+    "s411_spade_j_chain_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_chain_spade_j.png",
+      "max_distance": 0.073
+    },
+    "s411_spade_j_chain_slot2": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage411/official_0a7070199ca2499a8b2d1592.png",
+      "max_distance": 0.105,
+      "reference_capture": {
+        "run": "20261204_094903_e32ab9",
+        "frame": "stage_411_before_step_09.png"
+      }
+    },
+    "s411_wanglie_marker_prompt": {
+      "region": [
+        0.359375,
+        0.7074074074074074,
+        0.646875,
+        0.7462962962962963
+      ],
+      "template": "ui/stage411/wanglie_marker_prompt.png",
+      "max_distance": 0.14
+    },
+    "s411_wanglie_tagged_d6": {
+      "region": [
+        0.07395833333333333,
+        0.8666666666666667,
+        0.115625,
+        0.9083333333333333
+      ],
+      "template": "ui/stage411/wanglie_tagged_d6.png",
+      "max_distance": 0.135
+    },
+    "s411_wanglie_tagged_d6_step2_0231": {
+      "region": [
+        0.07239583333333334,
+        0.8870370370370371,
+        0.12239583333333333,
+        0.9324074074074075
+      ],
+      "template": "ui/stage411/s411_wanglie_tagged_d6_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "s411_diamond6_slash_raised__raised_slot_standard_1_5": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.105,
+      "recorded_slot_geometry": {
+        "count": 5,
+        "slot": 1,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "s411_diamond6_slash_raised__raised_slot_standard_1_5__native_pose": {
+      "hand_slot_selected": {
+        "count": 5,
+        "slot": 1,
+        "layout": "standard"
+      }
+    },
+    "native_card_picker_timer": {
+      "countdown_layout": "card_picker"
+    },
+    "native_shared_pick_timer": {
+      "countdown_layout": "shared_pick"
+    },
+    "native_shared_pick_response_timer": {
+      "countdown_layout": "shared_pick_response"
+    },
+    "native_single_row_picker_timer": {
+      "countdown_layout": "single_row_picker"
+    },
+    "native_single_row_picker_confirm_timer": {
+      "countdown_layout": "single_row_picker_confirm"
+    },
+    "native_field_card_picker_timer": {
+      "countdown_layout": "field_card_picker"
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "弘毅选择左侧摸2张牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4046875,
+        0.6592592592592592
+      ],
+      "expect": [
+        "s411_hongyi_draw_two",
+        "s411_hongyi_clear_yi"
+      ]
+    },
+    {
+      "label": "往烈选择首槽方块6杀加不可响应标记",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s411_diamond6_slash",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s411_wanglie_marker_prompt",
+        "s411_diamond6_slash"
+      ]
+    },
+    {
+      "label": "确定往烈标记方块6杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s411_wanglie_marker_prompt",
+        "s411_diamond6_slash_raised"
+      ]
+    },
+    {
+      "label": "选第五槽黑桃3顺手牵羊",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s411_spade3_snatch_slot5",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s411_spade3_snatch_slot5",
+        "s411_wanglie_tagged_d6"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "s411_spade3_snatch_slot5",
+          "s411_wanglie_tagged_d6_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "确定顺手牵羊指定已自动选中的罗宪",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s411_spade3_snatch_raised_slot5",
+        "s411_luoxian_selected"
+      ]
+    },
+    {
+      "label": "顺走罗宪装备区第二槽黑桃A白银狮子",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.275,
+        0.5805555555555556
+      ],
+      "expect": [
+        "s411_snatch_title",
+        "s411_luoxian_equipped_spade_a_lion",
+        "s411_luoxian_first_hand_d2_jink"
+      ]
+    },
+    {
+      "label": "选择第四槽黑桃2藤甲",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s411_spade2_vine_slot4",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s411_spade2_vine_slot4",
+        "s411_spade_a_lion_slot5"
+      ]
+    },
+    {
+      "label": "确定装备黑桃2藤甲",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s411_spade2_vine_raised"
+      ]
+    },
+    {
+      "label": "选择第二槽黑桃J铁索连环",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s411_spade_j_chain_slot2",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s411_spade_j_chain_slot2",
+        "s411_spade_a_lion_slot4"
+      ]
+    },
+    {
+      "label": "铁索连环先点正上方罗宪",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s411_spade_j_chain_raised",
+        "s411_luoxian_unselected",
+        "s411_chendao_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s411_spade_j_chain_raised",
+        "s411_luoxian_selected",
+        "s411_chendao_unselected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索连环再点右下自己谋陈到",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.9302083333333333,
+        0.8185185185185185
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s411_spade_j_chain_raised",
+        "s411_luoxian_selected",
+        "s411_chendao_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s411_spade_j_chain_raised",
+        "s411_luoxian_selected",
+        "s411_chendao_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定铁索把罗宪和自己同时横置",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s411_spade_j_chain_raised",
+        "s411_luoxian_selected",
+        "s411_chendao_selected"
+      ]
+    },
+    {
+      "label": "选择第二槽红桃2火攻",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s411_heart2_fire_slot2",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s411_heart2_fire_slot2",
+        "s411_luoxian_chain",
+        "s411_chendao_chain"
+      ]
+    },
+    {
+      "label": "火攻从自动锁定罗宪改点右下自己谋陈到",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.9302083333333333,
+        0.8185185185185185
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s411_heart2_fire_raised",
+        "s411_luoxian_selected",
+        "s411_chendao_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s411_heart2_fire_raised",
+        "s411_chendao_selected",
+        "s411_luoxian_unselected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定红桃2火攻指定自己谋陈到",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s411_heart2_fire_raised",
+        "s411_chendao_selected",
+        "s411_luoxian_unselected"
+      ]
+    },
+    {
+      "label": "选择展示第二槽黑桃A白银狮子",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s411_spade_a_lion_slot2",
+      "expect": [
+        "battle_disabled_confirm",
+        "s411_self_fire_table",
+        "s411_self_fire_show_own_card",
+        "s411_spade_a_lion_slot2"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s411_self_fire_show_own_card",
+        "s411_spade_a_lion_raised"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定展示黑桃A白银狮子",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s411_self_fire_show_own_card",
+        "s411_spade_a_lion_raised"
+      ]
+    },
+    {
+      "label": "选同为黑桃的第二槽白银狮子作为火攻弃牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s411_spade_a_lion_discardable",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s411_self_fire_discard_same_suit",
+        "s411_spade_a_lion_discardable"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s411_self_fire_discard_same_suit",
+        "s411_spade_a_lion_auto_raised"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定弃黑桃A白银狮子并传导火伤",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s411_self_fire_discard_same_suit",
+        "s411_spade_a_lion_auto_raised"
+      ]
+    },
+    {
+      "label": "选首槽已加往烈标记的方块6杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s411_diamond6_slash",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s411_diamond6_slash",
+        "s411_fire_suit_spade_lion_shown"
+      ]
+    },
+    {
+      "label": "确定方块6杀打正上方已自动选中的罗宪",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s411_diamond6_slash_final_raised",
+        "s411_luoxian_selected",
+        "s411_fire_suit_spade_lion_shown"
+      ]
+    },
+    {
+      "label": "取消罗宪的求桃并等胜利",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s411_luoxian_dying_prompt",
+        "s411_luoxian_dying_label"
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

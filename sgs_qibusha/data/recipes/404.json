@@ -1,0 +1,372 @@
+{
+  "stage": 404,
+  "title": "恨无薄功",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=4",
+  "locators": {
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "s404_club_k_raised_native": {
+      "hand_template": "ui/stage404/s404_official_club_k_nullification_label.png",
+      "hand_state": "raised",
+      "slot_hint": 328
+    },
+    "s404_h3_panel_native": {
+      "region": [
+        0.23020833333333332,
+        0.2490740740740741,
+        0.3234375,
+        0.32685185185185184
+      ],
+      "template": "ui/stage404/s404_h3_panel_native.png",
+      "max_distance": 0.073
+    },
+    "s404_heart_q_dismantle": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage17/s17_dismantle_heart_q_label.png",
+      "max_distance": 0.1
+    },
+    "s404_heart_q_dismantle_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage17/s17_dismantle_heart_q_label.png",
+      "max_distance": 0.1
+    },
+    "s404_lord_selected": {
+      "region": [
+        0.30416666666666664,
+        0.32592592592592595,
+        0.4119791666666667,
+        0.3425925925925926
+      ],
+      "selected_glow": 0.15
+    },
+    "s404_qiai_lit": {
+      "region": [
+        0.7661458333333333,
+        0.8555555555555555,
+        0.8520833333333333,
+        0.9287037037037037
+      ],
+      "template": "ui/stage404/qiai_lit.png",
+      "max_distance": 0.065
+    },
+    "s404_qiai_lit_step2_0231": {
+      "region": [
+        0.7640625,
+        0.825925925925926,
+        0.8510416666666667,
+        0.9222222222222223
+      ],
+      "template": "ui/stage404/s404_qiai_lit_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "s404_qiai_ready": {
+      "region": [
+        0.7661458333333333,
+        0.8555555555555555,
+        0.8520833333333333,
+        0.9287037037037037
+      ],
+      "template": "ui/stage404/qiai_ready.png",
+      "max_distance": 0.15
+    },
+    "s404_shanxi_offer": {
+      "region": [
+        0.3880208333333333,
+        0.7101851851851851,
+        0.6119791666666666,
+        0.7425925925925926
+      ],
+      "template": "ui/stage404/shanxi_offer.png",
+      "max_distance": 0.16
+    },
+    "s404_spade_k_nullification_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage404/spade_k_nullification_raised.png",
+      "max_distance": 0.105
+    },
+    "s404_sun_selected": {
+      "region": [
+        0.590625,
+        0.32592592592592595,
+        0.6989583333333333,
+        0.3425925925925926
+      ],
+      "selected_glow": 0.15
+    }
+  },
+  "actions": [
+    {
+      "label": "善檄点右上孙权",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6432291666666666,
+        0.16018518518518518
+      ],
+      "expect": [
+        "s404_shanxi_offer",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s404_sun_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定给孙权檄标",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s404_sun_selected"
+      ]
+    },
+    {
+      "label": "点七哀技能",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.8072916666666666,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_idle",
+        "s404_qiai_ready"
+      ]
+    },
+    {
+      "label": "七哀选梅花K无懈可击",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "s404_qiai_lit_step2_0231"
+      ],
+      "expect_any": [
+        [
+          "s404_qiai_lit"
+        ]
+      ]
+    },
+    {
+      "label": "七哀点左上主公曹操",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.3609375,
+        0.16018518518518518
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s404_spade_k_nullification_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "s404_club_k_raised_native"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s404_lord_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定移交梅花K无懈可击给曹操",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s404_lord_selected"
+      ]
+    },
+    {
+      "label": "选红桃Q过河拆桥",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "s404_heart_q_dismantle"
+      ]
+    },
+    {
+      "label": "过河拆桥点右上孙权",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6432291666666666,
+        0.16018518518518518
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s404_heart_q_dismantle_raised"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s404_heart_q_dismantle_raised",
+        "s404_sun_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定过河拆桥指定孙权",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s404_heart_q_dismantle_raised",
+        "s404_sun_selected"
+      ]
+    },
+    {
+      "label": "拆掉孙权手牌区第2格红桃3桃",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.2760416666666667,
+        0.3537037037037037
+      ],
+      "expect": [
+        "s404_h3_panel_native"
+      ]
+    },
+    {
+      "label": "选择方块9酒",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "确定使用方块9酒",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "选择方块6杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "用方块6杀点右上孙权",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6432291666666666,
+        0.16018518518518518
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "s404_sun_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认酒杀击中右上孙权",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s404_sun_selected"
+      ]
+    },
+    {
+      "label": "第一次孙权濒死，无桃时取消",
+      "timeout": 12,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    },
+    {
+      "label": "第二次孙权濒死，无桃时取消",
+      "timeout": 22,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "next"
+    }
+  ],
+  "status": "replay_ready"
+}

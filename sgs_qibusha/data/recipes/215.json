@@ -1,0 +1,646 @@
+{
+  "stage": 215,
+  "title": "荆州风云",
+  "source": "https://www.bilibili.com/video/BV1bQXYB3ENX/?p=5",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g215_bagua_c2_raised": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.15052083333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/stage215/g215_bagua_c2_raised.png",
+      "max_distance": 0.07
+    },
+    "g215_bagua_c2_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/stage215/g215_bagua_c2_ready.png",
+      "max_distance": 0.07
+    },
+    "g215_bagua_owned": {
+      "region": [
+        0.8796875,
+        0.8675925925925926,
+        0.9135416666666667,
+        0.924074074074074
+      ],
+      "template": "ui/stage215/g215_bagua_owned.png",
+      "max_distance": 0.092
+    },
+    "g215_borrow_cq_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/stage215/g215_borrow_cq_ready.png",
+      "max_distance": 0.07
+    },
+    "g215_borrow_cq_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7527777777777778,
+        0.15052083333333333,
+        0.8333333333333334
+      ],
+      "template": "ui/stage215/g215_borrow_cq_selected.png",
+      "max_distance": 0.07
+    },
+    "g215_borrow_select": {
+      "region": [
+        0.20677083333333332,
+        0.7083333333333334,
+        0.7885416666666667,
+        0.7296296296296296
+      ],
+      "template": "ui/stage215/g215_borrow_select.png",
+      "max_distance": 0.105
+    },
+    "g215_borrow_select_live0614d": {
+      "region": [
+        0.16927083333333334,
+        0.7148148148148148,
+        0.8291666666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage215/g215_borrow_select_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g215_deng_bagua": {
+      "region": [
+        0.23229166666666667,
+        0.5101851851851852,
+        0.3265625,
+        0.7351851851851852
+      ],
+      "template": "ui/stage215/g215_deng_bagua_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g215_deng_borrow_available": {
+      "region": [
+        0.5786458333333333,
+        0.04351851851851852,
+        0.7078125,
+        0.32037037037037036
+      ],
+      "template": "ui/stage215/g215_deng_borrow_available_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g215_deng_borrow_selected_final": {
+      "region": [
+        0.6317708333333333,
+        0.29907407407407405,
+        0.7078125,
+        0.3490740740740741
+      ],
+      "template": "ui/stage215/g215_deng_borrow_selected_final.png",
+      "max_distance": 0.069
+    },
+    "g215_deng_borrow_selected_first": {
+      "region": [
+        0.6317708333333333,
+        0.29907407407407405,
+        0.7078125,
+        0.3490740740740741
+      ],
+      "template": "ui/stage215/g215_deng_borrow_selected_first.png",
+      "max_distance": 0.069
+    },
+    "g215_deng_crossbow_keep": {
+      "region": [
+        0.121875,
+        0.49444444444444446,
+        0.1984375,
+        0.5907407407407408
+      ],
+      "template": "ui/stage215/g215_deng_crossbow_keep.png",
+      "max_distance": 0.075
+    },
+    "g215_deng_crossbow_keep_step2_0231": {
+      "region": [
+        0.128125,
+        0.5111111111111111,
+        0.22291666666666668,
+        0.6111111111111112
+      ],
+      "template": "ui/stage215/g215_deng_crossbow_keep_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g215_deng_d6_keep": {
+      "region": [
+        0.121875,
+        0.22407407407407406,
+        0.20260416666666667,
+        0.32314814814814813
+      ],
+      "template": "ui/stage215/g215_deng_d6_keep.png",
+      "max_distance": 0.074
+    },
+    "g215_deng_d6_keep_step2_0231": {
+      "region": [
+        0.12760416666666666,
+        0.2537037037037037,
+        0.22135416666666666,
+        0.33240740740740743
+      ],
+      "template": "ui/stage215/g215_deng_d6_keep_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g215_deng_snatch_selected": {
+      "region": [
+        0.5697916666666667,
+        0.29907407407407405,
+        0.7161458333333334,
+        0.36018518518518516
+      ],
+      "template": "ui/stage215/g215_deng_snatch_selected_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g215_deng_xianzhou_available": {
+      "region": [
+        0.6286458333333333,
+        0.08333333333333333,
+        0.7078125,
+        0.2657407407407407
+      ],
+      "template": "ui/stage215/g215_deng_xianzhou_available.png",
+      "max_distance": 0.115
+    },
+    "g215_deng_xianzhou_selected": {
+      "region": [
+        0.6317708333333333,
+        0.29907407407407405,
+        0.7078125,
+        0.3490740740740741
+      ],
+      "template": "ui/stage215/g215_deng_xianzhou_selected.png",
+      "max_distance": 0.069
+    },
+    "g215_snatch_d3_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/stage215/g215_snatch_d3_ready.png",
+      "max_distance": 0.07
+    },
+    "g215_snatch_d3_selected": {
+      "region": [
+        0.07135416666666666,
+        0.7416666666666667,
+        0.16458333333333333,
+        0.8175925925925925
+      ],
+      "template": "ui/stage215/g215_snatch_d3_selected_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g215_snatch_panel": {
+      "region": [
+        0.4265625,
+        0.12777777777777777,
+        0.5744791666666667,
+        0.19814814814814816
+      ],
+      "template": "ui/stage215/g215_snatch_panel.png",
+      "max_distance": 0.09
+    },
+    "g215_snatch_panel_step2_0231": {
+      "region": [
+        0.4265625,
+        0.15833333333333333,
+        0.5885416666666666,
+        0.20925925925925926
+      ],
+      "template": "ui/stage215/g215_snatch_panel_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g215_sun_borrow_available": {
+      "region": [
+        0.2833333333333333,
+        0.0962962962962963,
+        0.3796875,
+        0.23703703703703705
+      ],
+      "template": "ui/stage215/g215_sun_borrow_available.png",
+      "max_distance": 0.12
+    },
+    "g215_sun_borrow_selected_second": {
+      "region": [
+        0.2947916666666667,
+        0.29907407407407405,
+        0.37083333333333335,
+        0.3490740740740741
+      ],
+      "template": "ui/stage215/g215_sun_borrow_selected_second.png",
+      "max_distance": 0.069
+    },
+    "g215_sunquan_dying": {
+      "region": [
+        0.35625,
+        0.7083333333333334,
+        0.6333333333333333,
+        0.7296296296296296
+      ],
+      "template": "ui/stage215/g215_sunquan_dying.png",
+      "max_distance": 0.073
+    },
+    "g215_xianzhou": {
+      "region": [
+        0.7583333333333333,
+        0.8435185185185186,
+        0.8385416666666666,
+        0.8962962962962963
+      ],
+      "template": "ui/stage215/g215_xianzhou.png",
+      "max_distance": 0.084
+    },
+    "g215_xianzhou_choose_ally": {
+      "region": [
+        0.20572916666666666,
+        0.7083333333333334,
+        0.7927083333333333,
+        0.7296296296296296
+      ],
+      "template": "ui/stage215/g215_xianzhou_choose_ally.png",
+      "max_distance": 0.098
+    },
+    "g215_xianzhou_confirm_orange": {
+      "region": [
+        0.40625,
+        0.6305555555555555,
+        0.5338541666666666,
+        0.687037037037037
+      ],
+      "template": "ui/stage215/g215_xianzhou_confirm_orange.png",
+      "max_distance": 0.07
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g215_native_field_timer": {
+      "countdown_layout": "card_picker"
+    },
+    "g215_native_hand": {
+      "region": [
+        0.13385416666666666,
+        0.2611111111111111,
+        0.21458333333333332,
+        0.30833333333333335
+      ],
+      "min_brightness": 0.59
+    },
+    "g215_native_weapon": {
+      "region": [
+        0.13072916666666667,
+        0.5092592592592593,
+        0.21927083333333333,
+        0.5481481481481482
+      ],
+      "min_brightness": 0.59
+    },
+    "g215_native_armor": {
+      "region": [
+        0.23489583333333333,
+        0.5092592592592593,
+        0.32395833333333335,
+        0.5481481481481482
+      ],
+      "min_brightness": 0.59
+    },
+    "g215_native_sun_selected": {
+      "region": [
+        0.3171875,
+        0.33055555555555555,
+        0.4088541666666667,
+        0.3527777777777778
+      ],
+      "selected_glow": 0.12
+    },
+    "g215_native_sun_unselected": {
+      "region": [
+        0.3171875,
+        0.33055555555555555,
+        0.4088541666666667,
+        0.3527777777777778
+      ],
+      "unselected_glow": 0.12
+    },
+    "g215_native_deng_selected": {
+      "region": [
+        0.5994791666666667,
+        0.33055555555555555,
+        0.6901041666666666,
+        0.3527777777777778
+      ],
+      "selected_glow": 0.12
+    },
+    "g215_native_deng_unselected": {
+      "region": [
+        0.5994791666666667,
+        0.33055555555555555,
+        0.6901041666666666,
+        0.3527777777777778
+      ],
+      "unselected_glow": 0.12
+    },
+    "g215_native_borrow_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g215_native_xianzhou_orange": {
+      "region": [
+        0.39791666666666664,
+        0.6398148148148148,
+        0.4234375,
+        0.6777777777777778
+      ],
+      "selected_glow": 0.055
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "第一槽选择方块3顺手牵羊",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g215_snatch_d3_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g215_snatch_d3_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g215_snatch_d3_selected",
+        "g215_deng_snatch_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "只在邓艾已自动选中时确认顺手牵羊",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g215_snatch_d3_selected",
+        "g215_deng_snatch_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "从邓艾装备区拿梅花2八卦阵，保留他的连弩和方块6杀",
+      "timeout": 15,
+      "settle": 0,
+      "expect": [
+        "g215_native_field_timer",
+        "g215_native_hand",
+        "g215_native_weapon",
+        "g215_native_armor"
+      ],
+      "picker_slot": {
+        "area": "equipment",
+        "slot": "armor"
+      }
+    },
+    {
+      "label": "屯田结算后选择第一槽梅花Q借刀杀人",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g215_borrow_cq_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g215_borrow_cq_ready"
+      ]
+    },
+    {
+      "label": "借刀第一目标选择右上持武器的邓艾",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.6510416666666666,
+        0.17592592592592593
+      ],
+      "expect": [
+        "battle_countdown",
+        "guide_cancel",
+        "g215_native_borrow_raised",
+        "battle_disabled_confirm",
+        "g215_native_sun_unselected",
+        "g215_native_deng_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "guide_cancel",
+          "g215_native_borrow_raised",
+          "battle_disabled_confirm",
+          "g215_native_sun_unselected",
+          "g215_native_deng_selected"
+        ],
+        [
+          "battle_countdown",
+          "guide_cancel",
+          "g215_native_borrow_raised",
+          "battle_active_confirm",
+          "g215_native_sun_selected",
+          "g215_native_deng_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "邓艾已是第一目标，第二目标选择左上孙权",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.3541666666666667,
+        0.17592592592592593
+      ],
+      "expect": [
+        "battle_countdown",
+        "guide_cancel",
+        "g215_native_borrow_raised",
+        "battle_disabled_confirm",
+        "g215_native_sun_unselected",
+        "g215_native_deng_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "guide_cancel",
+          "g215_native_borrow_raised",
+          "battle_active_confirm",
+          "g215_native_sun_selected",
+          "g215_native_deng_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对邓艾和孙权均选中后确认借刀",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "guide_cancel",
+        "g215_native_borrow_raised",
+        "battle_active_confirm",
+        "g215_native_sun_selected",
+        "g215_native_deng_selected"
+      ]
+    },
+    {
+      "label": "邓艾出杀和屯田完成后选择梅花2八卦阵",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g215_bagua_c2_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g215_bagua_c2_ready"
+      ]
+    },
+    {
+      "label": "确认装备已经抬起的梅花2八卦阵",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g215_bagua_c2_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "八卦阵已在自己装备区，发动献州",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g215_xianzhou",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g215_bagua_owned",
+        "g215_xianzhou"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g215_xianzhou_choose_ally",
+        "g215_deng_xianzhou_available"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "献州选择右上邓艾接收装备",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.6510416666666666,
+        0.17592592592592593
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g215_native_deng_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "guide_cancel",
+          "g215_native_xianzhou_orange",
+          "g215_native_deng_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定将装备交给已选中的邓艾",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "guide_cancel",
+        "g215_native_xianzhou_orange",
+        "g215_native_deng_selected"
+      ]
+    },
+    {
+      "label": "等邓艾使孙权濒死，取消对孙权的救援",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g215_sunquan_dying",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "victory"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

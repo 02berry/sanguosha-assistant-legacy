@@ -1,0 +1,288 @@
+{
+  "stage": 270,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=70",
+  "stage_name": "浩气长存",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀所有反贼",
+  "player": "刘谌",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "用黑色7【南蛮入侵】。到该锦囊对右侧忠臣即将生效的提示时，用黑色Q【无懈可击】确定抵消该目标效果；等上方邓艾自行出杀响应。",
+      "source_seconds": [
+        7.5,
+        12
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "黑色7【南蛮入侵】",
+            "intent": "用",
+            "instruction": "用黑色7【南蛮入侵】"
+          },
+          "evidence": "用黑色7【南蛮入侵】"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "黑色Q【无懈可击】",
+            "intent": "用",
+            "instruction": "用黑色Q【无懈可击】确定抵消该目标效果"
+          },
+          "evidence": "用黑色Q【无懈可击】确定抵消该目标效果",
+          "when": "到该锦囊对右侧忠臣即将生效的提示时"
+        },
+        {
+          "op": "wait",
+          "value": "等上方邓艾自行出杀响应",
+          "evidence": "等上方邓艾自行出杀响应"
+        }
+      ],
+      "postcondition": "等上方邓艾自行出杀响应"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "左侧SP司马昭因南蛮伤害触发交出方片的选择时点左侧「交给他牌」，选唯一 ♦K【骅骝】确认，允许伤害生效。",
+      "source_seconds": [
+        13.5,
+        24
+      ],
+      "inputs": [
+        {
+          "op": "choose_option",
+          "value": {
+            "label": "交给他牌",
+            "instruction": "点左侧「交给他牌」"
+          },
+          "evidence": "左侧SP司马昭因南蛮伤害触发交出方片的选择时点左侧「交给他牌」",
+          "when": "左侧SP司马昭因南蛮伤害触发交出方片的选择"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦K【骅骝】"
+            ],
+            "instruction": "选唯一 ♦K【骅骝】"
+          },
+          "evidence": "选唯一 ♦K【骅骝】"
+        },
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "选唯一 ♦K【骅骝】确认"
+        }
+      ],
+      "postcondition": "允许伤害生效"
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "装备 ♠2【雌雄双股剑】。发动【战绝】将最后一张 ♠2【八卦阵】当【决斗】对左侧SP司马昭使用。核对结算后自己只剩黑色4【兵粮寸断】。",
+      "source_seconds": [
+        26.5,
+        34.5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠2【雌雄双股剑】",
+            "intent": "装备",
+            "instruction": "装备 ♠2【雌雄双股剑】"
+          },
+          "evidence": "装备 ♠2【雌雄双股剑】"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "instruction": "发动【战绝】将最后一张 ♠2【八卦阵】当【决斗】对左侧SP司马昭使用",
+            "candidate": "最后一张 ♠2【八卦阵】",
+            "as": "【决斗】对左侧SP司马昭使用",
+            "skill": "【战绝】",
+            "cards": [
+              "♠2【八卦阵】"
+            ]
+          },
+          "evidence": "发动【战绝】将最后一张 ♠2【八卦阵】当【决斗】对左侧SP司马昭使用"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "核对结算后自己只剩黑色4【兵粮寸断】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "再次发动【战绝】，用新摸的黑色4【兵粮寸断】当【决斗】打SP司马昭，等其阵亡并摸奖励手牌。",
+      "source_seconds": [
+        34.5,
+        44
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "战绝",
+          "evidence": "再次发动【战绝】"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "黑色4【兵粮寸断】",
+            "intent": "用",
+            "instruction": "用新摸的黑色4【兵粮寸断】当【决斗】打SP司马昭",
+            "target": "SP司马昭"
+          },
+          "evidence": "用新摸的黑色4【兵粮寸断】当【决斗】打SP司马昭"
+        },
+        {
+          "op": "wait",
+          "value": "等其阵亡并摸奖励手牌",
+          "evidence": "等其阵亡并摸奖励手牌"
+        }
+      ],
+      "postcondition": "等其阵亡并摸奖励手牌"
+    },
+    {
+      "source_step": 5,
+      "pattern": "pick_from_zone",
+      "source_text": "将 ♦A【决斗】打给上方邓艾；待其耗去 ♦8【杀】，在决斗响应窗口开【勤王】，弃两张乐中黑色的 ♠6【乐不思蜀】，由忠臣提供杀。",
+      "source_seconds": [
+        46,
+        55
+      ],
+      "inputs": [
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃两张乐中黑色的 ♠6【乐不思蜀】",
+            "cards": [
+              "♠6【乐不思蜀】"
+            ]
+          },
+          "evidence": "弃两张乐中黑色的 ♠6【乐不思蜀】"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "将 ♦A【决斗】打给上方邓艾",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "待其耗去 ♦8【杀】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "在决斗响应窗口开【勤王】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "由忠臣提供杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "use_card",
+      "source_text": "使用 ♦3【顺手牵羊】指定邓艾，拿装备区的 ♠A【古锭刀】，留下【绝影】，然后装备古锭刀替换雌雄双股剑。",
+      "source_seconds": [
+        67,
+        75.5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3【顺手牵羊】",
+            "intent": "使用",
+            "instruction": "使用 ♦3【顺手牵羊】指定邓艾",
+            "target": "邓艾"
+          },
+          "evidence": "使用 ♦3【顺手牵羊】指定邓艾"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "古锭刀",
+            "intent": "装备",
+            "instruction": "装备古锭刀替换雌雄双股剑"
+          },
+          "evidence": "然后装备古锭刀替换雌雄双股剑"
+        }
+      ],
+      "postcondition": "留下【绝影】",
+      "unresolved": [
+        {
+          "source_text": "拿装备区的 ♠A【古锭刀】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "再次启动【勤王】，弃最后一张 ♥6【乐不思蜀】，选邓艾并确认；忠臣代出杀，古锭刀对空手的邓艾加伤。取消求桃，等待胜利。",
+      "source_seconds": [
+        75.5,
+        87
+      ],
+      "inputs": [
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃最后一张 ♥6【乐不思蜀】",
+            "cards": [
+              "♥6【乐不思蜀】"
+            ]
+          },
+          "evidence": "弃最后一张 ♥6【乐不思蜀】"
+        },
+        {
+          "op": "choose_option",
+          "value": "选邓艾",
+          "evidence": "选邓艾"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "选邓艾并确认"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利",
+      "unresolved": [
+        {
+          "source_text": "再次启动【勤王】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "忠臣代出杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "古锭刀对空手的邓艾加伤",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

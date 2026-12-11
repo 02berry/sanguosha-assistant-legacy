@@ -1,0 +1,655 @@
+{
+  "observed_at": "2026-11-28",
+  "layout": "当前实机15座工坊，同类重复生产线配方一致",
+  "parallel_slots": {
+    "豆坊": 2,
+    "糖坊": 2,
+    "饼坊": 2,
+    "糕坊": 2,
+    "酿酒坊": 2,
+    "铡刀坊": 3,
+    "磨坊": 2
+  },
+  "products": {
+    "小麦": {
+      "kind": "crop",
+      "station": "普通农田",
+      "inputs": {},
+      "output": 1,
+      "seconds": 120,
+      "sources": [
+        "test_temp/frames/wheat_seed.png",
+        "test_temp/frames/wheat_ready.png"
+      ],
+      "plant_cost": {},
+      "harvests_per_plant": 1,
+      "config_file": "newhomeland_homeplants_v2.lua",
+      "config_id": 9991001,
+      "item_id": 10001
+    },
+    "水稻": {
+      "kind": "crop",
+      "station": "普通农田",
+      "inputs": {},
+      "output": 1,
+      "seconds": 300,
+      "sources": [
+        "test_temp/frames/rice_info.png",
+        "test_temp/frames/after_rice_inventory.png"
+      ],
+      "observed_remaining": 287,
+      "plant_cost": {
+        "五铢钱": 2
+      },
+      "harvests_per_plant": 1,
+      "config_file": "newhomeland_homeplants_v2.lua",
+      "config_id": 9991101,
+      "item_id": 10002
+    },
+    "大豆": {
+      "kind": "crop",
+      "station": "普通农田",
+      "inputs": {},
+      "output": 1,
+      "seconds": 600,
+      "sources": [
+        "test_temp/frames/soy_info.png",
+        "test_temp/frames/after_soy_inventory.png",
+        "test_temp/c1_board_audit/recipe_soy_source.png"
+      ],
+      "observed_remaining": 590,
+      "plant_cost": {
+        "五铢钱": 3
+      },
+      "harvests_per_plant": 1,
+      "config_file": "newhomeland_homeplants_v2.lua",
+      "config_id": 9991201,
+      "item_id": 10003
+    },
+    "甘蔗": {
+      "kind": "crop",
+      "station": "普通农田",
+      "inputs": {},
+      "output": 1,
+      "seconds": 1800,
+      "sources": [
+        "test_temp/c1_crop_probe/151603_detail.png"
+      ],
+      "observed_remaining": 1798,
+      "plant_cost": {
+        "五铢钱": 5
+      },
+      "harvests_per_plant": 1,
+      "config_file": "newhomeland_homeplants_v2.lua",
+      "config_id": 9991301,
+      "item_id": 10004
+    },
+    "玉米": {
+      "kind": "crop",
+      "station": "普通农田",
+      "inputs": {},
+      "output": 1,
+      "seconds": 3600,
+      "sources": [
+        "test_temp/frames/wheat_seed.png",
+        "test_temp/frames/sale_corn.png"
+      ],
+      "plant_cost": {
+        "五铢钱": 7
+      },
+      "harvests_per_plant": 1,
+      "config_file": "newhomeland_homeplants_v2.lua",
+      "config_id": 9991401,
+      "item_id": 10005
+    },
+    "南瓜": {
+      "kind": "crop",
+      "station": "普通农田",
+      "inputs": {},
+      "output": 1,
+      "seconds": 7200,
+      "sources": [
+        "test_temp/frames/pumpkin_info.png"
+      ],
+      "observed_remaining": 7140,
+      "plant_cost": {
+        "五铢钱": 10
+      },
+      "harvests_per_plant": 1,
+      "config_file": "newhomeland_homeplants_v2.lua",
+      "config_id": 9991501,
+      "item_id": 10006
+    },
+    "桃子": {
+      "kind": "orchard",
+      "station": "固定果园",
+      "inputs": {},
+      "output": 12,
+      "seconds": 3600,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_05_recipe_01.png",
+        "test_temp/c1_board_audit/recipe_peach_source.png"
+      ],
+      "plant_cost": {
+        "桃树种子": 1
+      },
+      "harvests_per_plant": 3,
+      "config_file": "newhomeland_homeplants_v2.lua",
+      "config_id": 9991601,
+      "item_id": 10101
+    },
+    "火龙果": {
+      "kind": "orchard",
+      "station": "固定果园",
+      "inputs": {},
+      "output": 16,
+      "seconds": 7200,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_05_recipe_02.png",
+        "test_temp/c1_board_audit/recipe_dragon_source.png"
+      ],
+      "plant_cost": {
+        "火龙树种子": 1
+      },
+      "harvests_per_plant": 3,
+      "config_file": "newhomeland_homeplants_v2.lua",
+      "config_id": 9991701,
+      "item_id": 10102
+    },
+    "月光宝盒": {
+      "kind": "orchard",
+      "station": "固定果园",
+      "inputs": {},
+      "output": 10,
+      "seconds": 3600,
+      "sources": [
+        "test_temp/frames/moon_info.png",
+        "test_temp/frames/orchard_regrowth_time.png",
+        "test_temp/c1_board_audit/moon_growing_time.png",
+        "test_temp/c1_board_audit/moon_timer_pair.png",
+        "test_temp/c1_crop_probe/151552_detail.png"
+      ],
+      "observed_remaining": 2387,
+      "regrowth_seconds_approx": 2400,
+      "seconds_basis": "同批15:06:50首播，两张不同时点原图倒推16:06:51首熟。首次收完后即拍39分47秒。",
+      "amount_basis": "当期果园详情显示产量10/10。",
+      "config_status": "当前季节物品缺本地缓存条目；按当期现场截图定量。",
+      "plant_cost": {
+        "月牙儿": 1
+      }
+    },
+    "鸡蛋": {
+      "kind": "livestock",
+      "station": "鸡舍",
+      "inputs": {
+        "鸡草料": 1
+      },
+      "output": 1,
+      "seconds": 1200,
+      "sources": [
+        "test_temp/frames/pen_chicken_ready.png",
+        "test_temp/livestock_feed_retry.log"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1002,
+      "item_id": 20003
+    },
+    "马奶": {
+      "kind": "livestock",
+      "station": "马厩",
+      "inputs": {
+        "马草料": 1
+      },
+      "output": 1,
+      "seconds": 3600,
+      "sources": [
+        "test_temp/frames/pen_horse_ready.png",
+        "test_temp/facilities_reverify.log"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1004,
+      "item_id": 20005
+    },
+    "羊毛": {
+      "kind": "livestock",
+      "station": "羊圈",
+      "inputs": {
+        "羊草料": 1
+      },
+      "output": 1,
+      "seconds": 14400,
+      "sources": [
+        "test_temp/frames/pen_sheep_ready.png",
+        "test_temp/facilities_reverify.log"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1006,
+      "item_id": 20007
+    },
+    "豆腐": {
+      "kind": "workshop",
+      "station": "豆坊",
+      "inputs": {
+        "大豆": 2
+      },
+      "output": 1,
+      "seconds": 900,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_01_recipe_01.png",
+        "test_temp/c1_board_audit/recipes/workshop_08_recipe_01.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1401,
+      "item_id": 20401
+    },
+    "豆浆": {
+      "kind": "workshop",
+      "station": "豆坊",
+      "inputs": {
+        "大豆": 3
+      },
+      "output": 1,
+      "seconds": 1800,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_01_recipe_02.png",
+        "test_temp/c1_board_audit/recipes/workshop_08_recipe_02.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1402,
+      "item_id": 20402
+    },
+    "豆豉": {
+      "kind": "workshop",
+      "station": "豆坊",
+      "inputs": {
+        "大豆": 4
+      },
+      "output": 1,
+      "seconds": 3600,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_01_recipe_03.png",
+        "test_temp/c1_board_audit/recipes/workshop_08_recipe_03.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1403,
+      "item_id": 20403
+    },
+    "糖": {
+      "kind": "workshop",
+      "station": "糖坊",
+      "inputs": {
+        "甘蔗": 2
+      },
+      "output": 1,
+      "seconds": 1200,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_02_recipe_01.png",
+        "test_temp/c1_board_audit/recipes/workshop_09_recipe_01.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1301,
+      "item_id": 20301
+    },
+    "焦糖": {
+      "kind": "workshop",
+      "station": "糖坊",
+      "inputs": {
+        "甘蔗": 3
+      },
+      "output": 1,
+      "seconds": 3000,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_02_recipe_02.png",
+        "test_temp/c1_board_audit/recipes/workshop_09_recipe_02.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1302,
+      "item_id": 20302
+    },
+    "麦芽糖": {
+      "kind": "workshop",
+      "station": "糖坊",
+      "inputs": {
+        "甘蔗": 3,
+        "小麦": 4
+      },
+      "output": 1,
+      "seconds": 7200,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_02_recipe_03.png",
+        "test_temp/c1_board_audit/recipes/workshop_09_recipe_03.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1303,
+      "item_id": 20303
+    },
+    "馒头": {
+      "kind": "workshop",
+      "station": "饼坊",
+      "inputs": {
+        "面粉": 1,
+        "糖": 1
+      },
+      "output": 1,
+      "seconds": 1800,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_03_recipe_01.png",
+        "test_temp/c1_board_audit/recipes/workshop_10_recipe_01.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1101,
+      "item_id": 20101
+    },
+    "鸡蛋饼": {
+      "kind": "workshop",
+      "station": "饼坊",
+      "inputs": {
+        "面粉": 3,
+        "鸡蛋": 1
+      },
+      "output": 1,
+      "seconds": 3000,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_03_recipe_02.png",
+        "test_temp/c1_board_audit/recipes/workshop_10_recipe_02.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1102,
+      "item_id": 20102
+    },
+    "烧饼": {
+      "kind": "workshop",
+      "station": "饼坊",
+      "inputs": {
+        "面粉": 3,
+        "糖": 2
+      },
+      "output": 1,
+      "seconds": 5400,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_03_recipe_03.png",
+        "test_temp/c1_board_audit/recipes/workshop_10_recipe_03.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1103,
+      "item_id": 20103
+    },
+    "南瓜饼": {
+      "kind": "workshop",
+      "station": "饼坊",
+      "inputs": {
+        "面粉": 3,
+        "南瓜": 4
+      },
+      "output": 1,
+      "seconds": 9000,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_03_recipe_04.png",
+        "test_temp/c1_board_audit/recipes/workshop_10_recipe_04.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1104,
+      "item_id": 20104
+    },
+    "糯米糕": {
+      "kind": "workshop",
+      "station": "糕坊",
+      "inputs": {
+        "米粉": 2
+      },
+      "output": 1,
+      "seconds": 3600,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_04_recipe_01.png",
+        "test_temp/c1_board_audit/recipes/workshop_11_recipe_01.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1501,
+      "item_id": 20501
+    },
+    "鸡蛋糕": {
+      "kind": "workshop",
+      "station": "糕坊",
+      "inputs": {
+        "鸡蛋": 1,
+        "面粉": 2,
+        "糖": 1
+      },
+      "output": 1,
+      "seconds": 9000,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_04_recipe_02.png",
+        "test_temp/c1_board_audit/recipes/workshop_11_recipe_02.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1502,
+      "item_id": 20502
+    },
+    "玉米发糕": {
+      "kind": "workshop",
+      "station": "糕坊",
+      "inputs": {
+        "玉米粉": 1,
+        "糕粉": 1,
+        "焦糖": 1
+      },
+      "output": 1,
+      "seconds": 10800,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_04_recipe_03.png",
+        "test_temp/c1_board_audit/recipes/workshop_11_recipe_03.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1503,
+      "item_id": 20503
+    },
+    "南瓜发糕": {
+      "kind": "workshop",
+      "station": "糕坊",
+      "inputs": {
+        "南瓜": 4,
+        "糕粉": 2,
+        "焦糖": 2
+      },
+      "output": 1,
+      "seconds": 12600,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_04_recipe_04.png",
+        "test_temp/c1_board_audit/recipes/workshop_11_recipe_04.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1504,
+      "item_id": 20504
+    },
+    "蜜桃引": {
+      "kind": "workshop",
+      "station": "酿酒坊",
+      "inputs": {
+        "桃子": 12
+      },
+      "output": 1,
+      "seconds": 3600,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_05_recipe_01.png",
+        "test_temp/c1_board_audit/recipes/workshop_12_recipe_01.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1603,
+      "item_id": 20603
+    },
+    "朱颜酿": {
+      "kind": "workshop",
+      "station": "酿酒坊",
+      "inputs": {
+        "火龙果": 12
+      },
+      "output": 1,
+      "seconds": 3600,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_05_recipe_02.png",
+        "test_temp/c1_board_audit/recipes/workshop_12_recipe_02.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1604,
+      "item_id": 20604
+    },
+    "马奶酒": {
+      "kind": "workshop",
+      "station": "酿酒坊",
+      "inputs": {
+        "马奶": 2
+      },
+      "output": 1,
+      "seconds": 1800,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_05_recipe_03.png",
+        "test_temp/c1_board_audit/recipes/workshop_12_recipe_03.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1601,
+      "item_id": 20601
+    },
+    "甜酒酿": {
+      "kind": "workshop",
+      "station": "酿酒坊",
+      "inputs": {
+        "米粉": 3,
+        "麦芽糖": 1
+      },
+      "output": 1,
+      "seconds": 10800,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_05_recipe_04.png",
+        "test_temp/c1_board_audit/recipes/workshop_12_recipe_04.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1602,
+      "item_id": 20602
+    },
+    "鸡草料": {
+      "kind": "workshop",
+      "station": "铡刀坊",
+      "inputs": {
+        "小麦": 2,
+        "水稻": 2
+      },
+      "output": 2,
+      "seconds": 300,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_06_recipe_01.png",
+        "test_temp/c1_board_audit/recipes/workshop_13_recipe_01.png",
+        "test_temp/c1_board_audit/recipes/workshop_14_recipe_01.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1001,
+      "item_id": 20002
+    },
+    "马草料": {
+      "kind": "workshop",
+      "station": "铡刀坊",
+      "inputs": {
+        "小麦": 2,
+        "大豆": 2
+      },
+      "output": 2,
+      "seconds": 600,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_06_recipe_02.png",
+        "test_temp/c1_board_audit/recipes/workshop_13_recipe_02.png",
+        "test_temp/c1_board_audit/recipes/workshop_14_recipe_02.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1003,
+      "item_id": 20004
+    },
+    "羊草料": {
+      "kind": "workshop",
+      "station": "铡刀坊",
+      "inputs": {
+        "小麦": 2,
+        "玉米": 2
+      },
+      "output": 2,
+      "seconds": 1200,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_06_recipe_03.png",
+        "test_temp/c1_board_audit/recipes/workshop_13_recipe_03.png",
+        "test_temp/c1_board_audit/recipes/workshop_14_recipe_03.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1005,
+      "item_id": 20006
+    },
+    "面粉": {
+      "kind": "workshop",
+      "station": "磨坊",
+      "inputs": {
+        "小麦": 2
+      },
+      "output": 1,
+      "seconds": 300,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_07_recipe_01.png",
+        "test_temp/c1_board_audit/recipes/workshop_15_recipe_01.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1201,
+      "item_id": 20201
+    },
+    "米粉": {
+      "kind": "workshop",
+      "station": "磨坊",
+      "inputs": {
+        "水稻": 2
+      },
+      "output": 1,
+      "seconds": 900,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_07_recipe_02.png",
+        "test_temp/c1_board_audit/recipes/workshop_15_recipe_02.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1202,
+      "item_id": 20202
+    },
+    "糕粉": {
+      "kind": "workshop",
+      "station": "磨坊",
+      "inputs": {
+        "水稻": 3,
+        "小麦": 1
+      },
+      "output": 1,
+      "seconds": 2100,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_07_recipe_03.png",
+        "test_temp/c1_board_audit/recipes/workshop_15_recipe_03.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1203,
+      "item_id": 20203
+    },
+    "玉米粉": {
+      "kind": "workshop",
+      "station": "磨坊",
+      "inputs": {
+        "玉米": 3,
+        "小麦": 1
+      },
+      "output": 1,
+      "seconds": 4200,
+      "sources": [
+        "test_temp/c1_board_audit/recipes/workshop_07_recipe_04.png",
+        "test_temp/c1_board_audit/recipes/workshop_15_recipe_04.png"
+      ],
+      "config_file": "newhomeland_workshopitem_v2.lua",
+      "config_id": 1204,
+      "item_id": 20204
+    }
+  },
+  "config_source": {
+    "path": "F:/30三国杀资源/03三国杀移动版/管理与索引/解码配置/config9",
+    "base_mapping": "newhomeland_homegoods_v2.lua",
+    "comparison": "25种工坊条目与53张现场配方图的材料、产量和工时完全一致"
+  }
+}

@@ -1,0 +1,855 @@
+{
+  "stage": 526,
+  "title": "汉中决战",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=126",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g526_caocao_defeated": {
+      "template": "ui/stage526/g526_caocao_defeated.png",
+      "region": [
+        0.0609375,
+        0.25555555555555554,
+        0.16666666666666666,
+        0.49722222222222223
+      ],
+      "max_distance": 0.11
+    },
+    "g526_caocao_dying": {
+      "template": "ui/stage526/g526_caocao_dying.png",
+      "region": [
+        0.3609375,
+        0.7138888888888889,
+        0.6494791666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g526_caozhang_defeated": {
+      "template": "ui/stage526/g526_caozhang_defeated.png",
+      "region": [
+        0.8932291666666666,
+        0.27870370370370373,
+        0.9838541666666667,
+        0.4925925925925926
+      ],
+      "max_distance": 0.105
+    },
+    "g526_caozhang_dying": {
+      "template": "ui/stage526/g526_caozhang_dying.png",
+      "region": [
+        0.3609375,
+        0.7138888888888889,
+        0.6494791666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g526_caozhang_selected": {
+      "template": "ui/stage526/g526_caozhang_selected.png",
+      "region": [
+        0.8625,
+        0.48148148148148145,
+        0.9927083333333333,
+        0.5314814814814814
+      ],
+      "max_distance": 0.11
+    },
+    "g526_club2_slash_ready": {
+      "template": "ui/stage526/g526_club2_slash_ready.png",
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.13020833333333334,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g526_club2_slash_selected": {
+      "template": "ui/stage526/g526_club2_slash_selected.png",
+      "region": [
+        0.07604166666666666,
+        0.75,
+        0.13020833333333334,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g526_diamond6_jink_for_zhaoyun": {
+      "template": "ui/stage526/g526_diamond6_jink_for_zhaoyun.png",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.23385416666666667,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g526_diamond6_jink_selected_for_zhaoyun": {
+      "template": "ui/stage526/g526_diamond6_jink_selected_for_zhaoyun.png",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g526_diamond7_jink_for_zhaoyun": {
+      "template": "ui/stage526/g526_diamond7_jink_for_zhaoyun.png",
+      "region": [
+        0.2838541666666667,
+        0.762962962962963,
+        0.3380208333333333,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g526_diamond7_jink_selected_for_zhaoyun": {
+      "template": "ui/stage526/g526_diamond7_jink_selected_for_zhaoyun.png",
+      "region": [
+        0.2838541666666667,
+        0.75,
+        0.3380208333333333,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g526_diamond7_slash_gift_ready": {
+      "region": [
+        0.2703125,
+        0.7638888888888888,
+        0.3640625,
+        0.8324074074074074
+      ],
+      "template": "ui/stage526/g526_diamond7_slash_gift_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g526_diamond7_slash_gift_selected": {
+      "template": "ui/stage526/g526_diamond7_slash_gift_selected.png",
+      "region": [
+        0.2838541666666667,
+        0.75,
+        0.3380208333333333,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g526_diamond8_slash_for_zhaoyun": {
+      "template": "ui/stage526/g526_diamond8_slash_for_zhaoyun.png",
+      "region": [
+        0.49166666666666664,
+        0.762962962962963,
+        0.5458333333333333,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g526_diamond8_slash_selected_for_zhaoyun": {
+      "template": "ui/stage526/g526_diamond8_slash_selected_for_zhaoyun.png",
+      "region": [
+        0.49166666666666664,
+        0.75,
+        0.5458333333333333,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g526_diamond9_slash_for_zhaoyun": {
+      "template": "ui/stage526/g526_diamond9_slash_for_zhaoyun.png",
+      "region": [
+        0.5958333333333333,
+        0.762962962962963,
+        0.65,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g526_diamond9_slash_selected_for_zhaoyun": {
+      "template": "ui/stage526/g526_diamond9_slash_selected_for_zhaoyun.png",
+      "region": [
+        0.5958333333333333,
+        0.75,
+        0.65,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g526_diamond9_wine_gift_ready": {
+      "template": "ui/stage526/g526_diamond9_wine_gift_ready.png",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.23385416666666667,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g526_diamond9_wine_gift_selected": {
+      "template": "ui/stage526/g526_diamond9_wine_gift_selected.png",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g526_diamond_jack_jink_for_zhaoyun": {
+      "template": "ui/stage526/g526_diamond_jack_jink_for_zhaoyun.png",
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.13020833333333334,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g526_diamond_jack_jink_selected_for_zhaoyun": {
+      "template": "ui/stage526/g526_diamond_jack_jink_selected_for_zhaoyun.png",
+      "region": [
+        0.07604166666666666,
+        0.75,
+        0.13020833333333334,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g526_first_rende_offer": {
+      "template": "ui/stage526/g526_first_rende_offer.png",
+      "region": [
+        0.3625,
+        0.7138888888888889,
+        0.75625,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g526_first_rende_offer_step2_0231": {
+      "region": [
+        0.1765625,
+        0.7175925925925926,
+        0.7708333333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage526/g526_first_rende_offer_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g526_hand_empty_after_second_rende": {
+      "template": "ui/stage526/g526_hand_empty_after_second_rende.png",
+      "region": [
+        0.07291666666666667,
+        0.7601851851851852,
+        0.7026041666666667,
+        0.8203703703703704
+      ],
+      "max_distance": 0.095
+    },
+    "g526_heart5_red_hare_available_after_caozhang": {
+      "template": "ui/stage526/g526_heart5_red_hare_available_after_caozhang.png",
+      "region": [
+        0.3880208333333333,
+        0.762962962962963,
+        0.4421875,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g526_heart5_red_hare_for_zhaoyun": {
+      "template": "ui/stage526/g526_heart5_red_hare_for_zhaoyun.png",
+      "region": [
+        0.3880208333333333,
+        0.762962962962963,
+        0.4421875,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g526_heart5_red_hare_selected_for_zhaoyun": {
+      "template": "ui/stage526/g526_heart5_red_hare_selected_for_zhaoyun.png",
+      "region": [
+        0.3880208333333333,
+        0.75,
+        0.4421875,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g526_huangzhong_selected_for_rende": {
+      "template": "ui/stage526/g526_huangzhong_selected_for_rende.png",
+      "region": [
+        0.7385416666666667,
+        0.3435185185185185,
+        0.8791666666666667,
+        0.3962962962962963
+      ],
+      "max_distance": 0.085
+    },
+    "g526_huangzhong_targetable": {
+      "template": "ui/stage526/g526_huangzhong_targetable.png",
+      "region": [
+        0.7458333333333333,
+        0.1175925925925926,
+        0.7796875,
+        0.22685185185185186
+      ],
+      "max_distance": 0.1
+    },
+    "g526_rende_after_two_selected": {
+      "template": "ui/stage526/g526_rende_after_two_selected.png",
+      "region": [
+        0.37083333333333335,
+        0.7138888888888889,
+        0.7546875,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g526_rende_basic_card_chooser": {
+      "template": "ui/stage526/g526_rende_basic_card_chooser.png",
+      "region": [
+        0.41354166666666664,
+        0.7425925925925926,
+        0.590625,
+        0.7731481481481481
+      ],
+      "max_distance": 0.1
+    },
+    "g526_rende_skill": {
+      "template": "ui/stage526/g526_rende_skill.png",
+      "region": [
+        0.76875,
+        0.8564814814814815,
+        0.8578125,
+        0.9138888888888889
+      ],
+      "max_distance": 0.12
+    },
+    "g526_rende_skill_after_kill": {
+      "template": "ui/stage526/g526_rende_skill_after_kill.png",
+      "region": [
+        0.76875,
+        0.8564814814814815,
+        0.8578125,
+        0.9138888888888889
+      ],
+      "max_distance": 0.12
+    },
+    "g526_second_rende_prompt_over_cards": {
+      "template": "ui/stage526/g526_second_rende_prompt_over_cards.png",
+      "region": [
+        0.3578125,
+        0.7138888888888889,
+        0.6447916666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g526_virtual_wine_option": {
+      "template": "ui/stage526/g526_virtual_wine_option.png",
+      "region": [
+        0.5322916666666667,
+        0.4925925925925926,
+        0.6260416666666667,
+        0.5675925925925925
+      ],
+      "max_distance": 0.1
+    },
+    "g526_virtual_wine_selected": {
+      "template": "ui/stage526/g526_virtual_wine_selected.png",
+      "region": [
+        0.49166666666666664,
+        0.75,
+        0.5458333333333333,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g526_xiahouyuan_defeated": {
+      "template": "ui/stage526/g526_xiahouyuan_defeated.png",
+      "region": [
+        0.34479166666666666,
+        0.049074074074074076,
+        0.4515625,
+        0.3101851851851852
+      ],
+      "max_distance": 0.11
+    },
+    "g526_xiahouyuan_dying": {
+      "template": "ui/stage526/g526_xiahouyuan_dying.png",
+      "region": [
+        0.3359375,
+        0.7138888888888889,
+        0.6729166666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g526_xuchu_defeated": {
+      "template": "ui/stage526/g526_xuchu_defeated.png",
+      "region": [
+        0.15260416666666668,
+        0.1537037037037037,
+        0.240625,
+        0.38055555555555554
+      ],
+      "max_distance": 0.073
+    },
+    "g526_xuchu_dying": {
+      "template": "ui/stage526/g526_xuchu_dying.png",
+      "region": [
+        0.3609375,
+        0.7138888888888889,
+        0.6494791666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g526_zhaoyun_selected_for_rende": {
+      "template": "ui/stage526/g526_zhaoyun_selected_for_rende.png",
+      "region": [
+        0.5338541666666666,
+        0.2916666666666667,
+        0.6755208333333333,
+        0.34629629629629627
+      ],
+      "max_distance": 0.09
+    },
+    "g526_zhaoyun_targetable": {
+      "template": "ui/stage526/g526_zhaoyun_targetable.png",
+      "region": [
+        0.5395833333333333,
+        0.03611111111111111,
+        0.5744791666666667,
+        0.14814814814814814
+      ],
+      "max_distance": 0.116
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "native_526_rende_timer": {
+      "countdown_layout": "skill_choice"
+    },
+    "native_526_rende_wine_ready": {
+      "region": [
+        0.5286458333333334,
+        0.4981481481481482,
+        0.615625,
+        0.5518518518518518
+      ],
+      "min_brightness": 0.52
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "第一次点仁德",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g526_rende_skill",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g526_rende_skill"
+      ]
+    },
+    {
+      "label": "仁德先选方块7杀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g526_diamond7_slash_gift_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g526_first_rende_offer",
+        "g526_diamond7_slash_gift_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g526_first_rende_offer_step2_0231",
+          "g526_diamond7_slash_gift_ready"
+        ]
+      ]
+    },
+    {
+      "label": "再选方块9酒",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g526_diamond9_wine_gift_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g526_diamond7_slash_gift_selected",
+        "g526_diamond9_wine_gift_ready"
+      ]
+    },
+    {
+      "label": "两张都抬起后点右上界黄忠",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.803125,
+        0.25277777777777777
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g526_rende_after_two_selected",
+        "g526_diamond7_slash_gift_selected",
+        "g526_diamond9_wine_gift_selected",
+        "g526_huangzhong_targetable"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g526_diamond7_slash_gift_selected",
+          "g526_diamond9_wine_gift_selected",
+          "g526_huangzhong_selected_for_rende"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认把杀和酒交给界黄忠",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g526_diamond7_slash_gift_selected",
+        "g526_diamond9_wine_gift_selected",
+        "g526_huangzhong_selected_for_rende"
+      ]
+    },
+    {
+      "label": "在仁德面板选右下酒",
+      "timeout": 21,
+      "settle": 0,
+      "tap": [
+        0.5723958333333333,
+        0.524074074074074
+      ],
+      "expect": [
+        "native_526_rende_timer",
+        "native_526_rende_wine_ready"
+      ],
+      "auxiliary": [
+        "g526_rende_basic_card_chooser",
+        "g526_virtual_wine_option"
+      ]
+    },
+    {
+      "label": "确定使用仁德虚拟酒",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g526_virtual_wine_selected"
+      ]
+    },
+    {
+      "label": "饮酒后选梅花2杀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g526_club2_slash_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g526_club2_slash_ready"
+      ]
+    },
+    {
+      "label": "曹彰是唯一合法目标且已亮框，确定出杀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g526_club2_slash_selected",
+        "g526_caozhang_selected"
+      ]
+    },
+    {
+      "label": "曹彰濒死时取消",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g526_caozhang_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g526_caozhang_defeated",
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g526_heart5_red_hare_available_after_caozhang"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "得到击杀奖励后第二次点仁德",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g526_rende_skill_after_kill",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g526_caozhang_defeated",
+        "g526_heart5_red_hare_available_after_caozhang",
+        "g526_rende_skill_after_kill"
+      ]
+    },
+    {
+      "label": "仁德选择方块9杀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g526_diamond9_slash_for_zhaoyun",
+      "expect": [
+        "battle_disabled_confirm",
+        "g526_diamond9_slash_for_zhaoyun"
+      ]
+    },
+    {
+      "label": "仁德选择方块8杀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g526_diamond8_slash_for_zhaoyun",
+      "expect": [
+        "battle_disabled_confirm",
+        "g526_diamond9_slash_selected_for_zhaoyun",
+        "g526_diamond8_slash_for_zhaoyun"
+      ]
+    },
+    {
+      "label": "仁德选择红桃5赤兔",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g526_heart5_red_hare_for_zhaoyun",
+      "expect": [
+        "battle_disabled_confirm",
+        "g526_diamond9_slash_selected_for_zhaoyun",
+        "g526_diamond8_slash_selected_for_zhaoyun",
+        "g526_heart5_red_hare_for_zhaoyun"
+      ]
+    },
+    {
+      "label": "仁德选择方块7闪",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g526_diamond7_jink_for_zhaoyun",
+      "expect": [
+        "battle_disabled_confirm",
+        "g526_diamond9_slash_selected_for_zhaoyun",
+        "g526_diamond8_slash_selected_for_zhaoyun",
+        "g526_heart5_red_hare_selected_for_zhaoyun",
+        "g526_diamond7_jink_for_zhaoyun"
+      ]
+    },
+    {
+      "label": "仁德选择方块6闪",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g526_diamond6_jink_for_zhaoyun",
+      "expect": [
+        "battle_disabled_confirm",
+        "g526_diamond9_slash_selected_for_zhaoyun",
+        "g526_diamond8_slash_selected_for_zhaoyun",
+        "g526_heart5_red_hare_selected_for_zhaoyun",
+        "g526_diamond7_jink_selected_for_zhaoyun",
+        "g526_diamond6_jink_for_zhaoyun"
+      ]
+    },
+    {
+      "label": "仁德选择方块J闪",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g526_diamond_jack_jink_for_zhaoyun",
+      "expect": [
+        "battle_disabled_confirm",
+        "g526_diamond9_slash_selected_for_zhaoyun",
+        "g526_diamond8_slash_selected_for_zhaoyun",
+        "g526_heart5_red_hare_selected_for_zhaoyun",
+        "g526_diamond7_jink_selected_for_zhaoyun",
+        "g526_diamond6_jink_selected_for_zhaoyun",
+        "g526_diamond_jack_jink_for_zhaoyun"
+      ]
+    },
+    {
+      "label": "六张牌全部抬起后点中间偏右界赵云",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.5994791666666667,
+        0.15648148148148147
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g526_second_rende_prompt_over_cards",
+        "g526_zhaoyun_targetable",
+        "g526_diamond9_slash_selected_for_zhaoyun",
+        "g526_diamond8_slash_selected_for_zhaoyun",
+        "g526_heart5_red_hare_selected_for_zhaoyun",
+        "g526_diamond7_jink_selected_for_zhaoyun",
+        "g526_diamond6_jink_selected_for_zhaoyun",
+        "g526_diamond_jack_jink_selected_for_zhaoyun"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g526_zhaoyun_selected_for_rende",
+          "g526_diamond9_slash_selected_for_zhaoyun",
+          "g526_diamond8_slash_selected_for_zhaoyun",
+          "g526_heart5_red_hare_selected_for_zhaoyun",
+          "g526_diamond7_jink_selected_for_zhaoyun",
+          "g526_diamond6_jink_selected_for_zhaoyun",
+          "g526_diamond_jack_jink_selected_for_zhaoyun"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认把六张牌交给界赵云",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g526_zhaoyun_selected_for_rende",
+        "g526_diamond9_slash_selected_for_zhaoyun",
+        "g526_diamond8_slash_selected_for_zhaoyun",
+        "g526_heart5_red_hare_selected_for_zhaoyun",
+        "g526_diamond7_jink_selected_for_zhaoyun",
+        "g526_diamond6_jink_selected_for_zhaoyun",
+        "g526_diamond_jack_jink_selected_for_zhaoyun"
+      ]
+    },
+    {
+      "label": "确认手牌清空后点结束出牌",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g526_hand_empty_after_second_rende",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "界夏侯渊濒死时点取消",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g526_xiahouyuan_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g526_xiahouyuan_defeated"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "许褚濒死时点取消",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g526_xuchu_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g526_xuchu_defeated"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹操濒死时点取消",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g526_caocao_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g526_caocao_defeated"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

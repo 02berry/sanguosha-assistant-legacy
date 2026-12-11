@@ -1,0 +1,170 @@
+{
+  "stage": 252,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=52",
+  "stage_name": "国士之举",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼和内奸且忠臣存活",
+  "player": "神吕蒙",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "confirm",
+      "source_text": "确认【涉猎】，最终取♥A万箭齐发、♣3酒、♠Q丈八蛇矛，保留无中生有和南蛮入侵在牌堆顶。中途把丈八来回挪动的操作可以省去。",
+      "source_seconds": [
+        5.5,
+        24.1
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认【涉猎】",
+          "evidence": "确认【涉猎】"
+        }
+      ],
+      "postcondition": "保留无中生有和南蛮入侵在牌堆顶",
+      "unresolved": [
+        {
+          "source_text": "最终取♥A万箭齐发、♣3酒、♠Q丈八蛇矛",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "中途把丈八来回挪动的操作可以省去",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♣Q借刀杀人，先选右侧忠臣张奋、再选正上方内奸杨修。张奋无手牌，神吕蒙获得张奋的♦Q方天画戟。",
+      "source_seconds": [
+        27.6,
+        30.5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣Q借刀杀人",
+            "intent": "用",
+            "instruction": "用♣Q借刀杀人"
+          },
+          "evidence": "用♣Q借刀杀人"
+        },
+        {
+          "op": "select_target",
+          "value": "右侧忠臣张奋、再选正上方内奸杨修",
+          "evidence": "先选右侧忠臣张奋、再选正上方内奸杨修"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "张奋无手牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "神吕蒙获得张奋的♦Q方天画戟",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "observe",
+      "source_text": "对杨修发动【攻心】，将他的♥2闪置顶，保留他手里的♥3桃、♥10杀。",
+      "source_seconds": [
+        33.6,
+        36.6
+      ],
+      "inputs": [],
+      "postcondition": "保留他手里的♥3桃、♥10杀",
+      "unresolved": [
+        {
+          "source_text": "对杨修发动【攻心】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "将他的♥2闪置顶",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "喝♣3酒并装备♠Q丈八蛇矛。点丈八蛇矛，用手中的♣2杀和♦Q方天画戟转化为无色杀，指定持有仁王盾的杨修。求桃时取消，等杨修阵亡。",
+      "source_seconds": [
+        43.4,
+        49.7
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣3酒",
+            "intent": "喝",
+            "instruction": "喝♣3酒并装备♠Q丈八蛇矛"
+          },
+          "evidence": "喝♣3酒并装备♠Q丈八蛇矛"
+        },
+        {
+          "op": "select_target",
+          "value": "持有仁王盾的杨修",
+          "evidence": "指定持有仁王盾的杨修"
+        },
+        {
+          "op": "cancel",
+          "value": "取消",
+          "evidence": "求桃时取消",
+          "when": "求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等杨修阵亡",
+          "evidence": "等杨修阵亡"
+        }
+      ],
+      "postcondition": "等杨修阵亡",
+      "unresolved": [
+        {
+          "source_text": "点丈八蛇矛",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "用手中的♣2杀和♦Q方天画戟转化为无色杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "confirm",
+      "source_text": "仅余♥A万箭齐发时使用它。等张奋的【逊节】判出刚置顶的♥2闪及其后续结算，再确认左侧界诸葛亮阵亡、张奋存活。视频中的查看牌堆是旁观操作。",
+      "source_seconds": [
+        55.8,
+        66.8
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等张奋的【逊节】判出刚置顶的♥2闪及其后续结算",
+          "evidence": "等张奋的【逊节】判出刚置顶的♥2闪及其后续结算"
+        },
+        {
+          "op": "confirm",
+          "value": "确认左侧界诸葛亮阵亡、张奋存活",
+          "evidence": "再确认左侧界诸葛亮阵亡、张奋存活"
+        }
+      ],
+      "postcondition": "等张奋的【逊节】判出刚置顶的♥2闪及其后续结算",
+      "unresolved": [
+        {
+          "source_text": "仅余♥A万箭齐发时使用它",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,822 @@
+{
+  "stage": 95,
+  "title": "诸侯讨董",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1FVXsBKEPs/?p=5",
+  "locators": {
+    "g95_00_snatch_pick_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g95_04_luanji_jink_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g95_04_luanji_jink_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g95_05_luanji_wine_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g95_05_luanji_wine_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g95_07_wine_pick_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g95_07_wine_pick_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g95_09_slash_pick_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g95_09_slash_pick_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g95_club3_wine_raised_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage95/g95_club3_wine_raised_state_prompt.png",
+      "hand_state": "raised",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g95_club3_wine_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage95/g95_club3_wine_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g95_diamond2_jink_raised_visual_state_prompt": {
+      "region": [
+        0.37083333333333335,
+        0.7490740740740741,
+        0.44427083333333334,
+        0.8194444444444444
+      ],
+      "template": "ui/stage95/g95_diamond2_jink_raised_visual_state_prompt.png",
+      "max_distance": 0.08
+    },
+    "g95_diamond2_jink_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage95/g95_diamond2_jink_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g95_diamond3_snatch_raised_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage95/g95_diamond3_snatch_raised_state_prompt.png",
+      "hand_state": "raised",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g95_diamond3_snatch_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage95/g95_diamond3_snatch_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.035,
+      "face_distance": 0.061
+    },
+    "g95_diamond9_wine_raised_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage95/g95_diamond9_wine_raised_state_prompt.png",
+      "hand_state": "raised",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g95_diamond9_wine_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage95/g95_diamond9_wine_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g95_dongzhuo_dead_state_prompt": {
+      "region": [
+        0.4635416666666667,
+        0.06296296296296296,
+        0.5255208333333333,
+        0.2537037037037037
+      ],
+      "template": "ui/stage95/g95_dongzhuo_dead_state_prompt.png",
+      "max_distance": 0.07
+    },
+    "g95_dongzhuo_needs_peach_state_prompt": {
+      "region": [
+        0.4703125,
+        0.10185185185185185,
+        0.5192708333333333,
+        0.2064814814814815
+      ],
+      "template": "ui/stage95/official_49d6b6a9bf89b233f7dd56db.png",
+      "max_distance": 0.089,
+      "reference_capture": {
+        "run": "20261203_003056_79fa0f",
+        "frame": "11_dongzhuo_dying.png"
+      }
+    },
+    "g95_dongzhuo_selected_edge": {
+      "region": [
+        0.4635416666666667,
+        0.3296296296296296,
+        0.546875,
+        0.34814814814814815
+      ],
+      "selected_glow": 0.06
+    },
+    "g95_dongzhuo_selected_state_prompt": {
+      "region": [
+        0.4328125,
+        0.2898148148148148,
+        0.45,
+        0.3416666666666667
+      ],
+      "template": "ui/stage95/g95_dongzhuo_selected_state_prompt.png",
+      "max_distance": 0.149
+    },
+    "g95_dongzhuo_unselected_edge": {
+      "region": [
+        0.4635416666666667,
+        0.3296296296296296,
+        0.546875,
+        0.34814814814814815
+      ],
+      "unselected_glow": 0.06
+    },
+    "g95_heart10_slash_raised_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage95/g95_heart10_slash_raised_state_prompt.png",
+      "hand_state": "raised",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g95_heart10_slash_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage95/g95_heart10_slash_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g95_luanji_button_source_state_prompt": {
+      "region": [
+        0.8395833333333333,
+        0.8611111111111112,
+        0.9067708333333333,
+        0.9074074074074074
+      ],
+      "template": "ui/stage95/g95_luanji_button_source_state_prompt.png",
+      "max_distance": 0.094
+    },
+    "g95_luanji_button_state_prompt": {
+      "region": [
+        0.771875,
+        0.8722222222222222,
+        0.8390625,
+        0.9185185185185185
+      ],
+      "template": "ui/stage95/g95_luanji_button_state_prompt.png",
+      "max_distance": 0.094
+    },
+    "g95_luanji_choose_two_prompt_state_prompt": {
+      "region": [
+        0.265625,
+        0.7101851851851851,
+        0.6953125,
+        0.737037037037037
+      ],
+      "template": "ui/stage95/g95_luanji_choose_two_prompt_state_prompt.png",
+      "max_distance": 0.08
+    },
+    "g95_luanji_confirm_prompt_state_prompt": {
+      "region": [
+        0.3859375,
+        0.7092592592592593,
+        0.5489583333333333,
+        0.7379629629629629
+      ],
+      "template": "ui/stage95/g95_luanji_confirm_prompt_state_prompt.png",
+      "max_distance": 0.077
+    },
+    "g95_luanji_phase_confirm_button": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/stage95/official_ae4112035c198d38a7ff3dda.png",
+      "max_distance": 0.045,
+      "reference_capture": {
+        "run": "20261203_003056_79fa0f",
+        "frame": "06_luanji_ok.png"
+      }
+    },
+    "g95_native_luanji_button_prompt": {
+      "region": [
+        0.765625,
+        0.8342592592592593,
+        0.8458333333333333,
+        0.8805555555555555
+      ],
+      "template": "ui/stage95/official_21f3bb675795af834d994807.png",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261203_003056_79fa0f",
+        "frame": "03_luanji.png"
+      }
+    },
+    "g95_native_slot_4_diamond_two_prompt": {
+      "region": [
+        0.36875,
+        0.7638888888888888,
+        0.39010416666666664,
+        0.8222222222222222
+      ],
+      "template": "ui/stage95/official_156944f86a4101ac3ff540de.png",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261203_003056_79fa0f",
+        "frame": "03_luanji.png"
+      }
+    },
+    "g95_native_snatch_unselected": {
+      "region": [
+        0.17395833333333333,
+        0.7648148148148148,
+        0.2546875,
+        0.8314814814814815
+      ],
+      "template": "ui/stage95/g95_native_snatch_unselected.png",
+      "max_distance": 0.08
+    },
+    "g95_obtained_jink_idle_slot4_state_prompt": {
+      "region": [
+        0.37135416666666665,
+        0.7675925925925926,
+        0.41875,
+        0.825
+      ],
+      "template": "ui/stage95/official_ba448935c72c12bc0d3e93b8.png",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "20261203_003056_79fa0f",
+        "frame": "03_luanji.png"
+      }
+    },
+    "g95_snatch_title_state_prompt": {
+      "region": [
+        0.4244791666666667,
+        0.15555555555555556,
+        0.5661458333333333,
+        0.2074074074074074
+      ],
+      "template": "ui/stage95/g95_snatch_title_state_prompt.png",
+      "max_distance": 0.108
+    },
+    "g95_top_panel_diamond2_jink_state_prompt": {
+      "region": [
+        0.13177083333333334,
+        0.25925925925925924,
+        0.20833333333333334,
+        0.4722222222222222
+      ],
+      "template": "ui/stage95/g95_top_panel_diamond2_jink_state_prompt.png",
+      "max_distance": 0.085
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage95/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_003056_79fa0f",
+        "frame": "04_luanji_jink.png"
+      }
+    },
+    "packed_unique_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "packed_unique_picker_first_full": {
+      "region": [
+        0.12864583333333332,
+        0.25,
+        0.21458333333333332,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.6
+    },
+    "packed_unique_picker_second_empty": {
+      "region": [
+        0.23020833333333332,
+        0.25,
+        0.31614583333333335,
+        0.2916666666666667
+      ],
+      "max_brightness": 0.48
+    }
+  },
+  "actions": [
+    {
+      "label": "选♦3顺手牵羊",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4
+      },
+      "expect": [
+        "battle_idle",
+        "g95_native_snatch_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g95_diamond3_snatch_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g95_00_snatch_pick_hand_slot_selected",
+          "g95_dongzhuo_selected_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "董卓尚未自动选中时点正上座位",
+      "timeout": 18,
+      "settle": 0.54,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "g95_00_snatch_pick_hand_slot_selected",
+        "g95_diamond3_snatch_raised_state_prompt",
+        "g95_dongzhuo_unselected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g95_00_snatch_pick_hand_slot_selected",
+          "g95_dongzhuo_unselected_edge"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g95_00_snatch_pick_hand_slot_selected",
+          "g95_dongzhuo_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g95_00_snatch_pick_hand_slot_selected",
+          "g95_dongzhuo_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g95_diamond3_snatch_raised_state_prompt",
+          "g95_dongzhuo_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g95_diamond3_snatch_raised_state_prompt",
+          "g95_dongzhuo_selected_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对董卓已自动选中，确认顺手牵羊",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g95_00_snatch_pick_hand_slot_selected",
+        "g95_dongzhuo_selected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g95_00_snatch_pick_hand_slot_selected",
+          "g95_dongzhuo_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g95_diamond3_snatch_raised_state_prompt",
+          "g95_dongzhuo_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g95_diamond3_snatch_raised_state_prompt",
+          "g95_dongzhuo_selected_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "从董卓手牌区取唯一一张♦2闪",
+      "timeout": 18,
+      "settle": 0.45,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "guide_snatch_title",
+        "packed_unique_picker_countdown",
+        "packed_unique_picker_first_full",
+        "packed_unique_picker_second_empty"
+      ],
+      "expect_any": [
+        [
+          "g95_snatch_title_state_prompt",
+          "g95_top_panel_diamond2_jink_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g95_obtained_jink_idle_slot4_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "启动乱击，使用两张方片",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.8046875,
+        0.8666666666666667
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g95_native_luanji_button_prompt",
+        "g95_native_slot_4_diamond_two_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g95_luanji_button_state_prompt",
+          "g95_obtained_jink_idle_slot4_state_prompt"
+        ],
+        [
+          "battle_idle",
+          "g95_luanji_button_source_state_prompt",
+          "g95_obtained_jink_idle_slot4_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "乱击先选♦2闪",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g95_04_luanji_jink_hand_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g95_luanji_choose_two_prompt_state_prompt",
+          "g95_diamond2_jink_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g95_04_luanji_jink_hand_slot_selected",
+          "g95_05_luanji_wine_hand_slot_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g95_04_luanji_jink_hand_slot_selected",
+          "g95_05_luanji_wine_hand_slot_ready"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g95_04_luanji_jink_hand_slot_selected",
+          "g95_05_luanji_wine_hand_slot_selected",
+          "g95_luanji_confirm_prompt_state_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g95_04_luanji_jink_hand_slot_selected",
+          "g95_luanji_choose_two_prompt_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "已抬起♦2闪，再选♦9酒",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g95_04_luanji_jink_hand_slot_selected",
+        "g95_05_luanji_wine_hand_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g95_luanji_choose_two_prompt_state_prompt",
+          "g95_diamond2_jink_raised_visual_state_prompt",
+          "g95_diamond9_wine_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g95_04_luanji_jink_hand_slot_selected",
+          "g95_05_luanji_wine_hand_slot_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g95_04_luanji_jink_hand_slot_selected",
+          "g95_05_luanji_wine_hand_slot_selected",
+          "g95_luanji_confirm_prompt_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "两张方片均抬起，确认乱击当万箭齐发",
+      "timeout": 18,
+      "settle": 0.54,
+      "tap": "g95_luanji_phase_confirm_button",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g95_04_luanji_jink_hand_slot_selected",
+        "g95_05_luanji_wine_hand_slot_selected",
+        "g95_luanji_phase_confirm_button"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g95_04_luanji_jink_hand_slot_selected",
+          "g95_05_luanji_wine_hand_slot_selected",
+          "g95_luanji_confirm_prompt_state_prompt",
+          "g95_luanji_phase_confirm_button"
+        ],
+        [
+          "battle_active_confirm",
+          "g95_04_luanji_jink_hand_slot_selected",
+          "g95_05_luanji_wine_hand_slot_selected",
+          "g95_luanji_confirm_prompt_state_prompt",
+          "g95_luanji_phase_confirm_button"
+        ],
+        [
+          "battle_active_confirm",
+          "g95_luanji_confirm_prompt_state_prompt",
+          "g95_diamond2_jink_raised_visual_state_prompt",
+          "g95_diamond9_wine_raised_state_prompt",
+          "g95_luanji_phase_confirm_button"
+        ]
+      ]
+    },
+    {
+      "label": "选♣3酒",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g95_07_wine_pick_hand_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g95_club3_wine_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g95_07_wine_pick_hand_slot_selected",
+          "g95_dongzhuo_unselected_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定喝♣3酒",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g95_07_wine_pick_hand_slot_selected",
+        "g95_dongzhuo_unselected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g95_07_wine_pick_hand_slot_selected",
+          "g95_dongzhuo_unselected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g95_club3_wine_raised_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选♥10酒杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g95_09_slash_pick_hand_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g95_heart10_slash_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g95_09_slash_pick_hand_slot_selected",
+          "g95_dongzhuo_selected_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "董卓尚未自动选中时点正上座位",
+      "timeout": 18,
+      "settle": 0.54,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "g95_09_slash_pick_hand_slot_selected",
+        "g95_heart10_slash_raised_state_prompt",
+        "g95_dongzhuo_unselected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g95_09_slash_pick_hand_slot_selected",
+          "g95_dongzhuo_unselected_edge"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g95_09_slash_pick_hand_slot_selected",
+          "g95_dongzhuo_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g95_09_slash_pick_hand_slot_selected",
+          "g95_dongzhuo_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g95_heart10_slash_raised_state_prompt",
+          "g95_dongzhuo_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g95_heart10_slash_raised_state_prompt",
+          "g95_dongzhuo_selected_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "董卓已自动选中，确定♥10酒杀",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g95_09_slash_pick_hand_slot_selected",
+        "g95_dongzhuo_selected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g95_09_slash_pick_hand_slot_selected",
+          "g95_dongzhuo_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g95_heart10_slash_raised_state_prompt",
+          "g95_dongzhuo_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g95_heart10_slash_raised_state_prompt",
+          "g95_dongzhuo_selected_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "董卓求桃时取消",
+      "timeout": 23,
+      "settle": 0.55,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g95_dongzhuo_needs_peach_state_prompt"
+      ],
+      "skip_if": [
+        [
+          "g95_dongzhuo_dead_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g95_club3_wine_raised_state_prompt",
+    "g95_club3_wine_ready_state_prompt",
+    "g95_diamond2_jink_ready_state_prompt",
+    "g95_diamond3_snatch_raised_state_prompt",
+    "g95_diamond3_snatch_ready_state_prompt",
+    "g95_diamond9_wine_raised_state_prompt",
+    "g95_diamond9_wine_ready_state_prompt",
+    "g95_heart10_slash_raised_state_prompt",
+    "g95_heart10_slash_ready_state_prompt"
+  ]
+}

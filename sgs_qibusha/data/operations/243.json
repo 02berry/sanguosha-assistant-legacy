@@ -1,0 +1,153 @@
+{
+  "stage": 243,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=43",
+  "stage_name": "识微见远",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "神郭嘉",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "activate_skill",
+      "source_text": "发动慧识，逐次确认继续判定。依次判出♠6青釭剑、♦Q火攻、♥10杀、♠A闪电，到重复黑桃自动停止。",
+      "source_seconds": [
+        19,
+        29
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "慧识",
+          "evidence": "发动慧识"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "逐次确认继续判定",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "依次判出♠6青釭剑、♦Q火攻、♥10杀、♠A闪电",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "到重复黑桃自动停止",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "在黑桃闪电后的颂威询问点击确定，让曹丕摸到♠7杀。慧识结算选留给自己，收下判定牌。",
+      "source_seconds": [
+        28,
+        38
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "颂威询问",
+          "evidence": "在黑桃闪电后的颂威询问点击确定"
+        },
+        {
+          "op": "choose_option",
+          "value": "留给自己",
+          "evidence": "慧识结算选留给自己"
+        }
+      ],
+      "postcondition": "曹丕摸到♠7杀。收下判定牌"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♦Q火攻指定正上曹丕。等曹丕展示♠7杀，用手里♠A闪电作为同花色弃牌，造成1点火焰伤害。",
+      "source_seconds": [
+        37,
+        45
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦Q火攻",
+            "intent": "用",
+            "instruction": "用♦Q火攻指定正上曹丕",
+            "target": "正上曹丕"
+          },
+          "evidence": "用♦Q火攻指定正上曹丕"
+        },
+        {
+          "op": "wait",
+          "value": "等曹丕展示♠7杀",
+          "evidence": "等曹丕展示♠7杀"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "card": "♠A闪电",
+            "intent": "用",
+            "instruction": "用手里♠A闪电作为同花色弃牌"
+          },
+          "evidence": "用手里♠A闪电作为同花色弃牌"
+        }
+      ],
+      "postcondition": "等曹丕展示♠7杀",
+      "unresolved": [
+        {
+          "source_text": "造成1点火焰伤害",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "装备♠6青釭剑，再用♥10杀打正上曹丕，忽略八卦阵。取消其濒死救援，等待胜利。",
+      "source_seconds": [
+        44,
+        53
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠6青釭剑",
+            "intent": "装备",
+            "instruction": "装备♠6青釭剑"
+          },
+          "evidence": "装备♠6青釭剑"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥10杀",
+            "intent": "用",
+            "instruction": "用♥10杀打正上曹丕",
+            "target": "正上曹丕"
+          },
+          "evidence": "再用♥10杀打正上曹丕"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其濒死救援",
+          "evidence": "取消其濒死救援"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利",
+      "unresolved": [
+        {
+          "source_text": "忽略八卦阵",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

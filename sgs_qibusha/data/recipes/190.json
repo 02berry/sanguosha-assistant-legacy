@@ -1,0 +1,772 @@
+{
+  "stage": 190,
+  "title": "万事小心",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1vTXDBNEUe/?p=10",
+  "locators": {
+    "g190_caifuren_death_stamp": {
+      "region": [
+        0.30104166666666665,
+        0.09444444444444444,
+        0.38177083333333334,
+        0.27685185185185185
+      ],
+      "template": "ui/stage190/caifuren_death_stamp.png",
+      "max_distance": 0.086
+    },
+    "g190_caifuren_dying_prompt": {
+      "region": [
+        0.3416666666666667,
+        0.7129629629629629,
+        0.6458333333333334,
+        0.7379629629629629
+      ],
+      "template": "ui/stage190/caifuren_dying_prompt.png",
+      "max_distance": 0.113
+    },
+    "g190_caifuren_selected": {
+      "region": [
+        0.3171875,
+        0.33055555555555555,
+        0.4088541666666667,
+        0.3527777777777778
+      ],
+      "selected_glow": 0.12
+    },
+    "g190_caifuren_zero_cards": {
+      "region": [
+        0.2734375,
+        0.26944444444444443,
+        0.2989583333333333,
+        0.33055555555555555
+      ],
+      "template": "ui/stage190/caifuren_zero_cards.png",
+      "max_distance": 0.111
+    },
+    "g190_diamond3_snatch_raised": {
+      "region": [
+        0.2682291666666667,
+        0.7444444444444445,
+        0.3265625,
+        0.7981481481481482
+      ],
+      "template": "ui/stage190/diamond3_snatch_raised.png",
+      "max_distance": 0.078
+    },
+    "g190_diamond3_snatch_ready": {
+      "region": [
+        0.2682291666666667,
+        0.7620370370370371,
+        0.3265625,
+        0.8148148148148148
+      ],
+      "template": "ui/stage190/g190_diamond3_snatch_ready.png",
+      "max_distance": 0.078,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ]
+    },
+    "g190_diamond4_jink_pick_for_fire": {
+      "region": [
+        0.1703125,
+        0.7620370370370371,
+        0.22864583333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage190/official_133a70d514d97a92c4182c2b.png",
+      "max_distance": 0.078,
+      "tap_point": [
+        0.20729166666666668,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_120732_33b089",
+        "frame": "pick_diamond4_jink.png"
+      }
+    },
+    "g190_diamond4_jink_raised_for_fire": {
+      "region": [
+        0.1703125,
+        0.7444444444444445,
+        0.22864583333333333,
+        0.7981481481481482
+      ],
+      "template": "ui/stage190/diamond4_jink_raised_for_fire.png",
+      "max_distance": 0.078
+    },
+    "g190_diamond7_slash_raised": {
+      "region": [
+        0.36614583333333334,
+        0.7444444444444445,
+        0.4244791666666667,
+        0.7981481481481482
+      ],
+      "template": "ui/stage190/official_852c04d66abcd9ed567448c5.png",
+      "max_distance": 0.078,
+      "reference_capture": {
+        "run": "20261203_120732_33b089",
+        "frame": "submit_diamond7_slash.png"
+      }
+    },
+    "g190_diamond7_slash_ready": {
+      "region": [
+        0.36614583333333334,
+        0.7620370370370371,
+        0.4244791666666667,
+        0.8148148148148148
+      ],
+      "template": "ui/stage190/official_b29cfe2aafbe92eb755f6cae.png",
+      "max_distance": 0.078,
+      "tap_point": [
+        0.4036458333333333,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_120732_33b089",
+        "frame": "pick_diamond7_slash.png"
+      }
+    },
+    "g190_diamond_q_fire_raised": {
+      "region": [
+        0.1703125,
+        0.7444444444444445,
+        0.22864583333333333,
+        0.7981481481481482
+      ],
+      "template": "ui/stage190/official_c6026fb24d3d523419905d51.png",
+      "max_distance": 0.078,
+      "reference_capture": {
+        "run": "20261203_120732_33b089",
+        "frame": "submit_fire_dianwei.png"
+      }
+    },
+    "g190_diamond_q_fire_ready": {
+      "region": [
+        0.1703125,
+        0.7620370370370371,
+        0.22864583333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage190/g190_diamond_q_fire_ready.png",
+      "max_distance": 0.078,
+      "tap_point": [
+        0.20729166666666668,
+        0.875
+      ]
+    },
+    "g190_dianwei_death_stamp": {
+      "region": [
+        0.6333333333333333,
+        0.10462962962962963,
+        0.7026041666666667,
+        0.2851851851851852
+      ],
+      "template": "ui/stage190/dianwei_death_stamp.png",
+      "max_distance": 0.083
+    },
+    "g190_dianwei_dying_prompt": {
+      "region": [
+        0.34270833333333334,
+        0.7129629629629629,
+        0.6520833333333333,
+        0.7379629629629629
+      ],
+      "template": "ui/stage190/dianwei_dying_prompt.png",
+      "max_distance": 0.113
+    },
+    "g190_dianwei_selected": {
+      "region": [
+        0.5994791666666667,
+        0.33055555555555555,
+        0.6901041666666666,
+        0.3527777777777778
+      ],
+      "selected_glow": 0.12
+    },
+    "g190_discard_matching_diamond_suit": {
+      "region": [
+        0.24739583333333334,
+        0.7129629629629629,
+        0.7427083333333333,
+        0.7379629629629629
+      ],
+      "template": "ui/stage190/discard_matching_diamond_suit.png",
+      "max_distance": 0.113
+    },
+    "g190_duel_gained_slot4": {
+      "region": [
+        0.36614583333333334,
+        0.7620370370370371,
+        0.4244791666666667,
+        0.8148148148148148
+      ],
+      "template": "ui/stage190/g190_duel_gained_slot4.png",
+      "max_distance": 0.078,
+      "tap_point": [
+        0.4036458333333333,
+        0.875
+      ]
+    },
+    "g190_duel_gained_slot4_raised": {
+      "region": [
+        0.36614583333333334,
+        0.7444444444444445,
+        0.4244791666666667,
+        0.7981481481481482
+      ],
+      "template": "ui/stage190/official_665912fb359acdbfee98ea31.png",
+      "max_distance": 0.078,
+      "reference_capture": {
+        "run": "20261203_120732_33b089",
+        "frame": "submit_last_duel.png"
+      }
+    },
+    "g190_duel_gained_slot5": {
+      "region": [
+        0.4640625,
+        0.7620370370370371,
+        0.5223958333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage190/official_993962ea631209fd1afc6fdb.png",
+      "max_distance": 0.078,
+      "reference_capture": {
+        "run": "20261203_120732_33b089",
+        "frame": "submit_diamond7_slash.png"
+      }
+    },
+    "g190_fire_target_prompt": {
+      "region": [
+        0.2578125,
+        0.7129629629629629,
+        0.7395833333333334,
+        0.7379629629629629
+      ],
+      "template": "ui/stage190/fire_target_prompt.png",
+      "max_distance": 0.113
+    },
+    "g190_heart6_peach_pindian_ready": {
+      "region": [
+        0.1703125,
+        0.7620370370370371,
+        0.22864583333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage190/g190_heart6_peach_pindian_ready.png",
+      "max_distance": 0.078,
+      "tap_point": [
+        0.20729166666666668,
+        0.875
+      ]
+    },
+    "g190_native_caifuren_turn_edge_prompt": {
+      "region": [
+        0.42864583333333334,
+        0.14166666666666666,
+        0.4322916666666667,
+        0.2638888888888889
+      ],
+      "template": "ui/stage190/g190_native_caifuren_turn_edge_prompt.png",
+      "max_distance": 0.085
+    },
+    "g190_native_dianwei_turn_edge_prompt": {
+      "region": [
+        0.7104166666666667,
+        0.14166666666666666,
+        0.7140625,
+        0.2638888888888889
+      ],
+      "template": "ui/stage190/g190_native_dianwei_turn_edge_prompt.png",
+      "max_distance": 0.085
+    },
+    "g190_native_pindian_heart6_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g190_native_pindian_left_empty": {
+      "region": [
+        0.40625,
+        0.3037037037037037,
+        0.48072916666666665,
+        0.34074074074074073
+      ],
+      "max_brightness": 0.42
+    },
+    "g190_native_pindian_left_filled": {
+      "region": [
+        0.40625,
+        0.3037037037037037,
+        0.48072916666666665,
+        0.34074074074074073
+      ],
+      "min_brightness": 0.55
+    },
+    "g190_native_pindian_red": {
+      "countdown_layout": "single_row_picker_confirm"
+    },
+    "g190_native_pindian_reward_countdown": {
+      "countdown_layout": "pindian_reward"
+    },
+    "g190_native_post_pindian_diamond_q_fire": {
+      "hand_template": "ui/stage190/g190_native_post_pindian_diamond_q_fire.png",
+      "hand_state": "ready",
+      "slot_hint": 328,
+      "video_compatible": true
+    },
+    "g190_native_post_pindian_heart5_peach": {
+      "hand_template": "ui/stage190/g190_native_post_pindian_heart5_peach.png",
+      "hand_state": "ready",
+      "slot_hint": 139,
+      "video_compatible": true
+    },
+    "g190_native_zhuikong_short_prompt": {
+      "region": [
+        0.3140625,
+        0.7157407407407408,
+        0.35989583333333336,
+        0.7453703703703703
+      ],
+      "template": "ui/stage190/g190_native_zhuikong_short_prompt.png",
+      "max_distance": 0.3,
+      "cyan_text": true
+    },
+    "g190_rehearsal_caifuren_turn_edge_prompt": {
+      "region": [
+        0.25677083333333334,
+        0.21666666666666667,
+        0.275,
+        0.30185185185185187
+      ],
+      "template": "ui/stage190/g190_rehearsal_caifuren_turn_edge_prompt.png",
+      "max_distance": 0.09
+    },
+    "g190_rehearsal_dianwei_turn_edge_prompt": {
+      "region": [
+        0.7239583333333334,
+        0.23425925925925925,
+        0.7421875,
+        0.31203703703703706
+      ],
+      "template": "ui/stage190/g190_rehearsal_dianwei_turn_edge_prompt.png",
+      "max_distance": 0.085
+    },
+    "g190_rehearsal_zhuikong_offer_prompt": {
+      "region": [
+        0.2578125,
+        0.7129629629629629,
+        0.7395833333333334,
+        0.7379629629629629
+      ],
+      "template": "ui/stage190/g190_rehearsal_zhuikong_offer_prompt.png",
+      "max_distance": 0.113
+    },
+    "g190_self_dying_prompt": {
+      "region": [
+        0.3515625,
+        0.7129629629629629,
+        0.6338541666666667,
+        0.7379629629629629
+      ],
+      "template": "ui/stage190/self_dying_prompt.png",
+      "max_distance": 0.113
+    },
+    "g190_self_dying_prompt_step2_0231": {
+      "region": [
+        0.35625,
+        0.7166666666666667,
+        0.6494791666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage190/g190_self_dying_prompt_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g190_self_heart4_peach_auto": {
+      "region": [
+        0.07239583333333334,
+        0.7444444444444445,
+        0.13072916666666667,
+        0.7981481481481482
+      ],
+      "template": "ui/stage190/self_heart4_peach_auto.png",
+      "max_distance": 0.078
+    },
+    "g190_snatch_panel_diamond_a_duel": {
+      "region": [
+        0.11458333333333333,
+        0.25833333333333336,
+        0.19010416666666666,
+        0.3212962962962963
+      ],
+      "template": "ui/stage190/snatch_panel_diamond_a_duel.png",
+      "max_distance": 0.091
+    },
+    "g190_snatch_panel_title": {
+      "region": [
+        0.41875,
+        0.14444444444444443,
+        0.5697916666666667,
+        0.21296296296296297
+      ],
+      "template": "ui/stage190/official_6a9b706d8ac725bd30125e13.png",
+      "max_distance": 0.115,
+      "reference_capture": {
+        "run": "20261203_120732_33b089",
+        "frame": "steal_diamond_a_duel.png"
+      }
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage190/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_120732_33b089",
+        "frame": "decline_dianwei_rescue.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "右上典韦回合取消惴恐",
+      "timeout": 24,
+      "settle": 0.1,
+      "unless": [
+        "g190_native_caifuren_turn_edge_prompt",
+        "g190_self_dying_prompt_step2_0231"
+      ],
+      "control": "guide_cancel",
+      "expect": [
+        "g190_native_zhuikong_short_prompt",
+        "g190_native_dianwei_turn_edge_prompt",
+        "battle_active_confirm",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "g190_rehearsal_zhuikong_offer_prompt",
+          "g190_rehearsal_dianwei_turn_edge_prompt",
+          "battle_active_confirm",
+          "guide_cancel"
+        ]
+      ]
+    },
+    {
+      "label": "确认自动抬起的红桃4桃自救",
+      "timeout": 24,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g190_self_dying_prompt",
+        "g190_self_heart4_peach_auto",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g190_self_dying_prompt_step2_0231",
+          "g190_self_heart4_peach_auto",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "左上蔡夫人回合确认发动惴恐",
+      "timeout": 24,
+      "settle": 0.1,
+      "unless": [
+        "g190_native_dianwei_turn_edge_prompt",
+        "g190_self_dying_prompt_step2_0231"
+      ],
+      "control": "battle_active_confirm",
+      "expect": [
+        "g190_native_zhuikong_short_prompt",
+        "g190_native_caifuren_turn_edge_prompt",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g190_rehearsal_zhuikong_offer_prompt",
+          "g190_rehearsal_caifuren_turn_edge_prompt",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "以红桃6桃参与蔡夫人的惴恐拼点",
+      "timeout": 24,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "g190_native_pindian_red",
+        "g190_native_pindian_left_empty",
+        "g190_heart6_peach_pindian_ready"
+      ],
+      "skip_if": [
+        [
+          "g190_native_pindian_reward_countdown",
+          "g190_native_pindian_left_filled",
+          "g190_native_pindian_heart6_raised"
+        ],
+        [
+          "g190_native_pindian_red",
+          "g190_native_pindian_left_filled",
+          "g190_native_pindian_heart6_raised"
+        ],
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g190_native_post_pindian_heart5_peach",
+          "g190_native_post_pindian_diamond_q_fire"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定红桃6桃与蔡夫人拼点",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.5,
+        0.6175925925925926
+      ],
+      "expect": [
+        "g190_native_pindian_reward_countdown",
+        "g190_native_pindian_left_filled",
+        "g190_native_pindian_heart6_raised"
+      ],
+      "expect_any": [
+        [
+          "g190_native_pindian_red",
+          "g190_native_pindian_left_filled",
+          "g190_native_pindian_heart6_raised"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g190_native_post_pindian_heart5_peach",
+          "g190_native_post_pindian_diamond_q_fire"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择新回合内的方块Q火攻",
+      "timeout": 24,
+      "settle": 0.1,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g190_diamond_q_fire_ready"
+      ]
+    },
+    {
+      "label": "让火攻指定右上典韦",
+      "timeout": 24,
+      "settle": 0.1,
+      "tap": [
+        0.6666666666666666,
+        0.16296296296296298
+      ],
+      "expect": [
+        "g190_diamond_q_fire_raised",
+        "g190_fire_target_prompt",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        "g190_diamond_q_fire_raised",
+        "g190_fire_target_prompt",
+        "g190_dianwei_selected",
+        "battle_active_confirm"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对典韦使用方块Q火攻",
+      "timeout": 24,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g190_diamond_q_fire_raised",
+        "g190_fire_target_prompt",
+        "g190_dianwei_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "选方块4闪作为火攻同花色代价",
+      "timeout": 24,
+      "settle": 0.1,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "g190_discard_matching_diamond_suit",
+        "g190_diamond4_jink_pick_for_fire",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        "g190_discard_matching_diamond_suit",
+        "g190_diamond4_jink_raised_for_fire",
+        "battle_active_confirm"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃置方块4闪",
+      "timeout": 24,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g190_discard_matching_diamond_suit",
+        "g190_diamond4_jink_raised_for_fire",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "取消典韦求桃",
+      "timeout": 24,
+      "settle": 0.1,
+      "control": "guide_cancel",
+      "expect": [
+        "g190_dianwei_dying_prompt",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "g190_dianwei_death_stamp",
+        "battle_idle",
+        "g190_diamond3_snatch_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "典韦阵亡补牌后选方块3顺手牵羊",
+      "timeout": 24,
+      "settle": 0.1,
+      "hand_slot": {
+        "slot": 3,
+        "count": 5,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g190_dianwei_death_stamp",
+        "g190_diamond3_snatch_ready"
+      ]
+    },
+    {
+      "label": "确认顺手牵羊指定已自动选中的蔡夫人",
+      "timeout": 24,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g190_diamond3_snatch_raised",
+        "g190_caifuren_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "在蔡夫人手牌区取方块A决斗",
+      "timeout": 24,
+      "settle": 0.1,
+      "tap": "g190_snatch_panel_diamond_a_duel",
+      "expect": [
+        "g190_snatch_panel_title",
+        "g190_snatch_panel_diamond_a_duel"
+      ]
+    },
+    {
+      "label": "选择方块7杀",
+      "timeout": 24,
+      "settle": 0.1,
+      "hand_slot": {
+        "slot": 4,
+        "count": 5,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g190_duel_gained_slot5",
+        "g190_caifuren_zero_cards",
+        "g190_diamond7_slash_ready"
+      ]
+    },
+    {
+      "label": "确认对空手蔡夫人使用方块7杀",
+      "timeout": 24,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g190_diamond7_slash_raised",
+        "g190_duel_gained_slot5",
+        "g190_caifuren_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "选择移至第四槽的方块A决斗",
+      "timeout": 24,
+      "settle": 0.1,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g190_duel_gained_slot4"
+      ]
+    },
+    {
+      "label": "向自动选中的蔡夫人确认使用方块A决斗",
+      "timeout": 24,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g190_duel_gained_slot4_raised",
+        "g190_caifuren_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "取消蔡夫人求桃",
+      "timeout": 24,
+      "settle": 0.1,
+      "control": "guide_cancel",
+      "expect": [
+        "g190_caifuren_dying_prompt",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "g190_caifuren_death_stamp"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [
+    "g190_native_post_pindian_diamond_q_fire",
+    "g190_native_post_pindian_heart5_peach"
+  ],
+  "status": "replay_ready"
+}

@@ -1,0 +1,1177 @@
+{
+  "stage": 382,
+  "title": "同讨魏贼",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=182",
+  "locators": {
+    "g382_ancient_blade_prompt": {
+      "template": "ui/stage382/g382_ancient_blade_prompt.png",
+      "region": [
+        0.27447916666666666,
+        0.7138888888888889,
+        0.7432291666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g382_ancient_blade_ready": {
+      "region": [
+        0.5671875,
+        0.7638888888888888,
+        0.6526041666666667,
+        0.9444444444444444
+      ],
+      "template": "ui/stage382/g382_ancient_blade_ready.png",
+      "max_distance": 0.072
+    },
+    "g382_ancient_blade_selected": {
+      "template": "ui/stage382/g382_ancient_blade_selected.png",
+      "region": [
+        0.5958333333333333,
+        0.7314814814814815,
+        0.671875,
+        0.7888888888888889
+      ],
+      "max_distance": 0.078
+    },
+    "g382_black_q_borrow_raised": {
+      "hand_template": "ui/stage382/g382_black_q_borrow_raised_native.png",
+      "hand_state": "raised",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.023,
+      "slot_hint": 826
+    },
+    "g382_black_q_borrow_ready": {
+      "hand_template": "ui/stage382/g382_black_q_borrow_ready_native.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.023,
+      "slot_hint": 826
+    },
+    "g382_borrow_native_clubq_up": {
+      "region": [
+        0.43072916666666666,
+        0.7462962962962963,
+        0.5177083333333333,
+        0.837037037037037
+      ],
+      "template": "ui/stage382/g382_borrow_native_clubq_up.png",
+      "max_distance": 0.072
+    },
+    "g382_borrow_native_prompt": {
+      "region": [
+        0.17083333333333334,
+        0.712037037037037,
+        0.34791666666666665,
+        0.7425925925925926
+      ],
+      "template": "ui/stage382/g382_borrow_native_prompt.png",
+      "max_distance": 0.072
+    },
+    "g382_borrow_select_weapon_owner_victim": {
+      "template": "ui/stage382/g382_borrow_select_weapon_owner_victim.png",
+      "region": [
+        0.175,
+        0.7138888888888889,
+        0.8192708333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g382_cao_native_defeated": {
+      "region": [
+        0.47291666666666665,
+        0.05185185185185185,
+        0.5432291666666667,
+        0.3074074074074074
+      ],
+      "template": "ui/stage382/g382_cao_native_defeated.png",
+      "max_distance": 0.067
+    },
+    "g382_caopi_chain_selected": {
+      "template": "ui/stage382/g382_caopi_chain_selected.png",
+      "region": [
+        0.8630208333333333,
+        0.5157407407407407,
+        0.9755208333333333,
+        0.5546296296296296
+      ],
+      "max_distance": 0.103
+    },
+    "g382_caopi_chained": {
+      "region": [
+        0.865625,
+        0.3175925925925926,
+        0.9901041666666667,
+        0.36666666666666664
+      ],
+      "template": "ui/stage382/g382_caopi_chained_native.png",
+      "max_distance": 0.072
+    },
+    "g382_caopi_native_chain_selected": {
+      "region": [
+        0.8947916666666667,
+        0.5203703703703704,
+        0.9770833333333333,
+        0.5444444444444444
+      ],
+      "selected_glow": 0.09
+    },
+    "g382_caopi_native_chain_unselected": {
+      "region": [
+        0.8947916666666667,
+        0.5203703703703704,
+        0.9770833333333333,
+        0.5444444444444444
+      ],
+      "unselected_glow": 0.09
+    },
+    "g382_caopi_second_dying": {
+      "template": "ui/stage382/g382_caopi_second_dying.png",
+      "region": [
+        0.35625,
+        0.7138888888888889,
+        0.6520833333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g382_caoxiu_borrow_gold": {
+      "template": "ui/stage382/g382_caoxiu_borrow_gold.png",
+      "region": [
+        0.45,
+        0.31296296296296294,
+        0.5598958333333334,
+        0.3592592592592593
+      ],
+      "max_distance": 0.105
+    },
+    "g382_caoxiu_chain_selected": {
+      "template": "ui/stage382/g382_caoxiu_chain_selected.png",
+      "region": [
+        0.4515625,
+        0.31296296296296294,
+        0.5598958333333334,
+        0.36203703703703705
+      ],
+      "max_distance": 0.116
+    },
+    "g382_caoxiu_chained": {
+      "template": "ui/stage382/g382_caoxiu_chained.png",
+      "region": [
+        0.4515625,
+        0.12222222222222222,
+        0.5572916666666666,
+        0.17222222222222222
+      ],
+      "max_distance": 0.102
+    },
+    "g382_caoxiu_dead_after_fire": {
+      "template": "ui/stage382/g382_caoxiu_dead_after_fire.png",
+      "region": [
+        0.4734375,
+        0.04722222222222222,
+        0.5572916666666666,
+        0.30185185185185187
+      ],
+      "max_distance": 0.12
+    },
+    "g382_caoxiu_first_dying": {
+      "template": "ui/stage382/g382_caoxiu_first_dying.png",
+      "region": [
+        0.36354166666666665,
+        0.7138888888888889,
+        0.6359375,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g382_chain_choose_targets_prompt": {
+      "template": "ui/stage382/g382_chain_choose_targets_prompt.png",
+      "region": [
+        0.28020833333333334,
+        0.7138888888888889,
+        0.75625,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g382_chain_native_lifted": {
+      "region": [
+        0.2713541666666667,
+        0.7425925925925926,
+        0.3578125,
+        0.8833333333333333
+      ],
+      "template": "ui/stage382/g382_chain_native_lifted.png",
+      "max_distance": 0.071
+    },
+    "g382_chain_up_with_both_targets": {
+      "template": "ui/stage382/g382_chain_up_with_both_targets.png",
+      "region": [
+        0.28072916666666664,
+        0.7314814814814815,
+        0.3572916666666667,
+        0.7888888888888889
+      ],
+      "max_distance": 0.078
+    },
+    "g382_chain_up_with_caoxiu": {
+      "template": "ui/stage382/g382_chain_up_with_caoxiu.png",
+      "region": [
+        0.28072916666666664,
+        0.7314814814814815,
+        0.3572916666666667,
+        0.7888888888888889
+      ],
+      "max_distance": 0.078
+    },
+    "g382_club_j_iron_chain_raised": {
+      "hand_template": "ui/stage382/g382_club_j_iron_chain_raised_native.png",
+      "hand_state": "raised",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.023,
+      "slot_hint": 516
+    },
+    "g382_club_j_iron_chain_ready": {
+      "hand_template": "ui/stage382/g382_club_j_iron_chain_ready_native.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.023,
+      "slot_hint": 516
+    },
+    "g382_diamond2_jink_raised": {
+      "template": "ui/stage382/g382_diamond2_jink_raised.png",
+      "region": [
+        0.07447916666666667,
+        0.7268518518518519,
+        0.15052083333333333,
+        0.7842592592592592
+      ],
+      "max_distance": 0.078
+    },
+    "g382_diamond2_jink_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.15677083333333333,
+        0.9444444444444444
+      ],
+      "template": "ui/stage382/g382_diamond2_jink_ready.png",
+      "max_distance": 0.069
+    },
+    "g382_diamond3_steal_ready": {
+      "hand_template": "ui/stage382/g382_diamond3_steal_ready_native.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.023,
+      "slot_hint": 705
+    },
+    "g382_dying_cancel_gold": {
+      "template": "ui/stage382/g382_dying_cancel_gold.png",
+      "region": [
+        0.6229166666666667,
+        0.6175925925925926,
+        0.73125,
+        0.700925925925926
+      ],
+      "max_distance": 0.101
+    },
+    "g382_heart4_fire_slash_ready": {
+      "hand_template": "ui/stage382/g382_heart4_fire_slash_ready_native.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.023,
+      "slot_hint": 139
+    },
+    "g382_heart_q_lightning_raised": {
+      "template": "ui/stage382/g382_heart_q_lightning_raised.png",
+      "region": [
+        0.2838541666666667,
+        0.7268518518518519,
+        0.35989583333333336,
+        0.7842592592592592
+      ],
+      "max_distance": 0.078
+    },
+    "g382_heart_q_lightning_ready": {
+      "region": [
+        0.26979166666666665,
+        0.7638888888888888,
+        0.36354166666666665,
+        0.8314814814814815
+      ],
+      "template": "ui/stage382/g382_heart_q_lightning_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g382_heart_q_lightning_with_jink": {
+      "template": "ui/stage382/g382_heart_q_lightning_with_jink.png",
+      "region": [
+        0.2838541666666667,
+        0.7268518518518519,
+        0.35989583333333336,
+        0.7842592592592592
+      ],
+      "max_distance": 0.078
+    },
+    "g382_native_blade_gold": {
+      "region": [
+        0.5796875,
+        0.7342592592592593,
+        0.6411458333333333,
+        0.7518518518518519
+      ],
+      "selected_glow": 0.09
+    },
+    "g382_native_blade_lifted_face": {
+      "region": [
+        0.5697916666666667,
+        0.7611111111111111,
+        0.6484375,
+        0.8629629629629629
+      ],
+      "template": "ui/stage382/g382_native_blade_lifted_face.png",
+      "max_distance": 0.072
+    },
+    "g382_native_borrow_cao_selected_glow": {
+      "region": [
+        0.47604166666666664,
+        0.32407407407407407,
+        0.5505208333333333,
+        0.3574074074074074
+      ],
+      "selected_glow": 0.12
+    },
+    "g382_native_borrow_cao_unselected_glow": {
+      "region": [
+        0.47604166666666664,
+        0.32407407407407407,
+        0.5505208333333333,
+        0.3574074074074074
+      ],
+      "unselected_glow": 0.12
+    },
+    "g382_native_borrow_sun_selected_glow": {
+      "region": [
+        0.0671875,
+        0.512962962962963,
+        0.15729166666666666,
+        0.5453703703703704
+      ],
+      "selected_glow": 0.12
+    },
+    "g382_native_borrow_sun_unselected_glow": {
+      "region": [
+        0.0671875,
+        0.512962962962963,
+        0.15729166666666666,
+        0.5453703703703704
+      ],
+      "unselected_glow": 0.12
+    },
+    "g382_native_hare_gold": {
+      "region": [
+        0.08802083333333334,
+        0.7342592592592593,
+        0.14947916666666666,
+        0.7518518518518519
+      ],
+      "selected_glow": 0.09
+    },
+    "g382_native_hare_lifted_face": {
+      "region": [
+        0.078125,
+        0.7611111111111111,
+        0.15677083333333333,
+        0.8629629629629629
+      ],
+      "template": "ui/stage382/g382_native_hare_lifted_face.png",
+      "max_distance": 0.072
+    },
+    "g382_native_wine_gold": {
+      "region": [
+        0.284375,
+        0.7342592592592593,
+        0.3458333333333333,
+        0.7518518518518519
+      ],
+      "selected_glow": 0.09
+    },
+    "g382_native_wine_lifted_face": {
+      "region": [
+        0.27447916666666666,
+        0.7611111111111111,
+        0.353125,
+        0.8629629629629629
+      ],
+      "template": "ui/stage382/g382_native_wine_lifted_face.png",
+      "max_distance": 0.072
+    },
+    "g382_pi_native_rescue_banner": {
+      "region": [
+        0.9098958333333333,
+        0.30462962962962964,
+        0.9453125,
+        0.45
+      ],
+      "template": "ui/stage382/g382_pi_native_rescue_banner.png",
+      "max_distance": 0.067
+    },
+    "g382_pi_native_rescue_words": {
+      "region": [
+        0.365625,
+        0.7148148148148148,
+        0.5072916666666667,
+        0.7407407407407407
+      ],
+      "template": "ui/stage382/g382_pi_native_rescue_words.png",
+      "max_distance": 0.067
+    },
+    "g382_red_hare_prompt": {
+      "template": "ui/stage382/g382_red_hare_prompt.png",
+      "region": [
+        0.27447916666666666,
+        0.7138888888888889,
+        0.7432291666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g382_red_hare_ready": {
+      "hand_template": "ui/stage382/g382_red_hare_ready_native.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.023,
+      "slot_hint": 328
+    },
+    "g382_red_hare_selected": {
+      "hand_template": "ui/stage382/g382_red_hare_selected_native.png",
+      "hand_state": "raised",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.023,
+      "slot_hint": 328
+    },
+    "g382_shameng_available": {
+      "template": "ui/stage382/g382_shameng_available.png",
+      "region": [
+        0.7515625,
+        0.8490740740740741,
+        0.8510416666666667,
+        0.9351851851851852
+      ],
+      "max_distance": 0.104
+    },
+    "g382_shameng_choose_material_prompt": {
+      "template": "ui/stage382/g382_shameng_choose_material_prompt.png",
+      "region": [
+        0.2609375,
+        0.7138888888888889,
+        0.7458333333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g382_shameng_native_jink_gold": {
+      "region": [
+        0.0875,
+        0.7351851851851852,
+        0.15104166666666666,
+        0.7509259259259259
+      ],
+      "selected_glow": 0.09
+    },
+    "g382_shameng_native_lightning_raised": {
+      "region": [
+        0.2713541666666667,
+        0.7453703703703703,
+        0.35885416666666664,
+        0.8314814814814815
+      ],
+      "template": "ui/stage382/g382_shameng_native_lightning_raised.png",
+      "max_distance": 0.069
+    },
+    "g382_shameng_native_material_prompt": {
+      "region": [
+        0.2598958333333333,
+        0.712037037037037,
+        0.4427083333333333,
+        0.7416666666666667
+      ],
+      "template": "ui/stage382/g382_shameng_native_material_prompt.png",
+      "max_distance": 0.069
+    },
+    "g382_shameng_sun_native_gold": {
+      "region": [
+        0.0671875,
+        0.512962962962963,
+        0.15625,
+        0.5435185185185185
+      ],
+      "selected_glow": 0.11
+    },
+    "g382_steal_sunquan_panel_title": {
+      "template": "ui/stage382/g382_steal_sunquan_panel_title.png",
+      "region": [
+        0.42083333333333334,
+        0.13518518518518519,
+        0.596875,
+        0.22407407407407406
+      ],
+      "max_distance": 0.099
+    },
+    "g382_sunquan_borrow_gold": {
+      "template": "ui/stage382/g382_sunquan_borrow_gold.png",
+      "region": [
+        0.08489583333333334,
+        0.5101851851851852,
+        0.18177083333333333,
+        0.5518518518518518
+      ],
+      "max_distance": 0.108
+    },
+    "g382_sunquan_shameng_gold": {
+      "template": "ui/stage382/g382_sunquan_shameng_gold.png",
+      "region": [
+        0.08489583333333334,
+        0.5157407407407407,
+        0.1859375,
+        0.5518518518518518
+      ],
+      "max_distance": 0.123
+    },
+    "g382_sunquan_spade_a_ancient_blade": {
+      "region": [
+        0.128125,
+        0.5092592592592593,
+        0.21875,
+        0.7268518518518519
+      ],
+      "template": "ui/stage382/g382_sunquan_spade_a_ancient_blade_native.png",
+      "max_distance": 0.065
+    },
+    "g382_wine9_prompt": {
+      "template": "ui/stage382/g382_wine9_prompt.png",
+      "region": [
+        0.27447916666666666,
+        0.7138888888888889,
+        0.7432291666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g382_wine9_ready": {
+      "hand_template": "ui/stage382/g382_wine9_ready_native.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.023,
+      "slot_hint": 516
+    },
+    "g382_wine9_selected": {
+      "hand_template": "ui/stage382/g382_wine9_selected_native.png",
+      "hand_state": "raised",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.023,
+      "slot_hint": 516
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "发动歃盟",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g382_shameng_available",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g382_shameng_available"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g382_shameng_choose_material_prompt",
+          "g382_heart_q_lightning_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选红桃Q闪电作第一张歃盟材料",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g382_heart_q_lightning_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g382_shameng_choose_material_prompt",
+        "g382_heart_q_lightning_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g382_shameng_choose_material_prompt",
+          "g382_heart_q_lightning_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g382_shameng_choose_material_prompt",
+          "g382_heart_q_lightning_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选方块2闪作第二张歃盟材料",
+      "timeout": 19,
+      "settle": 0,
+      "tap": "g382_diamond2_jink_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g382_shameng_choose_material_prompt",
+        "g382_heart_q_lightning_raised",
+        "g382_diamond2_jink_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g382_shameng_native_material_prompt",
+          "g382_shameng_native_lightning_raised",
+          "g382_diamond2_jink_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g382_shameng_choose_material_prompt",
+          "g382_diamond2_jink_raised",
+          "g382_heart_q_lightning_with_jink"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "歃盟指定最左孙权",
+      "timeout": 19,
+      "settle": 0,
+      "tap": [
+        0.12447916666666667,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g382_shameng_choose_material_prompt",
+        "g382_heart_q_lightning_with_jink",
+        "g382_diamond2_jink_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g382_shameng_native_material_prompt",
+          "g382_shameng_native_lightning_raised",
+          "g382_shameng_native_jink_gold"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g382_shameng_choose_material_prompt",
+          "g382_sunquan_shameng_gold"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认歃盟与孙权，等摸到借刀、铁索和酒",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g382_shameng_choose_material_prompt",
+        "g382_sunquan_shameng_gold",
+        "g382_diamond2_jink_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g382_shameng_native_material_prompt",
+          "g382_shameng_native_lightning_raised",
+          "g382_shameng_native_jink_gold",
+          "g382_shameng_sun_native_gold"
+        ]
+      ]
+    },
+    {
+      "label": "选择黑色Q借刀杀人",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g382_black_q_borrow_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g382_black_q_borrow_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g382_borrow_select_weapon_owner_victim",
+          "g382_black_q_borrow_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "借刀第一目标为左侧持古锭刀孙权",
+      "timeout": 19,
+      "settle": 0,
+      "tap": [
+        0.12447916666666667,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g382_borrow_select_weapon_owner_victim",
+        "g382_black_q_borrow_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g382_borrow_native_prompt",
+          "g382_borrow_native_clubq_up",
+          "g382_native_borrow_sun_unselected_glow",
+          "g382_native_borrow_cao_unselected_glow"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g382_borrow_select_weapon_owner_victim",
+          "g382_black_q_borrow_raised",
+          "g382_sunquan_borrow_gold"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g382_borrow_native_clubq_up",
+          "g382_native_borrow_sun_selected_glow",
+          "g382_native_borrow_cao_unselected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "借刀第二目标为正上反贼曹休",
+      "timeout": 19,
+      "settle": 0,
+      "tap": [
+        0.5041666666666667,
+        0.1537037037037037
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g382_borrow_select_weapon_owner_victim",
+        "g382_black_q_borrow_raised",
+        "g382_sunquan_borrow_gold"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g382_borrow_native_clubq_up",
+          "g382_native_borrow_sun_selected_glow",
+          "g382_native_borrow_cao_unselected_glow"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g382_borrow_select_weapon_owner_victim",
+          "g382_black_q_borrow_raised",
+          "g382_sunquan_borrow_gold",
+          "g382_caoxiu_borrow_gold"
+        ],
+        [
+          "battle_active_confirm",
+          "g382_borrow_native_clubq_up",
+          "g382_native_borrow_sun_selected_glow",
+          "g382_native_borrow_cao_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "孙权和曹休均选中后确认借刀",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g382_borrow_select_weapon_owner_victim",
+        "g382_black_q_borrow_raised",
+        "g382_sunquan_borrow_gold",
+        "g382_caoxiu_borrow_gold"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g382_borrow_native_clubq_up",
+          "g382_native_borrow_sun_selected_glow",
+          "g382_native_borrow_cao_selected_glow"
+        ]
+      ]
+    },
+    {
+      "label": "将梅花3顺手牵羊拖到最左孙权",
+      "timeout": 19,
+      "settle": 0.12,
+      "swipe": {
+        "start": "g382_diamond3_steal_ready",
+        "end": [
+          0.12447916666666667,
+          0.3675925925925926
+        ],
+        "milliseconds": 270
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g382_diamond3_steal_ready"
+      ]
+    },
+    {
+      "label": "取得孙权装备区黑桃A古锭刀，保留其手牌",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g382_sunquan_spade_a_ancient_blade",
+      "expect": [
+        "g382_steal_sunquan_panel_title",
+        "g382_sunquan_spade_a_ancient_blade"
+      ]
+    },
+    {
+      "label": "选择装备黑桃A古锭刀",
+      "timeout": 19,
+      "settle": 0,
+      "tap": "g382_ancient_blade_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g382_ancient_blade_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g382_ancient_blade_selected",
+          "g382_ancient_blade_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认装备黑桃A古锭刀",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g382_ancient_blade_selected",
+        "g382_ancient_blade_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g382_native_blade_lifted_face",
+          "g382_native_blade_gold"
+        ]
+      ]
+    },
+    {
+      "label": "选择装备红桃5赤兔",
+      "timeout": 19,
+      "settle": 0,
+      "tap": "g382_red_hare_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g382_red_hare_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g382_red_hare_selected",
+          "g382_red_hare_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认装备红桃5赤兔",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g382_red_hare_selected",
+        "g382_red_hare_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g382_native_hare_lifted_face",
+          "g382_native_hare_gold"
+        ]
+      ]
+    },
+    {
+      "label": "选择黑色J铁索连环",
+      "timeout": 19,
+      "settle": 0,
+      "tap": "g382_club_j_iron_chain_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g382_club_j_iron_chain_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g382_chain_choose_targets_prompt",
+          "g382_club_j_iron_chain_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索先选正上方曹休",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.5041666666666667,
+        0.1537037037037037
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g382_chain_choose_targets_prompt",
+        "g382_club_j_iron_chain_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g382_chain_choose_targets_prompt",
+          "g382_chain_up_with_caoxiu",
+          "g382_caoxiu_chain_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索再选最右曹丕",
+      "timeout": 19,
+      "settle": 0,
+      "tap": [
+        0.9171875,
+        0.375
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g382_chain_choose_targets_prompt",
+        "g382_chain_up_with_caoxiu",
+        "g382_caoxiu_chain_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g382_chain_native_lifted",
+          "g382_native_borrow_cao_selected_glow",
+          "g382_caopi_native_chain_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g382_chain_choose_targets_prompt",
+          "g382_chain_up_with_both_targets",
+          "g382_caoxiu_chain_selected",
+          "g382_caopi_chain_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g382_chain_native_lifted",
+          "g382_native_borrow_cao_selected_glow",
+          "g382_caopi_native_chain_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认曹休和曹丕都横置",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g382_chain_choose_targets_prompt",
+        "g382_chain_up_with_both_targets",
+        "g382_caoxiu_chain_selected",
+        "g382_caopi_chain_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g382_chain_native_lifted",
+          "g382_native_borrow_cao_selected_glow",
+          "g382_caopi_native_chain_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择饮用方块9酒",
+      "timeout": 19,
+      "settle": 0,
+      "tap": "g382_wine9_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g382_wine9_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g382_wine9_selected",
+          "g382_wine9_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认饮用方块9酒",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g382_wine9_selected",
+        "g382_wine9_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g382_native_wine_lifted_face",
+          "g382_native_wine_gold"
+        ]
+      ]
+    },
+    {
+      "label": "红桃4火杀攻击已横置且无手牌的正上曹休",
+      "timeout": 19,
+      "settle": 0.12,
+      "swipe": {
+        "start": "g382_heart4_fire_slash_ready",
+        "end": [
+          0.5041666666666667,
+          0.1537037037037037
+        ],
+        "milliseconds": 270
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g382_heart4_fire_slash_ready",
+        "g382_caoxiu_chained",
+        "g382_caopi_chained"
+      ]
+    },
+    {
+      "label": "先取消曹休求桃，等待火伤传导",
+      "timeout": 29,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g382_caoxiu_first_dying",
+        "battle_disabled_confirm",
+        "g382_dying_cancel_gold",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g382_caoxiu_dead_after_fire",
+          "g382_caopi_second_dying"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取消火伤传导后曹丕的濒死救援",
+      "timeout": 36,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g382_caopi_second_dying",
+        "battle_disabled_confirm",
+        "g382_dying_cancel_gold",
+        "g382_caoxiu_dead_after_fire",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g382_pi_native_rescue_words",
+          "g382_pi_native_rescue_banner",
+          "g382_cao_native_defeated"
+        ]
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

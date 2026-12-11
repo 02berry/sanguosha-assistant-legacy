@@ -1,0 +1,948 @@
+{
+  "stage": 400,
+  "title": "化险为夷",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=200",
+  "locators": {
+    "g400_axe_discard_two_prompt": {
+      "region": [
+        0.26979166666666665,
+        0.7157407407407408,
+        0.7328125,
+        0.7444444444444445
+      ],
+      "template": "ui/stage400/g400_axe_discard_two_prompt.png",
+      "max_distance": 0.069
+    },
+    "g400_black_k_before_cost": {
+      "region": [
+        0.28229166666666666,
+        0.7574074074074074,
+        0.37447916666666664,
+        0.8361111111111111
+      ],
+      "template": "ui/stage400/g400_black_k_before_cost.png",
+      "max_distance": 0.057
+    },
+    "g400_black_k_selected": {
+      "region": [
+        0.28229166666666666,
+        0.7444444444444445,
+        0.37447916666666664,
+        0.8231481481481482
+      ],
+      "template": "ui/stage400/g400_black_k_selected.png",
+      "max_distance": 0.057
+    },
+    "g400_black_q_before_cost": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage400/g400_black_q_before_cost.png",
+      "max_distance": 0.057
+    },
+    "g400_black_q_borrow": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage400/g400_black_q_borrow.png",
+      "max_distance": 0.057
+    },
+    "g400_black_q_selected": {
+      "region": [
+        0.17864583333333334,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage400/g400_black_q_selected.png",
+      "max_distance": 0.057
+    },
+    "g400_bottom_diamond6_slash": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage400/g400_bottom_diamond6_slash.png",
+      "max_distance": 0.057
+    },
+    "g400_diamond5_axe": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage400/g400_diamond5_axe.png",
+      "max_distance": 0.057
+    },
+    "g400_diamond5_axe_step2_0231": {
+      "region": [
+        0.171875,
+        0.7638888888888888,
+        0.2640625,
+        0.8314814814814815
+      ],
+      "template": "ui/stage400/g400_diamond5_axe_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g400_diamond6_slash_fourth_slot": {
+      "region": [
+        0.38645833333333335,
+        0.7574074074074074,
+        0.4786458333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage400/g400_diamond6_slash_fourth_slot.png",
+      "max_distance": 0.057
+    },
+    "g400_diamond6_slash_fourth_slot_up": {
+      "region": [
+        0.38645833333333335,
+        0.7444444444444445,
+        0.4786458333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage400/g400_diamond6_slash_fourth_slot_up.png",
+      "max_distance": 0.057
+    },
+    "g400_diamond_a_duel": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage400/g400_diamond_a_duel.png",
+      "max_distance": 0.057
+    },
+    "g400_duel_on_table": {
+      "region": [
+        0.46197916666666666,
+        0.39814814814814814,
+        0.5380208333333333,
+        0.48148148148148145
+      ],
+      "template": "ui/stage400/g400_duel_on_table.png",
+      "max_distance": 0.083
+    },
+    "g400_duel_raised_sole_target": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage400/g400_duel_raised_sole_target.png",
+      "max_distance": 0.057
+    },
+    "g400_duel_xiahou_selected": {
+      "region": [
+        0.43125,
+        0.3333333333333333,
+        0.5630208333333333,
+        0.35185185185185186
+      ],
+      "template": "ui/stage400/g400_duel_xiahou_selected.png",
+      "max_distance": 0.08
+    },
+    "g400_empty_hand_after_duel": {
+      "region": [
+        0.08333333333333333,
+        0.8046296296296296,
+        0.1375,
+        0.9324074074074075
+      ],
+      "template": "ui/stage400/g400_empty_hand_after_duel.png",
+      "max_distance": 0.075
+    },
+    "g400_ganglie_choice_prompt": {
+      "region": [
+        0.32135416666666666,
+        0.7157407407407408,
+        0.6875,
+        0.7444444444444445
+      ],
+      "template": "ui/stage400/g400_ganglie_choice_prompt.png",
+      "max_distance": 0.069
+    },
+    "g400_ganglie_discard_two": {
+      "region": [
+        0.34479166666666666,
+        0.6222222222222222,
+        0.4734375,
+        0.6851851851851852
+      ],
+      "template": "ui/stage400/g400_ganglie_discard_two.png",
+      "max_distance": 0.084
+    },
+    "g400_ganglie_fangtian_on_table": {
+      "region": [
+        0.5041666666666667,
+        0.39351851851851855,
+        0.5760416666666667,
+        0.4740740740740741
+      ],
+      "template": "ui/stage400/g400_ganglie_fangtian_on_table.png",
+      "max_distance": 0.085
+    },
+    "g400_ganglie_take_damage": {
+      "region": [
+        0.5234375,
+        0.6222222222222222,
+        0.6494791666666667,
+        0.6851851851851852
+      ],
+      "template": "ui/stage400/g400_ganglie_take_damage.png",
+      "max_distance": 0.084
+    },
+    "g400_give_bottom_card_prompt": {
+      "region": [
+        0.39166666666666666,
+        0.7157407407407408,
+        0.6083333333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage400/g400_give_bottom_card_prompt.png",
+      "max_distance": 0.069
+    },
+    "g400_jijie_button": {
+      "region": [
+        0.7630208333333334,
+        0.8333333333333334,
+        0.8421875,
+        0.8935185185185185
+      ],
+      "template": "ui/stage400/g400_jijie_button.png",
+      "max_distance": 0.1
+    },
+    "g400_jijie_confirm_prompt": {
+      "region": [
+        0.3328125,
+        0.7157407407407408,
+        0.6744791666666666,
+        0.7444444444444445
+      ],
+      "template": "ui/stage400/g400_jijie_confirm_prompt.png",
+      "max_distance": 0.069
+    },
+    "g400_jiyuan_offer": {
+      "region": [
+        0.4192708333333333,
+        0.7157407407407408,
+        0.5817708333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage400/g400_jiyuan_offer.png",
+      "max_distance": 0.069
+    },
+    "g400_new_duel_behind_peach": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage400/g400_new_duel_behind_peach.png",
+      "max_distance": 0.057
+    },
+    "g400_official_axe_ready_second": {
+      "region": [
+        0.17291666666666666,
+        0.7592592592592593,
+        0.25833333333333336,
+        0.8333333333333334
+      ],
+      "template": "ui/stage400/g400_official_axe_ready_second.png",
+      "max_distance": 0.1
+    },
+    "g400_official_ck_cost_flat": {
+      "region": [
+        0.271875,
+        0.762962962962963,
+        0.35520833333333335,
+        0.8388888888888889
+      ],
+      "template": "ui/stage400/g400_official_ck_cost_flat.png",
+      "max_distance": 0.095
+    },
+    "g400_official_ck_cost_lifted": {
+      "region": [
+        0.2734375,
+        0.7481481481481481,
+        0.3536458333333333,
+        0.8175925925925925
+      ],
+      "template": "ui/stage400/g400_official_ck_cost_lifted.png",
+      "max_distance": 0.115
+    },
+    "g400_official_cq_cost_flat": {
+      "region": [
+        0.1734375,
+        0.762962962962963,
+        0.2557291666666667,
+        0.8379629629629629
+      ],
+      "template": "ui/stage400/g400_official_cq_cost_flat.png",
+      "max_distance": 0.095
+    },
+    "g400_official_cq_cost_lifted": {
+      "region": [
+        0.17447916666666666,
+        0.7481481481481481,
+        0.2546875,
+        0.8175925925925925
+      ],
+      "template": "ui/stage400/g400_official_cq_cost_lifted.png",
+      "max_distance": 0.115
+    },
+    "g400_official_d6_first_preview": {
+      "region": [
+        0.075,
+        0.7592592592592593,
+        0.1578125,
+        0.8333333333333334
+      ],
+      "template": "ui/stage400/g400_official_d6_first_preview.png",
+      "max_distance": 0.105
+    },
+    "g400_official_d6_fourth": {
+      "region": [
+        0.3697916666666667,
+        0.7592592592592593,
+        0.45260416666666664,
+        0.8333333333333334
+      ],
+      "template": "ui/stage400/g400_official_d6_fourth.png",
+      "max_distance": 0.11
+    },
+    "g400_official_d6_gift_card": {
+      "region": [
+        0.07447916666666667,
+        0.7379629629629629,
+        0.16197916666666667,
+        0.8222222222222222
+      ],
+      "template": "ui/stage400/g400_official_d6_gift_card.png",
+      "max_distance": 0.105
+    },
+    "g400_official_d6_table_self": {
+      "region": [
+        0.45989583333333334,
+        0.39814814814814814,
+        0.5411458333333333,
+        0.4777777777777778
+      ],
+      "template": "ui/stage400/g400_official_d6_table_self.png",
+      "max_distance": 0.105
+    },
+    "g400_official_da_duel_first": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15677083333333333,
+        0.8351851851851851
+      ],
+      "template": "ui/stage400/g400_official_da_duel_first.png",
+      "max_distance": 0.105
+    },
+    "g400_official_da_duel_table": {
+      "region": [
+        0.459375,
+        0.39814814814814814,
+        0.5421875,
+        0.4787037037037037
+      ],
+      "template": "ui/stage400/g400_official_da_duel_table.png",
+      "max_distance": 0.105
+    },
+    "g400_official_dq_peach_dim": {
+      "region": [
+        0.075,
+        0.7620370370370371,
+        0.1609375,
+        0.8324074074074074
+      ],
+      "template": "ui/stage400/g400_official_dq_peach_dim.png",
+      "max_distance": 0.1
+    },
+    "g400_official_dq_peach_raised": {
+      "region": [
+        0.075,
+        0.7444444444444445,
+        0.16197916666666667,
+        0.8185185185185185
+      ],
+      "template": "ui/stage400/g400_official_dq_peach_raised.png",
+      "max_distance": 0.1
+    },
+    "g400_official_ganglie_take_damage": {
+      "region": [
+        0.5213541666666667,
+        0.6129629629629629,
+        0.6625,
+        0.6935185185185185
+      ],
+      "template": "ui/stage400/g400_official_ganglie_take_damage.png",
+      "max_distance": 0.095
+    },
+    "g400_official_jijie_active": {
+      "region": [
+        0.759375,
+        0.8185185185185185,
+        0.853125,
+        0.912962962962963
+      ],
+      "template": "ui/stage400/g400_official_jijie_active.png",
+      "max_distance": 0.1
+    },
+    "g400_official_jijie_available": {
+      "region": [
+        0.7651041666666667,
+        0.825925925925926,
+        0.8505208333333333,
+        0.9037037037037037
+      ],
+      "template": "ui/stage400/g400_official_jijie_available.png",
+      "max_distance": 0.11
+    },
+    "g400_official_self_dying": {
+      "region": [
+        0.9119791666666667,
+        0.7611111111111111,
+        0.9447916666666667,
+        0.8564814814814815
+      ],
+      "template": "ui/stage400/g400_official_self_dying.png",
+      "max_distance": 0.1
+    },
+    "g400_official_self_glow": {
+      "region": [
+        0.8546875,
+        0.9351851851851852,
+        0.9958333333333333,
+        0.9990740740740741
+      ],
+      "selected_glow": 0.1
+    },
+    "g400_official_xiahou_glow": {
+      "region": [
+        0.42916666666666664,
+        0.33240740740740743,
+        0.5708333333333333,
+        0.3537037037037037
+      ],
+      "selected_glow": 0.165
+    },
+    "g400_self_dying_heart_peach_retained": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage400/g400_self_dying_heart_peach_retained.png",
+      "max_distance": 0.057
+    },
+    "g400_self_dying_requests_peach": {
+      "region": [
+        0.34479166666666666,
+        0.7157407407407408,
+        0.6583333333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage400/g400_self_dying_requests_peach.png",
+      "max_distance": 0.069
+    },
+    "g400_self_peach_auto_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage400/g400_self_peach_auto_selected.png",
+      "max_distance": 0.057
+    },
+    "g400_self_selected_to_receive": {
+      "region": [
+        0.8494791666666667,
+        0.9712962962962963,
+        0.9885416666666667,
+        0.9898148148148148
+      ],
+      "template": "ui/stage400/g400_self_selected_to_receive.png",
+      "max_distance": 0.095
+    },
+    "g400_xiahou_requests_peach": {
+      "region": [
+        0.3546875,
+        0.7157407407407408,
+        0.6421875,
+        0.7444444444444445
+      ],
+      "template": "ui/stage400/g400_xiahou_requests_peach.png",
+      "max_distance": 0.069
+    },
+    "g400_xiahou_selected": {
+      "region": [
+        0.43125,
+        0.3333333333333333,
+        0.5630208333333333,
+        0.35185185185185186
+      ],
+      "template": "ui/stage400/g400_xiahou_selected.png",
+      "max_distance": 0.08
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "选择第二槽方块5贯石斧",
+      "timeout": 18,
+      "settle": 0.12,
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g400_diamond5_axe"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g400_diamond5_axe_step2_0231"
+        ],
+        [
+          "battle_idle",
+          "g400_official_axe_ready_second"
+        ]
+      ],
+      "hand_slot": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    {
+      "label": "确认装备贯石斧",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "发动机捷",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.80625,
+        0.8666666666666667
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g400_black_q_borrow",
+        "g400_jijie_button"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g400_official_jijie_available"
+        ]
+      ]
+    },
+    {
+      "label": "确认使用机捷并翻出牌堆底的杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g400_jijie_confirm_prompt",
+        "g400_black_q_borrow"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g400_official_jijie_active"
+        ]
+      ]
+    },
+    {
+      "label": "把牌堆底翻出的方块6杀交给自己",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9182291666666667,
+        0.8074074074074075
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g400_give_bottom_card_prompt",
+        "g400_bottom_diamond6_slash"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g400_official_d6_gift_card"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g400_official_self_glow",
+          "g400_official_d6_first_preview"
+        ],
+        [
+          "battle_active_confirm",
+          "g400_give_bottom_card_prompt",
+          "g400_bottom_diamond6_slash",
+          "g400_self_selected_to_receive"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认将方块6杀交给自己",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g400_give_bottom_card_prompt",
+        "g400_bottom_diamond6_slash",
+        "g400_self_selected_to_receive"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g400_official_d6_gift_card"
+        ]
+      ]
+    },
+    {
+      "label": "使用第四槽方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g400_diamond6_slash_fourth_slot"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g400_official_d6_fourth"
+        ]
+      ],
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    {
+      "label": "唯一敌方夏侯惇已被选中，确认出杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g400_diamond6_slash_fourth_slot_up",
+        "g400_xiahou_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "八卦出闪，贯石斧先弃第三槽黑色K借刀",
+      "timeout": 18,
+      "settle": 0.12,
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g400_axe_discard_two_prompt",
+        "g400_black_q_before_cost",
+        "g400_black_k_before_cost"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g400_official_cq_cost_flat",
+          "g400_official_ck_cost_flat"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g400_axe_discard_two_prompt",
+          "g400_black_q_before_cost",
+          "g400_black_k_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    {
+      "label": "再弃第二槽黑色Q借刀，保留桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g400_axe_discard_two_prompt",
+        "g400_black_k_selected",
+        "g400_black_q_before_cost"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g400_official_ck_cost_lifted",
+          "g400_official_cq_cost_flat"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g400_axe_discard_two_prompt",
+          "g400_black_q_selected",
+          "g400_black_k_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    {
+      "label": "两张借刀都已抬起，确认贯石斧的弃牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g400_axe_discard_two_prompt",
+        "g400_black_k_selected",
+        "g400_black_q_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g400_official_ck_cost_lifted",
+          "g400_official_cq_cost_lifted"
+        ]
+      ]
+    },
+    {
+      "label": "刚烈两项中点右侧受1点伤害，保留仅剩的桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.5864583333333333,
+        0.6537037037037037
+      ],
+      "expect": [
+        "g400_ganglie_take_damage",
+        "g400_ganglie_discard_two",
+        "g400_ganglie_choice_prompt"
+      ],
+      "expect_any": [
+        [
+          "g400_official_ganglie_take_damage"
+        ]
+      ]
+    },
+    {
+      "label": "自己濒死，确认急援给自己摸牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g400_jiyuan_offer",
+        "g400_self_dying_heart_peach_retained",
+        "g400_ganglie_fangtian_on_table"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g400_official_dq_peach_dim"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g400_self_dying_requests_peach",
+          "g400_self_peach_auto_selected",
+          "g400_new_duel_behind_peach"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "方块Q桃已抬起，确认救自己，保留新摸的决斗",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g400_self_dying_requests_peach",
+        "g400_self_peach_auto_selected",
+        "g400_new_duel_behind_peach"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g400_official_dq_peach_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选择唯一的方块A决斗",
+      "timeout": 18,
+      "settle": 0.12,
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g400_diamond_a_duel"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g400_official_da_duel_first"
+        ]
+      ],
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    {
+      "label": "确认对已自动选中的夏侯惇使用决斗",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "对手濒死时确认急援，让其摸到方块2闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g400_jiyuan_offer",
+        "g400_duel_on_table",
+        "g400_empty_hand_after_duel"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g400_official_da_duel_table"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g400_xiahou_requests_peach",
+          "g400_duel_on_table"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "夏侯惇求桃，取消并等待结算",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g400_xiahou_requests_peach",
+        "g400_duel_on_table"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g400_official_da_duel_table"
+        ]
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

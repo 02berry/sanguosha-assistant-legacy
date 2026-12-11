@@ -1,0 +1,415 @@
+{
+  "stage": 478,
+  "title": "白毦先登",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=78",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g478_blade_after_wine": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_ancient_blade_spade_a.png",
+      "max_distance": 0.083
+    },
+    "g478_blade_in_panel": {
+      "region": [
+        0.1171875,
+        0.4759259259259259,
+        0.23125,
+        0.737037037037037
+      ],
+      "template": "ui/stage478/g478_blade_in_panel.png",
+      "max_distance": 0.1
+    },
+    "g478_cao_ren_defender": {
+      "region": [
+        0.4546875,
+        0.05092592592592592,
+        0.5432291666666667,
+        0.19074074074074074
+      ],
+      "template": "ui/stage478/g478_cao_ren_defender.png",
+      "max_distance": 0.103
+    },
+    "g478_cao_ren_selected": {
+      "region": [
+        0.4739583333333333,
+        0.3296296296296296,
+        0.5286458333333334,
+        0.3472222222222222
+      ],
+      "selected_glow": 0.112
+    },
+    "g478_equip_ancient_blade_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_ancient_blade_spade_a.png",
+      "max_distance": 0.083
+    },
+    "g478_equip_ancient_blade_selected": {
+      "region": [
+        0.17291666666666666,
+        0.75,
+        0.2515625,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_ancient_blade_spade_a.png",
+      "max_distance": 0.083
+    },
+    "g478_fire_after_wine": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_fire_heart_4.png",
+      "max_distance": 0.083
+    },
+    "g478_fire_only": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_fire_heart_4.png",
+      "max_distance": 0.083
+    },
+    "g478_fire_slash_on_table": {
+      "region": [
+        0.5130208333333334,
+        0.3685185185185185,
+        0.6114583333333333,
+        0.5074074074074074
+      ],
+      "template": "ui/stage478/g478_fire_slash_on_table.png",
+      "max_distance": 0.106
+    },
+    "g478_snatch_on_table": {
+      "region": [
+        0.453125,
+        0.375,
+        0.5380208333333333,
+        0.5064814814814815
+      ],
+      "template": "ui/stage478/g478_snatch_on_table.png",
+      "max_distance": 0.104
+    },
+    "g478_snatch_panel_title": {
+      "region": [
+        0.41822916666666665,
+        0.1527777777777778,
+        0.5651041666666666,
+        0.19907407407407407
+      ],
+      "template": "ui/stage478/g478_snatch_panel_title.png",
+      "max_distance": 0.077
+    },
+    "g478_snatch_ready": {
+      "region": [
+        0.0734375,
+        0.7648148148148148,
+        0.15208333333333332,
+        0.8407407407407408
+      ],
+      "template": "ui/stage478/g478_snatch_ready.png",
+      "max_distance": 0.091
+    },
+    "g478_snatch_ready_step2_0231": {
+      "region": [
+        0.07239583333333334,
+        0.7638888888888888,
+        0.16614583333333333,
+        0.8324074074074074
+      ],
+      "template": "ui/stage478/g478_snatch_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g478_snatch_selected": {
+      "region": [
+        0.0734375,
+        0.75,
+        0.15208333333333332,
+        0.825925925925926
+      ],
+      "template": "ui/stage478/g478_snatch_selected.png",
+      "max_distance": 0.091
+    },
+    "g478_wanglie_prompt": {
+      "region": [
+        0.24739583333333334,
+        0.7064814814814815,
+        0.75,
+        0.7472222222222222
+      ],
+      "template": "ui/stage478/g478_wanglie_prompt.png",
+      "max_distance": 0.099
+    },
+    "g478_wine_on_table": {
+      "region": [
+        0.4546875,
+        0.37037037037037035,
+        0.5453125,
+        0.512962962962963
+      ],
+      "template": "ui/stage478/g478_wine_on_table.png",
+      "max_distance": 0.106
+    },
+    "g478_wine_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_wine_diamond_9.png",
+      "max_distance": 0.083
+    },
+    "g478_wine_selected": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_wine_diamond_9.png",
+      "max_distance": 0.083
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择方块3顺手牵羊，目标正上方曹仁",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.109375,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g478_snatch_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g478_snatch_ready_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "确定方块3顺手牵羊，目标正上方曹仁",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g478_snatch_selected",
+        "g478_cao_ren_selected"
+      ]
+    },
+    {
+      "label": "顺手牵羊后的往烈提示点取消，保留出牌权",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g478_wanglie_prompt",
+        "g478_snatch_on_table"
+      ],
+      "skip_if": [
+        [
+          "g478_snatch_panel_title",
+          "g478_blade_in_panel"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "顺手牵羊面板选曹仁装备区第一格黑桃A古锭刀",
+      "timeout": 18,
+      "settle": 0,
+      "picker_slot": {
+        "area": "equipment",
+        "slot": "weapon"
+      },
+      "expect": [
+        "table_picker_timer",
+        "table_picker_weapon_full"
+      ],
+      "auxiliary": [
+        "g478_snatch_panel_title",
+        "g478_blade_in_panel"
+      ]
+    },
+    {
+      "label": "选择方块9酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.109375,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g478_wine_ready"
+      ]
+    },
+    {
+      "label": "确定方块9酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g478_wine_selected"
+      ]
+    },
+    {
+      "label": "饮酒时的往烈提示点取消，否则本回合无法继续用牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g478_wanglie_prompt",
+        "g478_wine_on_table"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g478_blade_after_wine",
+          "g478_fire_after_wine"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择黑桃A古锭刀，替换青釭剑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.2078125,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g478_equip_ancient_blade_ready"
+      ]
+    },
+    {
+      "label": "确定黑桃A古锭刀，替换青釭剑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g478_equip_ancient_blade_selected"
+      ]
+    },
+    {
+      "label": "将唯一手牌红桃4火杀拖向正上方、仍装备藤甲的曹仁",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.109375,
+          0.8712962962962963
+        ],
+        "end": [
+          0.5,
+          0.1574074074074074
+        ],
+        "milliseconds": 330
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g478_fire_only",
+        "g478_cao_ren_defender"
+      ]
+    },
+    {
+      "label": "火杀后的往烈确认，使曹仁不能出闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g478_wanglie_prompt",
+        "g478_fire_slash_on_table"
+      ]
+    }
+  ]
+}

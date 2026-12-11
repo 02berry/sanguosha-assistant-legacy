@@ -1,0 +1,1990 @@
+{
+  "stage": 153,
+  "title": "贞烈巾帼",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1wqXTBdEpW/?p=3",
+  "locators": {
+    "g153_aim_fire_slash_prompt": {
+      "region": [
+        0.35625,
+        0.7138888888888889,
+        0.6463541666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_aim_fire_slash_prompt.png",
+      "max_distance": 0.076
+    },
+    "g153_caocao_dying_prompt": {
+      "region": [
+        0.3651041666666667,
+        0.7138888888888889,
+        0.6317708333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_caocao_dying_prompt.png",
+      "max_distance": 0.076
+    },
+    "g153_caocao_red_rescue_badge": {
+      "region": [
+        0.6520833333333333,
+        0.10925925925925926,
+        0.6875,
+        0.20277777777777778
+      ],
+      "template": "ui/stage153/g153_caocao_red_rescue_badge.png",
+      "max_distance": 0.105
+    },
+    "g153_caocao_selected": {
+      "region": [
+        0.625,
+        0.33611111111111114,
+        0.7005208333333334,
+        0.3490740740740741
+      ],
+      "selected_glow": 0.18
+    },
+    "g153_caocao_unselected": {
+      "region": [
+        0.625,
+        0.33611111111111114,
+        0.7005208333333334,
+        0.3490740740740741
+      ],
+      "unselected_glow": 0.18
+    },
+    "g153_caopi_chain_applied": {
+      "region": [
+        0.051041666666666666,
+        0.3148148148148148,
+        0.17135416666666667,
+        0.36203703703703705
+      ],
+      "template": "ui/stage153/g153_caopi_chain_applied.png",
+      "max_distance": 0.069
+    },
+    "g153_caopi_dead": {
+      "region": [
+        0.07916666666666666,
+        0.27314814814814814,
+        0.15520833333333334,
+        0.4740740740740741
+      ],
+      "template": "ui/stage153/official_76fa817dd3098b20f6576996.png",
+      "max_distance": 0.092,
+      "reference_capture": {
+        "run": "20261203_064040_1cd7e2",
+        "frame": "s153_caocao_dying.png"
+      }
+    },
+    "g153_caopi_dying_prompt": {
+      "region": [
+        0.3651041666666667,
+        0.7138888888888889,
+        0.6317708333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_caopi_dying_prompt.png",
+      "max_distance": 0.075
+    },
+    "g153_caopi_red_rescue_badge": {
+      "region": [
+        0.0890625,
+        0.27870370370370373,
+        0.12604166666666666,
+        0.4111111111111111
+      ],
+      "template": "ui/stage153/g153_caopi_red_rescue_badge.png",
+      "max_distance": 0.097
+    },
+    "g153_caopi_segment_in_chain_response": {
+      "region": [
+        0.4354166666666667,
+        0.7138888888888889,
+        0.5338541666666666,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_caopi_segment_in_chain_response.png",
+      "max_distance": 0.047
+    },
+    "g153_caopi_selected": {
+      "region": [
+        0.0453125,
+        0.5259259259259259,
+        0.16666666666666666,
+        0.5444444444444444
+      ],
+      "selected_glow": 0.052
+    },
+    "g153_caopi_unselected": {
+      "region": [
+        0.0453125,
+        0.5259259259259259,
+        0.16666666666666666,
+        0.5444444444444444
+      ],
+      "unselected_glow": 0.052
+    },
+    "g153_central_zhenlie_confirm": {
+      "region": [
+        0.4473958333333333,
+        0.5342592592592592,
+        0.5510416666666667,
+        0.5935185185185186
+      ],
+      "template": "ui/stage153/g153_central_zhenlie_confirm.png",
+      "max_distance": 0.075
+    },
+    "g153_chain_choice_prompt": {
+      "region": [
+        0.2859375,
+        0.7138888888888889,
+        0.7140625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_chain_choice_prompt.png",
+      "max_distance": 0.086
+    },
+    "g153_clubq_null_in_first_slot_for_duel": {
+      "region": [
+        0.071875,
+        0.7657407407407407,
+        0.14635416666666667,
+        0.8435185185185186
+      ],
+      "template": "ui/stage153/official_b05ffd2421f82cda5ab84fa5.png",
+      "max_distance": 0.094,
+      "reference_capture": {
+        "run": "20261203_064040_1cd7e2",
+        "frame": "s153_duel_null.png"
+      }
+    },
+    "g153_clubq_null_in_second_slot": {
+      "region": [
+        0.16979166666666667,
+        0.7657407407407407,
+        0.24427083333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage153/g153_clubq_null_in_second_slot.png",
+      "max_distance": 0.092
+    },
+    "g153_clubq_null_in_third_slot": {
+      "region": [
+        0.2677083333333333,
+        0.7657407407407407,
+        0.34270833333333334,
+        0.8435185185185186
+      ],
+      "template": "ui/stage153/g153_clubq_null_in_third_slot.png",
+      "max_distance": 0.093
+    },
+    "g153_diamond9_slash_after_jianxiong": {
+      "region": [
+        0.16979166666666667,
+        0.7657407407407407,
+        0.24427083333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage153/g153_diamond9_slash_after_jianxiong.png",
+      "max_distance": 0.065
+    },
+    "g153_diamond9_slash_after_jianxiong_known_slot": {
+      "region": [
+        0.16979166666666667,
+        0.7657407407407407,
+        0.24427083333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage153/official_ce19bedbd399c35a05f46cbd.png",
+      "max_distance": 0.065,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "slot_hint": 328,
+      "reference_capture": {
+        "run": "20261203_064040_1cd7e2",
+        "frame": "s153_diamond9_pick.png"
+      }
+    },
+    "g153_diamond9_slash_aim_prompt": {
+      "region": [
+        0.35625,
+        0.7138888888888889,
+        0.6463541666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_diamond9_slash_aim_prompt.png",
+      "max_distance": 0.078
+    },
+    "g153_diamond9_slash_raised_known_slot": {
+      "region": [
+        0.16979166666666667,
+        0.7472222222222222,
+        0.24427083333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage153/official_dc56b5dafa6316caf508ec4b.png",
+      "max_distance": 0.072,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328,
+      "reference_capture": {
+        "run": "20261203_064040_1cd7e2",
+        "frame": "s153_diamond9_cao.png"
+      }
+    },
+    "g153_diamond9_slash_raised_with_cao_selected_known_slot": {
+      "region": [
+        0.16979166666666667,
+        0.7472222222222222,
+        0.24427083333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage153/g153_diamond9_slash_raised_with_cao_selected_known_slot.png",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328
+    },
+    "g153_diamond9_slash_rank": {
+      "region": [
+        0.17291666666666666,
+        0.7601851851851852,
+        0.19010416666666666,
+        0.8175925925925925
+      ],
+      "template": "ui/stage153/g153_diamond9_slash_rank.png",
+      "max_distance": 0.048
+    },
+    "g153_diamond9_wine_effect": {
+      "region": [
+        0.25104166666666666,
+        0.7138888888888889,
+        0.7520833333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_diamond9_wine_effect.png",
+      "max_distance": 0.079
+    },
+    "g153_diamond9_wine_raised_known_slot": {
+      "region": [
+        0.2677083333333333,
+        0.7472222222222222,
+        0.34270833333333334,
+        0.825925925925926
+      ],
+      "template": "ui/stage153/g153_diamond9_wine_raised_known_slot.png",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 516
+    },
+    "g153_diamond9_wine_ready_known_slot": {
+      "region": [
+        0.2677083333333333,
+        0.7657407407407407,
+        0.34270833333333334,
+        0.8435185185185186
+      ],
+      "template": "ui/stage153/g153_diamond9_wine_ready_known_slot.png",
+      "max_distance": 0.072,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "slot_hint": 516
+    },
+    "g153_diamonda_duel_after_red_hare_known_slot": {
+      "region": [
+        0.2677083333333333,
+        0.7657407407407407,
+        0.34270833333333334,
+        0.8435185185185186
+      ],
+      "template": "ui/stage153/official_bcbcf9f5a3a01a21b19c6c3a.png",
+      "max_distance": 0.069,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "slot_hint": 516,
+      "reference_capture": {
+        "run": "20261203_064040_1cd7e2",
+        "frame": "s153_duel_pick.png"
+      }
+    },
+    "g153_diamonda_duel_cao_selected_known_slot": {
+      "region": [
+        0.2677083333333333,
+        0.7472222222222222,
+        0.34270833333333334,
+        0.825925925925926
+      ],
+      "template": "ui/stage153/g153_diamonda_duel_cao_selected_known_slot.png",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 516
+    },
+    "g153_diamonda_duel_raised_known_slot": {
+      "region": [
+        0.2677083333333333,
+        0.7472222222222222,
+        0.34270833333333334,
+        0.825925925925926
+      ],
+      "template": "ui/stage153/g153_diamonda_duel_raised_known_slot.png",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 516
+    },
+    "g153_diamondq_peach_in_hand_panel": {
+      "region": [
+        0.11927083333333334,
+        0.2574074074074074,
+        0.21145833333333333,
+        0.42685185185185187
+      ],
+      "template": "ui/stage153/g153_diamondq_peach_in_hand_panel.png",
+      "max_distance": 0.075
+    },
+    "g153_dismantle_panel_title": {
+      "region": [
+        0.42239583333333336,
+        0.1537037037037037,
+        0.5921875,
+        0.2212962962962963
+      ],
+      "template": "ui/stage153/g153_dismantle_panel_title.png",
+      "max_distance": 0.075
+    },
+    "g153_dongzhuo_chain_applied": {
+      "region": [
+        0.8479166666666667,
+        0.3148148148148148,
+        0.9708333333333333,
+        0.36203703703703705
+      ],
+      "template": "ui/stage153/g153_dongzhuo_chain_applied.png",
+      "max_distance": 0.07
+    },
+    "g153_dongzhuo_dead": {
+      "region": [
+        0.8739583333333333,
+        0.2601851851851852,
+        0.9651041666666667,
+        0.4740740740740741
+      ],
+      "template": "ui/stage153/g153_dongzhuo_dead.png",
+      "max_distance": 0.1
+    },
+    "g153_dongzhuo_dying_prompt": {
+      "region": [
+        0.3651041666666667,
+        0.7138888888888889,
+        0.6317708333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_dongzhuo_dying_prompt.png",
+      "max_distance": 0.075
+    },
+    "g153_dongzhuo_red_rescue_badge": {
+      "region": [
+        0.8875,
+        0.2814814814814815,
+        0.9208333333333333,
+        0.4166666666666667
+      ],
+      "template": "ui/stage153/g153_dongzhuo_red_rescue_badge.png",
+      "max_distance": 0.098
+    },
+    "g153_dongzhuo_segment_in_chain_response": {
+      "region": [
+        0.4354166666666667,
+        0.7138888888888889,
+        0.5338541666666666,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_dongzhuo_segment_in_chain_response.png",
+      "max_distance": 0.047
+    },
+    "g153_dongzhuo_selected": {
+      "region": [
+        0.8390625,
+        0.5259259259259259,
+        0.9708333333333333,
+        0.5444444444444444
+      ],
+      "selected_glow": 0.052
+    },
+    "g153_dongzhuo_unselected": {
+      "region": [
+        0.8390625,
+        0.5259259259259259,
+        0.9708333333333333,
+        0.5444444444444444
+      ],
+      "unselected_glow": 0.052
+    },
+    "g153_duel_aim_prompt": {
+      "region": [
+        0.2203125,
+        0.7138888888888889,
+        0.7828125,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_duel_aim_prompt.png",
+      "max_distance": 0.075
+    },
+    "g153_first_judgment_diamond4_jink": {
+      "region": [
+        0.4734375,
+        0.2601851851851852,
+        0.5661458333333333,
+        0.41944444444444445
+      ],
+      "template": "ui/stage153/g153_first_judgment_diamond4_jink.png",
+      "max_distance": 0.076
+    },
+    "g153_fourth_slot_present_before_horse": {
+      "region": [
+        0.375,
+        0.9212962962962963,
+        0.3958333333333333,
+        0.9675925925925926
+      ],
+      "min_brightness": 0.13,
+      "max_brightness": 0.27
+    },
+    "g153_heart4_fire_after_wine_known_slot": {
+      "region": [
+        0.071875,
+        0.7657407407407407,
+        0.14635416666666667,
+        0.8435185185185186
+      ],
+      "template": "ui/stage153/g153_heart4_fire_after_wine_known_slot.png",
+      "max_distance": 0.07,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      },
+      "slot_hint": 139
+    },
+    "g153_heart4_fire_raised_known_slot": {
+      "region": [
+        0.071875,
+        0.7472222222222222,
+        0.14635416666666667,
+        0.825925925925926
+      ],
+      "template": "ui/stage153/g153_heart4_fire_raised_known_slot.png",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g153_heart4_fire_raised_with_dongzhuo_selected_known_slot": {
+      "region": [
+        0.071875,
+        0.7472222222222222,
+        0.14635416666666667,
+        0.825925925925926
+      ],
+      "template": "ui/stage153/g153_heart4_fire_raised_with_dongzhuo_selected_known_slot.png",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g153_heart5_red_hare_raised_known_slot": {
+      "region": [
+        0.16979166666666667,
+        0.7472222222222222,
+        0.24427083333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage153/official_0083ec0164a9357f1084e95c.png",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328,
+      "reference_capture": {
+        "run": "20261203_064040_1cd7e2",
+        "frame": "s153_horse_submit.png"
+      }
+    },
+    "g153_heart5_red_hare_ready": {
+      "region": [
+        0.16979166666666667,
+        0.7657407407407407,
+        0.24427083333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage153/g153_heart5_red_hare_ready.png",
+      "max_distance": 0.07
+    },
+    "g153_heart5_red_hare_ready_known_slot": {
+      "region": [
+        0.16979166666666667,
+        0.7657407407407407,
+        0.24427083333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage153/g153_heart5_red_hare_ready_known_slot.png",
+      "max_distance": 0.07,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      },
+      "slot_hint": 328
+    },
+    "g153_heartq_dismantle_after_normal_draw": {
+      "region": [
+        0.4640625,
+        0.7657407407407407,
+        0.5390625,
+        0.8435185185185186
+      ],
+      "template": "ui/stage153/g153_heartq_dismantle_after_normal_draw.png",
+      "max_distance": 0.071
+    },
+    "g153_heartq_dismantle_chosen_on_caopi": {
+      "region": [
+        0.4640625,
+        0.7472222222222222,
+        0.5390625,
+        0.825925925925926
+      ],
+      "template": "ui/stage153/g153_heartq_dismantle_chosen_on_caopi.png",
+      "max_distance": 0.075
+    },
+    "g153_heartq_dismantle_raised": {
+      "region": [
+        0.4640625,
+        0.7472222222222222,
+        0.5390625,
+        0.825925925925926
+      ],
+      "template": "ui/stage153/g153_heartq_dismantle_raised.png",
+      "max_distance": 0.075
+    },
+    "g153_leave_miji_cards_to_self": {
+      "region": [
+        0.540625,
+        0.6259259259259259,
+        0.6458333333333334,
+        0.6731481481481482
+      ],
+      "template": "ui/g45_yiji_native_keep_button.png",
+      "max_distance": 0.102
+    },
+    "g153_miji_changed_to_club2_slash": {
+      "region": [
+        0.5,
+        0.4009259259259259,
+        0.5791666666666667,
+        0.4842592592592593
+      ],
+      "template": "ui/stage153/g153_miji_changed_to_club2_slash.png",
+      "max_distance": 0.068
+    },
+    "g153_miji_changed_to_club2_slash_native_0231": {
+      "region": [
+        0.07291666666666667,
+        0.7638888888888888,
+        0.3645833333333333,
+        0.8287037037037037
+      ],
+      "template": "ui/stage153/g153_miji_changed_to_club2_slash_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g153_miji_judgment_panel": {
+      "region": [
+        0.4588541666666667,
+        0.16666666666666666,
+        0.5583333333333333,
+        0.22685185185185186
+      ],
+      "template": "ui/stage153/g153_miji_judgment_panel.png",
+      "max_distance": 0.077
+    },
+    "g153_miji_reward_choice_prompt": {
+      "region": [
+        0.3067708333333333,
+        0.7138888888888889,
+        0.690625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_miji_reward_choice_prompt.png",
+      "max_distance": 0.078
+    },
+    "g153_miji_reward_choice_prompt_native_0231": {
+      "region": [
+        0.30833333333333335,
+        0.7166666666666667,
+        0.5911458333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage153/g153_miji_reward_choice_prompt_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g153_native_caocao_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.61875,
+          0.10555555555555556,
+          0.675,
+          0.2361111111111111
+        ]
+      }
+    },
+    "g153_native_caopi_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.0828125,
+          0.2972222222222222,
+          0.13697916666666668,
+          0.4212962962962963
+        ]
+      }
+    },
+    "g153_native_chain_choice_phase_prompt": {
+      "region": [
+        0.5833333333333334,
+        0.7138888888888889,
+        0.7114583333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_native_chain_choice_phase_prompt.png",
+      "max_distance": 0.105
+    },
+    "g153_native_chain_null_caopi_prompt": {
+      "region": [
+        0.428125,
+        0.7138888888888889,
+        0.4703125,
+        0.7435185185185185
+      ],
+      "template": "ui/stage153/g153_native_chain_null_caopi_prompt.png",
+      "max_distance": 0.055
+    },
+    "g153_native_chain_table_card_prompt": {
+      "region": [
+        0.46145833333333336,
+        0.40555555555555556,
+        0.5364583333333334,
+        0.4638888888888889
+      ],
+      "template": "ui/stage153/g153_native_chain_table_card_prompt.png",
+      "max_distance": 0.077
+    },
+    "g153_native_diamond9_slash_phase_prompt": {
+      "region": [
+        0.509375,
+        0.7129629629629629,
+        0.6302083333333334,
+        0.7398148148148148
+      ],
+      "template": "ui/stage153/official_556e7241935723ee2c97b5fa.png",
+      "max_distance": 0.105,
+      "reference_capture": {
+        "run": "20261203_064040_1cd7e2",
+        "frame": "s153_diamond9_submit.png"
+      }
+    },
+    "g153_native_dong_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.9036458333333334,
+          0.2972222222222222,
+          0.9609375,
+          0.42592592592592593
+        ]
+      }
+    },
+    "g153_native_duel_phase_prompt": {
+      "region": [
+        0.27239583333333334,
+        0.7129629629629629,
+        0.3927083333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/official_cbbede806578b6b1a97fe5b3.png",
+      "max_distance": 0.105,
+      "reference_capture": {
+        "run": "20261203_064040_1cd7e2",
+        "frame": "s153_duel_submit.png"
+      }
+    },
+    "g153_native_fire_slash_phase_prompt": {
+      "region": [
+        0.509375,
+        0.7129629629629629,
+        0.6302083333333334,
+        0.7398148148148148
+      ],
+      "template": "ui/stage153/g153_native_fire_slash_phase_prompt.png",
+      "max_distance": 0.105
+    },
+    "g153_native_first_diamond4_prompt": {
+      "region": [
+        0.47552083333333334,
+        0.26666666666666666,
+        0.4947916666666667,
+        0.3296296296296296
+      ],
+      "template": "ui/stage153/g153_native_first_diamond4_prompt.png",
+      "max_distance": 0.09
+    },
+    "g153_native_judgment_countdown": {
+      "countdown_layout": "judgment"
+    },
+    "g153_native_miji_club2_rank_prompt": {
+      "region": [
+        0.5010416666666667,
+        0.4009259259259259,
+        0.5182291666666666,
+        0.4546296296296296
+      ],
+      "template": "ui/stage153/g153_native_miji_club2_rank_prompt.png",
+      "max_distance": 0.055
+    },
+    "g153_native_miji_cyan": {
+      "region": [
+        0.3770833333333333,
+        0.7129629629629629,
+        0.421875,
+        0.7453703703703703
+      ],
+      "template": "ui/stage153/g153_native_miji_cyan.png",
+      "max_distance": 0.28,
+      "cyan_text": true
+    },
+    "g153_native_miji_keep_green_button_prompt": {
+      "region": [
+        0.5348958333333333,
+        0.6268518518518519,
+        0.6432291666666666,
+        0.6666666666666666
+      ],
+      "template": "ui/stage153/g153_native_miji_keep_green_button_prompt.png",
+      "max_distance": 0.07
+    },
+    "g153_native_miji_reward_cyan": {
+      "region": [
+        0.30833333333333335,
+        0.7138888888888889,
+        0.3567708333333333,
+        0.7453703703703703
+      ],
+      "template": "ui/stage153/g153_native_miji_reward_cyan.png",
+      "max_distance": 0.28,
+      "cyan_text": true
+    },
+    "g153_native_opening_dismantle_prompt": {
+      "region": [
+        0.34375,
+        0.7157407407407408,
+        0.6666666666666666,
+        0.7453703703703703
+      ],
+      "template": "ui/stage153/g153_native_opening_dismantle_prompt.png",
+      "max_distance": 0.084
+    },
+    "g153_native_zhenlie_cyan": {
+      "region": [
+        0.45625,
+        0.6537037037037037,
+        0.49635416666666665,
+        0.687962962962963
+      ],
+      "template": "ui/stage153/g153_native_zhenlie_cyan.png",
+      "max_distance": 0.28,
+      "cyan_text": true
+    },
+    "g153_nullification_against_caopi_dismantle": {
+      "region": [
+        0.2640625,
+        0.7138888888888889,
+        0.5583333333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_nullification_against_caopi_dismantle.png",
+      "max_distance": 0.068
+    },
+    "g153_nullification_duel_against_caocao": {
+      "region": [
+        0.2609375,
+        0.7138888888888889,
+        0.56875,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_nullification_duel_against_caocao.png",
+      "max_distance": 0.066
+    },
+    "g153_nullification_iron_chain_for_caopi": {
+      "region": [
+        0.2640625,
+        0.7138888888888889,
+        0.5583333333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_nullification_iron_chain_for_caopi.png",
+      "max_distance": 0.068
+    },
+    "g153_nullification_iron_chain_for_dongzhuo": {
+      "region": [
+        0.2640625,
+        0.7138888888888889,
+        0.5583333333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_nullification_iron_chain_for_dongzhuo.png",
+      "max_distance": 0.068
+    },
+    "g153_opening_dismantle_prompt": {
+      "region": [
+        0.3651041666666667,
+        0.7138888888888889,
+        0.640625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_opening_dismantle_prompt.png",
+      "max_distance": 0.078
+    },
+    "g153_opening_dismantle_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 5,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g153_opening_dismantle_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 5,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g153_opening_miji_skill_prompt": {
+      "region": [
+        0.28177083333333336,
+        0.7138888888888889,
+        0.7255208333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_opening_miji_skill_prompt.png",
+      "max_distance": 0.078
+    },
+    "g153_red_hare_effect_prompt": {
+      "region": [
+        0.2890625,
+        0.7138888888888889,
+        0.7020833333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage153/g153_red_hare_effect_prompt.png",
+      "max_distance": 0.081
+    },
+    "g153_spadej_chain_after_peach_removed": {
+      "region": [
+        0.071875,
+        0.7657407407407407,
+        0.14635416666666667,
+        0.8435185185185186
+      ],
+      "template": "ui/stage153/g153_spadej_chain_after_peach_removed.png",
+      "max_distance": 0.074
+    },
+    "g153_spadej_chain_after_peach_removed_known_slot": {
+      "region": [
+        0.071875,
+        0.7657407407407407,
+        0.14635416666666667,
+        0.8435185185185186
+      ],
+      "template": "ui/stage153/g153_spadej_chain_after_peach_removed_known_slot.png",
+      "max_distance": 0.074,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 4,
+        "layout": "standard"
+      },
+      "slot_hint": 139
+    },
+    "g153_spadej_chain_raised_selected_roles_known_slot": {
+      "region": [
+        0.071875,
+        0.7472222222222222,
+        0.14635416666666667,
+        0.825925925925926
+      ],
+      "template": "ui/stage153/g153_spadej_chain_raised_selected_roles_known_slot.png",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 4,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g153_spadej_chain_raised_unselected_roles_known_slot": {
+      "region": [
+        0.071875,
+        0.7472222222222222,
+        0.14635416666666667,
+        0.825925925925926
+      ],
+      "template": "ui/stage153/g153_spadej_chain_raised_unselected_roles_known_slot.png",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 4,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g153_third_slot_empty_after_duel": {
+      "region": [
+        0.2765625,
+        0.7787037037037037,
+        0.34270833333333334,
+        0.9111111111111111
+      ],
+      "template": "ui/stage153/g153_third_slot_empty_after_duel.png",
+      "max_distance": 0.068
+    },
+    "g153_third_slot_empty_after_wine": {
+      "region": [
+        0.278125,
+        0.7842592592592592,
+        0.34270833333333334,
+        0.9037037037037037
+      ],
+      "template": "ui/stage153/g153_third_slot_empty_after_wine.png",
+      "max_distance": 0.068
+    },
+    "g153_zhenlie_replace_judgment_prompt": {
+      "region": [
+        0.3697916666666667,
+        0.6509259259259259,
+        0.5369791666666667,
+        0.6861111111111111
+      ],
+      "template": "ui/stage153/g153_zhenlie_replace_judgment_prompt_native_0026.png",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage153/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_064040_1cd7e2",
+        "frame": "s153_caocao_dying.png"
+      }
+    },
+    "packed_unique_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "packed_unique_picker_first_full": {
+      "region": [
+        0.12864583333333332,
+        0.25,
+        0.21458333333333332,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.6
+    },
+    "packed_unique_picker_second_empty": {
+      "region": [
+        0.23020833333333332,
+        0.25,
+        0.31614583333333335,
+        0.2916666666666667
+      ],
+      "max_brightness": 0.48
+    }
+  },
+  "actions": [
+    {
+      "label": "只在准备阶段的秘计询问确认发动",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g153_native_miji_cyan"
+      ],
+      "expect_any": [
+        [
+          "g153_opening_miji_skill_prompt",
+          "battle_active_confirm"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g153_native_judgment_countdown",
+          "g153_native_zhenlie_cyan",
+          "g153_native_first_diamond4_prompt",
+          "g153_central_zhenlie_confirm"
+        ],
+        [
+          "g153_miji_judgment_panel",
+          "g153_first_judgment_diamond4_jink",
+          "g153_central_zhenlie_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "秘计首判为方块4闪，在贞烈面板点中央确定重新判定",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g153_central_zhenlie_confirm",
+      "expect": [
+        "g153_native_judgment_countdown",
+        "g153_native_zhenlie_cyan",
+        "g153_native_first_diamond4_prompt",
+        "g153_central_zhenlie_confirm"
+      ],
+      "expect_any": [
+        [
+          "g153_miji_judgment_panel",
+          "g153_first_judgment_diamond4_jink",
+          "g153_zhenlie_replace_judgment_prompt",
+          "g153_central_zhenlie_confirm"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g153_leave_miji_cards_to_self",
+          "g153_miji_changed_to_club2_slash",
+          "g153_miji_reward_choice_prompt"
+        ],
+        [
+          "g153_miji_reward_choice_prompt_native_0231",
+          "g153_miji_changed_to_club2_slash_native_0231",
+          "g153_leave_miji_cards_to_self"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "改判为梅花2杀，选择右侧留给自己，等摸牌阶段结束",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.5932291666666667,
+        0.649074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "g153_native_miji_reward_cyan",
+        "g153_native_miji_club2_rank_prompt",
+        "g153_native_miji_keep_green_button_prompt"
+      ],
+      "expect_any": [
+        [
+          "g153_miji_reward_choice_prompt",
+          "g153_miji_changed_to_club2_slash",
+          "g153_leave_miji_cards_to_self"
+        ],
+        [
+          "g153_miji_reward_choice_prompt_native_0231",
+          "g153_miji_changed_to_club2_slash_native_0231",
+          "g153_leave_miji_cards_to_self"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g153_heartq_dismantle_after_normal_draw"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "正常摸牌后选第五槽红桃Q过河拆桥",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 5,
+        "count": 5,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g153_opening_dismantle_slot_ready",
+        "g153_heartq_dismantle_after_normal_draw"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g153_heartq_dismantle_after_normal_draw"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g153_opening_dismantle_slot_selected",
+          "g153_native_opening_dismantle_prompt",
+          "g153_caopi_unselected"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g153_opening_dismantle_slot_selected",
+          "g153_opening_dismantle_prompt",
+          "g153_caopi_unselected",
+          "g153_heartq_dismantle_raised"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g153_opening_dismantle_slot_selected",
+          "g153_native_opening_dismantle_prompt",
+          "g153_caopi_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g153_opening_dismantle_slot_selected",
+          "g153_opening_dismantle_prompt",
+          "g153_caopi_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g153_opening_dismantle_slot_selected",
+          "g153_opening_dismantle_prompt",
+          "g153_caopi_selected",
+          "g153_heartq_dismantle_chosen_on_caopi"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "过河拆桥指定最左的曹丕",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.109375,
+        0.37037037037037035
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g153_opening_dismantle_slot_selected",
+        "g153_native_opening_dismantle_prompt",
+        "g153_caopi_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g153_opening_dismantle_slot_selected",
+          "g153_opening_dismantle_prompt",
+          "g153_caopi_unselected",
+          "g153_heartq_dismantle_raised"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g153_opening_dismantle_slot_selected",
+          "g153_native_opening_dismantle_prompt",
+          "g153_caopi_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g153_opening_dismantle_slot_selected",
+          "g153_opening_dismantle_prompt",
+          "g153_caopi_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g153_opening_dismantle_slot_selected",
+          "g153_opening_dismantle_prompt",
+          "g153_caopi_selected",
+          "g153_heartq_dismantle_chosen_on_caopi"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对曹丕的橙框后确认红桃Q过河拆桥",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g153_opening_dismantle_slot_selected",
+        "g153_native_opening_dismantle_prompt",
+        "g153_caopi_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g153_opening_dismantle_slot_selected",
+          "g153_opening_dismantle_prompt",
+          "g153_caopi_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g153_opening_dismantle_slot_selected",
+          "g153_opening_dismantle_prompt",
+          "g153_caopi_selected",
+          "g153_heartq_dismantle_chosen_on_caopi"
+        ]
+      ]
+    },
+    {
+      "label": "曹丕的过拆无懈询问出现时取消，保留梅花Q无懈",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "g153_nullification_against_caopi_dismantle",
+        "g153_clubq_null_in_third_slot",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g153_dismantle_panel_title",
+          "g153_diamondq_peach_in_hand_panel"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "过河拆桥面板只拆曹丕的方块Q桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "g153_dismantle_panel_title",
+        "packed_unique_picker_countdown",
+        "packed_unique_picker_first_full",
+        "packed_unique_picker_second_empty"
+      ],
+      "expect_any": [
+        [
+          "g153_dismantle_panel_title",
+          "g153_diamondq_peach_in_hand_panel"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g153_spadej_chain_after_peach_removed"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹丕失去唯一桃后，选第一槽黑桃J铁索连环",
+      "timeout": 18,
+      "settle": 0.12,
+      "unless": [
+        "g153_caopi_chain_applied",
+        "g153_dongzhuo_chain_applied"
+      ],
+      "hand_slot": {
+        "slot": 1,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g153_spadej_chain_after_peach_removed_known_slot"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g153_spadej_chain_raised_unselected_roles_known_slot",
+          "g153_native_chain_choice_phase_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g153_spadej_chain_raised_unselected_roles_known_slot",
+          "g153_chain_choice_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索先点录像中的最左曹丕",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.109375,
+        0.37037037037037035
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g153_spadej_chain_raised_unselected_roles_known_slot",
+        "g153_native_chain_choice_phase_prompt",
+        "g153_caopi_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g153_spadej_chain_raised_unselected_roles_known_slot",
+          "g153_chain_choice_prompt",
+          "g153_caopi_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g153_spadej_chain_raised_selected_roles_known_slot",
+          "g153_native_chain_choice_phase_prompt",
+          "g153_caopi_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g153_spadej_chain_raised_selected_roles_known_slot",
+          "g153_chain_choice_prompt",
+          "g153_caopi_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹丕选中后，点最右穿藤甲的董卓",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9088541666666666,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g153_spadej_chain_raised_selected_roles_known_slot",
+        "g153_native_chain_choice_phase_prompt",
+        "g153_caopi_selected",
+        "g153_dongzhuo_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g153_spadej_chain_raised_selected_roles_known_slot",
+          "g153_chain_choice_prompt",
+          "g153_caopi_selected",
+          "g153_dongzhuo_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g153_spadej_chain_raised_selected_roles_known_slot",
+          "g153_native_chain_choice_phase_prompt",
+          "g153_caopi_selected",
+          "g153_dongzhuo_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g153_spadej_chain_raised_selected_roles_known_slot",
+          "g153_chain_choice_prompt",
+          "g153_caopi_selected",
+          "g153_dongzhuo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹丕、董卓都显示橙色选中框时确认铁索",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "g153_spadej_chain_raised_selected_roles_known_slot",
+        "g153_native_chain_choice_phase_prompt",
+        "g153_caopi_selected",
+        "g153_dongzhuo_selected",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g153_spadej_chain_raised_selected_roles_known_slot",
+          "g153_chain_choice_prompt",
+          "g153_caopi_selected",
+          "g153_dongzhuo_selected",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "第一次铁索无懈询问目标为董卓，取消并保留无懈",
+      "timeout": 20,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "g153_nullification_iron_chain_for_dongzhuo",
+        "g153_dongzhuo_segment_in_chain_response",
+        "g153_clubq_null_in_second_slot",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "董卓已横置，第二次铁索询问对象曹丕，取消并保留无懈",
+      "timeout": 20,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g153_native_chain_null_caopi_prompt",
+        "g153_native_chain_table_card_prompt"
+      ],
+      "expect_any": [
+        [
+          "g153_nullification_iron_chain_for_caopi",
+          "g153_caopi_segment_in_chain_response",
+          "g153_clubq_null_in_second_slot",
+          "guide_cancel"
+        ]
+      ]
+    },
+    {
+      "label": "两名敌将已横置，选择第三槽方块9酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g153_caopi_chain_applied",
+        "g153_dongzhuo_chain_applied",
+        "g153_diamond9_wine_ready_known_slot"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g153_diamond9_wine_raised_known_slot",
+          "g153_diamond9_wine_effect"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对方块9酒抬起并确认饮酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g153_diamond9_wine_raised_known_slot",
+        "g153_diamond9_wine_effect",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "用酒后，选择第一槽红桃4火杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g153_caopi_chain_applied",
+        "g153_dongzhuo_chain_applied",
+        "g153_third_slot_empty_after_wine",
+        "g153_heart4_fire_after_wine_known_slot"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g153_heart4_fire_raised_known_slot",
+          "g153_native_fire_slash_phase_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g153_heart4_fire_raised_known_slot",
+          "g153_aim_fire_slash_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "酒后红桃4火杀指定最右藤甲董卓",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9088541666666666,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g153_heart4_fire_raised_known_slot",
+        "g153_native_fire_slash_phase_prompt",
+        "g153_dongzhuo_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g153_heart4_fire_raised_known_slot",
+          "g153_aim_fire_slash_prompt",
+          "g153_dongzhuo_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g153_heart4_fire_raised_with_dongzhuo_selected_known_slot",
+          "g153_native_fire_slash_phase_prompt",
+          "g153_dongzhuo_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g153_heart4_fire_raised_with_dongzhuo_selected_known_slot",
+          "g153_aim_fire_slash_prompt",
+          "g153_dongzhuo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "只在最右藤甲董卓已选中时确认红桃4火杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "g153_heart4_fire_raised_with_dongzhuo_selected_known_slot",
+        "g153_native_fire_slash_phase_prompt",
+        "g153_dongzhuo_selected",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g153_heart4_fire_raised_with_dongzhuo_selected_known_slot",
+          "g153_aim_fire_slash_prompt",
+          "g153_dongzhuo_selected",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "龙吟、肉林和藤甲加伤后，取消董卓的求桃",
+      "timeout": 42,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g153_native_dong_seat_dying"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g153_dongzhuo_dying_prompt",
+          "g153_dongzhuo_red_rescue_badge",
+          "guide_cancel"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g153_native_caopi_seat_dying"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "董卓阵亡且铁索传导到曹丕时，取消曹丕求桃",
+      "timeout": 42,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g153_native_caopi_seat_dying"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g153_caopi_dying_prompt",
+          "g153_caopi_red_rescue_badge",
+          "g153_dongzhuo_dead",
+          "guide_cancel"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g153_caopi_dead",
+          "g153_dongzhuo_dead",
+          "g153_heart5_red_hare_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "董卓和曹丕阵亡且奖励到账，选第二槽红桃5赤兔",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g153_caopi_dead",
+        "g153_dongzhuo_dead",
+        "g153_heart5_red_hare_ready_known_slot",
+        "g153_fourth_slot_present_before_horse"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g153_heart5_red_hare_raised_known_slot",
+          "g153_caopi_dead",
+          "g153_dongzhuo_dead",
+          "g153_fourth_slot_present_before_horse"
+        ],
+        [
+          "battle_active_confirm",
+          "g153_heart5_red_hare_raised_known_slot",
+          "g153_red_hare_effect_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对红桃5赤兔后确认装备",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g153_heart5_red_hare_raised_known_slot",
+        "g153_caopi_dead",
+        "g153_dongzhuo_dead",
+        "g153_fourth_slot_present_before_horse"
+      ],
+      "expect_any": [
+        [
+          "g153_heart5_red_hare_raised_known_slot",
+          "g153_red_hare_effect_prompt",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "赤兔已装备，选第三槽方块A决斗",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g153_caopi_dead",
+        "g153_dongzhuo_dead",
+        "g153_diamonda_duel_after_red_hare_known_slot"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g153_diamonda_duel_raised_known_slot",
+          "g153_native_duel_phase_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g153_diamonda_duel_raised_known_slot",
+          "g153_duel_aim_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "方块A决斗点右上曹操",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6661458333333333,
+        0.1824074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g153_diamonda_duel_raised_known_slot",
+        "g153_native_duel_phase_prompt",
+        "g153_caocao_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g153_diamonda_duel_raised_known_slot",
+          "g153_duel_aim_prompt",
+          "g153_caocao_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g153_diamonda_duel_cao_selected_known_slot",
+          "g153_native_duel_phase_prompt",
+          "g153_caocao_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g153_diamonda_duel_cao_selected_known_slot",
+          "g153_duel_aim_prompt",
+          "g153_caocao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "只在右上曹操选中时确认方块A决斗",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "g153_diamonda_duel_cao_selected_known_slot",
+        "g153_native_duel_phase_prompt",
+        "g153_caocao_selected",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g153_diamonda_duel_cao_selected_known_slot",
+          "g153_duel_aim_prompt",
+          "g153_caocao_selected",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "曹操决斗无懈询问仍可见时取消，保留无懈",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "g153_nullification_duel_against_caocao",
+        "g153_clubq_null_in_first_slot_for_duel",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g153_diamond9_slash_after_jianxiong",
+          "g153_diamond9_slash_rank"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "等曹操奸雄后，选第二槽方块9杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g153_caopi_dead",
+        "g153_dongzhuo_dead",
+        "g153_diamond9_slash_rank",
+        "g153_third_slot_empty_after_duel",
+        "g153_diamond9_slash_after_jianxiong_known_slot"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g153_diamond9_slash_raised_known_slot",
+          "g153_native_diamond9_slash_phase_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g153_diamond9_slash_raised_known_slot",
+          "g153_diamond9_slash_aim_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "方块9杀点右上曹操",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6661458333333333,
+        0.1824074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g153_diamond9_slash_raised_known_slot",
+        "g153_native_diamond9_slash_phase_prompt",
+        "g153_caocao_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g153_diamond9_slash_raised_known_slot",
+          "g153_diamond9_slash_aim_prompt",
+          "g153_caocao_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g153_diamond9_slash_raised_with_cao_selected_known_slot",
+          "g153_native_diamond9_slash_phase_prompt",
+          "g153_caocao_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g153_diamond9_slash_raised_with_cao_selected_known_slot",
+          "g153_diamond9_slash_aim_prompt",
+          "g153_caocao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "右上曹操橙框和方块9杀同时出现后确认杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "g153_diamond9_slash_raised_with_cao_selected_known_slot",
+        "g153_native_diamond9_slash_phase_prompt",
+        "g153_caocao_selected",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g153_diamond9_slash_raised_with_cao_selected_known_slot",
+          "g153_diamond9_slash_aim_prompt",
+          "g153_caocao_selected",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "关平龙吟结算后，只取消曹操的终局求桃",
+      "timeout": 34,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g153_native_caocao_seat_dying"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g153_caocao_dying_prompt",
+          "g153_caocao_red_rescue_badge",
+          "g153_caopi_dead",
+          "g153_dongzhuo_dead",
+          "guide_cancel"
+        ]
+      ]
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

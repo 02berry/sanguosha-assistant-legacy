@@ -1,0 +1,341 @@
+{
+  "stage": 165,
+  "title": "梦境演武",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV193XTBkEmb/?p=5",
+  "locators": {
+    "g165_d6_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.075
+    },
+    "g165_d6_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.075
+    },
+    "g165_draw_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage31/s31_draw_h7_label.png",
+      "max_distance": 0.075
+    },
+    "g165_draw_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage31/s31_draw_h7_label.png",
+      "max_distance": 0.075
+    },
+    "g165_h10_first": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage15/s15_slash_heart_10_label.png",
+      "max_distance": 0.075
+    },
+    "g165_h10_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage15/s15_slash_heart_10_label.png",
+      "max_distance": 0.075
+    },
+    "g165_h10_last_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage15/s15_slash_heart_10_label.png",
+      "max_distance": 0.075
+    },
+    "g165_h10_second": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage15/s15_slash_heart_10_label.png",
+      "max_distance": 0.075
+    },
+    "g165_second_empty": {
+      "region": [
+        0.17291666666666666,
+        0.7694444444444445,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/guide/g165_second_empty.png",
+      "max_distance": 0.12
+    },
+    "g165_zhaoyun_selected": {
+      "region": [
+        0.46041666666666664,
+        0.3351851851851852,
+        0.5421875,
+        0.3509259259259259
+      ],
+      "selected_glow": 0.11
+    },
+    "g165_zhaoyun_immune_selected": {
+      "region": [
+        0.43802083333333336,
+        0.03888888888888889,
+        0.5604166666666667,
+        0.32685185185185184
+      ],
+      "template": "ui/guide/g165_zhaoyun_immune_selected.png",
+      "max_distance": 0.12
+    },
+    "g165_qianxi_prompt": {
+      "region": [
+        0.20885416666666667,
+        0.7166666666666667,
+        0.4427083333333333,
+        0.7435185185185185
+      ],
+      "template": "ui/stage165/g165_qianxi_prompt_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g165_d6_on_table": {
+      "region": [
+        0.4609375,
+        0.3962962962962963,
+        0.5296875,
+        0.4675925925925926
+      ],
+      "template": "ui/guide/g165_d6_on_table.png",
+      "max_distance": 0.11
+    },
+    "g165_h10_on_table": {
+      "region": [
+        0.4609375,
+        0.3962962962962963,
+        0.5296875,
+        0.4675925925925926
+      ],
+      "template": "ui/guide/g165_h10_on_table.png",
+      "max_distance": 0.11
+    },
+    "g165_h10_on_right": {
+      "region": [
+        0.5026041666666666,
+        0.3962962962962963,
+        0.5713541666666667,
+        0.4675925925925926
+      ],
+      "template": "ui/guide/g165_h10_on_right.png",
+      "max_distance": 0.11
+    },
+    "g165_second_empty_native_0231": {
+      "region": [
+        0.8083333333333333,
+        0.9564814814814815,
+        0.8541666666666666,
+        0.9972222222222222
+      ],
+      "template": "ui/stage165/g165_second_empty_native_0231.png",
+      "max_distance": 0.084
+    }
+  },
+  "actions": [
+    {
+      "label": "选择手牌",
+      "expect": [
+        "battle_idle",
+        "g165_d6_ready",
+        "battle_disabled_confirm"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": "g165_d6_ready"
+    },
+    {
+      "label": "确认使用选中的牌",
+      "expect": [
+        "battle_active_confirm",
+        "g165_d6_raised",
+        "g165_zhaoyun_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "对应技能询问时确认",
+      "expect": [
+        "battle_active_confirm",
+        "g165_qianxi_prompt",
+        "g165_d6_on_table"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g165_draw_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择手牌",
+      "expect": [
+        "battle_idle",
+        "g165_draw_ready",
+        "battle_disabled_confirm"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": "g165_draw_ready"
+    },
+    {
+      "label": "确认使用选中的牌",
+      "expect": [
+        "battle_active_confirm",
+        "g165_draw_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择手牌",
+      "expect": [
+        "battle_idle",
+        "g165_h10_first",
+        "g165_h10_second"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": "g165_h10_first"
+    },
+    {
+      "label": "确认使用选中的牌",
+      "expect": [
+        "battle_active_confirm",
+        "g165_h10_raised",
+        "g165_zhaoyun_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "对应技能询问时确认",
+      "expect": [
+        "battle_active_confirm",
+        "g165_qianxi_prompt",
+        "g165_h10_on_table"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g165_h10_first",
+          "g165_second_empty"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择手牌",
+      "expect": [
+        "battle_idle",
+        "g165_h10_first",
+        "g165_second_empty"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": "g165_h10_first",
+      "expect_any": [
+        [
+          "battle_idle",
+          "g165_h10_first",
+          "g165_second_empty_native_0231"
+        ]
+      ]
+    },
+    {
+      "label": "确认使用选中的牌",
+      "expect": [
+        "battle_active_confirm",
+        "g165_h10_last_raised",
+        "g165_zhaoyun_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g165_h10_last_raised",
+          "g165_zhaoyun_immune_selected"
+        ]
+      ]
+    },
+    {
+      "label": "对应技能询问时确认",
+      "expect": [
+        "battle_active_confirm",
+        "g165_qianxi_prompt",
+        "g165_h10_on_right"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    }
+  ]
+}

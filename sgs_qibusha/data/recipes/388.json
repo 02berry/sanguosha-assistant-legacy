@@ -1,0 +1,557 @@
+{
+  "stage": 388,
+  "title": "仁义之剑",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=188",
+  "locators": {
+    "g388_borrow_choose_two": {
+      "region": [
+        0.1703125,
+        0.7138888888888889,
+        0.8265625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage388/g388_borrow_choose_two.png",
+      "max_distance": 0.073
+    },
+    "g388_borrow_liubei_selected": {
+      "region": [
+        0.25833333333333336,
+        0.28888888888888886,
+        0.4046875,
+        0.3648148148148148
+      ],
+      "template": "ui/stage388/g388_borrow_liubei_selected.png",
+      "max_distance": 0.085
+    },
+    "g388_borrow_sunquan_selected": {
+      "region": [
+        0.59375,
+        0.2916666666666667,
+        0.7489583333333333,
+        0.3592592592592593
+      ],
+      "template": "ui/stage388/g388_borrow_sunquan_selected.png",
+      "max_distance": 0.092
+    },
+    "g388_give_equipment": {
+      "region": [
+        0.4265625,
+        0.612037037037037,
+        0.5744791666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage388/g388_give_equipment.png",
+      "max_distance": 0.073
+    },
+    "g388_jieyin_button": {
+      "region": [
+        0.7541666666666667,
+        0.8231481481481482,
+        0.8453125,
+        0.9037037037037037
+      ],
+      "template": "ui/stage388/g388_jieyin_button.png",
+      "max_distance": 0.092
+    },
+    "g388_jieyin_liubei_selected": {
+      "region": [
+        0.25833333333333336,
+        0.28888888888888886,
+        0.4046875,
+        0.3648148148148148
+      ],
+      "template": "ui/stage388/g388_jieyin_liubei_selected.png",
+      "max_distance": 0.085
+    },
+    "g388_jieyin_target_prompt": {
+      "region": [
+        0.1703125,
+        0.7138888888888889,
+        0.8265625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage388/g388_jieyin_target_prompt.png",
+      "max_distance": 0.073
+    },
+    "g388_liubei_left_available": {
+      "region": [
+        0.2671875,
+        0.06759259259259259,
+        0.29791666666666666,
+        0.19814814814814816
+      ],
+      "template": "ui/stage388/g388_liubei_left_available.png",
+      "max_distance": 0.1
+    },
+    "g388_official_borrow_holder_ready": {
+      "region": [
+        0.341666667,
+        0.110185185,
+        0.372395833,
+        0.243518519
+      ],
+      "template": "ui/stage388/g388_official_borrow_holder_ready.png",
+      "max_distance": 0.08
+    },
+    "g388_official_borrow_victim_ready": {
+      "region": [
+        0.626041667,
+        0.085185185,
+        0.6609375,
+        0.271296296
+      ],
+      "template": "ui/stage388/g388_official_borrow_victim_ready.png",
+      "max_distance": 0.08
+    },
+    "g388_official_cq_borrow": {
+      "region": [
+        0.173958333,
+        0.759259259,
+        0.261979167,
+        0.826851852
+      ],
+      "template": "ui/stage388/g388_official_cq_borrow.png",
+      "max_distance": 0.09
+    },
+    "g388_official_da_duel": {
+      "region": [
+        0.271354167,
+        0.758333333,
+        0.359375,
+        0.825
+      ],
+      "template": "ui/stage388/g388_official_da_duel.png",
+      "max_distance": 0.09
+    },
+    "g388_official_equipped_sword_ready": {
+      "region": [
+        0.075520833,
+        0.759259259,
+        0.166145833,
+        0.901851852
+      ],
+      "template": "ui/stage388/g388_official_equipped_sword_ready.png",
+      "max_distance": 0.09
+    },
+    "g388_official_first_c3_slash": {
+      "region": [
+        0.07239583333333334,
+        0.7583333333333333,
+        0.16666666666666666,
+        0.8333333333333334
+      ],
+      "template": "ui/stage388/g388_official_first_c3_slash.png",
+      "max_distance": 0.083
+    },
+    "g388_official_ha_arrows": {
+      "region": [
+        0.076041667,
+        0.759259259,
+        0.1640625,
+        0.825
+      ],
+      "template": "ui/stage388/g388_official_ha_arrows.png",
+      "max_distance": 0.09
+    },
+    "g388_official_jieyin_active": {
+      "region": [
+        0.7619791666666667,
+        0.8305555555555556,
+        0.8505208333333333,
+        0.9101851851851852
+      ],
+      "template": "ui/stage388/g388_official_jieyin_active.png",
+      "max_distance": 0.086
+    },
+    "g388_official_jieyin_button": {
+      "region": [
+        0.7635416666666667,
+        0.8342592592592593,
+        0.8489583333333334,
+        0.9027777777777778
+      ],
+      "template": "ui/stage388/g388_official_jieyin_button.png",
+      "max_distance": 0.076
+    },
+    "g388_official_left_liubei": {
+      "region": [
+        0.3203125,
+        0.02962962962962963,
+        0.39375,
+        0.15925925925925927
+      ],
+      "template": "ui/stage388/g388_official_left_liubei.png",
+      "max_distance": 0.086
+    },
+    "g388_official_liubei_holds_sword": {
+      "region": [
+        0.318229167,
+        0.233333333,
+        0.4140625,
+        0.27037037
+      ],
+      "template": "ui/stage388/g388_official_liubei_holds_sword.png",
+      "max_distance": 0.09
+    },
+    "g388_official_self_sword": {
+      "region": [
+        0.890625,
+        0.8870370370370371,
+        0.9895833333333334,
+        0.9314814814814815
+      ],
+      "template": "ui/stage388/g388_official_self_sword.png",
+      "max_distance": 0.083
+    },
+    "g388_official_sunquan_dying": {
+      "region": [
+        0.625,
+        0.110185185,
+        0.659375,
+        0.259259259
+      ],
+      "template": "ui/stage388/g388_official_sunquan_dying.png",
+      "max_distance": 0.08
+    },
+    "g388_s6_sword_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage388/g388_s6_sword_ready.png",
+      "max_distance": 0.058
+    },
+    "g388_s6_sword_ready_step2_0231": {
+      "region": [
+        0.07239583333333334,
+        0.7638888888888888,
+        0.16614583333333333,
+        0.8324074074074074
+      ],
+      "template": "ui/stage388/g388_s6_sword_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g388_sunquan_dead": {
+      "region": [
+        0.6098958333333333,
+        0.044444444444444446,
+        0.7270833333333333,
+        0.32592592592592595
+      ],
+      "template": "ui/stage388/g388_sunquan_dead.png",
+      "max_distance": 0.105
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "选择首槽黑桃6青釭剑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.11822916666666666,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g388_s6_sword_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g388_s6_sword_ready_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "确认装备黑桃6青釭剑",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "将梅花3杀拖向右上界孙权",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": [
+          0.11666666666666667,
+          0.8703703703703703
+        ],
+        "end": [
+          0.6682291666666667,
+          0.17407407407407408
+        ],
+        "milliseconds": 270
+      },
+      "expect": [
+        "battle_idle",
+        "g388_official_first_c3_slash",
+        "g388_official_self_sword"
+      ]
+    },
+    {
+      "label": "发动结姻",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g388_official_jieyin_button",
+      "expect": [
+        "battle_idle",
+        "g388_jieyin_button",
+        "g388_official_jieyin_button"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g388_official_jieyin_button"
+        ]
+      ]
+    },
+    {
+      "label": "结姻选择左上主公界刘备",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.3328125,
+        0.17407407407407408
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g388_jieyin_target_prompt",
+        "g388_liubei_left_available"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g388_official_jieyin_active",
+          "g388_official_left_liubei"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g388_jieyin_target_prompt",
+          "g388_jieyin_liubei_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认结姻对象界刘备",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "结姻选中间给他装备",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g388_give_equipment",
+      "expect": [
+        "g388_give_equipment"
+      ]
+    },
+    {
+      "label": "选择已装备标记的黑桃6青釭剑",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.11822916666666666,
+        0.8648148148148148
+      ],
+      "expect": [
+        "g388_official_equipped_sword_ready"
+      ]
+    },
+    {
+      "label": "确认把青釭剑给界刘备",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "确认枭姬摸牌",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g388_official_liubei_holds_sword",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "方块A决斗直接拖至右上界孙权",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": [
+          0.3182291666666667,
+          0.8629629629629629
+        ],
+        "end": [
+          0.6682291666666667,
+          0.17407407407407408
+        ],
+        "milliseconds": 270
+      },
+      "expect": [
+        "g388_official_da_duel"
+      ]
+    },
+    {
+      "label": "选择第二槽梅花Q借刀杀人",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.22239583333333332,
+        0.8648148148148148
+      ],
+      "expect": [
+        "g388_official_cq_borrow"
+      ]
+    },
+    {
+      "label": "借刀先选择左上持剑界刘备",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.3328125,
+        0.17407407407407408
+      ],
+      "expect": [
+        "g388_official_borrow_holder_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g388_borrow_choose_two",
+          "g388_borrow_liubei_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g388_borrow_choose_two",
+          "g388_borrow_liubei_selected",
+          "g388_borrow_sunquan_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "借刀再选择右上界孙权挨杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6682291666666667,
+        0.17407407407407408
+      ],
+      "expect": [
+        "g388_official_borrow_victim_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g388_borrow_choose_two",
+          "g388_borrow_liubei_selected",
+          "g388_borrow_sunquan_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认界刘备为持刀人、界孙权为挨杀人",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "选择仅余红桃A万箭齐发",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.11822916666666666,
+        0.8648148148148148
+      ],
+      "expect": [
+        "g388_official_ha_arrows"
+      ]
+    },
+    {
+      "label": "确认使用红桃A万箭齐发",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "取消救援濒死的界孙权",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g388_official_sunquan_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g388_sunquan_dead"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

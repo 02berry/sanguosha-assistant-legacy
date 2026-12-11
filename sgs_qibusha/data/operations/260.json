@@ -1,0 +1,178 @@
+{
+  "stage": 260,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=60",
+  "stage_name": "曲有误",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "神周瑜",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "先使用♠K南蛮入侵，等三名反贼依次响应。自己受【通渠】影响处于连环，照常推进。",
+      "source_seconds": [
+        8.1,
+        13.5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠K南蛮入侵",
+            "intent": "使用",
+            "instruction": "使用♠K南蛮入侵"
+          },
+          "evidence": "先使用♠K南蛮入侵"
+        },
+        {
+          "op": "wait",
+          "value": "等三名反贼依次响应",
+          "evidence": "等三名反贼依次响应"
+        }
+      ],
+      "postcondition": "等三名反贼依次响应。自己受【通渠】影响处于连环",
+      "unresolved": [
+        {
+          "source_text": "照常推进",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♠J铁索连环，选左侧蔡贞姬、右侧界蔡文姬，确认两人连环。",
+      "source_seconds": [
+        13.7,
+        16.2
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环"
+          },
+          "evidence": "用♠J铁索连环"
+        },
+        {
+          "op": "select_target",
+          "value": "左侧蔡贞姬、右侧界蔡文姬",
+          "evidence": "选左侧蔡贞姬、右侧界蔡文姬"
+        }
+      ],
+      "postcondition": "确认两人连环"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "发动【业炎】。把三枚一伤火焰分别拖给右侧界蔡文姬、正上方贾逵和左侧蔡贞姬，每人1点后确认。",
+      "source_seconds": [
+        22.1,
+        26
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "业炎",
+          "evidence": "发动【业炎】"
+        },
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "每人1点后确认",
+          "when": "每人1点"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "把三枚一伤火焰分别拖给右侧界蔡文姬、正上方贾逵和左侧蔡贞姬",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "等业炎与连环传导结算。自己剩2点体力时点【结束出牌】，在弃牌阶段选♦Q火攻和♠3顺手牵羊并点【弃牌】，保留♥3桃、♠6乐不思蜀。",
+      "source_seconds": [
+        26,
+        32.5
+      ],
+      "phase": "discard",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等业炎与连环传导结算",
+          "evidence": "等业炎与连环传导结算"
+        },
+        {
+          "op": "end_play",
+          "value": "点【结束出牌】",
+          "evidence": "自己剩2点体力时点【结束出牌】",
+          "when": "自己剩2点体力"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦Q火攻",
+              "♠3顺手牵羊"
+            ],
+            "instruction": "选♦Q火攻和♠3顺手牵羊并点【弃牌】"
+          },
+          "evidence": "在弃牌阶段选♦Q火攻和♠3顺手牵羊并点【弃牌】",
+          "when": "在弃牌阶段"
+        }
+      ],
+      "postcondition": "等业炎与连环传导结算。保留♥3桃、♠6乐不思蜀"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "确认发动【琴音】，选右侧的【全场失去1点体力】。",
+      "source_seconds": [
+        33.3,
+        38.4
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认发动【琴音】",
+          "evidence": "确认发动【琴音】"
+        },
+        {
+          "op": "select_target",
+          "value": "右侧的【全场失去1点体力】",
+          "evidence": "选右侧的【全场失去1点体力】"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 6,
+      "pattern": "cancel",
+      "source_text": "凡询问是否以♥3桃救反贼都取消。等界蔡文姬、贾逵、蔡贞姬依次阵亡。",
+      "source_seconds": [
+        38.4,
+        59
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "凡询问是否以♥3桃救反贼都取消",
+          "evidence": "凡询问是否以♥3桃救反贼都取消"
+        },
+        {
+          "op": "wait",
+          "value": "等界蔡文姬、贾逵、蔡贞姬依次阵亡",
+          "evidence": "等界蔡文姬、贾逵、蔡贞姬依次阵亡"
+        }
+      ],
+      "postcondition": "等界蔡文姬、贾逵、蔡贞姬依次阵亡"
+    }
+  ]
+}

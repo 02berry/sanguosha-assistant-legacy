@@ -1,0 +1,1693 @@
+{
+  "stage": 76,
+  "title": "黄天当立",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1qJXsBcEgE/?p=6",
+  "locators": {
+    "g76_borrow_club_q_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage76/g76_borrow_club_q_ready_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_borrow_club_q_selected": {
+      "hand_template": "ui/stage76/g76_borrow_club_q_selected.png",
+      "hand_state": "auto_raised",
+      "slot_hint": 328,
+      "rank_distance": 0.067,
+      "face_distance": 0.075
+    },
+    "g76_borrow_club_q_starting_to_rise": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage76/g76_borrow_club_q_ready_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_borrow_two_targets_prompt": {
+      "region": [
+        0.17708333333333334,
+        0.7111111111111111,
+        0.8265625,
+        0.7351851851851852
+      ],
+      "template": "ui/stage76/g76_borrow_two_targets_prompt.png",
+      "max_distance": 0.109
+    },
+    "g76_chain_spade_j_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_chain_spade_j.png",
+      "max_distance": 0.09
+    },
+    "g76_chain_spade_j_selected": {
+      "hand_template": "ui/stage76/g76_chain_spade_j_selected.png",
+      "hand_state": "auto_raised",
+      "slot_hint": 516,
+      "rank_distance": 0.067,
+      "face_distance": 0.075
+    },
+    "g76_chain_target_prompt": {
+      "region": [
+        0.23229166666666667,
+        0.7111111111111111,
+        0.7848958333333333,
+        0.7351851851851852
+      ],
+      "template": "ui/stage76/g76_chain_target_prompt.png",
+      "max_distance": 0.108
+    },
+    "g76_chen_chained": {
+      "region": [
+        0.8552083333333333,
+        0.3194444444444444,
+        0.996875,
+        0.375
+      ],
+      "template": "ui/stage76/g76_chen_chained.png",
+      "max_distance": 0.121
+    },
+    "g76_chen_defeated": {
+      "region": [
+        0.89375,
+        0.2574074074074074,
+        0.9885416666666667,
+        0.4962962962962963
+      ],
+      "template": "ui/stage76/official_117772b5e0b9835beae32644.png",
+      "max_distance": 0.106,
+      "reference_capture": {
+        "run": "20261202_222101_a4e264",
+        "frame": "30_kirin_confirm.png"
+      }
+    },
+    "g76_chen_selected": {
+      "region": [
+        0.8536458333333333,
+        0.5120370370370371,
+        0.9979166666666667,
+        0.5453703703703704
+      ],
+      "selected_glow": 0.041
+    },
+    "g76_club3_retrial_highlight": {
+      "region": [
+        0.07291666666666667,
+        0.9648148148148148,
+        0.16875,
+        0.987037037037037
+      ],
+      "template": "ui/stage76/g76_club3_retrial_highlight.png",
+      "max_distance": 0.085
+    },
+    "g76_diamond7_slash_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage76/g76_diamond7_slash_ready_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_diamond7_slash_selected": {
+      "hand_template": "ui/stage76/g76_diamond7_slash_selected.png",
+      "hand_state": "auto_raised",
+      "slot_hint": 516,
+      "rank_distance": 0.067,
+      "face_distance": 0.075
+    },
+    "g76_diamond7_slash_starting_to_rise": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage76/g76_diamond7_slash_ready_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_dismantle_club3_for_ghost": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage76/g76_dismantle_club3_for_ghost_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_dismantle_club3_for_ghost_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage76/g76_dismantle_club3_for_ghost_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_double_sword_already_equipped": {
+      "region": [
+        0.0828125,
+        0.8444444444444444,
+        0.16614583333333333,
+        0.8981481481481481
+      ],
+      "template": "ui/stage76/g76_double_sword_already_equipped.png",
+      "max_distance": 0.106
+    },
+    "g76_double_sword_selected_equipped": {
+      "region": [
+        0.0828125,
+        0.8324074074074074,
+        0.16614583333333333,
+        0.8851851851851852
+      ],
+      "template": "ui/stage76/g76_double_sword_selected_equipped.png",
+      "max_distance": 0.105
+    },
+    "g76_duel_diamond_a_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.09
+    },
+    "g76_duel_diamond_a_selected": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.09
+    },
+    "g76_duel_target_prompt": {
+      "region": [
+        0.29635416666666664,
+        0.7101851851851851,
+        0.7276041666666667,
+        0.7342592592592593
+      ],
+      "template": "ui/stage76/g76_duel_target_prompt.png",
+      "max_distance": 0.108
+    },
+    "g76_equipment_prompt": {
+      "region": [
+        0.23958333333333334,
+        0.7111111111111111,
+        0.7489583333333333,
+        0.7351851851851852
+      ],
+      "template": "ui/stage76/g76_equipment_prompt.png",
+      "max_distance": 0.112
+    },
+    "g76_equipped_sword_native_raised": {
+      "hand_template": "ui/stage76/g76_equipped_sword_native_raised.png",
+      "hand_state": "auto_raised",
+      "slot_hint": 139,
+      "rank_distance": 0.067,
+      "face_distance": 0.075
+    },
+    "g76_first_dia2_dodge_auto": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage76/g76_first_dia2_dodge_auto_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_ghost_retrial_chengong": {
+      "region": [
+        0.2760416666666667,
+        0.6527777777777778,
+        0.7197916666666667,
+        0.6962962962962963
+      ],
+      "template": "ui/stage76/g76_ghost_retrial_chengong.png",
+      "max_distance": 0.102
+    },
+    "g76_ghost_equipment_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g76_ghost_equipment_slot_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g76_ghost_equipment_grey_confirm": {
+      "region": [
+        0.44166666666666665,
+        0.5324074074074074,
+        0.5567708333333333,
+        0.5990740740740741
+      ],
+      "template": "ui/stage76/g76_ghost_retrial_confirm_disabled.png",
+      "max_distance": 0.04
+    },
+    "g76_ghost_equipment_green_confirm": {
+      "region": [
+        0.44166666666666665,
+        0.5324074074074074,
+        0.5567708333333333,
+        0.5990740740740741
+      ],
+      "template": "ui/stage76/g76_ghost_retrial_confirm_active.png",
+      "max_distance": 0.04
+    },
+    "g76_ghost_retrial_confirm_active": {
+      "region": [
+        0.44166666666666665,
+        0.5324074074074074,
+        0.5567708333333333,
+        0.5990740740740741
+      ],
+      "template": "ui/stage76/g76_ghost_retrial_confirm_active.png",
+      "max_distance": 0.085
+    },
+    "g76_ghost_retrial_confirm_disabled": {
+      "region": [
+        0.44166666666666665,
+        0.5324074074074074,
+        0.5567708333333333,
+        0.5990740740740741
+      ],
+      "template": "ui/stage76/g76_ghost_retrial_confirm_disabled.png",
+      "max_distance": 0.075
+    },
+    "g76_ghost_retrial_zhangjiao": {
+      "region": [
+        0.27708333333333335,
+        0.5731481481481482,
+        0.71875,
+        0.612037037037037
+      ],
+      "template": "ui/stage76/g76_ghost_retrial_zhangjiao.png",
+      "max_distance": 0.102
+    },
+    "g76_kirin_heart5_ready": {
+      "region": [
+        0.3692708333333333,
+        0.7648148148148148,
+        0.4479166666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage76/official_bdd3c88077f6e193d24ee004.png",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "20261202_222101_a4e264",
+        "frame": "29_kirin_pick.png"
+      }
+    },
+    "g76_kirin_heart5_selected": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage76/g76_kirin_heart5_ready_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_kirin_in_yangfu_equipment": {
+      "region": [
+        0.11875,
+        0.5046296296296297,
+        0.215625,
+        0.7305555555555555
+      ],
+      "template": "ui/stage76/g76_kirin_in_yangfu_equipment.png",
+      "max_distance": 0.089
+    },
+    "g76_leiji_choose_character": {
+      "region": [
+        0.22916666666666666,
+        0.7111111111111111,
+        0.7744791666666667,
+        0.7351851851851852
+      ],
+      "template": "ui/stage76/g76_leiji_choose_character.png",
+      "max_distance": 0.11
+    },
+    "g76_leiji_judgment_title": {
+      "region": [
+        0.4583333333333333,
+        0.1685185185185185,
+        0.5572916666666666,
+        0.22685185185185186
+      ],
+      "template": "ui/stage76/g76_leiji_judgment_title.png",
+      "max_distance": 0.082
+    },
+    "g76_leiji_short_native": {
+      "region": [
+        0.43333333333333335,
+        0.7148148148148148,
+        0.5458333333333333,
+        0.7453703703703703
+      ],
+      "template": "ui/stage76/g76_leiji_short_native.png",
+      "max_distance": 0.12
+    },
+    "g76_ma_yuanyi_requests_dodge": {
+      "region": [
+        0.3854166666666667,
+        0.7166666666666667,
+        0.5588541666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage76/g76_ma_yuanyi_requests_dodge_native_0026.png",
+      "max_distance": 0.087
+    },
+    "g76_native_first_retrial_original": {
+      "region": [
+        0.47552083333333334,
+        0.26944444444444443,
+        0.5598958333333334,
+        0.34444444444444444
+      ],
+      "template": "ui/stage76/g76_native_first_retrial_original.png",
+      "max_distance": 0.083
+    },
+    "g76_native_first_retrial_selected": {
+      "region": [
+        0.06927083333333334,
+        0.7361111111111112,
+        0.16458333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage76/g76_native_first_retrial_selected.png",
+      "max_distance": 0.083
+    },
+    "g76_native_supply_original": {
+      "region": [
+        0.5515625,
+        0.18425925925925926,
+        0.6427083333333333,
+        0.2601851851851852
+      ],
+      "template": "ui/stage76/g76_native_supply_original.png",
+      "max_distance": 0.083
+    },
+    "g76_native_supply_selected": {
+      "region": [
+        0.06927083333333334,
+        0.7361111111111112,
+        0.16458333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage76/g76_native_supply_selected.png",
+      "max_distance": 0.083
+    },
+    "g76_original_chitu_heart5": {
+      "region": [
+        0.4739583333333333,
+        0.26481481481481484,
+        0.5677083333333334,
+        0.3527777777777778
+      ],
+      "template": "ui/stage76/g76_original_chitu_heart5.png",
+      "max_distance": 0.083
+    },
+    "g76_original_double_sword_spade2": {
+      "region": [
+        0.4739583333333333,
+        0.26666666666666666,
+        0.5677083333333334,
+        0.35185185185185186
+      ],
+      "template": "ui/stage76/g76_original_double_sword_spade2.png",
+      "max_distance": 0.085
+    },
+    "g76_own_kirin_equipped_state_prompt": {
+      "region": [
+        0.8911458333333333,
+        0.9212962962962963,
+        0.9895833333333334,
+        0.9601851851851851
+      ],
+      "template": "ui/stage76/g76_own_kirin_equipped.png",
+      "max_distance": 0.094
+    },
+    "g76_owned_double_sword_equipped": {
+      "region": [
+        0.890625,
+        0.9212962962962963,
+        0.9895833333333334,
+        0.9583333333333334
+      ],
+      "template": "ui/stage76/g76_owned_double_sword_equipped.png",
+      "max_distance": 0.091
+    },
+    "g76_pan_chained": {
+      "region": [
+        0.26458333333333334,
+        0.11203703703703703,
+        0.40625,
+        0.175
+      ],
+      "template": "ui/stage76/g76_pan_chained.png",
+      "max_distance": 0.109
+    },
+    "g76_pan_defeated": {
+      "region": [
+        0.2734375,
+        0.04537037037037037,
+        0.39895833333333336,
+        0.3101851851851852
+      ],
+      "template": "ui/stage76/g76_pan_defeated.png",
+      "max_distance": 0.095
+    },
+    "g76_pan_selected": {
+      "region": [
+        0.26927083333333335,
+        0.32037037037037036,
+        0.4015625,
+        0.3537037037037037
+      ],
+      "selected_glow": 0.041
+    },
+    "g76_raised_slot_1_of_1": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g76_raised_slot_1_of_3": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g76_raised_slot_2_of_2": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g76_raised_slot_2_of_3": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g76_raised_slot_2_of_5": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 5
+      }
+    },
+    "g76_raised_slot_3_of_3": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g76_raised_slot_3_of_4": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 4
+      }
+    },
+    "g76_raised_slot_4_of_4": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g76_remaining_first_dodge_dimmed": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage76/g76_remaining_first_dodge_dimmed_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_second_dia2_dodge_auto": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage76/g76_first_dia2_dodge_auto_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_second_leiji_pan_chain_edge": {
+      "region": [
+        0.2703125,
+        0.1287037037037037,
+        0.3072916666666667,
+        0.17777777777777778
+      ],
+      "template": "ui/stage76/g76_second_leiji_pan_chain_edge.png",
+      "max_distance": 0.085
+    },
+    "g76_slash_target_prompt": {
+      "region": [
+        0.328125,
+        0.7111111111111111,
+        0.6546875,
+        0.7342592592592593
+      ],
+      "template": "ui/stage76/g76_slash_target_prompt.png",
+      "max_distance": 0.112
+    },
+    "g76_snatch_diamond3_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage76/g76_snatch_diamond3_ready_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_snatch_diamond3_selected": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage76/g76_snatch_diamond3_ready_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_snatch_spade3_for_ghost": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage76/g76_snatch_spade3_for_ghost_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_snatch_spade3_for_ghost_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage76/g76_snatch_spade3_for_ghost_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_snatch_steal_panel_title": {
+      "region": [
+        0.42239583333333336,
+        0.15833333333333333,
+        0.596875,
+        0.20833333333333334
+      ],
+      "template": "ui/stage76/official_abb70721a91a3da4ade1cf38.png",
+      "max_distance": 0.089,
+      "reference_capture": {
+        "run": "20261202_222101_a4e264",
+        "frame": "28_take_kirin.png"
+      }
+    },
+    "g76_snatch_target_prompt": {
+      "region": [
+        0.3223958333333333,
+        0.7111111111111111,
+        0.6875,
+        0.7361111111111112
+      ],
+      "template": "ui/stage76/g76_snatch_target_prompt.png",
+      "max_distance": 0.114
+    },
+    "g76_spade2_equipped_for_ghost": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage76/g76_spade2_sword_ready_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_spade2_equipped_for_ghost_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage76/g76_spade2_sword_ready_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_spade2_sword_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage76/g76_spade2_sword_ready_reference_label.png",
+      "max_distance": 0.09
+    },
+    "g76_spade2_sword_selected": {
+      "hand_template": "ui/stage76/g76_spade2_sword_selected.png",
+      "hand_state": "auto_raised",
+      "slot_hint": 328,
+      "rank_distance": 0.067,
+      "face_distance": 0.075
+    },
+    "g76_supply_shortage_club_q_borrow": {
+      "region": [
+        0.5505208333333333,
+        0.18703703703703703,
+        0.6421875,
+        0.2796296296296296
+      ],
+      "template": "ui/stage76/g76_supply_shortage_club_q_borrow.png",
+      "max_distance": 0.081
+    },
+    "g76_supply_shortage_confirm_active": {
+      "region": [
+        0.446875,
+        0.4527777777777778,
+        0.5489583333333333,
+        0.5111111111111111
+      ],
+      "template": "ui/stage76/g76_supply_shortage_confirm_active.png",
+      "max_distance": 0.034
+    },
+    "g76_supply_shortage_confirm_disabled": {
+      "region": [
+        0.44166666666666665,
+        0.44907407407407407,
+        0.5567708333333333,
+        0.5148148148148148
+      ],
+      "template": "ui/stage76/g76_supply_shortage_confirm_disabled.png",
+      "max_distance": 0.075
+    },
+    "g76_supply_shortage_judgment_title": {
+      "region": [
+        0.42083333333333334,
+        0.09166666666666666,
+        0.5916666666666667,
+        0.14629629629629629
+      ],
+      "template": "ui/stage76/g76_supply_shortage_judgment_title.png",
+      "max_distance": 0.081
+    },
+    "g76_victory_mvp": {
+      "region": [
+        0.540625,
+        0.14166666666666666,
+        0.8640625,
+        0.375
+      ],
+      "template": "ui/stage76/g76_victory_mvp.png",
+      "max_distance": 0.115
+    },
+    "g76_yang_selected": {
+      "region": [
+        0.5895833333333333,
+        0.3194444444444444,
+        0.7354166666666667,
+        0.35462962962962963
+      ],
+      "selected_glow": 0.041
+    },
+    "g76_yang_unselected_native": {
+      "region": [
+        0.5895833333333333,
+        0.3194444444444444,
+        0.7354166666666667,
+        0.35462962962962963
+      ],
+      "unselected_glow": 0.041
+    },
+    "g76_yangfu_has_kirin_and_one_card": {
+      "region": [
+        0.6005208333333333,
+        0.2351851851851852,
+        0.7255208333333333,
+        0.3333333333333333
+      ],
+      "template": "ui/stage76/g76_yangfu_has_kirin_and_one_card.png",
+      "max_distance": 0.102
+    },
+    "g76_yangfu_requests_dodge": {
+      "region": [
+        0.3229166666666667,
+        0.7111111111111111,
+        0.6375,
+        0.7351851851851852
+      ],
+      "template": "ui/stage76/g76_yangfu_requests_dodge.png",
+      "max_distance": 0.092
+    },
+    "g76_zhangjiao_selected": {
+      "region": [
+        0.8572916666666667,
+        0.9583333333333334,
+        0.9979166666666667,
+        0.9981481481481481
+      ],
+      "selected_glow": 0.041
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage76/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261202_222101_a4e264",
+        "frame": "34_pan_rescue.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "确认自动选中的靠左方块2闪，响应马元义方块8杀",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g76_raised_slot_3_of_4"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g76_ma_yuanyi_requests_dodge",
+          "g76_first_dia2_dodge_auto"
+        ]
+      ]
+    },
+    {
+      "label": "第一次雷击选最右陈宫",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.9296875,
+        0.3638888888888889
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g76_leiji_choose_character",
+        "g76_remaining_first_dodge_dimmed"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g76_leiji_short_native"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g76_leiji_choose_character",
+          "g76_remaining_first_dodge_dimmed",
+          "g76_chen_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g76_leiji_short_native",
+          "g76_chen_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认第一次雷击指定陈宫",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g76_leiji_choose_character",
+        "g76_remaining_first_dodge_dimmed",
+        "g76_chen_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g76_leiji_short_native",
+          "g76_chen_selected"
+        ]
+      ]
+    },
+    {
+      "label": "鬼道选择第一槽黑桃3顺手牵羊",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 3,
+        "slot": 1
+      },
+      "expect": [
+        "judgment_countdown",
+        "g76_leiji_judgment_title",
+        "g76_original_double_sword_spade2",
+        "g76_ghost_retrial_chengong",
+        "g76_ghost_retrial_confirm_disabled",
+        "g76_snatch_spade3_for_ghost"
+      ],
+      "skip_if": [
+        [
+          "judgment_countdown",
+          "g76_leiji_judgment_title",
+          "g76_original_double_sword_spade2",
+          "g76_ghost_retrial_chengong",
+          "g76_ghost_retrial_confirm_active",
+          "g76_snatch_spade3_for_ghost_selected"
+        ],
+        [
+          "judgment_countdown",
+          "g76_native_first_retrial_original",
+          "g76_native_first_retrial_selected",
+          "g76_ghost_retrial_confirm_active"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认以黑桃3顺手牵羊改判",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.49947916666666664,
+        0.562962962962963
+      ],
+      "expect": [
+        "judgment_countdown",
+        "g76_native_first_retrial_original",
+        "g76_ghost_retrial_confirm_active",
+        "g76_raised_slot_1_of_3"
+      ],
+      "expect_any": [
+        [
+          "judgment_countdown",
+          "g76_leiji_judgment_title",
+          "g76_original_double_sword_spade2",
+          "g76_ghost_retrial_chengong",
+          "g76_ghost_retrial_confirm_active",
+          "g76_snatch_spade3_for_ghost_selected"
+        ],
+        [
+          "judgment_countdown",
+          "g76_native_first_retrial_original",
+          "g76_native_first_retrial_selected",
+          "g76_ghost_retrial_confirm_active"
+        ]
+      ]
+    },
+    {
+      "label": "兵粮寸断判梅花Q借刀时，鬼道选第一槽梅花3过河拆桥",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 3,
+        "slot": 1
+      },
+      "expect": [
+        "g76_supply_shortage_judgment_title",
+        "g76_supply_shortage_club_q_borrow",
+        "g76_ghost_retrial_zhangjiao",
+        "g76_supply_shortage_confirm_disabled",
+        "g76_dismantle_club3_for_ghost"
+      ],
+      "skip_if": [
+        [
+          "g76_supply_shortage_judgment_title",
+          "g76_supply_shortage_club_q_borrow",
+          "g76_ghost_retrial_zhangjiao",
+          "g76_supply_shortage_confirm_active",
+          "g76_dismantle_club3_for_ghost_selected",
+          "g76_club3_retrial_highlight"
+        ],
+        [
+          "judgment_countdown",
+          "g76_native_supply_original",
+          "g76_native_supply_selected",
+          "g76_supply_shortage_confirm_active"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认以梅花3过河拆桥改换兵粮判定",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.49947916666666664,
+        0.48333333333333334
+      ],
+      "expect": [
+        "judgment_countdown",
+        "g76_native_supply_original",
+        "g76_supply_shortage_confirm_active",
+        "g76_raised_slot_1_of_3"
+      ],
+      "expect_any": [
+        [
+          "g76_supply_shortage_judgment_title",
+          "g76_supply_shortage_club_q_borrow",
+          "g76_ghost_retrial_zhangjiao",
+          "g76_supply_shortage_confirm_active",
+          "g76_dismantle_club3_for_ghost_selected",
+          "g76_club3_retrial_highlight"
+        ],
+        [
+          "judgment_countdown",
+          "g76_native_supply_original",
+          "g76_native_supply_selected",
+          "g76_supply_shortage_confirm_active"
+        ]
+      ]
+    },
+    {
+      "label": "选择第二槽黑桃2雌雄双股剑",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 5,
+        "slot": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g76_spade2_sword_ready"
+      ]
+    },
+    {
+      "label": "确认装备黑桃2雌雄双股剑",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g76_raised_slot_2_of_5"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g76_spade2_sword_selected",
+          "g76_equipment_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g76_spade2_sword_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择第三槽方块7杀",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 4,
+        "slot": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g76_diamond7_slash_ready",
+        "g76_owned_double_sword_equipped"
+      ]
+    },
+    {
+      "label": "用方块7杀选右上忠臣杨阜",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.6505208333333333,
+        0.15833333333333333
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g76_raised_slot_3_of_4"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g76_diamond7_slash_starting_to_rise",
+          "g76_slash_target_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g76_diamond7_slash_selected",
+          "guide_cancel"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g76_diamond7_slash_selected",
+        "g76_slash_target_prompt",
+        "g76_yang_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定对右上杨阜用方块7杀，触发借兵",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g76_yang_selected",
+        "g76_raised_slot_3_of_4"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g76_diamond7_slash_selected",
+          "g76_slash_target_prompt",
+          "g76_yang_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择第三槽黑桃J铁索连环",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 3,
+        "slot": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g76_chain_spade_j_ready",
+        "g76_yangfu_has_kirin_and_one_card"
+      ]
+    },
+    {
+      "label": "铁索先选左上潘濬",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.3333333333333333,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g76_raised_slot_3_of_3"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g76_chain_spade_j_selected",
+          "g76_chain_target_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g76_chain_spade_j_selected",
+          "guide_cancel"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g76_chain_spade_j_selected",
+        "g76_chain_target_prompt",
+        "g76_pan_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索再选最右陈宫",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.9296875,
+        0.3638888888888889
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g76_pan_selected",
+        "g76_raised_slot_3_of_3"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g76_chain_spade_j_selected",
+          "g76_chain_target_prompt",
+          "g76_pan_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g76_chain_spade_j_selected",
+          "guide_cancel",
+          "g76_pan_selected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g76_chain_spade_j_selected",
+          "g76_chain_target_prompt",
+          "g76_pan_selected",
+          "g76_chen_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g76_chain_spade_j_selected",
+          "g76_pan_selected",
+          "g76_chen_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "同时确认潘濬与陈宫进入铁索",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g76_pan_selected",
+        "g76_chen_selected",
+        "g76_raised_slot_3_of_3"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g76_chain_spade_j_selected",
+          "g76_chain_target_prompt",
+          "g76_pan_selected",
+          "g76_chen_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择第二槽梅花Q借刀杀人",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 2,
+        "slot": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g76_borrow_club_q_ready",
+        "g76_pan_chained",
+        "g76_chen_chained"
+      ]
+    },
+    {
+      "label": "借刀先选有麒麟弓的右上杨阜",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.6505208333333333,
+        0.15833333333333333
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g76_raised_slot_2_of_2"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g76_borrow_club_q_starting_to_rise",
+          "g76_borrow_two_targets_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g76_borrow_club_q_selected",
+          "guide_cancel"
+        ]
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g76_borrow_club_q_selected",
+        "g76_borrow_two_targets_prompt",
+        "g76_yang_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "借刀再指定右下张角作为被杀者",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.9296875,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g76_yang_selected",
+        "g76_raised_slot_2_of_2"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g76_borrow_club_q_selected",
+          "g76_borrow_two_targets_prompt",
+          "g76_yang_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g76_borrow_club_q_selected",
+          "guide_cancel",
+          "g76_yang_selected"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g76_borrow_club_q_selected",
+        "g76_borrow_two_targets_prompt",
+        "g76_yang_selected",
+        "g76_zhangjiao_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认由杨阜对自己张角出杀",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g76_yang_selected",
+        "g76_zhangjiao_selected",
+        "g76_raised_slot_2_of_2"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g76_borrow_club_q_selected",
+          "g76_borrow_two_targets_prompt",
+          "g76_yang_selected",
+          "g76_zhangjiao_selected"
+        ]
+      ]
+    },
+    {
+      "label": "确认自动选中的剩余方块2闪，响应杨阜的方块6杀",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g76_raised_slot_1_of_1"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g76_yangfu_requests_dodge",
+          "g76_second_dia2_dodge_auto"
+        ]
+      ]
+    },
+    {
+      "label": "第二次雷击仍选最右陈宫",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.9296875,
+        0.3638888888888889
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g76_leiji_choose_character",
+        "g76_second_leiji_pan_chain_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g76_leiji_short_native"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g76_leiji_choose_character",
+          "g76_second_leiji_pan_chain_edge",
+          "g76_chen_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g76_leiji_short_native",
+          "g76_chen_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认第二次雷击指定陈宫",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g76_leiji_choose_character",
+        "g76_second_leiji_pan_chain_edge",
+        "g76_chen_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g76_leiji_short_native",
+          "g76_chen_selected"
+        ]
+      ]
+    },
+    {
+      "label": "雷击判红桃5赤兔，鬼道选临时牌位上已装备的黑桃2雌雄双股剑",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.1140625,
+        0.875
+      ],
+      "expect": [
+        "judgment_countdown",
+        "g76_original_chitu_heart5",
+        "g76_ghost_equipment_grey_confirm",
+        "g76_ghost_equipment_slot_ready"
+      ],
+      "skip_if": [
+        "judgment_countdown",
+        "g76_original_chitu_heart5",
+        "g76_ghost_equipment_green_confirm",
+        "g76_ghost_equipment_slot_raised"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认用已装备的黑桃2雌雄双股剑改判",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": "g76_ghost_equipment_green_confirm",
+      "expect": [
+        "judgment_countdown",
+        "g76_original_chitu_heart5",
+        "g76_ghost_equipment_green_confirm",
+        "g76_ghost_equipment_slot_raised"
+      ]
+    },
+    {
+      "label": "陈宫濒死时取消求桃；若已经阵亡则跳过",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g76_chen_defeated",
+        "g76_snatch_diamond3_ready"
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    },
+    {
+      "label": "选择奖励中的第二槽方块3顺手牵羊",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 4,
+        "slot": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g76_chen_defeated",
+        "g76_snatch_diamond3_ready"
+      ]
+    },
+    {
+      "label": "顺手牵羊后杨阜未选中时点右上目标",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.6505208333333333,
+        0.15833333333333333
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g76_snatch_diamond3_selected",
+        "g76_yang_unselected_native"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g76_snatch_diamond3_selected",
+          "g76_yang_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块3顺手牵羊已自动选中的杨阜",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g76_snatch_diamond3_selected",
+        "g76_snatch_target_prompt",
+        "g76_yang_selected",
+        "g76_chen_defeated"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g76_snatch_diamond3_selected",
+          "g76_yang_selected"
+        ]
+      ]
+    },
+    {
+      "label": "从装备区取走杨阜的红桃5麒麟弓",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.17447916666666666,
+        0.6027777777777777
+      ],
+      "expect": [
+        "g76_snatch_steal_panel_title",
+        "g76_kirin_in_yangfu_equipment"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g76_kirin_heart5_ready",
+        "g76_chen_defeated"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第四槽红桃5麒麟弓",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 4,
+        "slot": 4
+      },
+      "expect": [
+        "battle_idle",
+        "g76_kirin_heart5_ready",
+        "g76_chen_defeated"
+      ]
+    },
+    {
+      "label": "确定装备麒麟弓",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g76_raised_slot_4_of_4"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g76_kirin_heart5_selected",
+          "g76_chen_defeated"
+        ]
+      ]
+    },
+    {
+      "label": "选择第二槽方块A决斗",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 3,
+        "slot": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g76_duel_diamond_a_ready",
+        "g76_own_kirin_equipped_state_prompt",
+        "g76_chen_defeated"
+      ]
+    },
+    {
+      "label": "用方块A决斗选左上潘濬",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.3333333333333333,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g76_raised_slot_2_of_3"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g76_duel_diamond_a_selected",
+          "g76_duel_target_prompt",
+          "g76_own_kirin_equipped_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g76_duel_diamond_a_selected",
+        "g76_duel_target_prompt",
+        "g76_pan_selected",
+        "g76_own_kirin_equipped_state_prompt"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块A决斗指定左上潘濬",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g76_pan_selected",
+        "g76_raised_slot_2_of_3"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g76_duel_diamond_a_selected",
+          "g76_duel_target_prompt",
+          "g76_pan_selected",
+          "g76_own_kirin_equipped_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "潘濬濒死时取消求桃；若两名反贼已阵亡或战斗结束则跳过",
+      "timeout": 25,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g76_pan_defeated",
+          "g76_chen_defeated"
+        ],
+        [
+          "g76_victory_mvp"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g76_borrow_club_q_selected",
+    "g76_chain_spade_j_selected",
+    "g76_diamond7_slash_selected",
+    "g76_equipped_sword_native_raised",
+    "g76_spade2_sword_selected"
+  ]
+}

@@ -1,0 +1,1077 @@
+{
+  "stage": 170,
+  "title": "拒敌于外",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV193XTBkEmb/?p=10",
+  "locators": {
+    "g170_club2_slash_ready": {
+      "region": [
+        0.3692708333333333,
+        0.7648148148148148,
+        0.4479166666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_club_2.png",
+      "max_distance": 0.077
+    },
+    "g170_club3_slash_ready_fixed_slot": {
+      "region": [
+        0.46770833333333334,
+        0.7648148148148148,
+        0.5463541666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage170/g170_club3_slash_ready_fixed_slot.png",
+      "max_distance": 0.077,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 6
+      },
+      "slot_hint": 894,
+      "tap_point": [
+        0.5020833333333333,
+        0.875
+      ]
+    },
+    "g170_club_a_duel_raised": {
+      "region": [
+        0.5661458333333333,
+        0.7481481481481481,
+        0.6447916666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_duel_club_a.png",
+      "max_distance": 0.077
+    },
+    "g170_club_a_duel_ready": {
+      "region": [
+        0.5661458333333333,
+        0.7648148148148148,
+        0.6447916666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_duel_club_a.png",
+      "max_distance": 0.077
+    },
+    "g170_club_a_duel_target_selected": {
+      "region": [
+        0.5661458333333333,
+        0.7481481481481481,
+        0.6447916666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_duel_club_a.png",
+      "max_distance": 0.077
+    },
+    "g170_club_q_borrow_bonus_draw": {
+      "region": [
+        0.6109375,
+        0.7648148148148148,
+        0.6895833333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_borrow_club_q.png",
+      "max_distance": 0.077
+    },
+    "g170_club_q_borrow_fire_cost": {
+      "region": [
+        0.6109375,
+        0.7648148148148148,
+        0.6895833333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_borrow_club_q.png",
+      "max_distance": 0.077
+    },
+    "g170_club_q_borrow_raised": {
+      "region": [
+        0.6109375,
+        0.7481481481481481,
+        0.6895833333333333,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_borrow_club_q.png",
+      "max_distance": 0.077
+    },
+    "g170_diamond2_dodge_liechi_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/stage170/diamond2_dodge_liechi_raised.png",
+      "max_distance": 0.088
+    },
+    "g170_diamond2_dodge_liechi_raised_fixed_slot": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/stage170/g170_diamond2_dodge_liechi_raised_fixed_slot.png",
+      "max_distance": 0.088,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 5
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g170_diamond2_dodge_liechi_ready_fixed_slot": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage170/official_0c272fa5a7c82b1781b04ada.png",
+      "max_distance": 0.088,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 5
+      },
+      "slot_hint": 139,
+      "tap_point": [
+        0.10885416666666667,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_100123_bedd84",
+        "frame": "liechi_pick_dodge.png"
+      }
+    },
+    "g170_diamond2_dodge_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/stage170/diamond2_dodge_raised.png",
+      "max_distance": 0.088
+    },
+    "g170_discard_phase": {
+      "region": [
+        0.378125,
+        0.7111111111111111,
+        0.575,
+        0.7453703703703703
+      ],
+      "template": "ui/stage170/discard_phase.png",
+      "max_distance": 0.097
+    },
+    "g170_first_dodge_slot_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 4
+      }
+    },
+    "g170_first_end_phase_hand": {
+      "region": [
+        0.3723958333333333,
+        0.7592592592592593,
+        0.4734375,
+        0.8333333333333334
+      ],
+      "template": "ui/stage170/first_end_phase_hand.png",
+      "max_distance": 0.083
+    },
+    "g170_first_jingce_hand": {
+      "region": [
+        0.3692708333333333,
+        0.7648148148148148,
+        0.4479166666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage170/first_jingce_hand.png",
+      "max_distance": 0.088
+    },
+    "g170_first_slash_response": {
+      "region": [
+        0.3453125,
+        0.7157407407407408,
+        0.6041666666666666,
+        0.7435185185185185
+      ],
+      "template": "ui/stage170/g170_first_slash_response_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g170_futong_defeated": {
+      "region": [
+        0.1,
+        0.1175925925925926,
+        0.190625,
+        0.33796296296296297
+      ],
+      "template": "ui/stage170/futong_defeated.png",
+      "max_distance": 0.085
+    },
+    "g170_futong_dying": {
+      "region": [
+        0.3614583333333333,
+        0.7129629629629629,
+        0.41354166666666664,
+        0.7444444444444445
+      ],
+      "template": "ui/stage170/futong_dying.png",
+      "max_distance": 0.072
+    },
+    "g170_futong_slash_target": {
+      "region": [
+        0.09270833333333334,
+        0.11574074074074074,
+        0.2,
+        0.3111111111111111
+      ],
+      "template": "ui/stage170/futong_slash_target.png",
+      "max_distance": 0.15
+    },
+    "g170_futong_slash_target_live0614c": {
+      "region": [
+        0.12135416666666667,
+        0.05277777777777778,
+        0.2546875,
+        0.31203703703703706
+      ],
+      "template": "ui/stage170/g170_futong_slash_target_live0614c.png",
+      "max_distance": 0.084
+    },
+    "g170_glowing_discard": {
+      "region": [
+        0.40625,
+        0.625,
+        0.5286458333333334,
+        0.6898148148148148
+      ],
+      "template": "ui/stage170/enabled_discard.png",
+      "max_distance": 0.073
+    },
+    "g170_heart2_fire_ready": {
+      "region": [
+        0.38125,
+        0.7648148148148148,
+        0.45989583333333334,
+        0.8407407407407408
+      ],
+      "template": "ui/stage170/heart2_fire_ready.png",
+      "max_distance": 0.077
+    },
+    "g170_heart_q_dismantle_discard_fixed_slot": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage170/official_da04f66dd698faae27f3af72.png",
+      "max_distance": 0.088,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 4
+      },
+      "slot_hint": 139,
+      "tap_point": [
+        0.10885416666666667,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_100123_bedd84",
+        "frame": "discard_dismantle.png"
+      }
+    },
+    "g170_heart_q_dismantle_end": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage170/official_da04f66dd698faae27f3af72.png",
+      "max_distance": 0.088,
+      "reference_capture": {
+        "run": "20261203_100123_bedd84",
+        "frame": "second_end_play.png"
+      }
+    },
+    "g170_heart_q_dismantle_raised_fixed_slot": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/stage170/g170_heart_q_dismantle_raised_fixed_slot.png",
+      "max_distance": 0.088,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 4
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g170_jingce_offer": {
+      "region": [
+        0.38958333333333334,
+        0.7129629629629629,
+        0.5494791666666666,
+        0.7444444444444445
+      ],
+      "template": "ui/stage170/jingce_offer.png",
+      "max_distance": 0.09
+    },
+    "g170_liechi_discard_prompt": {
+      "region": [
+        0.3671875,
+        0.7092592592592593,
+        0.5572916666666666,
+        0.7453703703703703
+      ],
+      "template": "ui/stage170/liechi_discard_prompt.png",
+      "max_distance": 0.089
+    },
+    "g170_native_club2_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 5
+      }
+    },
+    "g170_native_club3_slot_raised": {
+      "hand_slot_selected": {
+        "slot": 5,
+        "count": 6
+      }
+    },
+    "g170_native_duel_select_prompt": {
+      "region": [
+        0.228125,
+        0.7157407407407408,
+        0.3963541666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage170/g170_native_duel_select_prompt.png",
+      "max_distance": 0.085
+    },
+    "g170_native_duel_slot_raised": {
+      "hand_slot_selected": {
+        "slot": 6,
+        "count": 6
+      }
+    },
+    "g170_native_duel_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 6,
+        "count": 6
+      }
+    },
+    "g170_native_futong_crossed_swords": {
+      "region": [
+        0.16302083333333334,
+        0.20185185185185187,
+        0.21666666666666667,
+        0.29259259259259257
+      ],
+      "selected_glow": 0.12
+    },
+    "g170_native_futong_dodge_prompt": {
+      "region": [
+        0.34375,
+        0.7166666666666667,
+        0.4640625,
+        0.7444444444444445
+      ],
+      "template": "ui/stage170/g170_native_futong_dodge_prompt.png",
+      "max_distance": 0.085
+    },
+    "g170_native_futong_selected": {
+      "region": [
+        0.13854166666666667,
+        0.3907407407407407,
+        0.24010416666666667,
+        0.40925925925925927
+      ],
+      "selected_glow": 0.055
+    },
+    "g170_native_futong_unselected": {
+      "region": [
+        0.13854166666666667,
+        0.3907407407407407,
+        0.24010416666666667,
+        0.40925925925925927
+      ],
+      "unselected_glow": 0.055
+    },
+    "g170_native_sixth_slot_empty": {
+      "region": [
+        0.5833333333333334,
+        0.7648148148148148,
+        0.6302083333333334,
+        0.7796296296296297
+      ],
+      "max_brightness": 0.6
+    },
+    "g170_panjun_final_fire_slash": {
+      "region": [
+        0.4671875,
+        0.412962962962963,
+        0.534375,
+        0.5638888888888889
+      ],
+      "template": "ui/stage170/panjun_final_fire_slash.png",
+      "max_distance": 0.1
+    },
+    "g170_second_jingce_hand": {
+      "region": [
+        0.3692708333333333,
+        0.7648148148148148,
+        0.4479166666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage170/official_cc6c5632125bcb92270d6400.png",
+      "max_distance": 0.088,
+      "reference_capture": {
+        "run": "20261203_100123_bedd84",
+        "frame": "jingce_cancel.png"
+      }
+    },
+    "g170_sixth_hand_slot_empty": {
+      "region": [
+        0.5833333333333334,
+        0.7824074074074074,
+        0.6296875,
+        0.8981481481481481
+      ],
+      "template": "ui/stage170/sixth_hand_slot_empty.png",
+      "max_distance": 0.076
+    },
+    "g170_sixth_hand_slot_empty_live0614c": {
+      "region": [
+        0.5703125,
+        0.7666666666666667,
+        0.6614583333333334,
+        0.8759259259259259
+      ],
+      "template": "ui/stage170/g170_sixth_hand_slot_empty_live0614c.png",
+      "max_distance": 0.084
+    },
+    "g170_spade5_shadow_horse_both_raised_fixed_slot": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/stage170/official_bb933ee28d49901a22c4be6c.png",
+      "max_distance": 0.088,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328,
+      "reference_capture": {
+        "run": "20261203_100123_bedd84",
+        "frame": "discard_submit.png"
+      }
+    },
+    "g170_spade5_shadow_horse_discard": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage170/spade5_shadow_horse_discard.png",
+      "max_distance": 0.088
+    },
+    "g170_spade5_shadow_horse_discard_fixed_slot": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage170/official_536d0cbc5a7eb8b3b96b0386.png",
+      "max_distance": 0.088,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4
+      },
+      "slot_hint": 328,
+      "tap_point": [
+        0.20729166666666668,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_100123_bedd84",
+        "frame": "discard_shadow_horse.png"
+      }
+    },
+    "g170_spade5_shadow_horse_raised_fixed_slot": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/stage170/g170_spade5_shadow_horse_raised_fixed_slot.png",
+      "max_distance": 0.088,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328
+    },
+    "g170_spade_k_nanman_first_end": {
+      "region": [
+        0.3692708333333333,
+        0.7648148148148148,
+        0.4479166666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage170/spade_k_nanman_first_end.png",
+      "max_distance": 0.088
+    },
+    "g170_xiang_display_bagua_prompt": {
+      "region": [
+        0.3375,
+        0.712037037037037,
+        0.5932291666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage170/xiang_display_bagua_prompt.png",
+      "max_distance": 0.095
+    },
+    "g170_xiangchong_defeated": {
+      "region": [
+        0.30625,
+        0.0962962962962963,
+        0.3697916666666667,
+        0.2574074074074074
+      ],
+      "template": "ui/stage170/xiangchong_defeated.png",
+      "max_distance": 0.062
+    },
+    "g170_xiangchong_dying": {
+      "region": [
+        0.3614583333333333,
+        0.7129629629629629,
+        0.41354166666666664,
+        0.7444444444444445
+      ],
+      "template": "ui/stage170/xiangchong_dying.png",
+      "max_distance": 0.072
+    },
+    "g170_xiangchong_fire_target": {
+      "region": [
+        0.2838541666666667,
+        0.05555555555555555,
+        0.38958333333333334,
+        0.22870370370370371
+      ],
+      "template": "ui/stage170/xiangchong_fire_target.png",
+      "max_distance": 0.155
+    },
+    "g170_xiangchong_selected": {
+      "region": [
+        0.2682291666666667,
+        0.3277777777777778,
+        0.3953125,
+        0.35185185185185186
+      ],
+      "selected_glow": 0.09
+    },
+    "g170_xiangchong_target": {
+      "region": [
+        0.2796875,
+        0.03518518518518519,
+        0.38385416666666666,
+        0.2324074074074074
+      ],
+      "template": "ui/stage170/xiangchong_target.png",
+      "max_distance": 0.15
+    },
+    "g170_xiangchong_target_native_0231": {
+      "region": [
+        0.290625,
+        0.040740740740740744,
+        0.31979166666666664,
+        0.1425925925925926
+      ],
+      "template": "ui/stage170/g170_xiangchong_target_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g170_xiangchong_unselected": {
+      "region": [
+        0.2682291666666667,
+        0.3277777777777778,
+        0.3953125,
+        0.35185185185185186
+      ],
+      "unselected_glow": 0.09
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage170/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_100123_bedd84",
+        "frame": "futong_dying_cancel.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "取消SP傅肜的杀，保留♦2闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g170_native_futong_dodge_prompt",
+        "g170_first_dodge_slot_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g170_first_slash_response",
+          "g170_diamond2_dodge_raised"
+        ]
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g170_club_a_duel_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选第六槽♣A决斗",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 6,
+        "count": 6
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g170_native_duel_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g170_club_a_duel_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g170_native_duel_select_prompt",
+          "g170_native_duel_slot_raised",
+          "g170_xiangchong_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g170_native_duel_select_prompt",
+          "g170_native_duel_slot_raised",
+          "g170_xiangchong_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "给决斗指定左上向宠",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.3338541666666667,
+        0.15555555555555556
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g170_native_duel_select_prompt",
+        "g170_native_duel_slot_raised",
+        "g170_xiangchong_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g170_club_a_duel_raised",
+          "g170_xiangchong_target"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g170_club_a_duel_raised",
+          "g170_xiangchong_target_native_0231"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g170_native_duel_select_prompt",
+          "g170_native_duel_slot_raised",
+          "g170_xiangchong_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g170_club_a_duel_target_selected",
+          "g170_xiangchong_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对向宠使用♣A决斗",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g170_native_duel_select_prompt",
+        "g170_native_duel_slot_raised",
+        "g170_xiangchong_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g170_club_a_duel_target_selected",
+          "g170_xiangchong_selected"
+        ]
+      ]
+    },
+    {
+      "label": "将♣2杀拖给最左SP傅肜",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "end": [
+          0.1359375,
+          0.22685185185185186
+        ],
+        "milliseconds": 330,
+        "hand_slot": {
+          "slot": 4,
+          "count": 5
+        }
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g170_native_club2_slot_ready",
+        "g170_native_sixth_slot_empty"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g170_club2_slash_ready",
+          "g170_futong_slash_target",
+          "g170_sixth_hand_slot_empty"
+        ],
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g170_club2_slash_ready",
+          "g170_futong_slash_target_live0614c",
+          "g170_sixth_hand_slot_empty_live0614c"
+        ]
+      ]
+    },
+    {
+      "label": "两张梅花牌后结束出牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_idle",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g170_spade_k_nanman_first_end",
+        "g170_first_end_phase_hand"
+      ]
+    },
+    {
+      "label": "第一次精策选择确定",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g170_jingce_offer",
+        "g170_first_jingce_hand"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g170_heart2_fire_ready",
+        "g170_club_q_borrow_bonus_draw"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "将♥2火攻拖给左上向宠",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.4140625,
+          0.875
+        ],
+        "end": [
+          0.3338541666666667,
+          0.15555555555555556
+        ],
+        "milliseconds": 330
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g170_heart2_fire_ready",
+        "g170_club_q_borrow_bonus_draw",
+        "g170_xiangchong_fire_target"
+      ]
+    },
+    {
+      "label": "选♣Q借刀杀人作为火攻弃牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g170_club_q_borrow_fire_cost",
+      "expect": [
+        "battle_disabled_confirm",
+        "g170_xiang_display_bagua_prompt",
+        "g170_club_q_borrow_fire_cost"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g170_xiang_display_bagua_prompt",
+        "g170_club_q_borrow_raised"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃♣Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g170_xiang_display_bagua_prompt",
+        "g170_club_q_borrow_raised"
+      ]
+    },
+    {
+      "label": "选第五槽♣3杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 5,
+        "count": 6
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g170_club3_slash_ready_fixed_slot"
+      ]
+    },
+    {
+      "label": "指定最左SP傅肜",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.18802083333333333,
+        0.2601851851851852
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g170_native_club3_slot_raised",
+        "g170_native_futong_crossed_swords",
+        "g170_native_futong_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g170_native_club3_slot_raised",
+          "g170_native_futong_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♣3杀打SP傅肜",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g170_native_club3_slot_raised",
+        "g170_native_futong_selected"
+      ]
+    },
+    {
+      "label": "烈斥弃牌选择首槽♦2闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 5
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g170_liechi_discard_prompt",
+        "g170_diamond2_dodge_liechi_ready_fixed_slot"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g170_liechi_discard_prompt",
+        "g170_diamond2_dodge_liechi_raised"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认因烈斥弃♦2闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g170_liechi_discard_prompt",
+        "g170_diamond2_dodge_liechi_raised_fixed_slot"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g170_futong_dying",
+          "guide_cancel"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取消SP傅肜濒死求桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g170_futong_dying"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g170_futong_defeated",
+        "g170_heart_q_dismantle_end"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "结束观微的额外出牌阶段",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_idle",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g170_futong_defeated",
+        "g170_heart_q_dismantle_end"
+      ]
+    },
+    {
+      "label": "第二次精策选择取消",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g170_jingce_offer",
+        "g170_second_jingce_hand",
+        "g170_futong_defeated"
+      ],
+      "skip_if": [
+        "g170_discard_phase",
+        "g170_spade5_shadow_horse_discard"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "弃牌阶段先选♠5绝影",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4
+      },
+      "expect": [
+        "g170_discard_phase",
+        "g170_spade5_shadow_horse_discard_fixed_slot",
+        "g170_futong_defeated"
+      ]
+    },
+    {
+      "label": "再选♥Q过河拆桥",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 4
+      },
+      "expect": [
+        "g170_discard_phase",
+        "g170_spade5_shadow_horse_raised_fixed_slot",
+        "g170_heart_q_dismantle_discard_fixed_slot"
+      ]
+    },
+    {
+      "label": "提交两张弃牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g170_glowing_discard",
+      "expect": [
+        "g170_glowing_discard",
+        "g170_discard_phase",
+        "g170_heart_q_dismantle_raised_fixed_slot",
+        "g170_spade5_shadow_horse_both_raised_fixed_slot"
+      ]
+    },
+    {
+      "label": "潘濬击中后取消向宠求桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g170_xiangchong_dying",
+        "g170_panjun_final_fire_slash"
+      ],
+      "skip_if": [
+        "g170_futong_defeated",
+        "g170_xiangchong_defeated"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [],
+  "status": "replay_ready"
+}

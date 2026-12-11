@@ -1,0 +1,997 @@
+{
+  "stage": 201,
+  "title": "万里奔袭",
+  "source": "https://www.bilibili.com/video/BV1P5XhBfEm7/?p=1",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g201_benxi_offer": {
+      "region": [
+        0.359375,
+        0.712963,
+        0.6458333,
+        0.7472222
+      ],
+      "template": "ui/stage201/benxi_offer.png",
+      "max_distance": 0.11
+    },
+    "g201_caozhen_dead": {
+      "region": [
+        0.8807292,
+        0.2555556,
+        0.9166667,
+        0.4675926
+      ],
+      "template": "ui/stage201/caozhen_dead.png",
+      "max_distance": 0.152
+    },
+    "g201_caozhen_dying": {
+      "region": [
+        0.3630208,
+        0.712963,
+        0.4114583,
+        0.7472222
+      ],
+      "template": "ui/stage201/caozhen_dying.png",
+      "max_distance": 0.079
+    },
+    "g201_caozhen_name": {
+      "region": [
+        0.8645833333333334,
+        0.23333333333333334,
+        0.8932291666666666,
+        0.32037037037037036
+      ],
+      "template": "ui/stage201/g201_caozhen_name_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g201_caozhen_selected": {
+      "region": [
+        0.8541666666666666,
+        0.5259259259259259,
+        0.9505208333333334,
+        0.5546296296296296
+      ],
+      "selected_glow": 0.085
+    },
+    "g201_crossbow_dA_raised": {
+      "region": [
+        0.1734375,
+        0.7509259,
+        0.2520833,
+        0.8268519
+      ],
+      "template": "ui/stage201/crossbow_dA_raised.png",
+      "max_distance": 0.073
+    },
+    "g201_crossbow_dA_raised_step2_0231": {
+      "region": [
+        0.17395833333333333,
+        0.7398148148148148,
+        0.2640625,
+        0.8175925925925925
+      ],
+      "template": "ui/stage201/g201_crossbow_dA_raised_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g201_crossbow_dA_ready": {
+      "region": [
+        0.1734375,
+        0.762963,
+        0.2520833,
+        0.8388889
+      ],
+      "template": "ui/stage201/crossbow_dA_ready.png",
+      "max_distance": 0.073
+    },
+    "g201_crossbow_equipped": {
+      "region": [
+        0.8239583,
+        0.8935185,
+        0.91875,
+        0.9314815
+      ],
+      "template": "ui/stage201/crossbow_equipped.png",
+      "max_distance": 0.14
+    },
+    "g201_crossbow_equipped_live0614d": {
+      "region": [
+        0.8958333333333334,
+        0.8462962962962963,
+        0.9994791666666667,
+        0.9037037037037037
+      ],
+      "template": "ui/stage201/g201_crossbow_equipped_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g201_duel_dA_dark": {
+      "region": [
+        0.075,
+        0.762963,
+        0.1536458,
+        0.8388889
+      ],
+      "template": "ui/stage201/duel_dA_dark.png",
+      "max_distance": 0.073
+    },
+    "g201_fire_h4_raised": {
+      "region": [
+        0.07291666666666667,
+        0.7416666666666667,
+        0.16302083333333334,
+        0.8175925925925925
+      ],
+      "template": "ui/stage201/g201_fire_h4_raised_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g201_fire_h4_ready": {
+      "region": [
+        0.075,
+        0.762963,
+        0.1536458,
+        0.8388889
+      ],
+      "template": "ui/stage201/fire_h4_ready.png",
+      "max_distance": 0.073
+    },
+    "g201_fire_h4_right": {
+      "region": [
+        0.075,
+        0.7509259,
+        0.1536458,
+        0.8268519
+      ],
+      "template": "ui/stage201/fire_h4_right.png",
+      "max_distance": 0.073
+    },
+    "g201_no_hand_after_c2": {
+      "region": [
+        0.0739583,
+        0.8074074,
+        0.1541667,
+        0.9425926
+      ],
+      "template": "ui/stage201/no_hand_after_c2.png",
+      "max_distance": 0.105
+    },
+    "g201_rescue_prompt": {
+      "region": [
+        0.353125,
+        0.712963,
+        0.4244792,
+        0.7472222
+      ],
+      "template": "ui/stage201/rescue_prompt.png",
+      "max_distance": 0.088
+    },
+    "g201_simayi_name": {
+      "region": [
+        0.4411458,
+        0.0694444,
+        0.4588542,
+        0.1574074
+      ],
+      "template": "ui/stage201/simayi_name.png",
+      "max_distance": 0.125
+    },
+    "g201_simayi_selected": {
+      "region": [
+        0.42083333333333334,
+        0.12222222222222222,
+        0.4375,
+        0.24074074074074073
+      ],
+      "selected_glow": 0.095
+    },
+    "g201_slash_c2_dark": {
+      "region": [
+        0.075,
+        0.762963,
+        0.1536458,
+        0.8388889
+      ],
+      "template": "ui/stage201/slash_c2_dark.png",
+      "max_distance": 0.073
+    },
+    "g201_slash_c2_raised": {
+      "region": [
+        0.075,
+        0.7509259,
+        0.1536458,
+        0.8268519
+      ],
+      "template": "ui/stage201/slash_c2_raised.png",
+      "max_distance": 0.073
+    },
+    "g201_slash_c2_rank_raised": {
+      "region": [
+        0.0765625,
+        0.7518519,
+        0.0895833,
+        0.787963
+      ],
+      "template": "ui/stage201/slash_c2_rank_raised.png",
+      "max_distance": 0.045
+    },
+    "g201_slash_c2_rank_ready": {
+      "region": [
+        0.0760417,
+        0.762963,
+        0.0895833,
+        0.7972222
+      ],
+      "template": "ui/stage201/slash_c2_rank_ready.png",
+      "max_distance": 0.051
+    },
+    "g201_slash_c2_ready": {
+      "region": [
+        0.075,
+        0.762963,
+        0.1536458,
+        0.8388889
+      ],
+      "template": "ui/stage201/slash_c2_ready.png",
+      "max_distance": 0.073
+    },
+    "g201_slash_c2_zhanghe": {
+      "region": [
+        0.075,
+        0.7509259,
+        0.1536458,
+        0.8268519
+      ],
+      "template": "ui/stage201/slash_c2_zhanghe.png",
+      "max_distance": 0.073
+    },
+    "g201_slash_d6_raised": {
+      "region": [
+        0.075,
+        0.7481481,
+        0.1536458,
+        0.8240741
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.073
+    },
+    "g201_slash_d6_rank_raised": {
+      "region": [
+        0.0765625,
+        0.7518519,
+        0.0895833,
+        0.787963
+      ],
+      "template": "ui/stage201/slash_d6_rank_raised.png",
+      "max_distance": 0.057
+    },
+    "g201_slash_d6_rank_ready": {
+      "region": [
+        0.0760417,
+        0.762963,
+        0.0895833,
+        0.7972222
+      ],
+      "template": "ui/stage201/slash_d6_rank_ready.png",
+      "max_distance": 0.053
+    },
+    "g201_slash_d6_rank_ready_live0614d": {
+      "region": [
+        0.0734375,
+        0.7611111111111111,
+        0.10364583333333334,
+        0.8425925925925926
+      ],
+      "template": "ui/stage201/g201_slash_d6_rank_ready_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g201_slash_d6_ready": {
+      "region": [
+        0.075,
+        0.7638889,
+        0.1536458,
+        0.8398148
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.073
+    },
+    "g201_slash_d6_zhanghe": {
+      "region": [
+        0.075,
+        0.7481481,
+        0.1536458,
+        0.8240741
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.073
+    },
+    "g201_slash_d7_raised": {
+      "region": [
+        0.075,
+        0.7509259,
+        0.1536458,
+        0.8268519
+      ],
+      "template": "ui/stage201/slash_d7_raised.png",
+      "max_distance": 0.073
+    },
+    "g201_slash_d7_rank_raised": {
+      "region": [
+        0.0765625,
+        0.7518519,
+        0.0895833,
+        0.787963
+      ],
+      "template": "ui/stage201/slash_d7_rank_raised.png",
+      "max_distance": 0.054
+    },
+    "g201_slash_d7_ready": {
+      "region": [
+        0.075,
+        0.762963,
+        0.1536458,
+        0.8388889
+      ],
+      "template": "ui/stage201/slash_d7_ready.png",
+      "max_distance": 0.073
+    },
+    "g201_slash_d7_zhanghe": {
+      "region": [
+        0.075,
+        0.7509259,
+        0.1536458,
+        0.8268519
+      ],
+      "template": "ui/stage201/slash_d7_zhanghe.png",
+      "max_distance": 0.073
+    },
+    "g201_slash_d8_ready": {
+      "region": [
+        0.075,
+        0.762963,
+        0.1536458,
+        0.8388889
+      ],
+      "template": "ui/stage201/slash_d8_ready.png",
+      "max_distance": 0.073
+    },
+    "g201_slash_target": {
+      "region": [
+        0.3630208,
+        0.712963,
+        0.6489583,
+        0.7472222
+      ],
+      "template": "ui/stage201/slash_target.png",
+      "max_distance": 0.11
+    },
+    "g201_wine_d9_raised": {
+      "region": [
+        0.075,
+        0.7509259,
+        0.1536458,
+        0.8268519
+      ],
+      "template": "ui/stage201/wine_d9_raised.png",
+      "max_distance": 0.073
+    },
+    "g201_wine_d9_ready": {
+      "region": [
+        0.075,
+        0.762963,
+        0.1536458,
+        0.8388889
+      ],
+      "template": "ui/stage201/wine_d9_ready.png",
+      "max_distance": 0.073
+    },
+    "g201_zhanghe_dead": {
+      "region": [
+        0.1,
+        0.2546296,
+        0.1390625,
+        0.487963
+      ],
+      "template": "ui/stage201/zhanghe_dead.png",
+      "max_distance": 0.15
+    },
+    "g201_zhanghe_dying": {
+      "region": [
+        0.3630208,
+        0.712963,
+        0.4114583,
+        0.7472222
+      ],
+      "template": "ui/stage201/zhanghe_dying.png",
+      "max_distance": 0.08
+    },
+    "g201_zhanghe_name": {
+      "region": [
+        0.1229167,
+        0.5416667,
+        0.1458333,
+        0.5694444
+      ],
+      "template": "ui/stage201/zhanghe_name.png",
+      "max_distance": 0.14
+    },
+    "g201_zhanghe_selected": {
+      "region": [
+        0.09479166666666666,
+        0.5259259259259259,
+        0.19375,
+        0.5527777777777778
+      ],
+      "selected_glow": 0.081
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选首槽红桃4火杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.1143229,
+        0.80092595
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 1,
+        "label": "选首槽红桃4火杀",
+        "count": 4,
+        "slot": 1,
+        "card": "♥4火杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g201_fire_h4_ready"
+      ]
+    },
+    {
+      "label": "红桃4火杀选择最右曹真",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.8911458333333333,
+        0.3768518518518518
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g201_caozhen_name",
+        "g201_fire_h4_raised",
+        "g201_fire_h4_right"
+      ]
+    },
+    {
+      "label": "红桃4火杀对曹真，核对右侧选中后确认",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g201_caozhen_selected"
+      ],
+      "auxiliary": [
+        "g201_fire_h4_right"
+      ]
+    },
+    {
+      "label": "选择方块A诸葛连弩",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.21276040000000002,
+        0.80092595
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 4,
+        "label": "选择方块A诸葛连弩",
+        "count": 3,
+        "slot": 2,
+        "card": "♦A诸葛连弩",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g201_crossbow_dA_ready"
+      ]
+    },
+    {
+      "label": "确认使用方块A诸葛连弩",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g201_crossbow_dA_raised",
+        "g201_crossbow_dA_raised_step2_0231"
+      ]
+    },
+    {
+      "label": "连弩到位后选择方块6杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.1143229,
+        0.80185185
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 6,
+        "label": "连弩到位后选择方块6杀",
+        "count": 2,
+        "slot": 1,
+        "card": "♦6杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g201_crossbow_equipped",
+        "g201_slash_d6_rank_ready",
+        "g201_crossbow_equipped_live0614d",
+        "g201_slash_d6_rank_ready_live0614d",
+        "g201_slash_d6_ready"
+      ]
+    },
+    {
+      "label": "先选左侧张郃为方块6杀的初始目标",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.13020833333333334,
+        0.3787037037037037
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g201_slash_target",
+        "g201_zhanghe_name",
+        "g201_slash_d6_zhanghe",
+        "g201_slash_d6_raised",
+        "g201_slash_d6_rank_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g201_caozhen_selected"
+        ]
+      ]
+    },
+    {
+      "label": "方块6杀初始目标已切为最左张郃后确认",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g201_zhanghe_selected"
+      ],
+      "auxiliary": [
+        "g201_slash_target",
+        "g201_slash_d6_zhanghe",
+        "g201_slash_d6_rank_raised"
+      ]
+    },
+    {
+      "label": "奔袭追加点最右曹真",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.8916666666666667,
+        0.38333333333333336
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g201_benxi_offer",
+        "g201_caozhen_name",
+        "g201_slash_c2_dark"
+      ]
+    },
+    {
+      "label": "核对追加曹真和手里保留梅花2杀后确认奔袭",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g201_caozhen_selected"
+      ],
+      "auxiliary": [
+        "g201_benxi_offer",
+        "g201_slash_c2_dark"
+      ]
+    },
+    {
+      "label": "选择梅花2杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.1143229,
+        0.80092595
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 11,
+        "label": "选择梅花2杀",
+        "count": 1,
+        "slot": 1,
+        "card": "♠2杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g201_slash_c2_rank_ready",
+        "g201_slash_c2_ready"
+      ]
+    },
+    {
+      "label": "梅花2杀初始目标为左侧张郃",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.13020833333333334,
+        0.37962962962962965
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g201_slash_target",
+        "g201_zhanghe_name",
+        "g201_slash_c2_raised",
+        "g201_slash_c2_rank_raised",
+        "g201_slash_c2_zhanghe"
+      ]
+    },
+    {
+      "label": "确认梅花2杀先指定最左张郃",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g201_zhanghe_selected"
+      ],
+      "auxiliary": [
+        "g201_slash_target",
+        "g201_slash_c2_zhanghe",
+        "g201_slash_c2_rank_raised"
+      ]
+    },
+    {
+      "label": "第二次奔袭仍追加最右曹真",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.8911458333333333,
+        0.37962962962962965
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g201_benxi_offer",
+        "g201_caozhen_name",
+        "g201_no_hand_after_c2"
+      ]
+    },
+    {
+      "label": "确认第二次奔袭追加曹真",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g201_caozhen_selected"
+      ],
+      "auxiliary": [
+        "g201_benxi_offer",
+        "g201_no_hand_after_c2"
+      ]
+    },
+    {
+      "label": "取消曹真求桃，等待获得酒、杀和决斗",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g201_caozhen_dying",
+        "g201_wine_d9_ready"
+      ]
+    },
+    {
+      "label": "选择方块9酒",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.1143229,
+        0.80092595
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 17,
+        "label": "选择方块9酒",
+        "count": 3,
+        "slot": 1,
+        "card": "♦9酒",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g201_wine_d9_ready"
+      ]
+    },
+    {
+      "label": "确认使用方块9酒",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g201_wine_d9_raised"
+      ]
+    },
+    {
+      "label": "饮酒后选择方块7杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.1143229,
+        0.80092595
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 19,
+        "label": "饮酒后选择方块7杀",
+        "count": 2,
+        "slot": 1,
+        "card": "♦7杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g201_slash_d7_ready"
+      ]
+    },
+    {
+      "label": "酒杀先选左侧张郃",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.13020833333333334,
+        0.37962962962962965
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g201_slash_target",
+        "g201_zhanghe_name",
+        "g201_slash_d7_raised",
+        "g201_slash_d7_rank_raised",
+        "g201_slash_d7_zhanghe"
+      ]
+    },
+    {
+      "label": "确认酒杀初始目标张郃",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g201_zhanghe_selected"
+      ],
+      "auxiliary": [
+        "g201_slash_target",
+        "g201_slash_d7_zhanghe",
+        "g201_slash_d7_rank_raised"
+      ]
+    },
+    {
+      "label": "曹真已阵亡，奔袭自动选中正上司马懿后确认",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g201_simayi_selected"
+      ],
+      "auxiliary": [
+        "g201_benxi_offer",
+        "g201_duel_dA_dark"
+      ]
+    },
+    {
+      "label": "司马懿反馈取走决斗后取消张郃求桃",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g201_zhanghe_dying",
+        "g201_slash_d8_ready",
+        "g201_caozhen_dead",
+        "g201_zhanghe_dead"
+      ]
+    },
+    {
+      "label": "将已核对的手牌拖到已知合法角色",
+      "timeout": 12,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.1143229,
+          0.80092595
+        ],
+        "end": [
+          0.49895833333333334,
+          0.18796296296296297
+        ],
+        "milliseconds": 350
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 24,
+        "label": "将已核对的手牌拖到已知合法角色",
+        "count": 3,
+        "slot": 1,
+        "card": "♦8杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "fixed_hand_slot": {
+        "count": 3,
+        "slot": 1
+      },
+      "auxiliary": [
+        "g201_caozhen_dead",
+        "g201_zhanghe_dead",
+        "g201_simayi_name",
+        "g201_slash_d8_ready"
+      ]
+    },
+    {
+      "label": "取消司马懿求桃",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "prefer_skip": true,
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "auxiliary": [
+        "g201_rescue_prompt"
+      ]
+    }
+  ]
+}

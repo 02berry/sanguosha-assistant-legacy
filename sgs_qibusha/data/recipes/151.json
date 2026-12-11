@@ -1,0 +1,2742 @@
+{
+  "stage": 151,
+  "title": "鄢陵自守",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1wqXTBdEpW/?p=1",
+  "locators": {
+    "g151_arrow_2_2_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g151_arrow_2_2_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g151_arrow_next_hand_slot_empty": {
+      "region": [
+        0.28177083333333336,
+        0.762962962962963,
+        0.35,
+        0.774074074074074
+      ],
+      "max_brightness": 0.6
+    },
+    "g151_arrows_on_table_late_phase_prompt": {
+      "region": [
+        0.47760416666666666,
+        0.4,
+        0.5203125,
+        0.5055555555555555
+      ],
+      "template": "ui/stage151/g151_arrows_on_table_late_phase_prompt.png",
+      "max_distance": 0.094
+    },
+    "g151_arrows_play_prompt": {
+      "region": [
+        0.2984375,
+        0.7092592592592593,
+        0.7020833333333333,
+        0.7435185185185185
+      ],
+      "template": "ui/stage151/arrows_play_prompt.png",
+      "max_distance": 0.073
+    },
+    "g151_caopi_defeated": {
+      "region": [
+        0.6348958333333333,
+        0.06111111111111111,
+        0.7114583333333333,
+        0.30462962962962964
+      ],
+      "template": "ui/stage151/caopi_defeated.png",
+      "max_distance": 0.075
+    },
+    "g151_caopi_defeated_late_phase_prompt": {
+      "region": [
+        0.6348958333333333,
+        0.06111111111111111,
+        0.7114583333333333,
+        0.30462962962962964
+      ],
+      "template": "ui/stage151/g151_caopi_defeated_late_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g151_caopi_dying_late_phase_prompt": {
+      "region": [
+        0.6375,
+        0.10092592592592593,
+        0.675,
+        0.21666666666666667
+      ],
+      "template": "ui/stage151/g151_caopi_dying_late_phase_prompt.png",
+      "max_distance": 0.13
+    },
+    "g151_caopi_late_unselected": {
+      "region": [
+        0.7286458333333333,
+        0.08703703703703704,
+        0.7348958333333333,
+        0.30277777777777776
+      ],
+      "unselected_glow": 0.135
+    },
+    "g151_caopi_save_prompt_late_phase_prompt": {
+      "region": [
+        0.36041666666666666,
+        0.7092592592592593,
+        0.640625,
+        0.7435185185185185
+      ],
+      "template": "ui/stage151/g151_caopi_save_prompt_late_phase_prompt.png",
+      "max_distance": 0.073
+    },
+    "g151_caopi_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.61875,
+          0.10555555555555556,
+          0.675,
+          0.2361111111111111
+        ]
+      }
+    },
+    "g151_caopi_selected": {
+      "region": [
+        0.7286458333333333,
+        0.08703703703703704,
+        0.7348958333333333,
+        0.30277777777777776
+      ],
+      "selected_glow": 0.135
+    },
+    "g151_caozhi_arrows_save_prompt_late_phase_prompt": {
+      "region": [
+        0.36041666666666666,
+        0.7092592592592593,
+        0.640625,
+        0.7435185185185185
+      ],
+      "template": "ui/stage151/g151_caozhi_arrows_save_prompt_late_phase_prompt.png",
+      "max_distance": 0.073
+    },
+    "g151_caozhi_defeated": {
+      "region": [
+        0.06197916666666667,
+        0.2564814814814815,
+        0.15833333333333333,
+        0.5148148148148148
+      ],
+      "template": "ui/stage151/caozhi_defeated.png",
+      "max_distance": 0.112
+    },
+    "g151_caozhi_dying_flipped_late_phase_prompt": {
+      "region": [
+        0.07760416666666667,
+        0.2953703703703704,
+        0.11770833333333333,
+        0.41574074074074074
+      ],
+      "template": "ui/stage151/official_d7769cd56f74cc7344866953.png",
+      "max_distance": 0.12,
+      "reference_capture": {
+        "run": "20261203_062015_f5d892",
+        "frame": "caozhi_rescue_arrows_final.png"
+      }
+    },
+    "g151_caozhi_dying_late_phase_prompt": {
+      "region": [
+        0.08177083333333333,
+        0.29907407407407405,
+        0.11875,
+        0.41574074074074074
+      ],
+      "template": "ui/stage151/g151_caozhi_dying_late_phase_prompt.png",
+      "max_distance": 0.105
+    },
+    "g151_caozhi_late_unselected": {
+      "region": [
+        0.041666666666666664,
+        0.25925925925925924,
+        0.04739583333333333,
+        0.5
+      ],
+      "unselected_glow": 0.125
+    },
+    "g151_caozhi_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.08385416666666666,
+          0.2972222222222222,
+          0.13697916666666668,
+          0.4212962962962963
+        ]
+      }
+    },
+    "g151_caozhi_selected": {
+      "region": [
+        0.041666666666666664,
+        0.25925925925925924,
+        0.04739583333333333,
+        0.5
+      ],
+      "selected_glow": 0.125
+    },
+    "g151_caozhi_south_save_prompt_late_phase_prompt": {
+      "region": [
+        0.36041666666666666,
+        0.7092592592592593,
+        0.640625,
+        0.7435185185185185
+      ],
+      "template": "ui/stage151/g151_caozhi_south_save_prompt_late_phase_prompt.png",
+      "max_distance": 0.073
+    },
+    "g151_club7_south_selected_phase_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3489583333333333,
+        0.8240740740740741
+      ],
+      "template": "ui/stage151/g151_club7_south_selected_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_club7_south_selected_video_phase_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.75,
+        0.3489583333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage151/g151_club7_south_selected_video_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_d6_to_caopi_2_3_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g151_d6_to_caopi_2_3_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g151_diamond3_steal_ready_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7657407407407407,
+        0.25052083333333336,
+        0.8416666666666667
+      ],
+      "template": "ui/stage151/g151_diamond3_steal_ready_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_diamond6_slash_ready": {
+      "region": [
+        0.17239583333333333,
+        0.7638888888888888,
+        0.25052083333333336,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.077
+    },
+    "g151_diamond6_slash_ready_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7638888888888888,
+        0.25052083333333336,
+        0.8398148148148148
+      ],
+      "template": "ui/stage151/g151_diamond6_slash_ready_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_diamond6_slash_ready_video_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7657407407407407,
+        0.25052083333333336,
+        0.8416666666666667
+      ],
+      "template": "ui/stage151/g151_diamond6_slash_ready_video_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_diamond8_slash_ready_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7638888888888888,
+        0.25052083333333336,
+        0.8398148148148148
+      ],
+      "template": "ui/stage151/g151_diamond8_slash_ready_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_diamond8_slash_ready_video_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7657407407407407,
+        0.25052083333333336,
+        0.8416666666666667
+      ],
+      "template": "ui/stage151/g151_diamond8_slash_ready_video_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_diamond_a_duel_ready": {
+      "region": [
+        0.17239583333333333,
+        0.7638888888888888,
+        0.25052083333333336,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.077
+    },
+    "g151_diamond_a_duel_ready_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7638888888888888,
+        0.25052083333333336,
+        0.8398148148148148
+      ],
+      "template": "ui/stage151/g151_diamond_a_duel_ready_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_diamond_a_duel_ready_video_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7657407407407407,
+        0.25052083333333336,
+        0.8416666666666667
+      ],
+      "template": "ui/stage151/g151_diamond_a_duel_ready_video_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_diamond_q_peach_discarded_late_phase_prompt": {
+      "region": [
+        0.165625,
+        0.3194444444444444,
+        0.19895833333333332,
+        0.4
+      ],
+      "template": "ui/stage151/g151_diamond_q_peach_discarded_late_phase_prompt.png",
+      "max_distance": 0.12
+    },
+    "g151_diamond_q_peach_zone_late_phase_prompt": {
+      "region": [
+        0.1875,
+        0.2537037037037037,
+        0.2125,
+        0.325
+      ],
+      "template": "ui/stage151/g151_diamond_q_peach_zone_late_phase_prompt.png",
+      "max_distance": 0.081
+    },
+    "g151_dismantle_2_4_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g151_dismantle_2_4_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g151_dismantle_target_prompt": {
+      "region": [
+        0.35260416666666666,
+        0.7092592592592593,
+        0.6557291666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage151/dismantle_target_prompt.png",
+      "max_distance": 0.073
+    },
+    "g151_dismantle_zone_panel_late_phase_prompt": {
+      "region": [
+        0.42083333333333334,
+        0.16203703703703703,
+        0.5901041666666667,
+        0.21203703703703702
+      ],
+      "template": "ui/stage151/g151_dismantle_zone_panel_late_phase_prompt.png",
+      "max_distance": 0.073
+    },
+    "g151_drink_wine_prompt": {
+      "region": [
+        0.26979166666666665,
+        0.7092592592592593,
+        0.7447916666666666,
+        0.7435185185185185
+      ],
+      "template": "ui/stage151/drink_wine_prompt.png",
+      "max_distance": 0.073
+    },
+    "g151_duel_target_prompt": {
+      "region": [
+        0.27447916666666666,
+        0.7092592592592593,
+        0.7572916666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage151/duel_target_prompt.png",
+      "max_distance": 0.073
+    },
+    "g151_equip_blade_prompt": {
+      "region": [
+        0.296875,
+        0.7092592592592593,
+        0.6979166666666666,
+        0.7435185185185185
+      ],
+      "template": "ui/stage151/equip_blade_prompt.png",
+      "max_distance": 0.073
+    },
+    "g151_equip_green_dragon_prompt": {
+      "region": [
+        0.2869791666666667,
+        0.7092592592592593,
+        0.7041666666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage151/equip_green_dragon_prompt.png",
+      "max_distance": 0.073
+    },
+    "g151_equip_green_dragon_prompt_native_0231": {
+      "region": [
+        0.33645833333333336,
+        0.7166666666666667,
+        0.6208333333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage151/g151_equip_green_dragon_prompt_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g151_first_duel_2_5_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g151_first_duel_2_5_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g151_heart_a_arrows_ready": {
+      "region": [
+        0.17239583333333333,
+        0.7638888888888888,
+        0.25052083333333336,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_archers_heart_a.png",
+      "max_distance": 0.077
+    },
+    "g151_heart_a_arrows_ready_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7638888888888888,
+        0.25052083333333336,
+        0.8398148148148148
+      ],
+      "template": "ui/stage151/g151_heart_a_arrows_ready_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_heart_a_arrows_ready_video_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7657407407407407,
+        0.25052083333333336,
+        0.8416666666666667
+      ],
+      "template": "ui/stage151/g151_heart_a_arrows_ready_video_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_heart_a_arrows_selected_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7481481481481481,
+        0.25052083333333336,
+        0.8240740740740741
+      ],
+      "template": "ui/stage151/g151_heart_a_arrows_selected_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_heart_a_arrows_selected_video_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.75,
+        0.25052083333333336,
+        0.825925925925926
+      ],
+      "template": "ui/stage151/g151_heart_a_arrows_selected_video_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_heart_q_dismantle_ready_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7657407407407407,
+        0.25052083333333336,
+        0.8416666666666667
+      ],
+      "template": "ui/stage151/g151_heart_q_dismantle_ready_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_jiakui_defeated_late_phase_prompt": {
+      "region": [
+        0.9098958333333333,
+        0.2611111111111111,
+        0.9984375,
+        0.5018518518518519
+      ],
+      "template": "ui/stage151/g151_jiakui_defeated_late_phase_prompt.png",
+      "max_distance": 0.102
+    },
+    "g151_jiakui_dying": {
+      "region": [
+        0.9130208333333333,
+        0.2851851851851852,
+        0.9520833333333333,
+        0.4027777777777778
+      ],
+      "template": "ui/stage151/jiakui_dying.png",
+      "max_distance": 0.105
+    },
+    "g151_jiakui_rescue_table_diamond8_prompt": {
+      "region": [
+        0.459375,
+        0.4046296296296296,
+        0.475,
+        0.4675925925925926
+      ],
+      "template": "ui/stage151/g151_jiakui_rescue_table_diamond8_prompt.png",
+      "max_distance": 0.034
+    },
+    "g151_jiakui_save_prompt": {
+      "region": [
+        0.36041666666666666,
+        0.7092592592592593,
+        0.640625,
+        0.7435185185185185
+      ],
+      "template": "ui/stage151/jiakui_save_prompt.png",
+      "max_distance": 0.073
+    },
+    "g151_jiakui_selected": {
+      "region": [
+        0.8802083333333334,
+        0.5231481481481481,
+        0.9817708333333334,
+        0.5398148148148149
+      ],
+      "selected_glow": 0.1
+    },
+    "g151_jiakui_unselected": {
+      "region": [
+        0.8802083333333334,
+        0.5231481481481481,
+        0.9817708333333334,
+        0.5398148148148149
+      ],
+      "unselected_glow": 0.1
+    },
+    "g151_jiangchi_less": {
+      "region": [
+        0.5177083333333333,
+        0.6175925925925926,
+        0.7166666666666667,
+        0.687962962962963
+      ],
+      "template": "ui/stage151/jiangchi_less.png",
+      "max_distance": 0.075
+    },
+    "g151_jiangchi_more": {
+      "region": [
+        0.2864583333333333,
+        0.6175925925925926,
+        0.4786458333333333,
+        0.687962962962963
+      ],
+      "template": "ui/stage151/jiangchi_more.png",
+      "max_distance": 0.075
+    },
+    "g151_jiangchi_offer": {
+      "region": [
+        0.3125,
+        0.7166666666666667,
+        0.4869791666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage149/g149_jiangchi_offer_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g151_just_played_wine_phase_prompt": {
+      "region": [
+        0.5026041666666666,
+        0.3990740740740741,
+        0.5375,
+        0.487962962962963
+      ],
+      "template": "ui/stage151/g151_just_played_wine_phase_prompt.png",
+      "max_distance": 0.097
+    },
+    "g151_mvp": {
+      "region": [
+        0.5286458333333334,
+        0.22777777777777777,
+        0.8635416666666667,
+        0.38796296296296295
+      ],
+      "template": "ui/stage151/mvp.png",
+      "max_distance": 0.13
+    },
+    "g151_native_caopi_defeated_prompt": {
+      "region": [
+        0.6145833333333334,
+        0.062037037037037036,
+        0.6895833333333333,
+        0.3
+      ],
+      "template": "ui/stage151/g151_native_caopi_defeated_prompt.png",
+      "max_distance": 0.09
+    },
+    "g151_native_caopi_selected": {
+      "region": [
+        0.7,
+        0.10185185185185185,
+        0.7135416666666666,
+        0.28888888888888886
+      ],
+      "selected_glow": 0.11
+    },
+    "g151_native_caopi_unselected": {
+      "region": [
+        0.7,
+        0.10185185185185185,
+        0.7135416666666666,
+        0.28888888888888886
+      ],
+      "unselected_glow": 0.11
+    },
+    "g151_native_dismantle_picker_title": {
+      "region": [
+        0.4244791666666667,
+        0.15925925925925927,
+        0.5760416666666667,
+        0.21296296296296297
+      ],
+      "template": "ui/stage151/g151_native_dismantle_picker_title.png",
+      "max_distance": 0.08
+    },
+    "g151_native_dismantle_target_phase_prompt": {
+      "region": [
+        0.5109375,
+        0.7129629629629629,
+        0.6296875,
+        0.7425925925925926
+      ],
+      "template": "ui/stage151/g151_native_dismantle_target_phase_prompt.png",
+      "max_distance": 0.105
+    },
+    "g151_native_duel_target_phase_prompt": {
+      "region": [
+        0.27239583333333334,
+        0.7129629629629629,
+        0.3927083333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage151/g151_native_duel_target_phase_prompt.png",
+      "max_distance": 0.1
+    },
+    "g151_native_final_arrows_prompt": {
+      "region": [
+        0.46145833333333336,
+        0.4027777777777778,
+        0.5375,
+        0.4564814814814815
+      ],
+      "template": "ui/stage151/official_e4e0b9eda39ba201fa4454ab.png",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "20261203_062015_f5d892",
+        "frame": "caozhi_rescue_arrows_final.png"
+      }
+    },
+    "g151_native_jiakui_defeated_prompt": {
+      "region": [
+        0.8973958333333333,
+        0.26296296296296295,
+        0.9671875,
+        0.49166666666666664
+      ],
+      "template": "ui/stage151/g151_native_jiakui_defeated_prompt.png",
+      "max_distance": 0.075
+    },
+    "g151_native_jiakui_dying_prompt": {
+      "region": [
+        0.3645833333333333,
+        0.7203703703703703,
+        0.6276041666666666,
+        0.7472222222222222
+      ],
+      "template": "ui/stage151/g151_native_jiakui_dying_prompt.png",
+      "max_distance": 0.075
+    },
+    "g151_native_jiakui_help_prompt": {
+      "region": [
+        0.9114583333333334,
+        0.30462962962962964,
+        0.9526041666666667,
+        0.40555555555555556
+      ],
+      "template": "ui/stage151/g151_native_jiakui_help_prompt.png",
+      "max_distance": 0.075
+    },
+    "g151_native_slash_target_phase_prompt": {
+      "region": [
+        0.509375,
+        0.7129629629629629,
+        0.6302083333333334,
+        0.7398148148148148
+      ],
+      "template": "ui/stage151/g151_native_slash_target_phase_prompt.png",
+      "max_distance": 0.105
+    },
+    "g151_native_steal_equipment_blade_prompt": {
+      "region": [
+        0.12864583333333332,
+        0.5120370370370371,
+        0.21875,
+        0.5657407407407408
+      ],
+      "template": "ui/stage151/g151_native_steal_equipment_blade_prompt.png",
+      "max_distance": 0.07
+    },
+    "g151_native_steal_equipment_weapon_occupied_prompt": {
+      "region": [
+        0.1359375,
+        0.575925925925926,
+        0.21354166666666666,
+        0.6388888888888888
+      ],
+      "template": "ui/stage151/g151_native_steal_equipment_weapon_occupied_prompt.png",
+      "max_distance": 0.07
+    },
+    "g151_native_zhongyou_defeated_prompt": {
+      "region": [
+        0.32916666666666666,
+        0.06944444444444445,
+        0.4041666666666667,
+        0.2953703703703704
+      ],
+      "template": "ui/stage151/official_89f06848d6c3e19de50d4dd1.png",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "20261203_062015_f5d892",
+        "frame": "caozhi_rescue_arrows_final.png"
+      }
+    },
+    "g151_second_duel_3_4_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g151_second_duel_fifth_slot_empty": {
+      "region": [
+        0.4786458333333333,
+        0.762962962962963,
+        0.5333333333333333,
+        0.774074074074074
+      ],
+      "max_brightness": 0.6
+    },
+    "g151_second_duel_fixed_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7657407407407407,
+        0.3489583333333333,
+        0.8416666666666667
+      ],
+      "template": "ui/stage151/g151_second_duel_fixed_ready.png",
+      "max_distance": 0.077,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 4,
+        "layout": "standard"
+      },
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ]
+    },
+    "g151_second_duel_fourth_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g151_second_slot_available": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g151_second_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g151_self_blade_discarded_late_phase_prompt": {
+      "region": [
+        0.5473958333333333,
+        0.4101851851851852,
+        0.5953125,
+        0.5111111111111111
+      ],
+      "template": "ui/stage151/g151_self_blade_discarded_late_phase_prompt.png",
+      "max_distance": 0.11
+    },
+    "g151_slash_target_prompt": {
+      "region": [
+        0.36041666666666666,
+        0.7092592592592593,
+        0.640625,
+        0.7435185185185185
+      ],
+      "template": "ui/stage151/slash_target_prompt.png",
+      "max_distance": 0.073
+    },
+    "g151_south_3_3_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g151_south_fixed_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7657407407407407,
+        0.3489583333333333,
+        0.8416666666666667
+      ],
+      "template": "ui/stage151/g151_south_fixed_ready.png",
+      "max_distance": 0.077,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ]
+    },
+    "g151_south_next_hand_slot_empty": {
+      "region": [
+        0.3802083333333333,
+        0.762962962962963,
+        0.4484375,
+        0.774074074074074
+      ],
+      "max_brightness": 0.6
+    },
+    "g151_south_on_table_late_phase_prompt": {
+      "region": [
+        0.4739583333333333,
+        0.4064814814814815,
+        0.5229166666666667,
+        0.5
+      ],
+      "template": "ui/stage151/g151_south_on_table_late_phase_prompt.png",
+      "max_distance": 0.09
+    },
+    "g151_south_play_prompt": {
+      "region": [
+        0.2765625,
+        0.7092592592592593,
+        0.6994791666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage151/south_play_prompt.png",
+      "max_distance": 0.073
+    },
+    "g151_south_spent_third_slot_late_phase_prompt": {
+      "region": [
+        0.28541666666666665,
+        0.8,
+        0.3416666666666667,
+        0.9111111111111111
+      ],
+      "template": "ui/stage151/g151_south_spent_third_slot_late_phase_prompt.png",
+      "max_distance": 0.085
+    },
+    "g151_spade3_wine_ready_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7657407407407407,
+        0.25052083333333336,
+        0.8416666666666667
+      ],
+      "template": "ui/stage151/g151_spade3_wine_ready_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_spade3_wine_selected_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.75,
+        0.25052083333333336,
+        0.825925925925926
+      ],
+      "template": "ui/stage151/g151_spade3_wine_selected_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_spade5_green_dragon_ready": {
+      "region": [
+        0.07395833333333333,
+        0.7657407407407407,
+        0.15208333333333332,
+        0.8416666666666667
+      ],
+      "template": "ui/stage151/spade5_green_dragon_ready.png",
+      "max_distance": 0.077
+    },
+    "g151_spade5_green_dragon_selected": {
+      "region": [
+        0.07395833333333333,
+        0.75,
+        0.15208333333333332,
+        0.825925925925926
+      ],
+      "template": "ui/stage151/spade5_green_dragon_selected.png",
+      "max_distance": 0.077
+    },
+    "g151_spade5_green_dragon_selected_native_0231": {
+      "region": [
+        0.071875,
+        0.7407407407407407,
+        0.16354166666666667,
+        0.8175925925925925
+      ],
+      "template": "ui/stage151/g151_spade5_green_dragon_selected_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g151_spade_a_blade_ready_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7638888888888888,
+        0.25052083333333336,
+        0.8398148148148148
+      ],
+      "template": "ui/stage151/g151_spade_a_blade_ready_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_spade_a_blade_ready_video_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7657407407407407,
+        0.25052083333333336,
+        0.8416666666666667
+      ],
+      "template": "ui/stage151/g151_spade_a_blade_ready_video_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_spade_a_blade_selected_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7481481481481481,
+        0.25052083333333336,
+        0.8240740740740741
+      ],
+      "template": "ui/stage151/g151_spade_a_blade_selected_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_spade_a_blade_selected_video_phase_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.75,
+        0.25052083333333336,
+        0.825925925925926
+      ],
+      "template": "ui/stage151/g151_spade_a_blade_selected_video_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g151_steal_equipment_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "g151_steal_equipment_spade_ace_rank_prompt": {
+      "region": [
+        0.1890625,
+        0.5074074074074074,
+        0.20833333333333334,
+        0.5657407407407408
+      ],
+      "template": "ui/stage151/g151_steal_equipment_spade_ace_rank_prompt.png",
+      "max_distance": 0.085
+    },
+    "g151_steal_equipment_zone_title": {
+      "region": [
+        0.42239583333333336,
+        0.16203703703703703,
+        0.5911458333333334,
+        0.2111111111111111
+      ],
+      "template": "ui/stage151/g151_steal_equipment_zone_title.png",
+      "max_distance": 0.076
+    },
+    "g151_steal_target_prompt": {
+      "region": [
+        0.315625,
+        0.7092592592592593,
+        0.703125,
+        0.7435185185185185
+      ],
+      "template": "ui/stage151/steal_target_prompt.png",
+      "max_distance": 0.073
+    },
+    "g151_steal_target_prompt_live0614b": {
+      "region": [
+        0.29322916666666665,
+        0.7157407407407408,
+        0.7166666666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage151/g151_steal_target_prompt_live0614b.png",
+      "max_distance": 0.084
+    },
+    "g151_weapon_area_ancient_blade_phase_prompt": {
+      "region": [
+        0.9286458333333333,
+        0.8935185185185185,
+        0.9973958333333334,
+        0.9212962962962963
+      ],
+      "template": "ui/stage151/g151_weapon_area_ancient_blade_phase_prompt.png",
+      "max_distance": 0.095
+    },
+    "g151_zhongyou_arrows_save_prompt_late_phase_prompt": {
+      "region": [
+        0.36041666666666666,
+        0.7092592592592593,
+        0.640625,
+        0.7435185185185185
+      ],
+      "template": "ui/stage151/g151_zhongyou_arrows_save_prompt_late_phase_prompt.png",
+      "max_distance": 0.073
+    },
+    "g151_zhongyou_defeated": {
+      "region": [
+        0.3046875,
+        0.06666666666666667,
+        0.37447916666666664,
+        0.3037037037037037
+      ],
+      "template": "ui/stage151/zhongyou_defeated.png",
+      "max_distance": 0.108
+    },
+    "g151_zhongyou_defeated_late_phase_prompt": {
+      "region": [
+        0.3046875,
+        0.06666666666666667,
+        0.37447916666666664,
+        0.3037037037037037
+      ],
+      "template": "ui/stage151/g151_zhongyou_defeated_late_phase_prompt.png",
+      "max_distance": 0.108
+    },
+    "g151_zhongyou_dying_late_phase_prompt": {
+      "region": [
+        0.3026041666666667,
+        0.1037037037037037,
+        0.3380208333333333,
+        0.22407407407407406
+      ],
+      "template": "ui/stage151/g151_zhongyou_dying_late_phase_prompt.png",
+      "max_distance": 0.109
+    },
+    "g151_zhongyou_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.3307291666666667,
+          0.1037037037037037,
+          0.384375,
+          0.23333333333333334
+        ]
+      }
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage151/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_062015_f5d892",
+        "frame": "caozhi_rescue_arrows_final.png"
+      }
+    },
+    "packed_unique_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "packed_unique_picker_first_full": {
+      "region": [
+        0.12864583333333332,
+        0.25,
+        0.21458333333333332,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.6
+    },
+    "packed_unique_picker_second_empty": {
+      "region": [
+        0.23020833333333332,
+        0.25,
+        0.31614583333333335,
+        0.2916666666666667
+      ],
+      "max_brightness": 0.48
+    }
+  },
+  "actions": [
+    {
+      "label": "将驰询问出现时确认发动",
+      "timeout": 25,
+      "settle": 0.09,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g151_jiangchi_offer"
+      ],
+      "skip_if": [
+        [
+          "g151_jiangchi_more",
+          "g151_jiangchi_less"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点击右项少摸牌且杀次数加一",
+      "timeout": 25,
+      "settle": 0.09,
+      "tap": [
+        0.6161458333333333,
+        0.6564814814814814
+      ],
+      "expect": [
+        "g151_jiangchi_more",
+        "g151_jiangchi_less"
+      ]
+    },
+    {
+      "label": "选择手牌中首槽黑桃5青龙偃月刀",
+      "timeout": 25,
+      "settle": 0.09,
+      "tap": "g151_spade5_green_dragon_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g151_spade5_green_dragon_ready"
+      ]
+    },
+    {
+      "label": "确认首槽黑桃5青龙偃月刀",
+      "timeout": 25,
+      "settle": 0.09,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g151_spade5_green_dragon_selected",
+        "g151_equip_green_dragon_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g151_spade5_green_dragon_selected_native_0231",
+          "g151_equip_green_dragon_prompt_native_0231"
+        ]
+      ]
+    },
+    {
+      "label": "选择手牌中第二槽方块3顺手牵羊",
+      "timeout": 25,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g151_second_slot_available",
+        "g151_diamond3_steal_ready_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_second_slot_selected",
+          "g151_steal_target_prompt_live0614b",
+          "g151_jiakui_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_second_slot_selected",
+          "g151_steal_target_prompt",
+          "g151_jiakui_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_slot_selected",
+          "g151_steal_target_prompt_live0614b",
+          "g151_jiakui_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_slot_selected",
+          "g151_steal_target_prompt",
+          "g151_jiakui_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选最右SP贾逵为第二槽方块3顺手牵羊目标",
+      "timeout": 25,
+      "settle": 0,
+      "tap": [
+        0.9333333333333333,
+        0.36944444444444446
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g151_second_slot_selected",
+        "g151_steal_target_prompt_live0614b",
+        "g151_jiakui_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_second_slot_selected",
+          "g151_steal_target_prompt",
+          "g151_jiakui_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_slot_selected",
+          "g151_steal_target_prompt_live0614b",
+          "g151_jiakui_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_slot_selected",
+          "g151_steal_target_prompt",
+          "g151_jiakui_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "最右SP贾逵和第二槽方块3顺手牵羊均已选中时确认",
+      "timeout": 25,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g151_second_slot_selected",
+        "g151_steal_target_prompt_live0614b",
+        "g151_jiakui_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_slot_selected",
+          "g151_steal_target_prompt",
+          "g151_jiakui_selected"
+        ]
+      ]
+    },
+    {
+      "label": "点击贾逵装备区第一格黑桃A古锭刀",
+      "timeout": 25,
+      "settle": 0,
+      "picker_slot": {
+        "area": "equipment",
+        "slot": "weapon"
+      },
+      "expect": [
+        "g151_steal_equipment_picker_countdown",
+        "guide_snatch_title",
+        "g151_native_steal_equipment_blade_prompt",
+        "g151_native_steal_equipment_weapon_occupied_prompt"
+      ],
+      "expect_any": [
+        [
+          "g151_steal_equipment_zone_title",
+          "g151_steal_equipment_spade_ace_rank_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g151_second_slot_available",
+          "g151_spade_a_blade_ready_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g151_second_slot_available",
+          "g151_spade_a_blade_ready_video_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择手牌中第二槽黑桃A古锭刀",
+      "timeout": 25,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g151_second_slot_available",
+        "g151_spade_a_blade_ready_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g151_second_slot_available",
+          "g151_spade_a_blade_ready_video_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_slot_selected",
+          "g151_spade_a_blade_selected_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_slot_selected",
+          "g151_spade_a_blade_selected_video_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认第二槽黑桃A古锭刀",
+      "timeout": 25,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g151_second_slot_selected",
+        "g151_spade_a_blade_selected_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_slot_selected",
+          "g151_spade_a_blade_selected_video_phase_prompt"
+        ]
+      ],
+      "auxiliary": [
+        "g151_equip_blade_prompt"
+      ]
+    },
+    {
+      "label": "选择手牌中第二槽黑桃3酒",
+      "timeout": 25,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g151_second_slot_available",
+        "g151_spade3_wine_ready_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_slot_selected",
+          "g151_spade3_wine_selected_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g151_weapon_area_ancient_blade_phase_prompt"
+      ]
+    },
+    {
+      "label": "确认第二槽黑桃3酒",
+      "timeout": 25,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g151_second_slot_selected",
+        "g151_spade3_wine_selected_phase_prompt"
+      ],
+      "auxiliary": [
+        "g151_drink_wine_prompt"
+      ]
+    },
+    {
+      "label": "选择手牌中第二槽方块8杀",
+      "timeout": 25,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g151_second_slot_available",
+        "g151_diamond8_slash_ready_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g151_second_slot_available",
+          "g151_diamond8_slash_ready_video_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_second_slot_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_jiakui_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_second_slot_selected",
+          "g151_slash_target_prompt",
+          "g151_jiakui_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_slot_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_jiakui_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_slot_selected",
+          "g151_slash_target_prompt",
+          "g151_jiakui_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g151_just_played_wine_phase_prompt"
+      ]
+    },
+    {
+      "label": "选最右SP贾逵为第二槽方块8杀目标",
+      "timeout": 25,
+      "settle": 0,
+      "tap": [
+        0.9333333333333333,
+        0.36944444444444446
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g151_second_slot_selected",
+        "g151_native_slash_target_phase_prompt",
+        "g151_jiakui_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_second_slot_selected",
+          "g151_slash_target_prompt",
+          "g151_jiakui_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_slot_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_jiakui_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_slot_selected",
+          "g151_slash_target_prompt",
+          "g151_jiakui_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "最右SP贾逵和第二槽方块8杀均已选中时确认",
+      "timeout": 25,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g151_second_slot_selected",
+        "g151_native_slash_target_phase_prompt",
+        "g151_jiakui_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_slot_selected",
+          "g151_slash_target_prompt",
+          "g151_jiakui_selected"
+        ]
+      ]
+    },
+    {
+      "label": "出现SP贾逵求桃且确定为灰色时取消",
+      "timeout": 35,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g151_native_jiakui_dying_prompt",
+        "g151_native_jiakui_help_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "g151_jiakui_rescue_table_diamond8_prompt",
+          "guide_cancel",
+          "battle_disabled_confirm",
+          "g151_jiakui_save_prompt",
+          "g151_jiakui_dying"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g151_dismantle_2_4_ready",
+          "g151_heart_q_dismantle_ready_phase_prompt",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g151_dismantle_2_4_ready",
+          "g151_heart_q_dismantle_ready_phase_prompt",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择手牌中第二槽红桃Q过河拆桥",
+      "timeout": 25,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g151_dismantle_2_4_ready",
+        "g151_heart_q_dismantle_ready_phase_prompt",
+        "g151_native_jiakui_defeated_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g151_dismantle_2_4_ready",
+          "g151_heart_q_dismantle_ready_phase_prompt",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_dismantle_2_4_selected",
+          "g151_native_dismantle_target_phase_prompt",
+          "g151_caozhi_late_unselected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_dismantle_2_4_selected",
+          "g151_dismantle_target_prompt",
+          "g151_caozhi_late_unselected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_dismantle_2_4_selected",
+          "g151_native_dismantle_target_phase_prompt",
+          "g151_caozhi_late_unselected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_dismantle_2_4_selected",
+          "g151_dismantle_target_prompt",
+          "g151_caozhi_late_unselected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_dismantle_2_4_selected",
+          "g151_native_dismantle_target_phase_prompt",
+          "g151_caozhi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_dismantle_2_4_selected",
+          "g151_dismantle_target_prompt",
+          "g151_caozhi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_dismantle_2_4_selected",
+          "g151_native_dismantle_target_phase_prompt",
+          "g151_caozhi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_dismantle_2_4_selected",
+          "g151_dismantle_target_prompt",
+          "g151_caozhi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选最左曹植为第二槽红桃Q过河拆桥目标",
+      "timeout": 25,
+      "settle": 0,
+      "tap": [
+        0.10677083333333333,
+        0.37592592592592594
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g151_dismantle_2_4_selected",
+        "g151_native_dismantle_target_phase_prompt",
+        "g151_caozhi_late_unselected",
+        "g151_native_jiakui_defeated_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_dismantle_2_4_selected",
+          "g151_dismantle_target_prompt",
+          "g151_caozhi_late_unselected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_dismantle_2_4_selected",
+          "g151_native_dismantle_target_phase_prompt",
+          "g151_caozhi_late_unselected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_dismantle_2_4_selected",
+          "g151_dismantle_target_prompt",
+          "g151_caozhi_late_unselected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_dismantle_2_4_selected",
+          "g151_native_dismantle_target_phase_prompt",
+          "g151_caozhi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_dismantle_2_4_selected",
+          "g151_dismantle_target_prompt",
+          "g151_caozhi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_dismantle_2_4_selected",
+          "g151_native_dismantle_target_phase_prompt",
+          "g151_caozhi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_dismantle_2_4_selected",
+          "g151_dismantle_target_prompt",
+          "g151_caozhi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "最左曹植和第二槽红桃Q过河拆桥均已选中时确认",
+      "timeout": 25,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g151_dismantle_2_4_selected",
+        "g151_native_dismantle_target_phase_prompt",
+        "g151_caozhi_selected",
+        "g151_native_jiakui_defeated_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_dismantle_2_4_selected",
+          "g151_dismantle_target_prompt",
+          "g151_caozhi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_dismantle_2_4_selected",
+          "g151_native_dismantle_target_phase_prompt",
+          "g151_caozhi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_dismantle_2_4_selected",
+          "g151_dismantle_target_prompt",
+          "g151_caozhi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "点击曹植手牌区唯一的方块Q桃",
+      "timeout": 25,
+      "settle": 0,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "g151_native_dismantle_picker_title",
+        "packed_unique_picker_countdown",
+        "packed_unique_picker_first_full",
+        "packed_unique_picker_second_empty"
+      ],
+      "expect_any": [
+        [
+          "g151_dismantle_zone_panel_late_phase_prompt",
+          "g151_diamond_q_peach_zone_late_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g151_diamond6_slash_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择手牌中第二槽方块6杀",
+      "timeout": 25,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g151_d6_to_caopi_2_3_ready",
+        "g151_diamond6_slash_ready_phase_prompt",
+        "g151_diamond_q_peach_discarded_late_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g151_d6_to_caopi_2_3_ready",
+          "g151_diamond6_slash_ready_video_phase_prompt",
+          "g151_diamond_q_peach_discarded_late_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_native_caopi_unselected",
+          "g151_caopi_late_unselected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_native_caopi_unselected",
+          "g151_caopi_late_unselected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_native_caopi_unselected",
+          "g151_caopi_late_unselected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_native_caopi_unselected",
+          "g151_caopi_late_unselected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_native_caopi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_caopi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_native_caopi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_caopi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_native_caopi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_caopi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_native_caopi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_caopi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选右上曹丕为第二槽方块6杀目标",
+      "timeout": 25,
+      "settle": 0,
+      "tap": [
+        0.6671875,
+        0.17037037037037037
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g151_d6_to_caopi_2_3_selected",
+        "g151_native_slash_target_phase_prompt",
+        "g151_native_caopi_unselected",
+        "g151_caopi_late_unselected",
+        "g151_native_jiakui_defeated_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_native_caopi_unselected",
+          "g151_caopi_late_unselected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_native_caopi_unselected",
+          "g151_caopi_late_unselected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_native_caopi_unselected",
+          "g151_caopi_late_unselected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_native_caopi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_caopi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_native_caopi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_caopi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_native_caopi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_caopi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_native_caopi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_caopi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "右上曹丕和第二槽方块6杀均已选中时确认",
+      "timeout": 25,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g151_d6_to_caopi_2_3_selected",
+        "g151_native_slash_target_phase_prompt",
+        "g151_native_caopi_selected",
+        "g151_native_jiakui_defeated_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_caopi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_native_caopi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_caopi_selected",
+          "g151_native_jiakui_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_native_caopi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_native_slash_target_phase_prompt",
+          "g151_caopi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_native_caopi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_d6_to_caopi_2_3_selected",
+          "g151_slash_target_prompt",
+          "g151_caopi_selected",
+          "g151_jiakui_defeated_late_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "出现曹丕求桃且确定为灰色时取消",
+      "timeout": 35,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g151_caopi_seat_dying"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "guide_cancel",
+          "battle_disabled_confirm",
+          "g151_caopi_save_prompt_late_phase_prompt",
+          "g151_caopi_dying_late_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g151_caopi_defeated",
+          "g151_diamond_a_duel_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择手牌中第二槽方块A决斗",
+      "timeout": 25,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 2,
+        "count": 5,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g151_first_duel_2_5_ready",
+        "g151_diamond_a_duel_ready_phase_prompt",
+        "g151_native_caopi_defeated_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g151_first_duel_2_5_ready",
+          "g151_diamond_a_duel_ready_video_phase_prompt",
+          "g151_native_caopi_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g151_first_duel_2_5_ready",
+          "g151_diamond_a_duel_ready_phase_prompt",
+          "g151_caopi_defeated_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g151_first_duel_2_5_ready",
+          "g151_diamond_a_duel_ready_video_phase_prompt",
+          "g151_caopi_defeated_late_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_first_duel_2_5_selected",
+          "g151_native_duel_target_phase_prompt",
+          "g151_caozhi_late_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_first_duel_2_5_selected",
+          "g151_duel_target_prompt",
+          "g151_caozhi_late_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_first_duel_2_5_selected",
+          "g151_native_duel_target_phase_prompt",
+          "g151_caozhi_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_first_duel_2_5_selected",
+          "g151_duel_target_prompt",
+          "g151_caozhi_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选最左曹植为第二槽方块A决斗目标",
+      "timeout": 25,
+      "settle": 0,
+      "tap": [
+        0.10677083333333333,
+        0.37592592592592594
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g151_first_duel_2_5_selected",
+        "g151_native_duel_target_phase_prompt",
+        "g151_caozhi_late_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_first_duel_2_5_selected",
+          "g151_duel_target_prompt",
+          "g151_caozhi_late_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_first_duel_2_5_selected",
+          "g151_native_duel_target_phase_prompt",
+          "g151_caozhi_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_first_duel_2_5_selected",
+          "g151_duel_target_prompt",
+          "g151_caozhi_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "最左曹植和第二槽方块A决斗均已选中时确认",
+      "timeout": 25,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g151_first_duel_2_5_selected",
+        "g151_native_duel_target_phase_prompt",
+        "g151_caozhi_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_first_duel_2_5_selected",
+          "g151_duel_target_prompt",
+          "g151_caozhi_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择手牌中第三槽梅花A决斗",
+      "timeout": 25,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 3,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g151_native_caopi_defeated_prompt",
+        "g151_second_duel_fourth_slot_ready",
+        "g151_second_duel_fifth_slot_empty",
+        "g151_second_duel_fixed_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_second_duel_3_4_selected",
+          "g151_native_duel_target_phase_prompt",
+          "g151_caozhi_late_unselected",
+          "g151_native_caopi_defeated_prompt",
+          "g151_second_duel_fourth_slot_ready",
+          "g151_second_duel_fifth_slot_empty"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_second_duel_3_4_selected",
+          "g151_duel_target_prompt",
+          "g151_caozhi_late_unselected",
+          "g151_native_caopi_defeated_prompt",
+          "g151_second_duel_fourth_slot_ready",
+          "g151_second_duel_fifth_slot_empty"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_duel_3_4_selected",
+          "g151_native_duel_target_phase_prompt",
+          "g151_caozhi_selected",
+          "g151_native_caopi_defeated_prompt",
+          "g151_second_duel_fourth_slot_ready",
+          "g151_second_duel_fifth_slot_empty"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_duel_3_4_selected",
+          "g151_duel_target_prompt",
+          "g151_caozhi_selected",
+          "g151_native_caopi_defeated_prompt",
+          "g151_second_duel_fourth_slot_ready",
+          "g151_second_duel_fifth_slot_empty"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选最左曹植为第三槽梅花A决斗目标",
+      "timeout": 25,
+      "settle": 0,
+      "tap": [
+        0.10677083333333333,
+        0.37592592592592594
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g151_second_duel_3_4_selected",
+        "g151_native_duel_target_phase_prompt",
+        "g151_caozhi_late_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_second_duel_3_4_selected",
+          "g151_duel_target_prompt",
+          "g151_caozhi_late_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_duel_3_4_selected",
+          "g151_native_duel_target_phase_prompt",
+          "g151_caozhi_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_duel_3_4_selected",
+          "g151_duel_target_prompt",
+          "g151_caozhi_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "最左曹植和第三槽梅花A决斗均已选中时确认",
+      "timeout": 25,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g151_second_duel_3_4_selected",
+        "g151_native_duel_target_phase_prompt",
+        "g151_caozhi_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_second_duel_3_4_selected",
+          "g151_duel_target_prompt",
+          "g151_caozhi_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择手牌中第三槽梅花7南蛮入侵",
+      "timeout": 25,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g151_native_caopi_defeated_prompt",
+        "g151_south_next_hand_slot_empty",
+        "g151_south_fixed_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_south_3_3_selected",
+          "g151_south_next_hand_slot_empty",
+          "g151_native_caopi_defeated_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认第三槽梅花7南蛮入侵",
+      "timeout": 25,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g151_south_3_3_selected",
+        "g151_south_next_hand_slot_empty",
+        "g151_native_caopi_defeated_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_club7_south_selected_phase_prompt",
+          "g151_south_play_prompt",
+          "g151_south_next_hand_slot_empty"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_club7_south_selected_video_phase_prompt",
+          "g151_south_play_prompt",
+          "g151_south_next_hand_slot_empty"
+        ]
+      ]
+    },
+    {
+      "label": "出现曹植在南蛮期间求桃且确定为灰色时取消",
+      "timeout": 35,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g151_caozhi_seat_dying",
+        "g151_south_on_table_late_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "guide_cancel",
+          "battle_disabled_confirm",
+          "g151_caozhi_south_save_prompt_late_phase_prompt",
+          "g151_caozhi_dying_late_phase_prompt",
+          "g151_south_on_table_late_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g151_heart_a_arrows_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择手牌中第二槽红桃A万箭齐发",
+      "timeout": 25,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g151_arrow_2_2_ready",
+        "g151_arrow_next_hand_slot_empty",
+        "g151_native_caopi_defeated_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g151_arrow_2_2_ready",
+          "g151_heart_a_arrows_ready_phase_prompt",
+          "g151_south_spent_third_slot_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g151_arrow_2_2_ready",
+          "g151_heart_a_arrows_ready_video_phase_prompt",
+          "g151_south_spent_third_slot_late_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_arrow_2_2_selected",
+          "g151_arrow_next_hand_slot_empty",
+          "g151_native_caopi_defeated_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_heart_a_arrows_selected_phase_prompt",
+          "g151_arrows_play_prompt",
+          "g151_arrow_next_hand_slot_empty"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_heart_a_arrows_selected_video_phase_prompt",
+          "g151_arrows_play_prompt",
+          "g151_arrow_next_hand_slot_empty"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认第二槽红桃A万箭齐发",
+      "timeout": 25,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g151_arrow_2_2_selected",
+        "g151_arrow_next_hand_slot_empty",
+        "g151_native_caopi_defeated_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_heart_a_arrows_selected_phase_prompt",
+          "g151_arrows_play_prompt",
+          "g151_arrow_next_hand_slot_empty"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g151_heart_a_arrows_selected_video_phase_prompt",
+          "g151_arrows_play_prompt",
+          "g151_arrow_next_hand_slot_empty"
+        ]
+      ]
+    },
+    {
+      "label": "出现钟繇在万箭期间求桃且确定为灰色时取消",
+      "timeout": 35,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g151_zhongyou_seat_dying",
+        "g151_arrows_on_table_late_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "guide_cancel",
+          "battle_disabled_confirm",
+          "g151_zhongyou_arrows_save_prompt_late_phase_prompt",
+          "g151_zhongyou_dying_late_phase_prompt",
+          "g151_arrows_on_table_late_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g151_zhongyou_defeated"
+        ],
+        [
+          "g151_caozhi_defeated"
+        ],
+        [
+          "g151_mvp"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "万箭结算中最后一次核对曹植求桃并取消",
+      "timeout": 38,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g151_caozhi_seat_dying",
+        "g151_native_zhongyou_defeated_prompt",
+        "g151_native_final_arrows_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g151_caozhi_seat_dying",
+          "g151_zhongyou_defeated_late_phase_prompt",
+          "g151_self_blade_discarded_late_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "guide_cancel",
+          "battle_disabled_confirm",
+          "g151_caozhi_arrows_save_prompt_late_phase_prompt",
+          "g151_caozhi_dying_flipped_late_phase_prompt",
+          "g151_zhongyou_defeated_late_phase_prompt",
+          "g151_self_blade_discarded_late_phase_prompt"
+        ]
+      ]
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

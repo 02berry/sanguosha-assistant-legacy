@@ -1,0 +1,236 @@
+{
+  "stage": 200,
+  "title": "南征北战",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=11",
+  "locators": {
+    "g200_dismantle_hq_ready": {
+      "region": [
+        0.1734375,
+        0.762963,
+        0.2520833,
+        0.8388889
+      ],
+      "template": "ui/stage200/dismantle_hq_ready.png",
+      "max_distance": 0.073
+    },
+    "g200_dismantle_hq_raised": {
+      "region": [
+        0.1734375,
+        0.7509259,
+        0.2520833,
+        0.8268519
+      ],
+      "template": "ui/stage200/dismantle_hq_raised.png",
+      "max_distance": 0.073
+    },
+    "g200_top_selected": {
+      "region": [
+        0.42083333333333334,
+        0.12222222222222222,
+        0.4375,
+        0.24074074074074073
+      ],
+      "selected_glow": 0.09
+    },
+    "g200_guohuai_visible": {
+      "region": [
+        0.4401042,
+        0.0564815,
+        0.4604167,
+        0.1240741
+      ],
+      "template": "ui/stage200/guohuai_visible.png",
+      "max_distance": 0.12
+    },
+    "g200_dismantle_panel_title": {
+      "region": [
+        0.4291667,
+        0.1583333,
+        0.5729167,
+        0.212037
+      ],
+      "template": "ui/stage200/dismantle_panel_title.png",
+      "max_distance": 0.1
+    },
+    "g200_dismantle_hand_row": {
+      "region": [
+        0.0875,
+        0.3388888888888889,
+        0.11822916666666666,
+        0.4546296296296296
+      ],
+      "template": "ui/stage200/g200_dismantle_hand_row_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g200_dismantle_d2_slot": {
+      "region": [
+        0.12916666666666668,
+        0.25277777777777777,
+        0.22135416666666666,
+        0.35648148148148145
+      ],
+      "template": "ui/stage200/g200_dismantle_d2_slot_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g200_slash_c2_ready": {
+      "region": [
+        0.075,
+        0.762963,
+        0.1536458,
+        0.8388889
+      ],
+      "template": "ui/stage200/slash_c2_ready.png",
+      "max_distance": 0.073
+    },
+    "g200_slash_c2_raised": {
+      "region": [
+        0.075,
+        0.7509259,
+        0.1536458,
+        0.8268519
+      ],
+      "template": "ui/stage200/slash_c2_raised.png",
+      "max_distance": 0.073
+    },
+    "g200_guohuai_empty_hand": {
+      "region": [
+        0.4395833,
+        0.2981481,
+        0.4588542,
+        0.3361111
+      ],
+      "template": "ui/stage200/guohuai_empty_hand.png",
+      "max_distance": 0.079
+    },
+    "g200_rescue_prompt": {
+      "region": [
+        0.3671875,
+        0.712963,
+        0.5833333,
+        0.7472222
+      ],
+      "template": "ui/stage200/rescue_prompt.png",
+      "max_distance": 0.11
+    },
+    "g200_guohuai_empty_hand_step2_0231": {
+      "region": [
+        0.43385416666666665,
+        0.29259259259259257,
+        0.46041666666666664,
+        0.33611111111111114
+      ],
+      "template": "ui/stage200/g200_guohuai_empty_hand_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "选择红桃Q过河拆桥",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g200_dismantle_hq_ready",
+        "g200_guohuai_visible"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": "g200_dismantle_hq_ready"
+    },
+    {
+      "label": "确认使用红桃Q过河拆桥指定正上郭淮",
+      "expect": [
+        "battle_active_confirm",
+        "g200_dismantle_hq_raised",
+        "g200_top_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "点郭淮手牌区的方块2闪",
+      "expect": [
+        "g200_dismantle_panel_title",
+        "g200_dismantle_hand_row",
+        "g200_dismantle_d2_slot"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": "g200_dismantle_d2_slot"
+    },
+    {
+      "label": "选择梅花2杀",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g200_slash_c2_ready",
+        "g200_guohuai_empty_hand"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": "g200_slash_c2_ready",
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g200_slash_c2_ready",
+          "g200_guohuai_empty_hand_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "确认使用梅花2杀指定正上郭淮",
+      "expect": [
+        "battle_active_confirm",
+        "g200_slash_c2_raised",
+        "g200_top_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "取消郭淮求桃",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g200_rescue_prompt"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

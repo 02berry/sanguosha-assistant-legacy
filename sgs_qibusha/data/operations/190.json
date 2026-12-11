@@ -1,0 +1,219 @@
+{
+  "stage": 190,
+  "source": "https://www.bilibili.com/video/BV1vTXDBNEUe/?p=10",
+  "stage_name": "万事小心",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "伏皇后",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "右上典韦回合开始时取消惴恐，保留桃。等典韦发动强袭，自己濒死时用♥4桃自救。",
+      "source_seconds": [
+        0,
+        9
+      ],
+      "phase": "prepare",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消惴恐",
+          "evidence": "右上典韦回合开始时取消惴恐",
+          "when": "右上典韦回合开始"
+        },
+        {
+          "op": "wait",
+          "value": "等典韦发动强袭",
+          "evidence": "等典韦发动强袭"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥4桃",
+            "intent": "用",
+            "instruction": "用♥4桃自救"
+          },
+          "evidence": "自己濒死时用♥4桃自救",
+          "when": "自己濒死"
+        }
+      ],
+      "postcondition": "保留桃。等典韦发动强袭"
+    },
+    {
+      "source_step": 2,
+      "pattern": "observe",
+      "source_text": "等典韦继续结算，等左上蔡夫人通过窃听拿到寒冰剑。",
+      "source_seconds": [
+        9,
+        13
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等典韦继续结算",
+          "evidence": "等典韦继续结算"
+        },
+        {
+          "op": "wait",
+          "value": "等左上蔡夫人通过窃听拿到寒冰剑",
+          "evidence": "等左上蔡夫人通过窃听拿到寒冰剑"
+        }
+      ],
+      "postcondition": "等典韦继续结算。等左上蔡夫人通过窃听拿到寒冰剑"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "到蔡夫人的回合时确认发动惴恐，选择♥6桃拼点，赢过她的♦5闪。等待对方回合结束。",
+      "source_seconds": [
+        12,
+        19
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认发动惴恐",
+          "evidence": "到蔡夫人的回合时确认发动惴恐",
+          "when": "到蔡夫人的回合"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♥6桃"
+            ],
+            "instruction": "选择♥6桃拼点"
+          },
+          "evidence": "选择♥6桃拼点"
+        },
+        {
+          "op": "wait",
+          "value": "等待对方回合结束",
+          "evidence": "等待对方回合结束"
+        }
+      ],
+      "postcondition": "等待对方回合结束",
+      "unresolved": [
+        {
+          "source_text": "赢过她的♦5闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♦Q火攻指定右上典韦。他展示♦4闪，弃掉自己手牌中同为♦4的闪。取消典韦求桃，等待其阵亡并补牌。",
+      "source_seconds": [
+        19,
+        28
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦Q火攻",
+            "intent": "用",
+            "instruction": "用♦Q火攻指定右上典韦",
+            "target": "右上典韦"
+          },
+          "evidence": "用♦Q火攻指定右上典韦"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃掉自己手牌中同为♦4的闪",
+            "zone": "手牌"
+          },
+          "evidence": "弃掉自己手牌中同为♦4的闪"
+        },
+        {
+          "op": "cancel",
+          "value": "取消典韦求桃",
+          "evidence": "取消典韦求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待其阵亡并补牌",
+          "evidence": "等待其阵亡并补牌"
+        }
+      ],
+      "postcondition": "他展示♦4闪。等待其阵亡并补牌"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用♦3顺手牵羊指定左上蔡夫人。选手牌区的♦A决斗，让其空手。",
+      "source_seconds": [
+        28,
+        31
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♦3顺手牵羊指定左上蔡夫人",
+            "target": "左上蔡夫人"
+          },
+          "evidence": "用♦3顺手牵羊指定左上蔡夫人"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦A决斗"
+            ],
+            "instruction": "选手牌区的♦A决斗"
+          },
+          "evidence": "选手牌区的♦A决斗"
+        }
+      ],
+      "postcondition": "让其空手"
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "先用♦7杀，再用♦A决斗打左上蔡夫人。取消求桃，等待通关。",
+      "source_seconds": [
+        31,
+        41
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀"
+          },
+          "evidence": "先用♦7杀"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗打左上蔡夫人",
+            "target": "左上蔡夫人"
+          },
+          "evidence": "再用♦A决斗打左上蔡夫人"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

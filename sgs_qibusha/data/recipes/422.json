@@ -1,0 +1,535 @@
+{
+  "stage": 422,
+  "title": "收敛残兵",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=22",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g422_coattack_choose_against_zhangfei": {
+      "region": [
+        0.3302083333333333,
+        0.7138888888888889,
+        0.6770833333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage422/g422_coattack_choose_against_zhangfei.png",
+      "max_distance": 0.074
+    },
+    "g422_diamond2_dodge_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage422/g422_diamond2_dodge_raised.png",
+      "max_distance": 0.058
+    },
+    "g422_diamond2_dodge_raised_step2_0231": {
+      "region": [
+        0.071875,
+        0.7435185185185185,
+        0.165625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage422/g422_diamond2_dodge_raised_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g422_diamond_a_duel_raised_coattack": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage422/g422_diamond_a_duel_raised_coattack.png",
+      "max_distance": 0.058
+    },
+    "g422_diamond_a_duel_used_on_zhangfei": {
+      "region": [
+        0.5411458333333333,
+        0.39814814814814814,
+        0.6302083333333334,
+        0.5342592592592592
+      ],
+      "template": "ui/stage422/official_f1e3467ba873beed8af87401.png",
+      "max_distance": 0.089,
+      "reference_capture": {
+        "run": "20261204_102222_e0e20b",
+        "frame": "stage_422_before_step_10.png"
+      }
+    },
+    "g422_diamond_q_self_rescue_peach_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage422/g422_diamond_q_self_rescue_peach_raised.png",
+      "max_distance": 0.058
+    },
+    "g422_heart10_fire_slash_raised_coattack": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage422/g422_heart10_fire_slash_raised_coattack.png",
+      "max_distance": 0.058
+    },
+    "g422_heart7_fire_slash_raised_coattack": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage422/g422_heart7_fire_slash_raised_coattack.png",
+      "max_distance": 0.058
+    },
+    "g422_heart7_fire_used_on_zhangfei": {
+      "region": [
+        0.4953125,
+        0.39814814814814814,
+        0.5864583333333333,
+        0.5342592592592592
+      ],
+      "template": "ui/stage422/g422_heart7_fire_used_on_zhangfei.png",
+      "max_distance": 0.092
+    },
+    "g422_incoming_heart4_fire_slash": {
+      "region": [
+        0.4588541666666667,
+        0.3962962962962963,
+        0.5421875,
+        0.49722222222222223
+      ],
+      "template": "ui/stage422/g422_incoming_heart4_fire_slash.png",
+      "max_distance": 0.079
+    },
+    "g422_incoming_spade4_thunder_slash": {
+      "region": [
+        0.46041666666666664,
+        0.38055555555555554,
+        0.5421875,
+        0.48148148148148145
+      ],
+      "template": "ui/stage422/g422_incoming_spade4_thunder_slash.png",
+      "max_distance": 0.112
+    },
+    "g422_liubing_diamond4_thunder_slash": {
+      "region": [
+        0.45625,
+        0.39814814814814814,
+        0.5411458333333333,
+        0.5361111111111111
+      ],
+      "template": "ui/stage422/g422_liubing_diamond4_thunder_slash.png",
+      "max_distance": 0.083
+    },
+    "g422_qinggang_sword_effect": {
+      "region": [
+        0.3302083333333333,
+        0.7138888888888889,
+        0.6770833333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage422/g422_qinggang_sword_effect.png",
+      "max_distance": 0.074
+    },
+    "g422_qinggang_sword_equipped": {
+      "region": [
+        0.8776041666666666,
+        0.8805555555555555,
+        0.9786458333333333,
+        0.924074074074074
+      ],
+      "template": "ui/stage422/g422_qinggang_sword_equipped.png",
+      "max_distance": 0.104
+    },
+    "g422_second_zhangfei_asks_to_dodge": {
+      "region": [
+        0.3302083333333333,
+        0.7138888888888889,
+        0.6770833333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage422/g422_second_zhangfei_asks_to_dodge.png",
+      "max_distance": 0.074
+    },
+    "g422_sole_diamond2_dodge_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage422/g422_sole_diamond2_dodge_raised.png",
+      "max_distance": 0.058
+    },
+    "g422_spade4_thunder_slash_gained": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage422/g422_spade4_thunder_slash_gained.png",
+      "max_distance": 0.083
+    },
+    "g422_spade4_thunder_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage422/g422_spade4_thunder_slash_raised.png",
+      "max_distance": 0.058
+    },
+    "g422_spade4_thunder_slash_usable_after_sword": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage422/g422_spade4_thunder_slash_usable_after_sword.png",
+      "max_distance": 0.058
+    },
+    "g422_spade6_qinggang_sword": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage422/g422_spade6_qinggang_sword.png",
+      "max_distance": 0.058
+    },
+    "g422_spade6_qinggang_sword_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage422/g422_spade6_qinggang_sword_raised.png",
+      "max_distance": 0.058
+    },
+    "g422_thunder_slash_target_prompt": {
+      "region": [
+        0.3302083333333333,
+        0.7138888888888889,
+        0.6770833333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage422/g422_thunder_slash_target_prompt.png",
+      "max_distance": 0.074
+    },
+    "g422_wujing_dying_self_peach": {
+      "region": [
+        0.3302083333333333,
+        0.7138888888888889,
+        0.6770833333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage422/g422_wujing_dying_self_peach.png",
+      "max_distance": 0.074
+    },
+    "g422_zhangfei_asks_to_dodge": {
+      "region": [
+        0.3302083333333333,
+        0.7138888888888889,
+        0.6770833333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage422/g422_zhangfei_asks_to_dodge.png",
+      "max_distance": 0.074
+    },
+    "g422_zhangfei_asks_to_dodge_step2_0231": {
+      "region": [
+        0.3390625,
+        0.7175925925925926,
+        0.6619791666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage422/official_b3b766dd9ee95e857e6978cb.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261204_102222_e0e20b",
+        "frame": "stage_422_before_step_01.png"
+      }
+    },
+    "g422_zhangfei_coattack_target": {
+      "region": [
+        0.5541666666666667,
+        0.07314814814814814,
+        0.571875,
+        0.2916666666666667
+      ],
+      "template": "ui/stage422/g422_zhangfei_coattack_target.png",
+      "max_distance": 0.104
+    },
+    "g422_zhangfei_dead": {
+      "region": [
+        0.4427083333333333,
+        0.049074074074074076,
+        0.5510416666666667,
+        0.28888888888888886
+      ],
+      "template": "ui/stage422/g422_zhangfei_dead.png",
+      "max_distance": 0.106
+    },
+    "g422_zhangfei_peach_request": {
+      "region": [
+        0.3302083333333333,
+        0.7138888888888889,
+        0.6770833333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage422/g422_zhangfei_peach_request.png",
+      "max_distance": 0.074
+    },
+    "g422_zhangfei_slash_orange_target": {
+      "region": [
+        0.4296875,
+        0.25277777777777777,
+        0.571875,
+        0.3490740740740741
+      ],
+      "template": "ui/stage422/g422_zhangfei_slash_orange_target.png",
+      "max_distance": 0.105
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "第一张红桃4火杀来时取消出闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g422_zhangfei_asks_to_dodge",
+        "g422_incoming_heart4_fire_slash",
+        "g422_diamond2_dodge_raised"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "g422_zhangfei_asks_to_dodge_step2_0231",
+          "g422_incoming_heart4_fire_slash",
+          "g422_diamond2_dodge_raised_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "核对第二槽方块Q桃已抬起并确认自救",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g422_wujing_dying_self_peach",
+        "g422_diamond_q_self_rescue_peach_raised"
+      ]
+    },
+    {
+      "label": "第二张黑桃4雷杀来时确认打出方块2闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g422_second_zhangfei_asks_to_dodge",
+        "g422_incoming_spade4_thunder_slash",
+        "g422_sole_diamond2_dodge_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g422_spade4_thunder_slash_gained",
+          "g422_spade6_qinggang_sword"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点第二槽黑桃6青釭剑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.22239583333333332,
+        0.8722222222222222
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g422_spade6_qinggang_sword",
+        "g422_spade4_thunder_slash_gained"
+      ]
+    },
+    {
+      "label": "确认装备已抬起的黑桃6青釭剑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g422_spade6_qinggang_sword_raised",
+        "g422_qinggang_sword_effect"
+      ]
+    },
+    {
+      "label": "点首槽黑桃4雷杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.11979166666666667,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g422_spade4_thunder_slash_usable_after_sword"
+      ]
+    },
+    {
+      "label": "核对张飞已自动选中，再确定雷杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g422_spade4_thunder_slash_raised",
+        "g422_thunder_slash_target_prompt",
+        "g422_zhangfei_slash_orange_target",
+        "g422_qinggang_sword_equipped"
+      ]
+    },
+    {
+      "label": "首轮合击确认红桃7火杀指向张飞",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g422_coattack_choose_against_zhangfei",
+        "g422_heart7_fire_slash_raised_coattack",
+        "g422_liubing_diamond4_thunder_slash",
+        "g422_zhangfei_coattack_target"
+      ]
+    },
+    {
+      "label": "第二轮合击确认方块A决斗指向张飞",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g422_coattack_choose_against_zhangfei",
+        "g422_diamond_a_duel_raised_coattack",
+        "g422_heart7_fire_used_on_zhangfei"
+      ]
+    },
+    {
+      "label": "第三轮合击确认红桃10火杀指向张飞",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g422_coattack_choose_against_zhangfei",
+        "g422_heart10_fire_slash_raised_coattack",
+        "g422_diamond_a_duel_used_on_zhangfei"
+      ]
+    },
+    {
+      "label": "取消对濒死张飞的救援",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g422_zhangfei_peach_request"
+      ],
+      "skip_if": [
+        [
+          "g422_zhangfei_dead"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

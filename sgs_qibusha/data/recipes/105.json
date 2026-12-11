@@ -1,0 +1,934 @@
+{
+  "stage": 105,
+  "title": "虎背熊腰",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1ajX8BBEyT/?p=5",
+  "locators": {
+    "g105_00_pick_fire_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 7,
+        "layout": "compact"
+      }
+    },
+    "g105_03_pick_borrow_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 6,
+        "layout": "standard"
+      }
+    },
+    "g105_08_pick_bagua_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g105_bagua_equipped_native_prompt": {
+      "region": [
+        0.8927083333333333,
+        0.9175925925925926,
+        0.9776041666666667,
+        0.950925925925926
+      ],
+      "template": "ui/stage105/g105_bagua_equipped_native_prompt.png",
+      "max_distance": 0.085
+    },
+    "g105_bagua_native_offer_prompt": {
+      "region": [
+        0.23072916666666668,
+        0.7148148148148148,
+        0.39114583333333336,
+        0.7462962962962963
+      ],
+      "template": "ui/stage105/official_9dccb5afc6fa86225c40ee91.png",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261203_015541_7f2210",
+        "frame": "15_bagua_slash_4.png"
+      }
+    },
+    "g105_bagua_offer_state_prompt": {
+      "region": [
+        0.2421875,
+        0.712037037037037,
+        0.759375,
+        0.7425925925925926
+      ],
+      "template": "ui/stage105/g105_bagua_offer_state_prompt.png",
+      "max_distance": 0.13
+    },
+    "g105_bagua_spade2_raised_state_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/stage105/g105_bagua_spade2_raised_state_prompt.png",
+      "max_distance": 0.105
+    },
+    "g105_bagua_spade2_ready_state_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage105/g105_bagua_spade2_ready_state_prompt.png",
+      "max_distance": 0.105
+    },
+    "g105_benghuai_lose_hp_state_prompt": {
+      "region": [
+        0.3421875,
+        0.6166666666666667,
+        0.4796875,
+        0.6953703703703704
+      ],
+      "template": "ui/stage105/g105_benghuai_lose_hp_state_prompt.png",
+      "max_distance": 0.105
+    },
+    "g105_benghuai_lose_max_hp": {
+      "region": [
+        0.5182291666666666,
+        0.6166666666666667,
+        0.6578125,
+        0.6953703703703704
+      ],
+      "template": "ui/stage105/g105_benghuai_lose_max_hp.png",
+      "max_distance": 0.105
+    },
+    "g105_benghuai_lose_max_hp_state_prompt": {
+      "region": [
+        0.5182291666666666,
+        0.6166666666666667,
+        0.6578125,
+        0.6953703703703704
+      ],
+      "template": "ui/stage105/g105_benghuai_lose_max_hp_state_prompt.png",
+      "max_distance": 0.105
+    },
+    "g105_borrow_clubq_raised_state_prompt": {
+      "region": [
+        0.3692708333333333,
+        0.7490740740740741,
+        0.4479166666666667,
+        0.825
+      ],
+      "template": "ui/stage105/g105_borrow_clubq_raised_state_prompt.png",
+      "max_distance": 0.105
+    },
+    "g105_borrow_clubq_ready_state_prompt": {
+      "region": [
+        0.3692708333333333,
+        0.7648148148148148,
+        0.4479166666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage105/g105_borrow_clubq_ready_state_prompt.png",
+      "max_distance": 0.105
+    },
+    "g105_fire_choose_target_state_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.712037037037037,
+        0.8057291666666667,
+        0.7361111111111112
+      ],
+      "template": "ui/stage105/g105_fire_choose_target_state_prompt.png",
+      "max_distance": 0.13
+    },
+    "g105_fire_discard_a_club_state_prompt": {
+      "region": [
+        0.3072916666666667,
+        0.712037037037037,
+        0.6354166666666666,
+        0.7453703703703703
+      ],
+      "template": "ui/stage105/g105_fire_discard_a_club_state_prompt.png",
+      "max_distance": 0.12
+    },
+    "g105_fire_discard_native_prompt": {
+      "region": [
+        0.3182291666666667,
+        0.7148148148148148,
+        0.478125,
+        0.7462962962962963
+      ],
+      "template": "ui/stage105/g105_fire_discard_native_prompt.png",
+      "max_distance": 0.085
+    },
+    "g105_fire_heart2_raised_state_prompt": {
+      "region": [
+        0.34270833333333334,
+        0.7490740740740741,
+        0.42135416666666664,
+        0.825
+      ],
+      "template": "ui/stage105/g105_fire_heart2_raised_state_prompt.png",
+      "max_distance": 0.105
+    },
+    "g105_fire_heart2_ready_state_prompt": {
+      "region": [
+        0.34322916666666664,
+        0.7638888888888888,
+        0.42239583333333336,
+        0.8361111111111111
+      ],
+      "template": "ui/stage105/g105_fire_heart2_ready_state_prompt.png",
+      "max_distance": 0.084
+    },
+    "g105_fire_native_unselected": {
+      "region": [
+        0.32447916666666665,
+        0.7648148148148148,
+        0.396875,
+        0.8314814814814815
+      ],
+      "template": "ui/stage105/g105_fire_native_unselected.png",
+      "max_distance": 0.085
+    },
+    "g105_fire_target_prompt_short": {
+      "region": [
+        0.16666666666666666,
+        0.7138888888888889,
+        0.28541666666666665,
+        0.7462962962962963
+      ],
+      "template": "ui/stage105/g105_fire_target_prompt_short.png",
+      "max_distance": 0.085
+    },
+    "g105_lightning_kept_native_prompt": {
+      "region": [
+        0.0734375,
+        0.7620370370370371,
+        0.14791666666666667,
+        0.8175925925925925
+      ],
+      "template": "ui/stage105/g105_lightning_kept_native_prompt.png",
+      "max_distance": 0.085
+    },
+    "g105_lightning_spadea_remains_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage105/g105_lightning_spadea_remains_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.09,
+      "face_distance": 0.11
+    },
+    "g105_native_first_slash_rank_prompt": {
+      "region": [
+        0.46041666666666664,
+        0.4,
+        0.475,
+        0.42777777777777776
+      ],
+      "template": "ui/stage105/g105_native_first_slash_rank_prompt.png",
+      "max_distance": 0.054
+    },
+    "g105_native_second_slash_rank_prompt": {
+      "region": [
+        0.46041666666666664,
+        0.4,
+        0.475,
+        0.42777777777777776
+      ],
+      "template": "ui/stage105/g105_native_second_slash_rank_prompt.png",
+      "max_distance": 0.054
+    },
+    "g105_native_third_slash_rank_prompt": {
+      "region": [
+        0.46041666666666664,
+        0.4,
+        0.475,
+        0.42777777777777776
+      ],
+      "template": "ui/stage105/official_34030165c4a3933e85abc33c.png",
+      "max_distance": 0.054,
+      "reference_capture": {
+        "run": "20261203_015541_7f2210",
+        "frame": "15_bagua_slash_4.png"
+      }
+    },
+    "g105_opening_slot_4_of_7_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 7,
+        "layout": "compact"
+      }
+    },
+    "g105_phase_confirm_button": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/stage105/official_ae4112035c198d38a7ff3dda.png",
+      "max_distance": 0.045,
+      "reference_capture": {
+        "run": "20261203_015541_7f2210",
+        "frame": "15_bagua_slash_4.png"
+      }
+    },
+    "g105_slash2_ask_dodge_state_prompt": {
+      "region": [
+        0.3385416666666667,
+        0.7129629629629629,
+        0.6604166666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage105/g105_slash2_ask_dodge_state_prompt.png",
+      "max_distance": 0.115
+    },
+    "g105_slash2_public_state_prompt": {
+      "region": [
+        0.4630208333333333,
+        0.4166666666666667,
+        0.5385416666666667,
+        0.48055555555555557
+      ],
+      "template": "ui/stage105/g105_slash2_public_state_prompt.png",
+      "max_distance": 0.11
+    },
+    "g105_slash3_public_state_prompt": {
+      "region": [
+        0.4630208333333333,
+        0.412962962962963,
+        0.5369791666666667,
+        0.4777777777777778
+      ],
+      "template": "ui/stage105/g105_slash3_public_state_prompt.png",
+      "max_distance": 0.092
+    },
+    "g105_slash3_visible_next_state_prompt": {
+      "region": [
+        0.4625,
+        0.41574074074074074,
+        0.5375,
+        0.4925925925925926
+      ],
+      "template": "ui/stage105/g105_slash3_visible_next_state_prompt.png",
+      "max_distance": 0.105
+    },
+    "g105_slash4_public_state_prompt": {
+      "region": [
+        0.6020833333333333,
+        0.4212962962962963,
+        0.6666666666666666,
+        0.4935185185185185
+      ],
+      "template": "ui/stage105/g105_slash4_public_state_prompt.png",
+      "max_distance": 0.13
+    },
+    "g105_slash_fire_h10_ready_state_prompt": {
+      "region": [
+        0.46770833333333334,
+        0.7648148148148148,
+        0.5463541666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage105/g105_slash_fire_h10_ready_state_prompt.png",
+      "max_distance": 0.11
+    },
+    "g105_slash_fire_h4_ready_state_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage105/g105_slash_fire_h4_ready_state_prompt.png",
+      "max_distance": 0.105
+    },
+    "g105_slash_fire_h7_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage105/g105_slash_fire_h7_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.095
+    },
+    "g105_slot_3_of_3_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g105_slot_4_of_4_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g105_slot_4_of_6_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 6
+      }
+    },
+    "g105_slot_5_of_5_ready": {
+      "hand_slot_ready": {
+        "slot": 5,
+        "count": 5
+      }
+    },
+    "g105_wugu_available_state_prompt": {
+      "region": [
+        0.6072916666666667,
+        0.10092592592592593,
+        0.7213541666666666,
+        0.34629629629629627
+      ],
+      "template": "ui/stage105/g105_wugu_available_state_prompt.png",
+      "max_distance": 0.147
+    },
+    "g105_wugu_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.6244791666666667,
+          0.1037037037037037,
+          0.6645833333333333,
+          0.21203703703703702
+        ]
+      }
+    },
+    "g105_wugu_dying_state_prompt": {
+      "region": [
+        0.6328125,
+        0.10648148148148148,
+        0.7015625,
+        0.24074074074074073
+      ],
+      "template": "ui/stage105/g105_wugu_dying_state_prompt.png",
+      "max_distance": 0.12
+    },
+    "g105_wugu_rescue_state_prompt": {
+      "region": [
+        0.340625,
+        0.7129629629629629,
+        0.6489583333333333,
+        0.7435185185185185
+      ],
+      "template": "ui/stage105/official_152663636d266563a447cce3.png",
+      "max_distance": 0.126,
+      "reference_capture": {
+        "run": "20261203_015541_7f2210",
+        "frame": "16_decline_wugu_rescue.png"
+      }
+    },
+    "g105_wugu_selected": {
+      "region": [
+        0.59375,
+        0.33055555555555555,
+        0.7364583333333333,
+        0.3685185185185185
+      ],
+      "selected_glow": 0.05
+    },
+    "g105_wugu_selected_state_prompt": {
+      "region": [
+        0.59375,
+        0.33055555555555555,
+        0.7364583333333333,
+        0.3685185185185185
+      ],
+      "selected_glow": 0.05
+    },
+    "g105_wugu_unselected": {
+      "region": [
+        0.59375,
+        0.33055555555555555,
+        0.7364583333333333,
+        0.3685185185185185
+      ],
+      "unselected_glow": 0.05
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage105/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_015541_7f2210",
+        "frame": "15_bagua_slash_4.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选红桃2火攻",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "slot": 4,
+        "count": 7,
+        "layout": "compact"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g105_opening_slot_4_of_7_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g105_fire_native_unselected"
+        ],
+        [
+          "battle_idle",
+          "g105_fire_heart2_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g105_00_pick_fire_hand_slot_selected",
+          "g105_fire_target_prompt_short",
+          "g105_wugu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "火攻选择右上兀突骨",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g105_00_pick_fire_hand_slot_selected",
+        "g105_fire_target_prompt_short",
+        "g105_wugu_unselected"
+      ],
+      "expect_any": [
+        [
+          "g105_fire_heart2_raised_state_prompt",
+          "g105_fire_choose_target_state_prompt",
+          "g105_wugu_available_state_prompt",
+          "battle_disabled_confirm"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g105_00_pick_fire_hand_slot_selected",
+          "g105_fire_target_prompt_short",
+          "g105_wugu_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g105_wugu_selected_state_prompt",
+          "g105_fire_heart2_raised_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认火攻兀突骨",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": "g105_phase_confirm_button",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g105_00_pick_fire_hand_slot_selected",
+        "g105_fire_target_prompt_short",
+        "g105_wugu_selected",
+        "g105_phase_confirm_button"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g105_wugu_selected_state_prompt",
+          "g105_fire_heart2_raised_state_prompt",
+          "g105_phase_confirm_button"
+        ]
+      ]
+    },
+    {
+      "label": "弃牌选择梅花Q借刀杀人",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "slot": 4,
+        "count": 6,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g105_fire_discard_native_prompt",
+        "g105_slot_4_of_6_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g105_fire_discard_a_club_state_prompt",
+          "g105_borrow_clubq_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g105_03_pick_borrow_hand_slot_selected",
+          "g105_fire_discard_native_prompt",
+          "guide_cancel"
+        ],
+        [
+          "battle_active_confirm",
+          "g105_fire_discard_a_club_state_prompt",
+          "g105_borrow_clubq_raised_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃梅花Q借刀杀人",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": "g105_phase_confirm_button",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g105_03_pick_borrow_hand_slot_selected",
+        "g105_fire_discard_native_prompt",
+        "guide_cancel",
+        "g105_phase_confirm_button"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g105_fire_discard_a_club_state_prompt",
+          "g105_borrow_clubq_raised_state_prompt",
+          "g105_phase_confirm_button"
+        ]
+      ]
+    },
+    {
+      "label": "拖红桃10火杀到右上兀突骨",
+      "timeout": 15,
+      "settle": 0.27,
+      "swipe": {
+        "end": [
+          0.6432291666666666,
+          0.1574074074074074
+        ],
+        "milliseconds": 280,
+        "hand_slot": {
+          "slot": 5,
+          "count": 5
+        }
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g105_slot_5_of_5_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g105_slash_fire_h10_ready_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "拖红桃7火杀到右上兀突骨",
+      "timeout": 15,
+      "settle": 0.27,
+      "unless": [
+        "g105_slot_5_of_5_ready"
+      ],
+      "swipe": {
+        "end": [
+          0.6432291666666666,
+          0.1574074074074074
+        ],
+        "milliseconds": 280,
+        "hand_slot": {
+          "slot": 4,
+          "count": 4
+        }
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g105_slot_4_of_4_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g105_slash_fire_h7_ready_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "拖红桃4火杀到右上兀突骨",
+      "timeout": 15,
+      "settle": 0.27,
+      "unless": [
+        "g105_slot_4_of_4_ready"
+      ],
+      "swipe": {
+        "end": [
+          0.6432291666666666,
+          0.1574074074074074
+        ],
+        "milliseconds": 280,
+        "hand_slot": {
+          "slot": 3,
+          "count": 3
+        }
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g105_slot_3_of_3_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g105_slash_fire_h4_ready_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选黑桃2八卦阵",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g105_bagua_spade2_ready_state_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g105_08_pick_bagua_hand_slot_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定装备八卦阵",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g105_08_pick_bagua_hand_slot_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g105_bagua_spade2_raised_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "点结束出牌",
+      "timeout": 15,
+      "settle": 0.27,
+      "control": "battle_idle",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g105_bagua_equipped_native_prompt",
+        "g105_lightning_kept_native_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g105_lightning_spadea_remains_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "崩坏选择减1点上限",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": "g105_benghuai_lose_max_hp",
+      "expect": [
+        "g105_benghuai_lose_hp_state_prompt",
+        "g105_benghuai_lose_max_hp_state_prompt",
+        "g105_benghuai_lose_max_hp"
+      ]
+    },
+    {
+      "label": "梅花2杀来袭，确认发动八卦阵",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": "g105_phase_confirm_button",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g105_bagua_native_offer_prompt",
+        "g105_native_first_slash_rank_prompt",
+        "g105_phase_confirm_button"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g105_bagua_offer_state_prompt",
+          "g105_slash2_public_state_prompt",
+          "g105_phase_confirm_button"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g105_bagua_offer_state_prompt",
+          "g105_slash2_public_state_prompt",
+          "g105_phase_confirm_button"
+        ]
+      ]
+    },
+    {
+      "label": "判黑后，取消出闪",
+      "timeout": 15,
+      "settle": 0.27,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g105_native_first_slash_rank_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g105_slash2_ask_dodge_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g105_bagua_native_offer_prompt",
+          "g105_native_second_slash_rank_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g105_bagua_offer_state_prompt",
+          "g105_slash3_visible_next_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "梅花3杀来袭，确认发动八卦阵",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": "g105_phase_confirm_button",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g105_bagua_native_offer_prompt",
+        "g105_native_second_slash_rank_prompt",
+        "g105_phase_confirm_button"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g105_bagua_offer_state_prompt",
+          "g105_slash3_public_state_prompt",
+          "g105_phase_confirm_button"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g105_bagua_offer_state_prompt",
+          "g105_slash3_public_state_prompt",
+          "g105_phase_confirm_button"
+        ]
+      ]
+    },
+    {
+      "label": "最后一张4点杀来袭，确认发动八卦阵",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": "g105_phase_confirm_button",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g105_bagua_native_offer_prompt",
+        "g105_native_third_slash_rank_prompt",
+        "g105_phase_confirm_button"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g105_bagua_offer_state_prompt",
+          "g105_slash4_public_state_prompt",
+          "g105_phase_confirm_button"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g105_bagua_offer_state_prompt",
+          "g105_slash4_public_state_prompt",
+          "g105_phase_confirm_button"
+        ]
+      ]
+    },
+    {
+      "label": "燃殇后兀突骨濒死，取消求桃",
+      "timeout": 25,
+      "settle": 0.27,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g105_wugu_dying_response"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g105_wugu_rescue_state_prompt",
+          "g105_wugu_dying_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g105_lightning_spadea_remains_state_prompt",
+    "g105_slash_fire_h7_ready_state_prompt"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "stage": 205,
+  "source": "https://www.bilibili.com/video/BV1P5XhBfEm7/?p=5",
+  "stage_name": "血染金銮",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "孙鲁班",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "observe",
+      "source_text": "等待左上张昭张纮的兵粮寸断判中，跳过摸牌，再等他以直谏给右上顾雍装备♠2藤甲。",
+      "source_seconds": [
+        0,
+        7
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待左上张昭张纮的兵粮寸断判中",
+          "evidence": "等待左上张昭张纮的兵粮寸断判中"
+        },
+        {
+          "op": "wait",
+          "value": "等他以直谏给右上顾雍装备♠2藤甲",
+          "evidence": "再等他以直谏给右上顾雍装备♠2藤甲"
+        }
+      ],
+      "postcondition": "等待左上张昭张纮的兵粮寸断判中。再等他以直谏给右上顾雍装备♠2藤甲",
+      "unresolved": [
+        {
+          "source_text": "跳过摸牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♠3顺手牵羊指定左上张昭张纮。取消这一次谮毁，等顺手面板出现后取其唯一手牌♦2闪。",
+      "source_seconds": [
+        6,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♠3顺手牵羊指定左上张昭张纮",
+            "target": "左上张昭张纮"
+          },
+          "evidence": "用♠3顺手牵羊指定左上张昭张纮"
+        },
+        {
+          "op": "cancel",
+          "value": "取消这一次谮毁",
+          "evidence": "取消这一次谮毁"
+        },
+        {
+          "op": "wait",
+          "value": "等顺手面板出现后取其唯一手牌♦2闪",
+          "evidence": "等顺手面板出现后取其唯一手牌♦2闪"
+        }
+      ],
+      "postcondition": "等顺手面板出现后取其唯一手牌♦2闪"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♠4雷杀指定右上顾雍。这次确认发动谮毁，选左上张昭张纮，令空手的张昭张纮也成为雷杀目标。",
+      "source_seconds": [
+        9,
+        13
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "用",
+            "instruction": "用♠4雷杀指定右上顾雍",
+            "target": "右上顾雍"
+          },
+          "evidence": "用♠4雷杀指定右上顾雍"
+        },
+        {
+          "op": "confirm",
+          "value": "确认发动谮毁",
+          "evidence": "这次确认发动谮毁"
+        },
+        {
+          "op": "select_target",
+          "value": "左上张昭张纮",
+          "evidence": "选左上张昭张纮"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "令空手的张昭张纮也成为雷杀目标",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "cancel",
+      "source_text": "取消右上顾雍的求桃，等待其阵亡及奖牌。雷杀继续结算左上张昭张纮，取消其求桃并等待通关。",
+      "source_seconds": [
+        12,
+        26
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消右上顾雍的求桃",
+          "evidence": "取消右上顾雍的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待其阵亡及奖牌",
+          "evidence": "等待其阵亡及奖牌"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其求桃",
+          "evidence": "取消其求桃并等待通关"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "取消其求桃并等待通关"
+        }
+      ],
+      "postcondition": "等待其阵亡及奖牌。等待通关",
+      "unresolved": [
+        {
+          "source_text": "雷杀继续结算左上张昭张纮",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

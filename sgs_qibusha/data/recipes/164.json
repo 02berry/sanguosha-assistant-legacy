@@ -1,0 +1,1170 @@
+{
+  "stage": 164,
+  "title": "江表三虎",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV193XTBkEmb/?p=4",
+  "locators": {
+    "g164_after_crossbow_sixth_slot_ready": {
+      "region": [
+        0.54375,
+        0.7620370370370371,
+        0.603125,
+        0.775
+      ],
+      "min_brightness": 0.58
+    },
+    "g164_c2_ready_slash_c2_sun_6": {
+      "template": "ui/hand/card_slash_club_2.png",
+      "region": [
+        0.3697916666666667,
+        0.7638888888888888,
+        0.4484375,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g164_c3_ready_after_equip": {
+      "template": "ui/hand/card_slash_club_3.png",
+      "region": [
+        0.5666666666666667,
+        0.7638888888888888,
+        0.6453125,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g164_c3_ready_slash_c3_sun_7": {
+      "template": "ui/hand/card_slash_club_3.png",
+      "region": [
+        0.4322916666666667,
+        0.7638888888888888,
+        0.5109375,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g164_chengpu_dying_seat": {
+      "dying_response": {
+        "seat_roi": [
+          0.0828125,
+          0.2935185185185185,
+          0.13802083333333334,
+          0.4203703703703704
+        ]
+      }
+    },
+    "g164_crossbow_equipped_phase_prompt": {
+      "region": [
+        0.896875,
+        0.887962962962963,
+        0.9890625,
+        0.9231481481481482
+      ],
+      "template": "ui/stage164/g164_crossbow_equipped_phase_prompt.png",
+      "max_distance": 0.085
+    },
+    "g164_d6_ready_slash_d6_chengpu_6": {
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g164_d7_raised_slash_d7_huang": {
+      "template": "ui/stage164/g164_d7_label.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g164_d7_raised_slash_d7_huang_pre": {
+      "template": "ui/stage164/g164_d7_label.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g164_d7_ready_slash_d7_huang": {
+      "template": "ui/stage164/g164_d7_label.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g164_d8_ready_huang_reward_8": {
+      "template": "ui/stage164/g164_d8_label.png",
+      "region": [
+        0.4578125,
+        0.7638888888888888,
+        0.5364583333333334,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g164_d8_ready_slash_d8_sun_8": {
+      "template": "ui/stage164/g164_d8_label.png",
+      "region": [
+        0.4578125,
+        0.7638888888888888,
+        0.5364583333333334,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g164_d9_ready_slash_d9_sun_6": {
+      "template": "ui/stage164/official_ab220671f399d226e7f33ff7.png",
+      "region": [
+        0.3697916666666667,
+        0.7638888888888888,
+        0.4484375,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082,
+      "reference_capture": {
+        "run": "20261203_081209_ec88c3",
+        "frame": "slash_d9_sun.png"
+      }
+    },
+    "g164_da_bow_raised_equip_crossbow": {
+      "template": "ui/stage164/g164_da_bow_label.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g164_da_bow_ready_after_chengpu": {
+      "template": "ui/stage164/g164_da_bow_label.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g164_da_bow_ready_equip_crossbow": {
+      "template": "ui/stage164/g164_da_bow_label.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g164_da_bow_ready_jiefan_draw": {
+      "template": "ui/stage164/g164_da_bow_label.png",
+      "region": [
+        0.2713541666666667,
+        0.7638888888888888,
+        0.35,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g164_dying_chengpu_prompt": {
+      "region": [
+        0.3541666666666667,
+        0.7175925925925926,
+        0.42291666666666666,
+        0.7388888888888889
+      ],
+      "template": "ui/stage164/g164_dying_chengpu_prompt.png",
+      "max_distance": 0.068
+    },
+    "g164_dying_huang_prompt": {
+      "region": [
+        0.3541666666666667,
+        0.7175925925925926,
+        0.42291666666666666,
+        0.7388888888888889
+      ],
+      "template": "ui/stage164/g164_dying_huang_prompt.png",
+      "max_distance": 0.068
+    },
+    "g164_dying_sun_prompt": {
+      "region": [
+        0.3541666666666667,
+        0.7175925925925926,
+        0.42291666666666666,
+        0.7388888888888889
+      ],
+      "template": "ui/stage164/g164_dying_sun_prompt.png",
+      "max_distance": 0.068
+    },
+    "g164_equip_crossbow_pick_slot_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 7,
+        "layout": "narrow"
+      }
+    },
+    "g164_equip_crossbow_pick_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 7,
+        "layout": "narrow"
+      }
+    },
+    "g164_finish_mvp": {
+      "region": [
+        0.5927083333333333,
+        0.2324074074074074,
+        0.896875,
+        0.39351851851851855
+      ],
+      "template": "ui/stage164/g164_finish_mvp.png",
+      "max_distance": 0.14
+    },
+    "g164_gongqi_armor_paper": {
+      "region": [
+        0.25416666666666665,
+        0.5157407407407407,
+        0.31302083333333336,
+        0.5305555555555556
+      ],
+      "min_brightness": 0.55
+    },
+    "g164_gongqi_bow_left_selected": {
+      "region": [
+        0.5302083333333333,
+        0.7870370370370371,
+        0.5338541666666666,
+        0.9212962962962963
+      ],
+      "selected_glow": 0.55
+    },
+    "g164_gongqi_bow_left_unselected": {
+      "region": [
+        0.5302083333333333,
+        0.7870370370370371,
+        0.5338541666666666,
+        0.9212962962962963
+      ],
+      "unselected_glow": 0.55
+    },
+    "g164_gongqi_bow_slot_paper": {
+      "region": [
+        0.5364583333333334,
+        0.7685185185185185,
+        0.546875,
+        0.812037037037037
+      ],
+      "min_brightness": 0.38
+    },
+    "g164_gongqi_discard_prompt": {
+      "region": [
+        0.24583333333333332,
+        0.7157407407407408,
+        0.6520833333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage164/g164_gongqi_discard_prompt.png",
+      "max_distance": 0.078
+    },
+    "g164_gongqi_discard_prompt_live0614b": {
+      "region": [
+        0.20885416666666667,
+        0.7157407407407408,
+        0.7901041666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage164/g164_gongqi_discard_prompt_live0614b.png",
+      "max_distance": 0.084
+    },
+    "g164_gongqi_discard_prompt_native_0231": {
+      "region": [
+        0.22447916666666667,
+        0.7166666666666667,
+        0.5114583333333333,
+        0.7453703703703703
+      ],
+      "template": "ui/stage164/g164_gongqi_discard_prompt_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g164_gongqi_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "g164_gongqi_popup": {
+      "region": [
+        0.45729166666666665,
+        0.14722222222222223,
+        0.5489583333333333,
+        0.18981481481481483
+      ],
+      "template": "ui/stage164/g164_gongqi_popup.png",
+      "max_distance": 0.095
+    },
+    "g164_gongqi_ready": {
+      "region": [
+        0.765625,
+        0.8564814814814815,
+        0.8541666666666666,
+        0.9314814814814815
+      ],
+      "template": "ui/stage164/g164_gongqi_ready.png",
+      "max_distance": 0.12
+    },
+    "g164_gongqi_target_prompt": {
+      "region": [
+        0.3541666666666667,
+        0.7175925925925926,
+        0.5729166666666666,
+        0.7425925925925926
+      ],
+      "template": "ui/stage164/g164_gongqi_target_prompt.png",
+      "max_distance": 0.074
+    },
+    "g164_gongqi_weapon_empty": {
+      "region": [
+        0.140625,
+        0.5074074074074074,
+        0.20729166666666668,
+        0.5296296296296297
+      ],
+      "max_brightness": 0.48
+    },
+    "g164_h5bow_raised_equipped_gongqi": {
+      "template": "ui/stage164/g164_h5bow_label.png",
+      "region": [
+        0.5666666666666667,
+        0.7481481481481481,
+        0.6453125,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g164_h5bow_raised_equipped_gongqi_live0614b": {
+      "region": [
+        0.5359375,
+        0.7435185185185185,
+        0.6322916666666667,
+        0.8898148148148148
+      ],
+      "template": "ui/stage164/g164_h5bow_raised_equipped_gongqi_live0614b.png",
+      "max_distance": 0.084
+    },
+    "g164_h5bow_ready_equipped_gongqi": {
+      "region": [
+        0.5354166666666667,
+        0.762962962962963,
+        0.628125,
+        0.9092592592592592
+      ],
+      "template": "ui/stage164/g164_h5bow_ready_equipped_gongqi_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g164_huang_dying_seat": {
+      "dying_response": {
+        "seat_roi": [
+          0.8989583333333333,
+          0.2898148148148148,
+          0.9572916666666667,
+          0.41944444444444445
+        ]
+      }
+    },
+    "g164_jiefan_prompt": {
+      "region": [
+        0.209375,
+        0.7157407407407408,
+        0.40729166666666666,
+        0.7435185185185185
+      ],
+      "template": "ui/stage164/g164_jiefan_prompt_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g164_jiefan_ready": {
+      "region": [
+        0.6614583333333334,
+        0.8564814814814815,
+        0.7598958333333333,
+        0.9324074074074075
+      ],
+      "template": "ui/stage164/g164_jiefan_ready.png",
+      "max_distance": 0.12
+    },
+    "g164_native_d8_slot_ready": {
+      "region": [
+        0.40260416666666665,
+        0.7620370370370371,
+        0.4640625,
+        0.8351851851851851
+      ],
+      "template": "ui/stage164/g164_native_d8_slot_ready.png",
+      "max_distance": 0.075,
+      "tap_point": [
+        0.434375,
+        0.875
+      ]
+    },
+    "g164_native_gongqi_discard_short_prompt": {
+      "region": [
+        0.2109375,
+        0.7157407407407408,
+        0.3260416666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage164/g164_native_gongqi_discard_short_prompt.png",
+      "max_distance": 0.085
+    },
+    "g164_native_gongqi_target_short_prompt": {
+      "region": [
+        0.5223958333333333,
+        0.7129629629629629,
+        0.6380208333333334,
+        0.7416666666666667
+      ],
+      "template": "ui/stage164/g164_native_gongqi_target_short_prompt.png",
+      "max_distance": 0.085
+    },
+    "g164_native_jiefan_short_prompt": {
+      "region": [
+        0.23645833333333333,
+        0.7157407407407408,
+        0.3307291666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage164/g164_native_jiefan_short_prompt.png",
+      "max_distance": 0.085
+    },
+    "g164_nw_selected": {
+      "region": [
+        0.2864583333333333,
+        0.31851851851851853,
+        0.3921875,
+        0.34444444444444444
+      ],
+      "selected_glow": 0.065
+    },
+    "g164_right_selected": {
+      "region": [
+        0.8677083333333333,
+        0.5148148148148148,
+        0.984375,
+        0.5462962962962963
+      ],
+      "selected_glow": 0.067
+    },
+    "g164_s2_vine_popup": {
+      "region": [
+        0.228125,
+        0.49722222222222223,
+        0.30416666666666664,
+        0.6564814814814814
+      ],
+      "template": "ui/stage164/g164_s2_vine_popup.png",
+      "max_distance": 0.087
+    },
+    "g164_s4_ready_after_club3": {
+      "template": "ui/hand/card_slash_thunder_spade_4.png",
+      "region": [
+        0.46822916666666664,
+        0.7638888888888888,
+        0.546875,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g164_s4_ready_slash_s4_sun_6": {
+      "template": "ui/stage164/official_e69b97c2daf5d0ccc1461930.png",
+      "region": [
+        0.3697916666666667,
+        0.7638888888888888,
+        0.4484375,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082,
+      "reference_capture": {
+        "run": "20261203_081209_ec88c3",
+        "frame": "slash_s4_sun.png"
+      }
+    },
+    "g164_self_selected": {
+      "region": [
+        0.8651041666666667,
+        0.9611111111111111,
+        0.9859375,
+        0.9916666666666667
+      ],
+      "selected_glow": 0.023
+    },
+    "g164_self_unselected": {
+      "region": [
+        0.8651041666666667,
+        0.9611111111111111,
+        0.9859375,
+        0.9916666666666667
+      ],
+      "unselected_glow": 0.023
+    },
+    "g164_slash_c2_sun_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 6,
+        "layout": "narrow"
+      }
+    },
+    "g164_slash_c3_sun_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 5,
+        "count": 7,
+        "layout": "narrow"
+      }
+    },
+    "g164_slash_d6_chengpu_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g164_slash_d7_huang_pick_slot_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 6,
+        "layout": "narrow"
+      }
+    },
+    "g164_slash_d7_huang_pick_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 6,
+        "layout": "narrow"
+      }
+    },
+    "g164_slash_d7_huang_target_visible": {
+      "region": [
+        0.8614583333333333,
+        0.24814814814814815,
+        0.8864583333333333,
+        0.3055555555555556
+      ],
+      "template": "ui/stage164/g164_slash_d7_huang_target_visible.png",
+      "max_distance": 0.145
+    },
+    "g164_sun_dying_seat": {
+      "dying_response": {
+        "seat_roi": [
+          0.33177083333333335,
+          0.10185185185185185,
+          0.3890625,
+          0.23425925925925925
+        ]
+      }
+    },
+    "g164_sun_vine_removed": {
+      "region": [
+        0.2677083333333333,
+        0.29259259259259257,
+        0.35,
+        0.32037037037037036
+      ],
+      "template": "ui/stage164/g164_sun_vine_removed.png",
+      "max_distance": 0.093
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage164/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_081209_ec88c3",
+        "frame": "dying_sun.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "保留麒麟弓，发动解烦",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g164_jiefan_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g164_jiefan_ready"
+      ]
+    },
+    {
+      "label": "解烦选择韩当自己",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g164_native_jiefan_short_prompt",
+        "g164_self_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g164_jiefan_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_nirvana_confirm",
+          "g164_native_jiefan_short_prompt",
+          "g164_self_selected"
+        ],
+        [
+          "battle_nirvana_confirm",
+          "g164_jiefan_prompt",
+          "g164_self_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认解烦指向自己，等诸葛连弩、方块7杀、方块2闪摸入",
+      "timeout": 26,
+      "settle": 0.12,
+      "tap": "battle_nirvana_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_nirvana_confirm",
+        "g164_native_jiefan_short_prompt",
+        "g164_self_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_nirvana_confirm",
+          "g164_jiefan_prompt",
+          "g164_self_selected"
+        ]
+      ]
+    },
+    {
+      "label": "摸牌结束后发动弓骑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g164_gongqi_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g164_gongqi_ready",
+        "g164_da_bow_ready_jiefan_draw"
+      ]
+    },
+    {
+      "label": "选装备区移入选择面板的红桃5麒麟弓",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.5807291666666666,
+        0.8694444444444445
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g164_native_gongqi_discard_short_prompt",
+        "g164_gongqi_bow_left_unselected",
+        "g164_gongqi_bow_slot_paper"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g164_gongqi_discard_prompt",
+          "g164_h5bow_ready_equipped_gongqi"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g164_gongqi_discard_prompt_native_0231",
+          "g164_h5bow_ready_equipped_gongqi"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g164_native_gongqi_discard_short_prompt",
+          "g164_gongqi_bow_left_selected",
+          "g164_gongqi_bow_slot_paper"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认丢弃红桃5麒麟弓",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g164_native_gongqi_discard_short_prompt",
+        "g164_gongqi_bow_left_selected",
+        "g164_gongqi_bow_slot_paper"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g164_gongqi_discard_prompt",
+          "g164_h5bow_raised_equipped_gongqi"
+        ],
+        [
+          "battle_active_confirm",
+          "g164_gongqi_discard_prompt_live0614b",
+          "g164_h5bow_raised_equipped_gongqi_live0614b"
+        ]
+      ]
+    },
+    {
+      "label": "弓骑选择装备区内有三张牌的孙策，核对橙框后确认",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g164_native_gongqi_target_short_prompt",
+        "g164_nw_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g164_gongqi_target_prompt",
+          "g164_nw_selected"
+        ]
+      ]
+    },
+    {
+      "label": "在孙策装备面板选择最左黑桃2藤甲",
+      "timeout": 18,
+      "settle": 0,
+      "picker_slot": {
+        "area": "equipment",
+        "slot": "armor"
+      },
+      "expect": [
+        "g164_gongqi_picker_countdown",
+        "g164_gongqi_popup",
+        "g164_gongqi_armor_paper",
+        "g164_gongqi_weapon_empty"
+      ],
+      "expect_any": [
+        [
+          "g164_gongqi_popup",
+          "g164_s2_vine_popup"
+        ]
+      ]
+    },
+    {
+      "label": "将方块6杀拖到最左目标",
+      "timeout": 24,
+      "settle": 0.12,
+      "swipe": {
+        "end": [
+          0.10677083333333333,
+          0.35185185185185186
+        ],
+        "milliseconds": 370,
+        "hand_slot": {
+          "slot": 2,
+          "count": 5,
+          "layout": "standard"
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g164_sun_vine_removed",
+        "g164_slash_d6_chengpu_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g164_d6_ready_slash_d6_chengpu_6",
+          "g164_sun_vine_removed"
+        ]
+      ],
+      "auxiliary": [
+        "g164_d6_ready_slash_d6_chengpu_6"
+      ]
+    },
+    {
+      "label": "程普濒死求桃时取消",
+      "timeout": 32,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g164_chengpu_dying_seat"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "guide_cancel",
+          "battle_disabled_confirm",
+          "g164_dying_chengpu_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g164_da_bow_ready_after_chengpu"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择方块A诸葛连弩",
+      "timeout": 20,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 7,
+        "layout": "narrow"
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g164_equip_crossbow_pick_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g164_da_bow_ready_equip_crossbow"
+        ]
+      ],
+      "auxiliary": [
+        "g164_da_bow_ready_equip_crossbow"
+      ]
+    },
+    {
+      "label": "确认方块A诸葛连弩",
+      "timeout": 20,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g164_equip_crossbow_pick_slot_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g164_da_bow_raised_equip_crossbow"
+        ]
+      ]
+    },
+    {
+      "label": "选择方块7杀",
+      "timeout": 20,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 2,
+        "count": 6,
+        "layout": "narrow"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g164_slash_d7_huang_pick_slot_ready",
+        "g164_after_crossbow_sixth_slot_ready",
+        "g164_crossbow_equipped_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g164_c3_ready_after_equip",
+          "g164_slash_d7_huang_pick_slot_ready"
+        ],
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g164_d7_ready_slash_d7_huang",
+          "g164_c3_ready_after_equip"
+        ]
+      ],
+      "auxiliary": [
+        "g164_d7_ready_slash_d7_huang",
+        "g164_c3_ready_after_equip"
+      ]
+    },
+    {
+      "label": "为方块7杀选择最右目标",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g164_slash_d7_huang_pick_slot_raised",
+        "g164_slash_d7_huang_target_visible"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g164_d7_raised_slash_d7_huang_pre",
+          "g164_slash_d7_huang_target_visible"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g164_slash_d7_huang_pick_slot_raised",
+          "g164_right_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g164_d7_raised_slash_d7_huang",
+          "g164_right_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块7杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g164_slash_d7_huang_pick_slot_raised",
+        "g164_right_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g164_d7_raised_slash_d7_huang",
+          "g164_right_selected"
+        ]
+      ]
+    },
+    {
+      "label": "黄盖濒死求桃时取消",
+      "timeout": 32,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g164_huang_dying_seat"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "guide_cancel",
+          "battle_disabled_confirm",
+          "g164_dying_huang_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g164_d8_ready_huang_reward_8"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "将方块8杀拖到左上目标",
+      "timeout": 24,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.3609375,
+          0.15833333333333333
+        ],
+        "milliseconds": 370,
+        "hand_slot": {
+          "slot": 6,
+          "count": 8,
+          "layout": "narrow"
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "battle_countdown",
+        "g164_native_d8_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g164_d8_ready_slash_d8_sun_8",
+          "g164_native_d8_slot_ready"
+        ]
+      ],
+      "auxiliary": [
+        "g164_d8_ready_slash_d8_sun_8"
+      ]
+    },
+    {
+      "label": "将梅花3杀拖到左上目标",
+      "timeout": 24,
+      "settle": 0.12,
+      "swipe": {
+        "end": [
+          0.3609375,
+          0.15833333333333333
+        ],
+        "milliseconds": 370,
+        "hand_slot": {
+          "slot": 5,
+          "count": 7,
+          "layout": "narrow"
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g164_slash_c3_sun_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g164_c3_ready_slash_c3_sun_7"
+        ]
+      ],
+      "auxiliary": [
+        "g164_c3_ready_slash_c3_sun_7"
+      ]
+    },
+    {
+      "label": "将梅花2杀拖到左上目标",
+      "timeout": 24,
+      "settle": 0.12,
+      "swipe": {
+        "end": [
+          0.3609375,
+          0.15833333333333333
+        ],
+        "milliseconds": 370,
+        "hand_slot": {
+          "slot": 4,
+          "count": 6,
+          "layout": "narrow"
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g164_s4_ready_after_club3",
+        "g164_slash_c2_sun_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g164_c2_ready_slash_c2_sun_6",
+          "g164_s4_ready_after_club3"
+        ]
+      ],
+      "auxiliary": [
+        "g164_c2_ready_slash_c2_sun_6",
+        "g164_s4_ready_after_club3"
+      ]
+    },
+    {
+      "label": "将黑桃4雷杀拖到左上目标",
+      "timeout": 24,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.40520833333333334,
+          0.8518518518518519
+        ],
+        "end": [
+          0.3609375,
+          0.15833333333333333
+        ],
+        "milliseconds": 370
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g164_s4_ready_slash_s4_sun_6"
+      ]
+    },
+    {
+      "label": "将方块9杀拖到左上目标",
+      "timeout": 24,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.40520833333333334,
+          0.8518518518518519
+        ],
+        "end": [
+          0.3609375,
+          0.15833333333333333
+        ],
+        "milliseconds": 370
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g164_d9_ready_slash_d9_sun_6"
+      ]
+    },
+    {
+      "label": "孙策濒死求桃时取消",
+      "timeout": 32,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g164_sun_dying_seat"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "guide_cancel",
+          "battle_disabled_confirm",
+          "g164_dying_sun_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g164_finish_mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

@@ -1,0 +1,140 @@
+{
+  "stage": 236,
+  "source": "https://www.bilibili.com/video/BV1rtXvBvE4u/?p=6",
+  "stage_name": "周公吐哺",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "神曹操",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "用♥2火攻指定自己。先展示唯一的♥2闪，再把同一张♥2闪作为红桃弃牌，令火攻对自己造成1点伤害。",
+      "source_seconds": [
+        0,
+        4
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻指定自己",
+            "target": "自己"
+          },
+          "evidence": "用♥2火攻指定自己"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♥2闪"
+            ],
+            "instruction": "展示唯一的♥2闪",
+            "intent": "展示"
+          },
+          "evidence": "先展示唯一的♥2闪"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "instruction": "把同一张♥2闪作为红桃弃牌",
+            "candidate": "同一张♥2闪",
+            "as": "红桃弃牌",
+            "cards": [
+              "♥2闪"
+            ]
+          },
+          "evidence": "再把同一张♥2闪作为红桃弃牌"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "令火攻对自己造成1点伤害",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "observe",
+      "source_text": "出现归心时点击确定，依次拿右上界刘备和左上界孙权唯一的手牌，得到♣7南蛮入侵和♥A万箭齐发。",
+      "source_seconds": [
+        3,
+        7
+      ],
+      "inputs": [],
+      "postcondition": "得到♣7南蛮入侵和♥A万箭齐发",
+      "unresolved": [
+        {
+          "source_text": "出现归心时点击确定",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "依次拿右上界刘备和左上界孙权唯一的手牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "先打♣7南蛮入侵。等两名反贼都掉到1体力后，再打♥A万箭齐发。",
+      "source_seconds": [
+        6,
+        11
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "打",
+            "instruction": "打♣7南蛮入侵"
+          },
+          "evidence": "先打♣7南蛮入侵"
+        },
+        {
+          "op": "wait",
+          "value": "等两名反贼都掉到1体力后",
+          "evidence": "等两名反贼都掉到1体力后"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥A万箭齐发",
+            "intent": "打",
+            "instruction": "打♥A万箭齐发"
+          },
+          "evidence": "再打♥A万箭齐发"
+        }
+      ],
+      "postcondition": "等两名反贼都掉到1体力后"
+    },
+    {
+      "source_step": 4,
+      "pattern": "cancel",
+      "source_text": "两名反贼依次进入濒死。放弃界刘备及界孙权的求桃，等待通关。",
+      "source_seconds": [
+        10,
+        27
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "放弃界刘备及界孙权的求桃",
+          "evidence": "放弃界刘备及界孙权的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "两名反贼依次进入濒死。等待通关"
+    }
+  ]
+}

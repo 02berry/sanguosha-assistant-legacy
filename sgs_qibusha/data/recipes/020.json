@@ -1,0 +1,464 @@
+{
+  "stage": 20,
+  "title": "探囊取物",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1xiQUBCE7g/?p=10",
+  "locators": {
+    "s20_objective": {
+      "region": [
+        0.034375,
+        0.07037037037037037,
+        0.15677083333333333,
+        0.13148148148148148
+      ],
+      "template": "ui/stage20/s20_objective.png",
+      "max_distance": 0.081
+    },
+    "s20_snatch_popup": {
+      "region": [
+        0.4276041666666667,
+        0.15833333333333333,
+        0.58125,
+        0.21203703703703702
+      ],
+      "template": "ui/stage20/s20_snatch_popup.png",
+      "max_distance": 0.091
+    },
+    "s20_snatch_slash6": {
+      "region": [
+        0.23385416666666667,
+        0.2574074074074074,
+        0.31666666666666665,
+        0.337037037037037
+      ],
+      "template": "ui/stage20/s20_snatch_slash6.png",
+      "max_distance": 0.085
+    },
+    "s20_qixi_available": {
+      "region": [
+        0.7760416666666666,
+        0.8675925925925926,
+        0.840625,
+        0.9157407407407407
+      ],
+      "template": "ui/stage20/s20_qixi_available.png",
+      "max_distance": 0.092
+    },
+    "s20_qixi_prompt": {
+      "region": [
+        0.2953125,
+        0.7138888888888889,
+        0.6885416666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage20/s20_qixi_prompt.png",
+      "max_distance": 0.1
+    },
+    "s20_lion_equipped": {
+      "region": [
+        0.5703125,
+        0.85,
+        0.6494791666666667,
+        0.9
+      ],
+      "template": "ui/stage20/s20_lion_equipped.png",
+      "max_distance": 0.08
+    },
+    "s20_dismantle_popup": {
+      "region": [
+        0.42291666666666666,
+        0.1574074074074074,
+        0.578125,
+        0.21296296296296297
+      ],
+      "template": "ui/stage20/s20_dismantle_popup.png",
+      "max_distance": 0.092
+    },
+    "s20_dismantle_dodge3": {
+      "region": [
+        0.13072916666666667,
+        0.2601851851851852,
+        0.21770833333333334,
+        0.3388888888888889
+      ],
+      "template": "ui/stage20/s20_dismantle_dodge3.png",
+      "max_distance": 0.078
+    },
+    "s20_sun_one_card": {
+      "region": [
+        0.43385416666666665,
+        0.29444444444444445,
+        0.459375,
+        0.3351851851851852
+      ],
+      "template": "ui/stage20/s20_sun_one_card.png",
+      "max_distance": 0.07
+    },
+    "s20_sun_empty": {
+      "region": [
+        0.43385416666666665,
+        0.29444444444444445,
+        0.459375,
+        0.3351851851851852
+      ],
+      "template": "ui/stage20/s20_sun_empty.png",
+      "max_distance": 0.07
+    },
+    "s20_sun_4_hp": {
+      "region": [
+        0.4395833333333333,
+        0.21666666666666667,
+        0.4546875,
+        0.25
+      ],
+      "template": "ui/stage20/s20_sun_4_hp.png",
+      "max_distance": 0.055
+    },
+    "s20_sun_2_hp": {
+      "region": [
+        0.4395833333333333,
+        0.21666666666666667,
+        0.4546875,
+        0.25
+      ],
+      "template": "ui/stage20/s20_sun_2_hp.png",
+      "max_distance": 0.055
+    },
+    "s20_crossbow_equipped": {
+      "region": [
+        0.89375,
+        0.8888888888888888,
+        0.9838541666666667,
+        0.9194444444444444
+      ],
+      "template": "ui/stage20/s20_crossbow_equipped.png",
+      "max_distance": 0.1
+    },
+    "s20_sun_dying_text": {
+      "region": [
+        0.3625,
+        0.7129629629629629,
+        0.621875,
+        0.7490740740740741
+      ],
+      "template": "ui/stage20/s20_sun_dying_text.png",
+      "max_distance": 0.105
+    },
+    "s20_sun_help": {
+      "region": [
+        0.4859375,
+        0.1037037037037037,
+        0.5161458333333333,
+        0.2064814814814815
+      ],
+      "template": "ui/stage20/s20_sun_help.png",
+      "max_distance": 0.1
+    },
+    "s20_cancel_rescue": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6888888888888889
+      ],
+      "template": "ui/stage20/s20_cancel_rescue.png",
+      "max_distance": 0.1
+    },
+    "s20_hand_5": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage20/s20_hand_5.png",
+      "max_distance": 0.052
+    },
+    "s20_hand_4": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage20/s20_hand_4.png",
+      "max_distance": 0.052
+    },
+    "s20_hand_3": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage20/s20_hand_3.png",
+      "max_distance": 0.052
+    },
+    "s20_hand_2": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage20/s20_hand_2.png",
+      "max_distance": 0.052
+    },
+    "s20_fire4_ready": {
+      "hand_template": "ui/stage20/s20_fire4_label.png",
+      "hand_state": "ready"
+    },
+    "s20_fire4_raised": {
+      "hand_template": "ui/stage20/s20_fire4_label.png",
+      "hand_state": "raised"
+    },
+    "s20_fire5_ready": {
+      "hand_template": "ui/stage20/s20_fire5_label.png",
+      "hand_state": "ready"
+    },
+    "s20_fire5_raised": {
+      "hand_template": "ui/stage20/s20_fire5_label.png",
+      "hand_state": "raised"
+    },
+    "s20_snatch_diamond3_ready": {
+      "hand_template": "ui/stage20/s20_snatch_diamond3_label.png",
+      "hand_state": "ready"
+    },
+    "s20_snatch_diamond3_raised": {
+      "hand_template": "ui/stage20/s20_snatch_diamond3_label.png",
+      "hand_state": "raised"
+    },
+    "s20_lion_club_a_ready": {
+      "hand_template": "ui/stage20/s20_lion_club_a_label.png",
+      "hand_state": "ready"
+    },
+    "s20_lion_club_a_raised": {
+      "hand_template": "ui/stage20/s20_lion_club_a_label.png",
+      "hand_state": "raised"
+    },
+    "s20_sun_selected": {
+      "region": [
+        0.421875,
+        0.1287037037037037,
+        0.4375,
+        0.20462962962962963
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "第20关 · 选择方块4火杀",
+      "tap": "s20_fire4_ready",
+      "expect": [
+        "s20_objective",
+        "battle_idle",
+        "s20_fire4_ready",
+        "s20_hand_5"
+      ],
+      "timeout": 15,
+      "settle": 0.35
+    },
+    {
+      "label": "第20关 · 确认方块4火杀用于自动选中的SP孙皓",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s20_objective",
+        "battle_active_confirm",
+        "s20_fire4_raised",
+        "s20_sun_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.7
+    },
+    {
+      "label": "第20关 · 选择方块3顺手牵羊",
+      "tap": "s20_snatch_diamond3_ready",
+      "expect": [
+        "s20_objective",
+        "battle_idle",
+        "s20_snatch_diamond3_ready",
+        "s20_hand_4"
+      ],
+      "timeout": 15,
+      "settle": 0.35
+    },
+    {
+      "label": "第20关 · 确认方块3顺手牵羊用于自动选中的SP孙皓",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s20_objective",
+        "battle_active_confirm",
+        "s20_snatch_diamond3_raised",
+        "s20_sun_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.7
+    },
+    {
+      "label": "第20关 · 从顺手牵羊界面选择第二张方块6杀",
+      "tap": [
+        0.27760416666666665,
+        0.36574074074074076
+      ],
+      "expect": [
+        "s20_objective",
+        "s20_snatch_popup",
+        "s20_snatch_slash6"
+      ],
+      "timeout": 12,
+      "settle": 0.71
+    },
+    {
+      "label": "第20关 · 收到方块6杀后发动奇袭",
+      "tap": [
+        0.809375,
+        0.8888888888888888
+      ],
+      "expect": [
+        "s20_objective",
+        "battle_idle",
+        "s20_qixi_available",
+        "s20_sun_one_card",
+        "card_slash_diamond_6_ready",
+        "s20_hand_4"
+      ],
+      "timeout": 13,
+      "settle": 0.35
+    },
+    {
+      "label": "第20关 · 奇袭选择已装备的梅花A白银狮子",
+      "tap": "s20_lion_club_a_ready",
+      "expect": [
+        "s20_objective",
+        "battle_disabled_confirm",
+        "s20_qixi_prompt",
+        "s20_lion_equipped",
+        "s20_lion_club_a_ready"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第20关 · 确认白银狮子转过河拆桥",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s20_objective",
+        "battle_active_confirm",
+        "s20_lion_club_a_raised",
+        "s20_sun_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.6,
+      "auxiliary": [
+        "s20_qixi_prompt"
+      ]
+    },
+    {
+      "label": "第20关 · 拆SP孙皓手牌区的方块3闪",
+      "tap": [
+        0.17447916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "s20_objective",
+        "s20_dismantle_popup",
+        "s20_dismantle_dodge3"
+      ],
+      "timeout": 12,
+      "settle": 0.8
+    },
+    {
+      "label": "第20关 · 选择方块6杀",
+      "tap": "card_slash_diamond_6_ready",
+      "expect": [
+        "s20_objective",
+        "battle_idle",
+        "card_slash_diamond_6_ready",
+        "s20_sun_empty",
+        "s20_crossbow_equipped",
+        "s20_hand_4"
+      ],
+      "timeout": 15,
+      "settle": 0.35
+    },
+    {
+      "label": "第20关 · 确认方块6杀用于自动选中的SP孙皓",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s20_objective",
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "s20_sun_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.7
+    },
+    {
+      "label": "第20关 · 选择方块5火杀",
+      "tap": "s20_fire5_ready",
+      "expect": [
+        "s20_objective",
+        "battle_idle",
+        "s20_fire5_ready",
+        "s20_sun_4_hp",
+        "s20_hand_3"
+      ],
+      "timeout": 15,
+      "settle": 0.35
+    },
+    {
+      "label": "第20关 · 确认方块5火杀用于自动选中的SP孙皓",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s20_objective",
+        "battle_active_confirm",
+        "s20_fire5_raised",
+        "s20_sun_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.7
+    },
+    {
+      "label": "第20关 · 选择方块A决斗",
+      "tap": "card_duel_diamond_a_ready",
+      "expect": [
+        "s20_objective",
+        "battle_idle",
+        "card_duel_diamond_a_ready",
+        "s20_sun_2_hp",
+        "s20_hand_2"
+      ],
+      "timeout": 15,
+      "settle": 0.35
+    },
+    {
+      "label": "第20关 · 确认方块A决斗用于自动选中的SP孙皓",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s20_objective",
+        "battle_active_confirm",
+        "card_duel_diamond_a_raised",
+        "s20_sun_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.8
+    },
+    {
+      "label": "第20关 · SP孙皓濒死时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s20_objective",
+        "s20_sun_dying_text",
+        "s20_sun_help",
+        "s20_cancel_rescue",
+        "battle_disabled_confirm"
+      ],
+      "timeout": 24,
+      "settle": 0.82
+    }
+  ]
+}

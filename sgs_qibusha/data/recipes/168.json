@@ -1,0 +1,1660 @@
+{
+  "stage": 168,
+  "title": "象重几何",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV193XTBkEmb/?p=8",
+  "locators": {
+    "g168_axe_cold_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g168_axe_cold_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g168_axe_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g168_axe_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g168_axe_raised_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/stage168/g168_axe_raised_phase_prompt.png",
+      "max_distance": 0.088
+    },
+    "g168_axe_ready_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage168/g168_axe_ready_phase_prompt.png",
+      "max_distance": 0.088
+    },
+    "g168_before_self_fire_first_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g168_cao_selected": {
+      "region": [
+        0.8541666666666666,
+        0.9027777777777778,
+        0.8666666666666667,
+        0.9324074074074075
+      ],
+      "selected_glow": 0.062
+    },
+    "g168_cao_unselected": {
+      "region": [
+        0.8541666666666666,
+        0.9027777777777778,
+        0.8666666666666667,
+        0.9324074074074075
+      ],
+      "unselected_glow": 0.062
+    },
+    "g168_chain_j_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g168_chain_j_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g168_chain_j_ready_phase_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage168/g168_chain_j_ready_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g168_chain_k_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g168_chain_k_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g168_chain_k_raised_phase_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.7490740740740741,
+        0.3494791666666667,
+        0.825
+      ],
+      "template": "ui/stage168/g168_chain_k_raised_phase_prompt.png",
+      "max_distance": 0.088
+    },
+    "g168_chain_k_rank_suit_raised_phase_prompt": {
+      "region": [
+        0.27239583333333334,
+        0.7472222222222222,
+        0.2875,
+        0.799074074074074
+      ],
+      "template": "ui/stage168/g168_chain_k_rank_suit_raised_phase_prompt.png",
+      "max_distance": 0.072
+    },
+    "g168_chain_k_ready_phase_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage168/g168_chain_k_ready_phase_prompt.png",
+      "max_distance": 0.088
+    },
+    "g168_chain_target_prompt": {
+      "region": [
+        0.3880208333333333,
+        0.7166666666666667,
+        0.6583333333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage168/g168_chain_target_prompt_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g168_chengxiang_bottom_1_blank": {
+      "region": [
+        0.2989583333333333,
+        0.43425925925925923,
+        0.36041666666666666,
+        0.44722222222222224
+      ],
+      "max_brightness": 0.42
+    },
+    "g168_chengxiang_bottom_1_paper": {
+      "region": [
+        0.2989583333333333,
+        0.43425925925925923,
+        0.36041666666666666,
+        0.44722222222222224
+      ],
+      "min_brightness": 0.55
+    },
+    "g168_chengxiang_bottom_2_blank": {
+      "region": [
+        0.4083333333333333,
+        0.43425925925925923,
+        0.46979166666666666,
+        0.44722222222222224
+      ],
+      "max_brightness": 0.42
+    },
+    "g168_chengxiang_bottom_2_paper": {
+      "region": [
+        0.4083333333333333,
+        0.43425925925925923,
+        0.46979166666666666,
+        0.44722222222222224
+      ],
+      "min_brightness": 0.55
+    },
+    "g168_chengxiang_bottom_3_blank": {
+      "region": [
+        0.5177083333333333,
+        0.43425925925925923,
+        0.5791666666666667,
+        0.44722222222222224
+      ],
+      "max_brightness": 0.42
+    },
+    "g168_chengxiang_bottom_3_paper": {
+      "region": [
+        0.5177083333333333,
+        0.43425925925925923,
+        0.5791666666666667,
+        0.44722222222222224
+      ],
+      "min_brightness": 0.55
+    },
+    "g168_chengxiang_bottom_4_blank": {
+      "region": [
+        0.6270833333333333,
+        0.43425925925925923,
+        0.6885416666666667,
+        0.44722222222222224
+      ],
+      "max_brightness": 0.42
+    },
+    "g168_chengxiang_bottom_4_paper": {
+      "region": [
+        0.6270833333333333,
+        0.43425925925925923,
+        0.6885416666666667,
+        0.44722222222222224
+      ],
+      "min_brightness": 0.55
+    },
+    "g168_chengxiang_draw_top4": {
+      "region": [
+        0.6182291666666667,
+        0.2037037037037037,
+        0.703125,
+        0.29074074074074074
+      ],
+      "template": "ui/stage168/chengxiang_draw_top4.png",
+      "max_distance": 0.098
+    },
+    "g168_chengxiang_offer": {
+      "region": [
+        0.41041666666666665,
+        0.7148148148148148,
+        0.5291666666666667,
+        0.7416666666666667
+      ],
+      "template": "ui/stage168/chengxiang_offer.png",
+      "max_distance": 0.09
+    },
+    "g168_chengxiang_original_draw_phase_prompt": {
+      "region": [
+        0.37083333333333335,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8324074074074074
+      ],
+      "template": "ui/stage168/g168_chengxiang_original_draw_phase_prompt.png",
+      "max_distance": 0.11
+    },
+    "g168_chengxiang_original_fire_phase_prompt": {
+      "region": [
+        0.07552083333333333,
+        0.7638888888888888,
+        0.15260416666666668,
+        0.8324074074074074
+      ],
+      "template": "ui/stage168/g168_chengxiang_original_fire_phase_prompt.png",
+      "max_distance": 0.11
+    },
+    "g168_chengxiang_panel_title": {
+      "region": [
+        0.4390625,
+        0.13796296296296295,
+        0.5630208333333333,
+        0.2
+      ],
+      "template": "ui/stage168/chengxiang_panel_title.png",
+      "max_distance": 0.12
+    },
+    "g168_chengxiang_top_1_blank": {
+      "region": [
+        0.2989583333333333,
+        0.17777777777777778,
+        0.36041666666666666,
+        0.19074074074074074
+      ],
+      "max_brightness": 0.42
+    },
+    "g168_chengxiang_top_1_paper": {
+      "region": [
+        0.2989583333333333,
+        0.17777777777777778,
+        0.36041666666666666,
+        0.19074074074074074
+      ],
+      "min_brightness": 0.55
+    },
+    "g168_chengxiang_top_2_blank": {
+      "region": [
+        0.4083333333333333,
+        0.17777777777777778,
+        0.46979166666666666,
+        0.19074074074074074
+      ],
+      "max_brightness": 0.42
+    },
+    "g168_chengxiang_top_2_paper": {
+      "region": [
+        0.4083333333333333,
+        0.17777777777777778,
+        0.46979166666666666,
+        0.19074074074074074
+      ],
+      "min_brightness": 0.55
+    },
+    "g168_chengxiang_top_3_blank": {
+      "region": [
+        0.5177083333333333,
+        0.17777777777777778,
+        0.5791666666666667,
+        0.19074074074074074
+      ],
+      "max_brightness": 0.42
+    },
+    "g168_chengxiang_top_3_paper": {
+      "region": [
+        0.5177083333333333,
+        0.17777777777777778,
+        0.5791666666666667,
+        0.19074074074074074
+      ],
+      "min_brightness": 0.55
+    },
+    "g168_chengxiang_top_4_blank": {
+      "region": [
+        0.6270833333333333,
+        0.17777777777777778,
+        0.6885416666666667,
+        0.19074074074074074
+      ],
+      "max_brightness": 0.42
+    },
+    "g168_chengxiang_top_4_paper": {
+      "region": [
+        0.6270833333333333,
+        0.17777777777777778,
+        0.6885416666666667,
+        0.19074074074074074
+      ],
+      "min_brightness": 0.55
+    },
+    "g168_club2_slash_ready_phase_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage168/g168_club2_slash_ready_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g168_cold_sword_post_equip_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage168/g168_cold_sword_post_equip_phase_prompt.png",
+      "max_distance": 0.088
+    },
+    "g168_draw_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g168_draw_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g168_fire_target_prompt": {
+      "region": [
+        0.2994791666666667,
+        0.7064814814814815,
+        0.6927083333333334,
+        0.7416666666666667
+      ],
+      "template": "ui/stage168/fire_target_prompt.png",
+      "max_distance": 0.088
+    },
+    "g168_heart3_fire_ready_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage168/g168_heart3_fire_ready_phase_prompt.png",
+      "max_distance": 0.088
+    },
+    "g168_heart3_rank_raised_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.75,
+        0.18854166666666666,
+        0.8009259259259259
+      ],
+      "template": "ui/stage168/g168_heart3_rank_raised_phase_prompt.png",
+      "max_distance": 0.035
+    },
+    "g168_heart3_rank_suit_after_target_phase_prompt": {
+      "region": [
+        0.171875,
+        0.7490740740740741,
+        0.1890625,
+        0.8009259259259259
+      ],
+      "template": "ui/stage168/g168_heart3_rank_suit_after_target_phase_prompt.png",
+      "max_distance": 0.064
+    },
+    "g168_native_axe_cyan_prompt": {
+      "region": [
+        0.35520833333333335,
+        0.7111111111111111,
+        0.4203125,
+        0.7425925925925926
+      ],
+      "template": "ui/stage168/g168_native_axe_cyan_prompt.png",
+      "max_distance": 0.43,
+      "cyan_text": true
+    },
+    "g168_native_chengxiang_cyan_prompt": {
+      "region": [
+        0.26510416666666664,
+        0.712037037037037,
+        0.3078125,
+        0.7435185185185185
+      ],
+      "template": "ui/stage168/g168_native_chengxiang_cyan_prompt.png",
+      "max_distance": 0.42,
+      "cyan_text": true
+    },
+    "g168_native_chengxiang_panel_red": {
+      "countdown_layout": "card_picker_confirm"
+    },
+    "g168_native_chengxiang_short_title": {
+      "region": [
+        0.4630208333333333,
+        0.0787037037037037,
+        0.5463541666666667,
+        0.1287037037037037
+      ],
+      "template": "ui/stage168/g168_native_chengxiang_short_title.png",
+      "max_distance": 0.09
+    },
+    "g168_native_renxin_short_phase_prompt": {
+      "region": [
+        0.2552083333333333,
+        0.7148148148148148,
+        0.34427083333333336,
+        0.7416666666666667
+      ],
+      "template": "ui/stage168/official_0926908dbf0459ba61002891.png",
+      "max_distance": 0.12,
+      "reference_capture": {
+        "run": "20261203_092052_f7217a",
+        "frame": "renxin_cancel.png"
+      }
+    },
+    "g168_native_self_fire_cost_cyan_prompt": {
+      "region": [
+        0.4296875,
+        0.7138888888888889,
+        0.5015625,
+        0.7416666666666667
+      ],
+      "template": "ui/stage168/g168_native_self_fire_cost_cyan_prompt.png",
+      "max_distance": 0.43,
+      "cyan_text": true
+    },
+    "g168_native_self_fire_show_cyan_prompt": {
+      "region": [
+        0.4192708333333333,
+        0.7148148148148148,
+        0.46197916666666666,
+        0.7416666666666667
+      ],
+      "template": "ui/stage168/g168_native_self_fire_show_cyan_prompt.png",
+      "max_distance": 0.43,
+      "cyan_text": true
+    },
+    "g168_native_zhou_fire_cost_cyan_prompt": {
+      "region": [
+        0.47760416666666666,
+        0.712037037037037,
+        0.50625,
+        0.7416666666666667
+      ],
+      "template": "ui/stage168/g168_native_zhou_fire_cost_cyan_prompt.png",
+      "max_distance": 0.43,
+      "cyan_text": true
+    },
+    "g168_recast": {
+      "region": [
+        0.22291666666666668,
+        0.6305555555555555,
+        0.33125,
+        0.6898148148148148
+      ],
+      "template": "ui/stage168/recast.png",
+      "max_distance": 0.092
+    },
+    "g168_self_fire_cost_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g168_self_fire_cost_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g168_self_fire_cost_prompt": {
+      "region": [
+        0.35989583333333336,
+        0.7101851851851851,
+        0.5927083333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage168/self_fire_cost_prompt.png",
+      "max_distance": 0.1
+    },
+    "g168_self_fire_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g168_self_fire_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g168_self_fire_show_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g168_self_fire_show_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g168_self_show_prompt": {
+      "region": [
+        0.359375,
+        0.7101851851851851,
+        0.5625,
+        0.7435185185185185
+      ],
+      "template": "ui/stage168/self_show_prompt.png",
+      "max_distance": 0.105
+    },
+    "g168_shadow_horse_equip": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage168/shadow_horse_equip.png",
+      "max_distance": 0.088
+    },
+    "g168_shadow_horse_raised_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/stage168/g168_shadow_horse_raised_phase_prompt.png",
+      "max_distance": 0.088
+    },
+    "g168_slash_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g168_slash_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g168_sword_ready_for_display_phase_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage168/g168_sword_ready_for_display_phase_prompt.png",
+      "max_distance": 0.088
+    },
+    "g168_sword_ready_for_fire_cost_phase_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage168/g168_sword_ready_for_fire_cost_phase_prompt.png",
+      "max_distance": 0.088
+    },
+    "g168_zhou_defeated": {
+      "region": [
+        0.4552083333333333,
+        0.03796296296296296,
+        0.5401041666666667,
+        0.3138888888888889
+      ],
+      "template": "ui/stage168/zhou_defeated.png",
+      "max_distance": 0.12
+    },
+    "g168_zhou_dying_phase_prompt": {
+      "region": [
+        0.328125,
+        0.7111111111111111,
+        0.478125,
+        0.7453703703703703
+      ],
+      "template": "ui/stage168/g168_zhou_dying_phase_prompt.png",
+      "max_distance": 0.1
+    },
+    "g168_zhou_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.4817708333333333,
+          0.10185185185185185,
+          0.5229166666666667,
+          0.21574074074074073
+        ]
+      }
+    },
+    "g168_zhou_fire_cost_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g168_zhou_fire_cost_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g168_zhou_fire_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 4
+      }
+    },
+    "g168_zhou_fire_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 4
+      }
+    },
+    "g168_zhou_selected": {
+      "region": [
+        0.4322916666666667,
+        0.18981481481481483,
+        0.44479166666666664,
+        0.21944444444444444
+      ],
+      "selected_glow": 0.06
+    },
+    "g168_zhou_unselected": {
+      "region": [
+        0.4322916666666667,
+        0.18981481481481483,
+        0.44479166666666664,
+        0.21944444444444444
+      ],
+      "unselected_glow": 0.06
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage168/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_092052_f7217a",
+        "frame": "renxin_cancel.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选♠J铁索连环",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g168_chain_j_pick_slot_available",
+        "g168_chain_j_ready_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g168_chain_j_ready_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g168_recast",
+          "g168_chain_j_pick_slot_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点重铸，换♣K铁索连环",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g168_recast",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g168_recast",
+        "g168_chain_j_pick_slot_selected"
+      ]
+    },
+    {
+      "label": "选♣K铁索连环",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g168_chain_k_pick_slot_available",
+        "g168_chain_k_ready_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g168_chain_k_ready_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g168_chain_k_pick_slot_selected",
+          "g168_chain_target_prompt",
+          "g168_chain_k_rank_suit_raised_phase_prompt",
+          "g168_zhou_unselected",
+          "g168_cao_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g168_chain_k_pick_slot_selected",
+          "g168_chain_target_prompt",
+          "g168_chain_k_rank_suit_raised_phase_prompt",
+          "g168_zhou_selected",
+          "g168_cao_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g168_chain_k_pick_slot_selected",
+          "g168_chain_target_prompt",
+          "g168_chain_k_rank_suit_raised_phase_prompt",
+          "g168_zhou_selected",
+          "g168_cao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "先选上方星·周不疑",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.496875,
+        0.14629629629629629
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g168_chain_k_pick_slot_selected",
+        "g168_chain_target_prompt",
+        "g168_chain_k_rank_suit_raised_phase_prompt",
+        "g168_zhou_unselected",
+        "g168_cao_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g168_chain_k_pick_slot_selected",
+          "g168_chain_target_prompt",
+          "g168_chain_k_rank_suit_raised_phase_prompt",
+          "g168_zhou_selected",
+          "g168_cao_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g168_chain_k_pick_slot_selected",
+          "g168_chain_target_prompt",
+          "g168_chain_k_rank_suit_raised_phase_prompt",
+          "g168_zhou_selected",
+          "g168_cao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再点右下曹冲",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.9270833333333334,
+        0.7870370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g168_chain_k_pick_slot_selected",
+        "g168_chain_target_prompt",
+        "g168_chain_k_rank_suit_raised_phase_prompt",
+        "g168_zhou_selected",
+        "g168_cao_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g168_chain_k_pick_slot_selected",
+          "g168_chain_target_prompt",
+          "g168_chain_k_rank_suit_raised_phase_prompt",
+          "g168_zhou_selected",
+          "g168_cao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认同时横置周不疑和曹冲",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g168_chain_k_pick_slot_selected",
+        "g168_chain_target_prompt",
+        "g168_chain_k_rank_suit_raised_phase_prompt",
+        "g168_zhou_selected",
+        "g168_cao_selected"
+      ]
+    },
+    {
+      "label": "选♥3火攻",
+      "timeout": 18,
+      "settle": 0,
+      "unless": [
+        "g168_chain_k_ready_phase_prompt",
+        "g168_chain_k_raised_phase_prompt"
+      ],
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g168_self_fire_pick_slot_available",
+        "g168_heart3_fire_ready_phase_prompt",
+        "g168_sword_ready_for_display_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g168_heart3_fire_ready_phase_prompt",
+          "g168_sword_ready_for_display_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g168_self_fire_pick_slot_selected",
+          "g168_before_self_fire_first_slot_ready",
+          "g168_zhou_selected",
+          "g168_cao_unselected"
+        ],
+        [
+          "battle_active_confirm",
+          "g168_self_fire_pick_slot_selected",
+          "g168_fire_target_prompt",
+          "g168_heart3_rank_raised_phase_prompt",
+          "g168_zhou_selected",
+          "g168_cao_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g168_self_fire_pick_slot_selected",
+          "g168_before_self_fire_first_slot_ready",
+          "g168_cao_selected",
+          "g168_zhou_unselected"
+        ],
+        [
+          "battle_active_confirm",
+          "g168_self_fire_pick_slot_selected",
+          "g168_fire_target_prompt",
+          "g168_heart3_rank_suit_after_target_phase_prompt",
+          "g168_cao_selected",
+          "g168_zhou_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "切换火攻目标为右下曹冲",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.9270833333333334,
+        0.7870370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g168_self_fire_pick_slot_selected",
+        "g168_before_self_fire_first_slot_ready",
+        "g168_zhou_selected",
+        "g168_cao_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g168_self_fire_pick_slot_selected",
+          "g168_fire_target_prompt",
+          "g168_heart3_rank_raised_phase_prompt",
+          "g168_zhou_selected",
+          "g168_cao_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g168_self_fire_pick_slot_selected",
+          "g168_before_self_fire_first_slot_ready",
+          "g168_cao_selected",
+          "g168_zhou_unselected"
+        ],
+        [
+          "battle_active_confirm",
+          "g168_self_fire_pick_slot_selected",
+          "g168_fire_target_prompt",
+          "g168_heart3_rank_suit_after_target_phase_prompt",
+          "g168_cao_selected",
+          "g168_zhou_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对曹冲使用♥3火攻",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g168_self_fire_pick_slot_selected",
+        "g168_before_self_fire_first_slot_ready",
+        "g168_cao_selected",
+        "g168_zhou_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g168_self_fire_pick_slot_selected",
+          "g168_fire_target_prompt",
+          "g168_heart3_rank_suit_after_target_phase_prompt",
+          "g168_cao_selected",
+          "g168_zhou_unselected"
+        ]
+      ]
+    },
+    {
+      "label": "选择展示♠6青釭剑",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g168_self_fire_show_pick_slot_available",
+        "g168_native_self_fire_show_cyan_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g168_self_fire_show_pick_slot_available",
+          "g168_sword_ready_for_display_phase_prompt",
+          "g168_self_show_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g168_sword_ready_for_display_phase_prompt",
+          "g168_self_show_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g168_self_fire_show_pick_slot_selected",
+          "g168_native_self_fire_show_cyan_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g168_self_fire_cost_pick_slot_available",
+          "g168_native_self_fire_cost_cyan_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g168_self_fire_cost_pick_slot_selected",
+          "g168_native_self_fire_cost_cyan_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认展示♠6青釭剑",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g168_self_fire_show_pick_slot_selected",
+        "g168_native_self_fire_show_cyan_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g168_self_fire_show_pick_slot_selected",
+          "g168_self_show_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g168_self_fire_cost_pick_slot_available",
+          "g168_native_self_fire_cost_cyan_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g168_self_fire_cost_pick_slot_available",
+          "g168_sword_ready_for_fire_cost_phase_prompt",
+          "g168_self_fire_cost_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g168_sword_ready_for_fire_cost_phase_prompt",
+          "g168_self_fire_cost_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g168_self_fire_cost_pick_slot_selected",
+          "g168_native_self_fire_cost_cyan_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "弃牌阶段再选♠6青釭剑",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g168_self_fire_cost_pick_slot_available",
+        "g168_native_self_fire_cost_cyan_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g168_self_fire_cost_pick_slot_available",
+          "g168_sword_ready_for_fire_cost_phase_prompt",
+          "g168_self_fire_cost_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g168_sword_ready_for_fire_cost_phase_prompt",
+          "g168_self_fire_cost_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g168_self_fire_cost_pick_slot_selected",
+          "g168_native_self_fire_cost_cyan_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃青釭剑，造成自火伤",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g168_self_fire_cost_pick_slot_selected",
+        "g168_native_self_fire_cost_cyan_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g168_self_fire_cost_pick_slot_selected",
+          "g168_self_fire_cost_prompt"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g168_chengxiang_offer"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认发动称象",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g168_native_chengxiang_cyan_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g168_chengxiang_offer"
+        ]
+      ],
+      "skip_if": [
+        "g168_chengxiang_panel_title",
+        "g168_chengxiang_draw_top4"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取称象顶排首格♥2火攻",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.3307291666666667,
+        0.28425925925925927
+      ],
+      "expect": [
+        "g168_native_chengxiang_short_title",
+        "g168_native_chengxiang_panel_red",
+        "g168_chengxiang_top_4_paper",
+        "g168_chengxiang_bottom_1_blank"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g168_chengxiang_original_fire_phase_prompt",
+          "g168_chengxiang_original_draw_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取称象顶排首格♥2闪",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.3307291666666667,
+        0.28425925925925927
+      ],
+      "expect": [
+        "g168_native_chengxiang_short_title",
+        "g168_native_chengxiang_panel_red",
+        "g168_chengxiang_top_3_paper",
+        "g168_chengxiang_bottom_2_blank",
+        "g168_chengxiang_bottom_1_paper",
+        "g168_chengxiang_top_4_blank"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g168_chengxiang_original_fire_phase_prompt",
+          "g168_chengxiang_original_draw_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取称象顶排首格♣2杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.3307291666666667,
+        0.28425925925925927
+      ],
+      "expect": [
+        "g168_native_chengxiang_short_title",
+        "g168_native_chengxiang_panel_red",
+        "g168_chengxiang_top_2_paper",
+        "g168_chengxiang_bottom_3_blank",
+        "g168_chengxiang_bottom_2_paper",
+        "g168_chengxiang_top_3_blank"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g168_chengxiang_original_fire_phase_prompt",
+          "g168_chengxiang_original_draw_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取称象顶排首格♥7无中生有",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.3307291666666667,
+        0.28425925925925927
+      ],
+      "expect": [
+        "g168_native_chengxiang_short_title",
+        "g168_native_chengxiang_panel_red",
+        "g168_chengxiang_top_1_paper",
+        "g168_chengxiang_bottom_4_blank",
+        "g168_chengxiang_bottom_3_paper",
+        "g168_chengxiang_top_2_blank"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g168_chengxiang_original_fire_phase_prompt",
+          "g168_chengxiang_original_draw_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认称象所得四张牌",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.5,
+        0.7444444444444445
+      ],
+      "expect": [
+        "g168_native_chengxiang_short_title",
+        "g168_native_chengxiang_panel_red",
+        "g168_chengxiang_top_1_blank",
+        "g168_chengxiang_bottom_1_paper",
+        "g168_chengxiang_bottom_2_paper",
+        "g168_chengxiang_bottom_3_paper",
+        "g168_chengxiang_bottom_4_paper"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g168_chengxiang_original_fire_phase_prompt",
+          "g168_chengxiang_original_draw_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♥2火攻",
+      "timeout": 18,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 1,
+        "count": 4
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g168_zhou_fire_pick_slot_available",
+        "battle_idle",
+        "g168_chengxiang_original_fire_phase_prompt",
+        "g168_chengxiang_original_draw_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g168_zhou_fire_pick_slot_selected",
+          "g168_zhou_selected",
+          "g168_cao_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对周不疑使用♥2火攻",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g168_zhou_fire_pick_slot_selected",
+        "g168_zhou_selected",
+        "g168_cao_unselected"
+      ]
+    },
+    {
+      "label": "选择♥2闪作为火攻弃牌",
+      "timeout": 18,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g168_zhou_fire_cost_pick_slot_available",
+        "guide_cancel",
+        "g168_native_zhou_fire_cost_cyan_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g168_zhou_fire_cost_pick_slot_selected",
+          "g168_native_zhou_fire_cost_cyan_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃♥2闪",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g168_zhou_fire_cost_pick_slot_selected",
+        "g168_native_zhou_fire_cost_cyan_prompt"
+      ]
+    },
+    {
+      "label": "选择♥7无中生有",
+      "timeout": 18,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g168_draw_pick_slot_available",
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g168_draw_pick_slot_selected",
+          "g168_zhou_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♥7无中生有",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g168_draw_pick_slot_selected",
+        "g168_zhou_unselected"
+      ]
+    },
+    {
+      "label": "选♦5贯石斧",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g168_axe_pick_slot_available",
+        "g168_axe_ready_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g168_axe_ready_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g168_axe_pick_slot_selected",
+          "g168_axe_raised_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "装备♦5贯石斧",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g168_axe_pick_slot_selected",
+        "g168_axe_raised_phase_prompt"
+      ]
+    },
+    {
+      "label": "选♣2杀，核对周不疑被选",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g168_slash_pick_slot_available",
+        "g168_club2_slash_ready_phase_prompt",
+        "g168_cold_sword_post_equip_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g168_club2_slash_ready_phase_prompt",
+          "g168_cold_sword_post_equip_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g168_slash_pick_slot_selected",
+          "g168_zhou_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♣2杀指定周不疑",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g168_slash_pick_slot_selected",
+        "g168_zhou_selected"
+      ]
+    },
+    {
+      "label": "选第一槽♠2寒冰剑作斧费用",
+      "timeout": 18,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g168_axe_cold_pick_slot_available",
+        "guide_cancel",
+        "g168_native_axe_cyan_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g168_native_axe_cyan_prompt",
+          "g168_axe_cold_pick_slot_selected",
+          "g168_shadow_horse_equip"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g168_native_axe_cyan_prompt",
+          "g168_axe_cold_pick_slot_selected",
+          "g168_shadow_horse_raised_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选第二槽装备区♠5绝影",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g168_shadow_horse_equip",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g168_native_axe_cyan_prompt",
+        "g168_axe_cold_pick_slot_selected",
+        "g168_shadow_horse_equip"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g168_native_axe_cyan_prompt",
+          "g168_axe_cold_pick_slot_selected",
+          "g168_shadow_horse_raised_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃寒冰剑和绝影，发动贯石斧",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g168_native_axe_cyan_prompt",
+        "g168_axe_cold_pick_slot_selected",
+        "g168_shadow_horse_raised_phase_prompt"
+      ]
+    },
+    {
+      "label": "取消仁心，允许周不疑受伤",
+      "timeout": 18,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g168_native_renxin_short_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g168_zhou_dying_response"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取消周不疑求桃",
+      "timeout": 18,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g168_zhou_dying_response"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g168_zhou_dying_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "g168_zhou_defeated"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [],
+  "status": "replay_ready"
+}

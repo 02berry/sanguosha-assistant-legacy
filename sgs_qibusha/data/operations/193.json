@@ -1,0 +1,245 @@
+{
+  "stage": 193,
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=4",
+  "stage_name": "赶尽杀绝",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "李儒",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "发动灭计，选择♠A闪电，指定右上反贼，令其弃♦2闪和♦3闪。",
+      "source_seconds": [
+        1,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "灭计",
+          "evidence": "发动灭计"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♠A闪电"
+            ],
+            "instruction": "选择♠A闪电"
+          },
+          "evidence": "选择♠A闪电"
+        },
+        {
+          "op": "select_target",
+          "value": "右上反贼",
+          "evidence": "指定右上反贼"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "令其弃♦2闪和♦3闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "用♦3顺手牵羊指定左上曹操，取得他的♠J铁索连环。用这张铁索把左上曹操和右上反贼都横置。",
+      "source_seconds": [
+        5,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♦3顺手牵羊指定左上曹操",
+            "target": "左上曹操"
+          },
+          "evidence": "用♦3顺手牵羊指定左上曹操"
+        }
+      ],
+      "postcondition": "取得他的♠J铁索连环",
+      "unresolved": [
+        {
+          "source_text": "用这张铁索把左上曹操和右上反贼都横置",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "observe",
+      "source_text": "点焚城后按橙色确定，等待2点火伤连环结算。",
+      "source_seconds": [
+        9,
+        14
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待2点火伤连环结算",
+          "evidence": "等待2点火伤连环结算"
+        }
+      ],
+      "postcondition": "等待2点火伤连环结算",
+      "unresolved": [
+        {
+          "source_text": "点焚城后按橙色确定",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "依次用♠8杀和♠7杀都打曹操。等曹操的八卦阵翻出黑色♠2仁王盾而失败，取消曹操求桃。",
+      "source_seconds": [
+        13,
+        28
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠8杀",
+            "intent": "用",
+            "instruction": "依次用♠8杀和♠7杀都打曹操",
+            "cards": [
+              "♠8杀",
+              "♠7杀"
+            ],
+            "literal_order": true,
+            "target": "曹操"
+          },
+          "evidence": "依次用♠8杀和♠7杀都打曹操"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠7杀",
+            "intent": "用",
+            "instruction": "依次用♠8杀和♠7杀都打曹操",
+            "cards": [
+              "♠8杀",
+              "♠7杀"
+            ],
+            "literal_order": true,
+            "target": "曹操"
+          },
+          "evidence": "依次用♠8杀和♠7杀都打曹操"
+        },
+        {
+          "op": "wait",
+          "value": "等曹操的八卦阵翻出黑色♠2仁王盾而失败",
+          "evidence": "等曹操的八卦阵翻出黑色♠2仁王盾而失败"
+        },
+        {
+          "op": "cancel",
+          "value": "取消曹操求桃",
+          "evidence": "取消曹操求桃"
+        }
+      ],
+      "postcondition": "等曹操的八卦阵翻出黑色♠2仁王盾而失败"
+    },
+    {
+      "source_step": 5,
+      "pattern": "use_card",
+      "source_text": "等曹操阵亡补到♦Q桃、♠Q铁索连环和♥2火攻。用♠Q铁索连环选择右上反贼和李儒自己。",
+      "source_seconds": [
+        29,
+        35
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等曹操阵亡补到♦Q桃、♠Q铁索连环和♥2火攻",
+          "evidence": "等曹操阵亡补到♦Q桃、♠Q铁索连环和♥2火攻"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠Q铁索连环",
+            "intent": "用",
+            "instruction": "用♠Q铁索连环选择右上反贼和李儒自己",
+            "target": "右上反贼和李儒自己"
+          },
+          "evidence": "用♠Q铁索连环选择右上反贼和李儒自己"
+        }
+      ],
+      "postcondition": "等曹操阵亡补到♦Q桃、♠Q铁索连环和♥2火攻"
+    },
+    {
+      "source_step": 6,
+      "pattern": "select_card",
+      "source_text": "♥2火攻指定李儒自己，展示♦Q桃并弃同一张♦Q桃。火焰伤害经铁索传给右上反贼。",
+      "source_seconds": [
+        34,
+        38
+      ],
+      "inputs": [
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦Q桃"
+            ],
+            "instruction": "展示♦Q桃并弃同一张♦Q桃",
+            "intent": "展示"
+          },
+          "evidence": "展示♦Q桃并弃同一张♦Q桃"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "♥2火攻指定李儒自己",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "火焰伤害经铁索传给右上反贼",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "点结束出牌，在绝策提示中选择空手的右上反贼并确认。取消求桃，等待通关。",
+      "source_seconds": [
+        36,
+        45
+      ],
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "点结束出牌",
+          "evidence": "点结束出牌"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关",
+      "unresolved": [
+        {
+          "source_text": "在绝策提示中选择空手的右上反贼并确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

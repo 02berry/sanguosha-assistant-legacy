@@ -1,0 +1,495 @@
+{
+  "stage": 70,
+  "title": "穿林打叶",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1jdXpBZEms/?p=10",
+  "locators": {
+    "g70_ancient_raised_slot": {
+      "region": [
+        0.075,
+        0.7620370370370371,
+        0.1453125,
+        0.8157407407407408
+      ],
+      "template": "ui/stage70/official_de04cb852bad4dbe3765ac2a.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261202_211400_1eff9c",
+        "frame": "10_ancient_confirm.png"
+      }
+    },
+    "g70_bushi": {
+      "region": [
+        0.36041666666666666,
+        0.7046296296296296,
+        0.615625,
+        0.7287037037037037
+      ],
+      "template": "ui/stage70/g70_bushi.png",
+      "max_distance": 0.079
+    },
+    "g70_bushi_native_cyan": {
+      "region": [
+        0.4401041666666667,
+        0.7148148148148148,
+        0.4859375,
+        0.7444444444444445
+      ],
+      "template": "ui/stage70/g70_bushi_native_cyan.png",
+      "max_distance": 0.4,
+      "cyan_text": true
+    },
+    "g70_duel_response": {
+      "region": [
+        0.36875,
+        0.7046296296296296,
+        0.6125,
+        0.7287037037037037
+      ],
+      "template": "ui/stage70/g70_duel_response.png",
+      "max_distance": 0.077
+    },
+    "g70_dying": {
+      "region": [
+        0.3765625,
+        0.7046296296296296,
+        0.6046875,
+        0.7277777777777777
+      ],
+      "template": "ui/stage70/g70_dying.png",
+      "max_distance": 0.079
+    },
+    "g70_dying_bar": {
+      "countdown_layout": "battle"
+    },
+    "g70_horse_raised_native": {
+      "video_compatible": true,
+      "hand_template": "ui/stage70/g70_horse_raised_native.png",
+      "hand_state": "raised",
+      "rank_distance": 0.05,
+      "face_distance": 0.065,
+      "slot_hint": 894
+    },
+    "g70_horse_raised_slot": {
+      "region": [
+        0.4671875,
+        0.7583333333333333,
+        0.5171875,
+        0.8009259259259259
+      ],
+      "template": "ui/stage70/g70_horse_raised_slot.png",
+      "max_distance": 0.071
+    },
+    "g70_horse_ready": {
+      "hand_template": "ui/stage70/g70_horse.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g70_north_selected": {
+      "region": [
+        0.5640625,
+        0.2777777777777778,
+        0.5723958333333333,
+        0.29907407407407405
+      ],
+      "selected_glow": 0.23
+    },
+    "g70_north_unselected": {
+      "region": [
+        0.5640625,
+        0.2777777777777778,
+        0.5723958333333333,
+        0.29907407407407405
+      ],
+      "unselected_glow": 0.23
+    },
+    "g70_null_raised_native": {
+      "video_compatible": true,
+      "hand_template": "ui/stage70/g70_null_raised_native.png",
+      "hand_state": "raised",
+      "rank_distance": 0.05,
+      "face_distance": 0.065,
+      "slot_hint": 705
+    },
+    "g70_null_raised_slot": {
+      "region": [
+        0.36875,
+        0.7564814814814815,
+        0.42135416666666664,
+        0.7944444444444444
+      ],
+      "template": "ui/stage70/g70_null_raised_slot.png",
+      "max_distance": 0.071
+    },
+    "g70_null_ready": {
+      "hand_template": "ui/stage70/g70_null.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g70_official_axe_cyan": {
+      "region": [
+        0.3546875,
+        0.7138888888888889,
+        0.42083333333333334,
+        0.7453703703703703
+      ],
+      "template": "ui/stage70/g70_official_axe_cyan.png",
+      "max_distance": 0.42,
+      "cyan_text": true
+    },
+    "g70_shensu_one": {
+      "region": [
+        0.2625,
+        0.7166666666666667,
+        0.5395833333333333,
+        0.7453703703703703
+      ],
+      "template": "ui/stage70/g70_shensu_one_native_0026.png",
+      "max_distance": 0.091
+    },
+    "g70_shensu_two": {
+      "region": [
+        0.3125,
+        0.7046296296296296,
+        0.7578125,
+        0.7268518518518519
+      ],
+      "template": "ui/stage70/g70_shensu_two.png",
+      "max_distance": 0.076
+    },
+    "g70_zhanglu_dead": {
+      "region": [
+        0.4546875,
+        0.023148148148148147,
+        0.5494791666666666,
+        0.325
+      ],
+      "template": "ui/stage70/g70_zhanglu_dead.png",
+      "max_distance": 0.119
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage70/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261202_211400_1eff9c",
+        "frame": "13_decline_enemy_dying.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "第一段神速已指定北位张鲁，确认",
+      "timeout": 30,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g70_shensu_one",
+        "g70_north_selected"
+      ]
+    },
+    {
+      "label": "在贯石斧询问选择已装备红桃5赤兔",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.5104166666666666,
+        0.875
+      ],
+      "expect": [
+        "g70_official_axe_cyan",
+        "battle_disabled_confirm",
+        "g70_horse_ready"
+      ],
+      "skip_if": [
+        [
+          "g70_official_axe_cyan",
+          "battle_disabled_confirm",
+          "g70_horse_raised_native"
+        ],
+        [
+          "g70_official_axe_cyan",
+          "battle_active_confirm",
+          "g70_horse_raised_native",
+          "g70_null_raised_native"
+        ],
+        [
+          "g70_official_axe_cyan",
+          "battle_active_confirm",
+          "g70_horse_raised_slot",
+          "g70_null_raised_slot"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "保持赤兔已选，再选梅花Q无懈可击",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "g70_official_axe_cyan",
+        "battle_disabled_confirm",
+        "g70_horse_raised_native",
+        "g70_null_ready"
+      ],
+      "expect_any": [
+        [
+          "g70_official_axe_cyan",
+          "battle_disabled_confirm",
+          "g70_horse_raised_slot",
+          "g70_null_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g70_official_axe_cyan",
+          "battle_active_confirm",
+          "g70_horse_raised_native",
+          "g70_null_raised_native"
+        ],
+        [
+          "g70_official_axe_cyan",
+          "battle_active_confirm",
+          "g70_horse_raised_slot",
+          "g70_null_raised_slot"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对两件弃置牌后确认贯石斧",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g70_official_axe_cyan",
+        "battle_active_confirm",
+        "g70_horse_raised_native",
+        "g70_null_raised_native"
+      ],
+      "expect_any": [
+        [
+          "g70_official_axe_cyan",
+          "battle_active_confirm",
+          "g70_horse_raised_slot",
+          "g70_null_raised_slot"
+        ]
+      ]
+    },
+    {
+      "label": "取消第二段神速，保留出牌阶段",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g70_shensu_two"
+      ]
+    },
+    {
+      "label": "选择方块A决斗张鲁",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "card_duel_diamond_a_ready"
+      ]
+    },
+    {
+      "label": "唯一目标尚未选中时点正上张鲁",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g70_north_unselected",
+        "card_duel_diamond_a_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g70_north_selected",
+          "card_duel_diamond_a_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认只对北位张鲁发起方块A决斗",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g70_north_selected",
+        "card_duel_diamond_a_raised"
+      ]
+    },
+    {
+      "label": "取消决斗应杀，保留自己的方块6杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "guide_cancel",
+      "expect": [
+        "g70_duel_response",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "取消布施取米，保留张鲁空手",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g70_bushi_native_cyan"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "card_ancient_blade_spade_a_ready",
+          "card_slash_diamond_6_ready"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g70_bushi"
+      ]
+    },
+    {
+      "label": "选择黑桃A古锭刀",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "card_ancient_blade_spade_a_ready"
+      ]
+    },
+    {
+      "label": "确认黑桃A古锭刀，替换贯石斧",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_ancient_blade_spade_a_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g70_ancient_raised_slot"
+        ]
+      ]
+    },
+    {
+      "label": "选择仅剩的方块6杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_idle",
+        "card_slash_diamond_6_ready"
+      ]
+    },
+    {
+      "label": "唯一目标尚未选中时点正上张鲁",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g70_north_unselected",
+        "card_slash_diamond_6_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g70_north_selected",
+          "card_slash_diamond_6_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "只向已选中的空手张鲁确认方块6杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g70_north_selected",
+        "card_slash_diamond_6_raised"
+      ]
+    },
+    {
+      "label": "张鲁濒死且已空手，无桃时取消；已阵亡则跳过",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g70_dying_bar"
+      ],
+      "skip_if": [
+        [
+          "g70_zhanglu_dead"
+        ],
+        [
+          "victory"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g70_dying"
+      ]
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "g70_horse_raised_native",
+    "g70_horse_ready",
+    "g70_null_raised_native",
+    "g70_null_ready"
+  ]
+}

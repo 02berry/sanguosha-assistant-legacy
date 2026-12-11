@@ -1,0 +1,341 @@
+{
+  "stage": 245,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=45",
+  "stage_name": "奇佐之才",
+  "difficulty": "噩梦",
+  "objective": "第二个回合结束前击杀所有反贼",
+  "player": "神郭嘉",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "先用♣A决斗指定左侧界潘璋马忠，造成伤害。然后装备♥5麒麟弓。",
+      "source_seconds": [
+        18,
+        30
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣A决斗",
+            "intent": "用",
+            "instruction": "用♣A决斗指定左侧界潘璋马忠",
+            "target": "左侧界潘璋马忠"
+          },
+          "evidence": "先用♣A决斗指定左侧界潘璋马忠"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥5麒麟弓",
+            "intent": "装备",
+            "instruction": "装备♥5麒麟弓"
+          },
+          "evidence": "然后装备♥5麒麟弓"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "造成伤害",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♣2杀打同一目标。麒麟弓提示时点确定，弃左侧装备区的♠5绝影，保留剩余的♦K紫骍。",
+      "source_seconds": [
+        29,
+        38
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣2杀",
+            "intent": "用",
+            "instruction": "用♣2杀打同一目标",
+            "target": "同一目标"
+          },
+          "evidence": "用♣2杀打同一目标"
+        },
+        {
+          "op": "confirm",
+          "value": "点确定",
+          "evidence": "麒麟弓提示时点确定",
+          "when": "麒麟弓提示"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃左侧装备区的♠5绝影",
+            "cards": [
+              "♠5绝影"
+            ],
+            "zone": "装备区"
+          },
+          "evidence": "弃左侧装备区的♠5绝影"
+        }
+      ],
+      "postcondition": "保留剩余的♦K紫骍"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "发动慧识，继续判♦Q火攻和♦A决斗，重复方片结束。选择留给自己，保留手里原有的♥K爪黄飞电。",
+      "source_seconds": [
+        38,
+        50
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "慧识",
+          "evidence": "发动慧识"
+        },
+        {
+          "op": "select_target",
+          "value": "留给自己",
+          "evidence": "选择留给自己"
+        }
+      ],
+      "postcondition": "重复方片结束。保留手里原有的♥K爪黄飞电",
+      "unresolved": [
+        {
+          "source_text": "继续判♦Q火攻和♦A决斗",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♦Q火攻打左侧界潘璋马忠，他展示♥5麒麟弓后，选♥K爪黄飞电作为同花色弃牌。随后用♦A决斗指定他，取消救援并等待三张击杀奖励。",
+      "source_seconds": [
+        49,
+        66
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦Q火攻",
+            "intent": "用",
+            "instruction": "用♦Q火攻打左侧界潘璋马忠",
+            "target": "左侧界潘璋马忠"
+          },
+          "evidence": "用♦Q火攻打左侧界潘璋马忠"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♥K爪黄飞电"
+            ],
+            "instruction": "选♥K爪黄飞电作为同花色弃牌"
+          },
+          "evidence": "选♥K爪黄飞电作为同花色弃牌"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗指定他",
+            "target": "他"
+          },
+          "evidence": "随后用♦A决斗指定他"
+        },
+        {
+          "op": "cancel",
+          "value": "取消救援",
+          "evidence": "取消救援并等待三张击杀奖励"
+        },
+        {
+          "op": "wait",
+          "value": "等待三张击杀奖励",
+          "evidence": "取消救援并等待三张击杀奖励"
+        }
+      ],
+      "postcondition": "他展示♥5麒麟弓后。等待三张击杀奖励"
+    },
+    {
+      "source_step": 5,
+      "pattern": "end_play",
+      "source_text": "对自己用辉逝，令未发动的天翊可在下次准备阶段觉醒。结束出牌并弃♦2闪，保留♦3闪和♦3顺手牵羊。等待刘禅放权给自己。",
+      "source_seconds": [
+        66,
+        84
+      ],
+      "phase": "prepare",
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "结束出牌并弃♦2闪",
+          "evidence": "结束出牌并弃♦2闪"
+        },
+        {
+          "op": "wait",
+          "value": "等待刘禅放权给自己",
+          "evidence": "等待刘禅放权给自己"
+        }
+      ],
+      "postcondition": "保留♦3闪和♦3顺手牵羊。等待刘禅放权给自己",
+      "unresolved": [
+        {
+          "source_text": "对自己用辉逝",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "令未发动的天翊可在下次准备阶段觉醒",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "进入获放权的回合，天翊要求授予佐幸时选自己。摸牌后用♠Q借刀杀人，先指定右侧刘禅，再指定自己。取得♦A朱雀羽扇后立即装备，替换麒麟弓。",
+      "source_seconds": [
+        83,
+        98
+      ],
+      "inputs": [
+        {
+          "op": "select_target",
+          "value": "自己",
+          "evidence": "天翊要求授予佐幸时选自己",
+          "when": "天翊要求授予佐幸"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠Q借刀杀人",
+            "intent": "用",
+            "instruction": "用♠Q借刀杀人"
+          },
+          "evidence": "摸牌后用♠Q借刀杀人",
+          "when": "摸牌"
+        },
+        {
+          "op": "select_target",
+          "value": "右侧刘禅",
+          "evidence": "先指定右侧刘禅"
+        },
+        {
+          "op": "select_target",
+          "value": "自己",
+          "evidence": "再指定自己"
+        }
+      ],
+      "postcondition": "进入获放权的回合。取得♦A朱雀羽扇后立即装备。替换麒麟弓"
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "用♦6杀打正上满宠，确认朱雀羽扇转火杀，借藤甲加伤。满宠发动御策展示♠A闪电时，弃基本牌♦3闪，让他无法回复体力。",
+      "source_seconds": [
+        99,
+        107
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打正上满宠",
+            "target": "正上满宠"
+          },
+          "evidence": "用♦6杀打正上满宠"
+        },
+        {
+          "op": "confirm",
+          "value": "确认朱雀羽扇转火杀",
+          "evidence": "确认朱雀羽扇转火杀"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃基本牌♦3闪",
+            "cards": [
+              "♦3闪"
+            ]
+          },
+          "evidence": "弃基本牌♦3闪",
+          "when": "满宠发动御策展示♠A闪电时"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "借藤甲加伤",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "让他无法回复体力",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 8,
+      "pattern": "source_sequence",
+      "source_text": "再发动慧识并连续判定，拿到♥Q闪电及♦5、♦6闪，选留给自己。",
+      "source_seconds": [
+        107,
+        118
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "慧识并连续判定",
+          "evidence": "再发动慧识并连续判定"
+        },
+        {
+          "op": "select_target",
+          "value": "留给自己",
+          "evidence": "选留给自己"
+        }
+      ],
+      "postcondition": "拿到♥Q闪电及♦5、♦6闪"
+    },
+    {
+      "source_step": 9,
+      "pattern": "select_target",
+      "source_text": "用佐幸选虚拟决斗，指定空手且只剩1体力的正上满宠。等他濒死后放弃救援，等待通关。",
+      "source_seconds": [
+        117,
+        129
+      ],
+      "inputs": [
+        {
+          "op": "select_target",
+          "value": "空手且只剩1体力的正上满宠",
+          "evidence": "指定空手且只剩1体力的正上满宠"
+        },
+        {
+          "op": "wait",
+          "value": "等他濒死后放弃救援",
+          "evidence": "等他濒死后放弃救援"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等他濒死后放弃救援。等待通关",
+      "unresolved": [
+        {
+          "source_text": "用佐幸选虚拟决斗",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

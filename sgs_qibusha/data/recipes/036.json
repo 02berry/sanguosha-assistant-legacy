@@ -1,0 +1,252 @@
+{
+  "stage": 36,
+  "title": "东征平辽",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV14tXEBhEsS/?p=6",
+  "locators": {
+    "s36_objective": {
+      "region": [
+        0.033854166666666664,
+        0.06851851851851852,
+        0.16458333333333333,
+        0.14351851851851852
+      ],
+      "template": "ui/stage36/s36_objective.png",
+      "max_distance": 0.08
+    },
+    "s36_incoming_slash_prompt": {
+      "region": [
+        0.30364583333333334,
+        0.7138888888888889,
+        0.696875,
+        0.7490740740740741
+      ],
+      "template": "ui/stage36/s36_incoming_slash_prompt.png",
+      "max_distance": 0.095
+    },
+    "s36_self_dying": {
+      "region": [
+        0.32135416666666666,
+        0.7138888888888889,
+        0.6807291666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage36/s36_self_dying.png",
+      "max_distance": 0.095
+    },
+    "s36_fankui_title": {
+      "region": [
+        0.44583333333333336,
+        0.1175925925925926,
+        0.5567708333333333,
+        0.19907407407407407
+      ],
+      "template": "ui/stage36/s36_fankui_title.png",
+      "max_distance": 0.09
+    },
+    "s36_equipment_row": {
+      "region": [
+        0.0921875,
+        0.4722222222222222,
+        0.14114583333333333,
+        0.6842592592592592
+      ],
+      "template": "ui/stage36/s36_equipment_row.png",
+      "max_distance": 0.094
+    },
+    "s36_fankui_kylin": {
+      "region": [
+        0.12916666666666668,
+        0.47314814814814815,
+        0.21822916666666667,
+        0.5592592592592592
+      ],
+      "template": "ui/stage36/s36_fankui_kylin.png",
+      "max_distance": 0.08
+    },
+    "s36_indulgence_card": {
+      "region": [
+        0.3614583333333333,
+        0.1685185185185185,
+        0.46197916666666666,
+        0.2712962962962963
+      ],
+      "template": "ui/stage36/s36_indulgence_card.png",
+      "max_distance": 0.072
+    },
+    "s36_old_black_judgment": {
+      "region": [
+        0.5354166666666667,
+        0.17037037037037037,
+        0.6192708333333333,
+        0.2675925925925926
+      ],
+      "template": "ui/stage36/s36_old_black_judgment.png",
+      "max_distance": 0.074
+    },
+    "s36_guicai_prompt": {
+      "region": [
+        0.2911458333333333,
+        0.5657407407407408,
+        0.7104166666666667,
+        0.6166666666666667
+      ],
+      "template": "ui/stage36/s36_guicai_prompt.png",
+      "max_distance": 0.096
+    },
+    "s36_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage36/s36_cancel.png",
+      "max_distance": 0.096
+    },
+    "s36_hand_4": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage36/s36_hand_4.png",
+      "max_distance": 0.053
+    },
+    "s36_peach_d3_ready": {
+      "hand_template": "ui/stage36/s36_peach_d3_label.png",
+      "hand_state": "ready"
+    },
+    "s36_peach_d3_raised": {
+      "hand_template": "ui/stage36/s36_peach_d3_label.png",
+      "hand_state": "auto_raised"
+    },
+    "s36_jink_dj_ready": {
+      "hand_template": "ui/stage36/s36_jink_dj_label.png",
+      "hand_state": "ready"
+    },
+    "s36_jink_dj_raised": {
+      "hand_template": "ui/stage36/s36_jink_dj_label.png",
+      "hand_state": "auto_raised"
+    },
+    "s36_kylin_h5_ready": {
+      "hand_template": "ui/stage36/s36_kylin_h5_label.png",
+      "hand_state": "ready"
+    },
+    "s36_kylin_h5_raised": {
+      "hand_template": "ui/stage36/s36_kylin_h5_label.png",
+      "hand_state": "raised"
+    },
+    "s36_gongsun_selected": {
+      "region": [
+        0.421875,
+        0.1287037037037037,
+        0.43802083333333336,
+        0.20555555555555555
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "第36关 · 取消自动抬起的闪，允许公孙渊杀命中",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s36_objective",
+        "battle_active_confirm",
+        "s36_incoming_slash_prompt",
+        "s36_jink_dj_raised",
+        "s36_cancel"
+      ],
+      "settle": 1.24,
+      "timeout": 25
+    },
+    {
+      "label": "第36关 · 确认使用已抬起的方块3桃自救",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s36_objective",
+        "battle_active_confirm",
+        "s36_self_dying",
+        "s36_peach_d3_raised"
+      ],
+      "settle": 1.03,
+      "timeout": 16
+    },
+    {
+      "label": "第36关 · 在反馈面板选择装备区首张红桃5麒麟弓",
+      "tap": [
+        0.17447916666666666,
+        0.5944444444444444
+      ],
+      "expect": [
+        "s36_objective",
+        "s36_fankui_title",
+        "s36_equipment_row",
+        "s36_fankui_kylin"
+      ],
+      "settle": 1.24,
+      "timeout": 18
+    },
+    {
+      "label": "第36关 · 核对乐不思蜀与原判定，选择红桃5麒麟弓",
+      "tap": "s36_kylin_h5_ready",
+      "expect": [
+        "s36_objective",
+        "judgment_indulgence_title",
+        "judgment_upper_result",
+        "s36_indulgence_card",
+        "s36_old_black_judgment",
+        "s36_guicai_prompt",
+        "judgment_upper_select",
+        "s36_kylin_h5_ready"
+      ],
+      "settle": 0.42,
+      "timeout": 24
+    },
+    {
+      "label": "第36关 · 点判定面板中央绿确定，用红桃5麒麟弓改判",
+      "tap": "judgment_upper_confirm",
+      "expect": [
+        "s36_objective",
+        "judgment_indulgence_title",
+        "judgment_upper_result",
+        "s36_indulgence_card",
+        "s36_old_black_judgment",
+        "s36_guicai_prompt",
+        "judgment_upper_confirm",
+        "s36_kylin_h5_raised"
+      ],
+      "settle": 1.35,
+      "timeout": 18
+    },
+    {
+      "label": "第36关 · 乐不思蜀失效、进入出牌阶段后选择梅花2杀",
+      "tap": "card_slash_club_2_ready",
+      "expect": [
+        "s36_objective",
+        "battle_idle",
+        "card_slash_club_2_ready",
+        "s36_hand_4"
+      ],
+      "settle": 0.4,
+      "timeout": 24
+    },
+    {
+      "label": "第36关 · 确认梅花2杀用于唯一目标公孙渊",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s36_objective",
+        "battle_active_confirm",
+        "card_slash_club_2_raised",
+        "s36_gongsun_selected"
+      ],
+      "settle": 1.03,
+      "timeout": 12
+    }
+  ]
+}

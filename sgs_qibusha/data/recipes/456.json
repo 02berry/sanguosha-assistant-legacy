@@ -1,0 +1,518 @@
+{
+  "stage": 456,
+  "title": "恐生祸端",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=56",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g456_biaozhao_discarded_blade_and_horse": {
+      "region": [
+        0.421875,
+        0.38333333333333336,
+        0.5765625,
+        0.5972222222222222
+      ],
+      "template": "ui/stage456/biaozhao_discarded_blade_and_horse.png",
+      "max_distance": 0.123
+    },
+    "g456_club2_slash_on_table": {
+      "region": [
+        0.47239583333333335,
+        0.41388888888888886,
+        0.5291666666666667,
+        0.5907407407407408
+      ],
+      "template": "ui/stage456/club2_slash_on_table.png",
+      "max_distance": 0.122
+    },
+    "g456_diamond_a_duel_on_table": {
+      "region": [
+        0.4895833333333333,
+        0.39444444444444443,
+        0.5729166666666666,
+        0.6018518518518519
+      ],
+      "template": "ui/stage456/diamond_a_duel_on_table.png",
+      "max_distance": 0.125
+    },
+    "g456_diamond_a_duel_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.099
+    },
+    "g456_diamond_a_duel_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.099
+    },
+    "g456_diamondq_peach_auto_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage22/s22_peach_diamond_q_label.png",
+      "max_distance": 0.099
+    },
+    "g456_discard_button_gray": {
+      "region": [
+        0.41354166666666664,
+        0.6296296296296297,
+        0.5260416666666666,
+        0.6861111111111111
+      ],
+      "template": "ui/stage456/discard_button_gray.png",
+      "max_distance": 0.087
+    },
+    "g456_discard_button_green": {
+      "region": [
+        0.4140625,
+        0.6268518518518519,
+        0.5260416666666666,
+        0.6861111111111111
+      ],
+      "template": "ui/stage456/discard_button_green.png",
+      "max_distance": 0.085
+    },
+    "g456_discard_one_prompt": {
+      "region": [
+        0.3229166666666667,
+        0.7101851851851851,
+        0.6614583333333334,
+        0.7407407407407407
+      ],
+      "template": "ui/stage456/discard_one_prompt.png",
+      "max_distance": 0.086
+    },
+    "g456_jiang_activation_prompt": {
+      "region": [
+        0.4166666666666667,
+        0.7092592592592593,
+        0.578125,
+        0.7407407407407407
+      ],
+      "template": "ui/stage456/jiang_activation_prompt.png",
+      "max_distance": 0.079
+    },
+    "g456_spade4_thunder_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_slash_thunder_spade_4.png",
+      "max_distance": 0.099
+    },
+    "g456_spade4_thunder_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_slash_thunder_spade_4.png",
+      "max_distance": 0.099
+    },
+    "g456_spade5_blade_discard_raised": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage456/spade5_blade_discard_raised.png",
+      "max_distance": 0.095
+    },
+    "g456_spade5_blade_discard_ready": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage456/spade5_blade_discard_ready.png",
+      "max_distance": 0.095
+    },
+    "g456_spade5_blade_slot4": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage456/spade5_blade_slot4.png",
+      "max_distance": 0.095
+    },
+    "g456_spade5_blade_slot5": {
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.5463541666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage456/spade5_blade_slot5.png",
+      "max_distance": 0.095
+    },
+    "g456_sun_ce_self_rescue": {
+      "region": [
+        0.3489583333333333,
+        0.7083333333333334,
+        0.653125,
+        0.7407407407407407
+      ],
+      "template": "ui/stage456/sun_ce_self_rescue.png",
+      "max_distance": 0.089
+    },
+    "g456_xu_gong_dying_prompt": {
+      "region": [
+        0.3541666666666667,
+        0.7092592592592593,
+        0.6375,
+        0.7398148148148148
+      ],
+      "template": "ui/stage456/xu_gong_dying_prompt.png",
+      "max_distance": 0.092
+    },
+    "g456_xu_gong_selected": {
+      "region": [
+        0.4322916666666667,
+        0.09259259259259259,
+        0.44635416666666666,
+        0.2601851851851852
+      ],
+      "selected_glow": 0.05
+    },
+    "g456_xu_gong_slash_prompt": {
+      "region": [
+        0.3338541666666667,
+        0.7092592592592593,
+        0.6375,
+        0.7407407407407407
+      ],
+      "template": "ui/stage456/xu_gong_slash_prompt.png",
+      "max_distance": 0.09
+    },
+    "g456_xu_gong_slash_prompt_step2_0231": {
+      "region": [
+        0.33697916666666666,
+        0.7175925925925926,
+        0.6463541666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage456/g456_xu_gong_slash_prompt_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g456_yinghun_confirmation_prompt": {
+      "region": [
+        0.4166666666666667,
+        0.7092592592592593,
+        0.5760416666666667,
+        0.7407407407407407
+      ],
+      "template": "ui/stage456/yinghun_confirmation_prompt.png",
+      "max_distance": 0.09
+    },
+    "g456_yinghun_draw1_discard2": {
+      "region": [
+        0.5213541666666667,
+        0.6148148148148148,
+        0.6692708333333334,
+        0.6953703703703704
+      ],
+      "template": "ui/stage456/yinghun_draw1_discard2.png",
+      "max_distance": 0.105
+    },
+    "g456_yinghun_draw2_discard1": {
+      "region": [
+        0.33645833333333336,
+        0.6148148148148148,
+        0.4791666666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage456/yinghun_draw2_discard1.png",
+      "max_distance": 0.104
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "discard_phase_color": {
+      "region": [
+        0.005208333333333333,
+        0.5888888888888889,
+        0.07708333333333334,
+        0.6277777777777778
+      ],
+      "orange_button": 0.1
+    },
+    "discard_phase_submit": {
+      "region": [
+        0.39895833333333336,
+        0.6259259259259259,
+        0.5385416666666667,
+        0.6925925925925925
+      ],
+      "green_button": 0.3
+    },
+    "discard_phase_standard_4_4_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "discard_phase_standard_4_4_raised": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4,
+        "layout": "standard"
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "许贡酒杀时取消出闪",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_active_confirm",
+        "g456_xu_gong_slash_prompt",
+        "g456_club2_slash_on_table"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "battle_active_confirm",
+          "g456_xu_gong_slash_prompt_step2_0231",
+          "g456_club2_slash_on_table"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g456_sun_ce_self_rescue",
+          "g456_diamondq_peach_auto_raised",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定使用已抬起的方块Q桃自救",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g456_sun_ce_self_rescue",
+        "g456_diamondq_peach_auto_raised"
+      ]
+    },
+    {
+      "label": "确认向正上许贡发动英魂",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g456_yinghun_confirmation_prompt",
+        "g456_xu_gong_selected"
+      ],
+      "skip_if": [
+        [
+          "g456_yinghun_draw1_discard2",
+          "g456_yinghun_draw2_discard1"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择右侧摸1弃2",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": "g456_yinghun_draw1_discard2",
+      "expect": [
+        "g456_yinghun_draw1_discard2",
+        "g456_yinghun_draw2_discard1"
+      ]
+    },
+    {
+      "label": "选择第三槽方块A决斗",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.3177083333333333,
+        0.8740740740740741
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g456_diamond_a_duel_ready"
+      ]
+    },
+    {
+      "label": "确定对许贡用方块A决斗",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g456_diamond_a_duel_raised",
+        "g456_xu_gong_selected"
+      ]
+    },
+    {
+      "label": "确认发动激昂以摸到青龙偃月刀",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g456_jiang_activation_prompt",
+        "g456_diamond_a_duel_on_table"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g456_spade4_thunder_ready",
+          "g456_spade5_blade_slot5"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选第二槽黑桃4雷杀",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.21666666666666667,
+        0.8740740740740741
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g456_spade4_thunder_ready",
+        "g456_spade5_blade_slot5"
+      ]
+    },
+    {
+      "label": "确定对许贡使用黑桃4雷杀",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g456_spade4_thunder_raised",
+        "g456_xu_gong_selected"
+      ]
+    },
+    {
+      "label": "结束出牌以进入弃牌阶段",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g456_spade5_blade_slot4"
+      ]
+    },
+    {
+      "skill": "弃牌阶段",
+      "count": 4,
+      "cards": [
+        {
+          "slot": 4,
+          "card": "黑桃5青龙偃月刀"
+        }
+      ]
+    },
+    {
+      "label": "取消许贡求桃，保留红桃3桃",
+      "timeout": 24,
+      "settle": 0.1,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g456_xu_gong_dying_prompt",
+        "g456_biaozhao_discarded_blade_and_horse"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

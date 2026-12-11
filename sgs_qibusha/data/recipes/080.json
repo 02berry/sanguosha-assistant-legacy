@@ -1,0 +1,972 @@
+{
+  "stage": 80,
+  "title": "恰逢明主",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1qJXsBcEgE/?p=10",
+  "locators": {
+    "g80_ancient_blade_installed_state_prompt": {
+      "region": [
+        0.896875,
+        0.8907407407407407,
+        0.9859375,
+        0.9287037037037037
+      ],
+      "template": "ui/stage80/g80_ancient_blade_installed_state_prompt.png",
+      "max_distance": 0.099
+    },
+    "g80_blade_on_lower_row_state_prompt": {
+      "region": [
+        0.12864583333333332,
+        0.5092592592592593,
+        0.20260416666666667,
+        0.5879629629629629
+      ],
+      "template": "ui/stage80/g80_blade_on_lower_row_state_prompt.png",
+      "max_distance": 0.087
+    },
+    "g80_blade_raised_state_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3484375,
+        0.8240740740740741
+      ],
+      "template": "ui/stage80/g80_blade_raised_state_prompt.png",
+      "max_distance": 0.067
+    },
+    "g80_blade_ready_state_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.762962962962963,
+        0.3484375,
+        0.8388888888888889
+      ],
+      "template": "ui/stage80/g80_blade_ready_state_prompt.png",
+      "max_distance": 0.067
+    },
+    "g80_borrow_raised_state_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage80/g80_borrow_raised_state_prompt.png",
+      "max_distance": 0.067
+    },
+    "g80_borrow_ready_state_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage80/g80_borrow_ready_state_prompt.png",
+      "max_distance": 0.067
+    },
+    "g80_caocao_selected": {
+      "region": [
+        0.25677083333333334,
+        0.31203703703703706,
+        0.40729166666666666,
+        0.34444444444444444
+      ],
+      "selected_glow": 0.045
+    },
+    "g80_caocao_unselected": {
+      "region": [
+        0.25677083333333334,
+        0.31203703703703706,
+        0.40729166666666666,
+        0.34444444444444444
+      ],
+      "unselected_glow": 0.045
+    },
+    "g80_club_two_raised_state_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage80/official_5418476fc1338d015fe645f6.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_223253_894606",
+        "frame": "19_slash2_confirm.png"
+      }
+    },
+    "g80_club_two_rank_state_prompt": {
+      "region": [
+        0.075,
+        0.7620370370370371,
+        0.09114583333333333,
+        0.8185185185185185
+      ],
+      "template": "ui/stage80/official_ae58ac810ca18bdb8a5ebc40.png",
+      "max_distance": 0.066,
+      "reference_capture": {
+        "run": "20261202_223253_894606",
+        "frame": "17_slash2_ready.png"
+      }
+    },
+    "g80_club_two_ready_state_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage80/official_fe3e23d098f9a5ed46d968f1.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_223253_894606",
+        "frame": "17_slash2_ready.png"
+      }
+    },
+    "g80_club_two_selected_early": {
+      "region": [
+        0.06979166666666667,
+        0.7416666666666667,
+        0.10364583333333334,
+        0.862037037037037
+      ],
+      "template": "ui/stage80/g80_club_two_selected_early.png",
+      "max_distance": 0.055
+    },
+    "g80_compare_gray_state_prompt": {
+      "region": [
+        0.4473958333333333,
+        0.5824074074074074,
+        0.5567708333333333,
+        0.6462962962962963
+      ],
+      "template": "ui/stage80/g80_compare_gray_state_prompt.png",
+      "max_distance": 0.069
+    },
+    "g80_compare_green_state_prompt": {
+      "region": [
+        0.4473958333333333,
+        0.5824074074074074,
+        0.5567708333333333,
+        0.6462962962962963
+      ],
+      "template": "ui/stage80/g80_compare_green_state_prompt.png",
+      "max_distance": 0.07
+    },
+    "g80_diam_six_hand_rank_state_prompt": {
+      "region": [
+        0.36875,
+        0.762962962962963,
+        0.3848958333333333,
+        0.8185185185185185
+      ],
+      "template": "ui/stage80/g80_diam_six_hand_rank_state_prompt.png",
+      "max_distance": 0.065
+    },
+    "g80_diamond_six_dimmed_state_prompt": {
+      "region": [
+        0.3692708333333333,
+        0.762962962962963,
+        0.446875,
+        0.8388888888888889
+      ],
+      "template": "ui/stage80/g80_diamond_six_dimmed_state_prompt.png",
+      "max_distance": 0.064
+    },
+    "g80_diamond_six_in_hand_state_prompt": {
+      "region": [
+        0.3692708333333333,
+        0.762962962962963,
+        0.446875,
+        0.8388888888888889
+      ],
+      "template": "ui/stage80/g80_diamond_six_in_hand_state_prompt.png",
+      "max_distance": 0.067
+    },
+    "g80_diamond_six_on_top_state_prompt": {
+      "region": [
+        0.12760416666666666,
+        0.2518518518518518,
+        0.20572916666666666,
+        0.32592592592592595
+      ],
+      "template": "ui/stage80/g80_diamond_six_on_top_state_prompt.png",
+      "max_distance": 0.087
+    },
+    "g80_diamond_six_raised_state_prompt": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.446875,
+        0.8240740740740741
+      ],
+      "template": "ui/stage80/g80_diamond_six_raised_state_prompt.png",
+      "max_distance": 0.067
+    },
+    "g80_diamond_six_rank_state_prompt": {
+      "region": [
+        0.39427083333333335,
+        0.31574074074074077,
+        0.41302083333333334,
+        0.375
+      ],
+      "template": "ui/stage80/g80_diamond_six_rank_state_prompt.png",
+      "max_distance": 0.065
+    },
+    "g80_dongzhuo_defeated": {
+      "region": [
+        0.634375,
+        0.075,
+        0.7130208333333333,
+        0.2601851851851852
+      ],
+      "template": "ui/stage80/g80_dongzhuo_defeated.png",
+      "max_distance": 0.083
+    },
+    "g80_dongzhuo_selected": {
+      "region": [
+        0.5911458333333334,
+        0.31851851851851853,
+        0.7359375,
+        0.34444444444444444
+      ],
+      "selected_glow": 0.058
+    },
+    "g80_dongzhuo_unselected": {
+      "region": [
+        0.5911458333333334,
+        0.31851851851851853,
+        0.7359375,
+        0.34444444444444444
+      ],
+      "unselected_glow": 0.058
+    },
+    "g80_first_slot_present": {
+      "region": [
+        0.07864583333333333,
+        0.8148148148148148,
+        0.10052083333333334,
+        0.8416666666666667
+      ],
+      "min_brightness": 0.54
+    },
+    "g80_native_quhu_damage_prompt_short": {
+      "region": [
+        0.18489583333333334,
+        0.7148148148148148,
+        0.29375,
+        0.7462962962962963
+      ],
+      "template": "ui/stage80/g80_native_quhu_damage_prompt_short.png",
+      "max_distance": 0.09
+    },
+    "g80_quhu_active_state_prompt": {
+      "region": [
+        0.7786458333333334,
+        0.8518518518518519,
+        0.834375,
+        0.9111111111111111
+      ],
+      "template": "ui/stage80/g80_quhu_active_state_prompt.png",
+      "max_distance": 0.075
+    },
+    "g80_quhu_button_state_prompt": {
+      "region": [
+        0.7786458333333334,
+        0.8518518518518519,
+        0.834375,
+        0.9111111111111111
+      ],
+      "template": "ui/stage80/g80_quhu_button_state_prompt.png",
+      "max_distance": 0.083
+    },
+    "g80_quhu_consumed_state_prompt": {
+      "region": [
+        0.7786458333333334,
+        0.8518518518518519,
+        0.834375,
+        0.9111111111111111
+      ],
+      "template": "ui/stage80/g80_quhu_consumed_state_prompt.png",
+      "max_distance": 0.055
+    },
+    "g80_quhu_damage_prompt": {
+      "region": [
+        0.3234375,
+        0.7101851851851851,
+        0.5859375,
+        0.7314814814814815
+      ],
+      "template": "ui/stage80/g80_quhu_damage_prompt.png",
+      "max_distance": 0.073
+    },
+    "g80_quhu_jink_result_state_prompt": {
+      "region": [
+        0.49947916666666664,
+        0.4083333333333333,
+        0.5723958333333333,
+        0.5
+      ],
+      "template": "ui/stage80/g80_quhu_jink_result_state_prompt.png",
+      "max_distance": 0.083
+    },
+    "g80_quhu_slash_result_state_prompt": {
+      "region": [
+        0.4109375,
+        0.4083333333333333,
+        0.4875,
+        0.5
+      ],
+      "template": "ui/stage80/g80_quhu_slash_result_state_prompt.png",
+      "max_distance": 0.083
+    },
+    "g80_quhu_title": {
+      "region": [
+        0.459375,
+        0.24074074074074073,
+        0.5578125,
+        0.29074074074074074
+      ],
+      "template": "ui/stage80/g80_quhu_title.png",
+      "max_distance": 0.088
+    },
+    "g80_quhu_title_before": {
+      "region": [
+        0.459375,
+        0.22314814814814815,
+        0.5578125,
+        0.2740740740740741
+      ],
+      "template": "ui/stage80/g80_quhu_title_before.png",
+      "max_distance": 0.078
+    },
+    "g80_raised_slot_1_of_1": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g80_raised_slot_1_of_2": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g80_raised_slot_1_of_3": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g80_raised_slot_3_of_3": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g80_second_slot_empty": {
+      "region": [
+        0.17708333333333334,
+        0.8148148148148148,
+        0.19895833333333332,
+        0.8416666666666667
+      ],
+      "max_brightness": 0.54
+    },
+    "g80_second_slot_present": {
+      "region": [
+        0.17708333333333334,
+        0.8148148148148148,
+        0.19895833333333332,
+        0.8416666666666667
+      ],
+      "min_brightness": 0.59
+    },
+    "g80_six_in_comparison_state_prompt": {
+      "region": [
+        0.39427083333333335,
+        0.3111111111111111,
+        0.48125,
+        0.3851851851851852
+      ],
+      "template": "ui/stage80/g80_six_in_comparison_state_prompt.png",
+      "max_distance": 0.077
+    },
+    "g80_snatch_panel_state_prompt": {
+      "region": [
+        0.4244791666666667,
+        0.1527777777777778,
+        0.5796875,
+        0.21203703703703702
+      ],
+      "template": "ui/stage80/g80_snatch_panel_state_prompt.png",
+      "max_distance": 0.087
+    },
+    "g80_snatch_raised_state_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage80/g80_snatch_raised_state_prompt.png",
+      "max_distance": 0.067
+    },
+    "g80_snatch_ready_state_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage80/g80_snatch_ready_state_prompt.png",
+      "max_distance": 0.067
+    },
+    "g80_third_slot_present": {
+      "region": [
+        0.275,
+        0.8148148148148148,
+        0.296875,
+        0.8416666666666667
+      ],
+      "min_brightness": 0.59
+    },
+    "g80_wine_raised_state_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage80/g80_wine_raised_state_prompt.png",
+      "max_distance": 0.067
+    },
+    "g80_wine_ready_state_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage80/official_ee17d33e1423f50ff57f5635.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_223253_894606",
+        "frame": "15_wine_ready.png"
+      }
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage80/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261202_223253_894606",
+        "frame": "20_decline_dying.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选择手牌第1张方块3顺手牵羊右上董卓",
+      "timeout": 18,
+      "settle": 0.16,
+      "swipe": {
+        "start": [
+          0.11979166666666667,
+          0.8740740740740741
+        ],
+        "end": [
+          0.6432291666666666,
+          0.1574074074074074
+        ],
+        "milliseconds": 470
+      },
+      "expect": [
+        "battle_idle",
+        "g80_snatch_ready_state_prompt"
+      ]
+    },
+    {
+      "label": "确认手牌第1张方块3顺手牵羊右上董卓",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g80_snatch_raised_state_prompt",
+        "g80_dongzhuo_selected"
+      ],
+      "skip_if": [
+        [
+          "g80_snatch_panel_state_prompt",
+          "g80_diamond_six_on_top_state_prompt",
+          "g80_blade_on_lower_row_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "顺手牵羊面板取董卓唯一方块6杀",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.17447916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "g80_snatch_panel_state_prompt",
+        "g80_diamond_six_on_top_state_prompt",
+        "g80_blade_on_lower_row_state_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g80_diamond_six_in_hand_state_prompt",
+          "g80_diam_six_hand_rank_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点驱虎",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_idle",
+        "g80_diamond_six_in_hand_state_prompt",
+        "g80_diam_six_hand_rank_state_prompt",
+        "g80_quhu_button_state_prompt"
+      ]
+    },
+    {
+      "label": "驱虎激活后曹操尚未选中时点左上座位",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g80_quhu_active_state_prompt",
+        "g80_diamond_six_dimmed_state_prompt",
+        "g80_caocao_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g80_caocao_selected",
+          "g80_diamond_six_dimmed_state_prompt",
+          "g80_quhu_active_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认与曹操拼点",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g80_caocao_selected",
+        "g80_diamond_six_dimmed_state_prompt",
+        "g80_quhu_active_state_prompt"
+      ]
+    },
+    {
+      "label": "驱虎面板选方块6杀，当前手牌第4张",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.3807291666666667,
+        0.8740740740740741
+      ],
+      "expect": [
+        "g80_quhu_title_before",
+        "g80_compare_gray_state_prompt",
+        "g80_diamond_six_in_hand_state_prompt"
+      ],
+      "skip_if": [
+        [
+          "g80_quhu_title",
+          "g80_compare_green_state_prompt",
+          "g80_diamond_six_rank_state_prompt",
+          "g80_diamond_six_raised_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "拼点面板中央确定",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.5,
+        0.6148148148148148
+      ],
+      "expect": [
+        "g80_quhu_title",
+        "g80_compare_green_state_prompt",
+        "g80_six_in_comparison_state_prompt",
+        "g80_diamond_six_rank_state_prompt",
+        "g80_diamond_six_raised_state_prompt"
+      ]
+    },
+    {
+      "label": "方块6赢方块2后，指定董卓受伤",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g80_quhu_slash_result_state_prompt",
+        "g80_quhu_jink_result_state_prompt",
+        "g80_quhu_damage_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g80_native_quhu_damage_prompt_short",
+          "g80_dongzhuo_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g80_dongzhuo_selected",
+          "g80_quhu_slash_result_state_prompt",
+          "g80_quhu_jink_result_state_prompt",
+          "g80_quhu_damage_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g80_native_quhu_damage_prompt_short",
+          "g80_dongzhuo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认曹操对董卓伤害",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g80_dongzhuo_selected",
+        "g80_quhu_slash_result_state_prompt",
+        "g80_quhu_jink_result_state_prompt",
+        "g80_quhu_damage_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g80_native_quhu_damage_prompt_short",
+          "g80_dongzhuo_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选梅花Q借刀",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "count": 3,
+        "slot": 1
+      },
+      "expect": [
+        "battle_idle",
+        "g80_first_slot_present",
+        "g80_third_slot_present"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g80_borrow_ready_state_prompt",
+          "g80_quhu_consumed_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "借刀第一位固定右上董卓",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g80_raised_slot_1_of_3"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g80_borrow_raised_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g80_borrow_raised_state_prompt",
+          "g80_dongzhuo_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g80_dongzhuo_selected",
+          "g80_raised_slot_1_of_3"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "借刀第二位固定左上曹操",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g80_dongzhuo_selected",
+        "g80_raised_slot_1_of_3"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g80_borrow_raised_state_prompt",
+          "g80_dongzhuo_selected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g80_borrow_raised_state_prompt",
+          "g80_dongzhuo_selected",
+          "g80_caocao_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g80_dongzhuo_selected",
+          "g80_caocao_selected",
+          "g80_raised_slot_1_of_3"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认董卓借刀出杀给曹操",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g80_dongzhuo_selected",
+        "g80_caocao_selected",
+        "g80_raised_slot_1_of_3"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g80_borrow_raised_state_prompt",
+          "g80_dongzhuo_selected",
+          "g80_caocao_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择黑桃A古锭刀",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "count": 3,
+        "slot": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g80_blade_ready_state_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g80_blade_raised_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认黑桃A古锭刀",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g80_raised_slot_3_of_3"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g80_blade_raised_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选择方块9酒",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "count": 2,
+        "slot": 1
+      },
+      "expect": [
+        "battle_idle",
+        "g80_first_slot_present",
+        "g80_second_slot_present"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g80_wine_ready_state_prompt",
+          "g80_ancient_blade_installed_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g80_wine_raised_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块9酒",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g80_raised_slot_1_of_2"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g80_wine_raised_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选择手里唯一黑桃2杀空手董卓",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "count": 1,
+        "slot": 1
+      },
+      "expect": [
+        "battle_idle",
+        "g80_first_slot_present",
+        "g80_second_slot_empty"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g80_club_two_ready_state_prompt",
+          "g80_club_two_rank_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选择手里唯一黑桃2杀空手董卓目标",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g80_raised_slot_1_of_1"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g80_club_two_selected_early"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g80_club_two_raised_state_prompt",
+          "g80_dongzhuo_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g80_dongzhuo_selected",
+          "g80_raised_slot_1_of_1"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认手里唯一黑桃2杀空手董卓",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g80_dongzhuo_selected",
+        "g80_raised_slot_1_of_1"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g80_club_two_raised_state_prompt",
+          "g80_dongzhuo_selected"
+        ]
+      ]
+    },
+    {
+      "label": "只在董卓求桃时取消，若已阵亡则跳过",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g80_dongzhuo_defeated"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

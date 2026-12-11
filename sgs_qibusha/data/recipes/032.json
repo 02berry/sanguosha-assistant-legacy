@@ -1,0 +1,598 @@
+{
+  "stage": 32,
+  "title": "奸雄之姿",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV14tXEBhEsS/?p=2",
+  "locators": {
+    "s32_objective": {
+      "region": [
+        0.033854166666666664,
+        0.06851851851851852,
+        0.16458333333333333,
+        0.14351851851851852
+      ],
+      "template": "ui/stage32/s32_objective.png",
+      "max_distance": 0.08
+    },
+    "s32_wei_weapon": {
+      "region": [
+        0.45625,
+        0.23796296296296296,
+        0.55625,
+        0.28703703703703703
+      ],
+      "template": "ui/stage32/s32_wei_weapon.png",
+      "max_distance": 0.085
+    },
+    "s32_spear_equipped": {
+      "region": [
+        0.89375,
+        0.887962962962963,
+        0.9833333333333333,
+        0.9194444444444444
+      ],
+      "template": "ui/stage32/s32_spear_equipped.png",
+      "max_distance": 0.087
+    },
+    "s32_spear_button": {
+      "region": [
+        0.7760416666666666,
+        0.8657407407407407,
+        0.8411458333333334,
+        0.9194444444444444
+      ],
+      "template": "ui/stage32/s32_spear_button.png",
+      "max_distance": 0.09
+    },
+    "s32_rescue_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "s32_wei_hand_0": {
+      "region": [
+        0.434375,
+        0.2935185185185185,
+        0.46041666666666664,
+        0.33796296296296297
+      ],
+      "template": "ui/stage32/s32_wei_hand_0.png",
+      "max_distance": 0.052
+    },
+    "s32_wei_hand_1": {
+      "region": [
+        0.434375,
+        0.2935185185185185,
+        0.46041666666666664,
+        0.33796296296296297
+      ],
+      "template": "ui/stage32/s32_wei_hand_1.png",
+      "max_distance": 0.052
+    },
+    "s32_wei_hand_2": {
+      "region": [
+        0.434375,
+        0.2935185185185185,
+        0.46041666666666664,
+        0.33796296296296297
+      ],
+      "template": "ui/stage32/s32_wei_hand_2.png",
+      "max_distance": 0.052
+    },
+    "s32_duel_response": {
+      "region": [
+        0.3307291666666667,
+        0.7138888888888889,
+        0.671875,
+        0.7490740740740741
+      ],
+      "template": "ui/stage32/s32_duel_response.png",
+      "max_distance": 0.095
+    },
+    "s32_jianxiong": {
+      "region": [
+        0.2890625,
+        0.7138888888888889,
+        0.71875,
+        0.7490740740740741
+      ],
+      "template": "ui/stage32/s32_jianxiong.png",
+      "max_distance": 0.095
+    },
+    "s32_borrow_prompt": {
+      "region": [
+        0.21302083333333333,
+        0.7129629629629629,
+        0.7864583333333334,
+        0.7490740740740741
+      ],
+      "template": "ui/stage32/s32_borrow_prompt.png",
+      "max_distance": 0.095
+    },
+    "s32_spear_prompt": {
+      "region": [
+        0.31354166666666666,
+        0.7138888888888889,
+        0.6822916666666666,
+        0.7490740740740741
+      ],
+      "template": "ui/stage32/s32_spear_prompt.png",
+      "max_distance": 0.095
+    },
+    "s32_wei_dying_prompt": {
+      "region": [
+        0.3307291666666667,
+        0.7138888888888889,
+        0.671875,
+        0.7490740740740741
+      ],
+      "template": "ui/stage32/s32_wei_dying_prompt.png",
+      "max_distance": 0.095
+    },
+    "s32_hand_2": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage32/s32_hand_2.png",
+      "max_distance": 0.053
+    },
+    "s32_hand_3": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage32/s32_hand_3.png",
+      "max_distance": 0.053
+    },
+    "s32_hand_4": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage32/s32_hand_4.png",
+      "max_distance": 0.053
+    },
+    "s32_hand_5": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage32/s32_hand_5.png",
+      "max_distance": 0.053
+    },
+    "s32_spade_in_second_slot": {
+      "region": [
+        0.1734375,
+        0.7870370370370371,
+        0.190625,
+        0.825925925925926
+      ],
+      "template": "ui/stage32/s32_spade_in_second_slot.png",
+      "max_distance": 0.025
+    },
+    "s32_club_in_first_slot": {
+      "region": [
+        0.07447916666666667,
+        0.7870370370370371,
+        0.09166666666666666,
+        0.825925925925926
+      ],
+      "template": "ui/stage32/s32_club_in_first_slot.png",
+      "max_distance": 0.025
+    },
+    "s32_spear_sq_ready": {
+      "hand_template": "ui/stage32/s32_spear_sq_label.png",
+      "hand_state": "ready"
+    },
+    "s32_spear_sq_raised": {
+      "hand_template": "ui/stage32/s32_spear_sq_label.png",
+      "hand_state": "raised"
+    },
+    "s32_vine_c2_ready": {
+      "hand_template": "ui/stage32/s32_vine_c2_label.png",
+      "hand_state": "ready"
+    },
+    "s32_vine_c2_raised": {
+      "hand_template": "ui/stage32/s32_vine_c2_label.png",
+      "hand_state": "raised"
+    },
+    "s32_vine_s2_ready": {
+      "hand_template": "ui/stage32/s32_vine_s2_label.png",
+      "hand_state": "ready"
+    },
+    "s32_vine_s2_raised": {
+      "hand_template": "ui/stage32/s32_vine_s2_label.png",
+      "hand_state": "raised"
+    },
+    "s32_wei_selected": {
+      "region": [
+        0.421875,
+        0.1287037037037037,
+        0.43802083333333336,
+        0.20555555555555555
+      ],
+      "selected_glow": 0.08
+    },
+    "s32_self_selected": {
+      "region": [
+        0.8505208333333333,
+        0.7685185185185185,
+        0.8661458333333333,
+        0.850925925925926
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "第32关 · 一次选择方块A决斗",
+      "tap": "card_duel_diamond_a_ready",
+      "expect": [
+        "s32_objective",
+        "battle_idle",
+        "card_duel_diamond_a_ready",
+        "s32_wei_hand_2",
+        "s32_hand_5"
+      ],
+      "settle": 0.08,
+      "timeout": 25
+    },
+    {
+      "label": "第32关 · 一次确认决斗指向魏延",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s32_objective",
+        "battle_active_confirm",
+        "card_duel_diamond_a_raised",
+        "s32_wei_hand_2",
+        "s32_wei_selected"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第32关 · 魏延出方块6杀后取消我方出杀",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s32_objective",
+        "battle_disabled_confirm",
+        "s32_duel_response",
+        "s32_rescue_cancel",
+        "s32_wei_hand_1",
+        "s32_hand_4"
+      ],
+      "settle": 0.08,
+      "timeout": 18,
+      "skip_if": [
+        [
+          "s32_objective",
+          "battle_active_confirm",
+          "s32_jianxiong",
+          "s32_wei_hand_1",
+          "s32_hand_4"
+        ],
+        [
+          "s32_objective",
+          "battle_idle",
+          "card_duel_diamond_a_ready",
+          "s32_wei_hand_1",
+          "s32_hand_5"
+        ]
+      ]
+    },
+    {
+      "label": "第32关 · 第一次确认奸雄，收回方块A决斗",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s32_objective",
+        "battle_active_confirm",
+        "s32_jianxiong",
+        "s32_wei_hand_1",
+        "s32_hand_4"
+      ],
+      "settle": 0.08,
+      "timeout": 18,
+      "skip_if": [
+        "s32_objective",
+        "battle_idle",
+        "card_duel_diamond_a_ready",
+        "s32_wei_hand_1",
+        "s32_hand_5"
+      ]
+    },
+    {
+      "label": "第32关 · 二次选择方块A决斗",
+      "tap": "card_duel_diamond_a_ready",
+      "expect": [
+        "s32_objective",
+        "battle_idle",
+        "card_duel_diamond_a_ready",
+        "s32_wei_hand_1",
+        "s32_hand_5"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第32关 · 二次确认决斗指向魏延",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s32_objective",
+        "battle_active_confirm",
+        "card_duel_diamond_a_raised",
+        "s32_wei_hand_1",
+        "s32_wei_selected"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第32关 · 魏延出方块7杀后取消我方出杀",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s32_objective",
+        "battle_disabled_confirm",
+        "s32_duel_response",
+        "s32_rescue_cancel",
+        "s32_wei_hand_0",
+        "s32_hand_4"
+      ],
+      "settle": 0.08,
+      "timeout": 18,
+      "skip_if": [
+        [
+          "s32_objective",
+          "battle_active_confirm",
+          "s32_jianxiong",
+          "s32_wei_hand_0",
+          "s32_hand_4"
+        ],
+        [
+          "s32_objective",
+          "battle_idle",
+          "card_duel_diamond_a_ready",
+          "s32_wei_hand_0",
+          "s32_hand_5"
+        ]
+      ]
+    },
+    {
+      "label": "第32关 · 第二次确认奸雄，收回方块A决斗",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s32_objective",
+        "battle_active_confirm",
+        "s32_jianxiong",
+        "s32_wei_hand_0",
+        "s32_hand_4"
+      ],
+      "settle": 0.08,
+      "timeout": 18,
+      "skip_if": [
+        "s32_objective",
+        "battle_idle",
+        "card_duel_diamond_a_ready",
+        "s32_wei_hand_0",
+        "s32_hand_5"
+      ]
+    },
+    {
+      "label": "第32关 · 三次选择方块A决斗",
+      "tap": "card_duel_diamond_a_ready",
+      "expect": [
+        "s32_objective",
+        "battle_idle",
+        "card_duel_diamond_a_ready",
+        "s32_wei_hand_0",
+        "s32_hand_5"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第32关 · 三次确认决斗指向魏延",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s32_objective",
+        "battle_active_confirm",
+        "card_duel_diamond_a_raised",
+        "s32_wei_hand_0",
+        "s32_wei_selected"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第32关 · 使用梅花Q借刀杀人",
+      "tap": "card_borrow_club_q_ready",
+      "expect": [
+        "s32_objective",
+        "battle_idle",
+        "card_borrow_club_q_ready",
+        "s32_wei_hand_0",
+        "s32_hand_4",
+        "s32_wei_weapon"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第32关 · 确认借刀顺序为魏延、曹操",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s32_objective",
+        "battle_active_confirm",
+        "card_borrow_club_q_raised",
+        "s32_wei_selected",
+        "s32_self_selected"
+      ],
+      "settle": 1.33,
+      "timeout": 12,
+      "auxiliary": [
+        "s32_borrow_prompt"
+      ]
+    },
+    {
+      "label": "第32关 · 选择夺来的黑桃Q丈八蛇矛",
+      "tap": "s32_spear_sq_ready",
+      "expect": [
+        "s32_objective",
+        "battle_idle",
+        "s32_spear_sq_ready",
+        "s32_hand_4",
+        "card_wine_diamond_9_ready"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第32关 · 确认装备丈八蛇矛",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s32_objective",
+        "battle_active_confirm",
+        "s32_spear_sq_raised"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第32关 · 装备丈八后选择方块9酒",
+      "tap": "card_wine_diamond_9_ready",
+      "expect": [
+        "s32_objective",
+        "battle_idle",
+        "card_wine_diamond_9_ready",
+        "s32_spear_equipped",
+        "s32_hand_3"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第32关 · 确认饮用方块9酒",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s32_objective",
+        "battle_active_confirm",
+        "card_wine_diamond_9_raised",
+        "s32_spear_equipped"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第32关 · 发动装备技能丈八蛇矛",
+      "tap": [
+        0.8088541666666667,
+        0.8907407407407407
+      ],
+      "expect": [
+        "s32_objective",
+        "battle_idle",
+        "s32_spear_button",
+        "s32_spear_equipped",
+        "s32_hand_2",
+        "s32_vine_c2_ready",
+        "s32_vine_s2_ready"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第32关 · 丈八提示选两牌时先选择第二槽黑桃2藤甲",
+      "tap": [
+        0.21875,
+        0.8740740740740741
+      ],
+      "expect": [
+        "s32_objective",
+        "battle_disabled_confirm",
+        "s32_spear_prompt",
+        "s32_vine_c2_ready",
+        "s32_vine_s2_ready",
+        "s32_spade_in_second_slot"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第32关 · 继续选择第一槽梅花2藤甲",
+      "tap": [
+        0.11979166666666667,
+        0.8740740740740741
+      ],
+      "expect": [
+        "s32_objective",
+        "battle_disabled_confirm",
+        "s32_spear_prompt",
+        "s32_vine_s2_raised",
+        "s32_vine_c2_ready",
+        "s32_club_in_first_slot"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第32关 · 确认两张藤甲转化的杀用于唯一目标魏延",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s32_objective",
+        "battle_active_confirm",
+        "s32_wei_selected",
+        "s32_vine_c2_raised",
+        "s32_vine_s2_raised"
+      ],
+      "settle": 1.2,
+      "timeout": 12,
+      "auxiliary": [
+        "s32_spear_prompt"
+      ]
+    },
+    {
+      "label": "第32关 · 魏延求一个桃时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s32_objective",
+        "battle_disabled_confirm",
+        "s32_wei_dying_prompt",
+        "s32_rescue_cancel"
+      ],
+      "settle": 0.84,
+      "timeout": 26,
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "result_back",
+          "victory"
+        ]
+      ]
+    }
+  ],
+  "table_size": 2
+}

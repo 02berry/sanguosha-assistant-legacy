@@ -1,0 +1,858 @@
+{
+  "stage": 78,
+  "title": "勇斗飞将",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1qJXsBcEgE/?p=8",
+  "locators": {
+    "g78_barbarian_rescue_prompt_table_card": {
+      "region": [
+        0.4552083333333333,
+        0.41203703703703703,
+        0.5375,
+        0.4925925925925926
+      ],
+      "template": "ui/stage78/g78_barbarian_rescue_prompt_table_card.png",
+      "max_distance": 0.083
+    },
+    "g78_barbarian_selected": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.446875,
+        0.8240740740740741
+      ],
+      "template": "ui/stage78/g78_barbarian_selected.png",
+      "max_distance": 0.067
+    },
+    "g78_barbarian_unselected": {
+      "region": [
+        0.3692708333333333,
+        0.762962962962963,
+        0.446875,
+        0.8388888888888889
+      ],
+      "template": "ui/stage78/g78_barbarian_unselected.png",
+      "max_distance": 0.067
+    },
+    "g78_blade_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage78/g78_blade_selected.png",
+      "max_distance": 0.067
+    },
+    "g78_blade_selected_first_native": {
+      "region": [
+        0.07135416666666666,
+        0.7416666666666667,
+        0.15052083333333333,
+        0.8268518518518518
+      ],
+      "template": "ui/stage78/g78_blade_selected_first_native.png",
+      "max_distance": 0.065
+    },
+    "g78_blade_selected_other_layout": {
+      "region": [
+        0.07239583333333334,
+        0.7416666666666667,
+        0.165625,
+        0.8296296296296296
+      ],
+      "template": "ui/stage78/g78_blade_selected_other_layout.png",
+      "max_distance": 0.084
+    },
+    "g78_blade_unselected": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage78/g78_blade_unselected.png",
+      "max_distance": 0.067
+    },
+    "g78_caocao_peach_selected": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3484375,
+        0.8240740740740741
+      ],
+      "template": "ui/stage78/g78_caocao_peach_selected.png",
+      "max_distance": 0.067
+    },
+    "g78_diamond_eight_unselected": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage78/official_68fda679c9b940d76dab459d.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_222514_1fffd2",
+        "frame": "12_slash_ready.png"
+      }
+    },
+    "g78_diamond_eight_unselected_rank": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.09010416666666667,
+        0.8203703703703704
+      ],
+      "template": "ui/stage78/g78_diamond_eight_unselected_rank.png",
+      "max_distance": 0.062
+    },
+    "g78_duel_unselected": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage78/official_1bf2cc11787e678ff0c0eccc.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_222514_1fffd2",
+        "frame": "13_duel_ready.png"
+      }
+    },
+    "g78_first_slot_present": {
+      "region": [
+        0.07864583333333333,
+        0.8148148148148148,
+        0.10052083333333334,
+        0.8416666666666667
+      ],
+      "min_brightness": 0.54
+    },
+    "g78_lubu_defeated": {
+      "region": [
+        0.059375,
+        0.24537037037037038,
+        0.14479166666666668,
+        0.4925925925925926
+      ],
+      "template": "ui/stage78/g78_lubu_defeated.png",
+      "max_distance": 0.077
+    },
+    "g78_lubu_empty_hand_prompt_marker": {
+      "region": [
+        0.04114583333333333,
+        0.47129629629629627,
+        0.07604166666666666,
+        0.5203703703703704
+      ],
+      "template": "ui/stage78/g78_lubu_empty_hand_prompt_marker.png",
+      "max_distance": 0.079
+    },
+    "g78_lubu_selected": {
+      "region": [
+        0.0484375,
+        0.5037037037037037,
+        0.1765625,
+        0.5425925925925926
+      ],
+      "selected_glow": 0.05
+    },
+    "g78_panel_diamond_seven_unselected": {
+      "region": [
+        0.1203125,
+        0.2814814814814815,
+        0.21041666666666667,
+        0.38425925925925924
+      ],
+      "template": "ui/stage78/g78_panel_diamond_seven_unselected.png",
+      "max_distance": 0.079
+    },
+    "g78_panel_diamond_seven_unselected_native": {
+      "region": [
+        0.12864583333333332,
+        0.25277777777777777,
+        0.21927083333333333,
+        0.3537037037037037
+      ],
+      "template": "ui/stage78/g78_panel_diamond_seven_unselected_native.png",
+      "max_distance": 0.084
+    },
+    "g78_qiangxi_equipped_blade_selected": {
+      "region": [
+        0.1671875,
+        0.7666666666666667,
+        0.2640625,
+        0.8703703703703703
+      ],
+      "template": "ui/stage78/official_929ea03b6d876f3bd2fa6dd0.png",
+      "max_distance": 0.088,
+      "reference_capture": {
+        "run": "20261202_222514_1fffd2",
+        "frame": "16_qiangxi_seat.png"
+      }
+    },
+    "g78_qiangxi_equipped_slot_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g78_qiangxi_lose_hp": {
+      "region": [
+        0.23697916666666666,
+        0.6055555555555555,
+        0.39479166666666665,
+        0.687962962962963
+      ],
+      "template": "ui/stage78/official_b0195da3c67592cc16c04bda.png",
+      "max_distance": 0.104,
+      "reference_capture": {
+        "run": "20261202_222514_1fffd2",
+        "frame": "15_qiangxi_weapon_mode.png"
+      }
+    },
+    "g78_qiangxi_prompt_button": {
+      "region": [
+        0.7765625,
+        0.8629629629629629,
+        0.8401041666666667,
+        0.9148148148148149
+      ],
+      "template": "ui/stage78/official_a679c0782c2089b6f3d8911a.png",
+      "max_distance": 0.096,
+      "reference_capture": {
+        "run": "20261202_222514_1fffd2",
+        "frame": "14_qiangxi.png"
+      }
+    },
+    "g78_qiangxi_weapon_mode": {
+      "region": [
+        0.42239583333333336,
+        0.6064814814814815,
+        0.5916666666666667,
+        0.687037037037037
+      ],
+      "template": "ui/stage78/official_bbb235339da86560712e55fd.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261202_222514_1fffd2",
+        "frame": "15_qiangxi_weapon_mode.png"
+      }
+    },
+    "g78_qiangxi_weapon_prompt": {
+      "region": [
+        0.2734375,
+        0.712037037037037,
+        0.5755208333333334,
+        0.7314814814814815
+      ],
+      "template": "ui/stage78/g78_qiangxi_weapon_prompt.png",
+      "max_distance": 0.071
+    },
+    "g78_rescue_caocao_prompt": {
+      "region": [
+        0.3645833333333333,
+        0.7157407407407408,
+        0.5,
+        0.7444444444444445
+      ],
+      "template": "ui/stage78/g78_rescue_caocao_prompt_native_0026.png",
+      "max_distance": 0.087
+    },
+    "g78_rescue_zhangliao_prompt": {
+      "region": [
+        0.365625,
+        0.712037037037037,
+        0.6067708333333334,
+        0.7314814814814815
+      ],
+      "template": "ui/stage78/g78_rescue_zhangliao_prompt.png",
+      "max_distance": 0.067
+    },
+    "g78_rescue_zhangliao_prompt_pilot0555": {
+      "region": [
+        0.36302083333333335,
+        0.7185185185185186,
+        0.6520833333333333,
+        0.7435185185185185
+      ],
+      "template": "ui/stage78/g78_rescue_zhangliao_prompt_pilot0555.png",
+      "max_distance": 0.084
+    },
+    "g78_reward_diamond_duel_unselected": {
+      "region": [
+        0.46770833333333334,
+        0.762962962962963,
+        0.5453125,
+        0.8388888888888889
+      ],
+      "template": "ui/stage78/g78_reward_diamond_duel_unselected.png",
+      "max_distance": 0.067
+    },
+    "g78_slash_seven_unselected": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage78/official_9577036508d387606a6ab8a5.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_222514_1fffd2",
+        "frame": "14_qiangxi.png"
+      }
+    },
+    "g78_snatch_panel_title": {
+      "region": [
+        0.4270833333333333,
+        0.16203703703703703,
+        0.59375,
+        0.2
+      ],
+      "template": "ui/stage78/g78_snatch_panel_title.png",
+      "max_distance": 0.07
+    },
+    "g78_snatch_panel_title_native": {
+      "region": [
+        0.42604166666666665,
+        0.16018518518518518,
+        0.5786458333333333,
+        0.20185185185185187
+      ],
+      "template": "ui/stage78/g78_snatch_panel_title_native.png",
+      "max_distance": 0.084
+    },
+    "g78_snatch_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage78/g78_snatch_selected.png",
+      "max_distance": 0.067
+    },
+    "g78_snatch_unselected": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage78/g78_snatch_unselected.png",
+      "max_distance": 0.067
+    },
+    "g78_stolen_diamond_seven_unselected": {
+      "region": [
+        0.46770833333333334,
+        0.762962962962963,
+        0.5453125,
+        0.8388888888888889
+      ],
+      "template": "ui/stage78/g78_stolen_diamond_seven_unselected.png",
+      "max_distance": 0.067
+    },
+    "g78_third_slot_empty": {
+      "region": [
+        0.275,
+        0.8148148148148148,
+        0.296875,
+        0.8416666666666667
+      ],
+      "max_brightness": 0.53
+    },
+    "g78_third_slot_present": {
+      "region": [
+        0.275,
+        0.8148148148148148,
+        0.296875,
+        0.8416666666666667
+      ],
+      "min_brightness": 0.59
+    },
+    "g78_wine_selected": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.25052083333333336,
+        0.8240740740740741
+      ],
+      "template": "ui/stage78/g78_wine_selected.png",
+      "max_distance": 0.067
+    },
+    "g78_wine_selected_native": {
+      "region": [
+        0.17135416666666667,
+        0.7425925925925926,
+        0.26458333333333334,
+        0.8268518518518518
+      ],
+      "template": "ui/stage78/g78_wine_selected_native.png",
+      "max_distance": 0.084
+    },
+    "g78_wine_unselected": {
+      "region": [
+        0.17291666666666666,
+        0.762962962962963,
+        0.25052083333333336,
+        0.8388888888888889
+      ],
+      "template": "ui/stage78/g78_wine_unselected.png",
+      "max_distance": 0.067
+    },
+    "g78_zhangliao_defeat_prompt_mark": {
+      "region": [
+        0.46510416666666665,
+        0.06388888888888888,
+        0.5395833333333333,
+        0.26851851851851855
+      ],
+      "template": "ui/stage78/official_9ccc9275a944e355a1522a8c.png",
+      "max_distance": 0.091,
+      "reference_capture": {
+        "run": "20261202_222514_1fffd2",
+        "frame": "14_qiangxi.png"
+      }
+    },
+    "g78_zhangliao_rescue_prompt_mark": {
+      "region": [
+        0.4765625,
+        0.10740740740740741,
+        0.521875,
+        0.22685185185185186
+      ],
+      "template": "ui/stage78/g78_zhangliao_rescue_prompt_mark.png",
+      "max_distance": 0.087
+    },
+    "g78_zhangliao_rescue_prompt_mark_native": {
+      "region": [
+        0.4630208333333333,
+        0.13518518518518519,
+        0.540625,
+        0.30277777777777776
+      ],
+      "template": "ui/stage78/g78_zhangliao_rescue_prompt_mark_native.png",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage78/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261202_222514_1fffd2",
+        "frame": "16_qiangxi_seat.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选第4张黑桃7南蛮",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.3807291666666667,
+        0.8740740740740741
+      ],
+      "expect": [
+        "battle_idle",
+        "g78_barbarian_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g78_barbarian_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定第4张黑桃7南蛮",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g78_barbarian_selected"
+      ]
+    },
+    {
+      "label": "确定唯一方块Q桃救右边主公曹操",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g78_caocao_peach_selected",
+        "g78_barbarian_rescue_prompt_table_card",
+        "g78_rescue_caocao_prompt"
+      ]
+    },
+    {
+      "label": "正上张辽求桃时取消，若阵亡奖励已到账则跳过",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g78_rescue_zhangliao_prompt",
+        "g78_zhangliao_rescue_prompt_mark"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g78_rescue_zhangliao_prompt_pilot0555",
+          "g78_zhangliao_rescue_prompt_mark_native"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g78_zhangliao_defeat_prompt_mark",
+          "battle_idle",
+          "g78_reward_diamond_duel_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选第1张方块3顺手牵羊左侧界吕布",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.11979166666666667,
+        0.8740740740740741
+      ],
+      "expect": [
+        "battle_idle",
+        "g78_snatch_unselected",
+        "g78_zhangliao_defeat_prompt_mark",
+        "g78_reward_diamond_duel_unselected"
+      ]
+    },
+    {
+      "label": "指定第1张方块3顺手牵羊左侧界吕布目标",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g78_snatch_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g78_snatch_selected",
+          "g78_lubu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定第1张方块3顺手牵羊左侧界吕布",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g78_snatch_selected",
+        "g78_lubu_selected"
+      ]
+    },
+    {
+      "label": "顺手取吕布唯一方片7杀",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.17447916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "g78_snatch_panel_title",
+        "g78_panel_diamond_seven_unselected"
+      ],
+      "expect_any": [
+        [
+          "g78_snatch_panel_title_native",
+          "g78_panel_diamond_seven_unselected_native"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g78_stolen_diamond_seven_unselected",
+          "g78_wine_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选方块9酒",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.20677083333333332,
+        0.8740740740740741
+      ],
+      "expect": [
+        "battle_idle",
+        "g78_wine_unselected",
+        "g78_stolen_diamond_seven_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g78_wine_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g78_wine_selected_native"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定方块9酒",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g78_wine_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g78_wine_selected_native"
+        ]
+      ]
+    },
+    {
+      "label": "选黑桃A古锭刀",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.11979166666666667,
+        0.8740740740740741
+      ],
+      "expect": [
+        "battle_idle",
+        "g78_blade_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g78_blade_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g78_blade_selected_other_layout"
+        ],
+        [
+          "battle_active_confirm",
+          "g78_blade_selected_first_native"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定黑桃A古锭刀",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g78_blade_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g78_blade_selected_other_layout"
+        ],
+        [
+          "battle_active_confirm",
+          "g78_blade_selected_first_native"
+        ]
+      ]
+    },
+    {
+      "label": "选第1张方块8杀空手吕布",
+      "timeout": 18,
+      "settle": 0.16,
+      "swipe": {
+        "end": [
+          0.109375,
+          0.3675925925925926
+        ],
+        "milliseconds": 460,
+        "hand_slot": {
+          "count": 3,
+          "slot": 1
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "g78_first_slot_present",
+        "g78_third_slot_present"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g78_diamond_eight_unselected",
+          "g78_diamond_eight_unselected_rank",
+          "g78_lubu_empty_hand_prompt_marker",
+          "g78_zhangliao_defeat_prompt_mark"
+        ]
+      ]
+    },
+    {
+      "label": "选方块A决斗左侧吕布",
+      "timeout": 18,
+      "settle": 0.16,
+      "swipe": {
+        "end": [
+          0.109375,
+          0.3675925925925926
+        ],
+        "milliseconds": 460,
+        "hand_slot": {
+          "count": 2,
+          "slot": 1
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "g78_first_slot_present",
+        "g78_third_slot_empty"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g78_duel_unselected",
+          "g78_zhangliao_defeat_prompt_mark",
+          "g78_lubu_empty_hand_prompt_marker"
+        ]
+      ]
+    },
+    {
+      "label": "发动强袭",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_idle",
+        "g78_qiangxi_prompt_button",
+        "g78_slash_seven_unselected",
+        "g78_zhangliao_defeat_prompt_mark"
+      ]
+    },
+    {
+      "label": "选中间弃置1张武器牌",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.503125,
+        0.6518518518518519
+      ],
+      "expect": [
+        "g78_qiangxi_weapon_mode",
+        "g78_qiangxi_lose_hp"
+      ]
+    },
+    {
+      "label": "指定强袭目标",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g78_qiangxi_equipped_blade_selected",
+        "g78_qiangxi_weapon_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g78_qiangxi_equipped_slot_raised"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g78_lubu_selected",
+          "g78_qiangxi_equipped_blade_selected",
+          "g78_qiangxi_weapon_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g78_qiangxi_equipped_slot_raised",
+          "g78_lubu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对强袭弃牌与目标后确定",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g78_lubu_selected",
+        "g78_qiangxi_equipped_blade_selected",
+        "g78_qiangxi_weapon_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g78_qiangxi_equipped_slot_raised",
+          "g78_lubu_selected"
+        ]
+      ]
+    },
+    {
+      "label": "界吕布求桃时取消，若两名反贼已阵亡则跳过",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g78_lubu_defeated",
+          "g78_zhangliao_defeat_prompt_mark"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

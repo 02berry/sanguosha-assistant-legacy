@@ -1,0 +1,552 @@
+{
+  "stage": 527,
+  "title": "威震华夏",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=127",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g527_club5_slash_for_jieyue": {
+      "template": "ui/stage527/g527_club5_slash_for_jieyue.png",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.23385416666666667,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g527_club5_slash_selected_for_jieyue": {
+      "template": "ui/stage527/g527_club5_slash_selected_for_jieyue.png",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g527_diamond6_slash_for_yijue": {
+      "template": "ui/stage527/g527_diamond6_slash_for_yijue.png",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.23385416666666667,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g527_diamond6_slash_selected_for_yijue": {
+      "template": "ui/stage527/g527_diamond6_slash_selected_for_yijue.png",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g527_diamond_ace_duel_ready": {
+      "template": "ui/stage527/g527_diamond_ace_duel_ready.png",
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.13020833333333334,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g527_diamond_ace_duel_selected": {
+      "template": "ui/stage527/g527_diamond_ace_duel_selected.png",
+      "region": [
+        0.07604166666666666,
+        0.75,
+        0.13020833333333334,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g527_guanping_dead": {
+      "template": "ui/stage527/g527_guanping_dead.png",
+      "region": [
+        0.6244791666666667,
+        0.05185185185185185,
+        0.7109375,
+        0.2916666666666667
+      ],
+      "max_distance": 0.11
+    },
+    "g527_guanping_dead_step2_0231": {
+      "region": [
+        0.5890625,
+        0.05555555555555555,
+        0.6963541666666667,
+        0.3037037037037037
+      ],
+      "template": "ui/stage527/g527_guanping_dead_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g527_guanping_dying": {
+      "template": "ui/stage527/g527_guanping_dying.png",
+      "region": [
+        0.359375,
+        0.7138888888888889,
+        0.6494791666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g527_heart2_jink_for_wusheng": {
+      "template": "ui/stage527/g527_heart2_jink_for_wusheng.png",
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.13020833333333334,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g527_heart2_jink_selected_for_wusheng": {
+      "template": "ui/stage527/g527_heart2_jink_selected_for_wusheng.png",
+      "region": [
+        0.07604166666666666,
+        0.75,
+        0.13020833333333334,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g527_jieyue_left_put_on_general": {
+      "region": [
+        0.31979166666666664,
+        0.6111111111111112,
+        0.5005208333333333,
+        0.687962962962963
+      ],
+      "template": "ui/stage527/g527_jieyue_left_put_on_general_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g527_jieyue_place_cost_prompt": {
+      "template": "ui/stage527/g527_jieyue_place_cost_prompt.png",
+      "region": [
+        0.33177083333333335,
+        0.7138888888888889,
+        0.6671875,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g527_jieyue_right_discard": {
+      "template": "ui/stage527/g527_jieyue_right_discard.png",
+      "region": [
+        0.5453125,
+        0.6305555555555555,
+        0.6755208333333333,
+        0.6824074074074075
+      ],
+      "max_distance": 0.085
+    },
+    "g527_jieyue_right_discard_step2_0231": {
+      "region": [
+        0.5359375,
+        0.612037037037037,
+        0.6796875,
+        0.687962962962963
+      ],
+      "template": "ui/stage527/g527_jieyue_right_discard_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g527_wusheng_button": {
+      "template": "ui/stage527/g527_wusheng_button.png",
+      "region": [
+        0.7703125,
+        0.862037037037037,
+        0.8536458333333333,
+        0.9138888888888889
+      ],
+      "max_distance": 0.12
+    },
+    "g527_wusheng_use_red_card": {
+      "template": "ui/stage527/g527_wusheng_use_red_card.png",
+      "region": [
+        0.28020833333333334,
+        0.7138888888888889,
+        0.7166666666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g527_yijue_button": {
+      "template": "ui/stage527/g527_yijue_button.png",
+      "region": [
+        0.76875,
+        0.7759259259259259,
+        0.8552083333333333,
+        0.8333333333333334
+      ],
+      "max_distance": 0.11
+    },
+    "g527_yijue_card_cost_prompt": {
+      "template": "ui/stage527/g527_yijue_card_cost_prompt.png",
+      "region": [
+        0.23489583333333333,
+        0.7138888888888889,
+        0.7619791666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g527_yujin_defeated": {
+      "template": "ui/stage527/g527_yujin_defeated.png",
+      "region": [
+        0.2760416666666667,
+        0.06759259259259259,
+        0.3770833333333333,
+        0.2916666666666667
+      ],
+      "max_distance": 0.11
+    },
+    "g527_yujin_dying": {
+      "template": "ui/stage527/g527_yujin_dying.png",
+      "region": [
+        0.3651041666666667,
+        0.7138888888888889,
+        0.6359375,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g527_yujin_jieyue_mark": {
+      "template": "ui/stage527/g527_yujin_jieyue_mark.png",
+      "region": [
+        0.2859375,
+        0.18981481481481483,
+        0.37552083333333336,
+        0.22407407407407406
+      ],
+      "max_distance": 0.1
+    },
+    "g527_yujin_selected_for_duel": {
+      "template": "ui/stage527/g527_yujin_selected_for_duel.png",
+      "region": [
+        0.2609375,
+        0.29444444444444445,
+        0.4015625,
+        0.33611111111111114
+      ],
+      "max_distance": 0.13
+    },
+    "g527_yujin_selected_for_wusheng": {
+      "template": "ui/stage527/g527_yujin_selected_for_wusheng.png",
+      "region": [
+        0.2625,
+        0.28888888888888886,
+        0.403125,
+        0.3388888888888889
+      ],
+      "max_distance": 0.12
+    },
+    "g527_yujin_selected_for_yijue": {
+      "template": "ui/stage527/g527_yujin_selected_for_yijue.png",
+      "region": [
+        0.2625,
+        0.28888888888888886,
+        0.403125,
+        0.3435185185185185
+      ],
+      "max_distance": 0.1
+    },
+    "g527_yujin_yijue_mark": {
+      "template": "ui/stage527/g527_yujin_yijue_mark.png",
+      "region": [
+        0.28489583333333335,
+        0.18981481481481483,
+        0.39166666666666666,
+        0.22407407407407406
+      ],
+      "max_distance": 0.105
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g527_club5_slash_selected_for_jieyue__raised_slot_standard_2_2": {
+      "template": "ui/stage527/g527_club5_slash_selected_for_jieyue.png",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09,
+      "recorded_slot_geometry": {
+        "count": 2,
+        "slot": 2
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328
+    },
+    "g527_diamond6_slash_selected_for_yijue__raised_slot_standard_2_3": {
+      "template": "ui/stage527/g527_diamond6_slash_selected_for_yijue.png",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09,
+      "recorded_slot_geometry": {
+        "count": 3,
+        "slot": 2
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328
+    },
+    "g527_club5_slash_selected_for_jieyue__raised_slot_standard_2_2__native_pose": {
+      "hand_slot_selected": {
+        "count": 2,
+        "slot": 2
+      }
+    },
+    "g527_diamond6_slash_selected_for_yijue__raised_slot_standard_2_3__native_pose": {
+      "hand_slot_selected": {
+        "count": 3,
+        "slot": 2
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "关平濒死，点取消",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g527_guanping_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g527_guanping_dead"
+        ],
+        [
+          "g527_jieyue_right_discard_step2_0231",
+          "g527_guanping_dead_step2_0231",
+          "g527_jieyue_left_put_on_general"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "节钺选择左侧「置于武将牌上」",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g527_jieyue_left_put_on_general",
+      "expect": [
+        "g527_jieyue_right_discard",
+        "g527_guanping_dead",
+        "g527_jieyue_left_put_on_general"
+      ],
+      "expect_any": [
+        [
+          "g527_jieyue_right_discard_step2_0231",
+          "g527_guanping_dead_step2_0231",
+          "g527_jieyue_left_put_on_general"
+        ]
+      ]
+    },
+    {
+      "label": "节钺选梅花5杀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g527_club5_slash_for_jieyue",
+      "expect": [
+        "battle_disabled_confirm",
+        "g527_jieyue_place_cost_prompt",
+        "g527_club5_slash_for_jieyue"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g527_jieyue_place_cost_prompt",
+          "g527_club5_slash_selected_for_jieyue"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定把梅花5杀置于于禁武将牌上",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g527_jieyue_place_cost_prompt",
+        "g527_club5_slash_selected_for_jieyue"
+      ]
+    },
+    {
+      "label": "出现节钺标记并恢复出牌后点义绝",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g527_yijue_button",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g527_yujin_jieyue_mark",
+        "g527_yijue_button"
+      ]
+    },
+    {
+      "label": "于禁自动亮框，选方块6杀作义绝弃牌",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g527_diamond6_slash_for_yijue",
+      "expect": [
+        "battle_disabled_confirm",
+        "g527_yijue_card_cost_prompt",
+        "g527_diamond6_slash_for_yijue"
+      ]
+    },
+    {
+      "label": "核对于禁亮框及方块6杀后确定义绝",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g527_yijue_card_cost_prompt",
+        "g527_diamond6_slash_selected_for_yijue",
+        "g527_yujin_selected_for_yijue"
+      ]
+    },
+    {
+      "label": "核对于禁已有义绝标记，点武圣",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g527_wusheng_button",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g527_yujin_yijue_mark",
+        "g527_wusheng_button"
+      ]
+    },
+    {
+      "label": "武圣选择红桃2闪当杀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g527_heart2_jink_for_wusheng",
+      "expect": [
+        "battle_disabled_confirm",
+        "g527_wusheng_use_red_card",
+        "g527_heart2_jink_for_wusheng"
+      ]
+    },
+    {
+      "label": "核对于禁自动亮框，确认武圣杀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g527_wusheng_use_red_card",
+        "g527_heart2_jink_selected_for_wusheng",
+        "g527_yujin_selected_for_wusheng"
+      ]
+    },
+    {
+      "label": "选择已移到首槽的方块A决斗",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g527_diamond_ace_duel_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g527_diamond_ace_duel_ready"
+      ]
+    },
+    {
+      "label": "核对于禁亮框，确认决斗",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g527_diamond_ace_duel_selected",
+        "g527_yujin_selected_for_duel"
+      ]
+    },
+    {
+      "label": "于禁濒死时点取消",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g527_yujin_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g527_yujin_defeated"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

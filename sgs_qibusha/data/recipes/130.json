@@ -1,0 +1,1305 @@
+{
+  "stage": 130,
+  "title": "经纬天下",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1exXPBiErT/?p=10",
+  "locators": {
+    "g130_borrow_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/stage130/official_ae4112035c198d38a7ff3dda.png",
+      "max_distance": 0.045,
+      "reference_capture": {
+        "run": "20261203_035951_9f50e7",
+        "frame": "22_confirm_borrow.png"
+      }
+    },
+    "g130_borrow_prompt": {
+      "region": [
+        0.2838541666666667,
+        0.7157407407407408,
+        0.71875,
+        0.7481481481481481
+      ],
+      "template": "ui/stage130/borrow_prompt.png",
+      "max_distance": 0.125
+    },
+    "g130_borrow_ready": {
+      "hand_template": "ui/stage130/borrow_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.072
+    },
+    "g130_borrow_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g130_caoren_dying_prompt": {
+      "region": [
+        0.4828125,
+        0.10833333333333334,
+        0.5145833333333333,
+        0.2222222222222222
+      ],
+      "template": "ui/stage130/g130_caoren_dying_prompt.png",
+      "max_distance": 0.1
+    },
+    "g130_caoren_identity": {
+      "region": [
+        0.4395833333333333,
+        0.04722222222222222,
+        0.4557291666666667,
+        0.11666666666666667
+      ],
+      "template": "ui/stage130/official_5a44dd7748406123328bb0a1.png",
+      "max_distance": 0.13,
+      "reference_capture": {
+        "run": "20261203_035951_9f50e7",
+        "frame": "21_choose_caoren_second.png"
+      }
+    },
+    "g130_caoren_selected": {
+      "region": [
+        0.4244791666666667,
+        0.09814814814814815,
+        0.44166666666666665,
+        0.18518518518518517
+      ],
+      "selected_glow": 0.09
+    },
+    "g130_caoren_unselected": {
+      "region": [
+        0.4244791666666667,
+        0.09814814814814815,
+        0.44166666666666665,
+        0.18518518518518517
+      ],
+      "unselected_glow": 0.09
+    },
+    "g130_diamond6_chosen": {
+      "region": [
+        0.3875,
+        0.2898148148148148,
+        0.4125,
+        0.4527777777777778
+      ],
+      "template": "ui/stage130/diamond6_chosen.png",
+      "max_distance": 0.105
+    },
+    "g130_diamond6_return": {
+      "region": [
+        0.3958333333333333,
+        0.2935185185185185,
+        0.4661458333333333,
+        0.4203703703703704
+      ],
+      "template": "ui/stage130/diamond6_return.png",
+      "max_distance": 0.1
+    },
+    "g130_diamond_2_raised_second_slot": {
+      "region": [
+        0.17291666666666666,
+        0.7462962962962963,
+        0.19427083333333334,
+        0.7972222222222223
+      ],
+      "template": "ui/stage130/official_aa03dcfadb3da4e7f76e5293.png",
+      "max_distance": 0.071,
+      "reference_capture": {
+        "run": "20261203_035951_9f50e7",
+        "frame": "25_confirm_discard.png"
+      }
+    },
+    "g130_diamond_2_second_slot": {
+      "region": [
+        0.17291666666666666,
+        0.762962962962963,
+        0.19427083333333334,
+        0.8138888888888889
+      ],
+      "template": "ui/stage130/official_f13360c13764dc2e5da00d5e.png",
+      "max_distance": 0.071,
+      "reference_capture": {
+        "run": "20261203_035951_9f50e7",
+        "frame": "24_discard_diamond2_jink.png"
+      }
+    },
+    "g130_diamond_j_first_slot": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.09583333333333334,
+        0.8111111111111111
+      ],
+      "template": "ui/stage130/official_f7db7a81251dba932a2e3809.png",
+      "max_distance": 0.071,
+      "reference_capture": {
+        "run": "20261203_035951_9f50e7",
+        "frame": "24_discard_diamond2_jink.png"
+      }
+    },
+    "g130_diamond_j_first_slot_dim": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.09583333333333334,
+        0.8111111111111111
+      ],
+      "template": "ui/stage130/official_121b0a373b62548b6afe5b27.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_035951_9f50e7",
+        "frame": "23_end_play.png"
+      }
+    },
+    "g130_discard_green": {
+      "region": [
+        0.40625,
+        0.6333333333333333,
+        0.5348958333333333,
+        0.6861111111111111
+      ],
+      "template": "ui/stage130/official_a430928b38b4801b2777af8c.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261203_035951_9f50e7",
+        "frame": "25_confirm_discard.png"
+      }
+    },
+    "g130_discard_phase": {
+      "region": [
+        0.40625,
+        0.6333333333333333,
+        0.5348958333333333,
+        0.6861111111111111
+      ],
+      "template": "ui/stage130/official_9074c445beaf02e016c0e4c2.png",
+      "max_distance": 0.052,
+      "reference_capture": {
+        "run": "20261203_035951_9f50e7",
+        "frame": "24_discard_diamond2_jink.png"
+      }
+    },
+    "g130_discard_second_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g130_double_swords_fixed_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g130_double_swords_ready": {
+      "hand_template": "ui/stage130/double_swords_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.072
+    },
+    "g130_double_swords_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g130_guzheng_panel": {
+      "region": [
+        0.4588541666666667,
+        0.21666666666666667,
+        0.5416666666666666,
+        0.26944444444444443
+      ],
+      "template": "ui/stage130/guzheng_panel.png",
+      "max_distance": 0.095
+    },
+    "g130_guzheng_prompt": {
+      "region": [
+        0.31197916666666664,
+        0.7166666666666667,
+        0.5416666666666666,
+        0.7435185185185185
+      ],
+      "template": "ui/stage129/g129_guzheng_offer_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g130_hualiu_fixed_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g130_hualiu_ready": {
+      "hand_template": "ui/stage130/hualiu_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.072
+    },
+    "g130_hualiu_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g130_jink2_auto_raised": {
+      "hand_template": "ui/stage130/jink2_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.052,
+      "face_distance": 0.072
+    },
+    "g130_jink2_disabled": {
+      "hand_template": "ui/stage130/jink2_label.png",
+      "hand_state": "disabled",
+      "rank_distance": 0.052,
+      "face_distance": 0.072
+    },
+    "g130_jinkj_disabled": {
+      "hand_template": "ui/stage130/jinkj_label.png",
+      "hand_state": "disabled",
+      "rank_distance": 0.052,
+      "face_distance": 0.072
+    },
+    "g130_native_borrow_short_prompt": {
+      "region": [
+        0.1734375,
+        0.7101851851851851,
+        0.4010416666666667,
+        0.7231481481481481
+      ],
+      "template": "ui/stage130/official_825298525c2ca0cdc6e54891.png",
+      "max_distance": 0.082,
+      "reference_capture": {
+        "run": "20261203_035951_9f50e7",
+        "frame": "20_choose_zhoutai_first.png"
+      }
+    },
+    "g130_native_ready_red_hare_prompt": {
+      "region": [
+        0.271875,
+        0.762962962962963,
+        0.35572916666666665,
+        0.8268518518518518
+      ],
+      "template": "ui/stage130/g130_native_ready_red_hare_prompt.png",
+      "max_distance": 0.08
+    },
+    "g130_native_zhijian_prompt": {
+      "region": [
+        0.18072916666666666,
+        0.7175925925925926,
+        0.31666666666666665,
+        0.7444444444444445
+      ],
+      "template": "ui/stage130/g130_native_zhijian_prompt.png",
+      "max_distance": 0.08
+    },
+    "g130_north_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.48125,
+          0.10277777777777777,
+          0.5203125,
+          0.22407407407407406
+        ]
+      }
+    },
+    "g130_qinggang_fixed_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g130_qinggang_on_zhoutai": {
+      "region": [
+        0.06614583333333333,
+        0.4222222222222222,
+        0.1171875,
+        0.4638888888888889
+      ],
+      "template": "ui/stage130/qinggang_on_zhoutai.png",
+      "max_distance": 0.115
+    },
+    "g130_qinggang_ready": {
+      "hand_template": "ui/stage130/qinggang_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.072
+    },
+    "g130_qinggang_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g130_red_hare_fixed_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g130_red_hare_ready": {
+      "hand_template": "ui/stage130/red_hare_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.072
+    },
+    "g130_red_hare_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g130_take_remainder": {
+      "region": [
+        0.3411458333333333,
+        0.5527777777777778,
+        0.4703125,
+        0.6231481481481481
+      ],
+      "template": "ui/stage130/take_remainder.png",
+      "max_distance": 0.095
+    },
+    "g130_zhijian_button": {
+      "region": [
+        0.7776041666666667,
+        0.8490740740740741,
+        0.8354166666666667,
+        0.8833333333333333
+      ],
+      "template": "ui/stage130/zhijian_button.png",
+      "max_distance": 0.095
+    },
+    "g130_zhijian_prompt": {
+      "region": [
+        0.2791666666666667,
+        0.7157407407407408,
+        0.7140625,
+        0.7490740740740741
+      ],
+      "template": "ui/stage130/zhijian_prompt.png",
+      "max_distance": 0.12
+    },
+    "g130_zhoutai_selected": {
+      "region": [
+        0.033854166666666664,
+        0.28703703703703703,
+        0.04791666666666667,
+        0.4222222222222222
+      ],
+      "selected_glow": 0.09
+    },
+    "g130_zhoutai_unselected": {
+      "region": [
+        0.033854166666666664,
+        0.28703703703703703,
+        0.04791666666666667,
+        0.4222222222222222
+      ],
+      "unselected_glow": 0.09
+    },
+    "g130_zhuhuan_selected": {
+      "region": [
+        0.8520833333333333,
+        0.28703703703703703,
+        0.8640625,
+        0.4222222222222222
+      ],
+      "selected_glow": 0.09
+    },
+    "g130_zhuhuan_unselected": {
+      "region": [
+        0.8520833333333333,
+        0.28703703703703703,
+        0.8640625,
+        0.4222222222222222
+      ],
+      "unselected_glow": 0.09
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage130/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_035951_9f50e7",
+        "frame": "20_choose_zhoutai_first.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "周泰弃牌后确认固政",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g130_guzheng_prompt"
+      ]
+    },
+    {
+      "label": "选择左侧方块6杀归还周泰",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4432291666666667,
+        0.3990740740740741
+      ],
+      "expect": [
+        "g130_guzheng_panel",
+        "g130_diamond6_return"
+      ],
+      "skip_if": [
+        "g130_guzheng_panel",
+        "g130_diamond6_chosen",
+        "g130_take_remainder"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "方块6杀已选中，点获得剩余卡牌取梅花Q借刀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.41510416666666666,
+        0.5888888888888889
+      ],
+      "expect": [
+        "g130_guzheng_panel",
+        "g130_diamond6_chosen",
+        "g130_take_remainder"
+      ]
+    },
+    {
+      "label": "发动直谏准备交给右侧朱桓的红桃5赤兔",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_idle",
+        "g130_red_hare_ready",
+        "g130_zhijian_button"
+      ]
+    },
+    {
+      "label": "在直谏提示下点红桃5赤兔",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g130_native_zhijian_prompt",
+        "g130_red_hare_fixed_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_zhijian_prompt",
+          "g130_red_hare_ready"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_native_zhijian_prompt",
+          "g130_native_ready_red_hare_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_red_hare_slot_selected",
+          "g130_zhuhuan_unselected",
+          "g130_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_red_hare_slot_selected",
+          "g130_zhuhuan_unselected",
+          "g130_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_red_hare_slot_selected",
+          "g130_zhuhuan_selected",
+          "g130_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_red_hare_slot_selected",
+          "g130_zhuhuan_selected",
+          "g130_zhijian_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择右侧朱桓接收红桃5赤兔",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.9260416666666667,
+        0.3731481481481482
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g130_red_hare_slot_selected",
+        "g130_zhuhuan_unselected",
+        "g130_native_zhijian_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_red_hare_slot_selected",
+          "g130_zhuhuan_unselected",
+          "g130_zhijian_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_red_hare_slot_selected",
+          "g130_zhuhuan_selected",
+          "g130_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_red_hare_slot_selected",
+          "g130_zhuhuan_selected",
+          "g130_zhijian_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对右侧朱桓橙框后确认红桃5赤兔",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g130_red_hare_slot_selected",
+        "g130_zhuhuan_selected",
+        "g130_native_zhijian_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_red_hare_slot_selected",
+          "g130_zhuhuan_selected",
+          "g130_zhijian_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "发动直谏准备交给右侧朱桓的黑桃2雌雄双股剑",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_idle",
+        "g130_double_swords_ready",
+        "g130_zhijian_button"
+      ]
+    },
+    {
+      "label": "在直谏提示下点黑桃2雌雄双股剑",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g130_native_zhijian_prompt",
+        "g130_double_swords_fixed_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_zhijian_prompt",
+          "g130_double_swords_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_double_swords_slot_selected",
+          "g130_zhuhuan_unselected",
+          "g130_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_double_swords_slot_selected",
+          "g130_zhuhuan_unselected",
+          "g130_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_double_swords_slot_selected",
+          "g130_zhuhuan_selected",
+          "g130_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_double_swords_slot_selected",
+          "g130_zhuhuan_selected",
+          "g130_zhijian_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择右侧朱桓接收黑桃2雌雄双股剑",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.9260416666666667,
+        0.3731481481481482
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g130_double_swords_slot_selected",
+        "g130_zhuhuan_unselected",
+        "g130_native_zhijian_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_double_swords_slot_selected",
+          "g130_zhuhuan_unselected",
+          "g130_zhijian_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_double_swords_slot_selected",
+          "g130_zhuhuan_selected",
+          "g130_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_double_swords_slot_selected",
+          "g130_zhuhuan_selected",
+          "g130_zhijian_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对右侧朱桓橙框后确认黑桃2雌雄双股剑",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g130_double_swords_slot_selected",
+        "g130_zhuhuan_selected",
+        "g130_native_zhijian_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_double_swords_slot_selected",
+          "g130_zhuhuan_selected",
+          "g130_zhijian_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "发动直谏准备交给右侧朱桓的方块K骅骝",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_idle",
+        "g130_hualiu_ready",
+        "g130_zhijian_button"
+      ]
+    },
+    {
+      "label": "在直谏提示下点方块K骅骝",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g130_native_zhijian_prompt",
+        "g130_hualiu_fixed_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_zhijian_prompt",
+          "g130_hualiu_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_hualiu_slot_selected",
+          "g130_zhuhuan_unselected",
+          "g130_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_hualiu_slot_selected",
+          "g130_zhuhuan_unselected",
+          "g130_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_hualiu_slot_selected",
+          "g130_zhuhuan_selected",
+          "g130_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_hualiu_slot_selected",
+          "g130_zhuhuan_selected",
+          "g130_zhijian_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择右侧朱桓接收方块K骅骝",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.9260416666666667,
+        0.3731481481481482
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g130_hualiu_slot_selected",
+        "g130_zhuhuan_unselected",
+        "g130_native_zhijian_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_hualiu_slot_selected",
+          "g130_zhuhuan_unselected",
+          "g130_zhijian_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_hualiu_slot_selected",
+          "g130_zhuhuan_selected",
+          "g130_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_hualiu_slot_selected",
+          "g130_zhuhuan_selected",
+          "g130_zhijian_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对右侧朱桓橙框后确认方块K骅骝",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g130_hualiu_slot_selected",
+        "g130_zhuhuan_selected",
+        "g130_native_zhijian_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_hualiu_slot_selected",
+          "g130_zhuhuan_selected",
+          "g130_zhijian_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "发动直谏准备交给左侧周泰的黑桃6青釭剑",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_idle",
+        "g130_qinggang_ready",
+        "g130_zhijian_button"
+      ]
+    },
+    {
+      "label": "在直谏提示下点黑桃6青釭剑",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g130_native_zhijian_prompt",
+        "g130_qinggang_fixed_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_zhijian_prompt",
+          "g130_qinggang_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_qinggang_slot_selected",
+          "g130_zhoutai_unselected",
+          "g130_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_qinggang_slot_selected",
+          "g130_zhoutai_unselected",
+          "g130_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_qinggang_slot_selected",
+          "g130_zhoutai_selected",
+          "g130_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_qinggang_slot_selected",
+          "g130_zhoutai_selected",
+          "g130_zhijian_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择左侧周泰接收黑桃6青釭剑",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.10989583333333333,
+        0.3731481481481482
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g130_qinggang_slot_selected",
+        "g130_zhoutai_unselected",
+        "g130_native_zhijian_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_qinggang_slot_selected",
+          "g130_zhoutai_unselected",
+          "g130_zhijian_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_qinggang_slot_selected",
+          "g130_zhoutai_selected",
+          "g130_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_qinggang_slot_selected",
+          "g130_zhoutai_selected",
+          "g130_zhijian_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对左侧周泰橙框后确认黑桃6青釭剑",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g130_qinggang_slot_selected",
+        "g130_zhoutai_selected",
+        "g130_native_zhijian_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g130_qinggang_slot_selected",
+          "g130_zhoutai_selected",
+          "g130_zhijian_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选第一槽梅花Q借刀杀人",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g130_borrow_ready",
+        "g130_jink2_disabled"
+      ]
+    },
+    {
+      "label": "借刀第一目标点持青釭剑的左侧周泰",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.10989583333333333,
+        0.3731481481481482
+      ],
+      "expect": [
+        "battle_countdown",
+        "g130_native_borrow_short_prompt",
+        "g130_borrow_slot_selected",
+        "guide_cancel",
+        "g130_zhuhuan_unselected",
+        "battle_disabled_confirm",
+        "g130_zhoutai_unselected",
+        "g130_caoren_unselected",
+        "g130_qinggang_on_zhoutai"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g130_borrow_slot_selected",
+          "g130_borrow_prompt",
+          "g130_qinggang_on_zhoutai",
+          "g130_zhoutai_unselected",
+          "g130_zhuhuan_unselected",
+          "g130_caoren_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g130_native_borrow_short_prompt",
+          "g130_borrow_slot_selected",
+          "guide_cancel",
+          "g130_zhuhuan_unselected",
+          "battle_disabled_confirm",
+          "g130_zhoutai_selected",
+          "g130_caoren_unselected"
+        ],
+        [
+          "battle_countdown",
+          "g130_native_borrow_short_prompt",
+          "g130_borrow_slot_selected",
+          "guide_cancel",
+          "g130_zhuhuan_unselected",
+          "battle_active_confirm",
+          "g130_zhoutai_selected",
+          "g130_caoren_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "借刀第二目标点正上曹仁",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.5,
+        0.15648148148148147
+      ],
+      "expect": [
+        "battle_countdown",
+        "g130_native_borrow_short_prompt",
+        "g130_borrow_slot_selected",
+        "guide_cancel",
+        "g130_zhuhuan_unselected",
+        "battle_disabled_confirm",
+        "g130_zhoutai_selected",
+        "g130_caoren_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g130_borrow_slot_selected",
+          "g130_borrow_prompt",
+          "g130_zhoutai_selected",
+          "g130_zhuhuan_unselected",
+          "g130_caoren_unselected",
+          "g130_caoren_identity"
+        ]
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "g130_native_borrow_short_prompt",
+        "g130_borrow_slot_selected",
+        "guide_cancel",
+        "g130_zhuhuan_unselected",
+        "battle_active_confirm",
+        "g130_zhoutai_selected",
+        "g130_caoren_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对周泰先选、曹仁后选以及朱桓未选，确认借刀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "g130_native_borrow_short_prompt",
+        "g130_borrow_slot_selected",
+        "guide_cancel",
+        "g130_zhuhuan_unselected",
+        "battle_active_confirm",
+        "g130_zhoutai_selected",
+        "g130_caoren_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "g130_borrow_confirm",
+          "g130_borrow_slot_selected",
+          "g130_borrow_prompt",
+          "g130_zhoutai_selected",
+          "g130_caoren_selected",
+          "g130_zhuhuan_unselected"
+        ]
+      ]
+    },
+    {
+      "label": "借刀结算后两张闪仍在，结束出牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_idle",
+      "expect": [
+        "battle_idle",
+        "g130_jinkj_disabled",
+        "g130_jink2_disabled",
+        "g130_diamond_j_first_slot_dim"
+      ]
+    },
+    {
+      "label": "弃牌界面点第二槽方块2闪，留下方块J闪",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "g130_discard_phase",
+        "g130_diamond_j_first_slot",
+        "g130_diamond_2_second_slot"
+      ],
+      "skip_if": [
+        "g130_discard_green",
+        "g130_diamond_2_raised_second_slot",
+        "g130_diamond_j_first_slot"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃掉已抬起的方块2闪",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g130_discard_green",
+      "expect": [
+        "battle_countdown",
+        "g130_discard_green",
+        "g130_discard_second_slot_selected",
+        "g130_diamond_j_first_slot"
+      ],
+      "expect_any": [
+        [
+          "g130_discard_green",
+          "g130_jink2_auto_raised",
+          "g130_diamond_j_first_slot",
+          "g130_diamond_2_raised_second_slot"
+        ]
+      ]
+    },
+    {
+      "label": "朱桓平寇后曹仁求桃仍停留时取消",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g130_caoren_dying_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g130_north_dying_response"
+        ]
+      ]
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g130_borrow_ready",
+    "g130_double_swords_ready",
+    "g130_hualiu_ready",
+    "g130_jink2_auto_raised",
+    "g130_jink2_disabled",
+    "g130_jinkj_disabled",
+    "g130_qinggang_ready",
+    "g130_red_hare_ready"
+  ]
+}

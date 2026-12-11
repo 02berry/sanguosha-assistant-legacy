@@ -1,0 +1,259 @@
+{
+  "stage": 112,
+  "title": "一笑置之",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1iuX8BVEHd/?p=2",
+  "locators": {
+    "g112_dismantle_ready": {
+      "hand_template": "ui/stage28/s28_heart_dismantle_label.png",
+      "hand_state": "ready"
+    },
+    "g112_dismantle_raised": {
+      "hand_template": "ui/stage28/s28_heart_dismantle_label.png",
+      "hand_state": "raised"
+    },
+    "g112_dismantle_panel": {
+      "region": [
+        0.4239583333333333,
+        0.15925925925925927,
+        0.5755208333333334,
+        0.2111111111111111
+      ],
+      "template": "ui/stage17/s17_dismantle_window.png",
+      "max_distance": 0.092
+    },
+    "g112_renwang": {
+      "template": "ui/guide_dismantle_renwang.png",
+      "region": [
+        0.2375,
+        0.512962962962963,
+        0.31145833333333334,
+        0.5953703703703703
+      ],
+      "max_distance": 0.082
+    },
+    "g112_haoshi_prompt": {
+      "region": [
+        0.4203125,
+        0.7175925925925926,
+        0.5057291666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage112/haoshi_phrase_native.png",
+      "max_distance": 0.042
+    },
+    "g112_public_diamond6": {
+      "region": [
+        0.4635416666666667,
+        0.3962962962962963,
+        0.5354166666666667,
+        0.4740740740740741
+      ],
+      "template": "ui/guide/g112_public_diamond6.png",
+      "max_distance": 0.09
+    },
+    "g112_guan_dead": {
+      "region": [
+        0.46770833333333334,
+        0.07777777777777778,
+        0.5322916666666667,
+        0.2814814814814815
+      ],
+      "template": "ui/guide/g112_guan_dead.png",
+      "max_distance": 0.09
+    },
+    "g112_only_jink_disabled": {
+      "region": [
+        0.075,
+        0.7620370370370371,
+        0.15364583333333334,
+        0.8333333333333334
+      ],
+      "template": "ui/stage112/g112_only_jink_disabled_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g112_guan_rescue_prompt": {
+      "region": [
+        0.3671875,
+        0.7138888888888889,
+        0.56875,
+        0.7342592592592593
+      ],
+      "template": "ui/stage112/guan_rescue_prompt.png",
+      "max_distance": 0.067
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "关羽用♦6杀时取消出闪",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g112_public_diamond6"
+      ],
+      "settle": 0.62,
+      "timeout": 18,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ]
+    },
+    {
+      "label": "开始摸牌时确认好施，手牌总数5张",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g112_haoshi_prompt",
+        "g112_only_jink_disabled"
+      ],
+      "settle": 0.55,
+      "timeout": 22,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "card_wine_diamond_9_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♦9酒",
+      "expect": [
+        "battle_idle",
+        "card_wine_diamond_9_ready"
+      ],
+      "settle": 0.065,
+      "timeout": 20,
+      "tap": "card_wine_diamond_9_ready"
+    },
+    {
+      "label": "确认♦9酒",
+      "expect": [
+        "battle_active_confirm",
+        "card_wine_diamond_9_raised"
+      ],
+      "settle": 0.065,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选♥Q过河拆桥",
+      "expect": [
+        "battle_idle",
+        "g112_dismantle_ready"
+      ],
+      "settle": 0.065,
+      "timeout": 12,
+      "tap": "g112_dismantle_ready"
+    },
+    {
+      "label": "确认过河拆桥拆除盾",
+      "expect": [
+        "battle_active_confirm",
+        "g112_dismantle_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.065,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "点过拆面板下排第2槽♣2仁王盾，保留寒冰剑",
+      "expect": [
+        "g112_dismantle_panel",
+        "g112_renwang"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": "g112_renwang"
+    },
+    {
+      "label": "选♣2酒杀",
+      "expect": [
+        "battle_idle",
+        "card_slash_club_2_ready"
+      ],
+      "settle": 0.065,
+      "timeout": 20,
+      "tap": "card_slash_club_2_ready"
+    },
+    {
+      "label": "确认♣2酒杀",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_club_2_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.065,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选♦A决斗",
+      "expect": [
+        "battle_idle",
+        "card_duel_diamond_a_ready"
+      ],
+      "settle": 0.065,
+      "timeout": 20,
+      "tap": "card_duel_diamond_a_ready"
+    },
+    {
+      "label": "确认♦A决斗",
+      "expect": [
+        "battle_active_confirm",
+        "card_duel_diamond_a_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.065,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "仅在关羽求桃时取消，随后等待胜利",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g112_guan_rescue_prompt"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "g112_guan_dead"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

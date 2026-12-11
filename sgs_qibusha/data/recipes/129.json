@@ -1,0 +1,682 @@
+{
+  "stage": 129,
+  "title": "辅吴定鼎",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1exXPBiErT/?p=9",
+  "locators": {
+    "g129_club2_disabled": {
+      "hand_template": "ui/stage129/club2_slash.png",
+      "hand_state": "disabled",
+      "rank_distance": 0.055,
+      "face_distance": 0.07
+    },
+    "g129_club2_second_slot": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.1984375,
+        0.8111111111111111
+      ],
+      "template": "ui/stage129/official_a9d1d1e9e005d51a6e5b315f.png",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "20261203_035223_e8033d",
+        "frame": "12_diamond7_slash_sunquan.png"
+      }
+    },
+    "g129_club2_slash_ready": {
+      "hand_template": "ui/stage129/club2_slash.png",
+      "hand_state": "ready",
+      "rank_distance": 0.055,
+      "face_distance": 0.07
+    },
+    "g129_diamond6_chosen": {
+      "region": [
+        0.38645833333333335,
+        0.287962962962963,
+        0.41510416666666666,
+        0.4425925925925926
+      ],
+      "template": "ui/stage129/diamond6_chosen.png",
+      "max_distance": 0.09
+    },
+    "g129_diamond6_return": {
+      "region": [
+        0.3958333333333333,
+        0.2935185185185185,
+        0.46875,
+        0.41759259259259257
+      ],
+      "template": "ui/stage129/diamond6_return.png",
+      "max_distance": 0.095
+    },
+    "g129_diamond7_ready": {
+      "hand_template": "ui/stage129/diamond7.png",
+      "hand_state": "ready",
+      "rank_distance": 0.055,
+      "face_distance": 0.07
+    },
+    "g129_diamond9_ready": {
+      "hand_template": "ui/stage129/diamond9.png",
+      "hand_state": "ready",
+      "rank_distance": 0.055,
+      "face_distance": 0.07
+    },
+    "g129_diamond9_third_slot": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.2947916666666667,
+        0.8148148148148148
+      ],
+      "template": "ui/stage129/official_a99ab4dca999363b8e0b67e7.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_035223_e8033d",
+        "frame": "11_diamond9_slash_sunquan.png"
+      }
+    },
+    "g129_guzheng_offer": {
+      "region": [
+        0.31197916666666664,
+        0.7166666666666667,
+        0.5416666666666666,
+        0.7435185185185185
+      ],
+      "template": "ui/stage129/g129_guzheng_offer_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g129_guzheng_panel": {
+      "region": [
+        0.459375,
+        0.21666666666666667,
+        0.5380208333333333,
+        0.26944444444444443
+      ],
+      "template": "ui/stage129/guzheng_panel.png",
+      "max_distance": 0.085
+    },
+    "g129_native_ready_spear_prompt": {
+      "region": [
+        0.271875,
+        0.762962962962963,
+        0.35572916666666665,
+        0.8268518518518518
+      ],
+      "template": "ui/stage129/g129_native_ready_spear_prompt.png",
+      "max_distance": 0.08
+    },
+    "g129_native_zhijian_active_prompt": {
+      "region": [
+        0.7671875,
+        0.8379629629629629,
+        0.8489583333333334,
+        0.8944444444444445
+      ],
+      "template": "ui/stage129/official_dcdec4fac0633cd5b89011b4.png",
+      "max_distance": 0.08,
+      "reference_capture": {
+        "run": "20261203_035223_e8033d",
+        "frame": "09_target_sunquan_shield.png"
+      }
+    },
+    "g129_native_zhijian_prompt": {
+      "region": [
+        0.18072916666666666,
+        0.7175925925925926,
+        0.31666666666666665,
+        0.7444444444444445
+      ],
+      "template": "ui/stage129/official_8431784379bdc76352951d46.png",
+      "max_distance": 0.08,
+      "reference_capture": {
+        "run": "20261203_035223_e8033d",
+        "frame": "10_confirm_zhijian_shield.png"
+      }
+    },
+    "g129_shield_ready": {
+      "hand_template": "ui/stage129/shield.png",
+      "hand_state": "ready",
+      "rank_distance": 0.055,
+      "face_distance": 0.07
+    },
+    "g129_shield_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g129_shield_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g129_spear_ready": {
+      "hand_template": "ui/stage129/spear.png",
+      "hand_state": "ready",
+      "rank_distance": 0.055,
+      "face_distance": 0.07
+    },
+    "g129_spear_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g129_sunquan_identity": {
+      "region": [
+        0.5760416666666667,
+        0.044444444444444446,
+        0.6161458333333333,
+        0.11481481481481481
+      ],
+      "template": "ui/stage129/sunquan_identity.png",
+      "max_distance": 0.092
+    },
+    "g129_sunquan_selected": {
+      "region": [
+        0.5739583333333333,
+        0.12037037037037036,
+        0.584375,
+        0.22407407407407406
+      ],
+      "selected_glow": 0.14
+    },
+    "g129_sunquan_unselected": {
+      "region": [
+        0.5739583333333333,
+        0.12037037037037036,
+        0.584375,
+        0.22407407407407406
+      ],
+      "unselected_glow": 0.14
+    },
+    "g129_take_remainder": {
+      "region": [
+        0.3411458333333333,
+        0.5527777777777778,
+        0.46875,
+        0.6222222222222222
+      ],
+      "template": "ui/stage129/take_remainder.png",
+      "max_distance": 0.095
+    },
+    "g129_yuanshu_dying_prompt": {
+      "region": [
+        0.371875,
+        0.7138888888888889,
+        0.6427083333333333,
+        0.7490740740740741
+      ],
+      "template": "ui/stage129/g129_yuanshu_dying_prompt.png",
+      "max_distance": 0.1
+    },
+    "g129_yuanshu_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.34010416666666665,
+          0.10185185185185185,
+          0.37916666666666665,
+          0.22314814814814815
+        ]
+      }
+    },
+    "g129_zhijian_button": {
+      "region": [
+        0.7770833333333333,
+        0.8462962962962963,
+        0.8359375,
+        0.8851851851851852
+      ],
+      "template": "ui/stage129/zhijian_button.png",
+      "max_distance": 0.095
+    },
+    "g129_zhijian_prompt": {
+      "region": [
+        0.2786458333333333,
+        0.7157407407407408,
+        0.7192708333333333,
+        0.7481481481481481
+      ],
+      "template": "ui/stage129/zhijian_prompt.png",
+      "max_distance": 0.13
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage129/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_035223_e8033d",
+        "frame": "10_confirm_zhijian_shield.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "袁术弃牌后确认固政",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g129_guzheng_offer"
+      ]
+    },
+    {
+      "label": "在固政面板选左侧方块6杀归还袁术",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4453125,
+        0.39814814814814814
+      ],
+      "expect": [
+        "g129_guzheng_panel",
+        "g129_diamond6_return"
+      ],
+      "skip_if": [
+        "g129_guzheng_panel",
+        "g129_diamond6_chosen",
+        "g129_take_remainder"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确保左侧方块6杀已选，点获得剩余卡牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4166666666666667,
+        0.5888888888888889
+      ],
+      "expect": [
+        "g129_guzheng_panel",
+        "g129_diamond6_chosen",
+        "g129_take_remainder"
+      ]
+    },
+    {
+      "label": "手持丈八蛇矛和仁王盾，第一次发动直谏",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_idle",
+        "g129_spear_ready",
+        "g129_shield_ready",
+        "g129_zhijian_button"
+      ]
+    },
+    {
+      "label": "选黑桃Q丈八蛇矛",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g129_zhijian_prompt",
+        "g129_spear_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g129_native_zhijian_prompt",
+          "g129_native_zhijian_active_prompt",
+          "g129_native_ready_spear_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g129_spear_slot_selected",
+          "g129_sunquan_unselected",
+          "g129_native_zhijian_prompt",
+          "g129_native_zhijian_active_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g129_spear_slot_selected",
+          "g129_sunquan_unselected",
+          "g129_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g129_spear_slot_selected",
+          "g129_sunquan_selected",
+          "g129_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g129_spear_slot_selected",
+          "g129_sunquan_selected",
+          "g129_zhijian_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点击右上孙权作为丈八蛇矛装备对象",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.6458333333333334,
+        0.15555555555555556
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g129_spear_slot_selected",
+        "g129_sunquan_unselected",
+        "g129_native_zhijian_prompt",
+        "g129_native_zhijian_active_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g129_spear_slot_selected",
+          "g129_sunquan_unselected",
+          "g129_zhijian_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g129_spear_slot_selected",
+          "g129_sunquan_selected",
+          "g129_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g129_spear_slot_selected",
+          "g129_sunquan_selected",
+          "g129_zhijian_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对孙权已选中，确定把丈八蛇矛交给他",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g129_spear_slot_selected",
+        "g129_sunquan_selected",
+        "g129_native_zhijian_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g129_spear_slot_selected",
+          "g129_sunquan_selected",
+          "g129_zhijian_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "首次直谏结算后，再发动直谏",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_idle",
+        "g129_club2_slash_ready",
+        "g129_shield_ready",
+        "g129_zhijian_button"
+      ]
+    },
+    {
+      "label": "选梅花2仁王盾",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g129_native_zhijian_prompt",
+        "g129_shield_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g129_zhijian_prompt",
+          "g129_shield_ready",
+          "g129_club2_disabled"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g129_shield_slot_selected",
+          "g129_sunquan_unselected",
+          "g129_native_zhijian_prompt",
+          "g129_native_zhijian_active_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g129_shield_slot_selected",
+          "g129_sunquan_unselected",
+          "g129_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g129_shield_slot_selected",
+          "g129_sunquan_selected",
+          "g129_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g129_shield_slot_selected",
+          "g129_sunquan_selected",
+          "g129_zhijian_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点右上孙权补上仁王盾",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.6458333333333334,
+        0.15555555555555556
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g129_shield_slot_selected",
+        "g129_sunquan_unselected",
+        "g129_native_zhijian_prompt",
+        "g129_native_zhijian_active_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g129_shield_slot_selected",
+          "g129_sunquan_unselected",
+          "g129_zhijian_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g129_shield_slot_selected",
+          "g129_sunquan_selected",
+          "g129_native_zhijian_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g129_shield_slot_selected",
+          "g129_sunquan_selected",
+          "g129_zhijian_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对孙权选中和仁王盾抬起，确认第二次直谏",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g129_shield_slot_selected",
+        "g129_sunquan_selected",
+        "g129_native_zhijian_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g129_shield_slot_selected",
+          "g129_sunquan_selected",
+          "g129_zhijian_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "把第三槽方块9杀拖向右上孙权，触发同疾",
+      "timeout": 14,
+      "settle": 0.12,
+      "swipe": {
+        "end": [
+          0.6458333333333334,
+          0.15555555555555556
+        ],
+        "milliseconds": 255,
+        "hand_slot": {
+          "slot": 3,
+          "count": 3,
+          "layout": "standard"
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "g129_diamond9_ready",
+        "g129_diamond7_ready",
+        "g129_sunquan_identity",
+        "g129_diamond9_third_slot"
+      ]
+    },
+    {
+      "label": "第一次结算后，把第一槽方块7杀拖给右上孙权",
+      "timeout": 14,
+      "settle": 0.12,
+      "swipe": {
+        "end": [
+          0.6458333333333334,
+          0.15555555555555556
+        ],
+        "milliseconds": 255,
+        "hand_slot": {
+          "slot": 1,
+          "count": 2,
+          "layout": "standard"
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "g129_diamond7_ready",
+        "g129_club2_slash_ready",
+        "g129_sunquan_identity",
+        "g129_club2_second_slot"
+      ]
+    },
+    {
+      "label": "袁术濒死且求桃提示仍在时取消",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g129_yuanshu_dying_response"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g129_yuanshu_dying_prompt"
+        ]
+      ]
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g129_club2_disabled",
+    "g129_club2_slash_ready",
+    "g129_diamond7_ready",
+    "g129_diamond9_ready",
+    "g129_shield_ready",
+    "g129_spear_ready"
+  ]
+}

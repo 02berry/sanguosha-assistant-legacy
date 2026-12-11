@@ -1,0 +1,114 @@
+{
+  "stage": 73,
+  "title": "无妄之灾",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1qJXsBcEgE/?p=3",
+  "locators": {},
+  "actions": [
+    {
+      "label": "选择第2张红桃2火攻自己",
+      "expect": [
+        "battle_idle"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.20677083333333332,
+        0.8740740740740741
+      ]
+    },
+    {
+      "label": "指定第2张红桃2火攻自己的目标",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "skip_if": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "确定第2张红桃2火攻自己",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 0.43,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "展示红桃4火杀",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_slash_fire_heart_4_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "card_slash_fire_heart_4_ready",
+      "skip_if": [
+        "battle_active_confirm",
+        "card_slash_fire_heart_4_raised"
+      ]
+    },
+    {
+      "label": "确定展示红桃4火杀",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_fire_heart_4_raised"
+      ],
+      "settle": 0.37,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "再点同一张红桃4火杀作为同花色弃牌",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_slash_fire_heart_4_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "card_slash_fire_heart_4_ready",
+      "skip_if": [
+        "battle_active_confirm",
+        "card_slash_fire_heart_4_raised"
+      ]
+    },
+    {
+      "label": "确定弃火杀，自伤触发天香",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_fire_heart_4_raised"
+      ],
+      "settle": 0.53,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "天香选剩下的红桃6青釭剑",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.11979166666666667,
+        0.8740740740740741
+      ]
+    },
+    {
+      "label": "确定天香",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 0,
+      "timeout": 16,
+      "tap": "battle_active_confirm"
+    }
+  ]
+}

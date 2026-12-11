@@ -1,0 +1,1630 @@
+{
+  "stage": 379,
+  "title": "阵斩破虏",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1YVgv62EkD/?p=1",
+  "locators": {
+    "g379_after_ling_club7_present": {
+      "hand_template": "ui/stage379/g379_club7_native_label.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022,
+      "slot_hint": 1083
+    },
+    "g379_before_equip_club4_present": {
+      "hand_template": "ui/stage379/g379_before_equip_club4_present_official.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022,
+      "slot_hint": 1169
+    },
+    "g379_black5_sun_jian_aimed": {
+      "region": [
+        0.365625,
+        0.7333333333333333,
+        0.421875,
+        0.7981481481481482
+      ],
+      "template": "ui/stage379/g379_black5_sun_jian_aimed.png",
+      "max_distance": 0.092
+    },
+    "g379_black5_sun_jian_cancel_button": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g379_black5_sun_jian_chizhang": {
+      "region": [
+        0.20416666666666666,
+        0.6851851851851852,
+        0.8354166666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_black5_sun_jian_chizhang.png",
+      "max_distance": 0.1
+    },
+    "g379_black5_sun_jian_targeted": {
+      "region": [
+        0.365625,
+        0.7333333333333333,
+        0.421875,
+        0.7981481481481482
+      ],
+      "template": "ui/stage379/g379_black5_sun_jian_targeted.png",
+      "max_distance": 0.092
+    },
+    "g379_black6_sun_jian_cancel_button": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g379_black6_sun_jian_chizhang": {
+      "region": [
+        0.20416666666666666,
+        0.6851851851851852,
+        0.8354166666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_black6_sun_jian_chizhang.png",
+      "max_distance": 0.1
+    },
+    "g379_cancel_last_sun_jian_rescue": {
+      "region": [
+        0.6,
+        0.6129629629629629,
+        0.6916666666666667,
+        0.687037037037037
+      ],
+      "template": "ui/stage379/g379_cancel_last_sun_jian_rescue.png",
+      "max_distance": 0.093
+    },
+    "g379_cancel_ling_cao_peach": {
+      "region": [
+        0.6,
+        0.6129629629629629,
+        0.6916666666666667,
+        0.687037037037037
+      ],
+      "template": "ui/stage379/g379_cancel_ling_cao_peach.png",
+      "max_distance": 0.093
+    },
+    "g379_chizhang_diamond6_commit": {
+      "region": [
+        0.37864583333333335,
+        0.6064814814814815,
+        0.5484375,
+        0.6916666666666667
+      ],
+      "template": "ui/stage379/g379_chizhang_diamond6_commit.png",
+      "max_distance": 0.093
+    },
+    "g379_chizhang_diamond6_discard_offer": {
+      "region": [
+        0.20416666666666666,
+        0.6851851851851852,
+        0.8354166666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_chizhang_diamond6_discard_offer.png",
+      "max_distance": 0.1
+    },
+    "g379_chizhang_diamond6_discard_raised": {
+      "region": [
+        0.17083333333333334,
+        0.7333333333333333,
+        0.22708333333333333,
+        0.7981481481481482
+      ],
+      "template": "ui/stage379/g379_chizhang_diamond6_discard_raised.png",
+      "max_distance": 0.092
+    },
+    "g379_chizhang_diamond6_select_hand": {
+      "region": [
+        0.17083333333333334,
+        0.7601851851851852,
+        0.22708333333333333,
+        0.825
+      ],
+      "template": "ui/stage379/g379_chizhang_diamond6_select_hand.png",
+      "max_distance": 0.092
+    },
+    "g379_chizhang_official_prompt": {
+      "region": [
+        0.184375,
+        0.7157407407407408,
+        0.2875,
+        0.7425925925925926
+      ],
+      "template": "ui/stage379/g379_chizhang_official_prompt.png",
+      "max_distance": 0.06
+    },
+    "g379_choose_diamond7_for_ling_cao_hand": {
+      "region": [
+        0.2682291666666667,
+        0.7601851851851852,
+        0.32447916666666665,
+        0.825
+      ],
+      "template": "ui/stage379/g379_choose_diamond7_for_ling_cao_hand.png",
+      "max_distance": 0.092
+    },
+    "g379_choose_diamond_a_crossbow_hand": {
+      "hand_template": "ui/stage379/g379_choose_diamond_a_crossbow_hand_official.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022,
+      "slot_hint": 711
+    },
+    "g379_choose_slash_on_ling_cao": {
+      "region": [
+        0.253125,
+        0.6083333333333333,
+        0.49895833333333334,
+        0.687037037037037
+      ],
+      "template": "ui/stage379/g379_choose_slash_on_ling_cao.png",
+      "max_distance": 0.093
+    },
+    "g379_choose_sun_jian_for_black5": {
+      "region": [
+        0.2578125,
+        0.6851851851851852,
+        0.7791666666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_choose_sun_jian_for_black5.png",
+      "max_distance": 0.1
+    },
+    "g379_confirm_black5_sun_jian": {
+      "region": [
+        0.37864583333333335,
+        0.6064814814814815,
+        0.5484375,
+        0.6916666666666667
+      ],
+      "template": "ui/stage379/g379_confirm_black5_sun_jian.png",
+      "max_distance": 0.093
+    },
+    "g379_confirm_diamond7_for_xuanhuo": {
+      "region": [
+        0.37864583333333335,
+        0.6064814814814815,
+        0.5484375,
+        0.6916666666666667
+      ],
+      "template": "ui/stage379/g379_confirm_diamond7_for_xuanhuo.png",
+      "max_distance": 0.093
+    },
+    "g379_confirm_duanyang_recast": {
+      "region": [
+        0.37864583333333335,
+        0.6064814814814815,
+        0.5484375,
+        0.6916666666666667
+      ],
+      "template": "ui/stage379/g379_confirm_duanyang_recast.png",
+      "max_distance": 0.093
+    },
+    "g379_crossbow_raised": {
+      "hand_template": "ui/stage379/g379_crossbow_raised_official.png",
+      "hand_state": "raised",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022,
+      "slot_hint": 711
+    },
+    "g379_diamond7_selected": {
+      "region": [
+        0.2682291666666667,
+        0.7333333333333333,
+        0.32447916666666665,
+        0.7981481481481482
+      ],
+      "template": "ui/stage379/g379_diamond7_selected.png",
+      "max_distance": 0.092
+    },
+    "g379_diamond_k_recast_selected": {
+      "region": [
+        0.140625,
+        0.17314814814814813,
+        0.2125,
+        0.18333333333333332
+      ],
+      "selected_glow": 0.06
+    },
+    "g379_diamond_k_recast_unselected": {
+      "region": [
+        0.140625,
+        0.17314814814814813,
+        0.2125,
+        0.18333333333333332
+      ],
+      "unselected_glow": 0.06
+    },
+    "g379_diamond_k_slash_fazheng": {
+      "region": [
+        0.14583333333333334,
+        0.1935185185185185,
+        0.21875,
+        0.25833333333333336
+      ],
+      "template": "ui/stage379/g379_diamond_k_slash_fazheng.png",
+      "max_distance": 0.084
+    },
+    "g379_diamond_q_peach_fazheng_right": {
+      "region": [
+        0.22708333333333333,
+        0.2462962962962963,
+        0.31666666666666665,
+        0.43148148148148147
+      ],
+      "template": "ui/stage379/g379_diamond_q_peach_fazheng_right.png",
+      "max_distance": 0.093
+    },
+    "g379_diamond_q_peach_fazheng_selected": {
+      "region": [
+        0.22708333333333333,
+        0.2351851851851852,
+        0.31979166666666664,
+        0.43333333333333335
+      ],
+      "template": "ui/stage379/g379_diamond_q_peach_fazheng_selected.png",
+      "max_distance": 0.093
+    },
+    "g379_diamond_q_recast_selected": {
+      "region": [
+        0.24479166666666666,
+        0.17314814814814813,
+        0.31666666666666665,
+        0.18333333333333332
+      ],
+      "selected_glow": 0.06
+    },
+    "g379_drag_black6_sun_jian_hand": {
+      "hand_template": "ui/stage379/g379_drag_black6_sun_jian_hand_official.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022,
+      "slot_hint": 1083
+    },
+    "g379_drag_slash_2_ling_cao_hand": {
+      "hand_template": "ui/stage379/g379_drag_slash_2_ling_cao_hand_official.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022,
+      "slot_hint": 139
+    },
+    "g379_drag_slash_3_ling_cao_hand": {
+      "hand_template": "ui/stage379/g379_drag_slash_3_ling_cao_hand_official.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022,
+      "slot_hint": 894
+    },
+    "g379_drag_slash_4_ling_cao_hand": {
+      "hand_template": "ui/stage379/g379_drag_slash_4_ling_cao_hand_official.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022,
+      "slot_hint": 1169
+    },
+    "g379_drag_sun_jian_at_681_hand": {
+      "hand_template": "ui/stage379/g379_club7_native_label.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022,
+      "slot_hint": 705
+    },
+    "g379_drag_sun_jian_at_705_hand": {
+      "hand_template": "ui/stage379/g379_drag_sun_jian_at_705_hand_official.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022,
+      "slot_hint": 139
+    },
+    "g379_drag_sun_jian_at_724_hand": {
+      "hand_template": "ui/stage379/g379_drag_sun_jian_at_724_hand_official.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022,
+      "slot_hint": 139
+    },
+    "g379_drag_sun_jian_at_752_hand": {
+      "hand_template": "ui/stage379/g379_drag_sun_jian_at_752_hand_official.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022,
+      "slot_hint": 139
+    },
+    "g379_duanyang_confirm_ally_target": {
+      "region": [
+        0.37864583333333335,
+        0.6064814814814815,
+        0.5484375,
+        0.6916666666666667
+      ],
+      "template": "ui/stage379/g379_duanyang_confirm_ally_target.png",
+      "max_distance": 0.093
+    },
+    "g379_duanyang_preserve_discard": {
+      "region": [
+        0.2109375,
+        0.6851851851851852,
+        0.8401041666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_duanyang_preserve_discard.png",
+      "max_distance": 0.1
+    },
+    "g379_duanyang_recast_confirm": {
+      "region": [
+        0.4395833333333333,
+        0.7037037037037037,
+        0.5541666666666667,
+        0.7870370370370371
+      ],
+      "template": "ui/stage379/g379_duanyang_recast_confirm.png",
+      "max_distance": 0.093
+    },
+    "g379_duanyang_recast_offer": {
+      "region": [
+        0.19895833333333332,
+        0.6851851851851852,
+        0.8401041666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_duanyang_recast_offer.png",
+      "max_distance": 0.1
+    },
+    "g379_duanyang_recast_panel": {
+      "region": [
+        0.43854166666666666,
+        0.12962962962962962,
+        0.5494791666666666,
+        0.22037037037037038
+      ],
+      "template": "ui/stage379/g379_duanyang_recast_panel.png",
+      "max_distance": 0.093
+    },
+    "g379_duanyang_store_random_slash_prompt": {
+      "region": [
+        0.2125,
+        0.7148148148148148,
+        0.3854166666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage379/g379_duanyang_store_random_slash_prompt.png",
+      "max_distance": 0.07
+    },
+    "g379_duanyang_use_after_end": {
+      "region": [
+        0.24166666666666667,
+        0.6851851851851852,
+        0.7921875,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_duanyang_use_after_end.png",
+      "max_distance": 0.1
+    },
+    "g379_equip_crossbow_confirm": {
+      "region": [
+        0.37864583333333335,
+        0.6064814814814815,
+        0.5484375,
+        0.6916666666666667
+      ],
+      "template": "ui/stage379/g379_equip_crossbow_confirm.png",
+      "max_distance": 0.093
+    },
+    "g379_fa_zheng_selected_by_stored_slash": {
+      "region": [
+        0.0421875,
+        0.15648148148148147,
+        0.059895833333333336,
+        0.425
+      ],
+      "template": "ui/stage379/g379_fa_zheng_selected_by_stored_slash.png",
+      "max_distance": 0.075
+    },
+    "g379_gray_confirm": {
+      "region": [
+        0.37864583333333335,
+        0.6064814814814815,
+        0.5484375,
+        0.6916666666666667
+      ],
+      "template": "ui/stage379/g379_gray_confirm.png",
+      "max_distance": 0.093
+    },
+    "g379_idle_card_choice": {
+      "region": [
+        0.33645833333333336,
+        0.6851851851851852,
+        0.6572916666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_idle_card_choice.png",
+      "max_distance": 0.1
+    },
+    "g379_ling_cao_auto_selected": {
+      "region": [
+        0.8661458333333333,
+        0.1537037037037037,
+        0.8822916666666667,
+        0.4101851851851852
+      ],
+      "template": "ui/stage379/g379_ling_cao_auto_selected.png",
+      "max_distance": 0.07
+    },
+    "g379_ling_cao_chizhang_2_commit": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g379_ling_cao_chizhang_2_discard_offer": {
+      "region": [
+        0.20416666666666666,
+        0.6851851851851852,
+        0.8354166666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_ling_cao_chizhang_2_discard_offer.png",
+      "max_distance": 0.1
+    },
+    "g379_ling_cao_chizhang_2_discard_raised": {
+      "hand_template": "ui/stage379/g379_ling_cao_chizhang_2_discard_raised_official.png",
+      "hand_state": "raised",
+      "slot_hint": 139,
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022
+    },
+    "g379_ling_cao_chizhang_2_select_hand": {
+      "hand_template": "ui/stage379/g379_ling_cao_chizhang_2_select_hand_official.png",
+      "hand_state": "ready",
+      "slot_hint": 139,
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022
+    },
+    "g379_ling_cao_chizhang_3_commit": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g379_ling_cao_chizhang_3_discard_offer": {
+      "region": [
+        0.20416666666666666,
+        0.6851851851851852,
+        0.8354166666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_ling_cao_chizhang_3_discard_offer.png",
+      "max_distance": 0.1
+    },
+    "g379_ling_cao_chizhang_3_discard_raised": {
+      "hand_template": "ui/stage379/g379_ling_cao_chizhang_3_discard_raised_official.png",
+      "hand_state": "raised",
+      "slot_hint": 139,
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022
+    },
+    "g379_ling_cao_chizhang_3_select_hand": {
+      "hand_template": "ui/stage379/g379_ling_cao_chizhang_3_select_hand_official.png",
+      "hand_state": "ready",
+      "slot_hint": 139,
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022
+    },
+    "g379_ling_cao_chizhang_4_commit": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g379_ling_cao_chizhang_4_discard_offer": {
+      "region": [
+        0.20416666666666666,
+        0.6851851851851852,
+        0.8354166666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_ling_cao_chizhang_4_discard_offer.png",
+      "max_distance": 0.1
+    },
+    "g379_ling_cao_chizhang_4_discard_raised": {
+      "hand_template": "ui/stage379/g379_ling_cao_chizhang_4_discard_raised_official.png",
+      "hand_state": "raised",
+      "slot_hint": 139,
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022
+    },
+    "g379_ling_cao_chizhang_4_select_hand": {
+      "hand_template": "ui/stage379/g379_ling_cao_chizhang_4_select_hand_official.png",
+      "hand_state": "ready",
+      "slot_hint": 139,
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022
+    },
+    "g379_ling_cao_defeated": {
+      "region": [
+        0.8614583333333333,
+        0.16296296296296298,
+        0.9770833333333333,
+        0.4351851851851852
+      ],
+      "template": "ui/stage379/g379_ling_cao_defeated.png",
+      "max_distance": 0.145
+    },
+    "g379_ling_cao_needs_peach": {
+      "region": [
+        0.346875,
+        0.6851851851851852,
+        0.6552083333333333,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_ling_cao_needs_peach.png",
+      "max_distance": 0.1
+    },
+    "g379_ling_down_official": {
+      "template": "ui/stage379/g379_ling_down_official.png",
+      "region": [
+        0.903125,
+        0.2537037037037037,
+        0.9697916666666667,
+        0.4888888888888889
+      ],
+      "max_distance": 0.07
+    },
+    "g379_ling_health_1": {
+      "region": [
+        0.8671875,
+        0.43425925925925923,
+        0.8828125,
+        0.49907407407407406
+      ],
+      "template": "ui/stage379/g379_ling_health_1.png",
+      "max_distance": 0.035
+    },
+    "g379_ling_health_2": {
+      "region": [
+        0.8671875,
+        0.43425925925925923,
+        0.8828125,
+        0.49907407407407406
+      ],
+      "template": "ui/stage379/g379_ling_health_2.png",
+      "max_distance": 0.035
+    },
+    "g379_ling_health_3": {
+      "region": [
+        0.8671875,
+        0.43425925925925923,
+        0.8828125,
+        0.49907407407407406
+      ],
+      "template": "ui/stage379/g379_ling_health_3.png",
+      "max_distance": 0.035
+    },
+    "g379_ling_idle_official": {
+      "template": "ui/stage379/g379_ling_idle_official.png",
+      "region": [
+        0.6333333333333333,
+        0.6361111111111111,
+        0.7317708333333334,
+        0.687962962962963
+      ],
+      "max_distance": 0.07
+    },
+    "g379_select_black5_hand": {
+      "hand_template": "ui/stage379/g379_select_black5_hand_official.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.022,
+      "slot_hint": 894
+    },
+    "g379_select_stored_diamond6_hand": {
+      "region": [
+        0.4640625,
+        0.7601851851851852,
+        0.5203125,
+        0.825
+      ],
+      "template": "ui/stage379/g379_select_stored_diamond6_hand.png",
+      "max_distance": 0.092
+    },
+    "g379_store_diamond6": {
+      "region": [
+        0.37864583333333335,
+        0.6064814814814815,
+        0.5484375,
+        0.6916666666666667
+      ],
+      "template": "ui/stage379/g379_store_diamond6.png",
+      "max_distance": 0.093
+    },
+    "g379_stored_diamond6_raised": {
+      "region": [
+        0.4640625,
+        0.7333333333333333,
+        0.5203125,
+        0.7981481481481482
+      ],
+      "template": "ui/stage379/g379_stored_diamond6_raised.png",
+      "max_distance": 0.092
+    },
+    "g379_sun_jian_at_681_cancel_button": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g379_sun_jian_at_681_chizhang": {
+      "region": [
+        0.20416666666666666,
+        0.6851851851851852,
+        0.8354166666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_sun_jian_at_681_chizhang.png",
+      "max_distance": 0.1
+    },
+    "g379_sun_jian_at_705_cancel_button": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g379_sun_jian_at_705_chizhang": {
+      "region": [
+        0.20416666666666666,
+        0.6851851851851852,
+        0.8354166666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_sun_jian_at_705_chizhang.png",
+      "max_distance": 0.1
+    },
+    "g379_sun_jian_at_724_cancel_button": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g379_sun_jian_at_724_chizhang": {
+      "region": [
+        0.20416666666666666,
+        0.6851851851851852,
+        0.8354166666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_sun_jian_at_724_chizhang.png",
+      "max_distance": 0.1
+    },
+    "g379_sun_jian_at_752_cancel_button": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g379_sun_jian_at_752_chizhang": {
+      "region": [
+        0.20416666666666666,
+        0.6851851851851852,
+        0.8354166666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_sun_jian_at_752_chizhang.png",
+      "max_distance": 0.1
+    },
+    "g379_sun_jian_selected_official": {
+      "region": [
+        0.46979166666666666,
+        0.3175925925925926,
+        0.5494791666666666,
+        0.3490740740740741
+      ],
+      "template": "ui/stage379/g379_sun_jian_selected_official.png",
+      "max_distance": 0.07
+    },
+    "g379_sun_jian_terminal_peach": {
+      "region": [
+        0.33541666666666664,
+        0.6851851851851852,
+        0.6619791666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_sun_jian_terminal_peach.png",
+      "max_distance": 0.1
+    },
+    "g379_xuanhuo_choose_prompt": {
+      "region": [
+        0.2578125,
+        0.6851851851851852,
+        0.7791666666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_xuanhuo_choose_prompt.png",
+      "max_distance": 0.1
+    },
+    "g379_xuanhuo_use_slash": {
+      "region": [
+        0.2578125,
+        0.6851851851851852,
+        0.7791666666666667,
+        0.7203703703703703
+      ],
+      "template": "ui/stage379/g379_xuanhuo_use_slash.png",
+      "max_distance": 0.1
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "界法正眩惑，选左项对凌操使用1张杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g379_choose_slash_on_ling_cao",
+      "expect": [
+        "g379_xuanhuo_choose_prompt",
+        "g379_choose_slash_on_ling_cao"
+      ]
+    },
+    {
+      "label": "点第三槽方块7杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g379_choose_diamond7_for_ling_cao_hand",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_xuanhuo_use_slash",
+        "g379_choose_diamond7_for_ling_cao_hand",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "g379_diamond7_selected",
+          "g379_confirm_diamond7_for_xuanhuo",
+          "g379_ling_cao_auto_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对自动选中的凌操后确认",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g379_confirm_diamond7_for_xuanhuo",
+      "expect": [
+        "g379_diamond7_selected",
+        "g379_ling_cao_auto_selected",
+        "g379_confirm_diamond7_for_xuanhuo",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "鸱张选择方块6杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g379_chizhang_diamond6_select_hand",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_chizhang_diamond6_discard_offer",
+        "g379_chizhang_diamond6_select_hand",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "g379_chizhang_diamond6_discard_raised",
+          "g379_chizhang_diamond6_commit"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认鸱张弃置方块6杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g379_chizhang_diamond6_commit",
+      "expect": [
+        "g379_chizhang_diamond6_discard_raised",
+        "g379_chizhang_diamond6_discard_offer",
+        "g379_chizhang_diamond6_commit",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "确认断鞅保留刚弃掉的方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g379_store_diamond6",
+      "expect": [
+        "g379_duanyang_preserve_discard",
+        "g379_store_diamond6",
+        "battle_active_confirm",
+        "g379_duanyang_store_random_slash_prompt"
+      ]
+    },
+    {
+      "label": "选断鞅牌列末尾的方块6杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g379_select_stored_diamond6_hand",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_duanyang_use_after_end",
+        "g379_select_stored_diamond6_hand",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "g379_stored_diamond6_raised",
+          "g379_duanyang_use_after_end"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点最左队友界法正作为断鞅杀目标",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.103125,
+        0.31296296296296294
+      ],
+      "expect": [
+        "g379_gray_confirm",
+        "g379_duanyang_use_after_end",
+        "g379_stored_diamond6_raised",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "确认对界法正打保留的方块6杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g379_duanyang_confirm_ally_target",
+      "expect": [
+        "g379_fa_zheng_selected_by_stored_slash",
+        "g379_duanyang_use_after_end",
+        "g379_duanyang_confirm_ally_target",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "确认受伤后的断鞅重铸",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g379_confirm_duanyang_recast",
+      "expect": [
+        "g379_duanyang_recast_offer",
+        "g379_confirm_duanyang_recast",
+        "battle_active_confirm",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "选界法正右侧方块Q桃",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.27291666666666664,
+        0.337037037037037
+      ],
+      "expect": [
+        "g379_duanyang_recast_panel",
+        "g379_diamond_q_peach_fazheng_right"
+      ]
+    },
+    {
+      "label": "点选界法正左侧方块K杀，保留右侧方块Q桃选中",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.17552083333333332,
+        0.3
+      ],
+      "expect": [
+        "g379_duanyang_recast_panel",
+        "g379_diamond_k_slash_fazheng",
+        "g379_diamond_k_recast_unselected",
+        "g379_diamond_q_peach_fazheng_selected",
+        "g379_diamond_q_recast_selected"
+      ]
+    },
+    {
+      "label": "核对两张牌的金框后确认重铸，自己摸四张",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g379_duanyang_recast_confirm",
+      "expect": [
+        "g379_duanyang_recast_panel",
+        "g379_diamond_k_slash_fazheng",
+        "g379_diamond_k_recast_selected",
+        "g379_diamond_q_peach_fazheng_selected",
+        "g379_diamond_q_recast_selected",
+        "g379_duanyang_recast_confirm"
+      ]
+    },
+    {
+      "label": "核对梅花4杀已摸到，再按牌面选择方块A诸葛连弩",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g379_choose_diamond_a_crossbow_hand",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_choose_diamond_a_crossbow_hand",
+        "g379_before_equip_club4_present",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "g379_crossbow_raised",
+          "g379_equip_crossbow_confirm",
+          "g379_before_equip_club4_present"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认装备诸葛连弩",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g379_equip_crossbow_confirm",
+      "expect": [
+        "g379_crossbow_raised",
+        "g379_equip_crossbow_confirm",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "拖黑色2杀到最右凌操",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": "g379_drag_slash_2_ling_cao_hand",
+        "end": [
+          0.9208333333333333,
+          0.2898148148148148
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g379_drag_slash_2_ling_cao_hand",
+        "g379_gray_confirm",
+        "g379_idle_card_choice",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "expect_any": [
+        [
+          "g379_ling_idle_official",
+          "battle_disabled_confirm",
+          "g379_drag_slash_2_ling_cao_hand",
+          "battle_idle"
+        ]
+      ]
+    },
+    {
+      "label": "鸱张选择方块2闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g379_ling_cao_chizhang_2_select_hand",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_ling_cao_chizhang_2_discard_offer",
+        "g379_ling_cao_chizhang_2_select_hand",
+        "battle_disabled_confirm",
+        "g379_ling_health_3"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g379_ling_health_3",
+          "g379_chizhang_official_prompt",
+          "g379_ling_cao_chizhang_2_select_hand"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g379_ling_cao_chizhang_2_discard_raised",
+          "g379_ling_cao_chizhang_2_commit",
+          "g379_ling_health_3"
+        ],
+        [
+          "battle_active_confirm",
+          "g379_ling_health_3",
+          "g379_chizhang_official_prompt",
+          "g379_ling_cao_chizhang_2_discard_raised",
+          "g379_ling_cao_chizhang_2_commit"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认鸱张弃置方块2闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g379_ling_cao_chizhang_2_commit",
+      "expect": [
+        "g379_ling_cao_chizhang_2_discard_raised",
+        "g379_ling_cao_chizhang_2_discard_offer",
+        "g379_ling_cao_chizhang_2_commit",
+        "battle_active_confirm",
+        "g379_ling_health_3"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g379_ling_health_3",
+          "g379_chizhang_official_prompt",
+          "g379_ling_cao_chizhang_2_discard_raised",
+          "g379_ling_cao_chizhang_2_commit"
+        ]
+      ]
+    },
+    {
+      "label": "拖黑色4杀到最右凌操",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": "g379_drag_slash_4_ling_cao_hand",
+        "end": [
+          0.9208333333333333,
+          0.2898148148148148
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g379_drag_slash_4_ling_cao_hand",
+        "g379_gray_confirm",
+        "g379_idle_card_choice",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "鸱张选择方块8闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g379_ling_cao_chizhang_4_select_hand",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_ling_cao_chizhang_4_discard_offer",
+        "g379_ling_cao_chizhang_4_select_hand",
+        "battle_disabled_confirm",
+        "g379_ling_health_2"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g379_ling_health_2",
+          "g379_chizhang_official_prompt",
+          "g379_ling_cao_chizhang_4_select_hand"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g379_ling_cao_chizhang_4_discard_raised",
+          "g379_ling_cao_chizhang_4_commit",
+          "g379_ling_health_2"
+        ],
+        [
+          "battle_active_confirm",
+          "g379_ling_health_2",
+          "g379_chizhang_official_prompt",
+          "g379_ling_cao_chizhang_4_discard_raised",
+          "g379_ling_cao_chizhang_4_commit"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认鸱张弃置方块8闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g379_ling_cao_chizhang_4_commit",
+      "expect": [
+        "g379_ling_cao_chizhang_4_discard_raised",
+        "g379_ling_cao_chizhang_4_discard_offer",
+        "g379_ling_cao_chizhang_4_commit",
+        "g379_ling_health_2"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g379_ling_health_2",
+          "g379_chizhang_official_prompt",
+          "g379_ling_cao_chizhang_4_discard_raised",
+          "g379_ling_cao_chizhang_4_commit"
+        ]
+      ]
+    },
+    {
+      "label": "拖黑色3杀到最右凌操",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": "g379_drag_slash_3_ling_cao_hand",
+        "end": [
+          0.9208333333333333,
+          0.2898148148148148
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g379_drag_slash_3_ling_cao_hand",
+        "g379_gray_confirm",
+        "g379_idle_card_choice",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "expect_any": [
+        [
+          "g379_ling_idle_official",
+          "battle_disabled_confirm",
+          "g379_drag_slash_3_ling_cao_hand",
+          "battle_idle"
+        ]
+      ]
+    },
+    {
+      "label": "鸱张选择方块9闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g379_ling_cao_chizhang_3_select_hand",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_ling_cao_chizhang_3_discard_offer",
+        "g379_ling_cao_chizhang_3_select_hand",
+        "battle_disabled_confirm",
+        "g379_ling_health_1"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g379_ling_health_1",
+          "g379_chizhang_official_prompt",
+          "g379_ling_cao_chizhang_3_select_hand"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g379_ling_cao_chizhang_3_discard_raised",
+          "g379_ling_cao_chizhang_3_commit",
+          "g379_ling_health_1"
+        ],
+        [
+          "battle_active_confirm",
+          "g379_ling_health_1",
+          "g379_chizhang_official_prompt",
+          "g379_ling_cao_chizhang_3_discard_raised",
+          "g379_ling_cao_chizhang_3_commit"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认鸱张弃置方块9闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g379_ling_cao_chizhang_3_commit",
+      "expect": [
+        "g379_ling_cao_chizhang_3_discard_raised",
+        "g379_ling_cao_chizhang_3_discard_offer",
+        "g379_ling_cao_chizhang_3_commit",
+        "battle_active_confirm",
+        "g379_ling_health_1"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g379_ling_health_1",
+          "g379_chizhang_official_prompt",
+          "g379_ling_cao_chizhang_3_discard_raised",
+          "g379_ling_cao_chizhang_3_commit"
+        ]
+      ]
+    },
+    {
+      "label": "凌操求桃时点取消",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g379_cancel_ling_cao_peach",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_ling_cao_needs_peach",
+        "g379_cancel_ling_cao_peach",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g379_ling_down_official"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "拖第五槽黑色6杀到正上孙坚",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": "g379_drag_black6_sun_jian_hand",
+        "end": [
+          0.49322916666666666,
+          0.1537037037037037
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g379_drag_black6_sun_jian_hand",
+        "g379_idle_card_choice",
+        "g379_gray_confirm",
+        "g379_ling_cao_defeated",
+        "g379_after_ling_club7_present",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "取消鸱张，保存剩余的杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g379_black6_sun_jian_cancel_button",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_black6_sun_jian_chizhang",
+        "g379_ling_cao_defeated",
+        "g379_black6_sun_jian_cancel_button",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g379_ling_down_official",
+          "g379_chizhang_official_prompt",
+          "guide_cancel",
+          "g379_black6_sun_jian_cancel_button"
+        ]
+      ]
+    },
+    {
+      "label": "按牌面选择梅花5杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g379_select_black5_hand",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_ling_cao_defeated",
+        "g379_select_black5_hand",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "g379_black5_sun_jian_aimed",
+          "g379_choose_sun_jian_for_black5"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点正上孙坚",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.49322916666666666,
+        0.1537037037037037
+      ],
+      "expect": [
+        "g379_gray_confirm",
+        "g379_choose_sun_jian_for_black5",
+        "g379_black5_sun_jian_aimed",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "确认对孙坚出黑色5杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g379_confirm_black5_sun_jian",
+      "expect": [
+        "g379_sun_jian_selected_official",
+        "g379_black5_sun_jian_targeted",
+        "g379_confirm_black5_sun_jian",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "取消鸱张，保存剩余的杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g379_black5_sun_jian_cancel_button",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_black5_sun_jian_chizhang",
+        "g379_ling_cao_defeated",
+        "g379_black5_sun_jian_cancel_button",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g379_ling_down_official",
+          "g379_chizhang_official_prompt",
+          "guide_cancel",
+          "g379_black5_sun_jian_cancel_button"
+        ]
+      ]
+    },
+    {
+      "label": "把黑色7杀拖给正上孙坚",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": "g379_drag_sun_jian_at_681_hand",
+        "end": [
+          0.49322916666666666,
+          0.1537037037037037
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g379_drag_sun_jian_at_681_hand",
+        "g379_idle_card_choice",
+        "g379_gray_confirm",
+        "g379_ling_cao_defeated",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "取消鸱张，保存剩余的杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g379_sun_jian_at_681_cancel_button",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_sun_jian_at_681_chizhang",
+        "g379_ling_cao_defeated",
+        "g379_sun_jian_at_681_cancel_button",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g379_ling_down_official",
+          "g379_chizhang_official_prompt",
+          "guide_cancel",
+          "g379_sun_jian_at_681_cancel_button"
+        ]
+      ]
+    },
+    {
+      "label": "把第一张红色10杀拖给正上孙坚",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": "g379_drag_sun_jian_at_705_hand",
+        "end": [
+          0.49322916666666666,
+          0.1537037037037037
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g379_drag_sun_jian_at_705_hand",
+        "g379_idle_card_choice",
+        "g379_gray_confirm",
+        "g379_ling_cao_defeated",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "取消鸱张，保存剩余的杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g379_sun_jian_at_705_cancel_button",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_sun_jian_at_705_chizhang",
+        "g379_ling_cao_defeated",
+        "g379_sun_jian_at_705_cancel_button",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g379_ling_down_official",
+          "g379_chizhang_official_prompt",
+          "guide_cancel",
+          "g379_sun_jian_at_705_cancel_button"
+        ]
+      ]
+    },
+    {
+      "label": "把第二张红色10杀拖给正上孙坚",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": "g379_drag_sun_jian_at_724_hand",
+        "end": [
+          0.49322916666666666,
+          0.1537037037037037
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g379_drag_sun_jian_at_724_hand",
+        "g379_idle_card_choice",
+        "g379_gray_confirm",
+        "g379_ling_cao_defeated",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "取消鸱张，保存剩余的杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g379_sun_jian_at_724_cancel_button",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_sun_jian_at_724_chizhang",
+        "g379_ling_cao_defeated",
+        "g379_sun_jian_at_724_cancel_button",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g379_ling_down_official",
+          "g379_chizhang_official_prompt",
+          "guide_cancel",
+          "g379_sun_jian_at_724_cancel_button"
+        ]
+      ]
+    },
+    {
+      "label": "把红桃J杀拖给正上孙坚",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": "g379_drag_sun_jian_at_752_hand",
+        "end": [
+          0.49322916666666666,
+          0.1537037037037037
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g379_drag_sun_jian_at_752_hand",
+        "g379_idle_card_choice",
+        "g379_gray_confirm",
+        "g379_ling_cao_defeated",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "取消鸱张，保存剩余的杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g379_sun_jian_at_752_cancel_button",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_sun_jian_at_752_chizhang",
+        "g379_ling_cao_defeated",
+        "g379_sun_jian_at_752_cancel_button",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g379_ling_down_official",
+          "g379_chizhang_official_prompt",
+          "guide_cancel",
+          "g379_sun_jian_at_752_cancel_button"
+        ]
+      ]
+    },
+    {
+      "label": "孙坚求桃时点取消",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g379_cancel_last_sun_jian_rescue",
+      "expect": [
+        "g379_gray_confirm",
+        "g379_sun_jian_terminal_peach",
+        "g379_ling_cao_defeated",
+        "g379_cancel_last_sun_jian_rescue",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

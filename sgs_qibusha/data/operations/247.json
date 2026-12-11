@@ -1,0 +1,230 @@
+{
+  "stage": 247,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=47",
+  "stage_name": "辽来止啼",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "神张辽",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "用♥4火杀指定右侧界孙权。夺锐时选「防具区」，再选择制衡并确认。",
+      "source_seconds": [
+        6,
+        11
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥4火杀",
+            "intent": "用",
+            "instruction": "用♥4火杀指定右侧界孙权",
+            "target": "右侧界孙权"
+          },
+          "evidence": "用♥4火杀指定右侧界孙权"
+        },
+        {
+          "op": "choose_option",
+          "value": {
+            "label": "防具区",
+            "instruction": "选「防具区」"
+          },
+          "evidence": "夺锐时选「防具区」",
+          "when": "夺锐"
+        },
+        {
+          "op": "choose_option",
+          "value": "选择制衡",
+          "evidence": "选择制衡"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "再选择制衡并确认"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "打开得到的制衡，将♦2闪、♠A闪电、♠Q借刀杀人、♠2雌雄双股剑全部弃掉，摸5张。",
+      "source_seconds": [
+        10,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "制衡",
+          "evidence": "打开得到的制衡"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦2闪",
+              "♠A闪电",
+              "♠Q借刀杀人",
+              "♠2雌雄双股剑"
+            ],
+            "intent": "全部弃掉"
+          },
+          "evidence": "将♦2闪、♠A闪电、♠Q借刀杀人、♠2雌雄双股剑全部弃掉"
+        }
+      ],
+      "postcondition": "摸5张"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用新摸到的♣A决斗打左侧界甘宁。止啼界面选恢复刚废除的防具区并确认，再放弃界甘宁的濒死救援等待击杀奖励。",
+      "source_seconds": [
+        13,
+        26
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣A决斗",
+            "intent": "用",
+            "instruction": "用新摸到的♣A决斗打左侧界甘宁",
+            "target": "左侧界甘宁"
+          },
+          "evidence": "用新摸到的♣A决斗打左侧界甘宁"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃界甘宁的濒死救援等待击杀奖励",
+          "evidence": "再放弃界甘宁的濒死救援等待击杀奖励"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "止啼界面选恢复刚废除的防具区并确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "用♠J铁索连环指定正上界凌统与右侧界孙权。装备♦A诸葛连弩，再用♥7火杀打右侧界孙权，将火伤传给界凌统。",
+      "source_seconds": [
+        25,
+        31
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环指定正上界凌统与右侧界孙权",
+            "target": "正上界凌统与右侧界孙权"
+          },
+          "evidence": "用♠J铁索连环指定正上界凌统与右侧界孙权"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♦A诸葛连弩"
+          },
+          "evidence": "装备♦A诸葛连弩"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7火杀",
+            "intent": "用",
+            "instruction": "用♥7火杀打右侧界孙权",
+            "target": "右侧界孙权"
+          },
+          "evidence": "再用♥7火杀打右侧界孙权"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "将火伤传给界凌统",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用♣7南蛮入侵结算两名反贼，再用♦6杀打右侧界孙权。取消他的濒死救援并等击杀奖励。",
+      "source_seconds": [
+        30,
+        40
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "用",
+            "instruction": "用♣7南蛮入侵结算两名反贼"
+          },
+          "evidence": "用♣7南蛮入侵结算两名反贼"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打右侧界孙权",
+            "target": "右侧界孙权"
+          },
+          "evidence": "再用♦6杀打右侧界孙权"
+        },
+        {
+          "op": "cancel",
+          "value": "取消他的濒死救援并等击杀奖励",
+          "evidence": "取消他的濒死救援并等击杀奖励"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "用新摸到的♦7杀打正上界凌统，放弃其濒死救援，等待胜利。",
+      "source_seconds": [
+        39,
+        49
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用新摸到的♦7杀打正上界凌统",
+            "target": "正上界凌统"
+          },
+          "evidence": "用新摸到的♦7杀打正上界凌统"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃其濒死救援",
+          "evidence": "放弃其濒死救援"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利"
+    }
+  ]
+}

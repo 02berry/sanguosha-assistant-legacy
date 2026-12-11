@@ -1,0 +1,209 @@
+{
+  "stage": 201,
+  "source": "https://www.bilibili.com/video/BV1P5XhBfEm7/?p=1",
+  "stage_name": "万里奔袭",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼和内奸",
+  "player": "吴懿",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "用♥4火杀打最右反贼曹真，等第一张杀结算。",
+      "source_seconds": [
+        0,
+        4
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥4火杀",
+            "intent": "用",
+            "instruction": "用♥4火杀打最右反贼曹真",
+            "target": "最右反贼曹真"
+          },
+          "evidence": "用♥4火杀打最右反贼曹真"
+        },
+        {
+          "op": "wait",
+          "value": "等第一张杀结算",
+          "evidence": "等第一张杀结算"
+        }
+      ],
+      "postcondition": "等第一张杀结算"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "装备♦A诸葛连弩。用♦6杀先指定最左反贼张郃。奔袭询问增加目标时，选最右曹真并确认。",
+      "source_seconds": [
+        3,
+        8
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♦A诸葛连弩"
+          },
+          "evidence": "装备♦A诸葛连弩"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀先指定最左反贼张郃",
+            "target": "最左反贼张郃"
+          },
+          "evidence": "用♦6杀先指定最左反贼张郃"
+        },
+        {
+          "op": "select_target",
+          "value": "最右曹真",
+          "evidence": "选最右曹真",
+          "when": "奔袭询问增加目标时"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "选最右曹真并确认"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♠2杀同样先指定最左张郃，并以奔袭增加最右曹真。取消曹真求桃，等待其阵亡并发出三张奖励牌。",
+      "source_seconds": [
+        7,
+        16
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠2杀",
+            "intent": "用",
+            "instruction": "用♠2杀同样先指定最左张郃",
+            "target": "最左张郃"
+          },
+          "evidence": "用♠2杀同样先指定最左张郃"
+        },
+        {
+          "op": "cancel",
+          "value": "取消曹真求桃",
+          "evidence": "取消曹真求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待其阵亡并发出三张奖励牌",
+          "evidence": "等待其阵亡并发出三张奖励牌"
+        }
+      ],
+      "postcondition": "等待其阵亡并发出三张奖励牌",
+      "unresolved": [
+        {
+          "source_text": "并以奔袭增加最右曹真",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "喝♦9酒。用♦7杀先指定最左张郃，并以奔袭增加正上内奸司马懿。等待两道酒杀伤害和司马懿反馈取走♦A决斗，取消张郃求桃。",
+      "source_seconds": [
+        15,
+        22
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "喝",
+            "instruction": "喝♦9酒"
+          },
+          "evidence": "喝♦9酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀先指定最左张郃",
+            "target": "最左张郃"
+          },
+          "evidence": "用♦7杀先指定最左张郃"
+        },
+        {
+          "op": "wait",
+          "value": "等待两道酒杀伤害和司马懿反馈取走♦A决斗",
+          "evidence": "等待两道酒杀伤害和司马懿反馈取走♦A决斗"
+        },
+        {
+          "op": "cancel",
+          "value": "取消张郃求桃",
+          "evidence": "取消张郃求桃"
+        }
+      ],
+      "postcondition": "等待两道酒杀伤害和司马懿反馈取走♦A决斗",
+      "unresolved": [
+        {
+          "source_text": "并以奔袭增加正上内奸司马懿",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "等张郃阵亡并取得♦8杀。用♦8杀打只剩一名的正上司马懿，无视其防具，取消求桃，等待通关。",
+      "source_seconds": [
+        22,
+        35
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等张郃阵亡并取得♦8杀",
+          "evidence": "等张郃阵亡并取得♦8杀"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦8杀",
+            "intent": "用",
+            "instruction": "用♦8杀打只剩一名的正上司马懿",
+            "target": "只剩一名的正上司马懿"
+          },
+          "evidence": "用♦8杀打只剩一名的正上司马懿"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等张郃阵亡并取得♦8杀。等待通关",
+      "unresolved": [
+        {
+          "source_text": "无视其防具",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

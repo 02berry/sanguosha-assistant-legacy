@@ -1,0 +1,260 @@
+{
+  "stage": 15,
+  "title": "迷阵研习",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fvD3BREvN/?p=15",
+  "locators": {
+    "s15_tieqi_prompt": {
+      "region": [
+        0.296875,
+        0.7092592592592593,
+        0.5822916666666667,
+        0.7481481481481481
+      ],
+      "template": "ui/stage15/s15_tieqi_prompt.png",
+      "max_distance": 0.08
+    },
+    "s15_swords_prompt": {
+      "region": [
+        0.3072916666666667,
+        0.7101851851851851,
+        0.6229166666666667,
+        0.7462962962962963
+      ],
+      "template": "ui/stage15/s15_swords_prompt.png",
+      "max_distance": 0.08
+    },
+    "s15_recast": {
+      "region": [
+        0.23125,
+        0.6240740740740741,
+        0.3359375,
+        0.6953703703703704
+      ],
+      "template": "ui/stage15/s15_recast.png",
+      "max_distance": 0.08
+    },
+    "s15_dying": {
+      "region": [
+        0.3328125,
+        0.7129629629629629,
+        0.4359375,
+        0.7472222222222222
+      ],
+      "template": "ui/stage15/s15_dying.png",
+      "max_distance": 0.08
+    },
+    "s15_cancel": {
+      "region": [
+        0.640625,
+        0.6416666666666667,
+        0.7119791666666667,
+        0.6777777777777778
+      ],
+      "template": "ui/stage15/s15_cancel.png",
+      "max_distance": 0.105
+    },
+    "s15_swords_spade_2_ready": {
+      "hand_template": "ui/stage15/s15_swords_spade_2_label.png",
+      "hand_state": "ready"
+    },
+    "s15_swords_spade_2_raised": {
+      "hand_template": "ui/stage15/s15_swords_spade_2_label.png",
+      "hand_state": "raised"
+    },
+    "s15_crossbow_diamond_a_ready": {
+      "hand_template": "ui/stage15/s15_crossbow_diamond_a_label.png",
+      "hand_state": "ready"
+    },
+    "s15_crossbow_diamond_a_raised": {
+      "hand_template": "ui/stage15/s15_crossbow_diamond_a_label.png",
+      "hand_state": "raised"
+    },
+    "s15_slash_heart_10_ready": {
+      "hand_template": "ui/stage15/s15_slash_heart_10_label.png",
+      "hand_state": "ready"
+    },
+    "s15_slash_heart_10_raised": {
+      "hand_template": "ui/stage15/s15_slash_heart_10_label.png",
+      "hand_state": "raised"
+    },
+    "s15_huang_glow": {
+      "region": [
+        0.42291666666666666,
+        0.125,
+        0.4375,
+        0.21296296296296297
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "装备♠2雌雄双股剑 · 选牌",
+      "tap": "s15_swords_spade_2_ready",
+      "expect": [
+        "battle_idle",
+        "s15_swords_spade_2_ready"
+      ],
+      "timeout": 18
+    },
+    {
+      "label": "装备♠2雌雄双股剑 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s15_swords_spade_2_raised"
+      ],
+      "settle": 0.45
+    },
+    {
+      "label": "用♦6杀指定SP黄月英 · 选牌",
+      "tap": "card_slash_diamond_6_ready",
+      "expect": [
+        "battle_idle",
+        "card_slash_diamond_6_ready"
+      ],
+      "timeout": 18
+    },
+    {
+      "label": "用♦6杀指定SP黄月英 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "s15_huang_glow"
+      ],
+      "settle": 0.45
+    },
+    {
+      "label": "第一次发动铁骑",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s15_tieqi_prompt",
+        "battle_active_confirm"
+      ],
+      "settle": 0.6,
+      "timeout": 15
+    },
+    {
+      "label": "确认发动雌雄双股剑",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s15_swords_prompt",
+        "battle_active_confirm"
+      ],
+      "settle": 0.6,
+      "timeout": 15
+    },
+    {
+      "label": "等待摸到♣2杀并选中♠J铁索",
+      "tap": "card_chain_spade_j_ready",
+      "expect": [
+        "battle_idle",
+        "card_slash_club_2_disabled",
+        "card_chain_spade_j_ready"
+      ],
+      "settle": 0.6,
+      "timeout": 15
+    },
+    {
+      "label": "重铸铁索而保留火攻和杀",
+      "tap": "s15_recast",
+      "expect": [
+        "card_chain_spade_j_raised",
+        "s15_recast"
+      ],
+      "settle": 0.6,
+      "timeout": 15
+    },
+    {
+      "label": "装备♦A诸葛连弩 · 选牌",
+      "tap": "s15_crossbow_diamond_a_ready",
+      "expect": [
+        "battle_idle",
+        "s15_crossbow_diamond_a_ready"
+      ],
+      "timeout": 18
+    },
+    {
+      "label": "装备♦A诸葛连弩 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s15_crossbow_diamond_a_raised"
+      ],
+      "settle": 0.45
+    },
+    {
+      "label": "用♥10杀指定SP黄月英 · 选牌",
+      "tap": "s15_slash_heart_10_ready",
+      "expect": [
+        "battle_idle",
+        "s15_slash_heart_10_ready"
+      ],
+      "timeout": 18
+    },
+    {
+      "label": "用♥10杀指定SP黄月英 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s15_slash_heart_10_raised",
+        "s15_huang_glow"
+      ],
+      "settle": 0.45
+    },
+    {
+      "label": "第二次发动铁骑",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s15_tieqi_prompt",
+        "battle_active_confirm"
+      ],
+      "settle": 0.6,
+      "timeout": 15
+    },
+    {
+      "label": "用♣2杀指定SP黄月英 · 选牌",
+      "tap": "card_slash_club_2_ready",
+      "expect": [
+        "battle_idle",
+        "card_slash_club_2_ready"
+      ],
+      "timeout": 18
+    },
+    {
+      "label": "用♣2杀指定SP黄月英 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_club_2_raised",
+        "s15_huang_glow"
+      ],
+      "settle": 0.45
+    },
+    {
+      "label": "第三次发动铁骑",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s15_tieqi_prompt",
+        "battle_active_confirm"
+      ],
+      "settle": 0.6,
+      "timeout": 15
+    },
+    {
+      "label": "拒绝救援SP黄月英并等待胜利",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s15_dying",
+        "s15_cancel"
+      ],
+      "settle": 0.6,
+      "timeout": 24
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "stage": 214,
+  "source": "https://www.bilibili.com/video/BV1bQXYB3ENX/?p=4",
+  "stage_name": "内帷干政",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "蔡夫人",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "choose_option",
+      "source_text": "等刘备的兵粮寸断判出♥3桃并跳过摸牌。窃听提示出现后选左侧“夺取1张装备牌”，在面板选刘备装备区的♣5的卢。",
+      "source_seconds": [
+        0,
+        7
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等刘备的兵粮寸断判出♥3桃并跳过摸牌",
+          "evidence": "等刘备的兵粮寸断判出♥3桃并跳过摸牌"
+        },
+        {
+          "op": "choose_option",
+          "value": {
+            "label": "夺取1张装备牌",
+            "instruction": "选左侧“夺取1张装备牌”"
+          },
+          "evidence": "窃听提示出现后选左侧“夺取1张装备牌”",
+          "when": "窃听提示出现"
+        }
+      ],
+      "postcondition": "等刘备的兵粮寸断判出♥3桃并跳过摸牌",
+      "unresolved": [
+        {
+          "source_text": "在面板选刘备装备区的♣5的卢",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "自己摸牌后喝♦9酒，再用♦6杀攻击正上主公刘备。取消刘备求桃并等待通关。",
+      "source_seconds": [
+        6,
+        18
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "喝",
+            "instruction": "喝♦9酒"
+          },
+          "evidence": "自己摸牌后喝♦9酒",
+          "when": "自己摸牌"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀攻击正上主公刘备",
+            "target": "正上主公刘备"
+          },
+          "evidence": "再用♦6杀攻击正上主公刘备"
+        },
+        {
+          "op": "cancel",
+          "value": "取消刘备求桃",
+          "evidence": "取消刘备求桃并等待通关"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "取消刘备求桃并等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "stage": 199,
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=10",
+  "stage_name": "九品中正",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼和内奸",
+  "player": "陈群",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "发动定品，弃♣5的卢并选择陈群自己。判出♦A朱雀羽扇使陈群翻面。取消这次法恩的摸牌提示。",
+      "source_seconds": [
+        1,
+        7
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "定品",
+          "evidence": "发动定品"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♣5的卢并选择陈群自己",
+            "cards": [
+              "♣5的卢"
+            ]
+          },
+          "evidence": "弃♣5的卢并选择陈群自己"
+        },
+        {
+          "op": "cancel",
+          "value": "取消这次法恩的摸牌提示",
+          "evidence": "取消这次法恩的摸牌提示"
+        }
+      ],
+      "postcondition": "判出♦A朱雀羽扇使陈群翻面"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "再次发动定品，弃♦2闪并选择陈群自己。判出♠2杀后摸到♦9酒、♠4雷杀和♦A决斗。",
+      "source_seconds": [
+        6,
+        11
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "定品",
+          "evidence": "再次发动定品"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♦2闪并选择陈群自己",
+            "cards": [
+              "♦2闪"
+            ]
+          },
+          "evidence": "弃♦2闪并选择陈群自己"
+        }
+      ],
+      "postcondition": "判出♠2杀后摸到♦9酒、♠4雷杀和♦A决斗"
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "用♠J铁索连环，同时横置左上孙权和右上诸葛亮。依次取消两人横置触发的法恩摸牌提示。",
+      "source_seconds": [
+        11,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环"
+          },
+          "evidence": "用♠J铁索连环"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "同时横置左上孙权和右上诸葛亮",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "依次取消两人横置触发的法恩摸牌提示",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "喝♦9酒，用♠4雷杀打左上孙权，两名敌人各受2点雷伤。取消右上诸葛亮的求桃，等待他阵亡并补牌。",
+      "source_seconds": [
+        14,
+        21
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "喝",
+            "instruction": "喝♦9酒"
+          },
+          "evidence": "喝♦9酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "用",
+            "instruction": "用♠4雷杀打左上孙权",
+            "target": "左上孙权"
+          },
+          "evidence": "用♠4雷杀打左上孙权"
+        },
+        {
+          "op": "cancel",
+          "value": "取消右上诸葛亮的求桃",
+          "evidence": "取消右上诸葛亮的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待他阵亡并补牌",
+          "evidence": "等待他阵亡并补牌"
+        }
+      ],
+      "postcondition": "两名敌人各受2点雷伤。等待他阵亡并补牌"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用♦A决斗打剩余的左上孙权，取消求桃，等待通关。",
+      "source_seconds": [
+        21,
+        31
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗打剩余的左上孙权",
+            "target": "剩余的左上孙权"
+          },
+          "evidence": "用♦A决斗打剩余的左上孙权"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

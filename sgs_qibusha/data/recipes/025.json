@@ -1,0 +1,420 @@
+{
+  "stage": 25,
+  "title": "协定江东",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fuQUBwESd/?p=5",
+  "locators": {
+    "s25_objective": {
+      "region": [
+        0.033854166666666664,
+        0.06944444444444445,
+        0.16354166666666667,
+        0.14351851851851852
+      ],
+      "template": "ui/stage25/s25_objective.png",
+      "max_distance": 0.085
+    },
+    "s25_skill": {
+      "region": [
+        0.7760416666666666,
+        0.8666666666666667,
+        0.840625,
+        0.9148148148148149
+      ],
+      "template": "ui/stage25/s25_skill.png",
+      "max_distance": 0.092
+    },
+    "s25_kurou_prompt": {
+      "region": [
+        0.3802083333333333,
+        0.7138888888888889,
+        0.6161458333333333,
+        0.7490740740740741
+      ],
+      "template": "ui/stage25/s25_kurou_prompt.png",
+      "max_distance": 0.105
+    },
+    "s25_self_dying": {
+      "region": [
+        0.32708333333333334,
+        0.7138888888888889,
+        0.6697916666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage25/s25_self_dying.png",
+      "max_distance": 0.105
+    },
+    "s25_liu_portrait": {
+      "region": [
+        0.43697916666666664,
+        0.06296296296296296,
+        0.45729166666666665,
+        0.14629629629629629
+      ],
+      "template": "ui/stage25/s25_liu_portrait.png",
+      "max_distance": 0.095
+    },
+    "s25_liu_dying": {
+      "region": [
+        0.3572916666666667,
+        0.7138888888888889,
+        0.6348958333333333,
+        0.7490740740740741
+      ],
+      "template": "ui/stage25/s25_liu_dying.png",
+      "max_distance": 0.105
+    },
+    "s25_liu_help": {
+      "region": [
+        0.4859375,
+        0.1037037037037037,
+        0.5161458333333333,
+        0.2064814814814815
+      ],
+      "template": "ui/stage25/s25_liu_help.png",
+      "max_distance": 0.1
+    },
+    "s25_yan_dying": {
+      "region": [
+        0.34375,
+        0.7138888888888889,
+        0.6494791666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage25/s25_yan_dying.png",
+      "max_distance": 0.105
+    },
+    "s25_yan_dead": {
+      "region": [
+        0.09583333333333334,
+        0.27037037037037037,
+        0.1546875,
+        0.41388888888888886
+      ],
+      "template": "ui/stage25/s25_yan_dead.png",
+      "max_distance": 0.115
+    },
+    "s25_rescue_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage25/s25_rescue_cancel.png",
+      "max_distance": 0.1
+    },
+    "s25_axe_equipped": {
+      "region": [
+        0.89375,
+        0.887962962962963,
+        0.9833333333333333,
+        0.9194444444444444
+      ],
+      "template": "ui/stage25/s25_axe_equipped.png",
+      "max_distance": 0.1
+    },
+    "s25_hand_3": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage25/s25_hand_3.png",
+      "max_distance": 0.054
+    },
+    "s25_hand_4": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage25/s25_hand_4.png",
+      "max_distance": 0.054
+    },
+    "s25_hand_5": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage25/s25_hand_5.png",
+      "max_distance": 0.054
+    },
+    "s25_hand_6": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage25/s25_hand_6.png",
+      "max_distance": 0.054
+    },
+    "s25_axe_diamond_5_ready": {
+      "hand_template": "ui/stage25/s25_axe_diamond_5_label.png",
+      "hand_state": "ready"
+    },
+    "s25_axe_diamond_5_raised": {
+      "hand_template": "ui/stage25/s25_axe_diamond_5_label.png",
+      "hand_state": "raised"
+    },
+    "s25_peach_diamond_q_ready": {
+      "hand_template": "ui/stage25/s25_peach_diamond_q_label.png",
+      "hand_state": "ready"
+    },
+    "s25_peach_diamond_q_raised": {
+      "hand_template": "ui/stage25/s25_peach_diamond_q_label.png",
+      "hand_state": "raised"
+    },
+    "s25_liu_selected": {
+      "region": [
+        0.421875,
+        0.1287037037037037,
+        0.43802083333333336,
+        0.20555555555555555
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "expect": [
+        "s25_objective",
+        "battle_idle",
+        "s25_skill",
+        "s25_hand_3",
+        "s25_peach_diamond_q_ready",
+        "s25_axe_diamond_5_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": [
+        0.809375,
+        0.8907407407407407
+      ],
+      "label": "第25关 · 第一次发动苦肉"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_active_confirm",
+        "s25_kurou_prompt",
+        "s25_hand_3"
+      ],
+      "settle": 0.9,
+      "timeout": 12,
+      "tap": "battle_active_confirm",
+      "label": "第25关 · 确认第一次发动苦肉"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_idle",
+        "card_wine_diamond_9_ready",
+        "card_slash_diamond_6_ready",
+        "s25_axe_diamond_5_ready",
+        "s25_hand_5"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": "s25_axe_diamond_5_ready",
+      "label": "第25关 · 选择方块5贯石斧"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_active_confirm",
+        "s25_axe_diamond_5_raised"
+      ],
+      "settle": 0.8,
+      "timeout": 12,
+      "tap": "battle_active_confirm",
+      "label": "第25关 · 确认装备方块5贯石斧"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_idle",
+        "card_wine_diamond_9_ready",
+        "s25_axe_equipped",
+        "s25_hand_4"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": "card_wine_diamond_9_ready",
+      "label": "第25关 · 选择方块9酒"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_active_confirm",
+        "card_wine_diamond_9_raised",
+        "s25_axe_equipped"
+      ],
+      "settle": 0.95,
+      "timeout": 12,
+      "tap": "battle_active_confirm",
+      "label": "第25关 · 确认饮用方块9酒"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_idle",
+        "card_slash_diamond_6_ready",
+        "s25_axe_equipped",
+        "s25_hand_3",
+        "s25_peach_diamond_q_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": "card_slash_diamond_6_ready",
+      "label": "第25关 · 选择方块6杀"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_disabled_confirm",
+        "card_slash_diamond_6_raised",
+        "s25_liu_portrait"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": [
+        0.4984375,
+        0.16574074074074074
+      ],
+      "label": "第25关 · 普通杀指定正上方SP刘繇"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "s25_liu_selected"
+      ],
+      "settle": 1.12,
+      "timeout": 12,
+      "tap": "battle_active_confirm",
+      "label": "第25关 · 确认方块6杀对SP刘繇"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_disabled_confirm",
+        "s25_yan_dying",
+        "s25_rescue_cancel"
+      ],
+      "settle": 1.8,
+      "timeout": 24,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "label": "第25关 · 严白虎濒死时取消救援"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_idle",
+        "s25_skill",
+        "s25_yan_dead",
+        "s25_hand_5",
+        "s25_peach_diamond_q_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 25,
+      "tap": [
+        0.809375,
+        0.8907407407407407
+      ],
+      "label": "第25关 · 第二次发动苦肉"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_active_confirm",
+        "s25_kurou_prompt",
+        "s25_yan_dead",
+        "s25_hand_5"
+      ],
+      "settle": 0.9,
+      "timeout": 12,
+      "tap": "battle_active_confirm",
+      "label": "第25关 · 确认第二次发动苦肉"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_active_confirm",
+        "s25_self_dying",
+        "s25_peach_diamond_q_raised",
+        "s25_yan_dead"
+      ],
+      "settle": 1.2,
+      "timeout": 12,
+      "tap": "battle_active_confirm",
+      "label": "第25关 · 确认已抬起的方块Q桃自救"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_idle",
+        "card_duel_diamond_a_ready",
+        "s25_hand_6",
+        "s25_yan_dead"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": "card_duel_diamond_a_ready",
+      "label": "第25关 · 选择方块A决斗"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_disabled_confirm",
+        "card_duel_diamond_a_raised",
+        "s25_liu_portrait",
+        "s25_yan_dead"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": [
+        0.4984375,
+        0.16574074074074074
+      ],
+      "label": "第25关 · 决斗指定正上方SP刘繇"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_active_confirm",
+        "card_duel_diamond_a_raised",
+        "s25_liu_selected"
+      ],
+      "settle": 1.16,
+      "timeout": 12,
+      "tap": "battle_active_confirm",
+      "label": "第25关 · 确认方块A决斗对SP刘繇"
+    },
+    {
+      "expect": [
+        "s25_objective",
+        "battle_disabled_confirm",
+        "s25_liu_dying",
+        "s25_liu_help",
+        "s25_rescue_cancel"
+      ],
+      "settle": 0.8,
+      "timeout": 24,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "label": "第25关 · SP刘繇濒死时取消救援"
+    }
+  ]
+}

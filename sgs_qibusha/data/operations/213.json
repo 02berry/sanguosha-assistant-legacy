@@ -1,0 +1,355 @@
+{
+  "stage": 213,
+  "source": "https://www.bilibili.com/video/BV1bQXYB3ENX/?p=3",
+  "stage_name": "面北侍主",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀所有龙方角色",
+  "player": "沮授",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "用♠10铁索连环，先选右上龙方荀攸，再选沮授自己。装备♠2藤甲，确认渐营摸到♥2火攻。",
+      "source_seconds": [
+        1,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠10铁索连环",
+            "intent": "用",
+            "instruction": "用♠10铁索连环"
+          },
+          "evidence": "用♠10铁索连环"
+        },
+        {
+          "op": "select_target",
+          "value": "右上龙方荀攸",
+          "evidence": "先选右上龙方荀攸"
+        },
+        {
+          "op": "select_target",
+          "value": "沮授自己",
+          "evidence": "再选沮授自己"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠2藤甲",
+            "intent": "装备",
+            "instruction": "装备♠2藤甲"
+          },
+          "evidence": "装备♠2藤甲"
+        },
+        {
+          "op": "confirm",
+          "value": "确认渐营",
+          "evidence": "确认渐营摸到♥2火攻"
+        }
+      ],
+      "postcondition": "摸到♥2火攻"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♥2火攻指定沮授自己。确认渐营摸到♦2闪，依次展示并弃置这一张♦2闪。等藤甲、矢北和传给荀攸的火伤结算。",
+      "source_seconds": [
+        5,
+        11
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻指定沮授自己",
+            "target": "沮授自己"
+          },
+          "evidence": "用♥2火攻指定沮授自己"
+        },
+        {
+          "op": "confirm",
+          "value": "确认渐营",
+          "evidence": "确认渐营摸到♦2闪"
+        },
+        {
+          "op": "wait",
+          "value": "等藤甲、矢北和传给荀攸的火伤结算",
+          "evidence": "等藤甲、矢北和传给荀攸的火伤结算"
+        }
+      ],
+      "postcondition": "摸到♦2闪。等藤甲、矢北和传给荀攸的火伤结算",
+      "unresolved": [
+        {
+          "source_text": "依次展示并弃置这一张♦2闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "SP孙尚香发动良助后，等手里出现♥3桃与♦3闪。荀攸智愚提示弃牌时选♦3闪。用♥3桃，确认渐营，等SP孙尚香再次施以良助。",
+      "source_seconds": [
+        10,
+        18
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等手里出现♥3桃与♦3闪",
+          "evidence": "等手里出现♥3桃与♦3闪"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦3闪"
+            ],
+            "instruction": "选♦3闪"
+          },
+          "evidence": "荀攸智愚提示弃牌时选♦3闪",
+          "when": "荀攸智愚提示弃牌"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥3桃",
+            "intent": "用",
+            "instruction": "用♥3桃"
+          },
+          "evidence": "用♥3桃"
+        },
+        {
+          "op": "confirm",
+          "value": "确认渐营",
+          "evidence": "确认渐营"
+        },
+        {
+          "op": "wait",
+          "value": "等SP孙尚香再次施以良助",
+          "evidence": "等SP孙尚香再次施以良助"
+        }
+      ],
+      "postcondition": "等手里出现♥3桃与♦3闪。等SP孙尚香再次施以良助",
+      "unresolved": [
+        {
+          "source_text": "SP孙尚香发动良助后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "手牌出现♦A诸葛连弩、♥6乐不思蜀、♦6杀后，用♥6乐不思蜀指定左上龙方张辽。确认渐营，拿到♠A决斗。",
+      "source_seconds": [
+        18,
+        26
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥6乐不思蜀",
+            "intent": "用",
+            "instruction": "用♥6乐不思蜀指定左上龙方张辽",
+            "target": "左上龙方张辽"
+          },
+          "evidence": "用♥6乐不思蜀指定左上龙方张辽"
+        },
+        {
+          "op": "confirm",
+          "value": "确认渐营",
+          "evidence": "确认渐营"
+        }
+      ],
+      "postcondition": "拿到♠A决斗",
+      "unresolved": [
+        {
+          "source_text": "手牌出现♦A诸葛连弩、♥6乐不思蜀、♦6杀后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用♦6杀打右上荀攸，确认渐营并等伤害结清。紧接着装备♦A诸葛连弩，确认渐营。",
+      "source_seconds": [
+        26,
+        35
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打右上荀攸",
+            "target": "右上荀攸"
+          },
+          "evidence": "用♦6杀打右上荀攸"
+        },
+        {
+          "op": "confirm",
+          "value": "确认渐营并等伤害结清",
+          "evidence": "确认渐营并等伤害结清"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♦A诸葛连弩"
+          },
+          "evidence": "紧接着装备♦A诸葛连弩"
+        },
+        {
+          "op": "confirm",
+          "value": "确认渐营",
+          "evidence": "确认渐营"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "用♠A决斗打左上张辽并确认渐营。再用♠2杀打右上荀攸，确认渐营。等待荀攸阵亡。",
+      "source_seconds": [
+        34,
+        43
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A决斗",
+            "intent": "用",
+            "instruction": "用♠A决斗打左上张辽并确认渐营",
+            "target": "左上张辽并确认渐营"
+          },
+          "evidence": "用♠A决斗打左上张辽并确认渐营"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠2杀",
+            "intent": "用",
+            "instruction": "用♠2杀打右上荀攸",
+            "target": "右上荀攸"
+          },
+          "evidence": "再用♠2杀打右上荀攸"
+        },
+        {
+          "op": "confirm",
+          "value": "确认渐营",
+          "evidence": "确认渐营"
+        },
+        {
+          "op": "wait",
+          "value": "等待荀攸阵亡",
+          "evidence": "等待荀攸阵亡"
+        }
+      ],
+      "postcondition": "等待荀攸阵亡"
+    },
+    {
+      "source_step": 7,
+      "pattern": "use_card",
+      "source_text": "依次用♠3杀、♠4杀、♠5杀、♠7杀打剩下的左上张辽，每次有渐营提示都确认并等结算。♠3杀被闪仍继续用连弩出杀，等最后一次伤害击杀张辽及胜利结算。",
+      "source_seconds": [
+        46,
+        69
+      ],
+      "phase": "settlement",
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠3杀",
+            "intent": "用",
+            "instruction": "依次用♠3杀、♠4杀、♠5杀、♠7杀打剩下的左上张辽",
+            "cards": [
+              "♠3杀",
+              "♠4杀",
+              "♠5杀",
+              "♠7杀"
+            ],
+            "literal_order": true,
+            "target": "剩下的左上张辽"
+          },
+          "evidence": "依次用♠3杀、♠4杀、♠5杀、♠7杀打剩下的左上张辽"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4杀",
+            "intent": "用",
+            "instruction": "依次用♠3杀、♠4杀、♠5杀、♠7杀打剩下的左上张辽",
+            "cards": [
+              "♠3杀",
+              "♠4杀",
+              "♠5杀",
+              "♠7杀"
+            ],
+            "literal_order": true,
+            "target": "剩下的左上张辽"
+          },
+          "evidence": "依次用♠3杀、♠4杀、♠5杀、♠7杀打剩下的左上张辽"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠5杀",
+            "intent": "用",
+            "instruction": "依次用♠3杀、♠4杀、♠5杀、♠7杀打剩下的左上张辽",
+            "cards": [
+              "♠3杀",
+              "♠4杀",
+              "♠5杀",
+              "♠7杀"
+            ],
+            "literal_order": true,
+            "target": "剩下的左上张辽"
+          },
+          "evidence": "依次用♠3杀、♠4杀、♠5杀、♠7杀打剩下的左上张辽"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠7杀",
+            "intent": "用",
+            "instruction": "依次用♠3杀、♠4杀、♠5杀、♠7杀打剩下的左上张辽",
+            "cards": [
+              "♠3杀",
+              "♠4杀",
+              "♠5杀",
+              "♠7杀"
+            ],
+            "literal_order": true,
+            "target": "剩下的左上张辽"
+          },
+          "evidence": "依次用♠3杀、♠4杀、♠5杀、♠7杀打剩下的左上张辽"
+        },
+        {
+          "op": "wait",
+          "value": "等最后一次伤害击杀张辽及胜利结算",
+          "evidence": "等最后一次伤害击杀张辽及胜利结算"
+        }
+      ],
+      "postcondition": "每次有渐营提示都确认并等结算。等最后一次伤害击杀张辽及胜利结算",
+      "unresolved": [
+        {
+          "source_text": "♠3杀被闪仍继续用连弩出杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

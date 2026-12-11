@@ -1,0 +1,1459 @@
+{
+  "schema_version": 1,
+  "target_format": "qibusha.replay.validate_actions",
+  "coordinate_space": {
+    "reference_pixels": [
+      1920,
+      1080
+    ],
+    "tap_and_swipe": "normalized_to_frame",
+    "seats": "qibusha.seats.SEAT_LAYOUTS"
+  },
+  "substitution": {
+    "syntax": "$parameter",
+    "scope": "whole_json_value",
+    "parameter_types": {
+      "anchor": [
+        "card_ready",
+        "card_raised",
+        "context",
+        "target_available",
+        "target_selected",
+        "equipment_installed",
+        "panel_title",
+        "panel_phase",
+        "item_visible",
+        "owner",
+        "only_hidden_card",
+        "first_selected",
+        "second_selected",
+        "first_prompt",
+        "first_available",
+        "second_prompt",
+        "second_available",
+        "ordered_prompt",
+        "response_prompt",
+        "response_ready",
+        "response_raised",
+        "response_context",
+        "cancel_button",
+        "skill_prompt",
+        "option_panel",
+        "option_identity",
+        "judgment_title",
+        "judgment_result",
+        "old_judgment_card",
+        "judgment_select",
+        "judgment_confirm",
+        "judgment_context",
+        "judgment_cancel",
+        "recast_button",
+        "recast_prompt",
+        "wrong_target_selected"
+      ],
+      "normalized_point": [
+        "target_point",
+        "card_start",
+        "item_point",
+        "first_point",
+        "second_point",
+        "option_point",
+        "wrong_target_point"
+      ],
+      "guard_variants": [
+        "next_guards"
+      ],
+      "milliseconds": [
+        "drag_ms"
+      ]
+    },
+    "resolve_coordinate": "席位先经当前人数的布局解析，再填归一化位置。可点击模板参数由锚点唯一命中后取中心。"
+  },
+  "conventions": [
+    "进入关卡与本关关号检查由调用入口完成；传入的场景锚点必须对应该关当前状态。",
+    "expect 为同组全部命中。skip_if 一组全部命中或多组任一组全部命中，且必须是可区分的实际后继。",
+    "手牌 ready / raised / auto_raised 按牌名、点数、花色识别。一次定位多张会拒按；同牌的定点点击需真实单槽标注。",
+    "目标可点、角色已选、技能已发动和结算是四种不同画面。正常选牌与响应选择均需分别验证。",
+    "settle 为下发后的短暂停顿，后继画面由下一拍的 expect 校验。游戏动画和实测总间隔另行记录。"
+  ],
+  "judgment_controls": {
+    "upper": {
+      "result": "judgment_upper_result",
+      "select": "judgment_upper_select",
+      "confirm": "judgment_upper_confirm",
+      "cancel": "judgment_upper_cancel"
+    },
+    "lower": {
+      "result": "judgment_lower_result",
+      "select": "judgment_lower_select",
+      "confirm": "judgment_lower_confirm",
+      "cancel": "judgment_lower_cancel"
+    }
+  },
+  "routes": {
+    "slash": [
+      "play_single_target_manual",
+      "play_single_target_auto",
+      "play_single_target_auto_or_manual"
+    ],
+    "duel": [
+      "play_single_target_manual",
+      "play_single_target_auto",
+      "respond_card_auto",
+      "decline_response"
+    ],
+    "snatch_or_dismantle": [
+      "play_single_target_manual",
+      "play_single_target_auto",
+      "choose_panel_slot"
+    ],
+    "fire_attack": [
+      "play_single_target_manual",
+      "play_single_target_auto",
+      "fire_show_card",
+      "fire_discard_matching_suit"
+    ],
+    "harvest": [
+      "play_no_target",
+      "choose_panel_slot"
+    ],
+    "equip": [
+      "equip_card"
+    ],
+    "iron_chain": [
+      "choose_chain_two_targets",
+      "recast_card"
+    ],
+    "borrowed_sword": [
+      "borrow_sword_manual_order",
+      "borrow_sword_auto_order"
+    ],
+    "response": [
+      "respond_card_manual",
+      "respond_card_auto",
+      "respond_card_auto_or_manual",
+      "decline_response",
+      "decline_response_or_auto"
+    ],
+    "judgment": [
+      "replace_judgment_card",
+      "decline_judgment"
+    ]
+  },
+  "route_semantics": "routes 列出同一互动常用的组件和可选分支；按解法/录像的顺序和实际参与者只取对应组件。",
+  "patterns": {
+    "select_and_discard_two_cards": {
+      "category": "phase",
+      "status": "native_evidence",
+      "parameters": ["first_ready", "first_raised", "second_ready", "second_raised", "discard_active", "discard_inactive", "discard_prompt"],
+      "actions": [
+        {
+          "label": "弃牌阶段先选第一张牌",
+          "tap": "$first_ready",
+          "expect": ["$discard_prompt", "$discard_inactive", "$first_ready", "$second_ready"],
+          "settle": 0.12,
+          "timeout": 14
+        },
+        {
+          "label": "第一张已抬起，再选第二张牌",
+          "tap": "$second_ready",
+          "expect": ["$discard_prompt", "$discard_active", "$first_raised", "$second_ready"],
+          "expect_any": [["$discard_prompt", "$discard_inactive", "$first_raised", "$second_ready"]],
+          "settle": 0.12,
+          "timeout": 14
+        },
+        {
+          "label": "两张指定牌均已选择，提交弃牌",
+          "tap": "$discard_active",
+          "expect": ["$discard_prompt", "$discard_active", "$first_raised", "$second_raised"],
+          "settle": 0.12,
+          "timeout": 14
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 40,
+          "recipe": "recipes/040.json",
+          "use": "依次选两张闪后提交刚烈弃牌"
+        }
+      ],
+      "constraints": ["确认所需牌数和当前面板按钮。第一张抬起时也可能显示可用按钮，提交前需两张牌同时抬起。"]
+    },
+    "end_play_phase": {
+      "category": "phase",
+      "status": "native_evidence",
+      "parameters": ["context"],
+      "actions": [
+        {
+          "label": "关闭已核对的出牌阶段",
+          "tap": "battle_idle",
+          "expect": ["battle_idle", "$context"],
+          "settle": 0.12,
+          "timeout": 14
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 72,
+          "recipe": "recipes/072.json",
+          "use": "保留藤甲和方块2闪结束出牌"
+        }
+      ],
+      "constraints": ["结束出牌前核对本次阶段应保留的手牌或阶段标记。"]
+    },
+    "play_no_target": {
+      "category": "basic_trick",
+      "status": "native_evidence",
+      "parameters": [
+        "card_ready",
+        "card_raised",
+        "context"
+      ],
+      "actions": [
+        {
+          "label": "选择手牌",
+          "tap": "$card_ready",
+          "expect": [
+            "battle_idle",
+            "$card_ready",
+            "$context"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        },
+        {
+          "label": "确认使用选中的牌",
+          "tap": "battle_active_confirm",
+          "expect": [
+            "battle_active_confirm",
+            "$card_raised"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 31,
+          "recipe": "recipes/031.json",
+          "use": "无中生有"
+        },
+        {
+          "stage": 33,
+          "recipe": "recipes/033.json",
+          "use": "万箭齐发"
+        },
+        {
+          "stage": 103,
+          "recipe": "recipes/103.json",
+          "use": "使用酒"
+        }
+      ],
+      "constraints": [
+        "用法已经确定无需手选目标，确认后等待该牌的真实后继。红桃桃和酒只在各自可用时复用，求桃采用响应流程。"
+      ]
+    },
+    "play_single_target_manual": {
+      "category": "basic_trick",
+      "status": "native_evidence",
+      "parameters": [
+        "card_ready",
+        "card_raised",
+        "context",
+        "target_point",
+        "target_available",
+        "target_selected"
+      ],
+      "actions": [
+        {
+          "label": "选择手牌",
+          "tap": "$card_ready",
+          "expect": [
+            "battle_idle",
+            "$card_ready",
+            "$context"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        },
+        {
+          "label": "指定固定座位的合法目标",
+          "tap": "$target_point",
+          "expect": [
+            "battle_disabled_confirm",
+            "$card_raised",
+            "$target_available"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        },
+        {
+          "label": "确认使用选中的牌",
+          "tap": "battle_active_confirm",
+          "expect": [
+            "battle_active_confirm",
+            "$card_raised",
+            "$target_selected"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 12,
+          "recipe": "recipes/012.json",
+          "use": "顺手牵羊指定姜维"
+        },
+        {
+          "stage": 29,
+          "recipe": "recipes/029.json",
+          "use": "梅花A决斗指定右上孙茹"
+        },
+        {
+          "stage": 41,
+          "recipe": "recipes/041.json",
+          "use": "火攻指定右上吕布"
+        }
+      ],
+      "constraints": [
+        "普通杀、属性杀、决斗、火攻和指向性锦囊可复用。选牌后以牌面、当前提示和目标定位共同限定，角色的可选叉不会证明已选。"
+      ]
+    },
+    "play_single_target_auto": {
+      "category": "basic_trick",
+      "status": "native_evidence",
+      "parameters": [
+        "card_ready",
+        "card_raised",
+        "context",
+        "target_selected"
+      ],
+      "actions": [
+        {
+          "label": "选择手牌",
+          "tap": "$card_ready",
+          "expect": [
+            "battle_idle",
+            "$card_ready",
+            "$context"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        },
+        {
+          "label": "确认使用选中的牌",
+          "tap": "battle_active_confirm",
+          "expect": [
+            "battle_active_confirm",
+            "$card_raised",
+            "$target_selected"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 20,
+          "recipe": "recipes/020.json",
+          "use": "顺手牵羊时客户端自动选中唯一孙皓"
+        },
+        {
+          "stage": 26,
+          "recipe": "recipes/026.json",
+          "use": "火攻自动选自己且核对自身边框"
+        },
+        {
+          "stage": 29,
+          "recipe": "recipes/029.json",
+          "use": "方块A决斗自动选唯一存活的孙策"
+        }
+      ],
+      "constraints": [
+        "适用于录像或原生截图已观察到自动选择的路径。比对目标边框和手牌抬起状态后直接按确认。"
+      ]
+    },
+    "play_single_target_auto_or_manual": {
+      "category": "basic_trick",
+      "status": "native_evidence",
+      "parameters": [
+        "card_ready",
+        "card_raised",
+        "context",
+        "target_point",
+        "target_available",
+        "target_selected"
+      ],
+      "actions": [
+        {
+          "label": "选择手牌",
+          "tap": "$card_ready",
+          "expect": [
+            "battle_idle",
+            "$card_ready",
+            "$context"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        },
+        {
+          "label": "仅在仍待选时补点目标",
+          "tap": "$target_point",
+          "expect": [
+            "battle_disabled_confirm",
+            "$card_raised",
+            "$target_available"
+          ],
+          "settle": 0.12,
+          "timeout": 12,
+          "skip_if": [
+            "battle_active_confirm",
+            "$card_raised",
+            "$target_selected"
+          ]
+        },
+        {
+          "label": "确认使用选中的牌",
+          "tap": "battle_active_confirm",
+          "expect": [
+            "battle_active_confirm",
+            "$card_raised",
+            "$target_selected"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 41,
+          "recipe": "recipes/041.json",
+          "use": "右上吕布火攻目标和双向守卫"
+        },
+        {
+          "stage": 66,
+          "recipe": "recipes/066.json",
+          "use": "顺手牵羊唯一合法目标的自动后继"
+        }
+      ],
+      "constraints": [
+        "只有手动目标态与正确自动后继都具备证据才保留两分支。错误自动选中时不满足目标守卫。"
+      ]
+    },
+    "play_target_drag": {
+      "category": "basic_trick",
+      "status": "native_evidence",
+      "parameters": [
+        "card_ready",
+        "context",
+        "card_start",
+        "target_point",
+        "drag_ms"
+      ],
+      "actions": [
+        {
+          "label": "将已核对的手牌拖到已知合法角色",
+          "swipe": {
+            "start": "$card_start",
+            "end": "$target_point",
+            "milliseconds": "$drag_ms"
+          },
+          "expect": [
+            "battle_idle",
+            "$card_ready",
+            "$context"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 110,
+          "recipe": "recipes/110.json",
+          "use": "过河拆桥与方块6杀拖拽到左上魏延"
+        }
+      ],
+      "constraints": [
+        "源牌槽和落点各自独立核对。只有该版、该牌和情境已验证拖拽直接提交才使用，后继守卫核对牌的实际效果。"
+      ]
+    },
+    "equip_card": {
+      "category": "equipment",
+      "status": "native_evidence",
+      "parameters": [
+        "card_ready",
+        "card_raised",
+        "context",
+        "equipment_installed"
+      ],
+      "actions": [
+        {
+          "label": "选择手牌",
+          "tap": "$card_ready",
+          "expect": [
+            "battle_idle",
+            "$card_ready",
+            "$context"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        },
+        {
+          "label": "确认装备已选装备牌",
+          "tap": "battle_active_confirm",
+          "expect": [
+            "battle_active_confirm",
+            "$card_raised"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        },
+        {
+          "label": "确认装备出现在正确角色的装备区",
+          "expect": [
+            "$equipment_installed"
+          ],
+          "settle": 0,
+          "timeout": 15
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 17,
+          "recipe": "recipes/017.json",
+          "use": "选古锭刀、确认并用已装备图检查"
+        },
+        {
+          "stage": 31,
+          "recipe": "recipes/031.json",
+          "use": "古锭刀装备后才继续"
+        },
+        {
+          "stage": 103,
+          "recipe": "recipes/103.json",
+          "use": "使用黑桃A古锭刀"
+        }
+      ],
+      "constraints": [
+        "选牌与确认无需点自己。依赖旧装备替换收益时补校验新装备和触发后的体力或手牌。"
+      ]
+    },
+    "choose_panel_slot": {
+      "category": "panel",
+      "status": "native_evidence",
+      "parameters": [
+        "panel_title",
+        "panel_phase",
+        "item_visible",
+        "item_point"
+      ],
+      "actions": [
+        {
+          "label": "点击指定面板的指定牌槽",
+          "tap": "$item_point",
+          "expect": [
+            "$panel_title",
+            "$panel_phase",
+            "$item_visible"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 12,
+          "recipe": "recipes/012.json",
+          "use": "顺手面板取姜维左张红桃4火杀"
+        },
+        {
+          "stage": 20,
+          "recipe": "recipes/020.json",
+          "use": "顺手面板取第二张方块6杀"
+        },
+        {
+          "stage": 33,
+          "recipe": "recipes/033.json",
+          "use": "五谷面板选择中间爪黄飞电"
+        }
+      ],
+      "constraints": [
+        "同时校验面板名、拥有者或轮到自己选牌，以及该槽中的已知牌面。背面牌仅按经证据确定的可见位置与牌数，无法要求其不可见点数。"
+      ]
+    },
+    "choose_only_hidden_card": {
+      "category": "panel",
+      "status": "native_evidence",
+      "parameters": [
+        "panel_title",
+        "owner",
+        "only_hidden_card",
+        "item_point"
+      ],
+      "actions": [
+        {
+          "label": "点击指定角色唯一的背面手牌",
+          "tap": "$item_point",
+          "expect": [
+            "$panel_title",
+            "$owner",
+            "$only_hidden_card"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 41,
+          "recipe": "recipes/041.json",
+          "use": "突袭面板核对界高顺，获取唯一背面手牌"
+        }
+      ],
+      "constraints": [
+        "只在目标角色及牌槽数量可核实时使用。若还显示其他角色或候选，等待核对局面。"
+      ]
+    },
+    "choose_chain_two_targets": {
+      "category": "trick",
+      "status": "native_evidence",
+      "parameters": [
+        "card_ready",
+        "card_raised",
+        "context",
+        "first_point",
+        "first_selected",
+        "second_point",
+        "second_selected"
+      ],
+      "actions": [
+        {
+          "label": "选择手牌",
+          "tap": "$card_ready",
+          "expect": [
+            "battle_idle",
+            "$card_ready",
+            "$context"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        },
+        {
+          "label": "选择第一名连环目标",
+          "tap": "$first_point",
+          "expect": [
+            "battle_disabled_confirm",
+            "$card_raised"
+          ],
+          "settle": 0.12,
+          "timeout": 12,
+          "skip_if": [
+            [
+              "battle_disabled_confirm",
+              "$card_raised",
+              "$first_selected"
+            ],
+            [
+              "battle_active_confirm",
+              "$card_raised",
+              "$first_selected"
+            ]
+          ]
+        },
+        {
+          "label": "选择第二名连环目标",
+          "tap": "$second_point",
+          "expect": [
+            "battle_active_confirm",
+            "$card_raised",
+            "$first_selected"
+          ],
+          "settle": 0.12,
+          "timeout": 12,
+          "skip_if": [
+            "battle_active_confirm",
+            "$card_raised",
+            "$first_selected",
+            "$second_selected"
+          ]
+        },
+        {
+          "label": "确认使用选中的牌",
+          "tap": "battle_active_confirm",
+          "expect": [
+            "battle_active_confirm",
+            "$card_raised",
+            "$first_selected",
+            "$second_selected"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 31,
+          "recipe": "recipes/031.json",
+          "use": "铁索先界赵云，再指定自己"
+        },
+        {
+          "stage": 41,
+          "recipe": "recipes/041.json",
+          "use": "铁索高顺和吕布双橙边后确认"
+        }
+      ],
+      "constraints": [
+        "铁索可以只选一人，第一人被点亮后中间确定已经可能可用。需两人时必须同时核对两个边框再提交。"
+      ]
+    },
+    "borrow_sword_manual_order": {
+      "category": "trick",
+      "status": "native_roles_manual_screens_required",
+      "parameters": [
+        "card_ready",
+        "card_raised",
+        "context",
+        "first_prompt",
+        "first_point",
+        "first_available",
+        "first_selected",
+        "second_prompt",
+        "second_point",
+        "second_available",
+        "second_selected"
+      ],
+      "actions": [
+        {
+          "label": "选择手牌",
+          "tap": "$card_ready",
+          "expect": [
+            "battle_idle",
+            "$card_ready",
+            "$context"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        },
+        {
+          "label": "先指定持武器的出杀者",
+          "tap": "$first_point",
+          "expect": [
+            "battle_disabled_confirm",
+            "$card_raised",
+            "$first_prompt",
+            "$first_available"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        },
+        {
+          "label": "再指定承受该杀的角色",
+          "tap": "$second_point",
+          "expect": [
+            "battle_disabled_confirm",
+            "$card_raised",
+            "$second_prompt",
+            "$first_selected",
+            "$second_available"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        },
+        {
+          "label": "确认使用选中的牌",
+          "tap": "battle_active_confirm",
+          "expect": [
+            "battle_active_confirm",
+            "$card_raised",
+            "$second_prompt",
+            "$first_selected",
+            "$second_selected"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 32,
+          "recipe": "recipes/032.json",
+          "use": "借刀的执行者与受杀者必须区分"
+        },
+        {
+          "stage": 43,
+          "recipe": "recipes/043.json",
+          "use": "借刀与随后闪响应是不同阶段"
+        }
+      ],
+      "constraints": [
+        "只有同版本来源证明提示和两次点击路径时使用。持剑者等于武器拥有者，受击者即使是自己也须显式定位。"
+      ]
+    },
+    "borrow_sword_auto_order": {
+      "category": "trick",
+      "status": "native_evidence",
+      "parameters": [
+        "card_ready",
+        "card_raised",
+        "context",
+        "ordered_prompt",
+        "first_selected",
+        "second_selected"
+      ],
+      "actions": [
+        {
+          "label": "选择手牌",
+          "tap": "$card_ready",
+          "expect": [
+            "battle_idle",
+            "$card_ready",
+            "$context"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        },
+        {
+          "label": "确认使用选中的牌",
+          "tap": "battle_active_confirm",
+          "expect": [
+            "battle_active_confirm",
+            "$card_raised",
+            "$ordered_prompt",
+            "$first_selected",
+            "$second_selected"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 32,
+          "recipe": "recipes/032.json",
+          "use": "唯一魏延出杀、曹操承受的自动组合"
+        },
+        {
+          "stage": 43,
+          "recipe": "recipes/043.json",
+          "use": "马超出杀、许褚承受的实机自动组合"
+        }
+      ],
+      "constraints": [
+        "核对预写的两名角色与选中顺序，且确定亮起后才直接提交。「使用杀」只提供角色候选证据。第一目标的选中状态由选中描边和第二目标状态核对。"
+      ]
+    },
+    "fire_show_card": {
+      "category": "responsive_trick",
+      "status": "native_evidence",
+      "parameters": [
+        "response_prompt",
+        "response_ready",
+        "response_raised"
+      ],
+      "actions": [
+        {
+          "label": "在展示提示中选择攻略指定的牌",
+          "tap": "$response_ready",
+          "expect": [
+            "battle_disabled_confirm",
+            "$response_prompt",
+            "$response_ready"
+          ],
+          "settle": 0.12,
+          "timeout": 12,
+          "skip_if": [
+            "battle_active_confirm",
+            "$response_prompt",
+            "$response_raised"
+          ]
+        },
+        {
+          "label": "确认展示这张牌",
+          "tap": "battle_active_confirm",
+          "expect": [
+            "battle_active_confirm",
+            "$response_prompt",
+            "$response_raised"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 26,
+          "recipe": "recipes/026.json",
+          "use": "自己火攻，展示黑桃2八卦阵"
+        },
+        {
+          "stage": 73,
+          "recipe": "recipes/073.json",
+          "use": "自火攻时展示红桃4火杀"
+        }
+      ],
+      "constraints": [
+        "展示属于第一阶段，同花色弃牌属于第二阶段，两个提示的守卫分别绑定。"
+      ]
+    },
+    "fire_discard_matching_suit": {
+      "category": "responsive_trick",
+      "status": "native_evidence",
+      "parameters": [
+        "response_prompt",
+        "response_ready",
+        "response_raised"
+      ],
+      "actions": [
+        {
+          "label": "在弃牌提示中选择同花色牌",
+          "tap": "$response_ready",
+          "expect": [
+            "battle_disabled_confirm",
+            "$response_prompt",
+            "$response_ready"
+          ],
+          "settle": 0.12,
+          "timeout": 12,
+          "skip_if": [
+            "battle_active_confirm",
+            "$response_prompt",
+            "$response_raised"
+          ]
+        },
+        {
+          "label": "确认弃置已核对的同花色牌",
+          "tap": "battle_active_confirm",
+          "expect": [
+            "battle_active_confirm",
+            "$response_prompt",
+            "$response_raised"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 26,
+          "recipe": "recipes/026.json",
+          "use": "弃置与展示相同的黑桃2八卦阵"
+        },
+        {
+          "stage": 31,
+          "recipe": "recipes/031.json",
+          "use": "保留阶段顺序后弃方块Q桃"
+        },
+        {
+          "stage": 41,
+          "recipe": "recipes/041.json",
+          "use": "对手亮黑桃雷杀，弃黑桃3酒"
+        }
+      ],
+      "constraints": [
+        "花色由攻略和实际展示牌共同确定。自火攻可按解法选同一张，火攻他人时选择本方已核对的同花色牌。"
+      ]
+    },
+    "respond_card_auto": {
+      "category": "response",
+      "status": "native_evidence",
+      "parameters": [
+        "response_prompt",
+        "response_raised"
+      ],
+      "actions": [
+        {
+          "label": "确认自动抬起的正确响应牌",
+          "tap": "battle_active_confirm",
+          "expect": [
+            "battle_active_confirm",
+            "$response_prompt",
+            "$response_raised"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 25,
+          "recipe": "recipes/025.json",
+          "use": "自己的方块Q桃自动抬起"
+        },
+        {
+          "stage": 29,
+          "recipe": "recipes/029.json",
+          "use": "连续两次决斗分别自动抬起方块8杀和方块10杀"
+        },
+        {
+          "stage": 132,
+          "recipe": "recipes/132.json",
+          "use": "典韦首杀与自救两种响应"
+        }
+      ],
+      "constraints": [
+        "自动抬牌后仍需确认，响应定位时用 auto_raised 兼容两种已见抬高幅度。先分辨是出闪、出杀、无懈还是求桃。"
+      ]
+    },
+    "respond_card_manual": {
+      "category": "response",
+      "status": "native_evidence",
+      "parameters": [
+        "response_prompt",
+        "response_ready",
+        "response_raised"
+      ],
+      "actions": [
+        {
+          "label": "手选指定响应牌",
+          "tap": "$response_ready",
+          "expect": [
+            "battle_disabled_confirm",
+            "$response_prompt",
+            "$response_ready"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        },
+        {
+          "label": "确认指定响应牌",
+          "tap": "battle_active_confirm",
+          "expect": [
+            "battle_active_confirm",
+            "$response_prompt",
+            "$response_raised"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 26,
+          "recipe": "recipes/026.json",
+          "use": "火攻指定手牌响应"
+        },
+        {
+          "stage": 37,
+          "recipe": "recipes/037.json",
+          "use": "八阵改判前手选藤甲的响应形态"
+        }
+      ],
+      "constraints": [
+        "有多张合法牌时仍以攻略中的点数、花色和身份为准。需要自动替代则使用有正例的自动后继。"
+      ]
+    },
+    "respond_card_auto_or_manual": {
+      "category": "response",
+      "status": "native_evidence",
+      "parameters": [
+        "response_prompt",
+        "response_ready",
+        "response_raised"
+      ],
+      "actions": [
+        {
+          "label": "响应牌尚未抬起时点牌",
+          "tap": "$response_ready",
+          "expect": [
+            "battle_disabled_confirm",
+            "$response_prompt",
+            "$response_ready"
+          ],
+          "settle": 0.12,
+          "timeout": 12,
+          "skip_if": [
+            "battle_active_confirm",
+            "$response_prompt",
+            "$response_raised"
+          ]
+        },
+        {
+          "label": "确认选中的指定响应牌",
+          "tap": "battle_active_confirm",
+          "expect": [
+            "battle_active_confirm",
+            "$response_prompt",
+            "$response_raised"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 73,
+          "recipe": "recipes/073.json",
+          "use": "展示与弃牌状态各自可识别自动抬牌"
+        },
+        {
+          "stage": 41,
+          "recipe": "recipes/041.json",
+          "use": "火攻同花色响应已选黑桃3酒"
+        }
+      ],
+      "constraints": [
+        "不同响应来袭时可见同类牌，提示或上游牌面必须绑定到本次响应。"
+      ]
+    },
+    "decline_response": {
+      "category": "response",
+      "status": "native_evidence",
+      "parameters": [
+        "response_prompt",
+        "response_context",
+        "cancel_button"
+      ],
+      "actions": [
+        {
+          "label": "仅在核对该次响应后取消",
+          "tap": "$cancel_button",
+          "expect": [
+            "$cancel_button",
+            "$response_prompt",
+            "$response_context"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 33,
+          "recipe": "recipes/033.json",
+          "use": "护驾或出闪须区分本次来牌"
+        },
+        {
+          "stage": 103,
+          "recipe": "recipes/103.json",
+          "use": "两次南蛮按来袭次序拒绝"
+        }
+      ],
+      "constraints": [
+        "取消和结束出牌共用同一区域，落点必须由取消按钮与实际提示锁定。灰色或绿色确定均可能伴随取消。"
+      ]
+    },
+    "decline_response_or_auto": {
+      "category": "response",
+      "status": "native_evidence",
+      "parameters": [
+        "response_prompt",
+        "response_context",
+        "cancel_button",
+        "next_guards"
+      ],
+      "actions": [
+        {
+          "label": "提示仍在时取消，已到后继则跳过",
+          "tap": "$cancel_button",
+          "expect": [
+            "$cancel_button",
+            "$response_prompt",
+            "$response_context"
+          ],
+          "settle": 0.12,
+          "timeout": 12,
+          "skip_if": "$next_guards"
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 41,
+          "recipe": "recipes/041.json",
+          "use": "高顺求桃无牌跳过后红桃4火杀入手"
+        }
+      ],
+      "constraints": [
+        "以局面特有的后继证明自动结束，比如选定手牌进入出牌阶段或已确认胜利。单独存在确定按钮不证明响应已处理。"
+      ]
+    },
+    "confirm_skill_offer": {
+      "category": "skill",
+      "status": "native_evidence",
+      "parameters": [
+        "skill_prompt",
+        "context"
+      ],
+      "actions": [
+        {
+          "label": "对应技能询问时确认",
+          "tap": "battle_active_confirm",
+          "expect": [
+            "battle_active_confirm",
+            "$skill_prompt",
+            "$context"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 29,
+          "recipe": "recipes/029.json",
+          "use": "连营发生多次，每次须区分上下文"
+        },
+        {
+          "stage": 72,
+          "use": "曹仁据守当前原生文案",
+          "native_screenshot": "../runs/20261201_143058_6030ec/stage_072_last.png"
+        }
+      ],
+      "constraints": [
+        "自动发动通常只越过技能询问，不代表所有后续选项都选定；有取舍的分支继续根据面板固定选择。"
+      ]
+    },
+    "choose_skill_option": {
+      "category": "skill",
+      "status": "native_evidence",
+      "parameters": [
+        "option_panel",
+        "option_identity",
+        "option_point"
+      ],
+      "actions": [
+        {
+          "label": "按技能选项身份点击指定按钮",
+          "tap": "$option_point",
+          "expect": [
+            "$option_panel",
+            "$option_identity"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 103,
+          "recipe": "recipes/103.json",
+          "use": "英魂固定选右侧摸1弃3"
+        }
+      ],
+      "constraints": [
+        "按钮的语义可随技能和客户端版本改变。相同颜色的两个按钮同时可见时按文字和面板身份定位。"
+      ]
+    },
+    "replace_judgment_card": {
+      "category": "judgment",
+      "status": "native_evidence",
+      "parameters": [
+        "judgment_title",
+        "judgment_result",
+        "old_judgment_card",
+        "judgment_select",
+        "judgment_confirm",
+        "response_ready",
+        "response_raised"
+      ],
+      "actions": [
+        {
+          "label": "选择规则允许用于改判的指定牌",
+          "tap": "$response_ready",
+          "expect": [
+            "$judgment_title",
+            "$judgment_result",
+            "$old_judgment_card",
+            "$judgment_select",
+            "$response_ready"
+          ],
+          "settle": 0.12,
+          "timeout": 12,
+          "skip_if": [
+            "$judgment_title",
+            "$judgment_result",
+            "$old_judgment_card",
+            "$judgment_confirm",
+            "$response_raised"
+          ]
+        },
+        {
+          "label": "只在同一判定面板确认改判",
+          "tap": "$judgment_confirm",
+          "expect": [
+            "$judgment_title",
+            "$judgment_result",
+            "$old_judgment_card",
+            "$judgment_confirm",
+            "$response_raised"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 37,
+          "recipe": "recipes/037.json",
+          "use": "八阵下排从方块8旧判改为黑桃2藤甲"
+        }
+      ],
+      "constraints": [
+        "标题、旧判定牌与按钮排位必须一致。上排和下排共享文字，但点位和灰绿模板不同。"
+      ]
+    },
+    "decline_judgment": {
+      "category": "judgment",
+      "status": "native_controls_video_branch",
+      "parameters": [
+        "judgment_title",
+        "judgment_context",
+        "judgment_cancel"
+      ],
+      "actions": [
+        {
+          "label": "只点对应判定面板的取消",
+          "tap": "$judgment_cancel",
+          "expect": [
+            "$judgment_title",
+            "$judgment_context",
+            "$judgment_cancel"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 37,
+          "recipe": "recipes/037.json",
+          "use": "八阵判定交互的下排位置"
+        },
+        {
+          "stage": 72,
+          "use": "兵粮寸断上排取消，无懈保留",
+          "guide_plan": "../test_temp/stage72_capture_steps.json",
+          "source_frame": 28
+        }
+      ],
+      "constraints": [
+        "不把普通战斗取消点代用到判定窗口。判定结果可能还没翻出时根据本局标题和可见阶段校验。"
+      ]
+    },
+    "recast_card": {
+      "category": "recast",
+      "status": "native_evidence",
+      "parameters": [
+        "card_ready",
+        "card_raised",
+        "context",
+        "recast_button",
+        "recast_prompt"
+      ],
+      "actions": [
+        {
+          "label": "选择手牌",
+          "tap": "$card_ready",
+          "expect": [
+            "battle_idle",
+            "$card_ready",
+            "$context"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        },
+        {
+          "label": "点击重铸按钮摸牌",
+          "tap": "$recast_button",
+          "expect": [
+            "battle_disabled_confirm",
+            "$card_raised",
+            "$recast_button",
+            "$recast_prompt"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 17,
+          "recipe": "recipes/017.json",
+          "use": "铁索抬起后使用左侧重铸"
+        },
+        {
+          "stage": 66,
+          "recipe": "recipes/066.json",
+          "use": "顺手拿闪后重铸黑桃J"
+        }
+      ],
+      "constraints": [
+        "不点中心确定。未选目标和重铸按钮文字共同证明操作分支，下一步核对重铸得到的手牌。"
+      ]
+    },
+    "change_wrong_single_target": {
+      "category": "basic_trick",
+      "status": "retarget_requires_native_verification",
+      "parameters": [
+        "card_raised",
+        "wrong_target_selected",
+        "wrong_target_point",
+        "target_point",
+        "target_available",
+        "target_selected"
+      ],
+      "actions": [
+        {
+          "label": "仅已错选时点同一角色解除选中",
+          "tap": "$wrong_target_point",
+          "expect": [
+            "battle_active_confirm",
+            "$card_raised",
+            "$wrong_target_selected"
+          ],
+          "settle": 0.12,
+          "timeout": 12,
+          "skip_if": [
+            [
+              "battle_disabled_confirm",
+              "$card_raised"
+            ],
+            [
+              "battle_active_confirm",
+              "$card_raised",
+              "$target_selected"
+            ]
+          ]
+        },
+        {
+          "label": "无人选中时点正确目标",
+          "tap": "$target_point",
+          "expect": [
+            "battle_disabled_confirm",
+            "$card_raised",
+            "$target_available"
+          ],
+          "settle": 0.12,
+          "timeout": 12,
+          "skip_if": [
+            "battle_active_confirm",
+            "$card_raised",
+            "$target_selected"
+          ]
+        },
+        {
+          "label": "确认使用选中的牌",
+          "tap": "battle_active_confirm",
+          "expect": [
+            "battle_active_confirm",
+            "$card_raised",
+            "$target_selected"
+          ],
+          "settle": 0.12,
+          "timeout": 12
+        }
+      ],
+      "evidence": [
+        {
+          "stage": 41,
+          "recipe": "recipes/041.json",
+          "use": "多目标火攻要求明确的目标边框，不能确认错误选择"
+        }
+      ],
+      "constraints": [
+        "只有同一个界面已观察到再次点击会取消选择时采用，其他情形暂停或回局。否决错误选择的原生证据不能代替取消操作本身的原生校验。"
+      ]
+    }
+  }
+}

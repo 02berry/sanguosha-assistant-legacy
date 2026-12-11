@@ -1,0 +1,1118 @@
+{
+  "stage": 171,
+  "title": "良策退敌",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1YUX5BhEDs/?p=1",
+  "locators": {
+    "g171_club_a_duel_raised": {
+      "region": [
+        0.17395833333333333,
+        0.7472222222222222,
+        0.259375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage171/g171_club_a_duel_raised.png",
+      "max_distance": 0.067
+    },
+    "g171_club_a_duel_raised_fixed_slot": {
+      "region": [
+        0.17395833333333333,
+        0.7472222222222222,
+        0.259375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage171/official_20f9450abac0b36df8741d7f.png",
+      "max_distance": 0.067,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328,
+      "reference_capture": {
+        "run": "20261203_100424_734945",
+        "frame": "play_duel_confirm.png"
+      }
+    },
+    "g171_club_a_duel_ready_play_duel_pick_slot": {
+      "region": [
+        0.17395833333333333,
+        0.762962962962963,
+        0.259375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage171/official_5ea409bf09918bfdc9fc2fbe.png",
+      "max_distance": 0.067,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4
+      },
+      "slot_hint": 328,
+      "tap_point": [
+        0.20729166666666668,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_100424_734945",
+        "frame": "play_duel_pick.png"
+      }
+    },
+    "g171_diamond_q_nullification_owned": {
+      "region": [
+        0.3703125,
+        0.762962962962963,
+        0.4552083333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage171/g171_diamond_q_nullification_owned.png",
+      "max_distance": 0.068
+    },
+    "g171_diamond_q_nullification_selected": {
+      "region": [
+        0.17395833333333333,
+        0.7472222222222222,
+        0.259375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage171/g171_diamond_q_nullification_selected.png",
+      "max_distance": 0.057
+    },
+    "g171_diamond_q_nullification_waiting": {
+      "region": [
+        0.27239583333333334,
+        0.762962962962963,
+        0.3572916666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage171/official_8a2034197b45414a319f0d28.png",
+      "max_distance": 0.071,
+      "reference_capture": {
+        "run": "20261203_100424_734945",
+        "frame": "first_null_confirm.png"
+      }
+    },
+    "g171_diamond_q_nullification_waiting2": {
+      "region": [
+        0.17395833333333333,
+        0.762962962962963,
+        0.259375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage171/official_b9b3dfc1c592bc19a65aa367.png",
+      "max_distance": 0.068,
+      "reference_capture": {
+        "run": "20261203_100424_734945",
+        "frame": "decline_own_null.png"
+      }
+    },
+    "g171_duel_reply": {
+      "region": [
+        0.3229166666666667,
+        0.7157407407407408,
+        0.5895833333333333,
+        0.7453703703703703
+      ],
+      "template": "ui/stage171/g171_duel_reply_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g171_first_counter_prompt": {
+      "region": [
+        0.25677083333333334,
+        0.7111111111111111,
+        0.7401041666666667,
+        0.7398148148148148
+      ],
+      "template": "ui/stage171/g171_first_counter_prompt.png",
+      "max_distance": 0.095
+    },
+    "g171_hp_one": {
+      "region": [
+        0.8421875,
+        0.9611111111111111,
+        0.8583333333333333,
+        0.9925925925925926
+      ],
+      "template": "ui/stage171/g171_hp_one.png",
+      "max_distance": 0.049
+    },
+    "g171_hp_two": {
+      "region": [
+        0.8421875,
+        0.9611111111111111,
+        0.8583333333333333,
+        0.9925925925925926
+      ],
+      "template": "ui/stage171/g171_hp_two.png",
+      "max_distance": 0.049
+    },
+    "g171_hp_two_live0614c": {
+      "region": [
+        0.8619791666666666,
+        0.8962962962962963,
+        0.896875,
+        0.9694444444444444
+      ],
+      "template": "ui/stage171/g171_hp_two_live0614c.png",
+      "max_distance": 0.084
+    },
+    "g171_hp_two_native_0231": {
+      "region": [
+        0.8072916666666666,
+        0.9574074074074074,
+        0.8552083333333333,
+        0.9953703703703703
+      ],
+      "template": "ui/stage171/g171_hp_two_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g171_jink_prompt": {
+      "region": [
+        0.28020833333333334,
+        0.7111111111111111,
+        0.7140625,
+        0.7398148148148148
+      ],
+      "template": "ui/stage171/g171_jink_prompt.png",
+      "max_distance": 0.09
+    },
+    "g171_mvp_win": {
+      "region": [
+        0.56875,
+        0.21574074074074073,
+        0.8927083333333333,
+        0.36944444444444446
+      ],
+      "template": "ui/stage171/g171_mvp_win.png",
+      "max_distance": 0.1
+    },
+    "g171_native_enemy_duel_reply_prompt": {
+      "region": [
+        0.3463541666666667,
+        0.7157407407407408,
+        0.5369791666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage171/g171_native_enemy_duel_reply_prompt.png",
+      "max_distance": 0.08
+    },
+    "g171_native_yuce_display_cyan_prompt": {
+      "region": [
+        0.1734375,
+        0.712037037037037,
+        0.21666666666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage171/official_ac4f3d1ca38b4940b3b04120.png",
+      "max_distance": 0.43,
+      "cyan_text": true,
+      "reference_capture": {
+        "run": "20261203_100424_734945",
+        "frame": "second_yuce_pick_duel.png"
+      }
+    },
+    "g171_native_yuce_second_slot_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g171_native_yuce_second_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g171_native_yuce_show_short_prompt": {
+      "region": [
+        0.23541666666666666,
+        0.7157407407407408,
+        0.3515625,
+        0.7444444444444445
+      ],
+      "template": "ui/stage171/g171_native_yuce_show_short_prompt.png",
+      "max_distance": 0.08
+    },
+    "g171_nullification_request": {
+      "region": [
+        0.25677083333333334,
+        0.7111111111111111,
+        0.7401041666666667,
+        0.7398148148148148
+      ],
+      "template": "ui/stage171/g171_nullification_request.png",
+      "max_distance": 0.095
+    },
+    "g171_one_hand_card": {
+      "region": [
+        0.8114583333333333,
+        0.9638888888888889,
+        0.8307291666666666,
+        0.9925925925925926
+      ],
+      "template": "ui/stage171/g171_one_hand_card.png",
+      "max_distance": 0.052
+    },
+    "g171_opponent_diamond_a_duel": {
+      "region": [
+        0.46041666666666664,
+        0.4009259259259259,
+        0.5203125,
+        0.4842592592592593
+      ],
+      "template": "ui/stage171/g171_opponent_diamond_a_duel.png",
+      "max_distance": 0.09
+    },
+    "g171_own_counter_prompt": {
+      "region": [
+        0.25677083333333334,
+        0.7111111111111111,
+        0.7401041666666667,
+        0.7398148148148148
+      ],
+      "template": "ui/stage171/g171_own_counter_prompt.png",
+      "max_distance": 0.095
+    },
+    "g171_pan_zhang_dying": {
+      "region": [
+        0.2921875,
+        0.7111111111111111,
+        0.7078125,
+        0.7425925925925926
+      ],
+      "template": "ui/stage171/g171_pan_zhang_dying.png",
+      "max_distance": 0.086
+    },
+    "g171_pan_zhang_selected": {
+      "region": [
+        0.5598958333333334,
+        0.18703703703703703,
+        0.5744791666666667,
+        0.29907407407407405
+      ],
+      "selected_glow": 0.058
+    },
+    "g171_second_counter_prompt": {
+      "region": [
+        0.25677083333333334,
+        0.7111111111111111,
+        0.7401041666666667,
+        0.7398148148148148
+      ],
+      "template": "ui/stage171/g171_second_counter_prompt.png",
+      "max_distance": 0.095
+    },
+    "g171_show_club_a_duel": {
+      "region": [
+        0.171875,
+        0.7638888888888888,
+        0.2625,
+        0.8314814814814815
+      ],
+      "template": "ui/stage171/g171_show_club_a_duel_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g171_show_club_a_duel_raised": {
+      "region": [
+        0.17395833333333333,
+        0.7472222222222222,
+        0.259375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage171/g171_show_club_a_duel_raised.png",
+      "max_distance": 0.067
+    },
+    "g171_show_club_a_duel_raised_live0614c": {
+      "region": [
+        0.17239583333333333,
+        0.7444444444444445,
+        0.2682291666666667,
+        0.8361111111111111
+      ],
+      "template": "ui/stage171/g171_show_club_a_duel_raised_live0614c.png",
+      "max_distance": 0.084
+    },
+    "g171_show_club_a_duel_raised_second_fixed_slot": {
+      "region": [
+        0.17395833333333333,
+        0.7472222222222222,
+        0.259375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage171/g171_show_club_a_duel_raised_second_fixed_slot.png",
+      "max_distance": 0.074,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 2
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328
+    },
+    "g171_show_club_a_duel_second_yuce_pick_duel_slot": {
+      "region": [
+        0.171875,
+        0.7638888888888888,
+        0.2625,
+        0.8314814814814815
+      ],
+      "template": "ui/stage171/official_e3b4e454fd2bcddb08398ebd.png",
+      "max_distance": 0.084,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 2
+      },
+      "slot_hint": 328,
+      "tap_point": [
+        0.20729166666666668,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_100424_734945",
+        "frame": "second_yuce_pick_duel.png"
+      }
+    },
+    "g171_slash9_raised": {
+      "region": [
+        0.07604166666666666,
+        0.7472222222222222,
+        0.1609375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage171/g171_slash9_raised.png",
+      "max_distance": 0.063
+    },
+    "g171_slash9_raised_fixed_slot": {
+      "region": [
+        0.07604166666666666,
+        0.7472222222222222,
+        0.1609375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage171/g171_slash9_raised_fixed_slot.png",
+      "max_distance": 0.063,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g171_slash9_ready_final_slash_pick_slot": {
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.1609375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage171/official_e6a89e2ca8563fb002f00f3e.png",
+      "max_distance": 0.061,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 1
+      },
+      "slot_hint": 139,
+      "tap_point": [
+        0.10885416666666667,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_100424_734945",
+        "frame": "final_slash_pick.png"
+      }
+    },
+    "g171_spade_j_nullification_owned": {
+      "region": [
+        0.27239583333333334,
+        0.762962962962963,
+        0.3572916666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage171/g171_spade_j_nullification_owned.png",
+      "max_distance": 0.068
+    },
+    "g171_spade_j_nullification_selected": {
+      "region": [
+        0.17395833333333333,
+        0.7472222222222222,
+        0.259375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage171/g171_spade_j_nullification_selected.png",
+      "max_distance": 0.057
+    },
+    "g171_spade_j_nullification_waiting": {
+      "region": [
+        0.17395833333333333,
+        0.762962962962963,
+        0.259375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage171/g171_spade_j_nullification_waiting.png",
+      "max_distance": 0.07
+    },
+    "g171_table_club_a_duel": {
+      "region": [
+        0.4796875,
+        0.4009259259259259,
+        0.5395833333333333,
+        0.4842592592592593
+      ],
+      "template": "ui/stage171/g171_table_club_a_duel.png",
+      "max_distance": 0.081
+    },
+    "g171_table_club_q_enemy_reply": {
+      "region": [
+        0.5015625,
+        0.4009259259259259,
+        0.5614583333333333,
+        0.4842592592592593
+      ],
+      "template": "ui/stage171/official_a04f32205a58d0f405891522.png",
+      "max_distance": 0.081,
+      "reference_capture": {
+        "run": "20261203_100424_734945",
+        "frame": "first_null_confirm.png"
+      }
+    },
+    "g171_table_diamond_nine_slash": {
+      "region": [
+        0.46041666666666664,
+        0.4009259259259259,
+        0.5203125,
+        0.4842592592592593
+      ],
+      "template": "ui/stage171/g171_table_diamond_nine_slash.png",
+      "max_distance": 0.084
+    },
+    "g171_table_spade_j_own_reply": {
+      "region": [
+        0.54375,
+        0.4009259259259259,
+        0.6041666666666666,
+        0.4842592592592593
+      ],
+      "template": "ui/stage171/official_7f9ca0508955a13eeb39ad58.png",
+      "max_distance": 0.083,
+      "reference_capture": {
+        "run": "20261203_100424_734945",
+        "frame": "decline_own_null.png"
+      }
+    },
+    "g171_table_spade_k_enemy_reply": {
+      "region": [
+        0.5864583333333333,
+        0.4009259259259259,
+        0.6463541666666667,
+        0.4842592592592593
+      ],
+      "template": "ui/stage171/official_769d583e9cd4ed9c57d534c7.png",
+      "max_distance": 0.082,
+      "reference_capture": {
+        "run": "20261203_100424_734945",
+        "frame": "second_null_confirm.png"
+      }
+    },
+    "g171_yuce_offer": {
+      "region": [
+        0.3302083333333333,
+        0.7111111111111111,
+        0.6713541666666667,
+        0.7398148148148148
+      ],
+      "template": "ui/stage171/g171_yuce_offer.png",
+      "max_distance": 0.084
+    },
+    "g171_yuce_show_prompt": {
+      "region": [
+        0.15989583333333332,
+        0.7111111111111111,
+        0.8385416666666666,
+        0.7398148148148148
+      ],
+      "template": "ui/stage171/g171_yuce_show_prompt.png",
+      "max_distance": 0.087
+    },
+    "g171_yuce_show_prompt_live0614c": {
+      "region": [
+        0.09010416666666667,
+        0.7157407407407408,
+        0.9213541666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage171/g171_yuce_show_prompt_live0614c.png",
+      "max_distance": 0.084
+    },
+    "g171_yuce_show_prompt_native_0231": {
+      "region": [
+        0.09166666666666666,
+        0.7166666666666667,
+        0.4046875,
+        0.7453703703703703
+      ],
+      "template": "ui/stage171/g171_yuce_show_prompt_native_0231.png",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage171/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_100424_734945",
+        "frame": "second_yuce_pick_duel.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "主公的方块A决斗提示出杀时取消，保留方块9杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g171_native_enemy_duel_reply_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g171_duel_reply",
+          "g171_opponent_diamond_a_duel"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g171_native_yuce_display_cyan_prompt",
+          "g171_native_yuce_second_slot_ready"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_ready",
+          "g171_hp_two_native_0231"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_ready",
+          "g171_hp_two_live0614c"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_ready",
+          "g171_hp_two"
+        ],
+        [
+          "battle_active_confirm",
+          "g171_yuce_offer",
+          "g171_hp_two"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g171_yuce_show_prompt",
+          "g171_hp_two"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "首次御策，应确认进入展示牌阶段",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g171_yuce_offer",
+        "g171_hp_two",
+        "g171_opponent_diamond_a_duel"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g171_native_yuce_display_cyan_prompt",
+          "g171_native_yuce_second_slot_ready"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_ready",
+          "g171_hp_two_native_0231"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_ready",
+          "g171_hp_two_live0614c"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_ready",
+          "g171_hp_two"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g171_yuce_show_prompt",
+          "g171_hp_two",
+          "g171_show_club_a_duel"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g171_yuce_show_prompt_native_0231",
+          "g171_hp_two_native_0231",
+          "g171_show_club_a_duel"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "首次御策选梅花A决斗展示，保留杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g171_native_yuce_display_cyan_prompt",
+        "g171_native_yuce_second_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_ready",
+          "g171_hp_two_native_0231"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_ready",
+          "g171_hp_two_live0614c"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_ready",
+          "g171_hp_two"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g171_yuce_show_prompt",
+          "g171_hp_two",
+          "g171_show_club_a_duel"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g171_yuce_show_prompt_native_0231",
+          "g171_hp_two_native_0231",
+          "g171_show_club_a_duel"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g171_native_yuce_display_cyan_prompt",
+          "g171_native_yuce_second_slot_raised"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_raised",
+          "g171_hp_two_native_0231"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_raised",
+          "g171_hp_two_live0614c"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_raised",
+          "g171_hp_two"
+        ],
+        [
+          "battle_active_confirm",
+          "g171_show_club_a_duel_raised",
+          "g171_yuce_show_prompt",
+          "g171_hp_two"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "首次御策确认展示梅花A决斗",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g171_native_yuce_display_cyan_prompt",
+        "g171_native_yuce_second_slot_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_raised",
+          "g171_hp_two_native_0231"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_raised",
+          "g171_hp_two_live0614c"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_raised",
+          "g171_hp_two"
+        ],
+        [
+          "battle_active_confirm",
+          "g171_show_club_a_duel_raised",
+          "g171_yuce_show_prompt",
+          "g171_hp_two"
+        ],
+        [
+          "battle_active_confirm",
+          "g171_show_club_a_duel_raised_live0614c",
+          "g171_yuce_show_prompt_live0614c",
+          "g171_hp_two_live0614c"
+        ]
+      ]
+    },
+    {
+      "label": "主公对满宠出杀要求出闪时取消",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g171_jink_prompt",
+        "g171_hp_two"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g171_yuce_offer",
+          "g171_hp_one"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g171_yuce_show_prompt",
+          "g171_hp_one"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第二次御策确认进入展示牌阶段",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g171_yuce_offer",
+        "g171_hp_one"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g171_native_yuce_display_cyan_prompt",
+          "g171_native_yuce_second_slot_ready"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_ready",
+          "g171_hp_two_native_0231"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_ready",
+          "g171_hp_two_live0614c"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g171_native_yuce_show_short_prompt",
+          "g171_native_yuce_second_slot_ready",
+          "g171_hp_two"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g171_yuce_show_prompt",
+          "g171_hp_one",
+          "g171_show_club_a_duel"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再次选择梅花A决斗展示",
+      "timeout": 14,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g171_native_yuce_display_cyan_prompt",
+        "g171_native_yuce_second_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g171_yuce_show_prompt",
+          "g171_hp_one",
+          "g171_show_club_a_duel_second_yuce_pick_duel_slot"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g171_native_yuce_display_cyan_prompt",
+          "g171_native_yuce_second_slot_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第二次御策确认展示梅花A决斗",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g171_native_yuce_display_cyan_prompt",
+        "g171_native_yuce_second_slot_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g171_show_club_a_duel_raised_second_fixed_slot",
+          "g171_hp_one",
+          "g171_yuce_show_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "出牌阶段选梅花A决斗",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g171_club_a_duel_ready_play_duel_pick_slot",
+        "g171_spade_j_nullification_owned",
+        "g171_diamond_q_nullification_owned"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g171_club_a_duel_raised",
+        "g171_pan_zhang_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对已选中的主公用梅花A决斗",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g171_club_a_duel_raised_fixed_slot",
+        "g171_pan_zhang_selected"
+      ]
+    },
+    {
+      "label": "取消对自己的决斗出无懈，留两张给主公反制",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g171_nullification_request",
+        "g171_spade_j_nullification_waiting",
+        "g171_diamond_q_nullification_waiting",
+        "g171_table_club_a_duel"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g171_table_club_q_enemy_reply",
+        "g171_spade_j_nullification_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "主公梅花Q无懈上桌，仅在黑桃J已自动抬起时确认",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g171_first_counter_prompt",
+        "g171_table_club_q_enemy_reply",
+        "g171_spade_j_nullification_selected",
+        "g171_diamond_q_nullification_waiting"
+      ]
+    },
+    {
+      "label": "取消对自己的黑桃J再用无懈，保留方块Q",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g171_own_counter_prompt",
+        "g171_table_spade_j_own_reply",
+        "g171_diamond_q_nullification_waiting2"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g171_table_spade_k_enemy_reply",
+        "g171_diamond_q_nullification_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "主公黑桃K无懈上桌，仅在方块Q已抬起时确认",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g171_second_counter_prompt",
+        "g171_table_spade_k_enemy_reply",
+        "g171_diamond_q_nullification_selected"
+      ]
+    },
+    {
+      "label": "选择保留的方块9杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g171_slash9_ready_final_slash_pick_slot",
+        "g171_one_hand_card"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g171_slash9_raised",
+        "g171_pan_zhang_selected",
+        "g171_one_hand_card"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认以方块9杀攻击已选中的主公",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g171_slash9_raised_fixed_slot",
+        "g171_pan_zhang_selected",
+        "g171_one_hand_card"
+      ]
+    },
+    {
+      "label": "取消潘璋马忠濒死求桃",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g171_pan_zhang_dying",
+        "g171_table_diamond_nine_slash"
+      ],
+      "skip_if": [
+        "g171_mvp_win"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [],
+  "status": "replay_ready"
+}

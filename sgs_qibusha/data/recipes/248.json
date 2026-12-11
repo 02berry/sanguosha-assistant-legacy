@@ -1,0 +1,434 @@
+{
+  "stage": 248,
+  "title": "天子之怒",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=48",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "s248_crossbow_raised": {
+      "region": [
+        0.490625,
+        0.7398148148148148,
+        0.5651041666666666,
+        0.7944444444444444
+      ],
+      "template": "ui/stage248/s248_crossbow_raised.png",
+      "max_distance": 0.066
+    },
+    "s248_crossbow_raised_step2_0231": {
+      "region": [
+        0.46822916666666664,
+        0.7416666666666667,
+        0.5588541666666667,
+        0.8296296296296296
+      ],
+      "template": "ui/stage248/s248_crossbow_raised_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "s248_crossbow_ready": {
+      "region": [
+        0.4666666666666667,
+        0.7638888888888888,
+        0.5520833333333334,
+        0.8296296296296296
+      ],
+      "template": "ui/stage248/s248_crossbow_ready_native_0026.png",
+      "max_distance": 0.084
+    },
+    "s248_equip_prompt": {
+      "region": [
+        0.38125,
+        0.7185185185185186,
+        0.6098958333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage248/s248_equip_prompt.png",
+      "max_distance": 0.066
+    },
+    "s248_equip_prompt_step2_0231": {
+      "region": [
+        0.3776041666666667,
+        0.7185185185185186,
+        0.6307291666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage248/s248_equip_prompt_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "s248_fire_slash_target_prompt": {
+      "region": [
+        0.3536458333333333,
+        0.7157407407407408,
+        0.640625,
+        0.7444444444444445
+      ],
+      "template": "ui/stage248/s248_fire_slash_target_prompt.png",
+      "max_distance": 0.086
+    },
+    "s248_jink_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7398148148148148,
+        0.14895833333333333,
+        0.7944444444444444
+      ],
+      "template": "ui/stage248/s248_jink_raised.png",
+      "max_distance": 0.066
+    },
+    "s248_jink_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7601851851851852,
+        0.14895833333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage248/s248_jink_ready.png",
+      "max_distance": 0.066
+    },
+    "s248_lightning_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7398148148148148,
+        0.253125,
+        0.7944444444444444
+      ],
+      "template": "ui/stage248/s248_lightning_raised.png",
+      "max_distance": 0.066
+    },
+    "s248_lightning_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7601851851851852,
+        0.253125,
+        0.8148148148148148
+      ],
+      "template": "ui/stage248/s248_lightning_ready.png",
+      "max_distance": 0.066
+    },
+    "s248_lu_xun_rescue_prompt": {
+      "region": [
+        0.35208333333333336,
+        0.7157407407407408,
+        0.6333333333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage248/s248_lu_xun_rescue_prompt.png",
+      "max_distance": 0.072
+    },
+    "s248_lu_xun_selected": {
+      "region": [
+        0.42552083333333335,
+        0.06481481481481481,
+        0.4427083333333333,
+        0.28888888888888886
+      ],
+      "selected_glow": 0.065
+    },
+    "s248_main_role_dead": {
+      "region": [
+        0.4796875,
+        0.11481481481481481,
+        0.5421875,
+        0.2861111111111111
+      ],
+      "template": "ui/stage248/s248_main_role_dead.png",
+      "max_distance": 0.1
+    },
+    "s248_peach_garden_raised": {
+      "region": [
+        0.490625,
+        0.7398148148148148,
+        0.5651041666666666,
+        0.7944444444444444
+      ],
+      "template": "ui/stage248/s248_peach_garden_raised.png",
+      "max_distance": 0.066
+    },
+    "s248_peach_garden_ready": {
+      "region": [
+        0.46875,
+        0.7638888888888888,
+        0.5609375,
+        0.9833333333333333
+      ],
+      "template": "ui/stage248/s248_peach_garden_ready_live0614e.png",
+      "max_distance": 0.084
+    },
+    "s248_play_phase": {
+      "region": [
+        0.3770833333333333,
+        0.7166666666666667,
+        0.584375,
+        0.7444444444444445
+      ],
+      "template": "ui/stage186/g186_player_play_phase_prompt_native_0026.png",
+      "max_distance": 0.084
+    },
+    "s248_qilin_raised": {
+      "region": [
+        0.28229166666666666,
+        0.7398148148148148,
+        0.3572916666666667,
+        0.7944444444444444
+      ],
+      "template": "ui/stage248/s248_qilin_raised.png",
+      "max_distance": 0.066
+    },
+    "s248_qilin_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7601851851851852,
+        0.3572916666666667,
+        0.8148148148148148
+      ],
+      "template": "ui/stage248/s248_qilin_ready.png",
+      "max_distance": 0.066
+    },
+    "s248_wine_raised": {
+      "region": [
+        0.38645833333333335,
+        0.7398148148148148,
+        0.4609375,
+        0.7944444444444444
+      ],
+      "template": "ui/stage248/s248_wine_raised.png",
+      "max_distance": 0.066
+    },
+    "s248_wine_ready": {
+      "region": [
+        0.38645833333333335,
+        0.7601851851851852,
+        0.4609375,
+        0.8148148148148148
+      ],
+      "template": "ui/stage248/s248_wine_ready.png",
+      "max_distance": 0.066
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择梅花A诸葛连弩",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "s248_crossbow_ready",
+      "expect": [
+        "battle_idle",
+        "s248_crossbow_ready",
+        "s248_play_phase"
+      ]
+    },
+    {
+      "label": "确认装备连弩",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s248_crossbow_raised",
+        "s248_equip_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "s248_crossbow_raised_step2_0231",
+          "s248_equip_prompt_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "选择红桃A桃园结义转火杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "s248_peach_garden_ready",
+      "expect": [
+        "battle_idle",
+        "s248_peach_garden_ready",
+        "s248_play_phase"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "s248_peach_garden_ready",
+          "s248_play_phase"
+        ]
+      ]
+    },
+    {
+      "label": "核对正上神陆逊已选中，确认红桃A桃园结义转火杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s248_peach_garden_raised",
+        "s248_fire_slash_target_prompt",
+        "s248_lu_xun_selected"
+      ]
+    },
+    {
+      "label": "选择方块9酒转火杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "s248_wine_ready",
+      "expect": [
+        "battle_idle",
+        "s248_wine_ready",
+        "s248_play_phase"
+      ]
+    },
+    {
+      "label": "核对正上神陆逊已选中，确认方块9酒转火杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s248_wine_raised",
+        "s248_fire_slash_target_prompt",
+        "s248_lu_xun_selected"
+      ]
+    },
+    {
+      "label": "选择红桃5麒麟弓转火杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "s248_qilin_ready",
+      "expect": [
+        "battle_idle",
+        "s248_qilin_ready",
+        "s248_play_phase"
+      ]
+    },
+    {
+      "label": "核对正上神陆逊已选中，确认红桃5麒麟弓转火杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s248_qilin_raised",
+        "s248_fire_slash_target_prompt",
+        "s248_lu_xun_selected"
+      ]
+    },
+    {
+      "label": "选择红桃Q闪电转火杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "s248_lightning_ready",
+      "expect": [
+        "battle_idle",
+        "s248_lightning_ready",
+        "s248_play_phase"
+      ]
+    },
+    {
+      "label": "核对正上神陆逊已选中，确认红桃Q闪电转火杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s248_lightning_raised",
+        "s248_fire_slash_target_prompt",
+        "s248_lu_xun_selected"
+      ]
+    },
+    {
+      "label": "选择方块2闪转火杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "s248_jink_ready",
+      "expect": [
+        "battle_idle",
+        "s248_jink_ready",
+        "s248_play_phase"
+      ]
+    },
+    {
+      "label": "核对正上神陆逊已选中，确认方块2闪转火杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s248_jink_raised",
+        "s248_fire_slash_target_prompt",
+        "s248_lu_xun_selected"
+      ]
+    },
+    {
+      "label": "神陆逊濒死求桃，点击取消并等主公阵亡",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "s248_lu_xun_rescue_prompt"
+      ],
+      "skip_if": [
+        "s248_main_role_dead"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

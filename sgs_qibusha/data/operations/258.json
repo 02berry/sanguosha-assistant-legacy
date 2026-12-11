@@ -1,0 +1,267 @@
+{
+  "stage": 258,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=58",
+  "stage_name": "席卷关东",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀主公",
+  "player": "神马超",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "pick_from_zone",
+      "source_text": "对右侧界典韦打♥Q过河拆桥，弃其装备区中的♣A白银狮子。主录开始曾试选铁索和杀，可跳过试选。",
+      "source_seconds": [
+        22.4,
+        25.6
+      ],
+      "inputs": [
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃其装备区中的♣A白银狮子",
+            "cards": [
+              "♣A白银狮子"
+            ],
+            "zone": "装备区"
+          },
+          "evidence": "弃其装备区中的♣A白银狮子"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "对右侧界典韦打♥Q过河拆桥",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "可跳过试选",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "使用♠Q铁索连环，只选右侧界典韦，令其连环。",
+      "source_seconds": [
+        26.3,
+        29.1
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠Q铁索连环",
+            "intent": "使用",
+            "instruction": "使用♠Q铁索连环"
+          },
+          "evidence": "使用♠Q铁索连环"
+        },
+        {
+          "op": "select_target",
+          "value": "右侧界典韦",
+          "evidence": "只选右侧界典韦"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "令其连环",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "对左侧队友韩遂使用♦8杀。随后【霆威】二次选择仍选韩遂，确认。等待驭雳与雷电伤害结算，神马会摸♠4雷杀和♦9酒。",
+      "source_seconds": [
+        29.2,
+        34.5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦8杀",
+            "target": "左侧队友韩遂",
+            "instruction": "对左侧队友韩遂使用♦8杀"
+          },
+          "evidence": "对左侧队友韩遂使用♦8杀"
+        },
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "确认"
+        },
+        {
+          "op": "wait",
+          "value": "等待驭雳与雷电伤害结算",
+          "evidence": "等待驭雳与雷电伤害结算"
+        }
+      ],
+      "postcondition": "等待驭雳与雷电伤害结算",
+      "unresolved": [
+        {
+          "source_text": "随后【霆威】二次选择仍选韩遂",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "神马会摸♠4雷杀和♦9酒",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "使用♠J铁索连环，同时选择上方偏右的主公界曹操和最右的界典韦。确认两人连环。",
+      "source_seconds": [
+        35.2,
+        39.1
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "使用",
+            "instruction": "使用♠J铁索连环"
+          },
+          "evidence": "使用♠J铁索连环"
+        },
+        {
+          "op": "select_target",
+          "value": "上方偏右的主公界曹操和最右的界典韦",
+          "evidence": "同时选择上方偏右的主公界曹操和最右的界典韦"
+        }
+      ],
+      "postcondition": "确认两人连环"
+    },
+    {
+      "source_step": 5,
+      "pattern": "use_card",
+      "source_text": "装备♦A诸葛连弩，喝♦9酒。",
+      "source_seconds": [
+        40.5,
+        44.3
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♦A诸葛连弩"
+          },
+          "evidence": "装备♦A诸葛连弩"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "喝",
+            "instruction": "喝♦9酒"
+          },
+          "evidence": "喝♦9酒"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 6,
+      "pattern": "use_card",
+      "source_text": "对左侧韩遂出♠4雷杀，再对他确认【霆威】。等待韩遂连环以及酒雷杀传导至界曹操、界典韦。",
+      "source_seconds": [
+        44.2,
+        47.2
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "target": "左侧韩遂",
+            "instruction": "对左侧韩遂出♠4雷杀"
+          },
+          "evidence": "对左侧韩遂出♠4雷杀"
+        },
+        {
+          "op": "wait",
+          "value": "等待韩遂连环以及酒雷杀传导至界曹操、界典韦",
+          "evidence": "等待韩遂连环以及酒雷杀传导至界曹操、界典韦"
+        }
+      ],
+      "postcondition": "等待韩遂连环以及酒雷杀传导至界曹操、界典韦",
+      "unresolved": [
+        {
+          "source_text": "再对他确认【霆威】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 7,
+      "pattern": "observe",
+      "source_text": "等待连环伤害与各武将的求桃结算。自己的桃都保留，求桃提示出现时一律取消。等界曹操救援结算后重新出现【结束出牌】。",
+      "source_seconds": [
+        47.2,
+        68.3
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待连环伤害与各武将的求桃结算",
+          "evidence": "等待连环伤害与各武将的求桃结算"
+        },
+        {
+          "op": "wait",
+          "value": "等界曹操救援结算后重新出现【结束出牌】",
+          "evidence": "等界曹操救援结算后重新出现【结束出牌】"
+        }
+      ],
+      "postcondition": "等待连环伤害与各武将的求桃结算。自己的桃都保留。等界曹操救援结算后重新出现【结束出牌】",
+      "unresolved": [
+        {
+          "source_text": "求桃提示出现时一律取消",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 8,
+      "pattern": "end_play",
+      "source_text": "点【结束出牌】。出牌阶段结束触发【寂灭】时选择主公界曹操并确认，仍取消求桃提示，等主公阵亡。",
+      "source_seconds": [
+        68.3,
+        85.6
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "点【结束出牌】",
+          "evidence": "点【结束出牌】"
+        },
+        {
+          "op": "wait",
+          "value": "等主公阵亡",
+          "evidence": "等主公阵亡"
+        }
+      ],
+      "postcondition": "等主公阵亡",
+      "unresolved": [
+        {
+          "source_text": "出牌阶段结束触发【寂灭】时选择主公界曹操并确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "仍取消求桃提示",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "stage": 120,
+  "title": "切磋赵云",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1iuX8BVEHd/?p=10",
+  "locators": {
+    "g120_dismantle_panel": {
+      "region": [
+        0.421875,
+        0.1574074074074074,
+        0.578125,
+        0.21296296296296297
+      ],
+      "template": "ui/stage27/s27_dismantle_title.png",
+      "max_distance": 0.09
+    },
+    "g120_dismantle_ready": {
+      "hand_template": "ui/stage28/s28_heart_dismantle_label.png",
+      "hand_state": "ready"
+    },
+    "g120_dismantle_raised": {
+      "hand_template": "ui/stage28/s28_heart_dismantle_label.png",
+      "hand_state": "raised"
+    },
+    "g120_slash_ready": {
+      "hand_template": "ui/stage29/s29_slash_d7_label.png",
+      "hand_state": "ready"
+    },
+    "g120_slash_raised": {
+      "hand_template": "ui/stage29/s29_slash_d7_label.png",
+      "hand_state": "raised"
+    },
+    "g120_tiaoxin_panel": {
+      "text": [
+        "挑衅"
+      ],
+      "region": [
+        0.37,
+        0.08,
+        0.63,
+        0.23
+      ],
+      "scale": 3.0,
+      "exact": true
+    },
+    "g120_bagua": {
+      "text": [
+        "八卦"
+      ],
+      "region": [
+        0.17,
+        0.45,
+        0.35,
+        0.62
+      ],
+      "scale": 3.0
+    },
+    "g120_empty_armor_row_prompt": {
+      "region": [
+        0.4671875,
+        0.27870370370370373,
+        0.5458333333333333,
+        0.3074074074074074
+      ],
+      "template": "ui/stage120/s120_empty_armor_row.png",
+      "max_distance": 0.045
+    }
+  },
+  "actions": [
+    {
+      "label": "选♥Q过河拆桥",
+      "expect": [
+        "battle_idle",
+        "g120_dismantle_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 20,
+      "tap": "g120_dismantle_ready"
+    },
+    {
+      "label": "确认♥Q过河拆桥",
+      "expect": [
+        "battle_active_confirm",
+        "g120_dismantle_raised"
+      ],
+      "settle": 0.42,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "点过拆窗口上排唯一♦2闪，保留八卦阵",
+      "expect": [
+        "g120_dismantle_panel"
+      ],
+      "settle": 0.55,
+      "timeout": 12,
+      "tap": [
+        0.17447916666666666,
+        0.36574074074074076
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g120_slash_ready"
+      ]
+    },
+    {
+      "label": "发动挑衅",
+      "expect": [
+        "battle_idle"
+      ],
+      "settle": 0.24,
+      "timeout": 19,
+      "tap": [
+        0.8036458333333333,
+        0.8601851851851852
+      ]
+    },
+    {
+      "label": "确认挑衅赵云",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 0.57,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "赵云无杀，挑衅面板弃其八卦阵",
+      "expect": [
+        "g120_tiaoxin_panel",
+        "g120_bagua"
+      ],
+      "settle": 0.6,
+      "timeout": 12,
+      "tap": "g120_bagua",
+      "skip_if": [
+        "battle_idle",
+        "g120_slash_ready",
+        "g120_empty_armor_row_prompt"
+      ]
+    },
+    {
+      "label": "选第二槽♦7杀",
+      "expect": [
+        "battle_idle",
+        "g120_slash_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g120_slash_ready"
+    },
+    {
+      "label": "确定♦7杀打无八卦的赵云",
+      "expect": [
+        "battle_active_confirm",
+        "g120_slash_raised"
+      ],
+      "settle": 0,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    }
+  ]
+}

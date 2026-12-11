@@ -1,0 +1,130 @@
+{
+  "stage": 195,
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=6",
+  "stage_name": "佳人子丹",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "曹真",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "右上主公诸葛亮观星后出杀。出手里♦2闪响应，等司敌收取♦9杀作为“司敌”牌。",
+      "source_seconds": [
+        1,
+        7
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "杀",
+            "intent": "出",
+            "instruction": "出杀"
+          },
+          "evidence": "右上主公诸葛亮观星后出杀",
+          "when": "右上主公诸葛亮观星"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦2闪",
+            "intent": "出",
+            "instruction": "出手里♦2闪响应"
+          },
+          "evidence": "出手里♦2闪响应"
+        },
+        {
+          "op": "wait",
+          "value": "等司敌收取♦9杀作为“司敌”牌",
+          "evidence": "等司敌收取♦9杀作为“司敌”牌"
+        }
+      ],
+      "postcondition": "等司敌收取♦9杀作为“司敌”牌"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "左上赵云进入出牌阶段时选择唯一的司敌牌♦9杀并确定，限制其出杀次数。等赵云结束回合。",
+      "source_seconds": [
+        6,
+        10
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦9杀"
+            ],
+            "instruction": "选择唯一的司敌牌♦9杀"
+          },
+          "evidence": "左上赵云进入出牌阶段时选择唯一的司敌牌♦9杀并确定",
+          "when": "左上赵云进入出牌阶段"
+        },
+        {
+          "op": "confirm",
+          "value": "并确定",
+          "evidence": "左上赵云进入出牌阶段时选择唯一的司敌牌♦9杀并确定",
+          "when": "左上赵云进入出牌阶段"
+        },
+        {
+          "op": "wait",
+          "value": "等赵云结束回合",
+          "evidence": "等赵云结束回合"
+        }
+      ],
+      "postcondition": "等赵云结束回合",
+      "unresolved": [
+        {
+          "source_text": "限制其出杀次数",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "摸到♠3杀、♠4杀后，用手里♦A决斗打右上诸葛亮。诸葛亮出♦7杀，回应♠3杀，保留♠4杀。取消诸葛亮求桃，等待胜利。",
+      "source_seconds": [
+        9,
+        16
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用手里♦A决斗打右上诸葛亮",
+            "target": "右上诸葛亮"
+          },
+          "evidence": "用手里♦A决斗打右上诸葛亮"
+        },
+        {
+          "op": "cancel",
+          "value": "取消诸葛亮求桃",
+          "evidence": "取消诸葛亮求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "摸到♠3杀、♠4杀后。保留♠4杀。等待胜利",
+      "unresolved": [
+        {
+          "source_text": "诸葛亮出♦7杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "回应♠3杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

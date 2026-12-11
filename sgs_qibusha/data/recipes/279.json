@@ -1,0 +1,262 @@
+{
+  "stage": 279,
+  "title": "雄姿英发",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=79",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g279_battle_cancel": {
+      "region": [
+        0.6276041666666666,
+        0.6351851851851852,
+        0.7166666666666667,
+        0.687037037037037
+      ],
+      "template": "ui/stage279/g279_battle_cancel.png",
+      "max_distance": 0.08
+    },
+    "g279_caoren_dying": {
+      "region": [
+        0.34322916666666664,
+        0.7185185185185186,
+        0.6536458333333334,
+        0.7398148148148148
+      ],
+      "template": "ui/stage279/g279_caoren_dying.png",
+      "max_distance": 0.043
+    },
+    "g279_caoren_no_hand_silver_lion": {
+      "region": [
+        0.5994791666666667,
+        0.29907407407407405,
+        0.7078125,
+        0.3490740740740741
+      ],
+      "template": "ui/stage279/g279_caoren_no_hand_silver_lion.png",
+      "max_distance": 0.077
+    },
+    "g279_clear_mvp": {
+      "region": [
+        0.5307291666666667,
+        0.20833333333333334,
+        0.85,
+        0.3851851851851852
+      ],
+      "template": "ui/stage279/g279_clear_mvp.png",
+      "max_distance": 0.11
+    },
+    "g279_club2_slash_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2609375,
+        0.8324074074074074
+      ],
+      "template": "ui/stage279/g279_club2_slash_ready_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g279_club2_slash_selected": {
+      "region": [
+        0.1796875,
+        0.7398148148148148,
+        0.23385416666666667,
+        0.7972222222222223
+      ],
+      "template": "ui/stage279/g279_club2_slash_selected.png",
+      "max_distance": 0.046
+    },
+    "g279_club2_slash_selected_live0614g": {
+      "region": [
+        0.1703125,
+        0.7416666666666667,
+        0.2671875,
+        0.8398148148148148
+      ],
+      "template": "ui/stage279/g279_club2_slash_selected_live0614g.png",
+      "max_distance": 0.084
+    },
+    "g279_club3_slash_after_fanjian": {
+      "region": [
+        0.17552083333333332,
+        0.7527777777777778,
+        0.2296875,
+        0.8101851851851852
+      ],
+      "template": "ui/stage279/g279_club3_slash_after_fanjian.png",
+      "max_distance": 0.046
+    },
+    "g279_fanjian_choose_card_and_target": {
+      "region": [
+        0.20677083333333332,
+        0.7166666666666667,
+        0.4973958333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage279/g279_fanjian_choose_card_and_target_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g279_fanjian_ready": {
+      "region": [
+        0.7708333333333334,
+        0.8407407407407408,
+        0.8458333333333333,
+        0.8907407407407407
+      ],
+      "template": "ui/stage279/g279_fanjian_ready.png",
+      "max_distance": 0.09
+    },
+    "g279_lingtong_available": {
+      "region": [
+        0.03333333333333333,
+        0.36944444444444446,
+        0.0921875,
+        0.48703703703703705
+      ],
+      "template": "ui/stage279/g279_lingtong_available.png",
+      "max_distance": 0.105
+    },
+    "g279_lingtong_available_live0614g": {
+      "region": [
+        0.00625,
+        0.20555555555555555,
+        0.1359375,
+        0.5101851851851852
+      ],
+      "template": "ui/stage279/g279_lingtong_available_live0614g.png",
+      "max_distance": 0.084
+    },
+    "g279_lingtong_selected": {
+      "region": [
+        0.015625,
+        0.5157407407407407,
+        0.1390625,
+        0.5518518518518518
+      ],
+      "selected_glow": 0.1
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "发动界周瑜反间",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g279_fanjian_ready",
+      "expect": [
+        "g279_fanjian_ready",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "反间选择梅花2杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g279_club2_slash_ready",
+      "expect": [
+        "g279_club2_slash_ready",
+        "g279_fanjian_choose_card_and_target",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "指定左侧队友凌统",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.07604166666666666,
+        0.37777777777777777
+      ],
+      "expect": [
+        "g279_club2_slash_selected",
+        "g279_fanjian_choose_card_and_target",
+        "g279_lingtong_available",
+        "battle_disabled_confirm"
+      ],
+      "expect_any": [
+        [
+          "g279_club2_slash_selected_live0614g",
+          "g279_fanjian_choose_card_and_target",
+          "g279_lingtong_available_live0614g",
+          "battle_disabled_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "确认把梅花2杀交给凌统，并等旋风结算",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g279_fanjian_choose_card_and_target",
+        "g279_club2_slash_selected",
+        "g279_lingtong_selected"
+      ]
+    },
+    {
+      "label": "拖动梅花3杀至右上地主界曹仁",
+      "timeout": 12,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.21770833333333334,
+          0.8564814814814815
+        ],
+        "end": [
+          0.6729166666666667,
+          0.19814814814814816
+        ],
+        "milliseconds": 500
+      },
+      "expect": [
+        "battle_idle",
+        "g279_club3_slash_after_fanjian",
+        "g279_caoren_no_hand_silver_lion"
+      ]
+    },
+    {
+      "label": "界曹仁求桃时点取消",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g279_battle_cancel",
+      "expect": [
+        "g279_battle_cancel",
+        "g279_caoren_dying",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        "g279_clear_mvp"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

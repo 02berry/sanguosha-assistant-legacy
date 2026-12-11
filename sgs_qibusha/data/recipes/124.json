@@ -1,0 +1,612 @@
+{
+  "stage": 124,
+  "title": "乐于放权",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1fvD3BREvN/?p=124",
+  "locators": {
+    "g124_auto_slash_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g124_auto_slash_slot_selected_phase_prompt": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g124_club_7_nanman_phase_prompt": {
+      "region": [
+        0.46197916666666666,
+        0.4111111111111111,
+        0.5098958333333333,
+        0.4888888888888889
+      ],
+      "template": "ui/stage124/official_7043dce2794b7c38b07572bd.png",
+      "max_distance": 0.08,
+      "reference_capture": {
+        "run": "20261203_033925_f682b4",
+        "frame": "06_confirm_diamond_6.png"
+      }
+    },
+    "g124_club_7_rank_phase_prompt": {
+      "region": [
+        0.45989583333333334,
+        0.4305555555555556,
+        0.475,
+        0.4546296296296296
+      ],
+      "template": "ui/stage124/official_a2a54319d16422503556d34d.png",
+      "max_distance": 0.045,
+      "reference_capture": {
+        "run": "20261203_033925_f682b4",
+        "frame": "06_confirm_diamond_6.png"
+      }
+    },
+    "g124_diamond_6_inactive_phase_prompt": {
+      "region": [
+        0.07552083333333333,
+        0.7657407407407407,
+        0.14791666666666667,
+        0.8222222222222222
+      ],
+      "template": "ui/stage124/g124_diamond_6_inactive_phase_prompt.png",
+      "max_distance": 0.1
+    },
+    "g124_diamond_6_raised_phase_prompt": {
+      "region": [
+        0.07552083333333333,
+        0.75,
+        0.14791666666666667,
+        0.8092592592592592
+      ],
+      "template": "ui/stage124/g124_diamond_6_raised_phase_prompt.png",
+      "max_distance": 0.099
+    },
+    "g124_diamond_j_jink_raised": {
+      "region": [
+        0.17447916666666666,
+        0.7509259259259259,
+        0.24635416666666668,
+        0.8166666666666667
+      ],
+      "template": "ui/stage124/g124_diamond_j_jink_raised.png",
+      "max_distance": 0.095
+    },
+    "g124_diamond_j_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g124_east_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.6229166666666667,
+          0.10185185185185185,
+          0.6635416666666667,
+          0.22314814814814815
+        ]
+      }
+    },
+    "g124_fangquan_discard_prompt": {
+      "region": [
+        0.29791666666666666,
+        0.7231481481481481,
+        0.5625,
+        0.7416666666666667
+      ],
+      "template": "ui/stage124/official_8d458f33c773f8b386d096bc.png",
+      "max_distance": 0.136,
+      "reference_capture": {
+        "run": "20261203_033925_f682b4",
+        "frame": "02_select_zhurong.png"
+      }
+    },
+    "g124_fangquan_offer_prompt": {
+      "region": [
+        0.103125,
+        0.7166666666666667,
+        0.29583333333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage124/official_8ca6722381343c1c284e2309.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_033925_f682b4",
+        "frame": "00_confirm_fangquan.png"
+      }
+    },
+    "g124_jijiang_active_phase_prompt": {
+      "region": [
+        0.7765625,
+        0.8425925925925926,
+        0.8364583333333333,
+        0.8925925925925926
+      ],
+      "template": "ui/stage124/g124_jijiang_active_phase_prompt.png",
+      "max_distance": 0.105
+    },
+    "g124_jijiang_available_phase_prompt": {
+      "region": [
+        0.7765625,
+        0.8425925925925926,
+        0.8364583333333333,
+        0.8925925925925926
+      ],
+      "template": "ui/stage124/g124_jijiang_available_phase_prompt.png",
+      "max_distance": 0.13
+    },
+    "g124_jijiang_prompt": {
+      "region": [
+        0.303125,
+        0.7231481481481481,
+        0.5776041666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage124/g124_jijiang_prompt.png",
+      "max_distance": 0.105
+    },
+    "g124_native_club_7_rank_prompt": {
+      "region": [
+        0.4588541666666667,
+        0.4027777777777778,
+        0.47708333333333336,
+        0.45740740740740743
+      ],
+      "template": "ui/stage124/official_e7792e73c301ca705d460c2d.png",
+      "max_distance": 0.082,
+      "reference_capture": {
+        "run": "20261203_033925_f682b4",
+        "frame": "06_confirm_diamond_6.png"
+      }
+    },
+    "g124_native_diamond_j_jink_prompt": {
+      "region": [
+        0.171875,
+        0.762962962962963,
+        0.2390625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage124/official_a6ad7b1416e8c48d0520ae1f.png",
+      "max_distance": 0.08,
+      "reference_capture": {
+        "run": "20261203_033925_f682b4",
+        "frame": "01_choose_diamond_j.png"
+      }
+    },
+    "g124_native_jijiang_confirm_prompt": {
+      "region": [
+        0.19427083333333334,
+        0.712037037037037,
+        0.525,
+        0.7268518518518519
+      ],
+      "template": "ui/stage124/official_0f414eae5d2e92704c914d04.png",
+      "max_distance": 0.088,
+      "reference_capture": {
+        "run": "20261203_033925_f682b4",
+        "frame": "05_confirm_jijiang.png"
+      }
+    },
+    "g124_native_spade_k_rank_prompt": {
+      "region": [
+        0.4588541666666667,
+        0.4027777777777778,
+        0.47708333333333336,
+        0.45740740740740743
+      ],
+      "template": "ui/stage124/official_518233805419599ea50c59b2.png",
+      "max_distance": 0.082,
+      "reference_capture": {
+        "run": "20261203_033925_f682b4",
+        "frame": "07_decline_third_nanman.png"
+      }
+    },
+    "g124_recording_diamond_j_jink_prompt": {
+      "region": [
+        0.17447916666666666,
+        0.7657407407407407,
+        0.24635416666666668,
+        0.8314814814814815
+      ],
+      "template": "ui/stage124/g124_recording_diamond_j_jink_prompt.png",
+      "max_distance": 0.087
+    },
+    "g124_spade_7_nanman_phase_prompt": {
+      "region": [
+        0.46197916666666666,
+        0.4111111111111111,
+        0.5098958333333333,
+        0.4888888888888889
+      ],
+      "template": "ui/stage124/official_8f69ad8249706add0f2d154c.png",
+      "max_distance": 0.105,
+      "reference_capture": {
+        "run": "20261203_033925_f682b4",
+        "frame": "04_activate_jijiang.png"
+      }
+    },
+    "g124_spade_k_nanman_phase_prompt": {
+      "region": [
+        0.46197916666666666,
+        0.4111111111111111,
+        0.5098958333333333,
+        0.4888888888888889
+      ],
+      "template": "ui/stage124/official_bf4bff845614405aca40d5e2.png",
+      "max_distance": 0.104,
+      "reference_capture": {
+        "run": "20261203_033925_f682b4",
+        "frame": "07_decline_third_nanman.png"
+      }
+    },
+    "g124_spade_k_rank_phase_prompt": {
+      "region": [
+        0.459375,
+        0.40185185185185185,
+        0.475,
+        0.45555555555555555
+      ],
+      "template": "ui/stage124/official_668f9a2cc23ae9d7ef3a9d6e.png",
+      "max_distance": 0.045,
+      "reference_capture": {
+        "run": "20261203_033925_f682b4",
+        "frame": "07_decline_third_nanman.png"
+      }
+    },
+    "g124_zhangfen_dead": {
+      "region": [
+        0.6244791666666667,
+        0.05,
+        0.6645833333333333,
+        0.29444444444444445
+      ],
+      "template": "ui/stage124/g124_zhangfen_dead.png",
+      "max_distance": 0.12
+    },
+    "g124_zhangfen_dying_phase_prompt": {
+      "region": [
+        0.6302083333333334,
+        0.09444444444444444,
+        0.6572916666666667,
+        0.18333333333333332
+      ],
+      "template": "ui/stage124/g124_zhangfen_dying_phase_prompt.png",
+      "max_distance": 0.105
+    },
+    "g124_zhurong_selected": {
+      "region": [
+        0.28489583333333335,
+        0.10092592592592593,
+        0.2942708333333333,
+        0.3
+      ],
+      "selected_glow": 0.08
+    },
+    "g124_zhurong_unselected": {
+      "region": [
+        0.28489583333333335,
+        0.10092592592592593,
+        0.2942708333333333,
+        0.3
+      ],
+      "unselected_glow": 0.08
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage124/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_033925_f682b4",
+        "frame": "00_confirm_fangquan.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "刘禅确认放权",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g124_fangquan_offer_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g124_fangquan_discard_prompt",
+          "g124_native_diamond_j_jink_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g124_fangquan_discard_prompt",
+          "g124_recording_diamond_j_jink_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第二槽方块J闪用于放权",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g124_fangquan_discard_prompt",
+        "g124_native_diamond_j_jink_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g124_fangquan_discard_prompt",
+          "g124_recording_diamond_j_jink_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g124_fangquan_discard_prompt",
+          "g124_diamond_j_selected",
+          "g124_zhurong_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g124_fangquan_discard_prompt",
+          "g124_diamond_j_selected",
+          "g124_zhurong_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "放权指定左上忠臣祝融",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.3572916666666667,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g124_fangquan_discard_prompt",
+        "g124_diamond_j_selected",
+        "g124_zhurong_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g124_fangquan_discard_prompt",
+          "g124_diamond_j_jink_raised",
+          "g124_zhurong_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g124_fangquan_discard_prompt",
+          "g124_diamond_j_selected",
+          "g124_zhurong_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃方块J闪并交给祝融额外回合",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g124_fangquan_discard_prompt",
+        "g124_diamond_j_selected",
+        "g124_zhurong_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g124_diamond_j_jink_raised",
+          "g124_zhurong_selected",
+          "g124_fangquan_discard_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "对黑桃7南蛮发动激将，保留自己的杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.80625,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g124_spade_7_nanman_phase_prompt",
+        "g124_jijiang_available_phase_prompt",
+        "g124_auto_slash_slot_selected_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g124_spade_7_nanman_phase_prompt",
+          "g124_jijiang_available_phase_prompt",
+          "g124_diamond_6_raised_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "确认第一次南蛮的激将",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g124_native_jijiang_confirm_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g124_spade_7_nanman_phase_prompt",
+          "g124_jijiang_active_phase_prompt",
+          "g124_jijiang_prompt",
+          "g124_diamond_6_inactive_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g124_native_club_7_rank_prompt",
+        "g124_auto_slash_slot_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块6杀响应梅花7南蛮",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g124_native_club_7_rank_prompt",
+        "g124_auto_slash_slot_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g124_club_7_nanman_phase_prompt",
+          "g124_club_7_rank_phase_prompt",
+          "g124_auto_slash_slot_selected_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g124_club_7_nanman_phase_prompt",
+          "g124_club_7_rank_phase_prompt",
+          "g124_diamond_6_raised_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "对黑桃K南蛮按取消并承担伤害",
+      "timeout": 14,
+      "settle": 0.12,
+      "unless": [
+        "g124_east_dying_response",
+        "g124_zhangfen_dying_phase_prompt"
+      ],
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g124_native_spade_k_rank_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g124_spade_k_nanman_phase_prompt",
+          "g124_spade_k_rank_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g124_native_spade_k_rank_prompt",
+          "g124_east_dying_response"
+        ],
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g124_spade_k_nanman_phase_prompt",
+          "g124_spade_k_rank_phase_prompt",
+          "g124_zhangfen_dying_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认右上张奋濒死时取消求桃",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g124_native_spade_k_rank_prompt",
+        "g124_east_dying_response"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g124_spade_k_nanman_phase_prompt",
+          "g124_spade_k_rank_phase_prompt",
+          "g124_zhangfen_dying_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "g124_zhangfen_dead"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

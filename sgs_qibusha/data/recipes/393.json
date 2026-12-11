@@ -1,0 +1,653 @@
+{
+  "stage": 393,
+  "title": "单刀赴会",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=193",
+  "locators": {
+    "g393_cj_chain_kept": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage393/g393_cj_chain_kept.png",
+      "max_distance": 0.058
+    },
+    "g393_d3_jink_raised": {
+      "region": [
+        0.38645833333333335,
+        0.7444444444444445,
+        0.4786458333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage393/g393_d3_jink_raised.png",
+      "max_distance": 0.058
+    },
+    "g393_d3_jink_ready": {
+      "region": [
+        0.38645833333333335,
+        0.7574074074074074,
+        0.4786458333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage393/g393_d3_jink_ready.png",
+      "max_distance": 0.058
+    },
+    "g393_dimeng_active_common": {
+      "region": [
+        0.759375,
+        0.7509259259259259,
+        0.8552083333333333,
+        0.85
+      ],
+      "template": "ui/stage392/g392_official_dimeng_active.png",
+      "max_distance": 0.08
+    },
+    "g393_dimeng_button": {
+      "region": [
+        0.7630208333333334,
+        0.8333333333333334,
+        0.8484375,
+        0.9
+      ],
+      "template": "ui/stage393/g393_dimeng_button_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g393_dimeng_choose_discard_three": {
+      "region": [
+        0.2921875,
+        0.612037037037037,
+        0.4473958333333333,
+        0.6925925925925925
+      ],
+      "template": "ui/stage393/g393_dimeng_choose_discard_three.png",
+      "max_distance": 0.075
+    },
+    "g393_dimeng_exchange_prompt": {
+      "region": [
+        0.21302083333333333,
+        0.7138888888888889,
+        0.78125,
+        0.7425925925925926
+      ],
+      "template": "ui/stage393/g393_dimeng_exchange_prompt.png",
+      "max_distance": 0.076
+    },
+    "g393_dimeng_guanyu_second_selected": {
+      "region": [
+        0.42083333333333334,
+        0.28888888888888886,
+        0.5817708333333333,
+        0.3592592592592593
+      ],
+      "template": "ui/stage393/g393_dimeng_guanyu_second_selected.png",
+      "max_distance": 0.092
+    },
+    "g393_dimeng_lumeng_first_selected": {
+      "region": [
+        0.8453125,
+        0.4842592592592593,
+        0.9973958333333334,
+        0.5518518518518518
+      ],
+      "template": "ui/stage393/g393_dimeng_lumeng_first_selected.png",
+      "max_distance": 0.089
+    },
+    "g393_dimeng_lumeng_with_guanyu": {
+      "region": [
+        0.8453125,
+        0.4842592592592593,
+        0.9973958333333334,
+        0.5518518518518518
+      ],
+      "template": "ui/stage393/g393_dimeng_lumeng_with_guanyu.png",
+      "max_distance": 0.089
+    },
+    "g393_dimeng_other_choice_guanyu_draw": {
+      "region": [
+        0.4734375,
+        0.612037037037037,
+        0.7036458333333333,
+        0.6925925925925925
+      ],
+      "template": "ui/stage393/g393_dimeng_other_choice_guanyu_draw.png",
+      "max_distance": 0.082
+    },
+    "g393_discard_three_common": {
+      "region": [
+        0.2947916666666667,
+        0.6092592592592593,
+        0.44114583333333335,
+        0.6981481481481482
+      ],
+      "template": "ui/stage392/g392_left_choose_discard_three.png",
+      "max_distance": 0.072
+    },
+    "g393_discard_three_prompt": {
+      "region": [
+        0.42239583333333336,
+        0.7138888888888889,
+        0.5848958333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage393/g393_discard_three_prompt.png",
+      "max_distance": 0.076
+    },
+    "g393_guanyu_north_available": {
+      "region": [
+        0.43385416666666665,
+        0.06296296296296296,
+        0.46770833333333334,
+        0.18981481481481483
+      ],
+      "template": "ui/stage393/g393_guanyu_north_available.png",
+      "max_distance": 0.099
+    },
+    "g393_h4_fire_slash_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage393/g393_h4_fire_slash_ready.png",
+      "max_distance": 0.058
+    },
+    "g393_haoshi_choose_who_can_use_hand": {
+      "region": [
+        0.27291666666666664,
+        0.7138888888888889,
+        0.7375,
+        0.7425925925925926
+      ],
+      "template": "ui/stage393/g393_haoshi_choose_who_can_use_hand.png",
+      "max_distance": 0.076
+    },
+    "g393_hq_peach_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage393/g393_hq_peach_raised.png",
+      "max_distance": 0.058
+    },
+    "g393_hq_peach_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage393/g393_hq_peach_ready.png",
+      "max_distance": 0.058
+    },
+    "g393_lumeng_right_available": {
+      "region": [
+        0.8583333333333333,
+        0.22962962962962963,
+        0.890625,
+        0.33055555555555555
+      ],
+      "template": "ui/stage393/g393_lumeng_right_available.png",
+      "max_distance": 0.093
+    },
+    "g393_no_other_card_in_hand": {
+      "region": [
+        0.184375,
+        0.8018518518518518,
+        0.26614583333333336,
+        0.9740740740740741
+      ],
+      "template": "ui/stage393/g393_no_other_card_in_hand.png",
+      "max_distance": 0.103
+    },
+    "g393_official_diamond3_jink_4": {
+      "region": [
+        0.37083333333333335,
+        0.7601851851851852,
+        0.4609375,
+        0.8379629629629629
+      ],
+      "template": "ui/stage393/g393_official_diamond3_jink_4.png",
+      "max_distance": 0.08
+    },
+    "g393_official_diamond_q_peach_2": {
+      "region": [
+        0.17395833333333333,
+        0.7601851851851852,
+        0.2635416666666667,
+        0.8388888888888889
+      ],
+      "template": "ui/stage393/g393_official_diamond_q_peach_2.png",
+      "max_distance": 0.08
+    },
+    "g393_official_dimeng_ready": {
+      "region": [
+        0.7640625,
+        0.7712962962962963,
+        0.8473958333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage393/g393_official_dimeng_ready.png",
+      "max_distance": 0.08
+    },
+    "g393_official_guanyu_chain_applied": {
+      "region": [
+        0.43072916666666666,
+        0.13425925925925927,
+        0.5708333333333333,
+        0.17592592592592593
+      ],
+      "template": "ui/stage393/g393_official_guanyu_chain_applied.png",
+      "max_distance": 0.075
+    },
+    "g393_official_guanyu_rescue": {
+      "region": [
+        0.48333333333333334,
+        0.1111111111111111,
+        0.5166666666666667,
+        0.25925925925925924
+      ],
+      "template": "ui/stage393/g393_official_guanyu_rescue.png",
+      "max_distance": 0.08
+    },
+    "g393_official_haoshi_end_phase": {
+      "region": [
+        0.0026041666666666665,
+        0.5851851851851851,
+        0.07760416666666667,
+        0.6259259259259259
+      ],
+      "template": "ui/stage393/g393_official_haoshi_end_phase.png",
+      "max_distance": 0.07
+    },
+    "g393_official_heart4_fire_1": {
+      "region": [
+        0.07552083333333333,
+        0.7601851851851852,
+        0.16510416666666666,
+        0.8388888888888889
+      ],
+      "template": "ui/stage393/g393_official_heart4_fire_1.png",
+      "max_distance": 0.08
+    },
+    "g393_official_lumeng_diamond_a_duel_table": {
+      "region": [
+        0.46197916666666666,
+        0.39814814814814814,
+        0.5359375,
+        0.4583333333333333
+      ],
+      "template": "ui/stage393/g393_official_lumeng_diamond_a_duel_table.png",
+      "max_distance": 0.08
+    },
+    "g393_official_lumeng_right_glow": {
+      "region": [
+        0.8572916666666667,
+        0.5037037037037037,
+        0.9994791666666667,
+        0.5462962962962963
+      ],
+      "selected_glow": 0.11
+    },
+    "g393_official_lumeng_spade_j_chain_table": {
+      "region": [
+        0.46197916666666666,
+        0.3972222222222222,
+        0.5364583333333334,
+        0.46111111111111114
+      ],
+      "template": "ui/stage393/g393_official_lumeng_spade_j_chain_table.png",
+      "max_distance": 0.08
+    },
+    "g393_official_spade_j_chain_single": {
+      "region": [
+        0.07552083333333333,
+        0.7592592592592593,
+        0.165625,
+        0.8388888888888889
+      ],
+      "template": "ui/stage393/g393_official_spade_j_chain_single.png",
+      "max_distance": 0.08
+    },
+    "g393_official_zhoucang_rescue": {
+      "region": [
+        0.09270833333333334,
+        0.30092592592592593,
+        0.12864583333333332,
+        0.45925925925925926
+      ],
+      "template": "ui/stage393/g393_official_zhoucang_rescue.png",
+      "max_distance": 0.08
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "发动缔盟",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.8072916666666666,
+        0.8064814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g393_dimeng_button"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g393_official_dimeng_ready"
+        ]
+      ]
+    },
+    {
+      "label": "缔盟先选最右队友界吕蒙",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.9182291666666667,
+        0.3648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g393_dimeng_exchange_prompt",
+        "g393_lumeng_right_available"
+      ],
+      "expect_any": [
+        [
+          "g393_dimeng_active_common"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g393_dimeng_exchange_prompt",
+          "g393_dimeng_lumeng_first_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选上方界关羽交换手牌",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4984375,
+        0.1824074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g393_dimeng_exchange_prompt",
+        "g393_dimeng_lumeng_first_selected",
+        "g393_guanyu_north_available"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g393_official_lumeng_right_glow"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g393_dimeng_exchange_prompt",
+          "g393_dimeng_lumeng_with_guanyu",
+          "g393_dimeng_guanyu_second_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认缔盟交换界吕蒙和界关羽手牌",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "选择左项弃置3张牌",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.36770833333333336,
+        0.6546296296296297
+      ],
+      "expect": [
+        "g393_dimeng_choose_discard_three",
+        "g393_dimeng_other_choice_guanyu_draw"
+      ],
+      "expect_any": [
+        [
+          "g393_discard_three_common"
+        ]
+      ]
+    },
+    {
+      "label": "选择第四槽方块3闪",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.415625,
+        0.8703703703703703
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g393_discard_three_prompt",
+        "g393_d3_jink_ready"
+      ],
+      "expect_any": [
+        [
+          "g393_official_diamond3_jink_4"
+        ]
+      ]
+    },
+    {
+      "label": "再选第二槽方块Q桃",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.21875,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g393_discard_three_prompt",
+        "g393_d3_jink_raised",
+        "g393_hq_peach_ready"
+      ],
+      "expect_any": [
+        [
+          "g393_official_diamond_q_peach_2"
+        ]
+      ]
+    },
+    {
+      "label": "再选第一槽红桃4火杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.115625,
+        0.8703703703703703
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g393_discard_three_prompt",
+        "g393_d3_jink_raised",
+        "g393_hq_peach_raised",
+        "g393_h4_fire_slash_ready"
+      ],
+      "expect_any": [
+        [
+          "g393_official_heart4_fire_1"
+        ]
+      ]
+    },
+    {
+      "label": "确认弃闪、桃和火杀，保留铁索连环",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "手牌仅留黑桃J铁索，结束出牌",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g393_cj_chain_kept",
+        "g393_no_other_card_in_hand"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g393_official_spade_j_chain_single"
+        ]
+      ]
+    },
+    {
+      "label": "好施选最右队友界吕蒙使用本方手牌",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.9182291666666667,
+        0.3648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g393_haoshi_choose_who_can_use_hand",
+        "g393_lumeng_right_available"
+      ],
+      "expect_any": [
+        [
+          "g393_official_haoshi_end_phase",
+          "battle_disabled_confirm"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g393_official_lumeng_right_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认界吕蒙获得使用本方手牌权限",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "保留梅花K无懈，放行界吕蒙铁索连环",
+      "timeout": 28,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g393_official_lumeng_spade_j_chain_table",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "保留梅花K无懈，放行界吕蒙铁索周仓",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g393_official_lumeng_spade_j_chain_table",
+        "g393_official_guanyu_chain_applied",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "不救左侧濒死的周仓",
+      "timeout": 28,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g393_official_zhoucang_rescue",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "保留梅花K无懈，放行界吕蒙对关羽的决斗",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g393_official_lumeng_diamond_a_duel_table",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "不救上方濒死的界关羽",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g393_official_guanyu_rescue",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

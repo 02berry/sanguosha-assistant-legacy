@@ -1,0 +1,1896 @@
+{
+  "stage": 401,
+  "title": "真的很急",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=200&t=50",
+  "locators": {
+    "g400_official_jijie_active": {
+      "region": [
+        0.759375,
+        0.8185185185185185,
+        0.853125,
+        0.912962962962963
+      ],
+      "template": "ui/stage400/g400_official_jijie_active.png",
+      "max_distance": 0.1
+    },
+    "g400_official_jijie_available": {
+      "region": [
+        0.7651041666666667,
+        0.825925925925926,
+        0.8505208333333333,
+        0.9037037037037037
+      ],
+      "template": "ui/stage400/g400_official_jijie_available.png",
+      "max_distance": 0.11
+    },
+    "g401_aim_fire_attack": {
+      "region": [
+        0.2598958333333333,
+        0.7083333333333334,
+        0.7458333333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_aim_fire_attack.png",
+      "max_distance": 0.078
+    },
+    "g401_begin_fire_at_sunhao": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_begin_fire_at_sunhao.png",
+      "max_distance": 0.092
+    },
+    "g401_black7_nanman": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage401/g401_black7_nanman_source.png",
+      "max_distance": 0.085
+    },
+    "g401_black7_nanman_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage401/g401_black7_nanman_raised_source.png",
+      "max_distance": 0.085
+    },
+    "g401_black7_nanman_table": {
+      "region": [
+        0.45,
+        0.36203703703703705,
+        0.5421875,
+        0.5777777777777777
+      ],
+      "template": "ui/stage401/g401_black7_nanman_table.png",
+      "max_distance": 0.12
+    },
+    "g401_black_k_nanman": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage401/g401_black_k_nanman_source.png",
+      "max_distance": 0.085
+    },
+    "g401_black_k_nanman_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage401/g401_black_k_nanman_raised_source.png",
+      "max_distance": 0.085
+    },
+    "g401_black_k_nanman_table": {
+      "region": [
+        0.453125,
+        0.37222222222222223,
+        0.5380208333333333,
+        0.5805555555555556
+      ],
+      "template": "ui/stage401/g401_black_k_nanman_table.png",
+      "max_distance": 0.117
+    },
+    "g401_bottom_spade8_for_jijie": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage401/g401_bottom_spade8_for_jijie_source.png",
+      "max_distance": 0.085
+    },
+    "g401_cancel_final_sunhao_rescue": {
+      "region": [
+        0.6213541666666667,
+        0.6305555555555555,
+        0.7359375,
+        0.6981481481481482
+      ],
+      "template": "ui/stage401/g401_cancel_final_sunhao_rescue.png",
+      "max_distance": 0.092
+    },
+    "g401_cancel_first_daqiao_rescue": {
+      "region": [
+        0.6213541666666667,
+        0.6305555555555555,
+        0.7359375,
+        0.6981481481481482
+      ],
+      "template": "ui/stage401/g401_cancel_first_daqiao_rescue.png",
+      "max_distance": 0.092
+    },
+    "g401_cancel_first_sunhao_rescue": {
+      "region": [
+        0.6213541666666667,
+        0.6305555555555555,
+        0.7359375,
+        0.6981481481481482
+      ],
+      "template": "ui/stage401/g401_cancel_first_sunhao_rescue.png",
+      "max_distance": 0.092
+    },
+    "g401_cancel_second_daqiao_rescue": {
+      "region": [
+        0.6213541666666667,
+        0.6305555555555555,
+        0.7359375,
+        0.6981481481481482
+      ],
+      "template": "ui/stage401/g401_cancel_second_daqiao_rescue.png",
+      "max_distance": 0.092
+    },
+    "g401_cancel_zhangrang_rescue": {
+      "region": [
+        0.6213541666666667,
+        0.6305555555555555,
+        0.7359375,
+        0.6981481481481482
+      ],
+      "template": "ui/stage401/g401_cancel_zhangrang_rescue.png",
+      "max_distance": 0.092
+    },
+    "g401_choose_spade8_target": {
+      "region": [
+        0.2598958333333333,
+        0.7083333333333334,
+        0.7458333333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_choose_spade8_target.png",
+      "max_distance": 0.078
+    },
+    "g401_club_q_borrow_for_fire_discard": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage401/g401_club_q_borrow_for_fire_discard_source.png",
+      "max_distance": 0.085
+    },
+    "g401_club_q_borrow_raised_for_discard": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage401/g401_club_q_borrow_raised_for_discard_source.png",
+      "max_distance": 0.085
+    },
+    "g401_confirm_arrows": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_confirm_arrows.png",
+      "max_distance": 0.092
+    },
+    "g401_confirm_black7_nanman": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_confirm_black7_nanman.png",
+      "max_distance": 0.092
+    },
+    "g401_confirm_black_k_nanman": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_confirm_black_k_nanman.png",
+      "max_distance": 0.092
+    },
+    "g401_confirm_fire_discard_clubq": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_confirm_fire_discard_clubq.png",
+      "max_distance": 0.092
+    },
+    "g401_confirm_first_jiyuan": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_confirm_first_jiyuan.png",
+      "max_distance": 0.092
+    },
+    "g401_confirm_give_diamond6": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_confirm_give_diamond6.png",
+      "max_distance": 0.092
+    },
+    "g401_confirm_second_daqiao_jiyuan": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_confirm_second_daqiao_jiyuan.png",
+      "max_distance": 0.092
+    },
+    "g401_confirm_spade8_target": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_confirm_spade8_target.png",
+      "max_distance": 0.092
+    },
+    "g401_confirm_sunhao_arrows_jiyuan": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_confirm_sunhao_arrows_jiyuan.png",
+      "max_distance": 0.092
+    },
+    "g401_confirm_sunhao_jiyuan_after_fire": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_confirm_sunhao_jiyuan_after_fire.png",
+      "max_distance": 0.092
+    },
+    "g401_daqiao_defeated": {
+      "region": [
+        0.8598958333333333,
+        0.23148148148148148,
+        0.9609375,
+        0.5027777777777778
+      ],
+      "template": "ui/stage401/g401_daqiao_defeated.png",
+      "max_distance": 0.14
+    },
+    "g401_daqiao_first_dying": {
+      "region": [
+        0.30520833333333336,
+        0.7083333333333334,
+        0.6859375,
+        0.7444444444444445
+      ],
+      "template": "ui/stage401/g401_daqiao_first_dying.png",
+      "max_distance": 0.078
+    },
+    "g401_daqiao_jiyuan_after_arrows": {
+      "region": [
+        0.38697916666666665,
+        0.7111111111111111,
+        0.6203125,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_daqiao_jiyuan_after_arrows.png",
+      "max_distance": 0.078
+    },
+    "g401_daqiao_second_dying": {
+      "region": [
+        0.30520833333333336,
+        0.7083333333333334,
+        0.6859375,
+        0.7444444444444445
+      ],
+      "template": "ui/stage401/g401_daqiao_second_dying.png",
+      "max_distance": 0.078
+    },
+    "g401_daqiao_slash_selected": {
+      "region": [
+        0.8494791666666667,
+        0.2111111111111111,
+        0.8640625,
+        0.47685185185185186
+      ],
+      "template": "ui/stage401/g401_daqiao_slash_selected.png",
+      "max_distance": 0.063
+    },
+    "g401_diamond6_to_give": {
+      "region": [
+        0.17135416666666667,
+        0.7638888888888888,
+        0.2640625,
+        0.8324074074074074
+      ],
+      "template": "ui/stage401/g401_diamond6_to_give_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g401_diamond6_to_give_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage401/g401_diamond6_to_give_raised_source.png",
+      "max_distance": 0.085
+    },
+    "g401_do_not_deny_taoluan": {
+      "region": [
+        0.42083333333333334,
+        0.6324074074074074,
+        0.7796875,
+        0.6925925925925925
+      ],
+      "template": "ui/stage401/g401_do_not_deny_taoluan.png",
+      "max_distance": 0.092
+    },
+    "g401_fire_and_discard_after_overlay": {
+      "region": [
+        0.409375,
+        0.39814814814814814,
+        0.5744791666666667,
+        0.5648148148148148
+      ],
+      "template": "ui/stage401/g401_fire_and_discard_after_overlay.png",
+      "max_distance": 0.135
+    },
+    "g401_fire_discard_same_club": {
+      "region": [
+        0.22760416666666666,
+        0.7083333333333334,
+        0.7765625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_fire_discard_same_club.png",
+      "max_distance": 0.078
+    },
+    "g401_first_daqiao_jiyuan": {
+      "region": [
+        0.3885416666666667,
+        0.7111111111111111,
+        0.61875,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_first_daqiao_jiyuan.png",
+      "max_distance": 0.078
+    },
+    "g401_first_daqiao_jiyuan_confirm": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_first_daqiao_jiyuan_confirm.png",
+      "max_distance": 0.092
+    },
+    "g401_first_jiyuan_offer": {
+      "region": [
+        0.3885416666666667,
+        0.7111111111111111,
+        0.6213541666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_first_jiyuan_offer.png",
+      "max_distance": 0.078
+    },
+    "g401_give_zhangrang_one_card": {
+      "region": [
+        0.22604166666666667,
+        0.6324074074074074,
+        0.39427083333333335,
+        0.6925925925925925
+      ],
+      "template": "ui/stage401/g401_give_zhangrang_one_card.png",
+      "max_distance": 0.092
+    },
+    "g401_give_zhangrang_one_handcard": {
+      "region": [
+        0.2598958333333333,
+        0.7083333333333334,
+        0.7458333333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_give_zhangrang_one_handcard.png",
+      "max_distance": 0.078
+    },
+    "g401_heart2_fire": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage401/g401_heart2_fire_source.png",
+      "max_distance": 0.085
+    },
+    "g401_heart2_fire_after_target": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage401/g401_heart2_fire_after_target_source.png",
+      "max_distance": 0.085
+    },
+    "g401_heart2_fire_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage401/g401_heart2_fire_raised_source.png",
+      "max_distance": 0.085
+    },
+    "g401_heart7_wuzhong": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage401/g401_heart7_wuzhong_source.png",
+      "max_distance": 0.085
+    },
+    "g401_heart7_wuzhong_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage401/g401_heart7_wuzhong_raised_source.png",
+      "max_distance": 0.085
+    },
+    "g401_heart8_wuzhong": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage401/g401_heart8_wuzhong_source.png",
+      "max_distance": 0.085
+    },
+    "g401_heart8_wuzhong_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage401/g401_heart8_wuzhong_raised_source.png",
+      "max_distance": 0.085
+    },
+    "g401_heart9_wuzhong": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage401/g401_heart9_wuzhong_source.png",
+      "max_distance": 0.085
+    },
+    "g401_heart9_wuzhong_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage401/g401_heart9_wuzhong_raised_source.png",
+      "max_distance": 0.085
+    },
+    "g401_heart_a_arrows": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage401/g401_heart_a_arrows_source.png",
+      "max_distance": 0.085
+    },
+    "g401_heart_a_arrows_on_table_daqiao": {
+      "region": [
+        0.4546875,
+        0.3648148148148148,
+        0.5307291666666667,
+        0.5861111111111111
+      ],
+      "template": "ui/stage401/g401_heart_a_arrows_on_table_daqiao.png",
+      "max_distance": 0.13
+    },
+    "g401_heart_a_arrows_on_table_sunhao": {
+      "region": [
+        0.39427083333333335,
+        0.37222222222222223,
+        0.48072916666666665,
+        0.5861111111111111
+      ],
+      "template": "ui/stage401/g401_heart_a_arrows_on_table_sunhao.png",
+      "max_distance": 0.16
+    },
+    "g401_heart_a_arrows_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage401/g401_heart_a_arrows_raised_source.png",
+      "max_distance": 0.085
+    },
+    "g401_heart_j_wuzhong": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage401/g401_heart_j_wuzhong_source.png",
+      "max_distance": 0.085
+    },
+    "g401_heart_j_wuzhong_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage401/g401_heart_j_wuzhong_raised_source.png",
+      "max_distance": 0.085
+    },
+    "g401_jijie_aim": {
+      "region": [
+        0.28177083333333336,
+        0.7083333333333334,
+        0.7270833333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_jijie_aim.png",
+      "max_distance": 0.078
+    },
+    "g401_jijie_available": {
+      "region": [
+        0.7557291666666667,
+        0.8277777777777777,
+        0.84375,
+        0.9037037037037037
+      ],
+      "template": "ui/stage401/g401_jijie_available.png",
+      "max_distance": 0.12
+    },
+    "g401_jijie_enable_yes": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_jijie_enable_yes.png",
+      "max_distance": 0.092
+    },
+    "g401_jijie_yes_offer": {
+      "region": [
+        0.2833333333333333,
+        0.7083333333333334,
+        0.73125,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_jijie_yes_offer.png",
+      "max_distance": 0.078
+    },
+    "g401_official_c7_nanman_second": {
+      "region": [
+        0.17291666666666666,
+        0.7620370370370371,
+        0.2578125,
+        0.837037037037037
+      ],
+      "template": "ui/stage401/g401_official_c7_nanman_second.png",
+      "max_distance": 0.1
+    },
+    "g401_official_ca_crossbow_shown": {
+      "region": [
+        0.503125,
+        0.3990740740740741,
+        0.5807291666666666,
+        0.47962962962962963
+      ],
+      "template": "ui/stage401/g401_official_ca_crossbow_shown.png",
+      "max_distance": 0.105
+    },
+    "g401_official_cq_cost_second": {
+      "region": [
+        0.17239583333333333,
+        0.762962962962963,
+        0.2546875,
+        0.8342592592592593
+      ],
+      "template": "ui/stage401/g401_official_cq_cost_second.png",
+      "max_distance": 0.105
+    },
+    "g401_official_d2_dim_first": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.15833333333333333,
+        0.8296296296296296
+      ],
+      "template": "ui/stage401/g401_official_d2_dim_first.png",
+      "max_distance": 0.105
+    },
+    "g401_official_daqiao_defeated": {
+      "region": [
+        0.875,
+        0.2564814814814815,
+        0.9875,
+        0.5037037037037037
+      ],
+      "template": "ui/stage401/g401_official_daqiao_defeated.png",
+      "max_distance": 0.105
+    },
+    "g401_official_daqiao_dying": {
+      "region": [
+        0.9109375,
+        0.3055555555555556,
+        0.9447916666666667,
+        0.40370370370370373
+      ],
+      "template": "ui/stage401/g401_official_daqiao_dying.png",
+      "max_distance": 0.105
+    },
+    "g401_official_daqiao_loan_selected": {
+      "region": [
+        0.865625,
+        0.5037037037037037,
+        0.9973958333333334,
+        0.5444444444444444
+      ],
+      "template": "ui/stage401/g401_official_daqiao_loan_selected.png",
+      "max_distance": 0.1
+    },
+    "g401_official_daqiao_slash_selected": {
+      "region": [
+        0.8609375,
+        0.524074074074074,
+        0.9973958333333334,
+        0.5509259259259259
+      ],
+      "template": "ui/stage401/g401_official_daqiao_slash_selected.png",
+      "max_distance": 0.105
+    },
+    "g401_official_gift_jiyuan_label": {
+      "region": [
+        0.4046875,
+        0.7212962962962963,
+        0.59375,
+        0.7444444444444445
+      ],
+      "template": "ui/stage401/g401_official_gift_jiyuan_label.png",
+      "max_distance": 0.105
+    },
+    "g401_official_h2_fire_raised": {
+      "region": [
+        0.17447916666666666,
+        0.7462962962962963,
+        0.2546875,
+        0.8138888888888889
+      ],
+      "template": "ui/stage401/g401_official_h2_fire_raised.png",
+      "max_distance": 0.11
+    },
+    "g401_official_h2_fire_second": {
+      "region": [
+        0.17239583333333333,
+        0.7620370370370371,
+        0.2557291666666667,
+        0.8333333333333334
+      ],
+      "template": "ui/stage401/g401_official_h2_fire_second.png",
+      "max_distance": 0.105
+    },
+    "g401_official_h7_wuzhong_second": {
+      "region": [
+        0.17291666666666666,
+        0.7620370370370371,
+        0.2578125,
+        0.837037037037037
+      ],
+      "template": "ui/stage401/g401_official_h7_wuzhong_second.png",
+      "max_distance": 0.11
+    },
+    "g401_official_h8_wuzhong_second": {
+      "region": [
+        0.17291666666666666,
+        0.762962962962963,
+        0.25677083333333334,
+        0.8342592592592593
+      ],
+      "template": "ui/stage401/g401_official_h8_wuzhong_second.png",
+      "max_distance": 0.105
+    },
+    "g401_official_h9_wuzhong_third": {
+      "region": [
+        0.2708333333333333,
+        0.7592592592592593,
+        0.3546875,
+        0.8361111111111111
+      ],
+      "template": "ui/stage401/g401_official_h9_wuzhong_third.png",
+      "max_distance": 0.1
+    },
+    "g401_official_ha_arrows_second": {
+      "region": [
+        0.17291666666666666,
+        0.7601851851851852,
+        0.25677083333333334,
+        0.8342592592592593
+      ],
+      "template": "ui/stage401/g401_official_ha_arrows_second.png",
+      "max_distance": 0.1
+    },
+    "g401_official_hj_wuzhong_second": {
+      "region": [
+        0.17291666666666666,
+        0.7592592592592593,
+        0.2578125,
+        0.8342592592592593
+      ],
+      "template": "ui/stage401/g401_official_hj_wuzhong_second.png",
+      "max_distance": 0.106
+    },
+    "g401_official_jiyuan_daqiao_label": {
+      "region": [
+        0.40520833333333334,
+        0.7212962962962963,
+        0.59375,
+        0.7435185185185185
+      ],
+      "template": "ui/stage401/g401_official_jiyuan_daqiao_label.png",
+      "max_distance": 0.105
+    },
+    "g401_official_jiyuan_sunhao_label": {
+      "region": [
+        0.4046875,
+        0.7212962962962963,
+        0.59375,
+        0.7444444444444445
+      ],
+      "template": "ui/stage401/g401_official_jiyuan_sunhao_label.png",
+      "max_distance": 0.106
+    },
+    "g401_official_jiyuan_zhangrang_label": {
+      "region": [
+        0.40572916666666664,
+        0.7212962962962963,
+        0.5932291666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_official_jiyuan_zhangrang_label.png",
+      "max_distance": 0.11
+    },
+    "g401_official_right_daqiao_glow": {
+      "region": [
+        0.859375,
+        0.5055555555555555,
+        0.9973958333333334,
+        0.5324074074074074
+      ],
+      "selected_glow": 0.14
+    },
+    "g401_official_s8_slash_raised": {
+      "region": [
+        0.17395833333333333,
+        0.7462962962962963,
+        0.253125,
+        0.8138888888888889
+      ],
+      "template": "ui/stage401/g401_official_s8_slash_raised.png",
+      "max_distance": 0.11
+    },
+    "g401_official_s8_slash_second": {
+      "region": [
+        0.17239583333333333,
+        0.7592592592592593,
+        0.25625,
+        0.8342592592592593
+      ],
+      "template": "ui/stage401/g401_official_s8_slash_second.png",
+      "max_distance": 0.1
+    },
+    "g401_official_sk_nanman_second": {
+      "region": [
+        0.1734375,
+        0.762962962962963,
+        0.25729166666666664,
+        0.8342592592592593
+      ],
+      "template": "ui/stage401/g401_official_sk_nanman_second.png",
+      "max_distance": 0.1
+    },
+    "g401_official_spade9_deck_bottom": {
+      "region": [
+        0.07447916666666667,
+        0.7425925925925926,
+        0.1609375,
+        0.8203703703703704
+      ],
+      "template": "ui/stage401/g401_official_spade9_deck_bottom.png",
+      "max_distance": 0.1
+    },
+    "g401_official_sunhao_dying": {
+      "region": [
+        0.48072916666666665,
+        0.11018518518518519,
+        0.5140625,
+        0.21574074074074073
+      ],
+      "template": "ui/stage401/g401_official_sunhao_dying.png",
+      "max_distance": 0.105
+    },
+    "g401_official_sunhao_glow": {
+      "region": [
+        0.42916666666666664,
+        0.33425925925925926,
+        0.5708333333333333,
+        0.35648148148148145
+      ],
+      "selected_glow": 0.15
+    },
+    "g401_official_taoluan_payment_d6": {
+      "region": [
+        0.17239583333333333,
+        0.7611111111111111,
+        0.25729166666666664,
+        0.8342592592592593
+      ],
+      "template": "ui/stage401/g401_official_taoluan_payment_d6.png",
+      "max_distance": 0.1
+    },
+    "g401_official_zhangrang_dying": {
+      "region": [
+        0.08958333333333333,
+        0.30185185185185187,
+        0.12135416666666667,
+        0.4
+      ],
+      "template": "ui/stage401/g401_official_zhangrang_dying.png",
+      "max_distance": 0.105
+    },
+    "g401_spade8_slash": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage401/g401_spade8_slash_source.png",
+      "max_distance": 0.085
+    },
+    "g401_spade8_slash_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage401/g401_spade8_slash_raised_source.png",
+      "max_distance": 0.085
+    },
+    "g401_spade8_slash_raised_and_targeted": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage401/g401_spade8_slash_raised_and_targeted_source.png",
+      "max_distance": 0.085
+    },
+    "g401_sunhao_dying_after_arrows": {
+      "region": [
+        0.32135416666666666,
+        0.7083333333333334,
+        0.6859375,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_sunhao_dying_after_arrows.png",
+      "max_distance": 0.078
+    },
+    "g401_sunhao_final_dying": {
+      "region": [
+        0.3182291666666667,
+        0.7083333333333334,
+        0.6875,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_sunhao_final_dying.png",
+      "max_distance": 0.078
+    },
+    "g401_sunhao_fire_selected": {
+      "region": [
+        0.4296875,
+        0.03888888888888889,
+        0.44427083333333334,
+        0.32314814814814813
+      ],
+      "template": "ui/stage401/g401_sunhao_fire_selected.png",
+      "max_distance": 0.063
+    },
+    "g401_sunhao_jiyuan_after_arrows": {
+      "region": [
+        0.38697916666666665,
+        0.7111111111111111,
+        0.6203125,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_sunhao_jiyuan_after_arrows.png",
+      "max_distance": 0.078
+    },
+    "g401_sunhao_jiyuan_after_fire": {
+      "region": [
+        0.3885416666666667,
+        0.7111111111111111,
+        0.6213541666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_sunhao_jiyuan_after_fire.png",
+      "max_distance": 0.078
+    },
+    "g401_sunhao_reveals_club_a_crossbow": {
+      "region": [
+        0.496875,
+        0.375,
+        0.5791666666666667,
+        0.5675925925925925
+      ],
+      "template": "ui/stage401/g401_sunhao_reveals_club_a_crossbow.png",
+      "max_distance": 0.125
+    },
+    "g401_use_wuzhong_heart7": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_use_wuzhong_heart7.png",
+      "max_distance": 0.092
+    },
+    "g401_use_wuzhong_heart8": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_use_wuzhong_heart8.png",
+      "max_distance": 0.092
+    },
+    "g401_use_wuzhong_heart9": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_use_wuzhong_heart9.png",
+      "max_distance": 0.092
+    },
+    "g401_use_wuzhong_heart_j": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_use_wuzhong_heart_j.png",
+      "max_distance": 0.092
+    },
+    "g401_zhangrang_jiyuan": {
+      "region": [
+        0.3885416666666667,
+        0.7111111111111111,
+        0.6203125,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_zhangrang_jiyuan.png",
+      "max_distance": 0.078
+    },
+    "g401_zhangrang_jiyuan_confirm": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.5510416666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage401/g401_zhangrang_jiyuan_confirm.png",
+      "max_distance": 0.092
+    },
+    "g401_zhangrang_just_received_diamond6": {
+      "region": [
+        0.0078125,
+        0.24259259259259258,
+        0.11041666666666666,
+        0.5027777777777778
+      ],
+      "template": "ui/stage401/g401_zhangrang_just_received_diamond6.png",
+      "max_distance": 0.16
+    },
+    "g401_zhangrang_needs_one_peach": {
+      "region": [
+        0.31666666666666665,
+        0.7083333333333334,
+        0.684375,
+        0.7425925925925926
+      ],
+      "template": "ui/stage401/g401_zhangrang_needs_one_peach.png",
+      "max_distance": 0.078
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "张让滔乱时选择左项给张让1张牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g401_give_zhangrang_one_card",
+      "expect": [
+        "g401_do_not_deny_taoluan",
+        "g401_give_zhangrang_one_card"
+      ]
+    },
+    {
+      "label": "选择第二槽方块6杀交给张让",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_give_zhangrang_one_handcard",
+        "g401_diamond6_to_give"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g401_official_taoluan_payment_d6"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g401_diamond6_to_give_raised",
+          "g401_confirm_give_diamond6",
+          "g401_give_zhangrang_one_handcard"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认把方块6杀交给张让",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "确认急援给张让摸牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g401_first_jiyuan_offer",
+        "g401_zhangrang_just_received_diamond6",
+        "g401_confirm_first_jiyuan",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g401_official_jiyuan_zhangrang_label"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g401_official_d2_dim_first"
+        ]
+      ]
+    },
+    {
+      "label": "点第二槽黑色7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_black7_nanman"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g401_official_c7_nanman_second"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g401_black7_nanman_raised",
+          "g401_confirm_black7_nanman"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "大乔濒死时确认急援",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g401_first_daqiao_jiyuan",
+        "g401_black7_nanman_table",
+        "g401_first_daqiao_jiyuan_confirm",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g401_official_jiyuan_daqiao_label"
+        ]
+      ]
+    },
+    {
+      "label": "大乔求桃时取消，等待她自救",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_daqiao_first_dying",
+        "g401_cancel_first_daqiao_rescue",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "g401_official_daqiao_dying"
+        ]
+      ]
+    },
+    {
+      "label": "点右下机捷",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.80625,
+        0.8666666666666667
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_jijie_available"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g400_official_jijie_available"
+        ]
+      ]
+    },
+    {
+      "label": "确认发动机捷",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g401_jijie_yes_offer",
+        "g401_jijie_enable_yes",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g400_official_jijie_active"
+        ]
+      ]
+    },
+    {
+      "label": "点最右大乔，将牌堆底的黑桃9杀给她",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9244791666666666,
+        0.3537037037037037
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_jijie_aim",
+        "g401_bottom_spade8_for_jijie"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g401_official_spade9_deck_bottom"
+        ]
+      ]
+    },
+    {
+      "label": "机捷已选大乔，确定交付黑桃9杀",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g401_official_spade9_deck_bottom",
+        "g401_official_daqiao_loan_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g401_official_spade9_deck_bottom",
+          "g401_official_right_daqiao_glow"
+        ]
+      ]
+    },
+    {
+      "label": "机捷交牌后，确认大乔这次急援",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g401_official_gift_jiyuan_label"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g401_official_jiyuan_daqiao_label"
+        ]
+      ]
+    },
+    {
+      "label": "点第二槽红桃7无中生有",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_heart7_wuzhong"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g401_official_h7_wuzhong_second"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g401_heart7_wuzhong_raised",
+          "g401_use_wuzhong_heart7"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用红桃7无中生有",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "点第二槽黑色K南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_black_k_nanman"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g401_official_sk_nanman_second"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g401_black_k_nanman_raised",
+          "g401_confirm_black_k_nanman"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用黑色K南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "张让濒死时确认急援",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g401_zhangrang_jiyuan",
+        "g401_black_k_nanman_table",
+        "g401_zhangrang_jiyuan_confirm",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g401_official_jiyuan_zhangrang_label"
+        ]
+      ]
+    },
+    {
+      "label": "张让求桃时点取消，等其自动救援结算",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_zhangrang_needs_one_peach",
+        "g401_cancel_zhangrang_rescue",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "g401_official_zhangrang_dying"
+        ]
+      ]
+    },
+    {
+      "label": "点第二槽红桃8无中生有",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_heart8_wuzhong"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g401_official_h8_wuzhong_second"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g401_heart8_wuzhong_raised",
+          "g401_use_wuzhong_heart8"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用红桃8无中生有",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "点第三槽红桃9无中生有",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_heart9_wuzhong"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g401_official_h9_wuzhong_third"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g401_heart9_wuzhong_raised",
+          "g401_use_wuzhong_heart9"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用红桃9无中生有",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "点第二槽新抽到的黑桃8杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_spade8_slash"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g401_official_s8_slash_second"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g401_spade8_slash_raised",
+          "g401_choose_spade8_target"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点最右大乔作为黑桃8杀目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9244791666666666,
+        0.3537037037037037
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_spade8_slash_raised",
+        "g401_choose_spade8_target"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g401_official_s8_slash_raised"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g401_official_right_daqiao_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对大乔出杀，等待流离转给孙皓",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g401_daqiao_slash_selected",
+        "g401_spade8_slash_raised_and_targeted",
+        "g401_confirm_spade8_target",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g401_official_daqiao_slash_selected"
+        ]
+      ]
+    },
+    {
+      "label": "点第二槽红桃A万箭齐发",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_heart_a_arrows"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g401_official_ha_arrows_second"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g401_heart_a_arrows_raised",
+          "g401_confirm_arrows"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认万箭齐发",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "万箭后大乔濒死时确认急援",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g401_daqiao_jiyuan_after_arrows",
+        "g401_heart_a_arrows_on_table_daqiao",
+        "g401_confirm_second_daqiao_jiyuan",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g401_official_jiyuan_daqiao_label"
+        ]
+      ]
+    },
+    {
+      "label": "万箭后大乔求桃时点取消",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_daqiao_second_dying",
+        "g401_cancel_second_daqiao_rescue",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "g401_official_daqiao_dying"
+        ]
+      ]
+    },
+    {
+      "label": "孙皓被万箭击倒时确认急援",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g401_sunhao_jiyuan_after_arrows",
+        "g401_daqiao_defeated",
+        "g401_heart_a_arrows_on_table_sunhao",
+        "g401_confirm_sunhao_arrows_jiyuan",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g401_official_jiyuan_sunhao_label",
+          "g401_official_daqiao_defeated"
+        ]
+      ]
+    },
+    {
+      "label": "孙皓第一次求桃时取消，等待其他角色救回",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_sunhao_dying_after_arrows",
+        "g401_daqiao_defeated",
+        "g401_cancel_first_sunhao_rescue",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "g401_official_sunhao_dying"
+        ]
+      ]
+    },
+    {
+      "label": "点第二槽红桃J无中生有",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_daqiao_defeated",
+        "g401_heart_j_wuzhong"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g401_official_hj_wuzhong_second"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g401_heart_j_wuzhong_raised",
+          "g401_use_wuzhong_heart_j"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用红桃J无中生有",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "点第二槽红桃2火攻",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_daqiao_defeated",
+        "g401_heart2_fire"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g401_official_h2_fire_second"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g401_heart2_fire_raised",
+          "g401_aim_fire_attack"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选正上孙皓作为火攻目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.503125,
+        0.1638888888888889
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_heart2_fire_raised",
+        "g401_aim_fire_attack"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g401_official_h2_fire_raised"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g401_official_sunhao_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对孙皓后确认火攻",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g401_sunhao_fire_selected",
+        "g401_heart2_fire_after_target",
+        "g401_begin_fire_at_sunhao",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g401_official_sunhao_glow"
+        ]
+      ]
+    },
+    {
+      "label": "孙皓展示梅花A诸葛连弩，点第二槽梅花Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_fire_discard_same_club",
+        "g401_sunhao_reveals_club_a_crossbow",
+        "g401_club_q_borrow_for_fire_discard"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g401_official_ca_crossbow_shown",
+          "g401_official_cq_cost_second"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g401_confirm_fire_discard_clubq",
+          "g401_club_q_borrow_raised_for_discard",
+          "g401_fire_discard_same_club",
+          "g401_sunhao_reveals_club_a_crossbow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃置同花色梅花Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "确认火攻后最后一次急援，孙皓摸到闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "g401_sunhao_jiyuan_after_fire",
+        "g401_fire_and_discard_after_overlay",
+        "g401_confirm_sunhao_jiyuan_after_fire",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g401_official_jiyuan_sunhao_label",
+          "g401_official_daqiao_defeated"
+        ]
+      ]
+    },
+    {
+      "label": "孙皓再次求桃时点取消，等待胜利",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g401_cancel_final_sunhao_rescue",
+      "expect": [
+        "battle_disabled_confirm",
+        "g401_sunhao_final_dying",
+        "g401_cancel_final_sunhao_rescue"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "g401_official_sunhao_dying",
+          "g401_cancel_final_sunhao_rescue"
+        ]
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

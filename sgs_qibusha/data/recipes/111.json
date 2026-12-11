@@ -1,0 +1,1337 @@
+{
+  "stage": 111,
+  "title": "整兵再战",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1iuX8BVEHd/?p=1",
+  "locators": {
+    "g111_club7_invasion_raised": {
+      "hand_template": "ui/stage111/club7_invasion_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g111_club7_invasion_ready": {
+      "hand_template": "ui/stage111/club7_invasion_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g111_diamond2_jink_raised": {
+      "region": [
+        0.6088541666666667,
+        0.7435185185185185,
+        0.69375,
+        0.8138888888888889
+      ],
+      "template": "ui/stage111/g111_diamond2_jink_raised_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g111_diamond6_slash": {
+      "region": [
+        0.6104166666666667,
+        0.7611111111111111,
+        0.64375,
+        0.8185185185185185
+      ],
+      "template": "ui/stage111/diamond6_slash.png",
+      "max_distance": 0.062
+    },
+    "g111_diamond6_slash_raised": {
+      "region": [
+        0.6104166666666667,
+        0.7444444444444445,
+        0.64375,
+        0.8018518518518518
+      ],
+      "template": "ui/stage111/diamond6_slash_raised.png",
+      "max_distance": 0.062
+    },
+    "g111_diamondq_fire_attack": {
+      "region": [
+        0.5651041666666666,
+        0.7611111111111111,
+        0.5984375,
+        0.8185185185185185
+      ],
+      "template": "ui/stage111/diamondq_fire_attack.png",
+      "max_distance": 0.062
+    },
+    "g111_diamondq_fire_attack_raised": {
+      "region": [
+        0.5651041666666666,
+        0.7444444444444445,
+        0.5984375,
+        0.8018518518518518
+      ],
+      "template": "ui/stage111/official_9f805bf94647af4a0cdc5c69.png",
+      "max_distance": 0.062,
+      "reference_capture": {
+        "run": "20261203_022302_61019b",
+        "frame": "19_fire_attack_self.png"
+      }
+    },
+    "g111_fire_discard_prompt": {
+      "region": [
+        0.3546875,
+        0.7111111111111111,
+        0.6114583333333333,
+        0.7351851851851852
+      ],
+      "template": "ui/stage111/fire_discard_prompt.png",
+      "max_distance": 0.069
+    },
+    "g111_fire_show_prompt": {
+      "region": [
+        0.3229166666666667,
+        0.712037037037037,
+        0.5989583333333334,
+        0.7361111111111112
+      ],
+      "template": "ui/stage111/fire_show_prompt.png",
+      "max_distance": 0.068
+    },
+    "g111_lvkai_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.08958333333333333,
+          0.2898148148148148,
+          0.128125,
+          0.39537037037037037
+        ]
+      }
+    },
+    "g111_lvkai_rescue": {
+      "region": [
+        0.3296875,
+        0.7129629629629629,
+        0.6005208333333333,
+        0.7361111111111112
+      ],
+      "template": "ui/stage111/lvkai_rescue.png",
+      "max_distance": 0.067
+    },
+    "g111_lvkai_selected": {
+      "region": [
+        0.09791666666666667,
+        0.3055555555555556,
+        0.10833333333333334,
+        0.4583333333333333
+      ],
+      "selected_glow": 0.072
+    },
+    "g111_lvkai_slash_response": {
+      "region": [
+        0.35260416666666666,
+        0.7166666666666667,
+        0.58125,
+        0.7444444444444445
+      ],
+      "template": "ui/stage111/official_4d3cb1a1e617b8f8351d577f.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_022302_61019b",
+        "frame": "00_respond_first_slash.png"
+      }
+    },
+    "g111_lvkai_unselected": {
+      "region": [
+        0.09791666666666667,
+        0.3055555555555556,
+        0.10833333333333334,
+        0.4583333333333333
+      ],
+      "unselected_glow": 0.072
+    },
+    "g111_menghuo_selected": {
+      "region": [
+        0.8515625,
+        0.7796296296296297,
+        0.8640625,
+        0.9416666666666667
+      ],
+      "selected_glow": 0.075
+    },
+    "g111_menghuo_unselected": {
+      "region": [
+        0.8515625,
+        0.7796296296296297,
+        0.8640625,
+        0.9416666666666667
+      ],
+      "unselected_glow": 0.075
+    },
+    "g111_native_draw_phase_prompt": {
+      "region": [
+        0.008854166666666666,
+        0.5833333333333334,
+        0.07552083333333333,
+        0.6287037037037037
+      ],
+      "template": "ui/stage111/official_bc8b4cf861eba3a952e37750.png",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "20261203_022302_61019b",
+        "frame": "02_decline_zaiqi.png"
+      }
+    },
+    "g111_native_fire_discard_prompt": {
+      "region": [
+        0.28229166666666666,
+        0.7138888888888889,
+        0.5208333333333334,
+        0.7462962962962963
+      ],
+      "template": "ui/stage111/official_e5cf445e5f6a20d49696e2a2.png",
+      "max_distance": 0.08,
+      "reference_capture": {
+        "run": "20261203_022302_61019b",
+        "frame": "23_select_discard_sword.png"
+      }
+    },
+    "g111_native_fire_show_prompt": {
+      "region": [
+        0.48020833333333335,
+        0.7138888888888889,
+        0.684375,
+        0.7462962962962963
+      ],
+      "template": "ui/stage111/official_d68f41e6a97b1fd42262d5c2.png",
+      "max_distance": 0.08,
+      "reference_capture": {
+        "run": "20261203_022302_61019b",
+        "frame": "21_select_show_sword.png"
+      }
+    },
+    "g111_revealed_spade2_sword": {
+      "region": [
+        0.44895833333333335,
+        0.39444444444444443,
+        0.5104166666666666,
+        0.4546296296296296
+      ],
+      "template": "ui/stage111/revealed_spade2_sword.png",
+      "max_distance": 0.071
+    },
+    "g111_silver_lion": {
+      "region": [
+        0.2708333333333333,
+        0.7611111111111111,
+        0.30416666666666664,
+        0.8185185185185185
+      ],
+      "template": "ui/stage111/silver_lion.png",
+      "max_distance": 0.062
+    },
+    "g111_silver_lion_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7444444444444445,
+        0.30416666666666664,
+        0.8018518518518518
+      ],
+      "template": "ui/stage111/silver_lion_raised.png",
+      "max_distance": 0.062
+    },
+    "g111_slot_10_of_10_raised": {
+      "hand_slot_selected": {
+        "slot": 10,
+        "count": 10
+      }
+    },
+    "g111_slot_1_of_5_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 5
+      }
+    },
+    "g111_slot_1_of_5_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 5
+      }
+    },
+    "g111_slot_2_of_4_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g111_slot_2_of_7_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 7
+      }
+    },
+    "g111_slot_3_of_8_raised": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 8
+      }
+    },
+    "g111_slot_6_of_6_raised": {
+      "hand_slot_selected": {
+        "slot": 6,
+        "count": 6
+      }
+    },
+    "g111_slot_6_of_9_raised": {
+      "hand_slot_selected": {
+        "slot": 6,
+        "count": 9
+      }
+    },
+    "g111_slot_7_of_10_raised": {
+      "hand_slot_selected": {
+        "slot": 7,
+        "count": 10
+      }
+    },
+    "g111_slot_9_of_11_raised": {
+      "hand_slot_selected": {
+        "slot": 9,
+        "count": 11
+      }
+    },
+    "g111_spade2_double_sword_raised": {
+      "hand_template": "ui/stage111/spade2_double_sword_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g111_spadej_chain": {
+      "region": [
+        0.49375,
+        0.7611111111111111,
+        0.5270833333333333,
+        0.8185185185185185
+      ],
+      "template": "ui/stage111/spadej_chain.png",
+      "max_distance": 0.062
+    },
+    "g111_spadej_chain_raised": {
+      "region": [
+        0.49375,
+        0.7444444444444445,
+        0.5270833333333333,
+        0.8018518518518518
+      ],
+      "template": "ui/stage111/spadej_chain_raised.png",
+      "max_distance": 0.062
+    },
+    "g111_spadeq_chain": {
+      "region": [
+        0.5203125,
+        0.7611111111111111,
+        0.5536458333333333,
+        0.8185185185185185
+      ],
+      "template": "ui/stage111/spadeq_chain.png",
+      "max_distance": 0.062
+    },
+    "g111_spadeq_chain_raised": {
+      "region": [
+        0.5203125,
+        0.7444444444444445,
+        0.5536458333333333,
+        0.8018518518518518
+      ],
+      "template": "ui/stage111/spadeq_chain_raised.png",
+      "max_distance": 0.062
+    },
+    "g111_table_fire_attack": {
+      "region": [
+        0.46875,
+        0.38055555555555554,
+        0.5270833333333333,
+        0.43796296296296294
+      ],
+      "template": "ui/stage111/table_fire_attack.png",
+      "max_distance": 0.073
+    },
+    "g111_table_invasion": {
+      "region": [
+        0.46927083333333336,
+        0.3824074074074074,
+        0.5270833333333333,
+        0.4361111111111111
+      ],
+      "template": "ui/stage111/table_invasion.png",
+      "max_distance": 0.079
+    },
+    "g111_vine": {
+      "region": [
+        0.17239583333333333,
+        0.7611111111111111,
+        0.20572916666666666,
+        0.8185185185185185
+      ],
+      "template": "ui/stage111/vine.png",
+      "max_distance": 0.062
+    },
+    "g111_vine_raised": {
+      "region": [
+        0.17239583333333333,
+        0.7444444444444445,
+        0.20572916666666666,
+        0.8018518518518518
+      ],
+      "template": "ui/stage111/vine_raised.png",
+      "max_distance": 0.062
+    },
+    "g111_zaiqi_native_prompt": {
+      "region": [
+        0.13541666666666666,
+        0.7129629629629629,
+        0.29270833333333335,
+        0.7472222222222222
+      ],
+      "template": "ui/stage111/official_9fff2ea1386af66334f8f1d6.png",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "20261203_022302_61019b",
+        "frame": "02_decline_zaiqi.png"
+      }
+    },
+    "g111_zaiqi_prompt": {
+      "region": [
+        0.3307291666666667,
+        0.712037037037037,
+        0.6479166666666667,
+        0.7342592592592593
+      ],
+      "template": "ui/stage111/zaiqi_prompt.png",
+      "max_distance": 0.066
+    },
+    "g111_zhaoyun_selected": {
+      "region": [
+        0.4276041666666667,
+        0.10185185185185185,
+        0.43802083333333336,
+        0.2361111111111111
+      ],
+      "selected_glow": 0.072
+    },
+    "g111_zhaoyun_unselected": {
+      "region": [
+        0.4276041666666667,
+        0.10185185185185185,
+        0.43802083333333336,
+        0.2361111111111111
+      ],
+      "unselected_glow": 0.072
+    },
+    "g111_zhuge_dead": {
+      "region": [
+        0.9270833333333334,
+        0.2351851851851852,
+        0.9994791666666667,
+        0.5037037037037037
+      ],
+      "template": "ui/stage111/zhuge_dead.png",
+      "max_distance": 0.077
+    },
+    "g111_zhuge_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.9083333333333333,
+          0.2935185185185185,
+          0.9479166666666666,
+          0.4009259259259259
+        ]
+      }
+    },
+    "g111_zhuge_rescue": {
+      "region": [
+        0.3296875,
+        0.7129629629629629,
+        0.6005208333333333,
+        0.7361111111111112
+      ],
+      "template": "ui/stage111/zhuge_rescue.png",
+      "max_distance": 0.067
+    },
+    "g111_zhuge_selected": {
+      "region": [
+        0.9239583333333333,
+        0.3055555555555556,
+        0.934375,
+        0.4583333333333333
+      ],
+      "selected_glow": 0.072
+    },
+    "g111_zhuge_slash_response": {
+      "region": [
+        0.3229166666666667,
+        0.712037037037037,
+        0.621875,
+        0.7361111111111112
+      ],
+      "template": "ui/stage111/zhuge_slash_response.png",
+      "max_distance": 0.067
+    },
+    "g111_zhuge_unselected": {
+      "region": [
+        0.9239583333333333,
+        0.3055555555555556,
+        0.934375,
+        0.4583333333333333
+      ],
+      "unselected_glow": 0.072
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage111/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_022302_61019b",
+        "frame": "02_decline_zaiqi.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "确认吕凯第一张杀的自动响应♦2闪",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g111_lvkai_slash_response",
+        "g111_slot_10_of_10_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g111_lvkai_slash_response",
+          "g111_diamond2_jink_raised"
+        ]
+      ]
+    },
+    {
+      "label": "图南后诸葛亮出杀，取消响应并承伤",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g111_zhuge_slash_response"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g111_zhuge_slash_response"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g111_native_draw_phase_prompt",
+          "g111_zaiqi_native_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g111_zaiqi_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取消再起，以正常方式摸牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g111_native_draw_phase_prompt",
+        "g111_zaiqi_native_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g111_native_draw_phase_prompt",
+          "g111_zaiqi_native_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g111_zaiqi_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g111_diamond6_slash"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选出摸到的♦6杀",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 9,
+        "count": 11
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g111_diamond6_slash"
+        ]
+      ]
+    },
+    {
+      "label": "选最右主公诸葛亮为杀的目标",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g111_slot_9_of_11_raised",
+        "g111_zhuge_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g111_diamond6_slash_raised",
+          "g111_zhuge_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g111_slot_9_of_11_raised",
+          "g111_zhuge_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g111_diamond6_slash_raised",
+          "g111_zhuge_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认用♦6杀攻击诸葛亮",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g111_slot_9_of_11_raised",
+        "g111_zhuge_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g111_diamond6_slash_raised",
+          "g111_zhuge_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选♠Q铁索连环",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 7,
+        "count": 10
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g111_spadeq_chain"
+        ]
+      ]
+    },
+    {
+      "label": "先选正上赵云横置",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g111_slot_7_of_10_raised",
+        "g111_zhaoyun_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g111_spadeq_chain_raised",
+          "g111_zhaoyun_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g111_slot_7_of_10_raised",
+          "g111_zhaoyun_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g111_spadeq_chain_raised",
+          "g111_zhaoyun_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选最左吕凯横置",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g111_slot_7_of_10_raised",
+        "g111_zhaoyun_selected",
+        "g111_lvkai_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g111_spadeq_chain_raised",
+          "g111_zhaoyun_selected",
+          "g111_lvkai_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g111_slot_7_of_10_raised",
+          "g111_zhaoyun_selected",
+          "g111_lvkai_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g111_spadeq_chain_raised",
+          "g111_zhaoyun_selected",
+          "g111_lvkai_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认横置赵云和吕凯",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g111_slot_7_of_10_raised",
+        "g111_zhaoyun_selected",
+        "g111_lvkai_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g111_spadeq_chain_raised",
+          "g111_zhaoyun_selected",
+          "g111_lvkai_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择♠J铁索连环",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 6,
+        "count": 9
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g111_spadej_chain"
+        ]
+      ]
+    },
+    {
+      "label": "这次先横置最右诸葛亮",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g111_slot_6_of_9_raised",
+        "g111_zhuge_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g111_spadej_chain_raised",
+          "g111_zhuge_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g111_slot_6_of_9_raised",
+          "g111_zhuge_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g111_spadej_chain_raised",
+          "g111_zhuge_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选孟获自己横置",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g111_slot_6_of_9_raised",
+        "g111_zhuge_selected",
+        "g111_menghuo_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g111_spadej_chain_raised",
+          "g111_zhuge_selected",
+          "g111_menghuo_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g111_slot_6_of_9_raised",
+          "g111_zhuge_selected",
+          "g111_menghuo_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g111_spadej_chain_raised",
+          "g111_zhuge_selected",
+          "g111_menghuo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认横置诸葛亮和孟获",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g111_slot_6_of_9_raised",
+        "g111_zhuge_selected",
+        "g111_menghuo_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g111_spadej_chain_raised",
+          "g111_zhuge_selected",
+          "g111_menghuo_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选♣A白银狮子",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 3,
+        "count": 8
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g111_silver_lion"
+        ]
+      ]
+    },
+    {
+      "label": "先装备♣A白银狮子",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g111_slot_3_of_8_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g111_silver_lion_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选♣2藤甲替换白银狮子",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 2,
+        "count": 7
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g111_vine"
+        ]
+      ]
+    },
+    {
+      "label": "装上藤甲并等待白银狮子回复1体力",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g111_slot_2_of_7_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g111_vine_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选♦Q火攻",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 6,
+        "count": 6
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g111_diamondq_fire_attack"
+        ]
+      ]
+    },
+    {
+      "label": "把火攻指定自己",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g111_slot_6_of_6_raised",
+        "g111_menghuo_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g111_diamondq_fire_attack_raised",
+          "g111_menghuo_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g111_slot_6_of_6_raised",
+          "g111_menghuo_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g111_diamondq_fire_attack_raised",
+          "g111_menghuo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认火攻自己，进入展示手牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g111_slot_6_of_6_raised",
+        "g111_menghuo_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g111_diamondq_fire_attack_raised",
+          "g111_menghuo_selected"
+        ]
+      ]
+    },
+    {
+      "label": "在展示窗口改选♠2雌雄双股剑",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 1,
+        "count": 5
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g111_native_fire_show_prompt",
+        "g111_slot_1_of_5_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g111_fire_show_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g111_fire_show_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g111_native_fire_show_prompt",
+          "g111_slot_1_of_5_raised"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g111_fire_show_prompt",
+          "g111_slot_1_of_5_raised"
+        ],
+        [
+          "battle_active_confirm",
+          "g111_fire_show_prompt",
+          "g111_spade2_double_sword_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认展示♠2雌雄双股剑",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g111_native_fire_show_prompt",
+        "g111_slot_1_of_5_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g111_fire_show_prompt",
+          "g111_slot_1_of_5_raised"
+        ],
+        [
+          "battle_active_confirm",
+          "g111_fire_show_prompt",
+          "g111_spade2_double_sword_raised"
+        ]
+      ]
+    },
+    {
+      "label": "弃牌提示中重新选同一张♠2雌雄双股剑",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 1,
+        "count": 5
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g111_native_fire_discard_prompt",
+        "g111_slot_1_of_5_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g111_fire_discard_prompt",
+          "g111_revealed_spade2_sword"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g111_fire_discard_prompt",
+          "g111_revealed_spade2_sword"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g111_native_fire_discard_prompt",
+          "g111_slot_1_of_5_raised"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g111_fire_discard_prompt",
+          "g111_slot_1_of_5_raised"
+        ],
+        [
+          "battle_active_confirm",
+          "g111_fire_discard_prompt",
+          "g111_spade2_double_sword_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃♠2雌雄双股剑，等火伤传导",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g111_native_fire_discard_prompt",
+        "g111_slot_1_of_5_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g111_fire_discard_prompt",
+          "g111_slot_1_of_5_raised"
+        ],
+        [
+          "battle_active_confirm",
+          "g111_fire_discard_prompt",
+          "g111_spade2_double_sword_raised"
+        ]
+      ]
+    },
+    {
+      "label": "吕凯求桃时取消，等诸葛亮交掉最后一张桃",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g111_lvkai_dying_response",
+        "g111_table_fire_attack"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g111_lvkai_rescue",
+          "g111_table_fire_attack"
+        ],
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g111_lvkai_rescue",
+          "g111_table_fire_attack"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g111_club7_invasion_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择♣7南蛮入侵",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g111_club7_invasion_ready"
+        ]
+      ]
+    },
+    {
+      "label": "确认使用南蛮入侵",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g111_slot_2_of_4_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g111_club7_invasion_raised"
+        ]
+      ]
+    },
+    {
+      "label": "取消诸葛亮求桃并等胜利",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g111_zhuge_dying_response",
+        "g111_table_invasion"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g111_zhuge_rescue",
+          "g111_table_invasion"
+        ],
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g111_zhuge_rescue",
+          "g111_table_invasion"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g111_zhuge_dead"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g111_club7_invasion_raised",
+    "g111_club7_invasion_ready",
+    "g111_spade2_double_sword_raised"
+  ]
+}

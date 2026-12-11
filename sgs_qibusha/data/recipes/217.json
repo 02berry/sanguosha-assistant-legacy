@@ -1,0 +1,727 @@
+{
+  "stage": 217,
+  "title": "千里良驹",
+  "source": "https://www.bilibili.com/video/BV1bQXYB3ENX/?p=7",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g217_borrow_cq_discard_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7574074074074074,
+        0.346875,
+        0.8388888888888889
+      ],
+      "template": "ui/stage217/g217_borrow_cq_discard_raised.png",
+      "max_distance": 0.07
+    },
+    "g217_borrow_cq_discard_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/stage217/g217_borrow_cq_discard_ready.png",
+      "max_distance": 0.07
+    },
+    "g217_borrow_cq_show_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7555555555555555,
+        0.346875,
+        0.8361111111111111
+      ],
+      "template": "ui/stage217/g217_borrow_cq_show_raised.png",
+      "max_distance": 0.07
+    },
+    "g217_borrow_cq_show_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/stage217/g217_borrow_cq_show_ready.png",
+      "max_distance": 0.07
+    },
+    "g217_caoxiu_chain_available": {
+      "region": [
+        0.8697916666666666,
+        0.6953703703703704,
+        0.9848958333333333,
+        0.8638888888888889
+      ],
+      "template": "ui/stage217/g217_caoxiu_chain_available_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g217_caoxiu_chain_selected": {
+      "region": [
+        0.8869791666666667,
+        0.9555555555555556,
+        0.9838541666666667,
+        0.9944444444444445
+      ],
+      "template": "ui/stage217/g217_caoxiu_chain_selected.png",
+      "max_distance": 0.084
+    },
+    "g217_caoxiu_chain_selected_live0614d": {
+      "region": [
+        0.853125,
+        0.8759259259259259,
+        0.9984375,
+        0.9990740740740741
+      ],
+      "template": "ui/stage217/g217_caoxiu_chain_selected_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g217_caoxiu_fire_selected": {
+      "region": [
+        0.8828125,
+        0.9555555555555556,
+        0.9838541666666667,
+        0.9944444444444445
+      ],
+      "template": "ui/stage217/g217_caoxiu_fire_selected.png",
+      "max_distance": 0.095
+    },
+    "g217_chain_choose_targets": {
+      "region": [
+        0.2765625,
+        0.7166666666666667,
+        0.5458333333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage213/g213_iron_chain_prompt_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g217_chain_sj_raised": {
+      "region": [
+        0.36875,
+        0.7555555555555555,
+        0.4453125,
+        0.8361111111111111
+      ],
+      "template": "ui/stage217/g217_chain_sj_raised.png",
+      "max_distance": 0.07
+    },
+    "g217_chain_sj_ready": {
+      "region": [
+        0.36875,
+        0.7685185185185185,
+        0.4453125,
+        0.8490740740740741
+      ],
+      "template": "ui/stage217/g217_chain_sj_ready.png",
+      "max_distance": 0.07
+    },
+    "g217_fire_discard": {
+      "region": [
+        0.2833333333333333,
+        0.7083333333333334,
+        0.7473958333333334,
+        0.7296296296296296
+      ],
+      "template": "ui/stage217/g217_fire_discard.png",
+      "max_distance": 0.073
+    },
+    "g217_fire_heart2": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/stage217/g217_fire_heart2.png",
+      "max_distance": 0.07
+    },
+    "g217_fire_heart2_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7555555555555555,
+        0.24895833333333334,
+        0.8361111111111111
+      ],
+      "template": "ui/stage217/g217_fire_heart2_raised.png",
+      "max_distance": 0.07
+    },
+    "g217_fire_show": {
+      "region": [
+        0.2833333333333333,
+        0.7083333333333334,
+        0.7473958333333334,
+        0.7296296296296296
+      ],
+      "template": "ui/stage217/g217_fire_show.png",
+      "max_distance": 0.073
+    },
+    "g217_snatch_panel": {
+      "region": [
+        0.42239583333333336,
+        0.13055555555555556,
+        0.5817708333333333,
+        0.20555555555555555
+      ],
+      "template": "ui/stage217/g217_snatch_panel.png",
+      "max_distance": 0.09
+    },
+    "g217_snatch_s3": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/stage217/g217_snatch_s3.png",
+      "max_distance": 0.07
+    },
+    "g217_snatch_s3_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7555555555555555,
+        0.15052083333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage217/g217_snatch_s3_raised.png",
+      "max_distance": 0.07
+    },
+    "g217_snatch_target": {
+      "region": [
+        0.32708333333333334,
+        0.7083333333333334,
+        0.7182291666666667,
+        0.7296296296296296
+      ],
+      "template": "ui/stage217/g217_snatch_target.png",
+      "max_distance": 0.073
+    },
+    "g217_sunquan_chain_available": {
+      "region": [
+        0.4390625,
+        0.032407407407407406,
+        0.5494791666666666,
+        0.1574074074074074
+      ],
+      "template": "ui/stage217/g217_sunquan_chain_available_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g217_sunquan_chain_selected": {
+      "region": [
+        0.46197916666666666,
+        0.29907407407407405,
+        0.5380208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage217/g217_sunquan_chain_selected.png",
+      "max_distance": 0.069
+    },
+    "g217_sunquan_chain_selected_live0614d": {
+      "region": [
+        0.425,
+        0.26944444444444443,
+        0.5786458333333333,
+        0.36574074074074076
+      ],
+      "template": "ui/stage217/g217_sunquan_chain_selected_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g217_sunquan_chain_selected_step2_0231": {
+      "region": [
+        0.428125,
+        0.30185185185185187,
+        0.5708333333333333,
+        0.3574074074074074
+      ],
+      "template": "ui/stage217/g217_sunquan_chain_selected_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g217_sunquan_chained": {
+      "region": [
+        0.43854166666666666,
+        0.1037037037037037,
+        0.5671875,
+        0.21574074074074073
+      ],
+      "template": "ui/stage217/g217_sunquan_chained.png",
+      "max_distance": 0.12
+    },
+    "g217_sunquan_d2_jink": {
+      "region": [
+        0.1234375,
+        0.23425925925925925,
+        0.20833333333333334,
+        0.41388888888888886
+      ],
+      "template": "ui/stage217/g217_sunquan_d2_jink.png",
+      "max_distance": 0.075
+    },
+    "g217_sunquan_dying": {
+      "region": [
+        0.3651041666666667,
+        0.7083333333333334,
+        0.6286458333333333,
+        0.7296296296296296
+      ],
+      "template": "ui/stage217/g217_sunquan_dying.png",
+      "max_distance": 0.073
+    },
+    "g217_sunquan_horse_preserved": {
+      "region": [
+        0.3328125,
+        0.48703703703703705,
+        0.41770833333333335,
+        0.6537037037037037
+      ],
+      "template": "ui/stage217/g217_sunquan_horse_preserved.png",
+      "max_distance": 0.085
+    },
+    "g217_sunquan_slash_selected": {
+      "region": [
+        0.46197916666666666,
+        0.29907407407407405,
+        0.5380208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage217/g217_sunquan_slash_selected.png",
+      "max_distance": 0.069
+    },
+    "g217_sunquan_snatch_selected": {
+      "region": [
+        0.46197916666666666,
+        0.29907407407407405,
+        0.5380208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage217/g217_sunquan_snatch_selected.png",
+      "max_distance": 0.069
+    },
+    "g217_thunder_s4_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.15052083333333333,
+        0.8388888888888889
+      ],
+      "template": "ui/stage217/g217_thunder_s4_raised.png",
+      "max_distance": 0.07
+    },
+    "g217_thunder_s4_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/stage217/g217_thunder_s4_ready.png",
+      "max_distance": 0.07
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g217_native_fire_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g217_native_caoxiu_selected": {
+      "region": [
+        0.884375,
+        0.9814814814814815,
+        0.9854166666666667,
+        0.9962962962962963
+      ],
+      "selected_glow": 0.12
+    },
+    "g217_native_caoxiu_unselected": {
+      "region": [
+        0.884375,
+        0.9814814814814815,
+        0.9854166666666667,
+        0.9962962962962963
+      ],
+      "unselected_glow": 0.12
+    },
+    "g217_native_sunquan_unselected": {
+      "region": [
+        0.459375,
+        0.32314814814814813,
+        0.5442708333333334,
+        0.3388888888888889
+      ],
+      "unselected_glow": 0.12
+    },
+    "packed_unique_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "packed_unique_picker_first_full": {
+      "region": [
+        0.12864583333333332,
+        0.25,
+        0.21458333333333332,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.6
+    },
+    "packed_unique_picker_second_empty": {
+      "region": [
+        0.23020833333333332,
+        0.25,
+        0.31614583333333335,
+        0.2916666666666667
+      ],
+      "max_brightness": 0.48
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择第四槽黑桃J铁索连环",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g217_chain_sj_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g217_chain_sj_ready"
+      ]
+    },
+    {
+      "label": "铁索第一目标选择正上孙权",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g217_sunquan_chain_available",
+      "expect": [
+        "battle_disabled_confirm",
+        "g217_chain_sj_raised",
+        "g217_chain_choose_targets",
+        "g217_sunquan_chain_available"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g217_chain_sj_raised",
+        "g217_sunquan_chain_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "已选孙权，再选择右下曹休本人",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g217_caoxiu_chain_available",
+      "expect": [
+        "battle_active_confirm",
+        "g217_chain_sj_raised",
+        "g217_sunquan_chain_selected",
+        "g217_caoxiu_chain_available"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g217_chain_sj_raised",
+          "g217_sunquan_chain_selected_step2_0231",
+          "g217_caoxiu_chain_available"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g217_chain_sj_raised",
+        "g217_sunquan_chain_selected",
+        "g217_caoxiu_chain_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "两名目标的边框均已选中，确认铁索连环",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g217_chain_sj_raised",
+        "g217_sunquan_chain_selected",
+        "g217_caoxiu_chain_selected",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g217_chain_sj_raised",
+          "g217_sunquan_chain_selected_live0614d",
+          "g217_caoxiu_chain_selected_live0614d",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "孙权已处于连环，选择红桃2火攻",
+      "timeout": 15,
+      "settle": 0,
+      "tap": "g217_fire_heart2",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g217_sunquan_chained",
+        "g217_fire_heart2"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g217_native_fire_raised",
+          "g217_native_caoxiu_unselected",
+          "battle_active_confirm"
+        ],
+        [
+          "battle_countdown",
+          "g217_native_fire_raised",
+          "g217_native_caoxiu_unselected",
+          "battle_disabled_confirm"
+        ],
+        [
+          "battle_countdown",
+          "g217_native_fire_raised",
+          "g217_native_caoxiu_selected",
+          "g217_native_sunquan_unselected",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "2/4 火攻已抬起，未选中自己时点击右下曹休",
+      "tap": [
+        0.9296875,
+        0.8611111111111112
+      ],
+      "expect": [
+        "battle_countdown",
+        "g217_native_fire_raised",
+        "g217_native_caoxiu_unselected",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "g217_native_fire_raised",
+          "g217_native_caoxiu_unselected",
+          "battle_disabled_confirm"
+        ]
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "g217_native_fire_raised",
+        "g217_native_caoxiu_selected",
+        "g217_native_sunquan_unselected",
+        "battle_active_confirm"
+      ],
+      "prefer_skip": true,
+      "settle": 0,
+      "timeout": 12
+    },
+    {
+      "label": "核对只选中曹休本人，确认自火攻",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "g217_native_fire_raised",
+        "g217_native_caoxiu_selected",
+        "g217_native_sunquan_unselected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "火攻展示阶段选择第三槽梅花Q借刀杀人",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g217_borrow_cq_show_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g217_fire_show",
+        "g217_borrow_cq_show_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g217_borrow_cq_show_raised",
+        "g217_fire_show"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认展示梅花Q借刀杀人",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g217_fire_show",
+        "g217_borrow_cq_show_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "同花色弃牌阶段选择第三槽梅花Q借刀杀人",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g217_borrow_cq_discard_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g217_fire_discard",
+        "g217_borrow_cq_discard_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g217_borrow_cq_discard_raised",
+        "g217_fire_discard"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃置已抬起的梅花Q借刀杀人",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g217_fire_discard",
+        "g217_borrow_cq_discard_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "火攻传导后选黑桃3顺手牵羊",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g217_snatch_s3",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g217_snatch_s3"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g217_snatch_s3_raised",
+        "g217_sunquan_snatch_selected",
+        "g217_snatch_target"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "孙权已自动选中，确认顺手牵羊",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g217_snatch_s3_raised",
+        "g217_sunquan_snatch_selected",
+        "g217_snatch_target",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "只取上排唯一方块2闪，保留装备区爪黄飞电",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g217_sunquan_d2_jink",
+      "expect": [
+        "g217_snatch_panel",
+        "g217_sunquan_horse_preserved",
+        "g217_sunquan_d2_jink"
+      ]
+    },
+    {
+      "label": "取得闪后选择第一槽黑桃4雷杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g217_thunder_s4_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g217_thunder_s4_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g217_thunder_s4_raised",
+        "g217_sunquan_slash_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "孙权已经自动选中，确认黑桃4雷杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g217_thunder_s4_raised",
+        "g217_sunquan_slash_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "孙权濒死时取消救援",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g217_sunquan_dying",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

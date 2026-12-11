@@ -1,0 +1,653 @@
+{
+  "stage": 282,
+  "title": "远征辽东",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=82",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g282_borrow_raised": {
+      "region": [
+        0.16770833333333332,
+        0.7305555555555555,
+        0.25416666666666665,
+        0.8925925925925926
+      ],
+      "template": "ui/stage282/borrow_raised.png",
+      "max_distance": 0.067
+    },
+    "g282_borrow_raised_live0614g": {
+      "region": [
+        0.171875,
+        0.7444444444444445,
+        0.26614583333333336,
+        0.8407407407407408
+      ],
+      "template": "ui/stage282/g282_borrow_raised_live0614g.png",
+      "max_distance": 0.084
+    },
+    "g282_borrow_raised_self": {
+      "region": [
+        0.16770833333333332,
+        0.7305555555555555,
+        0.25416666666666665,
+        0.8925925925925926
+      ],
+      "template": "ui/stage282/borrow_raised_self.png",
+      "max_distance": 0.067
+    },
+    "g282_borrow_ready": {
+      "region": [
+        0.17239583333333333,
+        0.7638888888888888,
+        0.26145833333333335,
+        0.8296296296296296
+      ],
+      "template": "ui/stage282/g282_borrow_ready_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g282_borrow_two_target_prompt_live0614g": {
+      "region": [
+        0.171875,
+        0.7148148148148148,
+        0.8265625,
+        0.7462962962962963
+      ],
+      "template": "ui/stage282/g282_borrow_two_target_prompt_live0614g.png",
+      "max_distance": 0.084
+    },
+    "g282_caorui_can_chain": {
+      "region": [
+        0.27447916666666666,
+        0.046296296296296294,
+        0.37395833333333334,
+        0.2611111111111111
+      ],
+      "template": "ui/stage282/caorui_can_chain.png",
+      "max_distance": 0.067
+    },
+    "g282_caorui_chain_border": {
+      "region": [
+        0.26614583333333336,
+        0.27685185185185185,
+        0.39166666666666666,
+        0.32314814814814813
+      ],
+      "template": "ui/stage282/caorui_chain_border.png",
+      "max_distance": 0.07
+    },
+    "g282_caorui_chained": {
+      "region": [
+        0.2791666666666667,
+        0.07685185185185185,
+        0.37395833333333334,
+        0.26944444444444443
+      ],
+      "template": "ui/stage282/caorui_chained.png",
+      "max_distance": 0.11
+    },
+    "g282_caorui_dying": {
+      "region": [
+        0.2833333333333333,
+        0.06944444444444445,
+        0.37864583333333335,
+        0.2611111111111111
+      ],
+      "template": "ui/stage282/caorui_dying.png",
+      "max_distance": 0.13
+    },
+    "g282_caorui_rescue": {
+      "region": [
+        0.30052083333333335,
+        0.7,
+        0.7072916666666667,
+        0.7462962962962963
+      ],
+      "template": "ui/stage282/caorui_rescue.png",
+      "max_distance": 0.065
+    },
+    "g282_chain_raised": {
+      "region": [
+        0.0640625,
+        0.7388888888888889,
+        0.15052083333333333,
+        0.9
+      ],
+      "template": "ui/stage282/chain_raised.png",
+      "max_distance": 0.067
+    },
+    "g282_chain_ready": {
+      "region": [
+        0.0640625,
+        0.7842592592592592,
+        0.15052083333333333,
+        0.9537037037037037
+      ],
+      "template": "ui/stage282/chain_ready.png",
+      "max_distance": 0.067
+    },
+    "g282_diamond6_ready": {
+      "region": [
+        0.06822916666666666,
+        0.7768518518518519,
+        0.14583333333333334,
+        0.9388888888888889
+      ],
+      "template": "ui/stage282/diamond6_ready.png",
+      "max_distance": 0.067
+    },
+    "g282_fan_offer": {
+      "region": [
+        0.3265625,
+        0.6925925925925925,
+        0.703125,
+        0.7388888888888889
+      ],
+      "template": "ui/stage282/fan_offer.png",
+      "max_distance": 0.063
+    },
+    "g282_fan_panel": {
+      "region": [
+        0.13177083333333334,
+        0.5,
+        0.20989583333333334,
+        0.6768518518518518
+      ],
+      "template": "ui/stage282/fan_panel.png",
+      "max_distance": 0.075
+    },
+    "g282_native_3_3_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g282_native_3_3_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g282_fan_raised": {
+      "region": [
+        0.2760416666666667,
+        0.7388888888888889,
+        0.35833333333333334,
+        0.9074074074074074
+      ],
+      "template": "ui/stage282/fan_raised.png",
+      "max_distance": 0.067
+    },
+    "g282_fan_ready": {
+      "region": [
+        0.2760416666666667,
+        0.7768518518518519,
+        0.35833333333333334,
+        0.9537037037037037
+      ],
+      "template": "ui/stage282/fan_ready.png",
+      "max_distance": 0.067
+    },
+    "g282_feedback_offer": {
+      "region": [
+        0.3046875,
+        0.6925925925925925,
+        0.7203125,
+        0.7388888888888889
+      ],
+      "template": "ui/stage282/feedback_offer.png",
+      "max_distance": 0.06
+    },
+    "g282_feedback_title": {
+      "region": [
+        0.39166666666666666,
+        0.16944444444444445,
+        0.5947916666666667,
+        0.28425925925925927
+      ],
+      "template": "ui/stage282/feedback_title.png",
+      "max_distance": 0.075
+    },
+    "g282_gongsun_can_attack": {
+      "region": [
+        0.5776041666666667,
+        0.03888888888888889,
+        0.7067708333333333,
+        0.32685185185185184
+      ],
+      "template": "ui/stage282/g282_gongsun_can_attack_live0614g.png",
+      "max_distance": 0.084
+    },
+    "g282_gongsun_can_chain": {
+      "region": [
+        0.625,
+        0.07685185185185185,
+        0.7244791666666667,
+        0.26944444444444443
+      ],
+      "template": "ui/stage282/gongsun_can_chain.png",
+      "max_distance": 0.067
+    },
+    "g282_gongsun_chain_border": {
+      "region": [
+        0.6119791666666666,
+        0.27685185185185185,
+        0.7421875,
+        0.32314814814814813
+      ],
+      "template": "ui/stage282/gongsun_chain_border.png",
+      "max_distance": 0.07
+    },
+    "g282_gongsun_chained": {
+      "region": [
+        0.6296875,
+        0.07685185185185185,
+        0.7244791666666667,
+        0.26944444444444443
+      ],
+      "template": "ui/stage282/gongsun_chained.png",
+      "max_distance": 0.12
+    },
+    "g282_gongsun_dying": {
+      "region": [
+        0.6338541666666667,
+        0.06944444444444445,
+        0.7203125,
+        0.2611111111111111
+      ],
+      "template": "ui/stage282/gongsun_dying.png",
+      "max_distance": 0.13
+    },
+    "g282_gongsun_first_border": {
+      "region": [
+        0.6119791666666666,
+        0.2611111111111111,
+        0.7421875,
+        0.3074074074074074
+      ],
+      "template": "ui/stage282/gongsun_first_border.png",
+      "max_distance": 0.075
+    },
+    "g282_gongsun_rescue": {
+      "region": [
+        0.2921875,
+        0.7,
+        0.7072916666666667,
+        0.7462962962962963
+      ],
+      "template": "ui/stage282/gongsun_rescue.png",
+      "max_distance": 0.061
+    },
+    "g282_gongsun_slash_table": {
+      "region": [
+        0.5041666666666667,
+        0.46111111111111114,
+        0.5817708333333333,
+        0.5537037037037037
+      ],
+      "template": "ui/stage282/gongsun_slash_table.png",
+      "max_distance": 0.082
+    },
+    "g282_outcome": {
+      "region": [
+        0.546875,
+        0.24074074074074073,
+        0.8125,
+        0.3768518518518518
+      ],
+      "template": "ui/stage282/outcome.png",
+      "max_distance": 0.105
+    },
+    "g282_show_jink_prompt": {
+      "region": [
+        0.2921875,
+        0.7,
+        0.7114583333333333,
+        0.7462962962962963
+      ],
+      "template": "ui/stage282/show_jink_prompt.png",
+      "max_distance": 0.055
+    },
+    "g282_simayi_target_available": {
+      "region": [
+        0.8619791666666666,
+        0.7925925925925926,
+        0.965625,
+        0.9537037037037037
+      ],
+      "template": "ui/stage282/simayi_target_available.png",
+      "max_distance": 0.13
+    },
+    "g282_simayi_target_selected": {
+      "region": [
+        0.8489583333333334,
+        0.9611111111111111,
+        0.9828125,
+        0.9925925925925926
+      ],
+      "template": "ui/stage282/simayi_target_selected.png",
+      "max_distance": 0.085
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "点梅花Q借刀杀人",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g282_borrow_ready",
+      "expect": [
+        "battle_idle",
+        "g282_borrow_ready"
+      ]
+    },
+    {
+      "label": "借刀先选右上持武器的公孙渊",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g282_gongsun_can_attack",
+      "expect": [
+        "battle_disabled_confirm",
+        "g282_borrow_raised",
+        "g282_gongsun_can_attack"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g282_borrow_raised_live0614g",
+          "g282_gongsun_can_attack",
+          "g282_borrow_two_target_prompt_live0614g"
+        ]
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g282_borrow_raised_self",
+        "g282_gongsun_first_border"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "借刀再选界司马懿本人承受杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g282_simayi_target_available",
+      "expect": [
+        "battle_disabled_confirm",
+        "g282_borrow_raised_self",
+        "g282_gongsun_first_border",
+        "g282_simayi_target_available"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g282_borrow_raised_self",
+        "g282_gongsun_first_border",
+        "g282_simayi_target_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "公孙渊与界司马懿按钮均亮后确认借刀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g282_borrow_raised_self",
+        "g282_gongsun_first_border",
+        "g282_simayi_target_selected"
+      ]
+    },
+    {
+      "label": "借刀杀指向自己时取消出闪",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g282_show_jink_prompt",
+        "g282_gongsun_slash_table"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g282_feedback_offer"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "受伤后确认发动反馈",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g282_feedback_offer"
+      ],
+      "skip_if": [
+        "g282_feedback_title",
+        "g282_fan_panel"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "skill": "反馈",
+      "take": [{
+        "label": "反馈面板选第一格装备朱雀羽扇", "target": "公孙渊", "card": "方块A朱雀羽扇",
+        "picker_slot": {"area": "equipment", "slot": "weapon"},
+        "timeout": 12, "auxiliary": ["g282_feedback_title", "g282_fan_panel"]
+      }]
+    },
+    {
+      "label": "点方块A朱雀羽扇",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g282_native_3_3_ready"
+      ]
+    },
+    {
+      "label": "确认装备朱雀羽扇",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g282_native_3_3_selected"
+      ]
+    },
+    {
+      "label": "点黑桃J铁索连环",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g282_chain_ready",
+      "expect": [
+        "battle_idle",
+        "g282_chain_ready"
+      ]
+    },
+    {
+      "label": "铁索先点左上曹叡",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g282_caorui_can_chain",
+      "expect": [
+        "battle_disabled_confirm",
+        "g282_chain_raised",
+        "g282_caorui_can_chain"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g282_chain_raised",
+        "g282_caorui_chain_border"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索再点右上公孙渊",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g282_gongsun_can_chain",
+      "expect": [
+        "battle_active_confirm",
+        "g282_chain_raised",
+        "g282_caorui_chain_border",
+        "g282_gongsun_can_chain"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g282_chain_raised",
+        "g282_caorui_chain_border",
+        "g282_gongsun_chain_border"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "两人均被铁索选中时确认",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g282_chain_raised",
+        "g282_caorui_chain_border",
+        "g282_gongsun_chain_border"
+      ]
+    },
+    {
+      "label": "把方块6杀拖到已横置的曹叡",
+      "timeout": 12,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.1046875,
+          0.8694444444444445
+        ],
+        "end": [
+          0.3307291666666667,
+          0.17685185185185184
+        ],
+        "milliseconds": 380
+      },
+      "expect": [
+        "battle_idle",
+        "g282_caorui_chained",
+        "g282_gongsun_chained",
+        "g282_diamond6_ready"
+      ]
+    },
+    {
+      "label": "确认朱雀羽扇把方块6杀转为火杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g282_fan_offer"
+      ],
+      "skip_if": [
+        "guide_cancel",
+        "g282_caorui_dying",
+        "g282_caorui_rescue"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹叡濒死时取消救援并等待传导",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g282_caorui_dying",
+        "g282_caorui_rescue"
+      ],
+      "skip_if": [
+        "guide_cancel",
+        "g282_gongsun_dying",
+        "g282_gongsun_rescue"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "公孙渊因传导濒死时取消救援",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g282_gongsun_dying",
+        "g282_gongsun_rescue"
+      ],
+      "skip_if": [
+        "g282_outcome"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

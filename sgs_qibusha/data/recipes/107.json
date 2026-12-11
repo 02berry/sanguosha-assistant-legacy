@@ -1,0 +1,726 @@
+{
+  "stage": 107,
+  "title": "生擒张嶷",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1ajX8BBEyT/?p=7",
+  "locators": {
+    "g107_duel_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage107/official_563fbf25985f4a30d94dcb52.png",
+      "max_distance": 0.105,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "07_duel_pick.png"
+      }
+    },
+    "g107_duel_table_phase_prompt": {
+      "region": [
+        0.46041666666666664,
+        0.41203703703703703,
+        0.5302083333333333,
+        0.4981481481481482
+      ],
+      "template": "ui/stage107/official_dde4785ae487bdc1a42bac00.png",
+      "max_distance": 0.13,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "09_final_rescue_cancel.png"
+      }
+    },
+    "g107_duel_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/stage107/official_e9afe706e1ff9908076bb0c1.png",
+      "max_distance": 0.105,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "08_duel_confirm.png"
+      }
+    },
+    "g107_heart2_dodge_received": {
+      "hand_template": "ui/hand/g45_heart2_dodge.png",
+      "hand_state": "disabled",
+      "rank_distance": 0.11,
+      "face_distance": 0.11
+    },
+    "g107_lieren_choose_title": {
+      "region": [
+        0.4609375,
+        0.15925925925925927,
+        0.5552083333333333,
+        0.22037037037037038
+      ],
+      "template": "ui/stage107/official_297c4007bf6be8dd9df126c5.png",
+      "max_distance": 0.12,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "06_choose_hand.png"
+      }
+    },
+    "g107_lieren_confirm": {
+      "region": [
+        0.3854166666666667,
+        0.625,
+        0.5520833333333334,
+        0.6916666666666667
+      ],
+      "template": "ui/stage107/official_e9393b3dd43d253907a716ab.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "03_lieren_confirm.png"
+      }
+    },
+    "g107_lieren_offer": {
+      "region": [
+        0.2703125,
+        0.7148148148148148,
+        0.5083333333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage107/g107_lieren_offer_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g107_lieren_offer_phase_prompt": {
+      "region": [
+        0.2703125,
+        0.7148148148148148,
+        0.5083333333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage107/official_dce268a19cc12c57fa40ca82.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "03_lieren_confirm.png"
+      }
+    },
+    "g107_lieren_offer_recording_prompt": {
+      "region": [
+        0.2604166666666667,
+        0.7083333333333334,
+        0.7453125,
+        0.7388888888888889
+      ],
+      "template": "ui/stage107/g107_lieren_offer_recording_prompt.png",
+      "max_distance": 0.13
+    },
+    "g107_lieren_pindian_title": {
+      "region": [
+        0.3609375,
+        0.7166666666666667,
+        0.6479166666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage107/official_e7f88cc9e9517963daaabacc.png",
+      "max_distance": 0.13,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "04_pindian_pick.png"
+      }
+    },
+    "g107_nanman_ready": {
+      "hand_template": "ui/stage107/g107_nanman_ready_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.1,
+      "face_distance": 0.12
+    },
+    "g107_nanman_ready_native_0231": {
+      "region": [
+        0.07395833333333333,
+        0.7648148148148148,
+        0.16302083333333334,
+        0.8296296296296296
+      ],
+      "template": "ui/stage107/official_66ec58f410a9315ca6b01a99.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "04_pindian_pick.png"
+      }
+    },
+    "g107_native_compare_gray": {
+      "region": [
+        0.4510416666666667,
+        0.5805555555555556,
+        0.5463541666666667,
+        0.6305555555555555
+      ],
+      "template": "ui/stage107/official_27c0428d63ba4327ca21841f.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "04_pindian_pick.png"
+      }
+    },
+    "g107_native_compare_green": {
+      "region": [
+        0.45260416666666664,
+        0.5953703703703703,
+        0.5473958333333333,
+        0.6435185185185185
+      ],
+      "template": "ui/stage107/official_991ff0db64105d912d1bb6f1.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "05_pindian_confirm.png"
+      }
+    },
+    "g107_native_lieren_offer_prompt": {
+      "region": [
+        0.35833333333333334,
+        0.7129629629629629,
+        0.5223958333333333,
+        0.7462962962962963
+      ],
+      "template": "ui/stage107/official_35e67c30198653ffe9d2cf16.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "03_lieren_confirm.png"
+      }
+    },
+    "g107_native_pindian_left_ready": {
+      "region": [
+        0.07395833333333333,
+        0.762962962962963,
+        0.16510416666666666,
+        0.8277777777777777
+      ],
+      "template": "ui/stage107/official_8270f4deab5f5fb057855e69.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "04_pindian_pick.png"
+      }
+    },
+    "g107_native_spadek_in_panel": {
+      "region": [
+        0.3963541666666667,
+        0.3148148148148148,
+        0.4875,
+        0.3814814814814815
+      ],
+      "template": "ui/stage107/official_8402b631ddb393924f8d181b.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "05_pindian_confirm.png"
+      }
+    },
+    "g107_native_thunder_rank_prompt": {
+      "region": [
+        0.4583333333333333,
+        0.3990740740740741,
+        0.4822916666666667,
+        0.44907407407407407
+      ],
+      "template": "ui/stage107/official_24510c1ab6d167b8d17a0fff.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "02_first_rescue_cancel.png"
+      }
+    },
+    "g107_no_second_card": {
+      "region": [
+        0.23229166666666667,
+        0.24814814814814815,
+        0.309375,
+        0.4361111111111111
+      ],
+      "template": "ui/stage107/official_9a1989a3776f67889087715e.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "06_choose_hand.png"
+      }
+    },
+    "g107_only_hidden_card": {
+      "region": [
+        0.12239583333333333,
+        0.23148148148148148,
+        0.2109375,
+        0.4462962962962963
+      ],
+      "template": "ui/stage107/official_05a832130e48dffd82faa3cb.png",
+      "max_distance": 0.11,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "06_choose_hand.png"
+      }
+    },
+    "g107_pindian_confirm": {
+      "region": [
+        0.44427083333333334,
+        0.5888888888888889,
+        0.5567708333333333,
+        0.6555555555555556
+      ],
+      "template": "ui/stage107/official_46966b7d79aad935c8e446f9.png",
+      "max_distance": 0.112,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "05_pindian_confirm.png"
+      }
+    },
+    "g107_pindian_spadek": {
+      "region": [
+        0.3963541666666667,
+        0.31851851851851853,
+        0.48854166666666665,
+        0.39814814814814814
+      ],
+      "template": "ui/stage107/g107_pindian_spadek.png",
+      "max_distance": 0.052
+    },
+    "g107_pindian_spadek_live0614": {
+      "region": [
+        0.3958333333333333,
+        0.3101851851851852,
+        0.48854166666666665,
+        0.5342592592592592
+      ],
+      "template": "ui/stage107/official_0ec67bab0d51b74761ac111a.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "05_pindian_confirm.png"
+      }
+    },
+    "g107_slot_1_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g107_slot_2_of_4_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g107_spade4_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/hand/card_slash_thunder_spade_4.png",
+      "max_distance": 0.105
+    },
+    "g107_spade4_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_thunder_spade_4.png",
+      "max_distance": 0.105
+    },
+    "g107_thunder_table_phase_prompt": {
+      "region": [
+        0.46041666666666664,
+        0.4101851851851852,
+        0.5302083333333333,
+        0.4962962962962963
+      ],
+      "template": "ui/stage107/official_409f288d4be35c7342bac69c.png",
+      "max_distance": 0.115,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "02_first_rescue_cancel.png"
+      }
+    },
+    "g107_zhang_dying_phase_prompt": {
+      "region": [
+        0.37395833333333334,
+        0.7101851851851851,
+        0.6135416666666667,
+        0.7388888888888889
+      ],
+      "template": "ui/stage107/g107_zhang_dying_phase_prompt.png",
+      "max_distance": 0.14
+    },
+    "g107_zhang_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.48072916666666665,
+          0.10277777777777777,
+          0.5203125,
+          0.21296296296296297
+        ]
+      }
+    },
+    "g107_zhang_selected": {
+      "region": [
+        0.43697916666666664,
+        0.31666666666666665,
+        0.5651041666666666,
+        0.34814814814814815
+      ],
+      "selected_glow": 0.06
+    },
+    "g107_zhang_unselected": {
+      "region": [
+        0.43697916666666664,
+        0.31666666666666665,
+        0.5651041666666666,
+        0.34814814814814815
+      ],
+      "unselected_glow": 0.06
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage107/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_020206_a8eb28",
+        "frame": "02_first_rescue_cancel.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选黑桃4雷杀",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4
+      },
+      "expect": [
+        "battle_idle",
+        "g107_spade4_ready"
+      ]
+    },
+    {
+      "label": "如张嶷尚未自动选中，点正上座",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g107_slot_2_of_4_raised",
+        "g107_zhang_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g107_spade4_raised",
+          "g107_zhang_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g107_slot_2_of_4_raised",
+          "g107_zhang_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g107_spade4_raised",
+          "g107_zhang_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认已选中的张嶷",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g107_slot_2_of_4_raised",
+        "g107_zhang_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g107_spade4_raised",
+          "g107_zhang_selected"
+        ]
+      ]
+    },
+    {
+      "label": "取消第一次求桃，等张嶷用桃自救",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g107_zhang_dying_response",
+        "g107_native_thunder_rank_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g107_zhang_dying_response",
+          "g107_thunder_table_phase_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g107_zhang_dying_phase_prompt",
+          "g107_thunder_table_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g107_lieren_offer"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g107_native_lieren_offer_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认发动烈刃",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g107_native_lieren_offer_prompt"
+      ],
+      "expect_any": [
+        [
+          "g107_lieren_offer_phase_prompt",
+          "g107_lieren_confirm",
+          "guide_cancel"
+        ],
+        [
+          "g107_lieren_offer_recording_prompt",
+          "g107_lieren_confirm",
+          "guide_cancel"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g107_lieren_pindian_title",
+          "g107_nanman_ready"
+        ],
+        [
+          "g107_native_compare_gray",
+          "g107_native_pindian_left_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "拼点选择黑桃K南蛮入侵",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "expect": [
+        "g107_native_compare_gray",
+        "g107_native_pindian_left_ready"
+      ],
+      "expect_any": [
+        [
+          "g107_lieren_pindian_title",
+          "g107_nanman_ready_native_0231"
+        ],
+        [
+          "g107_lieren_pindian_title",
+          "g107_nanman_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g107_native_compare_green",
+          "g107_native_spadek_in_panel"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认以黑桃K南蛮入侵拼点",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.5,
+        0.6175925925925926
+      ],
+      "expect": [
+        "g107_native_compare_green",
+        "g107_native_spadek_in_panel"
+      ],
+      "expect_any": [
+        [
+          "g107_lieren_pindian_title",
+          "g107_pindian_confirm",
+          "g107_pindian_spadek_live0614"
+        ],
+        [
+          "g107_lieren_pindian_title",
+          "g107_pindian_confirm",
+          "g107_pindian_spadek"
+        ]
+      ]
+    },
+    {
+      "label": "点击张嶷手牌区唯一牌背",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": "g107_only_hidden_card",
+      "expect": [
+        "g107_lieren_choose_title",
+        "g107_only_hidden_card",
+        "g107_no_second_card"
+      ]
+    },
+    {
+      "label": "选择方块A决斗",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g107_duel_ready",
+        "g107_heart2_dodge_received"
+      ]
+    },
+    {
+      "label": "如张嶷尚未自动选中，点正上座",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g107_slot_1_of_3_raised",
+        "g107_zhang_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g107_duel_up",
+          "g107_zhang_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g107_slot_1_of_3_raised",
+          "g107_zhang_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g107_zhang_selected",
+          "g107_duel_up"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认决斗已指向张嶷",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g107_slot_1_of_3_raised",
+        "g107_zhang_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g107_zhang_selected",
+          "g107_duel_up"
+        ]
+      ]
+    },
+    {
+      "label": "取消第二次求桃并等待胜利",
+      "timeout": 22,
+      "settle": 0.27,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g107_zhang_dying_response",
+        "g107_duel_table_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g107_zhang_dying_response",
+          "g107_duel_table_phase_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g107_zhang_dying_phase_prompt",
+          "g107_duel_table_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g107_heart2_dodge_received",
+    "g107_nanman_ready"
+  ]
+}

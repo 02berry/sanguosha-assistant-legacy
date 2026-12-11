@@ -1,0 +1,1430 @@
+{
+  "stage": 141,
+  "title": "方寸之间",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1Zhuu6LEb3/?p=1",
+  "locators": {
+    "g141_00_choose_axe_diamond5_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 6,
+        "layout": "standard"
+      }
+    },
+    "g141_11_axe_cost_slash_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g141_22_choose_bow_heart5_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g141_31_choose_draw_heart7_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g141_34_choose_chain_spadej_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g141_38_choose_borrow_clubq_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g141_ally_selected": {
+      "region": [
+        0.16666666666666666,
+        0.3055555555555556,
+        0.17760416666666667,
+        0.49537037037037035
+      ],
+      "selected_glow": 0.068
+    },
+    "g141_ally_unselected": {
+      "region": [
+        0.16666666666666666,
+        0.3055555555555556,
+        0.17760416666666667,
+        0.49537037037037035
+      ],
+      "unselected_glow": 0.068
+    },
+    "g141_axe_diamond5_raised": {
+      "region": [
+        0.2713541666666667,
+        0.7444444444444445,
+        0.35208333333333336,
+        0.8175925925925925
+      ],
+      "template": "ui/stage141/g141_axe_diamond5_raised_native_0026.png",
+      "max_distance": 0.08
+    },
+    "g141_axe_diamond5_ready": {
+      "hand_template": "ui/stage141/g141_axe_diamond5.png",
+      "hand_state": "ready",
+      "rank_distance": 0.067,
+      "face_distance": 0.073
+    },
+    "g141_axe_discard_prompt": {
+      "region": [
+        0.2265625,
+        0.712037037037037,
+        0.4505208333333333,
+        0.7453703703703703
+      ],
+      "template": "ui/stage141/g141_axe_discard_prompt.png",
+      "max_distance": 0.13
+    },
+    "g141_axe_swirl_ask": {
+      "region": [
+        0.3828125,
+        0.7111111111111111,
+        0.5416666666666666,
+        0.7444444444444445
+      ],
+      "template": "ui/stage141/g141_axe_swirl_ask.png",
+      "max_distance": 0.111
+    },
+    "g141_borrow_clubq_raised": {
+      "hand_template": "ui/stage141/g141_borrow_clubq.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.067,
+      "face_distance": 0.073
+    },
+    "g141_borrow_clubq_ready": {
+      "hand_template": "ui/stage141/g141_borrow_clubq.png",
+      "hand_state": "ready",
+      "rank_distance": 0.067,
+      "face_distance": 0.073
+    },
+    "g141_borrow_order_prompt": {
+      "region": [
+        0.1765625,
+        0.7129629629629629,
+        0.34479166666666666,
+        0.7472222222222222
+      ],
+      "template": "ui/stage141/g141_borrow_order_prompt.png",
+      "max_distance": 0.138
+    },
+    "g141_bow_heart5_raised": {
+      "hand_template": "ui/stage141/g141_bow_heart5.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.067,
+      "face_distance": 0.073
+    },
+    "g141_bow_heart5_ready": {
+      "hand_template": "ui/stage141/g141_bow_heart5.png",
+      "hand_state": "ready",
+      "rank_distance": 0.067,
+      "face_distance": 0.073
+    },
+    "g141_bow_swirl_ask_phase_prompt": {
+      "region": [
+        0.3828125,
+        0.7111111111111111,
+        0.5416666666666666,
+        0.7444444444444445
+      ],
+      "template": "ui/stage141/g141_bow_swirl_ask_phase_prompt.png",
+      "max_distance": 0.113
+    },
+    "g141_chain_spadej_raised": {
+      "hand_template": "ui/stage141/g141_chain_spadej.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.067,
+      "face_distance": 0.073
+    },
+    "g141_chain_spadej_ready": {
+      "hand_template": "ui/stage141/g141_chain_spadej.png",
+      "hand_state": "ready",
+      "rank_distance": 0.067,
+      "face_distance": 0.073
+    },
+    "g141_draw_heart7_raised": {
+      "hand_template": "ui/stage141/g141_draw_heart7.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.067,
+      "face_distance": 0.073
+    },
+    "g141_draw_heart7_ready": {
+      "hand_template": "ui/stage141/g141_draw_heart7.png",
+      "hand_state": "ready",
+      "rank_distance": 0.067,
+      "face_distance": 0.073
+    },
+    "g141_duel_diamonda_ready": {
+      "hand_template": "ui/stage141/g141_duel_diamonda.png",
+      "hand_state": "ready",
+      "rank_distance": 0.067,
+      "face_distance": 0.073
+    },
+    "g141_jiang_bird_fan_slot": {
+      "region": [
+        0.11979166666666667,
+        0.4861111111111111,
+        0.19114583333333332,
+        0.5462962962962963
+      ],
+      "template": "ui/stage141/g141_jiang_bird_fan_slot.png",
+      "max_distance": 0.117
+    },
+    "g141_jiang_dying_prompt": {
+      "region": [
+        0.3645833333333333,
+        0.7148148148148148,
+        0.5067708333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage141/official_1650100ee47c455e1a5cfbf3.png",
+      "max_distance": 0.115,
+      "reference_capture": {
+        "run": "20261203_042336_2ccb01",
+        "frame": "43_decline_jiang_dying_end.png"
+      }
+    },
+    "g141_jiang_hand_back1": {
+      "region": [
+        0.13697916666666668,
+        0.27314814814814814,
+        0.20364583333333333,
+        0.37592592592592594
+      ],
+      "template": "ui/stage141/g141_jiang_hand_back1.png",
+      "max_distance": 0.13
+    },
+    "g141_jiang_hand_back2": {
+      "region": [
+        0.23958333333333334,
+        0.27314814814814814,
+        0.30520833333333336,
+        0.37592592592592594
+      ],
+      "template": "ui/stage141/g141_jiang_hand_back2.png",
+      "max_distance": 0.13
+    },
+    "g141_jiang_hand_back3": {
+      "region": [
+        0.34270833333333334,
+        0.27314814814814814,
+        0.4088541666666667,
+        0.37592592592592594
+      ],
+      "template": "ui/stage141/g141_jiang_hand_back3.png",
+      "max_distance": 0.13
+    },
+    "g141_jiang_hand_empty": {
+      "region": [
+        0.4125,
+        0.29259259259259257,
+        0.4375,
+        0.33240740740740743
+      ],
+      "template": "ui/stage141/g141_jiang_hand_empty.png",
+      "max_distance": 0.117
+    },
+    "g141_jiang_hand_empty_phase_prompt": {
+      "region": [
+        0.4125,
+        0.29259259259259257,
+        0.4375,
+        0.33240740740740743
+      ],
+      "template": "ui/stage141/g141_jiang_hand_empty_phase_prompt.png",
+      "max_distance": 0.117
+    },
+    "g141_jiang_hand_one": {
+      "region": [
+        0.41041666666666665,
+        0.29259259259259257,
+        0.43854166666666666,
+        0.33240740740740743
+      ],
+      "template": "ui/stage141/g141_jiang_hand_one.png",
+      "max_distance": 0.119
+    },
+    "g141_jiang_hand_one_phase_prompt": {
+      "region": [
+        0.41041666666666665,
+        0.29259259259259257,
+        0.43854166666666666,
+        0.33240740740740743
+      ],
+      "template": "ui/stage141/g141_jiang_hand_one_phase_prompt.png",
+      "max_distance": 0.119
+    },
+    "g141_jiang_hand_two": {
+      "region": [
+        0.41041666666666665,
+        0.29259259259259257,
+        0.43854166666666666,
+        0.33240740740740743
+      ],
+      "template": "ui/stage141/g141_jiang_hand_two.png",
+      "max_distance": 0.119
+    },
+    "g141_jiang_hand_two_phase_prompt": {
+      "region": [
+        0.41041666666666665,
+        0.29259259259259257,
+        0.43854166666666666,
+        0.33240740740740743
+      ],
+      "template": "ui/stage141/g141_jiang_hand_two_phase_prompt.png",
+      "max_distance": 0.119
+    },
+    "g141_jiang_kept_vine_only": {
+      "region": [
+        0.43385416666666665,
+        0.2611111111111111,
+        0.5166666666666667,
+        0.30833333333333335
+      ],
+      "template": "ui/stage141/g141_jiang_kept_vine_only.png",
+      "max_distance": 0.117
+    },
+    "g141_jiang_red_hare_slot": {
+      "region": [
+        0.4322916666666667,
+        0.4861111111111111,
+        0.5104166666666666,
+        0.5462962962962963
+      ],
+      "template": "ui/stage141/g141_jiang_red_hare_slot.png",
+      "max_distance": 0.117
+    },
+    "g141_jiang_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.4510416666666667,
+          0.10740740740740741,
+          0.5036458333333333,
+          0.24074074074074073
+        ]
+      }
+    },
+    "g141_jiang_selected": {
+      "region": [
+        0.4046875,
+        0.11481481481481481,
+        0.4171875,
+        0.26944444444444443
+      ],
+      "selected_glow": 0.068
+    },
+    "g141_jiang_unselected": {
+      "region": [
+        0.4046875,
+        0.11481481481481481,
+        0.4171875,
+        0.26944444444444443
+      ],
+      "unselected_glow": 0.068
+    },
+    "g141_jiang_vine_slot": {
+      "region": [
+        0.22135416666666666,
+        0.4842592592592593,
+        0.296875,
+        0.5462962962962963
+      ],
+      "template": "ui/stage141/g141_jiang_vine_slot.png",
+      "max_distance": 0.115
+    },
+    "g141_lion_cluba_equipped_ready": {
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.5604166666666667,
+        0.8546296296296296
+      ],
+      "template": "ui/stage141/g141_lion_cluba_equipped_ready_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g141_lion_selected_phase_prompt": {
+      "region": [
+        0.46197916666666666,
+        0.7518518518518519,
+        0.4708333333333333,
+        0.9277777777777778
+      ],
+      "template": "ui/stage141/g141_lion_selected_phase_prompt.png",
+      "max_distance": 0.11
+    },
+    "g141_native_axe_club2_first_slot_prompt": {
+      "region": [
+        0.07291666666666667,
+        0.762962962962963,
+        0.1484375,
+        0.8222222222222222
+      ],
+      "template": "ui/stage141/g141_native_axe_club2_first_slot_prompt.png",
+      "max_distance": 0.08
+    },
+    "g141_native_jiang_dying_phase_prompt": {
+      "region": [
+        0.46041666666666664,
+        0.1111111111111111,
+        0.4921875,
+        0.19814814814814816
+      ],
+      "template": "ui/stage141/official_f4facab0e28b5132cbe5934e.png",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "20261203_042336_2ccb01",
+        "frame": "43_decline_jiang_dying_end.png"
+      }
+    },
+    "g141_slash_club2_raised": {
+      "hand_template": "ui/stage141/g141_slash_club2.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.067,
+      "face_distance": 0.073
+    },
+    "g141_slash_club2_ready": {
+      "region": [
+        0.0734375,
+        0.7638888888888888,
+        0.16510416666666666,
+        0.8425925925925926
+      ],
+      "template": "ui/stage141/g141_slash_club2_ready_live0614b.png",
+      "max_distance": 0.084
+    },
+    "g141_slash_club2_ready_native_0231": {
+      "region": [
+        0.07291666666666667,
+        0.7638888888888888,
+        0.16458333333333333,
+        0.8296296296296296
+      ],
+      "template": "ui/stage141/g141_slash_club2_ready_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g141_slash_club3_ready": {
+      "hand_template": "ui/stage141/g141_slash_club3.png",
+      "hand_state": "ready",
+      "rank_distance": 0.067,
+      "face_distance": 0.073
+    },
+    "g141_snatch_diamond3_ready": {
+      "hand_template": "ui/stage141/g141_snatch_diamond3.png",
+      "hand_state": "ready",
+      "rank_distance": 0.067,
+      "face_distance": 0.073
+    },
+    "g141_snatch_popup": {
+      "region": [
+        0.4296875,
+        0.1537037037037037,
+        0.5729166666666666,
+        0.2037037037037037
+      ],
+      "template": "ui/stage141/g141_snatch_popup.png",
+      "max_distance": 0.125
+    },
+    "g141_swirl_ask_phase_prompt": {
+      "region": [
+        0.39479166666666665,
+        0.712037037037037,
+        0.5520833333333334,
+        0.7453703703703703
+      ],
+      "template": "ui/stage141/g141_swirl_ask_phase_prompt.png",
+      "max_distance": 0.103
+    },
+    "g141_swirl_panel": {
+      "region": [
+        0.4625,
+        0.12685185185185185,
+        0.5291666666666667,
+        0.17407407407407408
+      ],
+      "template": "ui/stage141/g141_swirl_panel.png",
+      "max_distance": 0.115
+    },
+    "g141_swirl_repeat_target_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.7148148148148148,
+        0.4703125,
+        0.7453703703703703
+      ],
+      "template": "ui/stage141/g141_swirl_repeat_target_prompt.png",
+      "max_distance": 0.113
+    },
+    "g141_swirl_target_prompt": {
+      "region": [
+        0.3333333333333333,
+        0.7148148148148148,
+        0.534375,
+        0.7416666666666667
+      ],
+      "template": "ui/stage141/g141_swirl_target_prompt.png",
+      "max_distance": 0.111
+    },
+    "g141_xun_death_tag": {
+      "region": [
+        0.59375,
+        0.07222222222222222,
+        0.66875,
+        0.30277777777777776
+      ],
+      "template": "ui/stage141/g141_xun_death_tag.png",
+      "max_distance": 0.131
+    },
+    "g141_xun_death_tag_phase_prompt": {
+      "region": [
+        0.59375,
+        0.07222222222222222,
+        0.66875,
+        0.30277777777777776
+      ],
+      "template": "ui/stage141/official_e656ff6d79e61a6ebdf618cc.png",
+      "max_distance": 0.131,
+      "reference_capture": {
+        "run": "20261203_042336_2ccb01",
+        "frame": "43_decline_jiang_dying_end.png"
+      }
+    },
+    "g141_xun_dying_prompt": {
+      "region": [
+        0.3651041666666667,
+        0.7166666666666667,
+        0.5015625,
+        0.7444444444444445
+      ],
+      "template": "ui/stage141/g141_xun_dying_prompt.png",
+      "max_distance": 0.12
+    },
+    "g141_xun_kirin_bow_slot": {
+      "region": [
+        0.11979166666666667,
+        0.4861111111111111,
+        0.1921875,
+        0.5462962962962963
+      ],
+      "template": "ui/stage141/g141_xun_kirin_bow_slot.png",
+      "max_distance": 0.114
+    },
+    "g141_xun_renwang_in_armor_slot": {
+      "region": [
+        0.2265625,
+        0.487962962962963,
+        0.3104166666666667,
+        0.5546296296296296
+      ],
+      "template": "ui/stage141/g141_xun_renwang_in_armor_slot.png",
+      "max_distance": 0.111
+    },
+    "g141_xun_selected": {
+      "region": [
+        0.5703125,
+        0.11574074074074074,
+        0.58125,
+        0.2851851851851852
+      ],
+      "selected_glow": 0.068
+    },
+    "g141_xun_unselected": {
+      "region": [
+        0.5703125,
+        0.11574074074074074,
+        0.58125,
+        0.2851851851851852
+      ],
+      "unselected_glow": 0.068
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage141/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_042336_2ccb01",
+        "frame": "43_decline_jiang_dying_end.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选择方块5贯石斧",
+      "timeout": 16,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 6,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g141_axe_diamond5_ready"
+      ]
+    },
+    {
+      "label": "确认贯石斧替掉雌雄双股剑",
+      "timeout": 16,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g141_00_choose_axe_diamond5_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g141_axe_diamond5_raised"
+        ]
+      ]
+    },
+    {
+      "label": "同意失去雌雄双股剑后触发的旋风",
+      "timeout": 16,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_swirl_ask_phase_prompt"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_swirl_target_prompt"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "旋风选定xun对应目标",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.6421875,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_swirl_target_prompt",
+        "g141_xun_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_swirl_target_prompt",
+        "g141_xun_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核实旋风目标后确认",
+      "timeout": 16,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_swirl_target_prompt",
+        "g141_xun_selected"
+      ]
+    },
+    {
+      "label": "在荀谌装备区点第二槽梅花2仁王盾",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.2703125,
+        0.5564814814814815
+      ],
+      "expect": [
+        "g141_swirl_panel",
+        "g141_xun_renwang_in_armor_slot"
+      ]
+    },
+    {
+      "label": "旋风选定jiang对应目标",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.4791666666666667,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_swirl_repeat_target_prompt",
+        "g141_jiang_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_swirl_repeat_target_prompt",
+        "g141_jiang_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核实旋风目标后确认",
+      "timeout": 16,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_swirl_repeat_target_prompt",
+        "g141_jiang_selected"
+      ]
+    },
+    {
+      "label": "选SP姜维的三张背面手牌中的第一槽",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.1703125,
+        0.30833333333333335
+      ],
+      "expect": [
+        "g141_swirl_panel",
+        "g141_jiang_hand_back1",
+        "g141_jiang_hand_back2",
+        "g141_jiang_hand_back3"
+      ]
+    },
+    {
+      "label": "从指定手牌拖到录像对应的武将",
+      "timeout": 16,
+      "settle": 0.12,
+      "swipe": {
+        "end": [
+          0.6421875,
+          0.15925925925925927
+        ],
+        "milliseconds": 580,
+        "hand_slot": {
+          "slot": 4,
+          "count": 5,
+          "layout": "standard"
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "g141_slash_club3_ready",
+        "g141_jiang_hand_two_phase_prompt"
+      ]
+    },
+    {
+      "label": "选择已装备的梅花A白银狮子作为贯石斧代价",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": "g141_lion_cluba_equipped_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_axe_discard_prompt",
+        "g141_lion_cluba_equipped_ready",
+        "g141_slash_club2_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g141_axe_discard_prompt",
+          "g141_lion_cluba_equipped_ready",
+          "g141_slash_club2_ready_native_0231"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g141_axe_discard_prompt",
+          "g141_lion_selected_phase_prompt",
+          "g141_native_axe_club2_first_slot_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g141_axe_discard_prompt",
+          "g141_lion_selected_phase_prompt",
+          "g141_11_axe_cost_slash_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选梅花2杀作为贯石斧代价",
+      "timeout": 16,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_axe_discard_prompt",
+        "g141_lion_selected_phase_prompt",
+        "g141_native_axe_club2_first_slot_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g141_axe_discard_prompt",
+          "g141_lion_selected_phase_prompt",
+          "g141_slash_club2_ready"
+        ]
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_axe_discard_prompt",
+        "g141_lion_selected_phase_prompt",
+        "g141_11_axe_cost_slash_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃梅花2杀和已装备的白银狮子",
+      "timeout": 16,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_axe_discard_prompt",
+        "g141_lion_selected_phase_prompt",
+        "g141_11_axe_cost_slash_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g141_axe_discard_prompt",
+          "g141_lion_selected_phase_prompt",
+          "g141_slash_club2_raised"
+        ]
+      ]
+    },
+    {
+      "label": "同意失去白银狮子后触发的旋风",
+      "timeout": 16,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_axe_swirl_ask"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_swirl_target_prompt"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "旋风选定jiang对应目标",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.4791666666666667,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_swirl_target_prompt",
+        "g141_jiang_unselected",
+        "g141_jiang_hand_two_phase_prompt"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_swirl_target_prompt",
+        "g141_jiang_selected",
+        "g141_jiang_hand_two"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核实旋风目标后确认",
+      "timeout": 16,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_swirl_target_prompt",
+        "g141_jiang_selected",
+        "g141_jiang_hand_two_phase_prompt"
+      ]
+    },
+    {
+      "label": "选SP姜维余下两张背面牌中的第二槽",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.2708333333333333,
+        0.30833333333333335
+      ],
+      "expect": [
+        "g141_swirl_panel",
+        "g141_jiang_hand_back1",
+        "g141_jiang_hand_back2"
+      ]
+    },
+    {
+      "label": "旋风选定jiang对应目标",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.4791666666666667,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_swirl_repeat_target_prompt",
+        "g141_jiang_unselected",
+        "g141_jiang_hand_one_phase_prompt"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_swirl_repeat_target_prompt",
+        "g141_jiang_selected",
+        "g141_jiang_hand_one"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核实旋风目标后确认",
+      "timeout": 16,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_swirl_repeat_target_prompt",
+        "g141_jiang_selected"
+      ],
+      "auxiliary": [
+        "g141_jiang_hand_one_phase_prompt"
+      ]
+    },
+    {
+      "label": "弃SP姜维最后一张背面牌，装备不动",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.16979166666666667,
+        0.30833333333333335
+      ],
+      "expect": [
+        "g141_swirl_panel",
+        "g141_jiang_hand_back1"
+      ]
+    },
+    {
+      "label": "从指定手牌拖到录像对应的武将",
+      "timeout": 16,
+      "settle": 0.12,
+      "swipe": {
+        "end": [
+          0.6421875,
+          0.15925925925925927
+        ],
+        "milliseconds": 580,
+        "hand_slot": {
+          "slot": 2,
+          "count": 3,
+          "layout": "standard"
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "g141_snatch_diamond3_ready",
+        "g141_jiang_hand_empty_phase_prompt"
+      ]
+    },
+    {
+      "label": "点击荀谌装备区的红桃5麒麟弓",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.16875,
+        0.5546296296296296
+      ],
+      "expect": [
+        "g141_snatch_popup",
+        "g141_xun_kirin_bow_slot"
+      ]
+    },
+    {
+      "label": "选择红桃5麒麟弓",
+      "timeout": 16,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g141_bow_heart5_ready"
+      ]
+    },
+    {
+      "label": "装备麒麟弓替下贯石斧",
+      "timeout": 16,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g141_22_choose_bow_heart5_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g141_bow_heart5_raised"
+        ]
+      ]
+    },
+    {
+      "label": "同意失去贯石斧后触发的旋风",
+      "timeout": 16,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_bow_swirl_ask_phase_prompt"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_swirl_target_prompt"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "旋风选定jiang对应目标",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.4791666666666667,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_swirl_target_prompt",
+        "g141_jiang_unselected",
+        "g141_jiang_hand_empty_phase_prompt"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_swirl_target_prompt",
+        "g141_jiang_selected",
+        "g141_jiang_hand_empty"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核实旋风目标后确认",
+      "timeout": 16,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_swirl_target_prompt",
+        "g141_jiang_selected",
+        "g141_jiang_hand_empty_phase_prompt"
+      ]
+    },
+    {
+      "label": "按带指针录像先弃SP姜维红桃5赤兔，并保留藤甲",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.48125,
+        0.5518518518518518
+      ],
+      "expect": [
+        "g141_swirl_panel",
+        "g141_jiang_red_hare_slot"
+      ]
+    },
+    {
+      "label": "旋风选定jiang对应目标",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.4791666666666667,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_swirl_repeat_target_prompt",
+        "g141_jiang_unselected",
+        "g141_jiang_hand_empty_phase_prompt"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_swirl_repeat_target_prompt",
+        "g141_jiang_selected",
+        "g141_jiang_hand_empty"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核实旋风目标后确认",
+      "timeout": 16,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g141_swirl_repeat_target_prompt",
+        "g141_jiang_selected",
+        "g141_jiang_hand_empty_phase_prompt"
+      ]
+    },
+    {
+      "label": "点第一装备槽方块A朱雀羽扇并保留第二槽藤甲",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.16979166666666667,
+        0.5527777777777778
+      ],
+      "expect": [
+        "g141_swirl_panel",
+        "g141_jiang_bird_fan_slot",
+        "g141_jiang_vine_slot"
+      ]
+    },
+    {
+      "label": "选择红桃7无中生有",
+      "timeout": 16,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g141_draw_heart7_ready",
+        "g141_jiang_hand_empty_phase_prompt"
+      ]
+    },
+    {
+      "label": "确认无中生有",
+      "timeout": 16,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g141_31_choose_draw_heart7_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g141_draw_heart7_raised"
+        ]
+      ]
+    },
+    {
+      "label": "从指定手牌拖到录像对应的武将",
+      "timeout": 16,
+      "settle": 0.12,
+      "swipe": {
+        "end": [
+          0.4791666666666667,
+          0.16111111111111112
+        ],
+        "milliseconds": 580,
+        "hand_slot": {
+          "slot": 1,
+          "count": 3,
+          "layout": "standard"
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "g141_duel_diamonda_ready",
+        "g141_jiang_kept_vine_only"
+      ]
+    },
+    {
+      "label": "选择黑桃J铁索",
+      "timeout": 16,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g141_chain_spadej_ready"
+      ]
+    },
+    {
+      "label": "铁索连环先选SP姜维",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.4791666666666667,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_chain_spadej_raised",
+        "g141_jiang_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g141_chain_spadej_raised",
+        "g141_jiang_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "SP姜维已选，铁索再点荀谌",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.6421875,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g141_chain_spadej_raised",
+        "g141_jiang_selected",
+        "g141_xun_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g141_chain_spadej_raised",
+        "g141_jiang_selected",
+        "g141_xun_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认铁索连环的两个选中角色",
+      "timeout": 16,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g141_34_choose_chain_spadej_selected",
+        "g141_jiang_selected",
+        "g141_xun_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g141_chain_spadej_raised",
+          "g141_jiang_selected",
+          "g141_xun_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择梅花Q借刀",
+      "timeout": 16,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g141_borrow_clubq_ready"
+      ]
+    },
+    {
+      "label": "借刀第一目标是持方天画戟的左侧龙方界潘璋马忠",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.11145833333333334,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_borrow_clubq_raised",
+        "g141_ally_unselected"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_borrow_clubq_raised",
+        "g141_ally_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "借刀第二目标点荀谌，采用本录像同一条路线",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.6421875,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_borrow_clubq_raised",
+        "g141_ally_selected",
+        "g141_xun_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g141_borrow_clubq_raised",
+        "g141_ally_selected",
+        "g141_xun_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认借刀目标为界潘璋马忠出杀、荀谌承受",
+      "timeout": 16,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g141_38_choose_borrow_clubq_selected",
+        "g141_ally_selected",
+        "g141_xun_selected",
+        "g141_borrow_order_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g141_borrow_clubq_raised",
+          "g141_ally_selected",
+          "g141_xun_selected",
+          "g141_borrow_order_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "荀谌求桃时取消",
+      "timeout": 35,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_xun_dying_prompt"
+      ],
+      "skip_if": [
+        "g141_xun_death_tag"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "SP姜维求桃时取消",
+      "timeout": 35,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g141_jiang_dying_prompt",
+        "g141_xun_death_tag_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g141_native_jiang_dying_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g141_jiang_seat_dying"
+        ]
+      ]
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g141_axe_diamond5_ready",
+    "g141_borrow_clubq_raised",
+    "g141_borrow_clubq_ready",
+    "g141_bow_heart5_raised",
+    "g141_bow_heart5_ready",
+    "g141_chain_spadej_raised",
+    "g141_chain_spadej_ready",
+    "g141_draw_heart7_raised",
+    "g141_draw_heart7_ready",
+    "g141_duel_diamonda_ready",
+    "g141_slash_club2_raised",
+    "g141_slash_club3_ready",
+    "g141_snatch_diamond3_ready"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "stage": 200,
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=11",
+  "stage_name": "南征北战",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "吴懿",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "用♥Q过河拆桥打正上郭淮。选手牌区的♦2闪，保留其装备区。",
+      "source_seconds": [
+        1,
+        5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥Q过河拆桥",
+            "intent": "用",
+            "instruction": "用♥Q过河拆桥打正上郭淮",
+            "target": "正上郭淮"
+          },
+          "evidence": "用♥Q过河拆桥打正上郭淮"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦2闪"
+            ],
+            "instruction": "选手牌区的♦2闪"
+          },
+          "evidence": "选手牌区的♦2闪"
+        }
+      ],
+      "postcondition": "保留其装备区"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♠2杀打已空手的郭淮。等奔袭使这张杀无视仁王盾，取消郭淮求桃并等待通关。",
+      "source_seconds": [
+        4,
+        14
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠2杀",
+            "intent": "用",
+            "instruction": "用♠2杀打已空手的郭淮",
+            "target": "已空手的郭淮"
+          },
+          "evidence": "用♠2杀打已空手的郭淮"
+        },
+        {
+          "op": "wait",
+          "value": "等奔袭使这张杀无视仁王盾",
+          "evidence": "等奔袭使这张杀无视仁王盾"
+        },
+        {
+          "op": "cancel",
+          "value": "取消郭淮求桃",
+          "evidence": "取消郭淮求桃并等待通关"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "取消郭淮求桃并等待通关"
+        }
+      ],
+      "postcondition": "等奔袭使这张杀无视仁王盾。等待通关"
+    }
+  ]
+}

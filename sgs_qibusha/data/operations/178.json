@@ -1,0 +1,234 @@
+{
+  "stage": 178,
+  "source": "https://www.bilibili.com/video/BV1YUX5BhEDs/?p=8",
+  "stage_name": "规划筹谋",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀所有反贼",
+  "player": "简雍",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "发动巧说指定最左秦宓，用♣10铁索连环拼点，赢过♠3酒后确认纵适取得酒。",
+      "source_seconds": [
+        1,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "巧说",
+          "evidence": "发动巧说指定最左秦宓"
+        },
+        {
+          "op": "select_target",
+          "value": "最左秦宓",
+          "evidence": "指定最左秦宓"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣10铁索连环",
+            "intent": "用",
+            "instruction": "用♣10铁索连环拼点"
+          },
+          "evidence": "用♣10铁索连环拼点"
+        },
+        {
+          "op": "confirm",
+          "value": "确认纵适取得酒",
+          "evidence": "赢过♠3酒后确认纵适取得酒",
+          "when": "赢过♠3酒"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "用♦2桃给自己回血，巧说加选最右主公界伊籍，使其同时回血。",
+      "source_seconds": [
+        14,
+        19
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦2桃",
+            "intent": "用",
+            "instruction": "用♦2桃给自己回血",
+            "target": "自己"
+          },
+          "evidence": "用♦2桃给自己回血"
+        }
+      ],
+      "postcondition": "使其同时回血",
+      "unresolved": [
+        {
+          "source_text": "巧说加选最右主公界伊籍",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "喝♠3酒，用♣5雷杀打最右界伊籍。等待雷伤传遍已经横置的四人，并触发界伊籍的急援。简雍濒死时用急援摸到的♥4桃自救。",
+      "source_seconds": [
+        19,
+        24
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠3酒",
+            "intent": "喝",
+            "instruction": "喝♠3酒"
+          },
+          "evidence": "喝♠3酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣5雷杀",
+            "intent": "用",
+            "instruction": "用♣5雷杀打最右界伊籍",
+            "target": "最右界伊籍"
+          },
+          "evidence": "用♣5雷杀打最右界伊籍"
+        },
+        {
+          "op": "wait",
+          "value": "等待雷伤传遍已经横置的四人",
+          "evidence": "等待雷伤传遍已经横置的四人"
+        }
+      ],
+      "postcondition": "等待雷伤传遍已经横置的四人",
+      "unresolved": [
+        {
+          "source_text": "并触发界伊籍的急援",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "简雍濒死时用急援摸到的♥4桃自救",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用手里的♠J铁索连环重新横置最左秦宓与正上诸葛亮。用♦Q火攻指定正上诸葛亮，他展示♥K闪时弃♥2闪并确认。",
+      "source_seconds": [
+        24,
+        30
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用手里的♠J铁索连环重新横置最左秦宓与正上诸葛亮"
+          },
+          "evidence": "用手里的♠J铁索连环重新横置最左秦宓与正上诸葛亮"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦Q火攻",
+            "intent": "用",
+            "instruction": "用♦Q火攻指定正上诸葛亮",
+            "target": "正上诸葛亮"
+          },
+          "evidence": "用♦Q火攻指定正上诸葛亮"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♥2闪",
+            "cards": [
+              "♥2闪"
+            ]
+          },
+          "evidence": "他展示♥K闪时弃♥2闪并确认",
+          "when": "他展示♥K闪"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "他展示♥K闪时弃♥2闪并确认",
+          "when": "他展示♥K闪"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "取消诸葛亮首次求桃，等其用桃自救。接着取消秦宓求桃并等其阵亡，确认拿到♥K爪黄飞电、♦Q桃、♠K南蛮入侵。",
+      "source_seconds": [
+        30,
+        41
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消诸葛亮首次求桃",
+          "evidence": "取消诸葛亮首次求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等其用桃自救",
+          "evidence": "等其用桃自救"
+        },
+        {
+          "op": "cancel",
+          "value": "取消秦宓求桃并等其阵亡",
+          "evidence": "接着取消秦宓求桃并等其阵亡"
+        },
+        {
+          "op": "confirm",
+          "value": "确认拿到♥K爪黄飞电、♦Q桃、♠K南蛮入侵",
+          "evidence": "确认拿到♥K爪黄飞电、♦Q桃、♠K南蛮入侵"
+        }
+      ],
+      "postcondition": "等其用桃自救"
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "使用♠K南蛮入侵，等待界伊籍结算。取消诸葛亮濒死求桃，保留♦Q桃并等待通关。",
+      "source_seconds": [
+        41,
+        53
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠K南蛮入侵",
+            "intent": "使用",
+            "instruction": "使用♠K南蛮入侵"
+          },
+          "evidence": "使用♠K南蛮入侵"
+        },
+        {
+          "op": "wait",
+          "value": "等待界伊籍结算",
+          "evidence": "等待界伊籍结算"
+        },
+        {
+          "op": "cancel",
+          "value": "取消诸葛亮濒死求桃",
+          "evidence": "取消诸葛亮濒死求桃"
+        }
+      ],
+      "postcondition": "等待界伊籍结算。保留♦Q桃并等待通关"
+    }
+  ]
+}

@@ -1,0 +1,738 @@
+{
+  "stage": 381,
+  "title": "勠力同心",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=181",
+  "locators": {
+    "g381_blade_live_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g381_blade_native_gold": {
+      "region": [
+        0.3848958333333333,
+        0.7351851851851852,
+        0.4510416666666667,
+        0.7518518518518519
+      ],
+      "selected_glow": 0.09
+    },
+    "g381_blade_ready": {
+      "region": [
+        0.3703125,
+        0.7638888888888888,
+        0.4583333333333333,
+        0.9546296296296296
+      ],
+      "template": "ui/stage381/g381_blade_ready_native.png",
+      "max_distance": 0.07
+    },
+    "g381_blade_selected": {
+      "region": [
+        0.3729166666666667,
+        0.7583333333333333,
+        0.45729166666666665,
+        0.8888888888888888
+      ],
+      "template": "ui/stage381/g381_blade_selected_native.png",
+      "max_distance": 0.07
+    },
+    "g381_chain_ready": {
+      "hand_template": "ui/stage381/g381_chain_ready_native.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.025,
+      "slot_hint": 139
+    },
+    "g381_chain_reforge": {
+      "template": "ui/stage381/g381_chain_reforge.png",
+      "region": [
+        0.22760416666666666,
+        0.6194444444444445,
+        0.32708333333333334,
+        0.6981481481481482
+      ],
+      "max_distance": 0.1
+    },
+    "g381_chain_selected": {
+      "hand_template": "ui/stage381/g381_chain_selected_native.png",
+      "hand_state": "raised",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.025,
+      "slot_hint": 139
+    },
+    "g381_club_2_slash": {
+      "hand_template": "ui/stage381/g381_club_2_slash_native.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.023,
+      "slot_hint": 139
+    },
+    "g381_dismantle_heart_q_ready": {
+      "hand_template": "ui/stage381/g381_dismantle_heart_q_ready_native.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.025,
+      "slot_hint": 516
+    },
+    "g381_dismantle_heart_q_ready_actor_native": {
+      "region": [
+        0.2989583333333333,
+        0.04351851851851852,
+        0.31354166666666666,
+        0.17685185185185184
+      ],
+      "template": "ui/stage381/g381_dismantle_heart_q_ready_actor_native.png",
+      "max_distance": 0.068
+    },
+    "g381_dismantle_panel_title": {
+      "region": [
+        0.4270833333333333,
+        0.15648148148148147,
+        0.5880208333333333,
+        0.2074074074074074
+      ],
+      "template": "ui/stage381/g381_dismantle_panel_title_native.png",
+      "max_distance": 0.068
+    },
+    "g381_leader_can_be_stolen": {
+      "template": "ui/stage381/g381_leader_can_be_stolen.png",
+      "region": [
+        0.6317708333333333,
+        0.08333333333333333,
+        0.7213541666666666,
+        0.25
+      ],
+      "max_distance": 0.106
+    },
+    "g381_leader_can_select_shameng": {
+      "template": "ui/stage381/g381_leader_can_select_shameng.png",
+      "region": [
+        0.6083333333333333,
+        0.07592592592592592,
+        0.7328125,
+        0.28425925925925927
+      ],
+      "max_distance": 0.14
+    },
+    "g381_leader_gold_shameng": {
+      "template": "ui/stage381/g381_leader_gold_shameng.png",
+      "region": [
+        0.6041666666666666,
+        0.29444444444444445,
+        0.73125,
+        0.3537037037037037
+      ],
+      "max_distance": 0.116
+    },
+    "g381_shameng_available": {
+      "template": "ui/stage381/g381_shameng_available.png",
+      "region": [
+        0.7541666666666667,
+        0.8518518518518519,
+        0.8479166666666667,
+        0.9268518518518518
+      ],
+      "max_distance": 0.09
+    },
+    "g381_shameng_diamond6_selected": {
+      "template": "ui/stage381/g381_shameng_diamond6_selected.png",
+      "region": [
+        0.17864583333333334,
+        0.7314814814814815,
+        0.2546875,
+        0.7888888888888889
+      ],
+      "max_distance": 0.078
+    },
+    "g381_shameng_diamond6_with_jink": {
+      "template": "ui/stage381/g381_shameng_diamond6_with_jink.png",
+      "region": [
+        0.17864583333333334,
+        0.7314814814814815,
+        0.2546875,
+        0.7888888888888889
+      ],
+      "max_distance": 0.078
+    },
+    "g381_shameng_diamond_j_selected": {
+      "template": "ui/stage381/g381_shameng_diamond_j_selected.png",
+      "region": [
+        0.07447916666666667,
+        0.7314814814814815,
+        0.15052083333333333,
+        0.7888888888888889
+      ],
+      "max_distance": 0.078
+    },
+    "g381_shameng_first_diamond6": {
+      "region": [
+        0.17083333333333334,
+        0.7638888888888888,
+        0.26458333333333334,
+        0.8314814814814815
+      ],
+      "template": "ui/stage381/g381_shameng_first_diamond6_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g381_shameng_leader_native_gold": {
+      "region": [
+        0.6114583333333333,
+        0.325,
+        0.6864583333333333,
+        0.3537037037037037
+      ],
+      "selected_glow": 0.12
+    },
+    "g381_shameng_material_prompt": {
+      "template": "ui/stage381/g381_shameng_material_prompt.png",
+      "region": [
+        0.25677083333333334,
+        0.7138888888888889,
+        0.7385416666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g381_shameng_native_d6_up": {
+      "region": [
+        0.17239583333333333,
+        0.7425925925925926,
+        0.25729166666666664,
+        0.8324074074074074
+      ],
+      "template": "ui/stage381/g381_shameng_native_d6_up.png",
+      "max_distance": 0.07
+    },
+    "g381_shameng_native_dj_gold": {
+      "region": [
+        0.0875,
+        0.7351851851851852,
+        0.15104166666666666,
+        0.7509259259259259
+      ],
+      "selected_glow": 0.09
+    },
+    "g381_shameng_native_prompt": {
+      "region": [
+        0.2598958333333333,
+        0.712037037037037,
+        0.4432291666666667,
+        0.7416666666666667
+      ],
+      "template": "ui/stage381/g381_shameng_native_prompt.png",
+      "max_distance": 0.07
+    },
+    "g381_shameng_second_diamond_j": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.15625,
+        0.9425925925925925
+      ],
+      "template": "ui/stage381/g381_shameng_second_diamond_j.png",
+      "max_distance": 0.07
+    },
+    "g381_steal_ancient_blade_of_leader": {
+      "region": [
+        0.128125,
+        0.5092592592592593,
+        0.21875,
+        0.7268518518518519
+      ],
+      "template": "ui/stage381/g381_steal_ancient_blade_of_leader_native.png",
+      "max_distance": 0.068
+    },
+    "g381_steal_diamond_3_ready": {
+      "hand_template": "ui/stage381/g381_steal_diamond_3_ready_native.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.025,
+      "slot_hint": 516
+    },
+    "g381_steal_diamond_3_ready_actor_native": {
+      "region": [
+        0.578125,
+        0.03981481481481482,
+        0.5947916666666667,
+        0.1398148148148148
+      ],
+      "template": "ui/stage381/g381_steal_diamond_3_ready_actor_native.png",
+      "max_distance": 0.068
+    },
+    "g381_steal_panel_title": {
+      "region": [
+        0.4270833333333333,
+        0.15648148148148147,
+        0.5880208333333333,
+        0.2074074074074074
+      ],
+      "template": "ui/stage381/g381_steal_panel_title_native.png",
+      "max_distance": 0.068
+    },
+    "g381_wine_ready": {
+      "hand_template": "ui/stage381/g381_wine_ready_native.png",
+      "hand_state": "ready",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.023,
+      "slot_hint": 328
+    },
+    "g381_wine_selected": {
+      "hand_template": "ui/stage381/g381_wine_selected_native.png",
+      "hand_state": "raised",
+      "visible_face": true,
+      "video_compatible": false,
+      "rank_distance": 0.023,
+      "slot_hint": 328
+    },
+    "g381_xiahou_dun": {
+      "template": "ui/stage381/g381_xiahou_dun.png",
+      "region": [
+        0.2859375,
+        0.06759259259259259,
+        0.38125,
+        0.25277777777777777
+      ],
+      "max_distance": 0.13
+    },
+    "g381_xiahou_dun_empty_after_dismantle": {
+      "template": "ui/stage381/g381_xiahou_dun_empty_after_dismantle.png",
+      "region": [
+        0.26875,
+        0.2759259259259259,
+        0.309375,
+        0.3333333333333333
+      ],
+      "max_distance": 0.129
+    },
+    "g381_xiahou_dying_prompt": {
+      "template": "ui/stage381/g381_xiahou_dying_prompt.png",
+      "region": [
+        0.35625,
+        0.7138888888888889,
+        0.6494791666666667,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g381_xiahou_native_empty_hand": {
+      "region": [
+        0.29739583333333336,
+        0.29259259259259257,
+        0.32395833333333335,
+        0.337037037037037
+      ],
+      "template": "ui/stage381/g381_xiahou_native_empty_hand_native.png",
+      "max_distance": 0.07
+    },
+    "g381_xiahou_rescue_cancel_highlight": {
+      "template": "ui/stage381/g381_xiahou_rescue_cancel_highlight.png",
+      "region": [
+        0.6244791666666667,
+        0.6175925925925926,
+        0.7328125,
+        0.6953703703703704
+      ],
+      "max_distance": 0.11
+    },
+    "g381_xiahou_spade4_only_hand": {
+      "region": [
+        0.128125,
+        0.2537037037037037,
+        0.21875,
+        0.4685185185185185
+      ],
+      "template": "ui/stage381/g381_xiahou_spade4_only_hand_native.png",
+      "max_distance": 0.068
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "发动右下歃盟",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g381_shameng_available",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g381_shameng_available"
+      ],
+      "skip_if": [
+        [
+          "g381_shameng_material_prompt",
+          "g381_shameng_first_diamond6"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "歃盟先选择方块6杀",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g381_shameng_first_diamond6",
+      "expect": [
+        "battle_disabled_confirm",
+        "g381_shameng_material_prompt",
+        "g381_shameng_first_diamond6"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g381_shameng_material_prompt",
+          "g381_shameng_first_diamond6"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g381_shameng_material_prompt",
+          "g381_shameng_diamond6_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "歃盟再选择方块J闪",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g381_shameng_second_diamond_j",
+      "expect": [
+        "battle_disabled_confirm",
+        "g381_shameng_material_prompt",
+        "g381_shameng_diamond6_selected",
+        "g381_shameng_second_diamond_j"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g381_shameng_native_prompt",
+          "g381_shameng_native_d6_up",
+          "g381_shameng_second_diamond_j"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g381_shameng_material_prompt",
+          "g381_shameng_diamond6_with_jink",
+          "g381_shameng_diamond_j_selected"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g381_shameng_native_prompt",
+          "g381_shameng_native_d6_up",
+          "g381_shameng_native_dj_gold"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "双素材就绪后指定上偏右主公界刘备",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.6713541666666667,
+        0.14074074074074075
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g381_shameng_material_prompt",
+        "g381_shameng_diamond6_with_jink",
+        "g381_shameng_diamond_j_selected",
+        "g381_leader_can_select_shameng"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g381_shameng_native_prompt",
+          "g381_shameng_native_d6_up",
+          "g381_shameng_native_dj_gold"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g381_shameng_material_prompt",
+          "g381_leader_gold_shameng"
+        ],
+        [
+          "battle_active_confirm",
+          "g381_shameng_native_prompt",
+          "g381_shameng_native_d6_up",
+          "g381_shameng_native_dj_gold",
+          "g381_shameng_leader_native_gold"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认歃盟给界刘备",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g381_shameng_material_prompt",
+        "g381_leader_gold_shameng",
+        "g381_shameng_diamond_j_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g381_shameng_native_prompt",
+          "g381_shameng_native_d6_up",
+          "g381_shameng_native_dj_gold",
+          "g381_shameng_leader_native_gold"
+        ]
+      ]
+    },
+    {
+      "label": "选择黑色J铁索连环等待重铸",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g381_chain_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g381_chain_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g381_chain_selected",
+          "g381_chain_reforge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点击重铸，保留歃盟所得酒和杀",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g381_chain_reforge",
+      "expect": [
+        "battle_disabled_confirm",
+        "g381_chain_selected",
+        "g381_chain_reforge"
+      ]
+    },
+    {
+      "label": "将红桃Q过河拆桥拖到上偏左夏侯惇",
+      "timeout": 19,
+      "settle": 0.12,
+      "swipe": {
+        "start": "g381_dismantle_heart_q_ready",
+        "end": [
+          0.3390625,
+          0.1638888888888889
+        ],
+        "milliseconds": 270
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g381_dismantle_heart_q_ready",
+        "g381_xiahou_dun"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g381_dismantle_heart_q_ready",
+          "g381_dismantle_heart_q_ready_actor_native"
+        ]
+      ]
+    },
+    {
+      "label": "拆夏侯惇唯一手牌黑桃4雷杀",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g381_xiahou_spade4_only_hand",
+      "expect": [
+        "g381_dismantle_panel_title",
+        "g381_xiahou_spade4_only_hand"
+      ]
+    },
+    {
+      "label": "将梅花3顺手牵羊拖到上偏右主公界刘备",
+      "timeout": 19,
+      "settle": 0.12,
+      "swipe": {
+        "start": "g381_steal_diamond_3_ready",
+        "end": [
+          0.6729166666666667,
+          0.14351851851851852
+        ],
+        "milliseconds": 270
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g381_steal_diamond_3_ready",
+        "g381_leader_can_be_stolen"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g381_steal_diamond_3_ready",
+          "g381_steal_diamond_3_ready_actor_native"
+        ]
+      ]
+    },
+    {
+      "label": "从界刘备装备区取得黑桃A古锭刀",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g381_steal_ancient_blade_of_leader",
+      "expect": [
+        "g381_steal_panel_title",
+        "g381_steal_ancient_blade_of_leader"
+      ]
+    },
+    {
+      "label": "选择所得黑桃A古锭刀",
+      "timeout": 19,
+      "settle": 0,
+      "tap": "g381_blade_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g381_blade_ready"
+      ],
+      "skip_if": [
+        [
+          "g381_blade_live_confirm",
+          "g381_blade_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认装备黑桃A古锭刀",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g381_blade_live_confirm",
+      "expect": [
+        "g381_blade_live_confirm",
+        "g381_blade_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g381_blade_live_confirm",
+          "g381_blade_selected",
+          "g381_blade_native_gold"
+        ]
+      ]
+    },
+    {
+      "label": "选择方块9酒",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g381_wine_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g381_wine_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g381_wine_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认饮用方块9酒",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g381_wine_selected"
+      ]
+    },
+    {
+      "label": "用黑色2杀攻击空手牌的夏侯惇",
+      "timeout": 19,
+      "settle": 0.12,
+      "swipe": {
+        "start": "g381_club_2_slash",
+        "end": [
+          0.34010416666666665,
+          0.16111111111111112
+        ],
+        "milliseconds": 270
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g381_club_2_slash",
+        "g381_xiahou_dun_empty_after_dismantle"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g381_club_2_slash",
+          "g381_dismantle_heart_q_ready_actor_native",
+          "g381_xiahou_native_empty_hand"
+        ]
+      ]
+    },
+    {
+      "label": "取消夏侯惇濒死救援",
+      "timeout": 31,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g381_xiahou_dying_prompt",
+        "battle_disabled_confirm",
+        "g381_xiahou_rescue_cancel_highlight",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

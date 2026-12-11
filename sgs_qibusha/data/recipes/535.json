@@ -1,0 +1,907 @@
+{
+  "stage": 535,
+  "title": "孤注一掷",
+  "source": "https://www.bilibili.com/video/BV1yYybzEEMJ/",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g535_arrows_all_target_prompt": {
+      "region": [
+        0.23802083333333332,
+        0.7138888888888889,
+        0.7765625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage535/g535_arrows_all_target_prompt.png",
+      "max_distance": 0.105
+    },
+    "g535_black2_renwang_remains_equipped": {
+      "region": [
+        0.23020833333333332,
+        0.4925925925925926,
+        0.3109375,
+        0.6898148148148148
+      ],
+      "template": "ui/stage535/g535_black2_renwang_remains_equipped.png",
+      "max_distance": 0.088
+    },
+    "g535_caocao_alive_after_both_duels": {
+      "region": [
+        0.30520833333333336,
+        0.06296296296296296,
+        0.36354166666666665,
+        0.16944444444444445
+      ],
+      "template": "ui/stage535/g535_caocao_alive_after_both_duels.png",
+      "max_distance": 0.115
+    },
+    "g535_caocao_defeated": {
+      "region": [
+        0.30052083333333335,
+        0.06296296296296296,
+        0.3770833333333333,
+        0.2861111111111111
+      ],
+      "template": "ui/stage535/g535_caocao_defeated.png",
+      "max_distance": 0.12
+    },
+    "g535_caocao_dying": {
+      "region": [
+        0.30364583333333334,
+        0.09351851851851851,
+        0.35052083333333334,
+        0.19537037037037036
+      ],
+      "template": "ui/stage535/g535_caocao_dying.png",
+      "max_distance": 0.125
+    },
+    "g535_caocao_final_rescue_text": {
+      "region": [
+        0.359375,
+        0.7138888888888889,
+        0.6625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage535/g535_caocao_final_rescue_text.png",
+      "max_distance": 0.105
+    },
+    "g535_caocao_portrait_left_upper_target": {
+      "region": [
+        0.3020833333333333,
+        0.049074074074074076,
+        0.36354166666666665,
+        0.16666666666666666
+      ],
+      "template": "ui/stage535/g535_caocao_portrait_left_upper_target.png",
+      "max_distance": 0.12
+    },
+    "g535_club2_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7342592592592593,
+        0.16666666666666666,
+        0.812962962962963
+      ],
+      "template": "ui/stage535/g535_club2_slash_raised.png",
+      "max_distance": 0.058
+    },
+    "g535_club2_slash_ready": {
+      "region": [
+        0.07239583333333334,
+        0.7638888888888888,
+        0.16614583333333333,
+        0.8324074074074074
+      ],
+      "template": "ui/stage535/g535_club2_slash_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g535_club2_slash_to_lingju_on_table": {
+      "region": [
+        0.4661458333333333,
+        0.3962962962962963,
+        0.5364583333333334,
+        0.5074074074074074
+      ],
+      "template": "ui/stage535/g535_club2_slash_to_lingju_on_table.png",
+      "max_distance": 0.093
+    },
+    "g535_diamond7_slash_on_caocao": {
+      "region": [
+        0.4661458333333333,
+        0.3962962962962963,
+        0.5364583333333334,
+        0.5074074074074074
+      ],
+      "template": "ui/stage535/g535_diamond7_slash_on_caocao.png",
+      "max_distance": 0.093
+    },
+    "g535_diamond7_slash_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7527777777777778,
+        0.2708333333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/stage535/g535_diamond7_slash_ready.png",
+      "max_distance": 0.058
+    },
+    "g535_diamond_a_crossbow_ready": {
+      "region": [
+        0.38645833333333335,
+        0.7527777777777778,
+        0.4786458333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/stage535/g535_diamond_a_crossbow_ready.png",
+      "max_distance": 0.058
+    },
+    "g535_diamond_a_duel_retained_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7527777777777778,
+        0.16666666666666666,
+        0.8305555555555556
+      ],
+      "template": "ui/stage535/g535_diamond_a_duel_retained_ready.png",
+      "max_distance": 0.058
+    },
+    "g535_heart10_slash_for_xunyu": {
+      "region": [
+        0.17864583333333334,
+        0.7527777777777778,
+        0.2708333333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/stage535/g535_heart10_slash_for_xunyu.png",
+      "max_distance": 0.058
+    },
+    "g535_heart10_wine_slash_on_table": {
+      "region": [
+        0.4661458333333333,
+        0.3962962962962963,
+        0.5364583333333334,
+        0.5074074074074074
+      ],
+      "template": "ui/stage535/g535_heart10_wine_slash_on_table.png",
+      "max_distance": 0.093
+    },
+    "g535_heart_a_arrows_raised": {
+      "region": [
+        0.28229166666666666,
+        0.7342592592592593,
+        0.37447916666666664,
+        0.812962962962963
+      ],
+      "template": "ui/stage535/g535_heart_a_arrows_raised.png",
+      "max_distance": 0.058
+    },
+    "g535_heart_a_arrows_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7527777777777778,
+        0.37447916666666664,
+        0.8305555555555556
+      ],
+      "template": "ui/stage535/g535_heart_a_arrows_ready.png",
+      "max_distance": 0.058
+    },
+    "g535_lingju_defeated": {
+      "region": [
+        0.890625,
+        0.2601851851851852,
+        0.9666666666666667,
+        0.4842592592592593
+      ],
+      "template": "ui/stage535/g535_lingju_defeated.png",
+      "max_distance": 0.12
+    },
+    "g535_lingju_dying": {
+      "region": [
+        0.8994791666666667,
+        0.30462962962962964,
+        0.9463541666666667,
+        0.4064814814814815
+      ],
+      "template": "ui/stage535/g535_lingju_dying.png",
+      "max_distance": 0.125
+    },
+    "g535_lingju_dying_prompt": {
+      "region": [
+        0.3578125,
+        0.7138888888888889,
+        0.665625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage535/g535_lingju_dying_prompt.png",
+      "max_distance": 0.105
+    },
+    "g535_lingju_face_target": {
+      "region": [
+        0.8833333333333333,
+        0.2212962962962963,
+        0.9494791666666667,
+        0.3435185185185185
+      ],
+      "template": "ui/stage535/g535_lingju_face_target.png",
+      "max_distance": 0.13
+    },
+    "g535_lingju_selected": {
+      "region": [
+        0.9682291666666667,
+        0.4583333333333333,
+        0.9973958333333334,
+        0.5416666666666666
+      ],
+      "template": "ui/stage535/g535_lingju_selected.png",
+      "max_distance": 0.105
+    },
+    "g535_moukui_choose_option": {
+      "region": [
+        0.3859375,
+        0.7138888888888889,
+        0.6203125,
+        0.7472222222222222
+      ],
+      "template": "ui/stage535/g535_moukui_choose_option.png",
+      "max_distance": 0.105
+    },
+    "g535_moukui_discard_panel_title": {
+      "region": [
+        0.45625,
+        0.12777777777777777,
+        0.5541666666666667,
+        0.18981481481481483
+      ],
+      "template": "ui/stage535/g535_moukui_discard_panel_title.png",
+      "max_distance": 0.09
+    },
+    "g535_moukui_discard_xunyu_hand": {
+      "region": [
+        0.4239583333333333,
+        0.6148148148148148,
+        0.5760416666666667,
+        0.6851851851851852
+      ],
+      "template": "ui/stage535/g535_moukui_discard_xunyu_hand.png",
+      "max_distance": 0.09
+    },
+    "g535_moukui_draw_left": {
+      "region": [
+        0.2421875,
+        0.6148148148148148,
+        0.37395833333333334,
+        0.6824074074074075
+      ],
+      "template": "ui/stage535/g535_moukui_draw_left.png",
+      "max_distance": 0.088
+    },
+    "g535_mvp_fuwan_535": {
+      "region": [
+        0.5322916666666667,
+        0.17962962962962964,
+        0.875,
+        0.38055555555555554
+      ],
+      "template": "ui/stage535/g535_mvp_fuwan_535.png",
+      "max_distance": 0.115
+    },
+    "g535_only_back_in_xunyu_hand": {
+      "region": [
+        0.125,
+        0.23703703703703705,
+        0.20989583333333334,
+        0.4351851851851852
+      ],
+      "template": "ui/stage535/g535_only_back_in_xunyu_hand.png",
+      "max_distance": 0.092
+    },
+    "g535_slash_asks_for_one_target": {
+      "region": [
+        0.3546875,
+        0.7138888888888889,
+        0.6567708333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage535/g535_slash_asks_for_one_target.png",
+      "max_distance": 0.105
+    },
+    "g535_spade3_wine_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7342592592592593,
+        0.2708333333333333,
+        0.812962962962963
+      ],
+      "template": "ui/stage535/g535_spade3_wine_raised.png",
+      "max_distance": 0.058
+    },
+    "g535_spade3_wine_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7527777777777778,
+        0.2708333333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/stage535/g535_spade3_wine_ready.png",
+      "max_distance": 0.058
+    },
+    "g535_spade_a_duel_reward_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7527777777777778,
+        0.37447916666666664,
+        0.8305555555555556
+      ],
+      "template": "ui/stage535/g535_spade_a_duel_reward_ready.png",
+      "max_distance": 0.058
+    },
+    "g535_xunyu_defeated": {
+      "region": [
+        0.0005208333333333333,
+        0.2657407407407407,
+        0.0765625,
+        0.4898148148148148
+      ],
+      "template": "ui/stage535/g535_xunyu_defeated.png",
+      "max_distance": 0.12
+    },
+    "g535_xunyu_dying": {
+      "region": [
+        0.009375,
+        0.29907407407407405,
+        0.05625,
+        0.4009259259259259
+      ],
+      "template": "ui/stage535/g535_xunyu_dying.png",
+      "max_distance": 0.125
+    },
+    "g535_xunyu_dying_prompt": {
+      "region": [
+        0.359375,
+        0.7138888888888889,
+        0.665625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage535/g535_xunyu_dying_prompt.png",
+      "max_distance": 0.105
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "native_535_moukui_draw": {
+      "region": [
+        0.24427083333333333,
+        0.612037037037037,
+        0.37604166666666666,
+        0.6907407407407408
+      ],
+      "green_button": 0.23
+    },
+    "native_535_moukui_discard": {
+      "region": [
+        0.4203125,
+        0.6129629629629629,
+        0.5802083333333333,
+        0.6888888888888889
+      ],
+      "green_button": 0.23
+    },
+    "native_535_moukui_cancel": {
+      "region": [
+        0.6192708333333333,
+        0.612037037037037,
+        0.7630208333333334,
+        0.6907407407407408
+      ],
+      "green_button": 0.23
+    },
+    "native_535_heart10_slash": {
+      "hand_template": "ui/stage535/g535_live_heart10_slash_label.png",
+      "hand_state": "ready",
+      "video_compatible": true
+    },
+    "native_535_spade_a_duel": {
+      "hand_template": "ui/stage119/spadea_duel_label.png",
+      "hand_state": "ready",
+      "video_compatible": true
+    },
+    "native_535_diamond_a_duel": {
+      "hand_template": "ui/hand/card_duel_diamond_a.png",
+      "hand_state": "ready",
+      "video_compatible": true
+    },
+    "native_535_diamond_a_crossbow": {
+      "hand_template": "ui/stage15/s15_crossbow_diamond_a_label.png",
+      "hand_state": "ready",
+      "video_compatible": true
+    },
+    "native_535_heart10_slash_unavailable": {
+      "hand_template": "ui/stage535/g535_live_heart10_slash_label.png",
+      "hand_state": "disabled",
+      "video_compatible": true
+    },
+    "native_535_diamond7_slash": {
+      "hand_template": "ui/stage114/diamond7_slash_label.png",
+      "hand_state": "ready",
+      "video_compatible": true
+    },
+    "native_535_heart_a_archers": {
+      "hand_template": "ui/hand/card_archers_heart_a.png",
+      "hand_state": "ready",
+      "video_compatible": true
+    },
+    "native_535_spadea_lightning": {
+      "hand_template": "ui/stage105/g105_lightning_spadea_remains_label.png",
+      "hand_state": "ready",
+      "video_compatible": true
+    },
+    "native_535_heartq_dismantle": {
+      "hand_template": "ui/stage17/s17_dismantle_heart_q_label.png",
+      "hand_state": "ready",
+      "video_compatible": true
+    },
+    "native_card_picker_timer": {
+      "countdown_layout": "card_picker"
+    },
+    "native_shared_pick_timer": {
+      "countdown_layout": "shared_pick"
+    },
+    "native_shared_pick_response_timer": {
+      "countdown_layout": "shared_pick_response"
+    },
+    "native_single_row_picker_timer": {
+      "countdown_layout": "single_row_picker"
+    },
+    "native_single_row_picker_confirm_timer": {
+      "countdown_layout": "single_row_picker_confirm"
+    },
+    "native_field_card_picker_timer": {
+      "countdown_layout": "field_card_picker"
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready",
+    "native_535_diamond7_slash",
+    "native_535_diamond_a_crossbow",
+    "native_535_diamond_a_duel",
+    "native_535_heart10_slash",
+    "native_535_heart10_slash_unavailable",
+    "native_535_heart_a_archers",
+    "native_535_heartq_dismantle",
+    "native_535_spade_a_duel",
+    "native_535_spadea_lightning"
+  ],
+  "actions": [
+    {
+      "label": "选首槽梅花2杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g535_club2_slash_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g535_club2_slash_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g535_club2_slash_ready"
+        ]
+      ]
+    },
+    {
+      "label": "点右侧灵雎为目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9213541666666667,
+        0.375
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g535_slash_asks_for_one_target",
+        "g535_club2_slash_raised",
+        "g535_lingju_face_target"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g535_slash_asks_for_one_target",
+          "g535_club2_slash_raised",
+          "g535_lingju_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对灵雎亮框后确定出杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g535_slash_asks_for_one_target",
+        "g535_club2_slash_raised",
+        "g535_lingju_selected"
+      ]
+    },
+    {
+      "label": "谋溃左侧摸1张牌，取得黑桃3酒",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "native_535_moukui_draw",
+      "expect": [
+        "battle_countdown",
+        "native_535_moukui_draw",
+        "native_535_moukui_cancel"
+      ],
+      "auxiliary": [
+        "g535_moukui_choose_option",
+        "g535_club2_slash_to_lingju_on_table",
+        "g535_moukui_draw_left"
+      ]
+    },
+    {
+      "label": "取消灵雎的救援，等待连弩等三张战利牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g535_lingju_dying",
+        "g535_lingju_dying_prompt",
+        "g535_club2_slash_to_lingju_on_table"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g535_lingju_defeated",
+          "g535_diamond_a_crossbow_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "按新录像先选2/5黑桃3酒，保留第4槽连弩",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g535_spade3_wine_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g535_lingju_defeated",
+        "g535_spade3_wine_ready"
+      ]
+    },
+    {
+      "label": "确认饮黑桃3酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g535_spade3_wine_raised"
+      ]
+    },
+    {
+      "label": "酒已用，再装备3/4方块A诸葛连弩",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": "native_535_diamond_a_crossbow",
+        "end": [
+          0.49114583333333334,
+          0.4638888888888889
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "native_535_diamond_a_crossbow",
+        "native_535_heart10_slash_unavailable"
+      ],
+      "auxiliary": [
+        "g535_lingju_defeated",
+        "g535_diamond_a_crossbow_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "native_535_diamond_a_crossbow",
+          "native_535_heart10_slash"
+        ]
+      ]
+    },
+    {
+      "label": "核对红桃10酒杀后拖向左侧荀彧",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": "native_535_heart10_slash",
+        "end": [
+          0.07552083333333333,
+          0.35648148148148145
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "native_535_heart10_slash"
+      ],
+      "auxiliary": [
+        "g535_heart10_slash_for_xunyu",
+        "g535_lingju_defeated"
+      ]
+    },
+    {
+      "label": "对荀彧的谋溃选弃对手1张牌",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "native_535_moukui_discard",
+      "expect": [
+        "battle_countdown",
+        "native_535_moukui_draw",
+        "native_535_moukui_discard"
+      ],
+      "auxiliary": [
+        "g535_moukui_choose_option",
+        "g535_heart10_wine_slash_on_table",
+        "g535_moukui_discard_xunyu_hand"
+      ]
+    },
+    {
+      "label": "点唯一背面手牌，保留装备区仁王盾",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g535_only_back_in_xunyu_hand",
+      "expect": [
+        "g535_moukui_discard_panel_title",
+        "g535_only_back_in_xunyu_hand",
+        "g535_black2_renwang_remains_equipped"
+      ]
+    },
+    {
+      "label": "取消荀彧的濒死救援，等待黑桃A决斗等三张战利牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g535_xunyu_dying",
+        "g535_xunyu_dying_prompt",
+        "g535_lingju_defeated"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g535_xunyu_defeated",
+          "g535_spade_a_duel_reward_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对新摸的黑桃A决斗后拖向左上曹操",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": "native_535_spade_a_duel",
+        "end": [
+          0.3302083333333333,
+          0.17407407407407408
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "native_535_spade_a_duel"
+      ],
+      "auxiliary": [
+        "g535_spade_a_duel_reward_ready",
+        "g535_xunyu_defeated",
+        "g535_lingju_defeated",
+        "g535_caocao_portrait_left_upper_target"
+      ]
+    },
+    {
+      "label": "核对方块A决斗后拖向曹操",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": "native_535_diamond_a_duel",
+        "end": [
+          0.3302083333333333,
+          0.17407407407407408
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "native_535_diamond_a_duel"
+      ],
+      "auxiliary": [
+        "g535_diamond_a_duel_retained_ready",
+        "g535_xunyu_defeated",
+        "g535_caocao_portrait_left_upper_target"
+      ]
+    },
+    {
+      "label": "核对方块7杀后拖向曹操",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": "native_535_diamond7_slash",
+        "end": [
+          0.3302083333333333,
+          0.17407407407407408
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "native_535_diamond7_slash"
+      ],
+      "auxiliary": [
+        "g535_diamond7_slash_ready",
+        "g535_xunyu_defeated",
+        "g535_caocao_alive_after_both_duels"
+      ],
+      "retry_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "native_535_heart_a_archers",
+          "native_535_spadea_lightning",
+          "native_535_heartq_dismantle"
+        ]
+      ]
+    },
+    {
+      "label": "方块7杀后谋溃摸1张牌，取到红桃A万箭齐发",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "native_535_moukui_draw",
+      "expect": [
+        "battle_countdown",
+        "native_535_moukui_draw",
+        "native_535_moukui_cancel"
+      ],
+      "auxiliary": [
+        "g535_moukui_choose_option",
+        "g535_diamond7_slash_on_caocao",
+        "g535_moukui_draw_left"
+      ]
+    },
+    {
+      "label": "核对红桃A万箭齐发后选中",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "native_535_heart_a_archers",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "native_535_heart_a_archers"
+      ],
+      "auxiliary": [
+        "g535_heart_a_arrows_ready"
+      ]
+    },
+    {
+      "label": "确定万箭齐发",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g535_heart_a_arrows_raised",
+        "g535_arrows_all_target_prompt"
+      ]
+    },
+    {
+      "label": "取消曹操的终局求桃，等待三名敌将均阵亡",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g535_caocao_dying",
+        "g535_caocao_final_rescue_text",
+        "g535_xunyu_defeated",
+        "g535_lingju_defeated"
+      ],
+      "skip_if": [
+        [
+          "g535_caocao_defeated"
+        ],
+        [
+          "g535_mvp_fuwan_535"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "max_attempts": 3,
+  "retry_actions": [
+    {
+      "label": "缺方块7杀导致伤害不足，正常结束出牌后点结算再战",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "native_535_heart_a_archers",
+        "native_535_spadea_lightning",
+        "native_535_heartq_dismantle"
+      ],
+      "control": "battle_idle",
+      "timeout": 12,
+      "settle": 0
+    }
+  ],
+  "verification": {
+    "reports": [
+      "runs/20261205_010001_102ee5/report.json"
+    ],
+    "recipe_sha256": "2db76f5d8ad9e9a826c106a83ece425c018857113039e719f175fb765129fba1",
+    "same_battle_segments": 1
+  }
+}

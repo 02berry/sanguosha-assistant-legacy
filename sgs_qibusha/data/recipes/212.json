@@ -1,0 +1,975 @@
+{
+  "stage": 212,
+  "title": "徐谋缓图",
+  "source": "https://www.bilibili.com/video/BV1bQXYB3ENX/?p=2",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g212_bow_h5_raised": {
+      "region": [
+        0.07135416666666666,
+        0.7416666666666667,
+        0.165625,
+        0.8175925925925925
+      ],
+      "template": "ui/stage212/g212_bow_h5_raised_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g212_bow_h5_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/stage212/g212_bow_h5_ready.png",
+      "max_distance": 0.07
+    },
+    "g212_cao_dying": {
+      "region": [
+        0.359375,
+        0.7083333333333334,
+        0.6421875,
+        0.7296296296296296
+      ],
+      "template": "ui/stage212/g212_cao_dying.png",
+      "max_distance": 0.073
+    },
+    "g212_caocao_hp_before_c2": {
+      "region": [
+        0.4354166666666667,
+        0.17222222222222222,
+        0.4588541666666667,
+        0.3101851851851852
+      ],
+      "template": "ui/stage212/g212_caocao_hp_before_c2.png",
+      "max_distance": 0.053
+    },
+    "g212_caocao_hp_before_c3": {
+      "region": [
+        0.4354166666666667,
+        0.17222222222222222,
+        0.4588541666666667,
+        0.3101851851851852
+      ],
+      "template": "ui/stage212/g212_caocao_hp_before_c3.png",
+      "max_distance": 0.053
+    },
+    "g212_caocao_hp_before_c5": {
+      "region": [
+        0.4354166666666667,
+        0.17222222222222222,
+        0.4588541666666667,
+        0.3101851851851852
+      ],
+      "template": "ui/stage212/g212_caocao_hp_before_c5.png",
+      "max_distance": 0.053
+    },
+    "g212_caocao_hp_before_c7": {
+      "region": [
+        0.4354166666666667,
+        0.17222222222222222,
+        0.4588541666666667,
+        0.3101851851851852
+      ],
+      "template": "ui/stage212/g212_caocao_hp_before_c7.png",
+      "max_distance": 0.053
+    },
+    "g212_caocao_slash_c2_selected": {
+      "region": [
+        0.46197916666666666,
+        0.29907407407407405,
+        0.5380208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage212/g212_caocao_slash_c2_selected.png",
+      "max_distance": 0.069
+    },
+    "g212_caocao_slash_c3_selected": {
+      "region": [
+        0.46197916666666666,
+        0.29907407407407405,
+        0.5380208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage212/g212_caocao_slash_c3_selected.png",
+      "max_distance": 0.069
+    },
+    "g212_caocao_slash_c5_selected": {
+      "region": [
+        0.46197916666666666,
+        0.29907407407407405,
+        0.5380208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage212/g212_caocao_slash_c5_selected.png",
+      "max_distance": 0.069
+    },
+    "g212_caocao_slash_c7_selected": {
+      "region": [
+        0.46197916666666666,
+        0.29907407407407405,
+        0.5380208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage212/g212_caocao_slash_c7_selected.png",
+      "max_distance": 0.069
+    },
+    "g212_crossbow_after_jinying_live0614d": {
+      "region": [
+        0.884375,
+        0.862037037037037,
+        0.99375,
+        0.9435185185185185
+      ],
+      "template": "ui/stage212/g212_crossbow_after_jinying_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g212_crossbow_ca_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7527777777777778,
+        0.15052083333333333,
+        0.8333333333333334
+      ],
+      "template": "ui/stage212/g212_crossbow_ca_raised.png",
+      "max_distance": 0.07
+    },
+    "g212_crossbow_ca_raised_step2_0231": {
+      "region": [
+        0.07291666666666667,
+        0.7444444444444445,
+        0.16354166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage212/g212_crossbow_ca_raised_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g212_crossbow_ca_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/stage212/g212_crossbow_ca_ready.png",
+      "max_distance": 0.07
+    },
+    "g212_d2_inactive_after_lightning": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/stage212/g212_d2_inactive_after_lightning.png",
+      "max_distance": 0.07
+    },
+    "g212_d2_left_after_jinying_live0614d": {
+      "region": [
+        0.0734375,
+        0.7675925925925926,
+        0.165625,
+        0.8388888888888889
+      ],
+      "template": "ui/stage212/g212_d2_left_after_jinying_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g212_d3_jink_shift_after_crossbow": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/stage212/g212_d3_jink_shift_after_crossbow.png",
+      "max_distance": 0.07
+    },
+    "g212_d3_left_after_jinying_live0614d": {
+      "region": [
+        0.171875,
+        0.7675925925925926,
+        0.26458333333333334,
+        0.8388888888888889
+      ],
+      "template": "ui/stage212/g212_d3_left_after_jinying_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g212_draw_h7_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.15052083333333333,
+        0.8388888888888889
+      ],
+      "template": "ui/stage212/g212_draw_h7_raised.png",
+      "max_distance": 0.07
+    },
+    "g212_draw_h7_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/stage212/g212_draw_h7_ready.png",
+      "max_distance": 0.07
+    },
+    "g212_horse_s5_inactive_after_bow": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/stage212/g212_horse_s5_inactive_after_bow.png",
+      "max_distance": 0.07
+    },
+    "g212_horse_s5_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7527777777777778,
+        0.15052083333333333,
+        0.8333333333333334
+      ],
+      "template": "ui/stage212/g212_horse_s5_raised.png",
+      "max_distance": 0.07
+    },
+    "g212_horse_s5_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/stage212/g212_horse_s5_ready.png",
+      "max_distance": 0.07
+    },
+    "g212_jinying_offer": {
+      "region": [
+        0.3625,
+        0.7083333333333334,
+        0.6359375,
+        0.7296296296296296
+      ],
+      "template": "ui/stage212/g212_jinying_offer.png",
+      "max_distance": 0.075
+    },
+    "g212_lightning_sa_inactive_after_horse": {
+      "region": [
+        0.17864583333333334,
+        0.8490740740740741,
+        0.24895833333333334,
+        0.9555555555555556
+      ],
+      "template": "ui/stage212/g212_lightning_sa_inactive_after_horse.png",
+      "max_distance": 0.084
+    },
+    "g212_lightning_sa_raised": {
+      "region": [
+        0.17291666666666666,
+        0.75,
+        0.24895833333333334,
+        0.8305555555555556
+      ],
+      "template": "ui/stage212/g212_lightning_sa_raised.png",
+      "max_distance": 0.07
+    },
+    "g212_lightning_sa_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/stage212/g212_lightning_sa_ready.png",
+      "max_distance": 0.07
+    },
+    "g212_lightning_sa_slot3_after_bow": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/stage212/g212_lightning_sa_slot3_after_bow.png",
+      "max_distance": 0.07
+    },
+    "g212_slash_c2_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7555555555555555,
+        0.346875,
+        0.8361111111111111
+      ],
+      "template": "ui/stage212/g212_slash_c2_raised.png",
+      "max_distance": 0.063
+    },
+    "g212_slash_c2_rank_raised": {
+      "region": [
+        0.26927083333333335,
+        0.7472222222222222,
+        0.28541666666666665,
+        0.7944444444444444
+      ],
+      "template": "ui/stage212/g212_slash_c2_rank_raised.png",
+      "max_distance": 0.044
+    },
+    "g212_slash_c2_rank_ready": {
+      "region": [
+        0.26927083333333335,
+        0.7601851851851852,
+        0.28541666666666665,
+        0.8046296296296296
+      ],
+      "template": "ui/stage212/g212_slash_c2_rank_ready.png",
+      "max_distance": 0.038
+    },
+    "g212_slash_c2_rank_ready_live0614d": {
+      "region": [
+        0.26927083333333335,
+        0.7657407407407407,
+        0.2984375,
+        0.8351851851851851
+      ],
+      "template": "ui/stage212/g212_slash_c2_rank_ready_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g212_slash_c2_ready": {
+      "region": [
+        0.26927083333333335,
+        0.7638888888888888,
+        0.3614583333333333,
+        0.9833333333333333
+      ],
+      "template": "ui/stage212/g212_slash_c2_ready_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g212_slash_c3_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7555555555555555,
+        0.346875,
+        0.8361111111111111
+      ],
+      "template": "ui/stage212/g212_slash_c3_raised.png",
+      "max_distance": 0.063
+    },
+    "g212_slash_c3_rank_raised": {
+      "region": [
+        0.26927083333333335,
+        0.7472222222222222,
+        0.28541666666666665,
+        0.7944444444444444
+      ],
+      "template": "ui/stage212/g212_slash_c3_rank_raised.png",
+      "max_distance": 0.044
+    },
+    "g212_slash_c3_rank_ready": {
+      "region": [
+        0.26927083333333335,
+        0.7601851851851852,
+        0.28541666666666665,
+        0.8046296296296296
+      ],
+      "template": "ui/stage212/g212_slash_c3_rank_ready.png",
+      "max_distance": 0.038
+    },
+    "g212_slash_c3_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/stage212/g212_slash_c3_ready.png",
+      "max_distance": 0.048
+    },
+    "g212_slash_c5_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7555555555555555,
+        0.346875,
+        0.8361111111111111
+      ],
+      "template": "ui/stage212/g212_slash_c5_raised.png",
+      "max_distance": 0.063
+    },
+    "g212_slash_c5_rank_raised": {
+      "region": [
+        0.26927083333333335,
+        0.7472222222222222,
+        0.28541666666666665,
+        0.7944444444444444
+      ],
+      "template": "ui/stage212/g212_slash_c5_rank_raised.png",
+      "max_distance": 0.044
+    },
+    "g212_slash_c5_rank_ready": {
+      "region": [
+        0.26927083333333335,
+        0.7601851851851852,
+        0.28541666666666665,
+        0.8046296296296296
+      ],
+      "template": "ui/stage212/g212_slash_c5_rank_ready.png",
+      "max_distance": 0.038
+    },
+    "g212_slash_c5_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/stage212/g212_slash_c5_ready.png",
+      "max_distance": 0.048
+    },
+    "g212_slash_c7_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7555555555555555,
+        0.346875,
+        0.8361111111111111
+      ],
+      "template": "ui/stage212/g212_slash_c7_raised.png",
+      "max_distance": 0.063
+    },
+    "g212_slash_c7_rank_raised": {
+      "region": [
+        0.26927083333333335,
+        0.7472222222222222,
+        0.28541666666666665,
+        0.7944444444444444
+      ],
+      "template": "ui/stage212/g212_slash_c7_rank_raised.png",
+      "max_distance": 0.044
+    },
+    "g212_slash_c7_rank_ready": {
+      "region": [
+        0.26927083333333335,
+        0.7601851851851852,
+        0.28541666666666665,
+        0.8046296296296296
+      ],
+      "template": "ui/stage212/g212_slash_c7_rank_ready.png",
+      "max_distance": 0.038
+    },
+    "g212_slash_c7_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/stage212/g212_slash_c7_ready.png",
+      "max_distance": 0.048
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "第一槽选择红桃7无中生有",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g212_draw_h7_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g212_draw_h7_ready"
+      ]
+    },
+    {
+      "label": "确认使用已抬起的红桃7无中生有",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_draw_h7_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "摸绝影和连弩后选择红桃5麒麟弓",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g212_bow_h5_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g212_bow_h5_ready"
+      ]
+    },
+    {
+      "label": "确认装备红桃5麒麟弓",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_bow_h5_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "麒麟弓上场后确认渐营，摸到黑桃A闪电",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_jinying_offer",
+        "g212_horse_s5_inactive_after_bow",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g212_horse_s5_ready",
+        "g212_lightning_sa_slot3_after_bow"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第一槽黑桃5绝影",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g212_horse_s5_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g212_lightning_sa_slot3_after_bow",
+        "g212_horse_s5_ready"
+      ]
+    },
+    {
+      "label": "确认装备已抬起的黑桃5绝影",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_horse_s5_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "绝影上场后确认渐营",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_jinying_offer",
+        "g212_lightning_sa_inactive_after_horse",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g212_lightning_sa_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第二槽黑桃A闪电",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g212_lightning_sa_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g212_lightning_sa_ready"
+      ]
+    },
+    {
+      "label": "确认把已抬起的闪电置入自己判定区",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_lightning_sa_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "打出闪电后确认渐营",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_jinying_offer",
+        "g212_d2_inactive_after_lightning",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g212_crossbow_ca_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第一槽梅花A诸葛连弩",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g212_crossbow_ca_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g212_crossbow_ca_ready"
+      ]
+    },
+    {
+      "label": "确认连弩替换麒麟弓",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_crossbow_ca_raised",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g212_crossbow_ca_raised_step2_0231",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "连弩上场后确认渐营，等梅花2杀入手",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_jinying_offer",
+        "g212_d3_jink_shift_after_crossbow",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g212_slash_c2_ready",
+          "g212_slash_c2_rank_ready"
+        ],
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g212_slash_c2_rank_ready_live0614d",
+          "g212_slash_c2_ready",
+          "g212_d2_left_after_jinying_live0614d",
+          "g212_d3_left_after_jinying_live0614d",
+          "g212_crossbow_after_jinying_live0614d"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第三槽梅花2杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g212_slash_c2_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g212_slash_c2_rank_ready",
+        "g212_slash_c2_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g212_slash_c2_rank_ready_live0614d",
+          "g212_slash_c2_ready",
+          "g212_d2_left_after_jinying_live0614d",
+          "g212_d3_left_after_jinying_live0614d",
+          "g212_crossbow_after_jinying_live0614d"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g212_slash_c2_raised",
+        "g212_slash_c2_rank_raised",
+        "g212_caocao_slash_c2_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "界曹操已自动选中，确认梅花2杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_slash_c2_raised",
+        "g212_slash_c2_rank_raised",
+        "g212_caocao_slash_c2_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "打出梅花2杀后确认渐营",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_jinying_offer",
+        "g212_caocao_hp_before_c2",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g212_slash_c3_ready",
+        "g212_slash_c3_rank_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第三槽梅花3杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g212_slash_c3_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g212_slash_c3_rank_ready",
+        "g212_slash_c3_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g212_slash_c3_raised",
+        "g212_slash_c3_rank_raised",
+        "g212_caocao_slash_c3_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "界曹操已自动选中，确认梅花3杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_slash_c3_raised",
+        "g212_slash_c3_rank_raised",
+        "g212_caocao_slash_c3_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "打出梅花3杀后确认渐营",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_jinying_offer",
+        "g212_caocao_hp_before_c3",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g212_slash_c5_ready",
+        "g212_slash_c5_rank_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第三槽梅花5杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g212_slash_c5_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g212_slash_c5_rank_ready",
+        "g212_slash_c5_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g212_slash_c5_raised",
+        "g212_slash_c5_rank_raised",
+        "g212_caocao_slash_c5_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "界曹操已自动选中，确认梅花5杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_slash_c5_raised",
+        "g212_slash_c5_rank_raised",
+        "g212_caocao_slash_c5_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "打出梅花5杀后确认渐营",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_jinying_offer",
+        "g212_caocao_hp_before_c5",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g212_slash_c7_ready",
+        "g212_slash_c7_rank_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第三槽梅花7杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g212_slash_c7_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g212_slash_c7_rank_ready",
+        "g212_slash_c7_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g212_slash_c7_raised",
+        "g212_slash_c7_rank_raised",
+        "g212_caocao_slash_c7_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "界曹操已自动选中，确认梅花7杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_slash_c7_raised",
+        "g212_slash_c7_rank_raised",
+        "g212_caocao_slash_c7_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "打出梅花7杀后确认渐营",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g212_jinying_offer",
+        "g212_caocao_hp_before_c7",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g212_cao_dying"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "界曹操濒死时取消救援",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g212_cao_dying",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

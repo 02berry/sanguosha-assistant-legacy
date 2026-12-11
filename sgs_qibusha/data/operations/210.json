@@ -1,0 +1,188 @@
+{
+  "stage": 210,
+  "source": "https://www.bilibili.com/video/BV1P5XhBfEm7/?p=10",
+  "stage_name": "精益求精",
+  "difficulty": "噩梦",
+  "objective": "一轮内击杀主公",
+  "player": "顾雍",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "observe",
+      "source_text": "第一次慎行弃手牌区最右的♦4闪、♦5闪，摸到♥Q过河拆桥。",
+      "source_seconds": [
+        1,
+        4
+      ],
+      "inputs": [],
+      "postcondition": "摸到♥Q过河拆桥",
+      "unresolved": [
+        {
+          "source_text": "第一次慎行弃手牌区最右的♦4闪、♦5闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "用♥Q过河拆桥指定右上徐盛，在面板选他判定区的♠10兵粮寸断。保留其♠A古锭刀。",
+      "source_seconds": [
+        3,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥Q过河拆桥",
+            "intent": "用",
+            "instruction": "用♥Q过河拆桥指定右上徐盛",
+            "target": "右上徐盛"
+          },
+          "evidence": "用♥Q过河拆桥指定右上徐盛"
+        }
+      ],
+      "postcondition": "保留其♠A古锭刀",
+      "unresolved": [
+        {
+          "source_text": "在面板选他判定区的♠10兵粮寸断",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "observe",
+      "source_text": "第二次慎行弃后出现的♦2闪及♦3闪，摸到♦6杀。第三次慎行弃开局的♦2闪、♦J闪，摸到♦6闪。",
+      "source_seconds": [
+        5,
+        8
+      ],
+      "phase": "opening",
+      "inputs": [],
+      "postcondition": "摸到♦6杀。摸到♦6闪",
+      "unresolved": [
+        {
+          "source_text": "第二次慎行弃后出现的♦2闪及♦3闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "第三次慎行弃开局的♦2闪、♦J闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "用♠2杀打最左主公徐晃。等八卦阵翻出黑色♣3杀并判定失败。手里保留♦6杀、♦6闪。",
+      "source_seconds": [
+        8,
+        12
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠2杀",
+            "intent": "用",
+            "instruction": "用♠2杀打最左主公徐晃",
+            "target": "最左主公徐晃"
+          },
+          "evidence": "用♠2杀打最左主公徐晃"
+        },
+        {
+          "op": "wait",
+          "value": "等八卦阵翻出黑色♣3杀并判定失败",
+          "evidence": "等八卦阵翻出黑色♣3杀并判定失败"
+        }
+      ],
+      "postcondition": "等八卦阵翻出黑色♣3杀并判定失败",
+      "unresolved": [
+        {
+          "source_text": "手里保留♦6杀、♦6闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "结束出牌，确认秉壹，展示两张方片。等可点人物时，依次选左上甘宁、最右凌统并确认。",
+      "source_seconds": [
+        11,
+        19
+      ],
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "结束出牌",
+          "evidence": "结束出牌"
+        },
+        {
+          "op": "confirm",
+          "value": "确认秉壹",
+          "evidence": "确认秉壹"
+        },
+        {
+          "op": "wait",
+          "value": "等可点人物时",
+          "evidence": "等可点人物时"
+        },
+        {
+          "op": "select_target",
+          "value": "左上甘宁、最右凌统",
+          "evidence": "依次选左上甘宁、最右凌统"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "依次选左上甘宁、最右凌统并确认"
+        }
+      ],
+      "postcondition": "等可点人物时",
+      "unresolved": [
+        {
+          "source_text": "展示两张方片",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "cancel",
+      "source_text": "等凌统兵粮寸断判定结束并对徐晃出杀，随后徐盛及甘宁依次攻击徐晃。取消徐晃求桃，等待胜利。",
+      "source_seconds": [
+        18,
+        42
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等凌统兵粮寸断判定结束并对徐晃出杀",
+          "evidence": "等凌统兵粮寸断判定结束并对徐晃出杀"
+        },
+        {
+          "op": "cancel",
+          "value": "取消徐晃求桃",
+          "evidence": "取消徐晃求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等凌统兵粮寸断判定结束并对徐晃出杀。等待胜利",
+      "unresolved": [
+        {
+          "source_text": "随后徐盛及甘宁依次攻击徐晃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

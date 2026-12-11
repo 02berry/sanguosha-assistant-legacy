@@ -1,0 +1,100 @@
+{
+  "stage": 165,
+  "source": "https://www.bilibili.com/video/BV193XTBkEmb/?p=5",
+  "stage_name": "梦境演武",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "马岱",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "我方已装备♦A诸葛连弩。先用♦6杀打正上主公神赵云，确认潜袭，判定♣2杀后降低其1点体力上限。无须像实录一样先打开牌堆查看。",
+      "source_seconds": [
+        1,
+        8
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打正上主公神赵云",
+            "target": "正上主公神赵云"
+          },
+          "evidence": "先用♦6杀打正上主公神赵云"
+        },
+        {
+          "op": "confirm",
+          "value": "确认潜袭",
+          "evidence": "确认潜袭"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "我方已装备♦A诸葛连弩",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "判定♣2杀后降低其1点体力上限",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "无须像实录一样先打开牌堆查看",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "使用♥7无中生有，拿到两张♥10杀。",
+      "source_seconds": [
+        8,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7无中生有",
+            "intent": "使用",
+            "instruction": "使用♥7无中生有"
+          },
+          "evidence": "使用♥7无中生有"
+        }
+      ],
+      "postcondition": "拿到两张♥10杀"
+    },
+    {
+      "source_step": 3,
+      "pattern": "observe",
+      "source_text": "将两张♥10杀依次打向神赵云，两次均确认潜袭。等待第2次♣3杀、第3次♣4杀的黑色判定，使其体力上限归零并结束。",
+      "source_seconds": [
+        10,
+        20
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待第2次♣3杀、第3次♣4杀的黑色判定",
+          "evidence": "等待第2次♣3杀、第3次♣4杀的黑色判定"
+        }
+      ],
+      "postcondition": "等待第2次♣3杀、第3次♣4杀的黑色判定。使其体力上限归零并结束",
+      "unresolved": [
+        {
+          "source_text": "将两张♥10杀依次打向神赵云",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "两次均确认潜袭",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

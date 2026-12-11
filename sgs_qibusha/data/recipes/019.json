@@ -1,0 +1,537 @@
+{
+  "stage": 19,
+  "title": "逍遥断魂",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1xiQUBCE7g/?p=9",
+  "locators": {
+    "s19_li_name": {
+      "region": [
+        0.29583333333333334,
+        0.06759259259259259,
+        0.3145833333333333,
+        0.14166666666666666
+      ],
+      "template": "ui/stage19/s19_li_name.png",
+      "max_distance": 0.11
+    },
+    "s19_le_name": {
+      "region": [
+        0.5817708333333333,
+        0.06759259259259259,
+        0.6010416666666667,
+        0.14166666666666666
+      ],
+      "template": "ui/stage19/s19_le_name.png",
+      "max_distance": 0.11
+    },
+    "s19_zhang_name": {
+      "region": [
+        0.8661458333333333,
+        0.2564814814814815,
+        0.8864583333333333,
+        0.3287037037037037
+      ],
+      "template": "ui/stage19/s19_zhang_name.png",
+      "max_distance": 0.11
+    },
+    "s19_thunder_first_slot": {
+      "region": [
+        0.0765625,
+        0.7666666666666667,
+        0.15208333333333332,
+        0.8314814814814815
+      ],
+      "template": "ui/stage19/s19_thunder_first_slot.png",
+      "max_distance": 0.074
+    },
+    "s19_balance_button": {
+      "region": [
+        0.7729166666666667,
+        0.8351851851851851,
+        0.8463541666666666,
+        0.8972222222222223
+      ],
+      "template": "ui/stage19/s19_balance_button.png",
+      "max_distance": 0.09
+    },
+    "s19_balance_prompt": {
+      "region": [
+        0.3645833333333333,
+        0.712037037037037,
+        0.6145833333333334,
+        0.7453703703703703
+      ],
+      "template": "ui/stage19/s19_balance_prompt.png",
+      "max_distance": 0.105
+    },
+    "s19_cancel": {
+      "region": [
+        0.640625,
+        0.6416666666666667,
+        0.7119791666666667,
+        0.6787037037037037
+      ],
+      "template": "ui/stage19/s19_cancel.png",
+      "max_distance": 0.115
+    },
+    "s19_le_dying": {
+      "region": [
+        0.3484375,
+        0.7111111111111111,
+        0.4119791666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage19/s19_le_dying.png",
+      "max_distance": 0.051
+    },
+    "s19_li_dying": {
+      "region": [
+        0.3484375,
+        0.7111111111111111,
+        0.4119791666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage19/s19_li_dying.png",
+      "max_distance": 0.051
+    },
+    "s19_zhang_dying": {
+      "region": [
+        0.3484375,
+        0.7111111111111111,
+        0.4119791666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage19/s19_zhang_dying.png",
+      "max_distance": 0.051
+    },
+    "s19_duel_response": {
+      "region": [
+        0.353125,
+        0.7129629629629629,
+        0.6270833333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage19/s19_duel_response.png",
+      "max_distance": 0.088
+    },
+    "s19_duel_pair": {
+      "region": [
+        0.1734375,
+        0.7648148148148148,
+        0.35104166666666664,
+        0.8333333333333334
+      ],
+      "template": "ui/stage19/s19_duel_pair.png",
+      "max_distance": 0.075
+    },
+    "s19_wine_spade_3_ready": {
+      "hand_template": "ui/stage19/s19_wine_spade_3_label.png",
+      "hand_state": "ready"
+    },
+    "s19_wine_spade_3_raised": {
+      "hand_template": "ui/stage19/s19_wine_spade_3_label.png",
+      "hand_state": "raised"
+    },
+    "s19_chain_spade_q_ready": {
+      "hand_template": "ui/stage19/s19_chain_spade_q_label.png",
+      "hand_state": "ready"
+    },
+    "s19_chain_spade_q_raised": {
+      "hand_template": "ui/stage19/s19_chain_spade_q_label.png",
+      "hand_state": "raised"
+    },
+    "s19_slash_club_j_ready": {
+      "hand_template": "ui/stage19/s19_slash_club_j_label.png",
+      "hand_state": "ready"
+    },
+    "s19_slash_club_j_raised": {
+      "hand_template": "ui/stage19/s19_slash_club_j_label.png",
+      "hand_state": "raised"
+    },
+    "s19_duel_spade_a_ready": {
+      "hand_template": "ui/stage19/s19_duel_spade_a_label.png",
+      "hand_state": "ready"
+    },
+    "s19_duel_spade_a_raised": {
+      "hand_template": "ui/stage19/s19_duel_spade_a_label.png",
+      "hand_state": "raised"
+    },
+    "s19_slash_heart_j_ready": {
+      "hand_template": "ui/stage19/s19_slash_heart_j_label.png",
+      "hand_state": "ready"
+    },
+    "s19_slash_heart_j_raised": {
+      "hand_template": "ui/stage19/s19_slash_heart_j_label.png",
+      "hand_state": "raised"
+    },
+    "s19_li_glow": {
+      "region": [
+        0.2833333333333333,
+        0.32222222222222224,
+        0.3567708333333333,
+        0.35
+      ],
+      "selected_glow": 0.078
+    },
+    "s19_le_glow": {
+      "region": [
+        0.5661458333333333,
+        0.125,
+        0.5833333333333334,
+        0.2074074074074074
+      ],
+      "selected_glow": 0.078
+    },
+    "s19_zhou_glow": {
+      "region": [
+        0.0390625,
+        0.3074074074074074,
+        0.046875,
+        0.41574074074074074
+      ],
+      "selected_glow": 0.078
+    },
+    "s19_zhang_glow": {
+      "region": [
+        0.8526041666666667,
+        0.3212962962962963,
+        0.8713541666666667,
+        0.41388888888888886
+      ],
+      "selected_glow": 0.078
+    },
+    "s19_sun_glow": {
+      "region": [
+        0.8552083333333333,
+        0.9694444444444444,
+        0.9114583333333334,
+        0.9990740740740741
+      ],
+      "selected_glow": 0.078
+    }
+  },
+  "actions": [
+    {
+      "label": "选择♠J铁索连环",
+      "tap": "card_chain_spade_j_ready",
+      "expect": [
+        "battle_idle",
+        "card_chain_spade_j_ready"
+      ],
+      "timeout": 16,
+      "settle": 0.49
+    },
+    {
+      "label": "铁索先选SP李典",
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "card_chain_spade_j_raised",
+        "s19_li_name",
+        "battle_disabled_confirm"
+      ],
+      "timeout": 16,
+      "settle": 0.49
+    },
+    {
+      "label": "铁索再选SP乐进",
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "card_chain_spade_j_raised",
+        "s19_li_glow",
+        "s19_le_name"
+      ],
+      "timeout": 16,
+      "settle": 0.49
+    },
+    {
+      "label": "核对双目标后确认第一条铁索",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "card_chain_spade_j_raised",
+        "s19_li_glow",
+        "s19_le_glow",
+        "battle_active_confirm"
+      ],
+      "timeout": 16,
+      "settle": 0.49
+    },
+    {
+      "label": "对SP李典使用♦A决斗 · 选牌",
+      "tap": "card_duel_diamond_a_ready",
+      "expect": [
+        "battle_idle",
+        "card_duel_diamond_a_ready"
+      ],
+      "timeout": 19
+    },
+    {
+      "label": "对SP李典使用♦A决斗 · 指定目标",
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "card_duel_diamond_a_raised",
+        "battle_disabled_confirm",
+        "s19_li_name"
+      ]
+    },
+    {
+      "label": "对SP李典使用♦A决斗 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_duel_diamond_a_raised",
+        "s19_li_glow"
+      ],
+      "settle": 0.45
+    },
+    {
+      "label": "忘隙摸牌后选择♠Q铁索连环",
+      "tap": "s19_chain_spade_q_ready",
+      "expect": [
+        "battle_idle",
+        "s19_chain_spade_q_ready"
+      ],
+      "timeout": 22,
+      "settle": 0.49
+    },
+    {
+      "label": "铁索先选张辽",
+      "tap": [
+        0.9322916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "s19_chain_spade_q_raised",
+        "s19_zhang_name",
+        "battle_disabled_confirm"
+      ],
+      "timeout": 16,
+      "settle": 0.49
+    },
+    {
+      "label": "铁索再选自己以解除连环",
+      "tap": [
+        0.9296875,
+        0.7824074074074074
+      ],
+      "expect": [
+        "s19_chain_spade_q_raised",
+        "s19_zhang_glow"
+      ],
+      "timeout": 16,
+      "settle": 0.49
+    },
+    {
+      "label": "核对连张辽及解孙权后确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s19_chain_spade_q_raised",
+        "s19_zhang_glow",
+        "s19_sun_glow",
+        "battle_active_confirm"
+      ],
+      "timeout": 16,
+      "settle": 0.49
+    },
+    {
+      "label": "喝♠3酒 · 选牌",
+      "tap": "s19_wine_spade_3_ready",
+      "expect": [
+        "battle_idle",
+        "s19_wine_spade_3_ready"
+      ],
+      "timeout": 19
+    },
+    {
+      "label": "喝♠3酒 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s19_wine_spade_3_raised"
+      ],
+      "settle": 0.45
+    },
+    {
+      "label": "♠4雷杀命中已选中的周泰 · 选牌",
+      "tap": "card_slash_thunder_spade_4_ready",
+      "expect": [
+        "battle_idle",
+        "card_slash_thunder_spade_4_ready",
+        "s19_thunder_first_slot"
+      ],
+      "timeout": 19
+    },
+    {
+      "label": "♠4雷杀命中已选中的周泰 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_thunder_spade_4_raised",
+        "s19_zhou_glow"
+      ],
+      "settle": 0.45
+    },
+    {
+      "label": "拒绝救援SP乐进",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s19_cancel",
+        "s19_le_dying"
+      ],
+      "timeout": 23,
+      "settle": 0.49
+    },
+    {
+      "label": "等待雷伤传导后拒绝救援SP李典",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s19_cancel",
+        "s19_li_dying"
+      ],
+      "timeout": 30,
+      "settle": 0.49
+    },
+    {
+      "label": "等待SP李典阵亡后发动制衡",
+      "tap": [
+        0.8083333333333333,
+        0.8675925925925926
+      ],
+      "expect": [
+        "battle_idle",
+        "s19_balance_button"
+      ],
+      "timeout": 29,
+      "settle": 0.49
+    },
+    {
+      "label": "在制衡中只选♣J普通杀",
+      "tap": "s19_slash_club_j_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s19_balance_prompt",
+        "s19_slash_club_j_ready"
+      ],
+      "timeout": 16,
+      "settle": 0.49
+    },
+    {
+      "label": "确认制衡弃置♣J普通杀",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s19_slash_club_j_raised",
+        "s19_balance_prompt",
+        "battle_active_confirm"
+      ],
+      "timeout": 16,
+      "settle": 0.49
+    },
+    {
+      "label": "两张同牌时选第3槽新摸的♠A决斗",
+      "tap": [
+        0.3104166666666667,
+        0.8740740740740741
+      ],
+      "expect": [
+        "battle_idle",
+        "s19_duel_pair"
+      ],
+      "timeout": 16,
+      "settle": 0.49
+    },
+    {
+      "label": "第一张♠A决斗指定张辽",
+      "tap": [
+        0.9322916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "s19_duel_spade_a_raised",
+        "s19_zhang_name",
+        "battle_disabled_confirm"
+      ],
+      "timeout": 16,
+      "settle": 0.49
+    },
+    {
+      "label": "确认第一场与张辽的决斗",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s19_duel_spade_a_raised",
+        "s19_zhang_glow",
+        "battle_active_confirm"
+      ],
+      "timeout": 16,
+      "settle": 0.49
+    },
+    {
+      "label": "确认预选的♥J普通杀响应张辽",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s19_slash_heart_j_raised",
+        "s19_duel_response",
+        "battle_active_confirm"
+      ],
+      "timeout": 23,
+      "settle": 0.49
+    },
+    {
+      "label": "对张辽使用剩下的♠A决斗 · 选牌",
+      "tap": "s19_duel_spade_a_ready",
+      "expect": [
+        "battle_idle",
+        "s19_duel_spade_a_ready"
+      ],
+      "timeout": 22
+    },
+    {
+      "label": "对张辽使用剩下的♠A决斗 · 指定目标",
+      "tap": [
+        0.9322916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "s19_duel_spade_a_raised",
+        "battle_disabled_confirm",
+        "s19_zhang_name"
+      ]
+    },
+    {
+      "label": "对张辽使用剩下的♠A决斗 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s19_duel_spade_a_raised",
+        "s19_zhang_glow"
+      ],
+      "settle": 0.45
+    },
+    {
+      "label": "拒绝救援张辽并等待胜利",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s19_cancel",
+        "s19_zhang_dying"
+      ],
+      "timeout": 24,
+      "settle": 0.49
+    }
+  ]
+}

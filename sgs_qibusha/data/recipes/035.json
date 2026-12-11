@@ -1,0 +1,927 @@
+{
+  "stage": 35,
+  "title": "募兵讨贼",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV14tXEBhEsS/?p=5",
+  "locators": {
+    "s35_objective": {
+      "region": [
+        0.033854166666666664,
+        0.06851851851851852,
+        0.16458333333333333,
+        0.14351851851851852
+      ],
+      "template": "ui/stage35/s35_objective.png",
+      "max_distance": 0.083
+    },
+    "s35_dismantle_panel": {
+      "region": [
+        0.42291666666666666,
+        0.15648148148148147,
+        0.5817708333333333,
+        0.21296296296296297
+      ],
+      "template": "ui/stage35/s35_dismantle_panel.png",
+      "max_distance": 0.092
+    },
+    "s35_horse_hk": {
+      "region": [
+        0.33645833333333336,
+        0.5157407407407407,
+        0.4166666666666667,
+        0.5888888888888889
+      ],
+      "template": "ui/stage35/s35_horse_hk.png",
+      "max_distance": 0.079
+    },
+    "s35_red_horse": {
+      "region": [
+        0.440625,
+        0.5157407407407407,
+        0.5208333333333334,
+        0.5888888888888889
+      ],
+      "template": "ui/stage35/s35_red_horse.png",
+      "max_distance": 0.079
+    },
+    "s35_xun_rabbit_only": {
+      "region": [
+        0.8692708333333333,
+        0.4425925925925926,
+        0.984375,
+        0.5194444444444445
+      ],
+      "template": "ui/stage35/s35_xun_rabbit_only.png",
+      "max_distance": 0.09
+    },
+    "s35_mulu_hand_1": {
+      "region": [
+        0.14583333333333334,
+        0.35462962962962963,
+        0.18125,
+        0.41203703703703703
+      ],
+      "template": "ui/stage35/s35_mulu_hand_1.png",
+      "max_distance": 0.082
+    },
+    "s35_gan_hand_1": {
+      "region": [
+        0.29791666666666666,
+        0.2861111111111111,
+        0.3302083333333333,
+        0.3425925925925926
+      ],
+      "template": "ui/stage35/s35_gan_hand_1.png",
+      "max_distance": 0.082
+    },
+    "s35_gan_hand_0": {
+      "region": [
+        0.29791666666666666,
+        0.2861111111111111,
+        0.3302083333333333,
+        0.3425925925925926
+      ],
+      "template": "ui/stage35/s35_gan_hand_0.png",
+      "max_distance": 0.082
+    },
+    "s35_mulu_hp1": {
+      "region": [
+        0.15729166666666666,
+        0.25092592592592594,
+        0.17916666666666667,
+        0.35555555555555557
+      ],
+      "template": "ui/stage35/s35_mulu_hp1.png",
+      "max_distance": 0.087
+    },
+    "s35_mulu_portrait": {
+      "region": [
+        0.17447916666666666,
+        0.11388888888888889,
+        0.24479166666666666,
+        0.23148148148148148
+      ],
+      "template": "ui/stage35/s35_mulu_portrait.png",
+      "max_distance": 0.098
+    },
+    "s35_gan_portrait": {
+      "region": [
+        0.340625,
+        0.053703703703703705,
+        0.3885416666666667,
+        0.09907407407407408
+      ],
+      "template": "ui/stage35/s35_gan_portrait.png",
+      "max_distance": 0.058
+    },
+    "s35_xun_portrait": {
+      "region": [
+        0.8869791666666667,
+        0.2833333333333333,
+        0.971875,
+        0.4083333333333333
+      ],
+      "template": "ui/stage35/s35_xun_portrait.png",
+      "max_distance": 0.099
+    },
+    "s35_self_portrait": {
+      "region": [
+        0.9244791666666666,
+        0.7018518518518518,
+        0.9708333333333333,
+        0.7518518518518519
+      ],
+      "template": "ui/stage35/s35_self_portrait.png",
+      "max_distance": 0.058
+    },
+    "s35_mulu_chained": {
+      "region": [
+        0.159375,
+        0.19814814814814816,
+        0.26875,
+        0.24537037037037038
+      ],
+      "template": "ui/stage35/s35_mulu_chained.png",
+      "max_distance": 0.105
+    },
+    "s35_gan_chained": {
+      "region": [
+        0.31875,
+        0.12222222222222222,
+        0.42239583333333336,
+        0.1712962962962963
+      ],
+      "template": "ui/stage35/s35_gan_chained.png",
+      "max_distance": 0.105
+    },
+    "s35_self_chained": {
+      "region": [
+        0.8682291666666667,
+        0.7814814814814814,
+        0.9755208333333333,
+        0.8314814814814815
+      ],
+      "template": "ui/stage35/s35_self_chained.png",
+      "max_distance": 0.105
+    },
+    "s35_mulu_dead": {
+      "region": [
+        0.165625,
+        0.1111111111111111,
+        0.259375,
+        0.38055555555555554
+      ],
+      "template": "ui/stage35/s35_mulu_dead.png",
+      "max_distance": 0.098
+    },
+    "s35_crossbow_equipped": {
+      "region": [
+        0.89375,
+        0.887962962962963,
+        0.9833333333333333,
+        0.9194444444444444
+      ],
+      "template": "ui/stage35/s35_crossbow_equipped.png",
+      "max_distance": 0.095
+    },
+    "s35_self_show": {
+      "region": [
+        0.23697916666666666,
+        0.7138888888888889,
+        0.7630208333333334,
+        0.7490740740740741
+      ],
+      "template": "ui/stage35/s35_self_show.png",
+      "max_distance": 0.095
+    },
+    "s35_self_discard": {
+      "region": [
+        0.24739583333333334,
+        0.7138888888888889,
+        0.7489583333333333,
+        0.7490740740740741
+      ],
+      "template": "ui/stage35/s35_self_discard.png",
+      "max_distance": 0.095
+    },
+    "s35_mulu_show": {
+      "region": [
+        0.2760416666666667,
+        0.7138888888888889,
+        0.7265625,
+        0.7490740740740741
+      ],
+      "template": "ui/stage35/s35_mulu_show.png",
+      "max_distance": 0.095
+    },
+    "s35_hand_1": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage35/s35_hand_1.png",
+      "max_distance": 0.053
+    },
+    "s35_hand_2": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage35/s35_hand_2.png",
+      "max_distance": 0.053
+    },
+    "s35_hand_3": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage35/s35_hand_3.png",
+      "max_distance": 0.053
+    },
+    "s35_hand_4": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage35/s35_hand_4.png",
+      "max_distance": 0.053
+    },
+    "s35_hand_5": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage35/s35_hand_5.png",
+      "max_distance": 0.053
+    },
+    "s35_self_unselected": {
+      "region": [
+        0.8875,
+        0.9842592592592593,
+        0.9885416666666667,
+        0.9981481481481481
+      ],
+      "template": "ui/stage35/s35_self_unselected.png",
+      "max_distance": 0.07
+    },
+    "s35_dismantle_c3_ready": {
+      "hand_template": "ui/stage35/s35_dismantle_c3_label.png",
+      "hand_state": "ready"
+    },
+    "s35_dismantle_c3_raised": {
+      "hand_template": "ui/stage35/s35_dismantle_c3_label.png",
+      "hand_state": "raised"
+    },
+    "s35_harvest_h3_ready": {
+      "hand_template": "ui/stage35/s35_harvest_h3_label.png",
+      "hand_state": "ready"
+    },
+    "s35_harvest_h3_raised": {
+      "hand_template": "ui/stage35/s35_harvest_h3_label.png",
+      "hand_state": "raised"
+    },
+    "s35_chain_c10_ready": {
+      "hand_template": "ui/stage35/s35_chain_c10_label.png",
+      "hand_state": "ready"
+    },
+    "s35_chain_c10_raised": {
+      "hand_template": "ui/stage35/s35_chain_c10_label.png",
+      "hand_state": "raised"
+    },
+    "s35_chain_cj_ready": {
+      "hand_template": "ui/stage35/s35_chain_cj_label.png",
+      "hand_state": "ready"
+    },
+    "s35_chain_cj_raised": {
+      "hand_template": "ui/stage35/s35_chain_cj_label.png",
+      "hand_state": "raised"
+    },
+    "s35_fire_h2_ready": {
+      "hand_template": "ui/stage35/s35_fire_h2_label.png",
+      "hand_state": "ready"
+    },
+    "s35_fire_h2_raised": {
+      "hand_template": "ui/stage35/s35_fire_h2_label.png",
+      "hand_state": "raised"
+    },
+    "s35_thunder_c5_ready": {
+      "hand_template": "ui/stage35/s35_thunder_c5_label.png",
+      "hand_state": "ready"
+    },
+    "s35_thunder_c5_raised": {
+      "hand_template": "ui/stage35/s35_thunder_c5_label.png",
+      "hand_state": "raised"
+    },
+    "s35_chain_cq_ready": {
+      "hand_template": "ui/stage35/s35_chain_cq_label.png",
+      "hand_state": "ready"
+    },
+    "s35_chain_cq_raised": {
+      "hand_template": "ui/stage35/s35_chain_cq_label.png",
+      "hand_state": "raised"
+    },
+    "s35_draw_h7_ready": {
+      "hand_template": "ui/stage35/s35_draw_h7_label.png",
+      "hand_state": "ready"
+    },
+    "s35_draw_h7_raised": {
+      "hand_template": "ui/stage35/s35_draw_h7_label.png",
+      "hand_state": "raised"
+    },
+    "s35_crossbow_da_ready": {
+      "hand_template": "ui/stage35/s35_crossbow_da_label.png",
+      "hand_state": "ready"
+    },
+    "s35_crossbow_da_raised": {
+      "hand_template": "ui/stage35/s35_crossbow_da_label.png",
+      "hand_state": "raised"
+    },
+    "s35_slash_c7_ready": {
+      "hand_template": "ui/stage35/s35_slash_c7_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.029
+    },
+    "s35_slash_c7_raised": {
+      "hand_template": "ui/stage35/s35_slash_c7_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.029
+    },
+    "s35_slash_c6_ready": {
+      "hand_template": "ui/stage35/s35_slash_c6_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.029
+    },
+    "s35_slash_c6_raised": {
+      "hand_template": "ui/stage35/s35_slash_c6_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.029
+    },
+    "s35_mulu_selected": {
+      "region": [
+        0.1765625,
+        0.40185185185185185,
+        0.240625,
+        0.4166666666666667
+      ],
+      "selected_glow": 0.27
+    },
+    "s35_gan_selected": {
+      "region": [
+        0.33177083333333335,
+        0.3333333333333333,
+        0.3932291666666667,
+        0.35
+      ],
+      "selected_glow": 0.31
+    },
+    "s35_xun_selected": {
+      "region": [
+        0.8536458333333333,
+        0.3175925925925926,
+        0.8692708333333333,
+        0.4046296296296296
+      ],
+      "selected_glow": 0.08
+    },
+    "s35_self_selected": {
+      "region": [
+        0.8875,
+        0.9842592592592593,
+        0.9885416666666667,
+        0.9981481481481481
+      ],
+      "selected_glow": 0.15
+    }
+  },
+  "actions": [
+    {
+      "label": "第35关 · 选择梅花3过河拆桥",
+      "tap": "s35_dismantle_c3_ready",
+      "expect": [
+        "s35_objective",
+        "battle_idle",
+        "s35_dismantle_c3_ready",
+        "s35_hand_5"
+      ],
+      "settle": 0.35,
+      "timeout": 24
+    },
+    {
+      "label": "第35关 · 过拆自动选中友方荀彧，校验目标后确认",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "s35_dismantle_c3_raised",
+        "s35_xun_selected"
+      ],
+      "settle": 0.9,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 拆荀彧装备区的红桃K爪黄飞电，保留旁边赤兔",
+      "tap": [
+        0.38177083333333334,
+        0.6157407407407407
+      ],
+      "expect": [
+        "s35_objective",
+        "s35_dismantle_panel",
+        "s35_horse_hk",
+        "s35_red_horse"
+      ],
+      "settle": 0.92,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 选红桃3五谷丰登",
+      "tap": "s35_harvest_h3_ready",
+      "expect": [
+        "s35_objective",
+        "battle_idle",
+        "s35_harvest_h3_ready",
+        "s35_hand_4",
+        "s35_xun_rabbit_only"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 确认使用五谷丰登",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "s35_harvest_h3_raised"
+      ],
+      "settle": 1.15,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 等奋威和五谷结算，选择梅花10铁索连环",
+      "tap": "s35_chain_c10_ready",
+      "expect": [
+        "s35_objective",
+        "battle_idle",
+        "s35_chain_c10_ready",
+        "s35_hand_3",
+        "s35_mulu_hand_1",
+        "s35_gan_hand_1"
+      ],
+      "settle": 0.35,
+      "timeout": 28
+    },
+    {
+      "label": "第35关 · 铁索先选左上木鹿大王",
+      "tap": [
+        0.19895833333333332,
+        0.22685185185185186
+      ],
+      "expect": [
+        "s35_objective",
+        "battle_disabled_confirm",
+        "s35_chain_c10_raised",
+        "s35_mulu_portrait"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 保持木鹿大王已选，再点右下曹操自己",
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "s35_chain_c10_raised",
+        "s35_self_portrait",
+        "s35_mulu_selected",
+        "s35_self_unselected"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 确认木鹿大王和曹操双选",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "s35_chain_c10_raised",
+        "s35_mulu_selected",
+        "s35_self_selected"
+      ],
+      "settle": 1.05,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 选择梅花2杀用于荀彧发动节命",
+      "tap": "card_slash_club_2_ready",
+      "expect": [
+        "s35_objective",
+        "battle_idle",
+        "card_slash_club_2_ready",
+        "s35_hand_2",
+        "s35_mulu_chained"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 唯一合法目标荀彧已选，确认梅花2杀",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "card_slash_club_2_raised",
+        "s35_xun_selected"
+      ],
+      "settle": 1.3,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 等荀彧第一次节命补牌，选梅花J铁索连环",
+      "tap": "s35_chain_cj_ready",
+      "expect": [
+        "s35_objective",
+        "battle_idle",
+        "s35_chain_cj_ready",
+        "s35_hand_4",
+        "s35_fire_h2_ready",
+        "card_duel_club_a_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 25
+    },
+    {
+      "label": "第35关 · 梅花J铁索只指定左上第二席界甘宁",
+      "tap": [
+        0.36614583333333334,
+        0.15648148148148147
+      ],
+      "expect": [
+        "s35_objective",
+        "battle_disabled_confirm",
+        "s35_chain_cj_raised",
+        "s35_gan_portrait"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 确认只选界甘宁，保留木鹿和自身横置",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "s35_chain_cj_raised",
+        "s35_gan_selected"
+      ],
+      "settle": 1,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 场上三人均横置后，选择红桃2火攻",
+      "tap": "s35_fire_h2_ready",
+      "expect": [
+        "s35_objective",
+        "battle_idle",
+        "s35_fire_h2_ready",
+        "s35_hand_3",
+        "s35_mulu_chained",
+        "s35_gan_chained",
+        "s35_self_chained"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 火攻指定右下曹操本人",
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "s35_objective",
+        "battle_disabled_confirm",
+        "s35_fire_h2_raised",
+        "s35_self_portrait",
+        "s35_hand_3"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 确认红桃2火攻用于曹操自己",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "s35_fire_h2_raised",
+        "s35_self_selected"
+      ],
+      "settle": 1.02,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 在展示提示下选择首槽梅花5雷杀",
+      "tap": "s35_thunder_c5_ready",
+      "expect": [
+        "s35_objective",
+        "battle_disabled_confirm",
+        "s35_self_show",
+        "s35_thunder_c5_ready",
+        "s35_hand_2"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 确认向自己展示梅花5雷杀",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "s35_thunder_c5_raised",
+        "s35_self_show"
+      ],
+      "settle": 0.94,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 在同花色提示下再选梅花5雷杀",
+      "tap": "s35_thunder_c5_ready",
+      "expect": [
+        "s35_objective",
+        "battle_disabled_confirm",
+        "s35_self_discard",
+        "s35_thunder_c5_ready",
+        "s35_hand_2"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 确认弃掉同一张梅花5雷杀",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "s35_thunder_c5_raised",
+        "s35_self_discard"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 木鹿被界甘宁救回、界甘宁空手后，选择梅花A决斗",
+      "tap": "card_duel_club_a_ready",
+      "expect": [
+        "s35_objective",
+        "battle_idle",
+        "card_duel_club_a_ready",
+        "s35_hand_2",
+        "s35_gan_hand_0",
+        "s35_mulu_hp1"
+      ],
+      "settle": 0.35,
+      "timeout": 29
+    },
+    {
+      "label": "第35关 · 梅花A决斗指定右侧友方荀彧",
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "s35_objective",
+        "battle_disabled_confirm",
+        "card_duel_club_a_raised",
+        "s35_xun_portrait"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 确认决斗荀彧，触发第二次节命",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "card_duel_club_a_raised",
+        "s35_xun_selected"
+      ],
+      "settle": 1.25,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 节命补牌后选择第四槽红桃7无中生有",
+      "tap": "s35_draw_h7_ready",
+      "expect": [
+        "s35_objective",
+        "battle_idle",
+        "s35_draw_h7_ready",
+        "s35_hand_4",
+        "s35_fire_h2_ready",
+        "s35_chain_cq_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 23
+    },
+    {
+      "label": "第35关 · 确认使用红桃7无中生有",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "s35_draw_h7_raised"
+      ],
+      "settle": 1.03,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 新牌摸齐后选择首槽红桃2火攻",
+      "tap": "s35_fire_h2_ready",
+      "expect": [
+        "s35_objective",
+        "battle_idle",
+        "s35_fire_h2_ready",
+        "s35_hand_5",
+        "s35_chain_cq_ready",
+        "s35_crossbow_da_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 红桃2火攻指定偏左上木鹿大王",
+      "tap": [
+        0.19895833333333332,
+        0.22685185185185186
+      ],
+      "expect": [
+        "s35_objective",
+        "battle_disabled_confirm",
+        "s35_fire_h2_raised",
+        "s35_mulu_portrait",
+        "s35_hand_5"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 确认火攻用于木鹿大王",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "s35_fire_h2_raised",
+        "s35_mulu_selected"
+      ],
+      "settle": 1.1,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 木鹿大王展示梅花5普通杀，选择首槽梅花Q铁索作为弃牌",
+      "tap": "s35_chain_cq_ready",
+      "expect": [
+        "s35_objective",
+        "battle_disabled_confirm",
+        "s35_mulu_show",
+        "s35_chain_cq_ready",
+        "s35_hand_4"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 确认弃掉梅花Q铁索造成火攻伤害",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "s35_chain_cq_raised",
+        "s35_mulu_show"
+      ],
+      "settle": 1.15,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 木鹿阵亡后选择第二槽方块A诸葛连弩",
+      "tap": "s35_crossbow_da_ready",
+      "expect": [
+        "s35_objective",
+        "battle_idle",
+        "s35_crossbow_da_ready",
+        "s35_hand_3",
+        "s35_mulu_dead"
+      ],
+      "settle": 0.35,
+      "timeout": 31
+    },
+    {
+      "label": "第35关 · 确认装备方块A诸葛连弩",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "s35_crossbow_da_raised"
+      ],
+      "settle": 0.92,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 先选第二槽梅花7杀",
+      "tap": "s35_slash_c7_ready",
+      "expect": [
+        "s35_objective",
+        "battle_idle",
+        "s35_slash_c7_ready",
+        "s35_hand_2",
+        "s35_crossbow_equipped",
+        "s35_mulu_dead"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 梅花7杀指定左上第二席界甘宁",
+      "tap": [
+        0.36614583333333334,
+        0.15648148148148147
+      ],
+      "expect": [
+        "s35_objective",
+        "battle_disabled_confirm",
+        "s35_slash_c7_raised",
+        "s35_gan_portrait"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 确认梅花7杀用于界甘宁",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "s35_slash_c7_raised",
+        "s35_gan_selected"
+      ],
+      "settle": 1.12,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 再选仅余的梅花6杀",
+      "tap": "s35_slash_c6_ready",
+      "expect": [
+        "s35_objective",
+        "battle_idle",
+        "s35_slash_c6_ready",
+        "s35_hand_1",
+        "s35_crossbow_equipped"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 梅花6杀也指定界甘宁",
+      "tap": [
+        0.36614583333333334,
+        0.15648148148148147
+      ],
+      "expect": [
+        "s35_objective",
+        "battle_disabled_confirm",
+        "s35_slash_c6_raised",
+        "s35_gan_portrait"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第35关 · 确认梅花6杀用于界甘宁",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s35_objective",
+        "battle_active_confirm",
+        "s35_slash_c6_raised",
+        "s35_gan_selected"
+      ],
+      "settle": 1.15,
+      "timeout": 12
+    }
+  ]
+}

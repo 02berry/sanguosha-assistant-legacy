@@ -1,0 +1,215 @@
+{
+  "stage": 118,
+  "title": "棋逢对手",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1iuX8BVEHd/?p=8",
+  "locators": {
+    "g118_diamond2_jink_raised": {
+      "hand_template": "ui/stage17/s17_dodge_diamond_2_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g118_diamond3_snatch_ready": {
+      "hand_template": "ui/stage118/diamond3_snatch_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g118_diamond3_snatch_raised": {
+      "hand_template": "ui/stage118/diamond3_snatch_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g118_diamond8_slash_ready": {
+      "hand_template": "ui/stage118/diamond8_slash_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g118_diamond8_slash_raised": {
+      "hand_template": "ui/stage118/diamond8_slash_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g118_tuntian_prompt": {
+      "region": [
+        0.41770833333333335,
+        0.7129629629629629,
+        0.540625,
+        0.7324074074074074
+      ],
+      "template": "ui/stage118/tuntian_prompt.png",
+      "max_distance": 0.069
+    },
+    "g118_snatch_title": {
+      "region": [
+        0.42604166666666665,
+        0.16018518518518518,
+        0.5786458333333333,
+        0.20185185185185187
+      ],
+      "template": "ui/stage77/g77_snatch_title_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g118_panel_diamond3_jink": {
+      "region": [
+        0.12864583333333332,
+        0.25462962962962965,
+        0.21927083333333333,
+        0.3509259259259259
+      ],
+      "template": "ui/stage118/g118_panel_diamond3_jink_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g118_jiangwei_dying_prompt": {
+      "region": [
+        0.3671875,
+        0.7138888888888889,
+        0.56875,
+        0.7342592592592593
+      ],
+      "template": "ui/stage118/jiangwei_dying_prompt.png",
+      "max_distance": 0.067
+    },
+    "g118_jiangwei_dead": {
+      "region": [
+        0.45677083333333335,
+        0.058333333333333334,
+        0.5322916666666667,
+        0.29907407407407405
+      ],
+      "template": "ui/stage118/jiangwei_dead.png",
+      "max_distance": 0.071
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "确认自动抬起的♦2闪",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g118_diamond2_jink_raised"
+      ],
+      "settle": 0.18,
+      "timeout": 15,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "确认屯田，等待黑酒判定成功",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g118_tuntian_prompt"
+      ],
+      "settle": 0.18,
+      "timeout": 15,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g118_diamond3_snatch_ready",
+          "g118_diamond8_slash_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♦3顺手牵羊",
+      "expect": [
+        "battle_idle",
+        "g118_diamond3_snatch_ready",
+        "g118_diamond8_slash_ready"
+      ],
+      "settle": 0.18,
+      "timeout": 15,
+      "tap": "g118_diamond3_snatch_ready"
+    },
+    {
+      "label": "确认顺手牵羊指定正上姜维",
+      "expect": [
+        "battle_active_confirm",
+        "g118_diamond3_snatch_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.18,
+      "timeout": 15,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "取唯一的♦3闪，保留装备区绝影",
+      "expect": [
+        "g118_snatch_title",
+        "g118_panel_diamond3_jink"
+      ],
+      "settle": 0.18,
+      "timeout": 15,
+      "tap": "g118_panel_diamond3_jink"
+    },
+    {
+      "label": "选♦8杀",
+      "expect": [
+        "battle_idle",
+        "g118_diamond8_slash_ready"
+      ],
+      "settle": 0.18,
+      "timeout": 15,
+      "tap": "g118_diamond8_slash_ready"
+    },
+    {
+      "label": "确认♦8杀攻击姜维",
+      "expect": [
+        "battle_active_confirm",
+        "g118_diamond8_slash_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.18,
+      "timeout": 15,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "取消姜维求桃并等待获胜",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g118_jiangwei_dying_prompt"
+      ],
+      "settle": 0.18,
+      "timeout": 15,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "g118_jiangwei_dead"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

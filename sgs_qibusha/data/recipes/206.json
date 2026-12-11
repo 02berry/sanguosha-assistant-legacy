@@ -1,0 +1,218 @@
+{
+  "stage": 206,
+  "title": "濡须大捷",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1P5XhBfEm7/?p=6",
+  "locators": {
+    "g206_fenli_skip_draw": {
+      "region": [
+        0.37916666666666665,
+        0.7175925925925926,
+        0.6447916666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage206/g206_fenli_skip_draw_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g206_slash_d6_ready": {
+      "region": [
+        0.075,
+        0.7638889,
+        0.1536458,
+        0.8398148
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.073
+    },
+    "g206_slash_d6_raised": {
+      "region": [
+        0.075,
+        0.7481481,
+        0.1536458,
+        0.8240741
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.073
+    },
+    "g206_top_selected": {
+      "region": [
+        0.42083333333333334,
+        0.12222222222222222,
+        0.4375,
+        0.24074074074074073
+      ],
+      "selected_glow": 0.09
+    },
+    "g206_empty_hand": {
+      "region": [
+        0.0755208,
+        0.7694444,
+        0.1536458,
+        0.8472222
+      ],
+      "template": "ui/stage206/empty_hand.png",
+      "max_distance": 0.08
+    },
+    "g206_pingkou_prompt": {
+      "region": [
+        0.3510417,
+        0.712963,
+        0.7630208,
+        0.7472222
+      ],
+      "template": "ui/stage206/pingkou_prompt.png",
+      "max_distance": 0.11
+    },
+    "g206_rescue_prompt": {
+      "region": [
+        0.3583333,
+        0.712963,
+        0.6276042,
+        0.7472222
+      ],
+      "template": "ui/stage206/rescue_prompt.png",
+      "max_distance": 0.11
+    },
+    "g206_pingkou_prompt_step2_0231": {
+      "region": [
+        0.29583333333333334,
+        0.7166666666666667,
+        0.7088541666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage206/g206_pingkou_prompt_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "确认奋励跳过摸牌",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g206_fenli_skip_draw"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g206_slash_d6_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择方块6杀",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g206_slash_d6_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": "g206_slash_d6_ready"
+    },
+    {
+      "label": "确认使用方块6杀指定正上曹仁",
+      "expect": [
+        "battle_active_confirm",
+        "g206_slash_d6_raised",
+        "g206_top_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "方块6杀用完后结束出牌",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g206_empty_hand"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g206_pingkou_prompt_step2_0231",
+          "g206_top_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "平寇自动选中曹仁后确认",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g206_pingkou_prompt",
+        "g206_top_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g206_pingkou_prompt_step2_0231",
+          "g206_top_selected"
+        ]
+      ]
+    },
+    {
+      "label": "取消曹仁求桃",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g206_rescue_prompt"
+      ],
+      "settle": 0.12,
+      "timeout": 12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

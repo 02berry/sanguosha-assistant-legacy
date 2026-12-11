@@ -1,0 +1,566 @@
+{
+  "stage": 312,
+  "title": "横刀立马",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=112",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g312_before_first_draw": {
+      "template": "ui/stage312/g312_before_first_draw.png",
+      "region": [
+        0.3703125,
+        0.7731481481481481,
+        0.43020833333333336,
+        0.8277777777777777
+      ],
+      "max_distance": 0.11
+    },
+    "g312_before_first_draw_step2_0231": {
+      "region": [
+        0.8072916666666666,
+        0.9601851851851851,
+        0.8541666666666666,
+        0.9944444444444445
+      ],
+      "template": "ui/stage312/g312_before_first_draw_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g312_before_second_draw": {
+      "template": "ui/stage312/g312_before_second_draw.png",
+      "region": [
+        0.3703125,
+        0.7731481481481481,
+        0.43020833333333336,
+        0.8277777777777777
+      ],
+      "max_distance": 0.11
+    },
+    "g312_borrow_order_prompt": {
+      "template": "ui/stage312/g312_borrow_order_prompt.png",
+      "region": [
+        0.178125,
+        0.7166666666666667,
+        0.6822916666666666,
+        0.7388888888888889
+      ],
+      "max_distance": 0.073
+    },
+    "g312_borrow_raised": {
+      "template": "ui/stage312/g312_borrow_raised.png",
+      "region": [
+        0.5671875,
+        0.7462962962962963,
+        0.640625,
+        0.8148148148148148
+      ],
+      "max_distance": 0.11
+    },
+    "g312_borrow_ready": {
+      "template": "ui/stage312/g312_borrow_ready.png",
+      "region": [
+        0.5671875,
+        0.7666666666666667,
+        0.640625,
+        0.8351851851851851
+      ],
+      "max_distance": 0.1
+    },
+    "g312_crossbow_raised": {
+      "template": "ui/stage312/g312_crossbow_raised.png",
+      "region": [
+        0.5671875,
+        0.7462962962962963,
+        0.640625,
+        0.8148148148148148
+      ],
+      "max_distance": 0.11
+    },
+    "g312_crossbow_ready": {
+      "template": "ui/stage312/g312_crossbow_ready.png",
+      "region": [
+        0.5671875,
+        0.7666666666666667,
+        0.640625,
+        0.8351851851851851
+      ],
+      "max_distance": 0.09
+    },
+    "g312_diamond7_on_table": {
+      "template": "ui/stage312/g312_diamond7_on_table.png",
+      "region": [
+        0.47552083333333334,
+        0.36574074074074076,
+        0.5203125,
+        0.42314814814814816
+      ],
+      "max_distance": 0.125
+    },
+    "g312_diamond7_raised": {
+      "template": "ui/stage312/g312_diamond7_raised.png",
+      "region": [
+        0.3703125,
+        0.7462962962962963,
+        0.44375,
+        0.8148148148148148
+      ],
+      "max_distance": 0.12
+    },
+    "g312_diamond7_ready": {
+      "template": "ui/stage312/g312_diamond7_ready.png",
+      "region": [
+        0.3703125,
+        0.7666666666666667,
+        0.44375,
+        0.8351851851851851
+      ],
+      "max_distance": 0.105
+    },
+    "g312_diamond8_raised": {
+      "template": "ui/stage312/g312_diamond8_raised.png",
+      "region": [
+        0.46875,
+        0.7462962962962963,
+        0.5421875,
+        0.8148148148148148
+      ],
+      "max_distance": 0.12
+    },
+    "g312_diamond8_ready": {
+      "template": "ui/stage312/g312_diamond8_ready.png",
+      "region": [
+        0.46875,
+        0.7666666666666667,
+        0.5421875,
+        0.8351851851851851
+      ],
+      "max_distance": 0.105
+    },
+    "g312_dodge_prompt": {
+      "template": "ui/stage312/g312_dodge_prompt.png",
+      "region": [
+        0.390625,
+        0.7166666666666667,
+        0.5729166666666666,
+        0.7398148148148148
+      ],
+      "max_distance": 0.06
+    },
+    "g312_dodge_prompt_step2_0231": {
+      "region": [
+        0.340625,
+        0.7175925925925926,
+        0.63125,
+        0.7435185185185185
+      ],
+      "template": "ui/stage312/g312_dodge_prompt_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g312_first_damage_draw": {
+      "template": "ui/stage312/g312_first_damage_draw.png",
+      "region": [
+        0.3703125,
+        0.7666666666666667,
+        0.44375,
+        0.8351851851851851
+      ],
+      "max_distance": 0.105
+    },
+    "g312_first_flash_raised": {
+      "template": "ui/stage312/g312_first_flash_raised.png",
+      "region": [
+        0.075,
+        0.7462962962962963,
+        0.1484375,
+        0.8148148148148148
+      ],
+      "max_distance": 0.09
+    },
+    "g312_first_flash_raised_step2_0231": {
+      "region": [
+        0.0734375,
+        0.7416666666666667,
+        0.16510416666666666,
+        0.825925925925926
+      ],
+      "template": "ui/stage312/g312_first_flash_raised_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g312_first_flash_rank": {
+      "template": "ui/stage312/g312_first_flash_rank.png",
+      "region": [
+        0.07604166666666666,
+        0.7509259259259259,
+        0.0890625,
+        0.7944444444444444
+      ],
+      "max_distance": 0.065
+    },
+    "g312_first_flash_rank_step2_0231": {
+      "region": [
+        0.07395833333333333,
+        0.7481481481481481,
+        0.09166666666666666,
+        0.8111111111111111
+      ],
+      "template": "ui/stage312/g312_first_flash_rank_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g312_four_cards_after_diamond8": {
+      "template": "ui/stage312/g312_four_cards_after_diamond8.png",
+      "region": [
+        0.8114583333333333,
+        0.9555555555555556,
+        0.8307291666666666,
+        0.987037037037037
+      ],
+      "max_distance": 0.057
+    },
+    "g312_heart10_face_on_table": {
+      "template": "ui/stage312/g312_heart10_face_on_table.png",
+      "region": [
+        0.45729166666666665,
+        0.3685185185185185,
+        0.525,
+        0.4361111111111111
+      ],
+      "max_distance": 0.14
+    },
+    "g312_heart10_raised": {
+      "template": "ui/stage312/g312_heart10_raised.png",
+      "region": [
+        0.271875,
+        0.7462962962962963,
+        0.3453125,
+        0.8148148148148148
+      ],
+      "max_distance": 0.12
+    },
+    "g312_heart10_ready": {
+      "template": "ui/stage312/g312_heart10_ready.png",
+      "region": [
+        0.271875,
+        0.7666666666666667,
+        0.3453125,
+        0.8351851851851851
+      ],
+      "max_distance": 0.105
+    },
+    "g312_huaxiong_receives_slash": {
+      "template": "ui/stage312/g312_huaxiong_receives_slash.png",
+      "region": [
+        0.9083333333333333,
+        0.7824074074074074,
+        0.9588541666666667,
+        0.8972222222222223
+      ],
+      "max_distance": 0.12
+    },
+    "g312_second_flash_raised": {
+      "template": "ui/stage312/g312_second_flash_raised.png",
+      "region": [
+        0.075,
+        0.7462962962962963,
+        0.1484375,
+        0.8148148148148148
+      ],
+      "max_distance": 0.09
+    },
+    "g312_sunru_dying_prompt": {
+      "template": "ui/stage312/g312_sunru_dying_prompt.png",
+      "region": [
+        0.3541666666666667,
+        0.7166666666666667,
+        0.5833333333333334,
+        0.7416666666666667
+      ],
+      "max_distance": 0.11
+    },
+    "g312_sunru_selected": {
+      "template": "ui/stage312/g312_sunru_selected.png",
+      "region": [
+        0.4348958333333333,
+        0.31203703703703706,
+        0.5583333333333333,
+        0.3351851851851852
+      ],
+      "max_distance": 0.16
+    },
+    "g312_sunru_uses_slash": {
+      "template": "ui/stage312/g312_sunru_uses_slash.png",
+      "region": [
+        0.4791666666666667,
+        0.12777777777777777,
+        0.5255208333333333,
+        0.22777777777777777
+      ],
+      "max_distance": 0.105
+    },
+    "g312_third_flash_is_jack": {
+      "template": "ui/stage312/g312_third_flash_is_jack.png",
+      "region": [
+        0.075,
+        0.7462962962962963,
+        0.1484375,
+        0.8148148148148148
+      ],
+      "max_distance": 0.09
+    },
+    "g312_third_flash_rank": {
+      "template": "ui/stage312/g312_third_flash_rank.png",
+      "region": [
+        0.07604166666666666,
+        0.7509259259259259,
+        0.0890625,
+        0.7944444444444444
+      ],
+      "max_distance": 0.065
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "孙茹第一次出杀，取消自动抬起的闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g312_dodge_prompt",
+        "g312_first_flash_raised",
+        "g312_first_flash_rank",
+        "g312_before_first_draw",
+        "battle_active_confirm",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "g312_dodge_prompt_step2_0231",
+          "g312_first_flash_raised_step2_0231",
+          "g312_first_flash_rank_step2_0231",
+          "g312_before_first_draw_step2_0231",
+          "battle_active_confirm",
+          "guide_cancel"
+        ]
+      ]
+    },
+    {
+      "label": "确认第二次响应自动抬起的最左方块2闪，保留其余两张",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g312_dodge_prompt",
+        "g312_second_flash_raised",
+        "g312_first_damage_draw",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "孙茹第三次出杀，取消已经自动抬起的方块J闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g312_dodge_prompt",
+        "g312_third_flash_is_jack",
+        "g312_third_flash_rank",
+        "g312_before_second_draw",
+        "battle_active_confirm",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "耀武与摸牌结算后选择黑桃Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g312_borrow_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g312_borrow_ready"
+      ]
+    },
+    {
+      "label": "核对孙茹用杀、界华雄被用杀的唯一有序组合，确认借刀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g312_borrow_raised",
+        "g312_borrow_order_prompt",
+        "g312_sunru_uses_slash",
+        "g312_huaxiong_receives_slash",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "孙茹交出方块A诸葛连弩，选中该装备",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g312_crossbow_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g312_crossbow_ready"
+      ]
+    },
+    {
+      "label": "确认抬起的方块A诸葛连弩",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g312_crossbow_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "确认装备结算后选择方块8杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g312_diamond8_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g312_diamond8_ready"
+      ]
+    },
+    {
+      "label": "孙茹自动锁定，确认方块8杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g312_diamond8_raised",
+        "g312_sunru_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "首次杀结算完，选择方块7杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g312_diamond7_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g312_diamond7_ready",
+        "g312_four_cards_after_diamond8"
+      ]
+    },
+    {
+      "label": "孙茹自动锁定，确认方块7杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g312_diamond7_raised",
+        "g312_sunru_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "第二次杀结算完，选择红桃10杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g312_heart10_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g312_heart10_ready",
+        "g312_diamond7_on_table"
+      ]
+    },
+    {
+      "label": "孙茹自动锁定，确认红桃10杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g312_heart10_raised",
+        "g312_sunru_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "孙茹被红桃10杀打入濒死，取消救援",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g312_sunru_dying_prompt",
+        "g312_heart10_face_on_table",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

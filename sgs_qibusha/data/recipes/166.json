@@ -1,0 +1,1133 @@
+{
+  "stage": 166,
+  "title": "弃暗投明",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV193XTBkEmb/?p=6",
+  "locators": {
+    "g166_after_d8_third_slot_empty": {
+      "region": [
+        0.2755208333333333,
+        0.762962962962963,
+        0.3453125,
+        0.774074074074074
+      ],
+      "max_brightness": 0.58
+    },
+    "g166_after_d9_second_slot_empty": {
+      "region": [
+        0.17708333333333334,
+        0.762962962962963,
+        0.23645833333333333,
+        0.774074074074074
+      ],
+      "max_brightness": 0.58
+    },
+    "g166_crossbow_pick_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g166_crossbow_pick_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g166_crossbow_raised_phase_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage166/g166_crossbow_raised_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g166_crossbow_ready_phase_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage166/g166_crossbow_ready_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g166_d6_after_target_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage166/g166_d6_after_target_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g166_d6_raised_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage166/g166_d6_raised_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g166_d6_ready_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage166/g166_d6_ready_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g166_d7_disabled_before_equip_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage166/g166_d7_disabled_before_equip_phase_prompt.png",
+      "max_distance": 0.085
+    },
+    "g166_d7_on_simayi_native_0231_phase_prompt": {
+      "region": [
+        0.4583333333333333,
+        0.3962962962962963,
+        0.5416666666666666,
+        0.5796296296296296
+      ],
+      "template": "ui/stage166/g166_d7_on_simayi_native_0231_phase_prompt.png",
+      "max_distance": 0.085
+    },
+    "g166_d7_raised_phase_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage166/g166_d7_raised_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g166_d7_rank_on_simayi_native_0231_phase_prompt": {
+      "region": [
+        0.459375,
+        0.3990740740740741,
+        0.47760416666666666,
+        0.45092592592592595
+      ],
+      "template": "ui/stage166/g166_d7_rank_on_simayi_native_0231_phase_prompt.png",
+      "max_distance": 0.021
+    },
+    "g166_d7_ready_phase_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage166/g166_d7_ready_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g166_d8_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage30/s30_slash_d8_label.png",
+      "max_distance": 0.077
+    },
+    "g166_d8_ready_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage166/g166_d8_ready_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g166_d9_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage166/d9_ready.png",
+      "max_distance": 0.088
+    },
+    "g166_d9_ready_phase_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage166/g166_d9_ready_phase_prompt.png",
+      "max_distance": 0.088
+    },
+    "g166_d9_remaining_live0614c_phase_prompt": {
+      "region": [
+        0.171875,
+        0.7666666666666667,
+        0.2625,
+        0.8361111111111111
+      ],
+      "template": "ui/stage166/g166_d9_remaining_live0614c_phase_prompt.png",
+      "max_distance": 0.084
+    },
+    "g166_diamond9_rank": {
+      "region": [
+        0.1734375,
+        0.7666666666666667,
+        0.19010416666666666,
+        0.8175925925925925
+      ],
+      "template": "ui/stage166/diamond9_rank.png",
+      "max_distance": 0.031
+    },
+    "g166_diamond9_rank_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7666666666666667,
+        0.19010416666666666,
+        0.8175925925925925
+      ],
+      "template": "ui/stage166/g166_diamond9_rank_phase_prompt.png",
+      "max_distance": 0.031
+    },
+    "g166_diamond_a_duel_disabled_after_slash7_native_0231_phase_prompt": {
+      "region": [
+        0.071875,
+        0.7648148148148148,
+        0.16302083333333334,
+        0.8342592592592593
+      ],
+      "template": "ui/stage166/g166_diamond_a_duel_disabled_after_slash7_native_0231_phase_prompt.png",
+      "max_distance": 0.084
+    },
+    "g166_diamond_a_duel_disabled_after_slash7_phase_prompt": {
+      "region": [
+        0.075,
+        0.7657407407407407,
+        0.15208333333333332,
+        0.837037037037037
+      ],
+      "template": "ui/stage166/g166_diamond_a_duel_disabled_after_slash7_phase_prompt.png",
+      "max_distance": 0.07
+    },
+    "g166_duel_ready_phase_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage166/g166_duel_ready_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g166_duel_sima_swipe_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g166_east_simayi_dead_live0614c_phase_prompt": {
+      "region": [
+        0.8817708333333333,
+        0.25555555555555554,
+        0.98125,
+        0.49537037037037035
+      ],
+      "template": "ui/stage166/g166_east_simayi_dead_live0614c_phase_prompt.png",
+      "max_distance": 0.084
+    },
+    "g166_empty_second_hand_slot_after_diamond9": {
+      "region": [
+        0.18125,
+        0.7712962962962963,
+        0.2453125,
+        0.8768518518518519
+      ],
+      "template": "ui/stage166/empty_second_hand_slot_after_diamond9.png",
+      "max_distance": 0.085
+    },
+    "g166_first_qianxi_held_bow_prompt": {
+      "region": [
+        0.0734375,
+        0.762962962962963,
+        0.1484375,
+        0.8175925925925925
+      ],
+      "template": "ui/stage166/g166_first_qianxi_held_bow_prompt.png",
+      "max_distance": 0.045
+    },
+    "g166_nanman_before_slashes": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage166/nanman_before_slashes.png",
+      "max_distance": 0.088
+    },
+    "g166_nanman_last": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage166/nanman_last.png",
+      "max_distance": 0.088
+    },
+    "g166_nanman_last_phase_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage166/g166_nanman_last_phase_prompt.png",
+      "max_distance": 0.088
+    },
+    "g166_nanman_on_table_phase_prompt": {
+      "region": [
+        0.4661458333333333,
+        0.4074074074074074,
+        0.5348958333333333,
+        0.5601851851851852
+      ],
+      "template": "ui/stage166/official_4e58e4d759679be7793941f3.png",
+      "max_distance": 0.11,
+      "reference_capture": {
+        "run": "20261203_082600_872bbc",
+        "frame": "xiahou_dying_cancel.png"
+      }
+    },
+    "g166_nanman_pick_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g166_nanman_pick_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g166_nanman_raised_phase_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/stage166/g166_nanman_raised_phase_prompt.png",
+      "max_distance": 0.088
+    },
+    "g166_north_xiahou_live0614c_phase_prompt": {
+      "region": [
+        0.4354166666666667,
+        0.07592592592592592,
+        0.5645833333333333,
+        0.28703703703703703
+      ],
+      "template": "ui/stage166/g166_north_xiahou_live0614c_phase_prompt.png",
+      "max_distance": 0.084
+    },
+    "g166_qianxi_club2_judge": {
+      "region": [
+        0.4744791666666667,
+        0.2916666666666667,
+        0.55625,
+        0.5138888888888888
+      ],
+      "template": "ui/stage166/qianxi_club2_judge.png",
+      "max_distance": 0.11
+    },
+    "g166_qianxi_club4_judge": {
+      "region": [
+        0.4744791666666667,
+        0.2916666666666667,
+        0.55625,
+        0.5138888888888888
+      ],
+      "template": "ui/stage166/qianxi_club4_judge.png",
+      "max_distance": 0.11
+    },
+    "g166_qianxi_prompt": {
+      "region": [
+        0.20885416666666667,
+        0.7166666666666667,
+        0.4427083333333333,
+        0.7435185185185185
+      ],
+      "template": "ui/stage165/g165_qianxi_prompt_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g166_qianxi_short_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g166_qianxi_short_confirm_phase_prompt": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/stage166/g166_qianxi_short_confirm_phase_prompt.png",
+      "max_distance": 0.045
+    },
+    "g166_sima_available_first_phase_prompt": {
+      "region": [
+        0.8916666666666667,
+        0.2462962962962963,
+        0.9645833333333333,
+        0.44166666666666665
+      ],
+      "template": "ui/stage166/g166_sima_available_first_phase_prompt.png",
+      "max_distance": 0.145
+    },
+    "g166_sima_available_second_phase_prompt": {
+      "region": [
+        0.8916666666666667,
+        0.2462962962962963,
+        0.9645833333333333,
+        0.44166666666666665
+      ],
+      "template": "ui/stage166/g166_sima_available_second_phase_prompt.png",
+      "max_distance": 0.145
+    },
+    "g166_sima_defeated": {
+      "region": [
+        0.8828125,
+        0.2388888888888889,
+        0.9666666666666667,
+        0.4703703703703704
+      ],
+      "template": "ui/stage166/sima_defeated.png",
+      "max_distance": 0.12
+    },
+    "g166_sima_duel_target_phase_prompt": {
+      "region": [
+        0.8916666666666667,
+        0.24166666666666667,
+        0.9645833333333333,
+        0.4287037037037037
+      ],
+      "template": "ui/stage166/g166_sima_duel_target_phase_prompt.png",
+      "max_distance": 0.15
+    },
+    "g166_sima_dying_phase_prompt": {
+      "region": [
+        0.3541666666666667,
+        0.7129629629629629,
+        0.4114583333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage166/g166_sima_dying_phase_prompt.png",
+      "max_distance": 0.115
+    },
+    "g166_sima_selected": {
+      "region": [
+        0.8604166666666667,
+        0.2777777777777778,
+        0.8708333333333333,
+        0.46296296296296297
+      ],
+      "selected_glow": 0.07
+    },
+    "g166_sima_unselected": {
+      "region": [
+        0.8604166666666667,
+        0.2777777777777778,
+        0.8708333333333333,
+        0.46296296296296297
+      ],
+      "unselected_glow": 0.07
+    },
+    "g166_slash6_table_rank_suit_phase_prompt": {
+      "region": [
+        0.45989583333333334,
+        0.40370370370370373,
+        0.48020833333333335,
+        0.45740740740740743
+      ],
+      "template": "ui/stage166/g166_slash6_table_rank_suit_phase_prompt.png",
+      "max_distance": 0.084
+    },
+    "g166_slash8_on_table_phase_prompt": {
+      "region": [
+        0.45729166666666665,
+        0.4074074074074074,
+        0.54375,
+        0.5425925925925926
+      ],
+      "template": "ui/stage166/g166_slash8_on_table_phase_prompt.png",
+      "max_distance": 0.16
+    },
+    "g166_slash8_table_rank_suit_live0614c_phase_prompt": {
+      "region": [
+        0.4578125,
+        0.3990740740740741,
+        0.5348958333333333,
+        0.4722222222222222
+      ],
+      "template": "ui/stage166/g166_slash8_table_rank_suit_live0614c_phase_prompt.png",
+      "max_distance": 0.084
+    },
+    "g166_slash8_table_rank_suit_phase_prompt": {
+      "region": [
+        0.46197916666666666,
+        0.4027777777777778,
+        0.47291666666666665,
+        0.42685185185185187
+      ],
+      "template": "ui/stage166/g166_slash8_table_rank_suit_phase_prompt.png",
+      "max_distance": 0.036
+    },
+    "g166_slash9_on_table_phase_prompt": {
+      "region": [
+        0.45729166666666665,
+        0.4074074074074074,
+        0.54375,
+        0.5425925925925926
+      ],
+      "template": "ui/stage166/g166_slash9_on_table_phase_prompt.png",
+      "max_distance": 0.16
+    },
+    "g166_slash9_table_rank_suit_phase_prompt": {
+      "region": [
+        0.46197916666666666,
+        0.4027777777777778,
+        0.47291666666666665,
+        0.42685185185185187
+      ],
+      "template": "ui/stage166/g166_slash9_table_rank_suit_phase_prompt.png",
+      "max_distance": 0.036
+    },
+    "g166_slash_d6_pick_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g166_slash_d6_pick_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g166_slash_d7_pick_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g166_slash_d7_pick_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g166_slash_d8_xiahou_swipe_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g166_slash_d9_xiahou_swipe_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g166_xiahou_defeated": {
+      "region": [
+        0.4583333333333333,
+        0.03333333333333333,
+        0.5526041666666667,
+        0.3175925925925926
+      ],
+      "template": "ui/stage166/xiahou_defeated.png",
+      "max_distance": 0.12
+    },
+    "g166_xiahou_dying_phase_prompt": {
+      "region": [
+        0.3541666666666667,
+        0.7129629629629629,
+        0.4114583333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage166/official_356197afcc6bb6f1f0d8f3e4.png",
+      "max_distance": 0.115,
+      "reference_capture": {
+        "run": "20261203_082600_872bbc",
+        "frame": "xiahou_dying_cancel.png"
+      }
+    },
+    "g166_xiahou_dying_seat": {
+      "dying_response": {
+        "seat_roi": [
+          0.4671875,
+          0.1037037037037037,
+          0.525,
+          0.23333333333333334
+        ]
+      }
+    },
+    "g166_xiahou_one_hp": {
+      "region": [
+        0.43333333333333335,
+        0.22685185185185186,
+        0.47552083333333334,
+        0.32314814814814813
+      ],
+      "template": "ui/stage166/xiahou_one_hp.png",
+      "max_distance": 0.102
+    },
+    "g166_xiahou_one_hp_phase_prompt": {
+      "region": [
+        0.43333333333333335,
+        0.22685185185185186,
+        0.47552083333333334,
+        0.32314814814814813
+      ],
+      "template": "ui/stage166/g166_xiahou_one_hp_phase_prompt.png",
+      "max_distance": 0.102
+    },
+    "g166_xiahou_target_phase_prompt": {
+      "region": [
+        0.45208333333333334,
+        0.06759259259259259,
+        0.54375,
+        0.25462962962962965
+      ],
+      "template": "ui/stage166/g166_xiahou_target_phase_prompt.png",
+      "max_distance": 0.142
+    },
+    "g166_xiahou_target_second_slash_phase_prompt": {
+      "region": [
+        0.45208333333333334,
+        0.06759259259259259,
+        0.54375,
+        0.25462962962962965
+      ],
+      "template": "ui/stage166/g166_xiahou_target_second_slash_phase_prompt.png",
+      "max_distance": 0.12
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage166/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_082600_872bbc",
+        "frame": "xiahou_dying_cancel.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选♦6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "g166_slash_d6_pick_ready",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g166_d6_ready_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g166_slash_d6_pick_selected",
+          "g166_sima_unselected",
+          "battle_disabled_confirm",
+          "g166_d6_raised_phase_prompt",
+          "g166_sima_available_first_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "g166_slash_d6_pick_selected",
+          "battle_active_confirm",
+          "g166_d6_after_target_phase_prompt",
+          "g166_sima_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点右侧司马懿",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9270833333333334,
+        0.3592592592592593
+      ],
+      "expect": [
+        "battle_countdown",
+        "g166_slash_d6_pick_selected",
+        "g166_sima_unselected",
+        "battle_disabled_confirm",
+        "g166_d6_raised_phase_prompt",
+        "g166_sima_available_first_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g166_slash_d6_pick_selected",
+          "battle_active_confirm",
+          "g166_d6_after_target_phase_prompt",
+          "g166_sima_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♦6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "g166_slash_d6_pick_selected",
+        "battle_active_confirm",
+        "g166_d6_after_target_phase_prompt",
+        "g166_sima_selected"
+      ]
+    },
+    {
+      "label": "确认第一次潜袭",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g166_qianxi_prompt",
+        "g166_slash6_table_rank_suit_phase_prompt",
+        "g166_first_qianxi_held_bow_prompt"
+      ],
+      "skip_if": [
+        "g166_qianxi_club2_judge"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♦A诸葛连弩",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "g166_crossbow_pick_ready",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g166_crossbow_ready_phase_prompt",
+        "g166_d7_disabled_before_equip_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g166_crossbow_pick_selected",
+          "battle_active_confirm",
+          "g166_crossbow_raised_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "装备♦A诸葛连弩",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "g166_crossbow_pick_selected",
+        "battle_active_confirm",
+        "g166_crossbow_raised_phase_prompt"
+      ]
+    },
+    {
+      "label": "选首槽♦7杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "g166_slash_d7_pick_ready",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g166_d7_ready_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g166_slash_d7_pick_selected",
+          "g166_sima_unselected",
+          "battle_disabled_confirm",
+          "g166_d7_raised_phase_prompt",
+          "g166_sima_available_second_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "g166_slash_d7_pick_selected",
+          "battle_active_confirm",
+          "g166_d7_raised_phase_prompt",
+          "g166_sima_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点右侧司马懿",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9270833333333334,
+        0.3592592592592593
+      ],
+      "expect": [
+        "battle_countdown",
+        "g166_slash_d7_pick_selected",
+        "g166_sima_unselected",
+        "battle_disabled_confirm",
+        "g166_d7_raised_phase_prompt",
+        "g166_sima_available_second_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g166_slash_d7_pick_selected",
+          "battle_active_confirm",
+          "g166_d7_raised_phase_prompt",
+          "g166_sima_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♦7杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "g166_slash_d7_pick_selected",
+        "battle_active_confirm",
+        "g166_d7_raised_phase_prompt",
+        "g166_sima_selected"
+      ]
+    },
+    {
+      "label": "确认第二次潜袭",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g166_qianxi_short_confirm",
+      "expect": [
+        "g166_qianxi_short_confirm_phase_prompt",
+        "g166_qianxi_prompt",
+        "g166_diamond_a_duel_disabled_after_slash7_phase_prompt",
+        "g166_qianxi_short_confirm"
+      ],
+      "expect_any": [
+        [
+          "g166_qianxi_short_confirm_phase_prompt",
+          "g166_qianxi_prompt",
+          "g166_diamond_a_duel_disabled_after_slash7_native_0231_phase_prompt",
+          "g166_d7_on_simayi_native_0231_phase_prompt",
+          "g166_d7_rank_on_simayi_native_0231_phase_prompt",
+          "g166_qianxi_short_confirm"
+        ]
+      ],
+      "skip_if": [
+        "g166_qianxi_club4_judge"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "将♦A决斗拖至右侧司马懿",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "end": [
+          0.9270833333333334,
+          0.3592592592592593
+        ],
+        "milliseconds": 420,
+        "hand_slot": {
+          "slot": 1,
+          "count": 1,
+          "layout": "standard"
+        }
+      },
+      "expect": [
+        "battle_countdown",
+        "g166_duel_sima_swipe_ready",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g166_duel_ready_phase_prompt",
+        "g166_sima_duel_target_phase_prompt"
+      ]
+    },
+    {
+      "label": "取消司马懿求桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g166_sima_dying_phase_prompt"
+      ],
+      "skip_if": [
+        "g166_sima_defeated",
+        "g166_d8_ready",
+        "g166_nanman_before_slashes"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "将♦8杀拖至上方夏侯渊",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "end": [
+          0.4947916666666667,
+          0.14351851851851852
+        ],
+        "milliseconds": 420,
+        "hand_slot": {
+          "slot": 2,
+          "count": 3,
+          "layout": "standard"
+        }
+      },
+      "expect": [
+        "battle_countdown",
+        "g166_slash_d8_xiahou_swipe_ready",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g166_d8_ready_phase_prompt",
+        "g166_xiahou_target_phase_prompt"
+      ]
+    },
+    {
+      "label": "拒绝对夏侯渊发动第一次潜袭",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g166_qianxi_prompt",
+        "g166_slash8_on_table_phase_prompt",
+        "g166_slash8_table_rank_suit_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g166_qianxi_prompt",
+          "g166_slash8_on_table_phase_prompt",
+          "g166_slash8_table_rank_suit_live0614c_phase_prompt",
+          "g166_d9_remaining_live0614c_phase_prompt",
+          "g166_north_xiahou_live0614c_phase_prompt",
+          "g166_east_simayi_dead_live0614c_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g166_qianxi_prompt",
+          "g166_slash8_table_rank_suit_live0614c_phase_prompt",
+          "g166_d9_remaining_live0614c_phase_prompt",
+          "g166_east_simayi_dead_live0614c_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g166_d9_ready",
+        "g166_diamond9_rank",
+        "battle_disabled_confirm"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "将♦9杀拖至上方夏侯渊",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.4947916666666667,
+          0.14351851851851852
+        ],
+        "milliseconds": 420,
+        "hand_slot": {
+          "slot": 2,
+          "count": 2,
+          "layout": "standard"
+        }
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g166_slash_d9_xiahou_swipe_ready",
+        "g166_after_d8_third_slot_empty"
+      ],
+      "auxiliary": [
+        "g166_d9_ready_phase_prompt",
+        "g166_diamond9_rank_phase_prompt",
+        "g166_xiahou_target_second_slash_phase_prompt"
+      ]
+    },
+    {
+      "label": "拒绝对夏侯渊发动第二次潜袭",
+      "timeout": 18,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g166_nanman_last",
+        "g166_xiahou_one_hp",
+        "g166_empty_second_hand_slot_after_diamond9"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g166_qianxi_prompt",
+        "g166_slash9_on_table_phase_prompt",
+        "g166_slash9_table_rank_suit_phase_prompt"
+      ]
+    },
+    {
+      "label": "选♣7南蛮入侵",
+      "timeout": 18,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g166_nanman_pick_ready",
+        "g166_after_d9_second_slot_empty"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g166_nanman_pick_selected",
+          "g166_after_d9_second_slot_empty"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g166_nanman_last_phase_prompt",
+        "g166_xiahou_one_hp_phase_prompt"
+      ]
+    },
+    {
+      "label": "确认♣7南蛮入侵",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g166_nanman_pick_selected",
+        "g166_after_d9_second_slot_empty"
+      ],
+      "auxiliary": [
+        "g166_nanman_raised_phase_prompt"
+      ]
+    },
+    {
+      "label": "取消夏侯渊求桃",
+      "timeout": 18,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g166_xiahou_dying_seat"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g166_xiahou_dying_phase_prompt",
+          "g166_nanman_on_table_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "g166_xiahou_defeated",
+        "g166_sima_defeated"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

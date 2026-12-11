@@ -1,0 +1,456 @@
+{
+  "stage": 290,
+  "title": "温酒之功",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=90",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "s290_club2_slash_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2609375,
+        0.8314814814814815
+      ],
+      "template": "ui/stage290/s290_club2_slash_ready_native_0026.png",
+      "max_distance": 0.084
+    },
+    "s290_club2_slash_up": {
+      "region": [
+        0.1796875,
+        0.7527777777777778,
+        0.26875,
+        0.8101851851851852
+      ],
+      "template": "ui/stage290/club2_slash_up.png",
+      "max_distance": 0.1
+    },
+    "s290_club2_slash_up_live0614g": {
+      "region": [
+        0.17135416666666667,
+        0.7425925925925926,
+        0.2671875,
+        0.8407407407407408
+      ],
+      "template": "ui/stage290/s290_club2_slash_up_live0614g.png",
+      "max_distance": 0.084
+    },
+    "s290_duel_diamond_a_ready": {
+      "region": [
+        0.07708333333333334,
+        0.7685185185185185,
+        0.16614583333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage290/duel_diamond_a_ready.png",
+      "max_distance": 0.1
+    },
+    "s290_duel_on_table": {
+      "region": [
+        0.45625,
+        0.3907407407407407,
+        0.5395833333333333,
+        0.4583333333333333
+      ],
+      "template": "ui/stage290/duel_on_table.png",
+      "max_distance": 0.072
+    },
+    "s290_equipped_halberd": {
+      "region": [
+        0.9072916666666667,
+        0.8805555555555555,
+        0.9833333333333333,
+        0.9194444444444444
+      ],
+      "template": "ui/stage290/equipped_halberd.png",
+      "max_distance": 0.105
+    },
+    "s290_fire_slash_ready": {
+      "region": [
+        0.07708333333333334,
+        0.7685185185185185,
+        0.16614583333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage290/fire_slash_ready.png",
+      "max_distance": 0.1
+    },
+    "s290_fire_slash_up": {
+      "region": [
+        0.07708333333333334,
+        0.7555555555555555,
+        0.16614583333333333,
+        0.812962962962963
+      ],
+      "template": "ui/stage290/fire_slash_up.png",
+      "max_distance": 0.1
+    },
+    "s290_guanyu_available": {
+      "region": [
+        0.3302083333333333,
+        0.09351851851851851,
+        0.39166666666666666,
+        0.22407407407407406
+      ],
+      "template": "ui/stage290/guanyu_available.png",
+      "max_distance": 0.084
+    },
+    "s290_guanyu_selected_for_fire": {
+      "region": [
+        0.290625,
+        0.31296296296296294,
+        0.4265625,
+        0.3490740740740741
+      ],
+      "template": "ui/stage290/guanyu_selected_for_fire.png",
+      "max_distance": 0.1
+    },
+    "s290_halberd_ready": {
+      "region": [
+        0.1796875,
+        0.7685185185185185,
+        0.26875,
+        0.825925925925926
+      ],
+      "template": "ui/stage290/halberd_ready.png",
+      "max_distance": 0.1
+    },
+    "s290_halberd_up": {
+      "region": [
+        0.1796875,
+        0.7527777777777778,
+        0.26875,
+        0.8101851851851852
+      ],
+      "template": "ui/stage290/halberd_up.png",
+      "max_distance": 0.1
+    },
+    "s290_huaxiong_available": {
+      "region": [
+        0.6125,
+        0.09351851851851851,
+        0.6739583333333333,
+        0.22407407407407406
+      ],
+      "template": "ui/stage290/huaxiong_available.png",
+      "max_distance": 0.084
+    },
+    "s290_huaxiong_available_live0614g": {
+      "region": [
+        0.5786458333333333,
+        0.040740740740740744,
+        0.7072916666666667,
+        0.32685185185185184
+      ],
+      "template": "ui/stage290/s290_huaxiong_available_live0614g.png",
+      "max_distance": 0.084
+    },
+    "s290_huaxiong_selected": {
+      "region": [
+        0.5776041666666667,
+        0.31296296296296294,
+        0.709375,
+        0.35185185185185186
+      ],
+      "template": "ui/stage290/huaxiong_selected.png",
+      "max_distance": 0.11
+    },
+    "s290_huaxiong_selected_for_fire": {
+      "region": [
+        0.5802083333333333,
+        0.31296296296296294,
+        0.70625,
+        0.34629629629629627
+      ],
+      "template": "ui/stage290/huaxiong_selected_for_fire.png",
+      "max_distance": 0.11
+    },
+    "s290_huaxiong_unselected_for_fire": {
+      "region": [
+        0.5776041666666667,
+        0.31296296296296294,
+        0.709375,
+        0.35185185185185186
+      ],
+      "template": "ui/stage290/huaxiong_unselected_for_fire.png",
+      "max_distance": 0.054
+    },
+    "s290_qingnang": {
+      "region": [
+        0.7666666666666667,
+        0.7787037037037037,
+        0.8385416666666666,
+        0.8333333333333334
+      ],
+      "template": "ui/stage290/qingnang.png",
+      "max_distance": 0.072
+    },
+    "s290_qingnang_prompt": {
+      "region": [
+        0.228125,
+        0.7166666666666667,
+        0.525,
+        0.7444444444444445
+      ],
+      "template": "ui/stage290/s290_qingnang_prompt_native_0026.png",
+      "max_distance": 0.084
+    },
+    "s290_rescue_guanyu_prompt": {
+      "region": [
+        0.35052083333333334,
+        0.7157407407407408,
+        0.6552083333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage290/rescue_guanyu_prompt.png",
+      "max_distance": 0.093
+    },
+    "s290_yaowu_draw": {
+      "region": [
+        0.521875,
+        0.6222222222222222,
+        0.6536458333333334,
+        0.6824074074074075
+      ],
+      "template": "ui/stage290/yaowu_draw.png",
+      "max_distance": 0.09
+    },
+    "s290_yaowu_heal": {
+      "region": [
+        0.34322916666666664,
+        0.6222222222222222,
+        0.475,
+        0.6824074074074075
+      ],
+      "template": "ui/stage290/yaowu_heal.png",
+      "max_distance": 0.09
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "发动青囊",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s290_qingnang",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "s290_qingnang"
+      ]
+    },
+    {
+      "label": "青囊选黑色2杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s290_club2_slash_ready",
+      "expect": [
+        "s290_qingnang_prompt",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s290_club2_slash_ready"
+      ]
+    },
+    {
+      "label": "青囊指定右上界华雄",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6432291666666666,
+        0.15925925925925927
+      ],
+      "expect": [
+        "s290_qingnang_prompt",
+        "battle_disabled_confirm",
+        "s290_club2_slash_up",
+        "s290_huaxiong_available"
+      ],
+      "expect_any": [
+        [
+          "s290_qingnang_prompt",
+          "battle_disabled_confirm",
+          "s290_club2_slash_up_live0614g",
+          "s290_huaxiong_available_live0614g"
+        ]
+      ]
+    },
+    {
+      "label": "确认青囊回复界华雄",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "s290_qingnang_prompt",
+        "battle_active_confirm",
+        "s290_club2_slash_up",
+        "s290_huaxiong_selected"
+      ]
+    },
+    {
+      "label": "选方块Q方天画戟",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s290_halberd_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "s290_halberd_ready"
+      ]
+    },
+    {
+      "label": "确认装备方天画戟",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s290_halberd_up"
+      ]
+    },
+    {
+      "label": "选最后一张红桃4火杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s290_fire_slash_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "s290_fire_slash_ready",
+        "s290_equipped_halberd"
+      ]
+    },
+    {
+      "label": "以火杀指定右上界华雄",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6432291666666666,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s290_fire_slash_up",
+        "guide_cancel",
+        "s290_huaxiong_unselected_for_fire"
+      ]
+    },
+    {
+      "label": "保留界华雄并加选左上界关羽",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s290_fire_slash_up",
+        "s290_huaxiong_selected_for_fire",
+        "s290_guanyu_available"
+      ]
+    },
+    {
+      "label": "确认火杀界关羽和界华雄",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s290_fire_slash_up",
+        "s290_huaxiong_selected_for_fire",
+        "s290_guanyu_selected_for_fire"
+      ]
+    },
+    {
+      "label": "耀武选择摸1张牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s290_yaowu_draw",
+      "expect": [
+        "s290_yaowu_draw",
+        "s290_yaowu_heal"
+      ]
+    },
+    {
+      "label": "拖动方块A决斗至左上界关羽",
+      "timeout": 12,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.121875,
+          0.8740740740740741
+        ],
+        "end": [
+          0.3609375,
+          0.15925925925925927
+        ],
+        "milliseconds": 450
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "s290_duel_diamond_a_ready"
+      ]
+    },
+    {
+      "label": "取消救援濒死的界关羽",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "s290_rescue_guanyu_prompt",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s290_duel_on_table"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "stage": 229,
+  "source": "https://www.bilibili.com/video/BV1oqXvBbEys/?p=9",
+  "stage_name": "不入虎穴",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "全琮",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "cancel",
+      "source_text": "左上孙鲁班用♦A决斗时取消要求出杀的提示，吃1点伤害并触发邀名。",
+      "source_seconds": [
+        1,
+        4
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消要求出杀的提示",
+          "evidence": "左上孙鲁班用♦A决斗时取消要求出杀的提示",
+          "when": "左上孙鲁班用♦A决斗"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "吃1点伤害并触发邀名",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "点邀名左项「弃置1名角色的1张手牌」，指定左上孙鲁班并确认。牌窗选右侧第二张背面手牌，弃牌应为♦7杀。",
+      "source_seconds": [
+        3,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "choose_option",
+          "value": {
+            "label": "弃置1名角色的1张手牌",
+            "instruction": "点邀名左项「弃置1名角色的1张手牌」"
+          },
+          "evidence": "点邀名左项「弃置1名角色的1张手牌」"
+        },
+        {
+          "op": "select_target",
+          "value": "左上孙鲁班",
+          "evidence": "指定左上孙鲁班"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "指定左上孙鲁班并确认"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "牌窗选右侧第二张背面手牌",
+            "zone": "手牌"
+          },
+          "evidence": "牌窗选右侧第二张背面手牌"
+        }
+      ],
+      "postcondition": "弃牌应为♦7杀"
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "孙鲁班用剩下的♦8杀时，出手中♦J闪。等待孙鲁班及右上孙权的行动结束。",
+      "source_seconds": [
+        6,
+        11
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦J闪",
+            "intent": "出",
+            "instruction": "出手中♦J闪"
+          },
+          "evidence": "出手中♦J闪",
+          "when": "孙鲁班用剩下的♦8杀时"
+        },
+        {
+          "op": "wait",
+          "value": "等待孙鲁班及右上孙权的行动结束",
+          "evidence": "等待孙鲁班及右上孙权的行动结束"
+        }
+      ],
+      "postcondition": "等待孙鲁班及右上孙权的行动结束"
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "自己回合先用♥7无中生有，摸♦A决斗和♦9酒。用♦A决斗指定左上孙鲁班，等她因骄矜弃掉♦A诸葛连弩。",
+      "source_seconds": [
+        10,
+        16
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7无中生有",
+            "intent": "用",
+            "instruction": "用♥7无中生有"
+          },
+          "evidence": "自己回合先用♥7无中生有"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗指定左上孙鲁班",
+            "target": "左上孙鲁班"
+          },
+          "evidence": "用♦A决斗指定左上孙鲁班"
+        },
+        {
+          "op": "wait",
+          "value": "等她因骄矜弃掉♦A诸葛连弩",
+          "evidence": "等她因骄矜弃掉♦A诸葛连弩"
+        }
+      ],
+      "postcondition": "摸♦A决斗和♦9酒。等她因骄矜弃掉♦A诸葛连弩"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "喝♦9酒，用♦9杀打左上孙鲁班，放弃其濒死救援并等待通关。",
+      "source_seconds": [
+        15,
+        26
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "喝",
+            "instruction": "喝♦9酒"
+          },
+          "evidence": "喝♦9酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9杀",
+            "intent": "用",
+            "instruction": "用♦9杀打左上孙鲁班",
+            "target": "左上孙鲁班"
+          },
+          "evidence": "用♦9杀打左上孙鲁班"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃其濒死救援",
+          "evidence": "放弃其濒死救援并等待通关"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "放弃其濒死救援并等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

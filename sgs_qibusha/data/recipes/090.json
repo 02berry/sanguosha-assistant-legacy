@@ -1,0 +1,618 @@
+{
+  "stage": 90,
+  "title": "万军取首",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1fvD3BREvN/?p=90",
+  "locators": {
+    "g90_archers_raised_visual": {
+      "region": [
+        0.075,
+        0.7481481481481481,
+        0.14791666666666667,
+        0.825
+      ],
+      "template": "ui/stage90/g90_archers_raised_visual.png",
+      "max_distance": 0.08
+    },
+    "g90_diamond_3_snatch_ready": {
+      "hand_template": "ui/stage90/g90_diamond_3_snatch.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g90_diamond_6_slash_ready": {
+      "hand_template": "ui/stage90/g90_diamond_6_slash.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g90_diamond_a_duel_ready": {
+      "hand_template": "ui/stage90/g90_diamond_a_duel_ready_native_0026.png",
+      "hand_state": "ready",
+      "rank_distance": 0.035,
+      "face_distance": 0.061
+    },
+    "g90_duel_name_official": {
+      "region": [
+        0.2864583333333333,
+        0.7564814814814815,
+        0.35572916666666665,
+        0.7898148148148149
+      ],
+      "template": "ui/stage90/g90_duel_name_official.png",
+      "max_distance": 0.07
+    },
+    "g90_duel_name_video": {
+      "region": [
+        0.2864583333333333,
+        0.7564814814814815,
+        0.35572916666666665,
+        0.7898148148148149
+      ],
+      "template": "ui/stage90/g90_duel_name_video.png",
+      "max_distance": 0.07
+    },
+    "g90_final_cancel": {
+      "region": [
+        0.6442708333333333,
+        0.6287037037037037,
+        0.709375,
+        0.674074074074074
+      ],
+      "template": "ui/stage90/official_12b1738d0df094a1fe358918.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261203_000234_203602",
+        "frame": "12_last_dying.png"
+      }
+    },
+    "g90_final_disabled_confirm": {
+      "region": [
+        0.4244791666666667,
+        0.6277777777777778,
+        0.5114583333333333,
+        0.6787037037037037
+      ],
+      "template": "ui/stage90/official_31abe058dfa283c6d0f7b4ee.png",
+      "max_distance": 0.073,
+      "reference_capture": {
+        "run": "20261203_000234_203602",
+        "frame": "12_last_dying.png"
+      }
+    },
+    "g90_heart_a_archers_ready": {
+      "hand_template": "ui/stage90/g90_heart_a_archers.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g90_mengjin_panel_title": {
+      "region": [
+        0.4609375,
+        0.14351851851851852,
+        0.5375,
+        0.20277777777777778
+      ],
+      "template": "ui/stage90/official_e250d172e171689534f7bf94.png",
+      "max_distance": 0.094,
+      "reference_capture": {
+        "run": "20261203_000234_203602",
+        "frame": "09_mengjin_discard.png"
+      }
+    },
+    "g90_mengjin_request": {
+      "region": [
+        0.23958333333333334,
+        0.6990740740740741,
+        0.7052083333333333,
+        0.7296296296296296
+      ],
+      "template": "ui/stage90/g90_mengjin_request.png",
+      "max_distance": 0.073
+    },
+    "g90_mengjin_table_card": {
+      "region": [
+        0.465625,
+        0.4027777777777778,
+        0.49322916666666666,
+        0.4564814814814815
+      ],
+      "min_brightness": 0.63
+    },
+    "g90_mengjin_top_hand": {
+      "region": [
+        0.12760416666666666,
+        0.2564814814814815,
+        0.2171875,
+        0.47129629629629627
+      ],
+      "template": "ui/stage90/official_f9165b4b3a22c18471d71476.png",
+      "max_distance": 0.11,
+      "reference_capture": {
+        "run": "20261203_000234_203602",
+        "frame": "09_mengjin_discard.png"
+      }
+    },
+    "g90_slash_raised_visual": {
+      "region": [
+        0.17395833333333333,
+        0.7518518518518519,
+        0.24635416666666668,
+        0.8222222222222222
+      ],
+      "template": "ui/stage90/g90_slash_raised_visual.png",
+      "max_distance": 0.088
+    },
+    "g90_slot_1_of_2_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g90_slot_2_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g90_snatch_name_official": {
+      "region": [
+        0.2864583333333333,
+        0.7564814814814815,
+        0.35572916666666665,
+        0.7898148148148149
+      ],
+      "template": "ui/stage90/g90_snatch_name_official.png",
+      "max_distance": 0.07
+    },
+    "g90_snatch_name_video": {
+      "region": [
+        0.2864583333333333,
+        0.7564814814814815,
+        0.35572916666666665,
+        0.7898148148148149
+      ],
+      "template": "ui/stage90/g90_snatch_name_video.png",
+      "max_distance": 0.07
+    },
+    "g90_snatch_title": {
+      "region": [
+        0.4270833333333333,
+        0.1537037037037037,
+        0.5651041666666666,
+        0.20925925925925926
+      ],
+      "template": "ui/stage90/g90_snatch_title.png",
+      "max_distance": 0.105
+    },
+    "g90_spade2_vine_on_panel": {
+      "region": [
+        0.23229166666666667,
+        0.5092592592592593,
+        0.31875,
+        0.7314814814814815
+      ],
+      "template": "ui/stage90/g90_spade2_vine_on_panel.png",
+      "max_distance": 0.09
+    },
+    "g90_yuan_clear_edge": {
+      "region": [
+        0.4296875,
+        0.0787037037037037,
+        0.43854166666666666,
+        0.25925925925925924
+      ],
+      "unselected_glow": 0.06
+    },
+    "g90_yuan_needs_one_peach": {
+      "region": [
+        0.46875,
+        0.10740740740740741,
+        0.5171875,
+        0.1935185185185185
+      ],
+      "template": "ui/stage90/g90_yuan_needs_one_peach.png",
+      "max_distance": 0.103
+    },
+    "g90_yuan_needs_peach_final": {
+      "region": [
+        0.37552083333333336,
+        0.7111111111111111,
+        0.6161458333333333,
+        0.7314814814814815
+      ],
+      "template": "ui/stage90/g90_yuan_needs_peach_final.png",
+      "max_distance": 0.077
+    },
+    "g90_yuan_orange_edge": {
+      "region": [
+        0.4296875,
+        0.0787037037037037,
+        0.43854166666666666,
+        0.25925925925925924
+      ],
+      "selected_glow": 0.06
+    },
+    "g90_yuanshao_dead": {
+      "region": [
+        0.46770833333333334,
+        0.07222222222222222,
+        0.5307291666666667,
+        0.25555555555555554
+      ],
+      "template": "ui/stage90/g90_yuanshao_dead.png",
+      "max_distance": 0.079
+    },
+    "g90_yuanshao_selected": {
+      "region": [
+        0.43125,
+        0.28703703703703703,
+        0.4484375,
+        0.33240740740740743
+      ],
+      "template": "ui/stage90/g90_yuanshao_selected.png",
+      "max_distance": 0.15
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage90/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_000234_203602",
+        "frame": "08_mengjin.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选♦A决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 3,
+        "count": 4
+      },
+      "expect": [
+        "battle_idle",
+        "g90_diamond_a_duel_ready"
+      ]
+    },
+    {
+      "label": "手牌已抬起且袁绍还未选中时点正上",
+      "timeout": 18,
+      "settle": 0.54,
+      "tap": [
+        0.5,
+        0.1648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g90_duel_name_official",
+        "g90_yuan_clear_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g90_duel_name_video",
+          "g90_yuan_clear_edge"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g90_duel_name_official",
+          "g90_yuan_orange_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g90_duel_name_video",
+          "g90_yuan_orange_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认自动指向正上袁绍的♦A决斗",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g90_duel_name_official",
+        "g90_yuan_orange_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g90_duel_name_video",
+          "g90_yuan_orange_edge"
+        ]
+      ]
+    },
+    {
+      "label": "第一次袁绍求桃时取消，等他自救",
+      "timeout": 22,
+      "settle": 0.55,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "g90_yuan_needs_one_peach"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g90_yuan_needs_one_peach"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g90_diamond_3_snatch_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♦3顺手牵羊",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g90_diamond_3_snatch_ready"
+      ]
+    },
+    {
+      "label": "手牌已抬起且袁绍还未选中时点正上",
+      "timeout": 18,
+      "settle": 0.54,
+      "tap": [
+        0.5,
+        0.1648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g90_snatch_name_official",
+        "g90_yuan_clear_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g90_snatch_name_video",
+          "g90_yuan_clear_edge"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g90_snatch_name_official",
+          "g90_yuan_orange_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g90_snatch_name_video",
+          "g90_yuan_orange_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认自动指向袁绍的♦3顺手牵羊",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g90_snatch_name_official",
+        "g90_yuan_orange_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g90_snatch_name_video",
+          "g90_yuan_orange_edge"
+        ]
+      ]
+    },
+    {
+      "label": "取袁绍装备区的♠2藤甲",
+      "timeout": 18,
+      "settle": 0.53,
+      "tap": [
+        0.2786458333333333,
+        0.6138888888888889
+      ],
+      "expect": [
+        "g90_snatch_title",
+        "g90_spade2_vine_on_panel"
+      ]
+    },
+    {
+      "label": "选♦6杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g90_diamond_6_slash_ready"
+      ]
+    },
+    {
+      "label": "手牌已抬起且袁绍还未选中时点正上",
+      "timeout": 18,
+      "settle": 0.54,
+      "tap": [
+        0.5,
+        0.1648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g90_slot_2_of_3_raised",
+        "g90_yuan_clear_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g90_slash_raised_visual",
+          "g90_yuan_clear_edge"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g90_slot_2_of_3_raised",
+          "g90_yuan_orange_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g90_slash_raised_visual",
+          "g90_yuan_orange_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认自动指向袁绍的♦6杀",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g90_slot_2_of_3_raised",
+        "g90_yuan_orange_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g90_slash_raised_visual",
+          "g90_yuanshao_selected"
+        ]
+      ]
+    },
+    {
+      "label": "袁绍使用♦2闪后，确认发动猛进",
+      "timeout": 18,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g90_mengjin_table_card"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g90_mengjin_request"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g90_mengjin_panel_title",
+          "g90_mengjin_top_hand"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "猛进弃上排唯一扣着的♦Q桃",
+      "timeout": 18,
+      "settle": 0.5,
+      "tap": [
+        0.17447916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "g90_mengjin_panel_title",
+        "g90_mengjin_top_hand"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g90_heart_a_archers_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♥A万箭齐发",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g90_heart_a_archers_ready"
+      ]
+    },
+    {
+      "label": "确认♥A万箭齐发",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g90_slot_1_of_2_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g90_archers_raised_visual"
+        ]
+      ]
+    },
+    {
+      "label": "袁绍空手再求桃时取消",
+      "timeout": 25,
+      "settle": 0.3,
+      "tap": "g90_final_cancel",
+      "expect": [
+        "g90_final_cancel",
+        "g90_yuan_needs_peach_final"
+      ],
+      "expect_any": [
+        [
+          "g90_final_disabled_confirm",
+          "g90_yuan_needs_peach_final",
+          "g90_final_cancel"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g90_yuanshao_dead"
+        ],
+        [
+          "victory"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g90_diamond_3_snatch_ready",
+    "g90_diamond_6_slash_ready",
+    "g90_diamond_a_duel_ready",
+    "g90_heart_a_archers_ready"
+  ]
+}

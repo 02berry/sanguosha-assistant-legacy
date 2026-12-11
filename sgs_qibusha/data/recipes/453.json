@@ -1,0 +1,802 @@
+{
+  "stage": 453,
+  "title": "不留情面",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=53",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g453_diamond_a_duel_on_table": {
+      "region": [
+        0.45625,
+        0.39166666666666666,
+        0.546875,
+        0.5981481481481481
+      ],
+      "template": "ui/stage453/diamond_a_duel_on_table.png",
+      "max_distance": 0.123
+    },
+    "g453_diamond_a_duel_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.099
+    },
+    "g453_diamond_a_duel_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.099
+    },
+    "g453_fire_attack_choose_target_prompt": {
+      "region": [
+        0.15885416666666666,
+        0.7083333333333334,
+        0.615625,
+        0.7435185185185185
+      ],
+      "template": "ui/stage453/fire_attack_choose_target_prompt.png",
+      "max_distance": 0.098
+    },
+    "g453_fire_attack_discard_same_suit_prompt": {
+      "region": [
+        0.2791666666666667,
+        0.7083333333333334,
+        0.7119791666666667,
+        0.7416666666666667
+      ],
+      "template": "ui/stage453/fire_attack_discard_same_suit_prompt.png",
+      "max_distance": 0.084
+    },
+    "g453_fire_attack_show_prompt": {
+      "region": [
+        0.27760416666666665,
+        0.7101851851851851,
+        0.7125,
+        0.7407407407407407
+      ],
+      "template": "ui/stage453/fire_attack_show_prompt.png",
+      "max_distance": 0.086
+    },
+    "g453_heart2_fire_attack_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage453/heart2_fire_attack_raised.png",
+      "max_distance": 0.087
+    },
+    "g453_heart2_fire_attack_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage453/heart2_fire_attack_ready.png",
+      "max_distance": 0.099
+    },
+    "g453_huaman_selected": {
+      "region": [
+        0.8671875,
+        0.9629629629629629,
+        0.9765625,
+        0.9944444444444445
+      ],
+      "selected_glow": 0.028
+    },
+    "g453_opening_vine_slot7": {
+      "region": [
+        0.6109375,
+        0.7638888888888888,
+        0.6625,
+        0.8305555555555556
+      ],
+      "template": "ui/stage453/opening_vine_slot7.png",
+      "max_distance": 0.089
+    },
+    "g453_opening_vine_slot7_step2_0231": {
+      "region": [
+        0.5723958333333333,
+        0.7638888888888888,
+        0.6651041666666667,
+        0.8324074074074074
+      ],
+      "template": "ui/stage453/g453_opening_vine_slot7_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g453_spade2_vine_raised_discard": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage453/spade2_vine_raised_discard.png",
+      "max_distance": 0.099
+    },
+    "g453_spade2_vine_raised_show": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage453/spade2_vine_raised_show.png",
+      "max_distance": 0.097
+    },
+    "g453_spade2_vine_ready_discard": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage453/spade2_vine_ready_discard.png",
+      "max_distance": 0.095
+    },
+    "g453_spade2_vine_ready_show": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage453/spade2_vine_ready_show.png",
+      "max_distance": 0.093
+    },
+    "g453_spade3_selected_rank": {
+      "region": [
+        0.17395833333333333,
+        0.7518518518518519,
+        0.19270833333333334,
+        0.8046296296296296
+      ],
+      "template": "ui/stage453/spade3_selected_rank.png",
+      "max_distance": 0.071
+    },
+    "g453_spade3_slash_auto_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage453/spade3_slash_auto_raised.png",
+      "max_distance": 0.099
+    },
+    "g453_spade3_slash_in_hand_dim": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage453/spade3_slash_in_hand_dim.png",
+      "max_distance": 0.1
+    },
+    "g453_spade4_selected_rank": {
+      "region": [
+        0.17395833333333333,
+        0.7518518518518519,
+        0.19270833333333334,
+        0.8046296296296296
+      ],
+      "template": "ui/stage453/spade4_selected_rank.png",
+      "max_distance": 0.071
+    },
+    "g453_spade4_slash_auto_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage453/spade4_slash_auto_raised.png",
+      "max_distance": 0.099
+    },
+    "g453_spade4_slash_in_hand_dim": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage453/spade4_slash_in_hand_dim.png",
+      "max_distance": 0.1
+    },
+    "g453_spade5_jueying_slot6_raised": {
+      "region": [
+        0.5213541666666667,
+        0.7481481481481481,
+        0.6,
+        0.8240740740740741
+      ],
+      "template": "ui/stage101/g101_jueying_spade5_ready_reference_label.png",
+      "max_distance": 0.095
+    },
+    "g453_spade5_jueying_slot6_ready": {
+      "region": [
+        0.4890625,
+        0.7638888888888888,
+        0.5703125,
+        0.8324074074074074
+      ],
+      "template": "ui/stage453/g453_spade5_jueying_slot6_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g453_spade7_nanman_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage453/spade7_nanman_raised.png",
+      "max_distance": 0.099
+    },
+    "g453_spade7_nanman_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage453/spade7_nanman_ready.png",
+      "max_distance": 0.099
+    },
+    "g453_spade7_nanman_use_prompt": {
+      "region": [
+        0.30572916666666666,
+        0.7129629629629629,
+        0.6557291666666667,
+        0.7388888888888889
+      ],
+      "template": "ui/stage453/spade7_nanman_use_prompt.png",
+      "max_distance": 0.078
+    },
+    "g453_spade_j_chain_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_chain_spade_j.png",
+      "max_distance": 0.099
+    },
+    "g453_spade_j_chain_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_chain_spade_j.png",
+      "max_distance": 0.099
+    },
+    "g453_yang_biao_chained": {
+      "region": [
+        0.44479166666666664,
+        0.125,
+        0.5520833333333334,
+        0.15648148148148147
+      ],
+      "template": "ui/stage453/yang_biao_chained.png",
+      "max_distance": 0.116
+    },
+    "g453_yang_biao_duel_reply_prompt": {
+      "region": [
+        0.3515625,
+        0.7083333333333334,
+        0.6572916666666667,
+        0.7398148148148148
+      ],
+      "template": "ui/stage453/yang_biao_duel_reply_prompt.png",
+      "max_distance": 0.088
+    },
+    "g453_yang_biao_dying_prompt": {
+      "region": [
+        0.35625,
+        0.7083333333333334,
+        0.6421875,
+        0.7398148148148148
+      ],
+      "template": "ui/stage453/yang_biao_dying_prompt.png",
+      "max_distance": 0.087
+    },
+    "g453_yang_biao_selected": {
+      "region": [
+        0.43385416666666665,
+        0.32222222222222224,
+        0.5604166666666667,
+        0.3453703703703704
+      ],
+      "selected_glow": 0.063
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g453_spade_j_chain_raised__raised_slot_standard_1_6": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_chain_spade_j.png",
+      "max_distance": 0.099,
+      "recorded_slot_geometry": {
+        "count": 6,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g453_heart2_fire_attack_raised__raised_slot_standard_1_5": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage453/heart2_fire_attack_raised.png",
+      "max_distance": 0.087,
+      "recorded_slot_geometry": {
+        "count": 5,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g453_spade2_vine_raised_show__raised_slot_standard_4_4": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage453/spade2_vine_raised_show.png",
+      "max_distance": 0.097,
+      "recorded_slot_geometry": {
+        "count": 4,
+        "slot": 4
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 705
+    },
+    "g453_spade2_vine_raised_discard__raised_slot_standard_4_4": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage453/spade2_vine_raised_discard.png",
+      "max_distance": 0.099,
+      "recorded_slot_geometry": {
+        "count": 4,
+        "slot": 4
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 705
+    },
+    "g453_spade_j_chain_raised__raised_slot_standard_1_6__native_pose": {
+      "hand_slot_selected": {
+        "count": 6,
+        "slot": 1
+      }
+    },
+    "g453_heart2_fire_attack_raised__raised_slot_standard_1_5__native_pose": {
+      "hand_slot_selected": {
+        "count": 5,
+        "slot": 1
+      }
+    },
+    "native_hand_ready_standard_4_4": {
+      "hand_slot_ready": {
+        "count": 4,
+        "slot": 4
+      }
+    },
+    "g453_spade2_vine_raised_show__raised_slot_standard_4_4__native_pose": {
+      "hand_slot_selected": {
+        "count": 4,
+        "slot": 4
+      }
+    },
+    "g453_spade2_vine_raised_discard__raised_slot_standard_4_4__native_pose": {
+      "hand_slot_selected": {
+        "count": 4,
+        "slot": 4
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择第六槽黑桃5绝影",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": "g453_spade5_jueying_slot6_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g453_spade5_jueying_slot6_ready",
+        "g453_opening_vine_slot7"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g453_spade5_jueying_slot6_ready",
+          "g453_opening_vine_slot7_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "确认装备黑桃5绝影",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g453_spade5_jueying_slot6_raised"
+      ]
+    },
+    {
+      "label": "选择第一槽黑桃J铁索连环",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.11197916666666667,
+        0.8731481481481481
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g453_spade_j_chain_ready"
+      ]
+    },
+    {
+      "label": "先选择自己花鬘",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.9302083333333333,
+        0.8185185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g453_spade_j_chain_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g453_spade_j_chain_raised",
+          "g453_huaman_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选第二名目标正上杨彪",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g453_spade_j_chain_raised",
+        "g453_huaman_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g453_spade_j_chain_raised",
+          "g453_huaman_selected",
+          "g453_yang_biao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认横置自己和杨彪",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g453_spade_j_chain_raised",
+        "g453_huaman_selected",
+        "g453_yang_biao_selected"
+      ]
+    },
+    {
+      "label": "选第一槽红桃2火攻",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.1140625,
+        0.8731481481481481
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g453_heart2_fire_attack_ready",
+        "g453_yang_biao_chained"
+      ]
+    },
+    {
+      "label": "点击自己花鬘作为火攻目标",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.9302083333333333,
+        0.8185185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g453_heart2_fire_attack_raised",
+        "g453_fire_attack_choose_target_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g453_heart2_fire_attack_raised",
+          "g453_huaman_selected",
+          "g453_fire_attack_choose_target_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定对自己花鬘使用火攻",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g453_heart2_fire_attack_raised",
+        "g453_huaman_selected",
+        "g453_fire_attack_choose_target_prompt"
+      ]
+    },
+    {
+      "label": "选择第四槽黑桃2藤甲作为展示牌",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4140625,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g453_fire_attack_show_prompt",
+        "g453_spade2_vine_ready_show"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g453_fire_attack_show_prompt",
+          "g453_spade2_vine_raised_show"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认展示黑桃2藤甲",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g453_fire_attack_show_prompt",
+        "g453_spade2_vine_raised_show"
+      ]
+    },
+    {
+      "label": "再选第四槽黑桃2藤甲作同花色弃牌",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4140625,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g453_fire_attack_discard_same_suit_prompt",
+        "g453_spade2_vine_ready_discard"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g453_fire_attack_discard_same_suit_prompt",
+          "g453_spade2_vine_raised_discard"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃置藤甲并等火伤传到杨彪",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g453_fire_attack_discard_same_suit_prompt",
+        "g453_spade2_vine_raised_discard"
+      ]
+    },
+    {
+      "label": "选择第二槽黑桃7南蛮入侵",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.2140625,
+        0.8787037037037037
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g453_spade7_nanman_ready"
+      ]
+    },
+    {
+      "label": "确定使用黑桃7南蛮入侵",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g453_spade7_nanman_raised",
+        "g453_spade7_nanman_use_prompt"
+      ]
+    },
+    {
+      "label": "选第二槽方块A决斗",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.2140625,
+        0.8777777777777778
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g453_diamond_a_duel_ready",
+        "g453_spade3_slash_in_hand_dim",
+        "g453_spade4_slash_in_hand_dim"
+      ]
+    },
+    {
+      "label": "确认对杨彪使用方块A决斗",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g453_diamond_a_duel_raised",
+        "g453_yang_biao_selected"
+      ]
+    },
+    {
+      "label": "确认用已抬起的黑桃3杀响应决斗",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g453_yang_biao_duel_reply_prompt",
+        "g453_spade3_slash_auto_raised",
+        "g453_spade3_selected_rank"
+      ]
+    },
+    {
+      "label": "确认用已抬起的黑桃4杀响应决斗",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g453_yang_biao_duel_reply_prompt",
+        "g453_spade4_slash_auto_raised",
+        "g453_spade4_selected_rank"
+      ]
+    },
+    {
+      "label": "取消杨彪求桃，保留方块Q桃",
+      "timeout": 25,
+      "settle": 0.1,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g453_yang_biao_dying_prompt",
+        "g453_diamond_a_duel_on_table"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

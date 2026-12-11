@@ -1,0 +1,2350 @@
+{
+  "stage": 302,
+  "title": "以身入局",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=102",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g302_chain_prompt": {
+      "template": "ui/stage302/g302_chain_prompt.png",
+      "region": [
+        0.3385416666666667,
+        0.7166666666666667,
+        0.6276041666666666,
+        0.7416666666666667
+      ],
+      "max_distance": 0.1
+    },
+    "g302_club_j_first_chain": {
+      "template": "ui/stage302/g302_club_j_first_chain.png",
+      "region": [
+        0.4328125,
+        0.7675925925925926,
+        0.503125,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_club_j_first_chain_raised": {
+      "template": "ui/stage302/g302_club_j_first_chain_raised.png",
+      "region": [
+        0.4328125,
+        0.7462962962962963,
+        0.503125,
+        0.8083333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g302_club_j_first_chain_raised_rank": {
+      "template": "ui/stage302/g302_club_j_first_chain_raised_rank.png",
+      "region": [
+        0.4328125,
+        0.7462962962962963,
+        0.4484375,
+        0.7944444444444444
+      ],
+      "max_distance": 0.075
+    },
+    "g302_club_j_first_chain_rank": {
+      "template": "ui/stage302/g302_club_j_first_chain_rank.png",
+      "region": [
+        0.4328125,
+        0.7675925925925926,
+        0.4484375,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_club_j_yiji_pile": {
+      "template": "ui/stage302/g302_club_j_yiji_pile.png",
+      "region": [
+        0.5671875,
+        0.7675925925925926,
+        0.6375,
+        0.8296296296296296
+      ],
+      "max_distance": 0.083
+    },
+    "g302_club_j_yiji_pile_rank": {
+      "template": "ui/stage302/g302_club_j_yiji_pile_rank.png",
+      "region": [
+        0.5671875,
+        0.7675925925925926,
+        0.5828125,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_daqiao_dead": {
+      "template": "ui/stage302/official_ab3993877fadf378c32b069b.png",
+      "region": [
+        0.90625,
+        0.26666666666666666,
+        0.94375,
+        0.4583333333333333
+      ],
+      "max_distance": 0.155,
+      "reference_capture": {
+        "run": "20261204_010159_9d6ce9",
+        "frame": "stage_302_before_step_30.png"
+      }
+    },
+    "g302_daqiao_dying_prompt": {
+      "template": "ui/stage302/g302_daqiao_dying_prompt.png",
+      "region": [
+        0.3619791666666667,
+        0.7129629629629629,
+        0.403125,
+        0.7416666666666667
+      ],
+      "max_distance": 0.065
+    },
+    "g302_deck_preview_close": {
+      "template": "ui/stage302/g302_deck_preview_close.png",
+      "region": [
+        0.4510416666666667,
+        0.5833333333333334,
+        0.5473958333333333,
+        0.6425925925925926
+      ],
+      "max_distance": 0.09
+    },
+    "g302_deck_preview_title": {
+      "template": "ui/stage302/g302_deck_preview_title.png",
+      "region": [
+        0.43645833333333334,
+        0.19537037037037036,
+        0.5677083333333334,
+        0.24814814814814815
+      ],
+      "max_distance": 0.115
+    },
+    "g302_diamond2_gray_assigned_in_yiji": {
+      "template": "ui/stage302/g302_diamond2_gray_assigned_in_yiji.png",
+      "region": [
+        0.46979166666666666,
+        0.8194444444444444,
+        0.5411458333333333,
+        0.875
+      ],
+      "max_distance": 0.11
+    },
+    "g302_diamond2_yiji_raised": {
+      "template": "ui/stage302/g302_diamond2_yiji_raised.png",
+      "region": [
+        0.46875,
+        0.7462962962962963,
+        0.5390625,
+        0.8083333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g302_diamond2_yiji_raised_rank": {
+      "template": "ui/stage302/g302_diamond2_yiji_raised_rank.png",
+      "region": [
+        0.46875,
+        0.7462962962962963,
+        0.484375,
+        0.7944444444444444
+      ],
+      "max_distance": 0.075
+    },
+    "g302_diamond2_yiji_to_give": {
+      "template": "ui/stage302/g302_diamond2_yiji_to_give.png",
+      "region": [
+        0.46875,
+        0.7675925925925926,
+        0.5390625,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_diamond2_yiji_to_give_rank": {
+      "template": "ui/stage302/g302_diamond2_yiji_to_give_rank.png",
+      "region": [
+        0.46875,
+        0.7675925925925926,
+        0.484375,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_diamond3_before_daqiao_rescue": {
+      "template": "ui/stage302/g302_diamond3_before_daqiao_rescue.png",
+      "region": [
+        0.1734375,
+        0.7675925925925926,
+        0.24375,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_diamond3_before_daqiao_rescue_rank": {
+      "template": "ui/stage302/g302_diamond3_before_daqiao_rescue_rank.png",
+      "region": [
+        0.1734375,
+        0.7675925925925926,
+        0.1890625,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_diamond3_before_second_yiji": {
+      "template": "ui/stage302/g302_diamond3_before_second_yiji.png",
+      "region": [
+        0.1734375,
+        0.7675925925925926,
+        0.24375,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_diamond3_before_second_yiji_rank": {
+      "template": "ui/stage302/g302_diamond3_before_second_yiji_rank.png",
+      "region": [
+        0.1734375,
+        0.7675925925925926,
+        0.1890625,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_diamond3_snatch": {
+      "template": "ui/stage302/g302_diamond3_snatch.png",
+      "region": [
+        0.075,
+        0.7675925925925926,
+        0.1453125,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_diamond3_snatch_rank": {
+      "template": "ui/stage302/g302_diamond3_snatch_rank.png",
+      "region": [
+        0.075,
+        0.7675925925925926,
+        0.090625,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_diamond3_still_second": {
+      "template": "ui/stage302/g302_diamond3_still_second.png",
+      "region": [
+        0.1734375,
+        0.7675925925925926,
+        0.24375,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_diamond3_still_second_rank": {
+      "template": "ui/stage302/g302_diamond3_still_second_rank.png",
+      "region": [
+        0.1734375,
+        0.7675925925925926,
+        0.1890625,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_diamond6_slash_initial": {
+      "template": "ui/stage302/g302_diamond6_slash_initial_native_0026.png",
+      "region": [
+        0.46041666666666664,
+        0.3990740740740741,
+        0.5395833333333333,
+        0.47314814814814815
+      ],
+      "max_distance": 0.084
+    },
+    "g302_diamond_a_duel": {
+      "template": "ui/stage302/g302_diamond_a_duel.png",
+      "region": [
+        0.075,
+        0.7675925925925926,
+        0.1453125,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_diamond_a_duel_rank": {
+      "template": "ui/stage302/g302_diamond_a_duel_rank.png",
+      "region": [
+        0.075,
+        0.7675925925925926,
+        0.090625,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_diamond_j_dodge_drawed": {
+      "template": "ui/stage302/g302_diamond_j_dodge_drawed.png",
+      "region": [
+        0.5671875,
+        0.7675925925925926,
+        0.6375,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_diamond_j_dodge_drawed_rank": {
+      "template": "ui/stage302/g302_diamond_j_dodge_drawed_rank.png",
+      "region": [
+        0.5671875,
+        0.7675925925925926,
+        0.5828125,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_diamond_j_revealed_to_fire": {
+      "template": "ui/stage302/g302_diamond_j_revealed_to_fire.png",
+      "region": [
+        0.46510416666666665,
+        0.5509259259259259,
+        0.5109375,
+        0.6166666666666667
+      ],
+      "max_distance": 0.14
+    },
+    "g302_diamond_q_peach_retained": {
+      "template": "ui/stage302/g302_diamond_q_peach_retained.png",
+      "region": [
+        0.075,
+        0.7462962962962963,
+        0.1453125,
+        0.8083333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g302_diamond_q_peach_retained_rank": {
+      "template": "ui/stage302/g302_diamond_q_peach_retained_rank.png",
+      "region": [
+        0.075,
+        0.7462962962962963,
+        0.090625,
+        0.7944444444444444
+      ],
+      "max_distance": 0.075
+    },
+    "g302_diamond_q_to_heal": {
+      "template": "ui/stage302/g302_diamond_q_to_heal.png",
+      "region": [
+        0.075,
+        0.7675925925925926,
+        0.1453125,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_diamond_q_to_heal_raised": {
+      "template": "ui/stage302/g302_diamond_q_to_heal_raised.png",
+      "region": [
+        0.075,
+        0.7462962962962963,
+        0.1453125,
+        0.8083333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g302_diamond_q_to_heal_raised_rank": {
+      "template": "ui/stage302/g302_diamond_q_to_heal_raised_rank.png",
+      "region": [
+        0.075,
+        0.7462962962962963,
+        0.090625,
+        0.7944444444444444
+      ],
+      "max_distance": 0.075
+    },
+    "g302_diamond_q_to_heal_rank": {
+      "template": "ui/stage302/g302_diamond_q_to_heal_rank.png",
+      "region": [
+        0.075,
+        0.7675925925925926,
+        0.090625,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_duel_on_table_at_quyi_dying": {
+      "template": "ui/stage302/g302_duel_on_table_at_quyi_dying.png",
+      "region": [
+        0.4625,
+        0.39814814814814814,
+        0.5390625,
+        0.4740740740740741
+      ],
+      "max_distance": 0.13
+    },
+    "g302_fire_choose_target": {
+      "template": "ui/stage302/g302_fire_choose_target.png",
+      "region": [
+        0.3578125,
+        0.7138888888888889,
+        0.6234375,
+        0.7416666666666667
+      ],
+      "max_distance": 0.12
+    },
+    "g302_fire_discard_diamond_j": {
+      "template": "ui/stage302/g302_fire_discard_diamond_j.png",
+      "region": [
+        0.3703125,
+        0.7675925925925926,
+        0.440625,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_fire_discard_diamond_j_rank": {
+      "template": "ui/stage302/g302_fire_discard_diamond_j_rank.png",
+      "region": [
+        0.3703125,
+        0.7675925925925926,
+        0.3859375,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_fire_discard_diamond_j_selected": {
+      "template": "ui/stage302/g302_fire_discard_diamond_j_selected.png",
+      "region": [
+        0.3703125,
+        0.7462962962962963,
+        0.440625,
+        0.8083333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g302_fire_discard_diamond_j_selected_rank": {
+      "template": "ui/stage302/g302_fire_discard_diamond_j_selected_rank.png",
+      "region": [
+        0.3703125,
+        0.7462962962962963,
+        0.3859375,
+        0.7944444444444444
+      ],
+      "max_distance": 0.075
+    },
+    "g302_fire_discard_prompt": {
+      "template": "ui/stage302/g302_fire_discard_prompt.png",
+      "region": [
+        0.35520833333333335,
+        0.7148148148148148,
+        0.6130208333333333,
+        0.7416666666666667
+      ],
+      "max_distance": 0.092
+    },
+    "g302_fire_show_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/stage302/official_ae4112035c198d38a7ff3dda.png",
+      "max_distance": 0.045,
+      "reference_capture": {
+        "run": "20261204_010159_9d6ce9",
+        "frame": "stage_302_before_step_46.png"
+      }
+    },
+    "g302_fire_show_diamond_j": {
+      "template": "ui/stage302/g302_fire_show_diamond_j.png",
+      "region": [
+        0.3703125,
+        0.7675925925925926,
+        0.440625,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_fire_show_diamond_j_rank": {
+      "template": "ui/stage302/g302_fire_show_diamond_j_rank.png",
+      "region": [
+        0.3703125,
+        0.7675925925925926,
+        0.3859375,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_fire_show_diamond_j_selected": {
+      "template": "ui/stage302/g302_fire_show_diamond_j_selected.png",
+      "region": [
+        0.3703125,
+        0.7462962962962963,
+        0.440625,
+        0.8083333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g302_fire_show_diamond_j_selected_rank": {
+      "template": "ui/stage302/g302_fire_show_diamond_j_selected_rank.png",
+      "region": [
+        0.3703125,
+        0.7462962962962963,
+        0.3859375,
+        0.7944444444444444
+      ],
+      "max_distance": 0.075
+    },
+    "g302_fire_show_prompt": {
+      "template": "ui/stage302/g302_fire_show_prompt.png",
+      "region": [
+        0.35520833333333335,
+        0.7148148148148148,
+        0.6130208333333333,
+        0.7416666666666667
+      ],
+      "max_distance": 0.095
+    },
+    "g302_first_yiji_diamond6_face": {
+      "template": "ui/stage302/g302_first_yiji_diamond6_face.png",
+      "region": [
+        0.45625,
+        0.39814814814814814,
+        0.5,
+        0.44351851851851853
+      ],
+      "max_distance": 0.11
+    },
+    "g302_five_cards_after_heart6": {
+      "template": "ui/stage302/g302_five_cards_after_heart6.png",
+      "region": [
+        0.8098958333333334,
+        0.9555555555555556,
+        0.83125,
+        0.9888888888888889
+      ],
+      "max_distance": 0.04
+    },
+    "g302_five_cards_in_last_yiji": {
+      "template": "ui/stage302/g302_five_cards_in_last_yiji.png",
+      "region": [
+        0.8098958333333334,
+        0.9555555555555556,
+        0.83125,
+        0.9888888888888889
+      ],
+      "max_distance": 0.037
+    },
+    "g302_guojia_is_linked": {
+      "template": "ui/stage302/g302_guojia_is_linked.png",
+      "region": [
+        0.8776041666666666,
+        0.7592592592592593,
+        0.9901041666666667,
+        0.8037037037037037
+      ],
+      "max_distance": 0.135
+    },
+    "g302_guojia_own_rescue": {
+      "template": "ui/stage302/g302_guojia_own_rescue.png",
+      "region": [
+        0.37447916666666664,
+        0.7129629629629629,
+        0.5234375,
+        0.7416666666666667
+      ],
+      "max_distance": 0.093
+    },
+    "g302_guojia_selected": {
+      "region": [
+        0.8869791666666667,
+        0.9842592592592593,
+        0.984375,
+        0.9990740740740741
+      ],
+      "selected_glow": 0.11
+    },
+    "g302_guojia_unselected": {
+      "region": [
+        0.8869791666666667,
+        0.9842592592592593,
+        0.984375,
+        0.9990740740740741
+      ],
+      "unselected_glow": 0.11
+    },
+    "g302_heart2_dodge_confirm_selected": {
+      "template": "ui/stage302/g302_heart2_dodge_confirm_selected.png",
+      "region": [
+        0.1734375,
+        0.7462962962962963,
+        0.24375,
+        0.8083333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g302_heart2_dodge_confirm_selected_rank": {
+      "template": "ui/stage302/g302_heart2_dodge_confirm_selected_rank.png",
+      "region": [
+        0.1734375,
+        0.7462962962962963,
+        0.1890625,
+        0.7944444444444444
+      ],
+      "max_distance": 0.075
+    },
+    "g302_heart2_dodge_to_give": {
+      "template": "ui/stage302/g302_heart2_dodge_to_give.png",
+      "region": [
+        0.1734375,
+        0.7675925925925926,
+        0.24375,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_heart2_dodge_to_give_raised": {
+      "template": "ui/stage302/g302_heart2_dodge_to_give_raised.png",
+      "region": [
+        0.1734375,
+        0.7462962962962963,
+        0.24375,
+        0.8083333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g302_heart2_dodge_to_give_raised_rank": {
+      "template": "ui/stage302/g302_heart2_dodge_to_give_raised_rank.png",
+      "region": [
+        0.1734375,
+        0.7462962962962963,
+        0.1890625,
+        0.7944444444444444
+      ],
+      "max_distance": 0.075
+    },
+    "g302_heart2_dodge_to_give_rank": {
+      "template": "ui/stage302/g302_heart2_dodge_to_give_rank.png",
+      "region": [
+        0.1734375,
+        0.7675925925925926,
+        0.1890625,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_heart2_fire_attack_raised": {
+      "template": "ui/stage302/g302_heart2_fire_attack_raised.png",
+      "region": [
+        0.3703125,
+        0.7462962962962963,
+        0.440625,
+        0.8083333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g302_heart2_fire_attack_raised_rank": {
+      "template": "ui/stage302/g302_heart2_fire_attack_raised_rank.png",
+      "region": [
+        0.3703125,
+        0.7462962962962963,
+        0.3859375,
+        0.7944444444444444
+      ],
+      "max_distance": 0.075
+    },
+    "g302_heart2_fire_attack_ready": {
+      "template": "ui/stage302/g302_heart2_fire_attack_ready.png",
+      "region": [
+        0.3703125,
+        0.7675925925925926,
+        0.440625,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_heart2_fire_attack_ready_rank": {
+      "template": "ui/stage302/g302_heart2_fire_attack_ready_rank.png",
+      "region": [
+        0.3703125,
+        0.7675925925925926,
+        0.3859375,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_heart2_fire_drawed": {
+      "template": "ui/stage302/g302_heart2_fire_drawed.png",
+      "region": [
+        0.46875,
+        0.7675925925925926,
+        0.5390625,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_heart2_fire_drawed_rank": {
+      "template": "ui/stage302/g302_heart2_fire_drawed_rank.png",
+      "region": [
+        0.46875,
+        0.7675925925925926,
+        0.484375,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_heart2_fire_table_after_discard": {
+      "template": "ui/stage302/g302_heart2_fire_table_after_discard.png",
+      "region": [
+        0.3885416666666667,
+        0.3990740740740741,
+        0.4505208333333333,
+        0.46111111111111114
+      ],
+      "max_distance": 0.14
+    },
+    "g302_heart2_opening_before_yiji": {
+      "template": "ui/stage302/g302_heart2_opening_before_yiji.png",
+      "region": [
+        0.1734375,
+        0.7675925925925926,
+        0.24375,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_heart2_opening_before_yiji_rank": {
+      "template": "ui/stage302/g302_heart2_opening_before_yiji_rank.png",
+      "region": [
+        0.1734375,
+        0.7675925925925926,
+        0.1890625,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_heart4_only_card": {
+      "template": "ui/stage302/g302_heart4_only_card.png",
+      "region": [
+        0.12083333333333333,
+        0.2601851851851852,
+        0.20885416666666667,
+        0.4675925925925926
+      ],
+      "max_distance": 0.117
+    },
+    "g302_heart4_stolen_third": {
+      "template": "ui/stage302/g302_heart4_stolen_third.png",
+      "region": [
+        0.271875,
+        0.7675925925925926,
+        0.3421875,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_heart4_stolen_third_rank": {
+      "template": "ui/stage302/g302_heart4_stolen_third_rank.png",
+      "region": [
+        0.271875,
+        0.7675925925925926,
+        0.2875,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_heart6_in_second_yiji": {
+      "template": "ui/stage302/g302_heart6_in_second_yiji.png",
+      "region": [
+        0.271875,
+        0.7675925925925926,
+        0.3421875,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_heart6_in_second_yiji_rank": {
+      "template": "ui/stage302/g302_heart6_in_second_yiji_rank.png",
+      "region": [
+        0.271875,
+        0.7675925925925926,
+        0.2875,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_heart6_to_heal": {
+      "template": "ui/stage302/g302_heart6_to_heal.png",
+      "region": [
+        0.271875,
+        0.7675925925925926,
+        0.3421875,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_heart6_to_heal_raised": {
+      "template": "ui/stage302/g302_heart6_to_heal_raised.png",
+      "region": [
+        0.271875,
+        0.7462962962962963,
+        0.3421875,
+        0.8083333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g302_heart6_to_heal_raised_rank": {
+      "template": "ui/stage302/g302_heart6_to_heal_raised_rank.png",
+      "region": [
+        0.271875,
+        0.7462962962962963,
+        0.2875,
+        0.7944444444444444
+      ],
+      "max_distance": 0.075
+    },
+    "g302_heart6_to_heal_rank": {
+      "template": "ui/stage302/g302_heart6_to_heal_rank.png",
+      "region": [
+        0.271875,
+        0.7675925925925926,
+        0.2875,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_heart6_yiji_drawn": {
+      "template": "ui/stage302/g302_heart6_yiji_drawn.png",
+      "region": [
+        0.271875,
+        0.7675925925925926,
+        0.3421875,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_heart6_yiji_drawn_rank": {
+      "template": "ui/stage302/g302_heart6_yiji_drawn_rank.png",
+      "region": [
+        0.271875,
+        0.7675925925925926,
+        0.2875,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_liubiao_dying_marker": {
+      "template": "ui/stage302/g302_liubiao_dying_marker.png",
+      "region": [
+        0.478125,
+        0.09722222222222222,
+        0.5239583333333333,
+        0.2324074074074074
+      ],
+      "max_distance": 0.149
+    },
+    "g302_liubiao_dying_prompt": {
+      "template": "ui/stage302/g302_liubiao_dying_prompt.png",
+      "region": [
+        0.37135416666666665,
+        0.7148148148148148,
+        0.4276041666666667,
+        0.7416666666666667
+      ],
+      "max_distance": 0.093
+    },
+    "g302_liubiao_selected": {
+      "region": [
+        0.44479166666666664,
+        0.3277777777777778,
+        0.5552083333333333,
+        0.3509259259259259
+      ],
+      "selected_glow": 0.115
+    },
+    "g302_liubiao_unselected": {
+      "region": [
+        0.44479166666666664,
+        0.3277777777777778,
+        0.5552083333333333,
+        0.3509259259259259
+      ],
+      "unselected_glow": 0.115
+    },
+    "g302_nanman_on_table_daqiao_dying": {
+      "template": "ui/stage302/g302_nanman_on_table_daqiao_dying.png",
+      "region": [
+        0.4640625,
+        0.39537037037037037,
+        0.5369791666666667,
+        0.4546296296296296
+      ],
+      "max_distance": 0.14
+    },
+    "g302_nanman_present_before_third_yiji": {
+      "template": "ui/stage302/g302_nanman_present_before_third_yiji.png",
+      "region": [
+        0.37864583333333335,
+        0.8222222222222222,
+        0.459375,
+        0.9268518518518518
+      ],
+      "max_distance": 0.09
+    },
+    "g302_native_give": {
+      "template": "ui/g45_yiji_native_give_button.png",
+      "max_distance": 0.075,
+      "region": [
+        0.375,
+        0.6287037037037037,
+        0.4739583333333333,
+        0.6685185185185185
+      ]
+    },
+    "g302_native_keep": {
+      "template": "ui/g45_yiji_native_keep_button.png",
+      "max_distance": 0.075,
+      "region": [
+        0.540625,
+        0.6259259259259259,
+        0.6458333333333334,
+        0.6731481481481482
+      ]
+    },
+    "g302_only_four_cards_in_first_keep": {
+      "template": "ui/stage302/g302_only_four_cards_in_first_keep.png",
+      "region": [
+        0.8098958333333334,
+        0.9555555555555556,
+        0.83125,
+        0.9888888888888889
+      ],
+      "max_distance": 0.037
+    },
+    "g302_opening_heart2_auto_raised": {
+      "template": "ui/stage302/g302_opening_heart2_auto_raised_native_0026.png",
+      "region": [
+        0.171875,
+        0.7425925925925926,
+        0.2604166666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.084
+    },
+    "g302_opening_heart2_auto_raised_rank": {
+      "template": "ui/stage302/g302_opening_heart2_auto_raised_rank_native_0026.png",
+      "region": [
+        0.171875,
+        0.7425925925925926,
+        0.1921875,
+        0.799074074074074
+      ],
+      "max_distance": 0.084
+    },
+    "g302_quyi_dead": {
+      "template": "ui/stage302/g302_quyi_dead.png",
+      "region": [
+        0.08645833333333333,
+        0.2712962962962963,
+        0.12552083333333333,
+        0.44351851851851853
+      ],
+      "max_distance": 0.155
+    },
+    "g302_quyi_dodge_prompt": {
+      "template": "ui/stage302/g302_quyi_dodge_prompt_native_0026.png",
+      "region": [
+        0.3416666666666667,
+        0.7157407407407408,
+        0.6171875,
+        0.7444444444444445
+      ],
+      "max_distance": 0.084
+    },
+    "g302_quyi_own_rescue_request": {
+      "template": "ui/stage302/g302_quyi_own_rescue_request.png",
+      "region": [
+        0.3619791666666667,
+        0.7129629629629629,
+        0.403125,
+        0.7416666666666667
+      ],
+      "max_distance": 0.065
+    },
+    "g302_quyi_selected": {
+      "region": [
+        0.07083333333333333,
+        0.5268518518518519,
+        0.15989583333333332,
+        0.5453703703703704
+      ],
+      "selected_glow": 0.105
+    },
+    "g302_quyi_unselected": {
+      "region": [
+        0.07083333333333333,
+        0.5268518518518519,
+        0.15989583333333332,
+        0.5453703703703704
+      ],
+      "unselected_glow": 0.105
+    },
+    "g302_second_yiji_assigned_diamond2": {
+      "template": "ui/stage302/g302_second_yiji_assigned_diamond2.png",
+      "region": [
+        0.46979166666666666,
+        0.8203703703703704,
+        0.5411458333333333,
+        0.8814814814814815
+      ],
+      "max_distance": 0.125
+    },
+    "g302_snatch_title": {
+      "template": "ui/stage302/g302_snatch_title.png",
+      "region": [
+        0.421875,
+        0.15833333333333333,
+        0.5817708333333333,
+        0.20462962962962963
+      ],
+      "max_distance": 0.12
+    },
+    "g302_spade4_slash_in_yiji": {
+      "template": "ui/stage302/g302_spade4_slash_in_yiji.png",
+      "region": [
+        0.4197916666666667,
+        0.387037037037037,
+        0.45416666666666666,
+        0.462037037037037
+      ],
+      "max_distance": 0.092
+    },
+    "g302_spade4_thunder_to_give": {
+      "template": "ui/stage302/g302_spade4_thunder_to_give.png",
+      "region": [
+        0.271875,
+        0.7675925925925926,
+        0.3421875,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_spade4_thunder_to_give_both": {
+      "template": "ui/stage302/g302_spade4_thunder_to_give_both.png",
+      "region": [
+        0.271875,
+        0.7462962962962963,
+        0.3421875,
+        0.8083333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g302_spade4_thunder_to_give_both_rank": {
+      "template": "ui/stage302/g302_spade4_thunder_to_give_both_rank.png",
+      "region": [
+        0.271875,
+        0.7462962962962963,
+        0.2875,
+        0.7944444444444444
+      ],
+      "max_distance": 0.075
+    },
+    "g302_spade4_thunder_to_give_raised": {
+      "template": "ui/stage302/g302_spade4_thunder_to_give_raised.png",
+      "region": [
+        0.271875,
+        0.7462962962962963,
+        0.3421875,
+        0.8083333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g302_spade4_thunder_to_give_raised_rank": {
+      "template": "ui/stage302/g302_spade4_thunder_to_give_raised_rank.png",
+      "region": [
+        0.271875,
+        0.7462962962962963,
+        0.2875,
+        0.7944444444444444
+      ],
+      "max_distance": 0.075
+    },
+    "g302_spade4_thunder_to_give_rank": {
+      "template": "ui/stage302/g302_spade4_thunder_to_give_rank.png",
+      "region": [
+        0.271875,
+        0.7675925925925926,
+        0.2875,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_spade4_yiji_initial_choice": {
+      "template": "ui/stage302/g302_spade4_yiji_initial_choice.png",
+      "region": [
+        0.271875,
+        0.7675925925925926,
+        0.3421875,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_spade4_yiji_initial_choice_rank": {
+      "template": "ui/stage302/g302_spade4_yiji_initial_choice_rank.png",
+      "region": [
+        0.271875,
+        0.7675925925925926,
+        0.2875,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_spade5_on_table": {
+      "template": "ui/stage302/g302_spade5_on_table.png",
+      "region": [
+        0.45729166666666665,
+        0.4009259259259259,
+        0.484375,
+        0.4722222222222222
+      ],
+      "max_distance": 0.083
+    },
+    "g302_spade5_thunder": {
+      "template": "ui/stage302/g302_spade5_thunder.png",
+      "region": [
+        0.271875,
+        0.7675925925925926,
+        0.3421875,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_spade5_thunder_raised": {
+      "template": "ui/stage302/g302_spade5_thunder_raised.png",
+      "region": [
+        0.271875,
+        0.7462962962962963,
+        0.3421875,
+        0.8083333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g302_spade5_thunder_raised_rank": {
+      "template": "ui/stage302/g302_spade5_thunder_raised_rank.png",
+      "region": [
+        0.271875,
+        0.7462962962962963,
+        0.2875,
+        0.7944444444444444
+      ],
+      "max_distance": 0.075
+    },
+    "g302_spade5_thunder_rank": {
+      "template": "ui/stage302/g302_spade5_thunder_rank.png",
+      "region": [
+        0.271875,
+        0.7675925925925926,
+        0.2875,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_spade7_invasion_raised": {
+      "template": "ui/stage302/g302_spade7_invasion_raised.png",
+      "region": [
+        0.1734375,
+        0.7462962962962963,
+        0.24375,
+        0.8083333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g302_spade7_invasion_raised_rank": {
+      "template": "ui/stage302/g302_spade7_invasion_raised_rank.png",
+      "region": [
+        0.1734375,
+        0.7462962962962963,
+        0.1890625,
+        0.7944444444444444
+      ],
+      "max_distance": 0.075
+    },
+    "g302_spade7_invasion_ready": {
+      "template": "ui/stage302/g302_spade7_invasion_ready.png",
+      "region": [
+        0.1734375,
+        0.7675925925925926,
+        0.24375,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_spade7_invasion_ready_rank": {
+      "template": "ui/stage302/g302_spade7_invasion_ready_rank.png",
+      "region": [
+        0.1734375,
+        0.7675925925925926,
+        0.1890625,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_spade7_yiji_drawn": {
+      "template": "ui/stage302/g302_spade7_yiji_drawn.png",
+      "region": [
+        0.3703125,
+        0.7675925925925926,
+        0.440625,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_spade7_yiji_drawn_rank": {
+      "template": "ui/stage302/g302_spade7_yiji_drawn_rank.png",
+      "region": [
+        0.3703125,
+        0.7675925925925926,
+        0.3859375,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_spade_q_chain_raised": {
+      "template": "ui/stage302/g302_spade_q_chain_raised.png",
+      "region": [
+        0.3703125,
+        0.7462962962962963,
+        0.440625,
+        0.8083333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g302_spade_q_chain_raised_rank": {
+      "template": "ui/stage302/g302_spade_q_chain_raised_rank.png",
+      "region": [
+        0.3703125,
+        0.7462962962962963,
+        0.3859375,
+        0.7944444444444444
+      ],
+      "max_distance": 0.075
+    },
+    "g302_spade_q_chain_ready": {
+      "template": "ui/stage302/g302_spade_q_chain_ready.png",
+      "region": [
+        0.3703125,
+        0.7675925925925926,
+        0.440625,
+        0.8296296296296296
+      ],
+      "max_distance": 0.105
+    },
+    "g302_spade_q_chain_ready_rank": {
+      "template": "ui/stage302/g302_spade_q_chain_ready_rank.png",
+      "region": [
+        0.3703125,
+        0.7675925925925926,
+        0.3859375,
+        0.8157407407407408
+      ],
+      "max_distance": 0.075
+    },
+    "g302_two_cards_before_first_yiji": {
+      "template": "ui/stage302/g302_two_cards_before_first_yiji.png",
+      "region": [
+        0.8098958333333334,
+        0.9555555555555556,
+        0.83125,
+        0.9888888888888889
+      ],
+      "max_distance": 0.04
+    },
+    "g302_two_cards_before_post_rescue_yiji": {
+      "template": "ui/stage302/g302_two_cards_before_post_rescue_yiji.png",
+      "region": [
+        0.8098958333333334,
+        0.9555555555555556,
+        0.83125,
+        0.9888888888888889
+      ],
+      "max_distance": 0.04
+    },
+    "g302_two_dodges_after_final_yiji": {
+      "template": "ui/stage302/g302_two_dodges_after_final_yiji.png",
+      "region": [
+        0.37916666666666665,
+        0.7685185185185185,
+        0.5234375,
+        0.8324074074074074
+      ],
+      "max_distance": 0.11
+    },
+    "g302_yiji_choose_another_card_prompt": {
+      "template": "ui/stage302/g302_yiji_choose_another_card_prompt.png",
+      "region": [
+        0.3515625,
+        0.7138888888888889,
+        0.5911458333333334,
+        0.7435185185185185
+      ],
+      "max_distance": 0.095
+    },
+    "g302_yiji_choose_mode_text": {
+      "template": "ui/stage302/g302_yiji_choose_mode_text.png",
+      "region": [
+        0.44114583333333335,
+        0.7185185185185186,
+        0.5255208333333333,
+        0.7416666666666667
+      ],
+      "max_distance": 0.085
+    },
+    "g302_yiji_give_cards_prompt": {
+      "template": "ui/stage302/g302_yiji_give_cards_prompt.png",
+      "region": [
+        0.36354166666666665,
+        0.7166666666666667,
+        0.5989583333333334,
+        0.7416666666666667
+      ],
+      "max_distance": 0.097
+    },
+    "g302_yiji_offer": {
+      "template": "ui/stage302/g302_yiji_offer.png",
+      "region": [
+        0.42291666666666666,
+        0.7166666666666667,
+        0.5223958333333333,
+        0.7416666666666667
+      ],
+      "max_distance": 0.086
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "packed_unique_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "packed_unique_picker_first_full": {
+      "region": [
+        0.12864583333333332,
+        0.25,
+        0.21458333333333332,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.6
+    },
+    "packed_unique_picker_second_empty": {
+      "region": [
+        0.23020833333333332,
+        0.25,
+        0.31614583333333335,
+        0.2916666666666667
+      ],
+      "max_brightness": 0.48
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "麹义首张方块6杀，取消红桃2闪的出闪响应",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g302_quyi_dodge_prompt",
+        "g302_opening_heart2_auto_raised",
+        "g302_opening_heart2_auto_raised_rank",
+        "g302_diamond6_slash_initial",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "第一次受伤时确认遗计",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g302_yiji_offer",
+        "g302_heart2_opening_before_yiji",
+        "g302_heart2_opening_before_yiji_rank",
+        "g302_first_yiji_diamond6_face",
+        "g302_two_cards_before_first_yiji",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "g302_native_give",
+          "g302_native_keep",
+          "g302_yiji_choose_mode_text",
+          "g302_spade4_yiji_initial_choice",
+          "g302_spade4_yiji_initial_choice_rank"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "遗计先点击交出手牌，进入给牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_native_give",
+      "expect": [
+        "g302_native_keep",
+        "g302_yiji_choose_mode_text",
+        "g302_spade4_yiji_initial_choice",
+        "g302_spade4_yiji_initial_choice_rank",
+        "g302_native_give"
+      ]
+    },
+    {
+      "label": "遗计先选第三槽黑桃4雷杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_spade4_thunder_to_give",
+      "expect": [
+        "battle_disabled_confirm",
+        "g302_yiji_give_cards_prompt",
+        "g302_spade4_thunder_to_give",
+        "g302_spade4_thunder_to_give_rank"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g302_yiji_give_cards_prompt",
+          "g302_spade4_thunder_to_give_raised",
+          "g302_spade4_thunder_to_give_raised_rank"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "黑桃4雷杀抬起后，选第二槽红桃2闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_heart2_dodge_to_give",
+      "expect": [
+        "battle_disabled_confirm",
+        "g302_yiji_give_cards_prompt",
+        "g302_spade4_thunder_to_give_raised",
+        "g302_spade4_thunder_to_give_raised_rank",
+        "g302_heart2_dodge_to_give",
+        "g302_heart2_dodge_to_give_rank"
+      ]
+    },
+    {
+      "label": "两张牌均抬起后选择左侧麹义收牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.10833333333333334,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g302_yiji_give_cards_prompt",
+        "g302_heart2_dodge_to_give_raised",
+        "g302_heart2_dodge_to_give_raised_rank",
+        "g302_spade4_thunder_to_give_both",
+        "g302_spade4_thunder_to_give_both_rank",
+        "g302_quyi_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g302_yiji_give_cards_prompt",
+          "g302_heart2_dodge_confirm_selected",
+          "g302_heart2_dodge_confirm_selected_rank",
+          "g302_spade4_thunder_to_give_both",
+          "g302_spade4_thunder_to_give_both_rank",
+          "g302_quyi_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对麹义已选中，确认交给他红桃2闪和黑桃4雷杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g302_yiji_give_cards_prompt",
+        "g302_heart2_dodge_confirm_selected",
+        "g302_heart2_dodge_confirm_selected_rank",
+        "g302_spade4_thunder_to_give_both",
+        "g302_spade4_thunder_to_give_both_rank",
+        "g302_quyi_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "麹义打刚拿到的黑桃4雷杀，取消出闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g302_quyi_dodge_prompt",
+        "g302_diamond3_before_daqiao_rescue",
+        "g302_diamond3_before_daqiao_rescue_rank",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g302_guojia_own_rescue",
+          "g302_diamond_q_peach_retained",
+          "g302_diamond_q_peach_retained_rank"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "界郭嘉濒死时取消使用初始方块Q桃，等大乔救援",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g302_guojia_own_rescue",
+        "g302_diamond_q_peach_retained",
+        "g302_diamond_q_peach_retained_rank",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "大乔救回界郭嘉后，确认下一次遗计",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g302_yiji_offer",
+        "g302_diamond3_before_second_yiji",
+        "g302_diamond3_before_second_yiji_rank",
+        "g302_two_cards_before_post_rescue_yiji",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "g302_native_give",
+          "g302_native_keep",
+          "g302_yiji_choose_mode_text",
+          "g302_heart6_yiji_drawn",
+          "g302_heart6_yiji_drawn_rank",
+          "g302_spade7_yiji_drawn",
+          "g302_spade7_yiji_drawn_rank"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "留给自己红桃6桃和黑桃7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_native_keep",
+      "expect": [
+        "g302_native_give",
+        "g302_yiji_choose_mode_text",
+        "g302_heart6_yiji_drawn",
+        "g302_heart6_yiji_drawn_rank",
+        "g302_spade7_yiji_drawn",
+        "g302_spade7_yiji_drawn_rank",
+        "g302_only_four_cards_in_first_keep",
+        "g302_native_keep"
+      ]
+    },
+    {
+      "label": "保留桃和南蛮后，再确认一次遗计摸方块2闪与铁索",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g302_yiji_offer",
+        "g302_heart6_in_second_yiji",
+        "g302_heart6_in_second_yiji_rank",
+        "g302_spade4_slash_in_yiji",
+        "g302_nanman_present_before_third_yiji",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "g302_native_give",
+          "g302_native_keep",
+          "g302_yiji_choose_mode_text",
+          "g302_club_j_yiji_pile",
+          "g302_club_j_yiji_pile_rank"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第二批遗计选交出手牌以分配方块2闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_native_give",
+      "expect": [
+        "g302_native_keep",
+        "g302_yiji_choose_mode_text",
+        "g302_club_j_yiji_pile",
+        "g302_club_j_yiji_pile_rank",
+        "g302_native_give"
+      ]
+    },
+    {
+      "label": "在给牌模式选择第五槽方块2闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_diamond2_yiji_to_give",
+      "expect": [
+        "battle_disabled_confirm",
+        "g302_yiji_give_cards_prompt",
+        "g302_diamond2_yiji_to_give",
+        "g302_diamond2_yiji_to_give_rank"
+      ]
+    },
+    {
+      "label": "方块2闪抬起后选择左侧麹义",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.10833333333333334,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g302_yiji_give_cards_prompt",
+        "g302_diamond2_yiji_raised",
+        "g302_diamond2_yiji_raised_rank",
+        "g302_quyi_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g302_yiji_give_cards_prompt",
+          "g302_diamond2_yiji_raised",
+          "g302_diamond2_yiji_raised_rank",
+          "g302_quyi_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认向麹义分配一张方块2闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g302_yiji_give_cards_prompt",
+        "g302_diamond2_yiji_raised",
+        "g302_diamond2_yiji_raised_rank",
+        "g302_quyi_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "方块2闪已标出麹义，取消继续分配余牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g302_yiji_choose_another_card_prompt",
+        "g302_second_yiji_assigned_diamond2",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g302_native_give",
+          "g302_native_keep",
+          "g302_yiji_choose_mode_text",
+          "g302_diamond2_gray_assigned_in_yiji",
+          "g302_club_j_yiji_pile",
+          "g302_club_j_yiji_pile_rank"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选留给自己并保留梅花J铁索连环",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_native_keep",
+      "expect": [
+        "g302_native_give",
+        "g302_yiji_choose_mode_text",
+        "g302_diamond2_gray_assigned_in_yiji",
+        "g302_club_j_yiji_pile",
+        "g302_club_j_yiji_pile_rank",
+        "g302_native_keep"
+      ]
+    },
+    {
+      "label": "出牌阶段选第五槽梅花J铁索连环",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_club_j_first_chain",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g302_club_j_first_chain",
+        "g302_club_j_first_chain_rank"
+      ]
+    },
+    {
+      "label": "梅花J铁索先选正上刘表",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g302_chain_prompt",
+        "g302_club_j_first_chain_raised",
+        "g302_club_j_first_chain_raised_rank",
+        "g302_liubiao_unselected",
+        "g302_guojia_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g302_chain_prompt",
+          "g302_club_j_first_chain_raised",
+          "g302_club_j_first_chain_raised_rank",
+          "g302_liubiao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "刘表有橙框后再选择右下界郭嘉",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9302083333333333,
+        0.7666666666666667
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g302_chain_prompt",
+        "g302_club_j_first_chain_raised",
+        "g302_club_j_first_chain_raised_rank",
+        "g302_liubiao_selected",
+        "g302_guojia_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g302_chain_prompt",
+          "g302_club_j_first_chain_raised",
+          "g302_club_j_first_chain_raised_rank",
+          "g302_liubiao_selected",
+          "g302_guojia_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "刘表和界郭嘉均有橙框，确认梅花J铁索",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g302_chain_prompt",
+        "g302_club_j_first_chain_raised",
+        "g302_club_j_first_chain_raised_rank",
+        "g302_liubiao_selected",
+        "g302_guojia_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "第一次铁索结算后选第三槽红桃6桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_heart6_to_heal",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g302_guojia_is_linked",
+        "g302_heart6_to_heal",
+        "g302_heart6_to_heal_rank"
+      ]
+    },
+    {
+      "label": "确认红桃6桃回复界郭嘉",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g302_heart6_to_heal_raised",
+        "g302_heart6_to_heal_raised_rank",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "红桃6桃结算后选首槽初始方块Q桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_diamond_q_to_heal",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g302_diamond3_still_second",
+        "g302_diamond3_still_second_rank",
+        "g302_five_cards_after_heart6",
+        "g302_diamond_q_to_heal",
+        "g302_diamond_q_to_heal_rank"
+      ]
+    },
+    {
+      "label": "确认方块Q桃回复界郭嘉",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g302_diamond_q_to_heal_raised",
+        "g302_diamond_q_to_heal_raised_rank",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "两张桃结算后选择第二槽黑桃7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_spade7_invasion_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g302_spade7_invasion_ready",
+        "g302_spade7_invasion_ready_rank"
+      ]
+    },
+    {
+      "label": "南蛮入侵抬起后确认出牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g302_spade7_invasion_raised",
+        "g302_spade7_invasion_raised_rank",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "南蛮入侵令右侧大乔濒死，取消救援",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g302_daqiao_dying_prompt",
+        "g302_nanman_on_table_daqiao_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g302_diamond3_snatch",
+          "g302_diamond3_snatch_rank",
+          "g302_daqiao_dead"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "大乔退场且南蛮结算完，拖方块3顺手牵羊至刘表",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.10833333333333334,
+          0.8731481481481481
+        ],
+        "end": [
+          0.5,
+          0.1574074074074074
+        ],
+        "milliseconds": 450
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g302_diamond3_snatch",
+        "g302_diamond3_snatch_rank",
+        "g302_daqiao_dead"
+      ]
+    },
+    {
+      "label": "顺手牵羊窗口取刘表唯一手牌红桃4桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_heart4_only_card",
+      "expect": [
+        "g302_snatch_title",
+        "g302_heart4_only_card"
+      ]
+    },
+    {
+      "label": "红桃4桃已入手，拖方块A决斗至左侧麹义",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.10833333333333334,
+          0.8731481481481481
+        ],
+        "end": [
+          0.10833333333333334,
+          0.3675925925925926
+        ],
+        "milliseconds": 450
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g302_diamond_a_duel",
+        "g302_diamond_a_duel_rank",
+        "g302_heart4_stolen_third",
+        "g302_heart4_stolen_third_rank"
+      ]
+    },
+    {
+      "label": "决斗令麹义濒死，取消救援并等待击杀摸牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g302_quyi_own_rescue_request",
+        "g302_duel_on_table_at_quyi_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g302_quyi_dead",
+          "g302_spade5_thunder",
+          "g302_spade5_thunder_rank"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "击杀摸牌后选第三槽黑桃5雷杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_spade5_thunder",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g302_quyi_dead",
+        "g302_spade5_thunder",
+        "g302_spade5_thunder_rank"
+      ]
+    },
+    {
+      "label": "黑桃5雷杀抬起并自动选择正上刘表后确认",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g302_spade5_thunder_raised",
+        "g302_spade5_thunder_raised_rank",
+        "g302_liubiao_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "雷伤传导界郭嘉，确认发动遗计",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g302_yiji_offer",
+        "g302_spade5_on_table",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "g302_native_give",
+          "g302_native_keep",
+          "g302_yiji_choose_mode_text",
+          "g302_heart2_fire_drawed",
+          "g302_heart2_fire_drawed_rank",
+          "g302_diamond_j_dodge_drawed",
+          "g302_diamond_j_dodge_drawed_rank"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选留给自己，保留红桃2火攻及方块J闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_native_keep",
+      "expect": [
+        "g302_native_give",
+        "g302_yiji_choose_mode_text",
+        "g302_heart2_fire_drawed",
+        "g302_heart2_fire_drawed_rank",
+        "g302_diamond_j_dodge_drawed",
+        "g302_diamond_j_dodge_drawed_rank",
+        "g302_spade5_on_table",
+        "g302_native_keep"
+      ]
+    },
+    {
+      "label": "选择第四槽黑桃Q铁索连环",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_spade_q_chain_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g302_quyi_dead",
+        "g302_spade_q_chain_ready",
+        "g302_spade_q_chain_ready_rank"
+      ]
+    },
+    {
+      "label": "黑桃Q铁索先选刘表",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g302_chain_prompt",
+        "g302_spade_q_chain_raised",
+        "g302_spade_q_chain_raised_rank",
+        "g302_liubiao_unselected",
+        "g302_guojia_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g302_chain_prompt",
+          "g302_spade_q_chain_raised",
+          "g302_spade_q_chain_raised_rank",
+          "g302_liubiao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "刘表已选中，再选自己界郭嘉",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9302083333333333,
+        0.7666666666666667
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g302_chain_prompt",
+        "g302_spade_q_chain_raised",
+        "g302_spade_q_chain_raised_rank",
+        "g302_liubiao_selected",
+        "g302_guojia_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g302_chain_prompt",
+          "g302_spade_q_chain_raised",
+          "g302_spade_q_chain_raised_rank",
+          "g302_liubiao_selected",
+          "g302_guojia_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "刘表和界郭嘉均有橙框，确认第二次铁索",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g302_chain_prompt",
+        "g302_spade_q_chain_raised",
+        "g302_spade_q_chain_raised_rank",
+        "g302_liubiao_selected",
+        "g302_guojia_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "第二次铁索结算后，选择红桃2火攻",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_heart2_fire_attack_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g302_heart2_fire_attack_ready",
+        "g302_heart2_fire_attack_ready_rank"
+      ]
+    },
+    {
+      "label": "火攻抬起后选择自己界郭嘉",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9302083333333333,
+        0.7666666666666667
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g302_heart2_fire_attack_raised",
+        "g302_heart2_fire_attack_raised_rank",
+        "g302_fire_choose_target",
+        "g302_guojia_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g302_heart2_fire_attack_raised",
+          "g302_heart2_fire_attack_raised_rank",
+          "g302_fire_choose_target",
+          "g302_guojia_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "火攻选中本方界郭嘉，点击确定",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g302_heart2_fire_attack_raised",
+        "g302_heart2_fire_attack_raised_rank",
+        "g302_fire_choose_target",
+        "g302_guojia_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "火攻展示提示内选择第四槽方块J闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_fire_show_diamond_j",
+      "expect": [
+        "battle_disabled_confirm",
+        "g302_fire_show_prompt",
+        "g302_fire_show_diamond_j",
+        "g302_fire_show_diamond_j_rank"
+      ],
+      "skip_if": [
+        [
+          "g302_fire_show_confirm",
+          "g302_fire_show_prompt",
+          "g302_fire_show_diamond_j_selected",
+          "g302_fire_show_diamond_j_selected_rank"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "展示已抬起的方块J闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_fire_show_confirm",
+      "expect": [
+        "g302_fire_show_prompt",
+        "g302_fire_show_diamond_j_selected",
+        "g302_fire_show_diamond_j_selected_rank",
+        "g302_fire_show_confirm"
+      ]
+    },
+    {
+      "label": "核对展示为方块，选第四槽方块J闪作为同花色弃牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_fire_discard_diamond_j",
+      "expect": [
+        "battle_disabled_confirm",
+        "g302_fire_discard_prompt",
+        "g302_fire_discard_diamond_j",
+        "g302_fire_discard_diamond_j_rank"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g302_fire_discard_prompt",
+          "g302_fire_discard_diamond_j_selected",
+          "g302_fire_discard_diamond_j_selected_rank",
+          "g302_diamond_j_revealed_to_fire"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "方块J闪抬起且提示要求同花色，确认弃置",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g302_fire_discard_prompt",
+        "g302_fire_discard_diamond_j_selected",
+        "g302_fire_discard_diamond_j_selected_rank",
+        "g302_diamond_j_revealed_to_fire",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "自己受到火伤后确认发动最后一次遗计",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g302_yiji_offer",
+        "g302_heart2_fire_table_after_discard",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        [
+          "g302_native_give",
+          "g302_native_keep",
+          "g302_yiji_choose_mode_text",
+          "g302_two_dodges_after_final_yiji"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "最后一次遗计点击留给自己，保留两张新闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g302_native_keep",
+      "expect": [
+        "g302_native_give",
+        "g302_yiji_choose_mode_text",
+        "g302_two_dodges_after_final_yiji",
+        "g302_five_cards_in_last_yiji",
+        "g302_native_keep"
+      ]
+    },
+    {
+      "label": "连环火伤令刘表濒死，取消求桃并等待结算",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g302_liubiao_dying_prompt",
+        "g302_liubiao_dying_marker",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

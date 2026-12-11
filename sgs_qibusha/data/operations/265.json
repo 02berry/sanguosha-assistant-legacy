@@ -1,0 +1,352 @@
+{
+  "stage": 265,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=65",
+  "stage_name": "神鸦显圣",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀所有反贼",
+  "player": "神甘宁",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "用♣4普通杀打右上方宗预。【御严】要求交一张点数大于4的牌时，选♠10兵粮寸断给宗预。等待宗预掉1点体力。",
+      "source_seconds": [
+        17.5,
+        24.4
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣4普通杀",
+            "intent": "用",
+            "instruction": "用♣4普通杀打右上方宗预",
+            "target": "右上方宗预"
+          },
+          "evidence": "用♣4普通杀打右上方宗预"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♠10兵粮寸断"
+            ],
+            "instruction": "选♠10兵粮寸断给宗预"
+          },
+          "evidence": "选♠10兵粮寸断给宗预",
+          "when": "【御严】要求交一张点数大于4的牌时"
+        },
+        {
+          "op": "wait",
+          "value": "等待宗预掉1点体力",
+          "evidence": "等待宗预掉1点体力"
+        }
+      ],
+      "postcondition": "等待宗预掉1点体力"
+    },
+    {
+      "source_step": 2,
+      "pattern": "observe",
+      "source_text": "对宗预发动【魄袭】。最终仅选自己的♣A白银狮子、♥K爪黄飞电、♦6杀、♠2八卦阵并确认。宗预手里的兵粮留着。等待新摸牌进入手中。",
+      "source_seconds": [
+        27.5,
+        49.5
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待新摸牌进入手中",
+          "evidence": "等待新摸牌进入手中"
+        }
+      ],
+      "postcondition": "等待新摸牌进入手中",
+      "unresolved": [
+        {
+          "source_text": "对宗预发动【魄袭】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "最终仅选自己的♣A白银狮子、♥K爪黄飞电、♦6杀、♠2八卦阵并确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "宗预手里的兵粮留着",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♠J铁索连环，选左上方沙摩柯与右上方宗预。",
+      "source_seconds": [
+        54.3,
+        59.3
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环"
+          },
+          "evidence": "用♠J铁索连环"
+        },
+        {
+          "op": "select_target",
+          "value": "左上方沙摩柯与右上方宗预",
+          "evidence": "选左上方沙摩柯与右上方宗预"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "喝♠3酒，装备♠K大宛。",
+      "source_seconds": [
+        60.4,
+        64.2
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠3酒",
+            "intent": "喝",
+            "instruction": "喝♠3酒"
+          },
+          "evidence": "喝♠3酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠K大宛",
+            "intent": "装备",
+            "instruction": "装备♠K大宛"
+          },
+          "evidence": "装备♠K大宛"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "对左上沙摩柯用♠4雷杀，雷伤沿铁索传到宗预。宗预求桃时取消，等宗预阵亡并摸到奖励牌。",
+      "source_seconds": [
+        64.3,
+        77.5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "target": "左上沙摩柯",
+            "instruction": "对左上沙摩柯用♠4雷杀"
+          },
+          "evidence": "对左上沙摩柯用♠4雷杀"
+        },
+        {
+          "op": "cancel",
+          "value": "取消",
+          "evidence": "宗预求桃时取消",
+          "when": "宗预求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等宗预阵亡并摸到奖励牌",
+          "evidence": "等宗预阵亡并摸到奖励牌"
+        }
+      ],
+      "postcondition": "等宗预阵亡并摸到奖励牌",
+      "unresolved": [
+        {
+          "source_text": "雷伤沿铁索传到宗预",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "use_card",
+      "source_text": "打♥3五谷丰登，自己选择♣Q借刀杀人，让沙摩柯拿走♦5闪。",
+      "source_seconds": [
+        80.1,
+        84.8
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥3五谷丰登",
+            "intent": "打",
+            "instruction": "打♥3五谷丰登"
+          },
+          "evidence": "打♥3五谷丰登"
+        }
+      ],
+      "postcondition": "自己选择♣Q借刀杀人",
+      "unresolved": [
+        {
+          "source_text": "让沙摩柯拿走♦5闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "使用♣Q借刀杀人，先选沙摩柯、再选自己。沙摩柯无法出杀后，将他的♦A诸葛连弩收进手里。",
+      "source_seconds": [
+        84.8,
+        88.2
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣Q借刀杀人",
+            "intent": "使用",
+            "instruction": "使用♣Q借刀杀人"
+          },
+          "evidence": "使用♣Q借刀杀人"
+        },
+        {
+          "op": "select_target",
+          "value": "沙摩柯、再选自己",
+          "evidence": "先选沙摩柯、再选自己"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "沙摩柯无法出杀后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "将他的♦A诸葛连弩收进手里",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 8,
+      "pattern": "use_card",
+      "source_text": "装备♦A诸葛连弩。对沙摩柯用♦7杀，等待他以♦5闪回应并摸到♥7无中生有。",
+      "source_seconds": [
+        92.4,
+        100.7
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♦A诸葛连弩"
+          },
+          "evidence": "装备♦A诸葛连弩"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "target": "沙摩柯",
+            "instruction": "对沙摩柯用♦7杀"
+          },
+          "evidence": "对沙摩柯用♦7杀"
+        },
+        {
+          "op": "wait",
+          "value": "等待他以♦5闪回应并摸到♥7无中生有",
+          "evidence": "等待他以♦5闪回应并摸到♥7无中生有"
+        }
+      ],
+      "postcondition": "等待他以♦5闪回应并摸到♥7无中生有"
+    },
+    {
+      "source_step": 9,
+      "pattern": "source_sequence",
+      "source_text": "对沙摩柯用♦3顺手牵羊，拿他手里的♥7无中生有，随即使用无中生有，摸♦8杀和♦A决斗。",
+      "source_seconds": [
+        101.1,
+        104
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "target": "沙摩柯",
+            "instruction": "对沙摩柯用♦3顺手牵羊"
+          },
+          "evidence": "对沙摩柯用♦3顺手牵羊"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "拿他手里的♥7无中生有",
+            "cards": [
+              "♥7无中生有"
+            ]
+          },
+          "evidence": "拿他手里的♥7无中生有"
+        }
+      ],
+      "postcondition": "摸♦8杀和♦A决斗",
+      "unresolved": [
+        {
+          "source_text": "随即使用无中生有",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 10,
+      "pattern": "source_sequence",
+      "source_text": "用♦A决斗指定沙摩柯。决斗伤害结算后再对他用♦8杀，求桃时取消并等待胜利。",
+      "source_seconds": [
+        104,
+        108.3
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗指定沙摩柯",
+            "target": "沙摩柯"
+          },
+          "evidence": "用♦A决斗指定沙摩柯"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦8杀",
+            "target": "他",
+            "instruction": "对他用♦8杀"
+          },
+          "evidence": "决斗伤害结算后再对他用♦8杀",
+          "when": "决斗伤害结算"
+        },
+        {
+          "op": "cancel",
+          "value": "取消",
+          "evidence": "求桃时取消并等待胜利",
+          "when": "求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "求桃时取消并等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利"
+    }
+  ]
+}

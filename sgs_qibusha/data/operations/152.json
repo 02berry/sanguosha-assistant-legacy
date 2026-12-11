@@ -1,0 +1,178 @@
+{
+  "stage": 152,
+  "source": "https://www.bilibili.com/video/BV1wqXTBdEpW/?p=2",
+  "stage_name": "秘计退敌",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "王异",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "observe",
+      "source_text": "等正上马超用♦6杀和铁骑。铁骑判定为♣2杀，出手中唯一的♦2闪响应。",
+      "source_seconds": [
+        1,
+        7
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等正上马超用♦6杀和铁骑",
+          "evidence": "等正上马超用♦6杀和铁骑"
+        }
+      ],
+      "postcondition": "等正上马超用♦6杀和铁骑",
+      "unresolved": [
+        {
+          "source_text": "铁骑判定为♣2杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "出手中唯一的♦2闪响应",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "王异准备阶段确认秘计，首判为♣3杀时取消贞烈。秘计选择「留给自己」，得到♦A决斗、♥Q过河拆桥、♦9酒。等正常摸牌得到♦8杀和♠A古锭刀。",
+      "source_seconds": [
+        7,
+        13
+      ],
+      "phase": "prepare",
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认秘计",
+          "evidence": "王异准备阶段确认秘计",
+          "when": "王异准备阶段"
+        },
+        {
+          "op": "cancel",
+          "value": "取消贞烈",
+          "evidence": "首判为♣3杀时取消贞烈",
+          "when": "首判为♣3杀"
+        },
+        {
+          "op": "wait",
+          "value": "等正常摸牌得到♦8杀和♠A古锭刀",
+          "evidence": "等正常摸牌得到♦8杀和♠A古锭刀"
+        }
+      ],
+      "postcondition": "得到♦A决斗、♥Q过河拆桥、♦9酒。等正常摸牌得到♦8杀和♠A古锭刀",
+      "unresolved": [
+        {
+          "source_text": "秘计选择「留给自己」",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♥Q过河拆桥指定马超，拆掉他唯一的♦2闪。",
+      "source_seconds": [
+        13,
+        16
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥Q过河拆桥",
+            "intent": "用",
+            "instruction": "用♥Q过河拆桥指定马超",
+            "target": "马超"
+          },
+          "evidence": "用♥Q过河拆桥指定马超"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "拆掉他唯一的♦2闪",
+            "cards": [
+              "♦2闪"
+            ]
+          },
+          "evidence": "拆掉他唯一的♦2闪"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "喝♦9酒，装备♠A古锭刀，再用♦8杀打空手的马超。",
+      "source_seconds": [
+        16,
+        23
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "喝",
+            "instruction": "喝♦9酒"
+          },
+          "evidence": "喝♦9酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "装备",
+            "instruction": "装备♠A古锭刀"
+          },
+          "evidence": "装备♠A古锭刀"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦8杀",
+            "intent": "用",
+            "instruction": "用♦8杀打空手的马超",
+            "target": "空手的马超"
+          },
+          "evidence": "再用♦8杀打空手的马超"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用♦A决斗打马超。取消其濒死求桃，等待通关。",
+      "source_seconds": [
+        23,
+        32
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗打马超",
+            "target": "马超"
+          },
+          "evidence": "用♦A决斗打马超"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其濒死求桃",
+          "evidence": "取消其濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

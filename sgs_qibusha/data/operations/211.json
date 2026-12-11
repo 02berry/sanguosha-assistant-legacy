@@ -1,0 +1,93 @@
+{
+  "stage": 211,
+  "source": "https://www.bilibili.com/video/BV1bQXYB3ENX/?p=1",
+  "stage_name": "天子之争",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "沮授",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "cancel",
+      "source_text": "郭嘉用♦A决斗时取消出杀，保留♦7杀，等矢北回复。",
+      "source_seconds": [
+        1,
+        4
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消出杀",
+          "evidence": "郭嘉用♦A决斗时取消出杀",
+          "when": "郭嘉用♦A决斗"
+        },
+        {
+          "op": "wait",
+          "value": "等矢北回复",
+          "evidence": "等矢北回复"
+        }
+      ],
+      "postcondition": "保留♦7杀。等矢北回复"
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "郭嘉接着出杀时，用♦2闪响应，等待进入沮授的回合。",
+      "source_seconds": [
+        3,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦2闪",
+            "intent": "用",
+            "instruction": "用♦2闪响应"
+          },
+          "evidence": "用♦2闪响应",
+          "when": "郭嘉接着出杀时"
+        },
+        {
+          "op": "wait",
+          "value": "等待进入沮授的回合",
+          "evidence": "等待进入沮授的回合"
+        }
+      ],
+      "postcondition": "等待进入沮授的回合"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用保留的♦7杀打正上郭嘉。取消其求桃，等待通关。",
+      "source_seconds": [
+        5,
+        13
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用保留的♦7杀打正上郭嘉",
+            "target": "正上郭嘉"
+          },
+          "evidence": "用保留的♦7杀打正上郭嘉"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其求桃",
+          "evidence": "取消其求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

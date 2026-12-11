@@ -1,0 +1,114 @@
+{
+  "stage": 204,
+  "source": "https://www.bilibili.com/video/BV1P5XhBfEm7/?p=4",
+  "stage_name": "宫中大虎",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "孙鲁班",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "孙亮第一次使用火杀时取消出闪，保留♦2闪。出现骄矜减伤提示后，选自己装备区♠2藤甲弃置，确认。",
+      "source_seconds": [
+        0,
+        4
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消出闪",
+          "evidence": "孙亮第一次使用火杀时取消出闪",
+          "when": "孙亮第一次使用火杀"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♠2藤甲"
+            ],
+            "instruction": "选自己装备区♠2藤甲弃置"
+          },
+          "evidence": "选自己装备区♠2藤甲弃置"
+        },
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "确认"
+        }
+      ],
+      "postcondition": "保留♦2闪",
+      "unresolved": [
+        {
+          "source_text": "出现骄矜减伤提示后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "等孙亮出第二张火杀，这次用保留的♦2闪响应。",
+      "source_seconds": [
+        3,
+        7
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等孙亮出第二张火杀",
+          "evidence": "等孙亮出第二张火杀"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦2闪",
+            "intent": "用",
+            "instruction": "用保留的♦2闪响应"
+          },
+          "evidence": "这次用保留的♦2闪响应"
+        }
+      ],
+      "postcondition": "等孙亮出第二张火杀"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "轮到孙鲁班摸牌，使用♦6杀打正上孙亮，取消他的求桃并等待通关。",
+      "source_seconds": [
+        6,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "使用",
+            "instruction": "使用♦6杀打正上孙亮",
+            "target": "正上孙亮"
+          },
+          "evidence": "使用♦6杀打正上孙亮"
+        },
+        {
+          "op": "cancel",
+          "value": "取消他的求桃",
+          "evidence": "取消他的求桃并等待通关"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "取消他的求桃并等待通关"
+        }
+      ],
+      "postcondition": "等待通关",
+      "unresolved": [
+        {
+          "source_text": "轮到孙鲁班摸牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,723 @@
+{
+  "stage": 385,
+  "title": "权衡利弊",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=185",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g385_diamond6_slash_raised": {
+      "template": "ui/stage385/g385_diamond6_slash_raised.png",
+      "region": [
+        0.07291666666666667,
+        0.7314814814814815,
+        0.14895833333333333,
+        0.7888888888888889
+      ],
+      "max_distance": 0.078
+    },
+    "g385_diamond6_slash_ready": {
+      "template": "ui/stage385/g385_diamond6_slash_ready.png",
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15052083333333333,
+        0.8203703703703704
+      ],
+      "max_distance": 0.078
+    },
+    "g385_diamond7_slash_raised": {
+      "template": "ui/stage385/g385_diamond7_slash_raised.png",
+      "region": [
+        0.17864583333333334,
+        0.7342592592592593,
+        0.2546875,
+        0.7916666666666666
+      ],
+      "max_distance": 0.078
+    },
+    "g385_diamond7_slash_raised_with_6": {
+      "template": "ui/stage385/g385_diamond7_slash_raised_with_6.png",
+      "region": [
+        0.17864583333333334,
+        0.7314814814814815,
+        0.2546875,
+        0.7888888888888889
+      ],
+      "max_distance": 0.078
+    },
+    "g385_diamond7_slash_ready": {
+      "template": "ui/stage385/g385_diamond7_slash_ready.png",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.25625,
+        0.8203703703703704
+      ],
+      "max_distance": 0.078
+    },
+    "g385_diamond8_slash_keep": {
+      "template": "ui/stage385/g385_diamond8_slash_keep.png",
+      "region": [
+        0.28229166666666666,
+        0.762962962962963,
+        0.35833333333333334,
+        0.8203703703703704
+      ],
+      "max_distance": 0.078
+    },
+    "g385_discard_phase_indicator": {
+      "template": "ui/stage385/g385_discard_phase_indicator.png",
+      "region": [
+        0.017708333333333333,
+        0.5833333333333334,
+        0.09791666666666667,
+        0.6324074074074074
+      ],
+      "max_distance": 0.12
+    },
+    "g385_discard_two_green_button": {
+      "template": "ui/stage385/g385_discard_two_green_button.png",
+      "region": [
+        0.3885416666666667,
+        0.6194444444444445,
+        0.5510416666666667,
+        0.6925925925925925
+      ],
+      "max_distance": 0.087
+    },
+    "g385_guan_suo_dead": {
+      "template": "ui/stage385/g385_guan_suo_dead.png",
+      "region": [
+        0.28177083333333336,
+        0.06759259259259259,
+        0.37552083333333336,
+        0.2861111111111111
+      ],
+      "max_distance": 0.129
+    },
+    "g385_guan_suo_dying": {
+      "template": "ui/stage385/g385_guan_suo_dying.png",
+      "region": [
+        0.36354166666666665,
+        0.7138888888888889,
+        0.6375,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g385_he_taihou_as_target": {
+      "template": "ui/stage385/g385_he_taihou_as_target.png",
+      "region": [
+        0.0984375,
+        0.11481481481481481,
+        0.18489583333333334,
+        0.3175925925925926
+      ],
+      "max_distance": 0.13
+    },
+    "g385_he_taihou_as_target_step2_0231": {
+      "region": [
+        0.128125,
+        0.08888888888888889,
+        0.253125,
+        0.3435185185185185
+      ],
+      "template": "ui/stage385/g385_he_taihou_as_target_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g385_he_taihou_discard_selected_border": {
+      "template": "ui/stage385/g385_he_taihou_discard_selected_border.png",
+      "region": [
+        0.08385416666666666,
+        0.3907407407407407,
+        0.18802083333333333,
+        0.42685185185185187
+      ],
+      "max_distance": 0.13
+    },
+    "g385_he_taihou_dying": {
+      "template": "ui/stage385/g385_he_taihou_dying.png",
+      "region": [
+        0.3536458333333333,
+        0.7138888888888889,
+        0.6520833333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g385_he_taihou_fire_selected_border": {
+      "template": "ui/stage385/g385_he_taihou_fire_selected_border.png",
+      "region": [
+        0.08385416666666666,
+        0.3907407407407407,
+        0.18802083333333333,
+        0.42685185185185187
+      ],
+      "max_distance": 0.12
+    },
+    "g385_he_taihou_second_card_back": {
+      "template": "ui/stage385/g385_he_taihou_second_card_back.png",
+      "region": [
+        0.22291666666666668,
+        0.18981481481481483,
+        0.3125,
+        0.4009259259259259
+      ],
+      "max_distance": 0.132
+    },
+    "g385_he_taihou_third_card_back": {
+      "template": "ui/stage385/g385_he_taihou_third_card_back.png",
+      "region": [
+        0.32708333333333334,
+        0.18703703703703703,
+        0.41510416666666666,
+        0.39351851851851855
+      ],
+      "max_distance": 0.107
+    },
+    "g385_rescue_cancel_highlight": {
+      "template": "ui/stage385/g385_rescue_cancel_highlight.png",
+      "region": [
+        0.61875,
+        0.612037037037037,
+        0.7359375,
+        0.700925925925926
+      ],
+      "max_distance": 0.102
+    },
+    "g385_second_slot_selected_glow": {
+      "template": "ui/stage385/g385_second_slot_selected_glow.png",
+      "region": [
+        0.22604166666666667,
+        0.39814814814814814,
+        0.3109375,
+        0.42407407407407405
+      ],
+      "max_distance": 0.108
+    },
+    "g385_tanfeng_discard_cards_title": {
+      "template": "ui/stage385/g385_tanfeng_discard_cards_title.png",
+      "region": [
+        0.4515625,
+        0.08055555555555556,
+        0.5598958333333334,
+        0.14351851851851852
+      ],
+      "max_distance": 0.1
+    },
+    "g385_tanfeng_discard_option": {
+      "template": "ui/stage385/g385_tanfeng_discard_option.png",
+      "region": [
+        0.2833333333333333,
+        0.4009259259259259,
+        0.4734375,
+        0.4583333333333333
+      ],
+      "max_distance": 0.094
+    },
+    "g385_tanfeng_discard_target_prompt": {
+      "template": "ui/stage385/g385_tanfeng_discard_target_prompt.png",
+      "region": [
+        0.27708333333333335,
+        0.7138888888888889,
+        0.7328125,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g385_tanfeng_fire_option": {
+      "template": "ui/stage385/g385_tanfeng_fire_option.png",
+      "region": [
+        0.5380208333333333,
+        0.40370370370370373,
+        0.7296875,
+        0.4638888888888889
+      ],
+      "max_distance": 0.095
+    },
+    "g385_tanfeng_fire_target_prompt": {
+      "template": "ui/stage385/g385_tanfeng_fire_target_prompt.png",
+      "region": [
+        0.2640625,
+        0.7138888888888889,
+        0.7328125,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g385_tanfeng_left_selected_border": {
+      "template": "ui/stage385/g385_tanfeng_left_selected_border.png",
+      "region": [
+        0.2671875,
+        0.46574074074074073,
+        0.48072916666666665,
+        0.48703703703703705
+      ],
+      "max_distance": 0.077
+    },
+    "g385_tanfeng_options_title": {
+      "template": "ui/stage385/g385_tanfeng_options_title.png",
+      "region": [
+        0.45,
+        0.24259259259259258,
+        0.5583333333333333,
+        0.33055555555555555
+      ],
+      "max_distance": 0.1
+    },
+    "g385_tanfeng_right_selected_border": {
+      "template": "ui/stage385/g385_tanfeng_right_selected_border.png",
+      "region": [
+        0.521875,
+        0.46574074074074073,
+        0.7359375,
+        0.48703703703703705
+      ],
+      "max_distance": 0.077
+    },
+    "g385_third_slot_selected_glow": {
+      "template": "ui/stage385/g385_third_slot_selected_glow.png",
+      "region": [
+        0.32864583333333336,
+        0.39814814814814814,
+        0.4119791666666667,
+        0.42407407407407405
+      ],
+      "max_distance": 0.108
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g385_tanfeng_native_title": {
+      "region": [
+        0.4484375,
+        0.2518518518518518,
+        0.5645833333333333,
+        0.3175925925925926
+      ],
+      "text": [
+        "探锋"
+      ],
+      "exact": true,
+      "scale": 1.5
+    },
+    "g385_tanfeng_left_lit": {
+      "region": [
+        0.2713541666666667,
+        0.47129629629629627,
+        0.4796875,
+        0.47962962962962963
+      ],
+      "min_brightness": 0.45
+    },
+    "g385_tanfeng_right_lit": {
+      "region": [
+        0.528125,
+        0.47129629629629627,
+        0.7359375,
+        0.47962962962962963
+      ],
+      "min_brightness": 0.45
+    },
+    "g385_he_taihou_orange": {
+      "region": [
+        0.12760416666666666,
+        0.3962962962962963,
+        0.19010416666666666,
+        0.4203703703703704
+      ],
+      "selected_glow": 0.075
+    },
+    "g385_guan_suo_native_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.32864583333333336,
+          0.1111111111111111,
+          0.3802083333333333,
+          0.24074074074074073
+        ]
+      }
+    },
+    "g385_he_taihou_native_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.1625,
+          0.1685185185185185,
+          0.21770833333333334,
+          0.30185185185185187
+        ]
+      }
+    },
+    "tanfeng_two_row_countdown": {
+      "countdown_layout": "card_picker_confirm"
+    },
+    "tanfeng_two_row_green": {
+      "region": [
+        0.4484375,
+        0.7111111111111111,
+        0.5515625,
+        0.7620370370370371
+      ],
+      "green_button": 0.23
+    },
+    "tanfeng_native_725_333_selected": {
+      "region": [
+        0.3265625,
+        0.20462962962962963,
+        0.33697916666666666,
+        0.3962962962962963
+      ],
+      "selected_glow": 0.06
+    },
+    "tanfeng_native_725_333_not_selected": {
+      "region": [
+        0.3265625,
+        0.20462962962962963,
+        0.33697916666666666,
+        0.3962962962962963
+      ],
+      "unselected_glow": 0.06
+    },
+    "tanfeng_native_725_333_occupied": {
+      "region": [
+        0.34791666666666665,
+        0.21851851851851853,
+        0.40729166666666666,
+        0.2564814814814815
+      ],
+      "min_brightness": 0.5
+    },
+    "tanfeng_native_530_333_selected": {
+      "region": [
+        0.225,
+        0.20462962962962963,
+        0.23541666666666666,
+        0.3962962962962963
+      ],
+      "selected_glow": 0.06
+    },
+    "tanfeng_native_530_333_not_selected": {
+      "region": [
+        0.225,
+        0.20462962962962963,
+        0.23541666666666666,
+        0.3962962962962963
+      ],
+      "unselected_glow": 0.06
+    },
+    "tanfeng_native_530_333_occupied": {
+      "region": [
+        0.24635416666666668,
+        0.21851851851851853,
+        0.30572916666666666,
+        0.2564814814814815
+      ],
+      "min_brightness": 0.5
+    },
+    "discard_phase_color": {
+      "region": [
+        0.005208333333333333,
+        0.5888888888888889,
+        0.07708333333333334,
+        0.6277777777777778
+      ],
+      "orange_button": 0.1
+    },
+    "discard_phase_submit": {
+      "region": [
+        0.39895833333333336,
+        0.6259259259259259,
+        0.5385416666666667,
+        0.6925925925925925
+      ],
+      "green_button": 0.3
+    },
+    "discard_phase_standard_3_2_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "discard_phase_standard_3_2_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "discard_phase_standard_3_1_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "discard_phase_standard_3_1_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "探锋勾选弃置一名角色牌",
+      "timeout": 19,
+      "settle": 0,
+      "tap": [
+        0.38125,
+        0.4351851851851852
+      ],
+      "expect": [
+        "judgment_lower_countdown",
+        "g385_tanfeng_native_title"
+      ],
+      "skip_if": [
+        "judgment_lower_countdown",
+        "g385_tanfeng_native_title",
+        "g385_tanfeng_left_lit"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g385_tanfeng_options_title",
+        "g385_tanfeng_discard_option"
+      ]
+    },
+    {
+      "label": "保留弃牌并勾选造成火属性伤害",
+      "timeout": 19,
+      "settle": 0,
+      "tap": [
+        0.6359375,
+        0.4351851851851852
+      ],
+      "expect": [
+        "judgment_lower_countdown",
+        "g385_tanfeng_native_title",
+        "g385_tanfeng_left_lit"
+      ],
+      "skip_if": [
+        "judgment_lower_countdown",
+        "g385_tanfeng_native_title",
+        "g385_tanfeng_left_lit",
+        "g385_tanfeng_right_lit"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g385_tanfeng_options_title",
+        "g385_tanfeng_left_selected_border",
+        "g385_tanfeng_fire_option"
+      ]
+    },
+    {
+      "label": "确认探锋两个选项",
+      "timeout": 19,
+      "settle": 0,
+      "tap": [
+        0.5,
+        0.5712962962962963
+      ],
+      "expect": [
+        "judgment_lower_countdown",
+        "g385_tanfeng_native_title",
+        "g385_tanfeng_left_lit",
+        "g385_tanfeng_right_lit"
+      ],
+      "auxiliary": [
+        "g385_tanfeng_options_title",
+        "g385_tanfeng_left_selected_border",
+        "g385_tanfeng_right_selected_border"
+      ]
+    },
+    {
+      "label": "弃牌目标选左上何太后",
+      "timeout": 19,
+      "settle": 0,
+      "tap": [
+        0.19010416666666666,
+        0.24444444444444444
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "battle_cancel_button"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g385_he_taihou_orange"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g385_tanfeng_discard_target_prompt",
+        "g385_he_taihou_as_target"
+      ]
+    },
+    {
+      "label": "确认左上何太后为弃牌目标",
+      "timeout": 19,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g385_he_taihou_orange"
+      ],
+      "auxiliary": [
+        "g385_tanfeng_discard_target_prompt",
+        "g385_he_taihou_discard_selected_border"
+      ]
+    },
+    {
+      "skill": "探锋",
+      "picks": [
+        {
+          "area": "hand",
+          "slot": 3,
+          "count": 4
+        },
+        {
+          "area": "hand",
+          "slot": 2,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "label": "探锋火伤目标仍选左上何太后",
+      "timeout": 19,
+      "settle": 0,
+      "tap": [
+        0.19010416666666666,
+        0.24444444444444444
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g385_he_taihou_orange"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g385_tanfeng_fire_target_prompt"
+      ]
+    },
+    {
+      "label": "确认探锋对何太后造成火属性伤害",
+      "timeout": 19,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g385_he_taihou_orange"
+      ],
+      "auxiliary": [
+        "g385_tanfeng_fire_target_prompt",
+        "g385_he_taihou_fire_selected_border"
+      ]
+    },
+    {
+      "skill": "弃牌阶段",
+      "count": 3,
+      "cards": [
+        {
+          "card": "方块7杀",
+          "slot": 2
+        },
+        {
+          "card": "方块6杀",
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "label": "界许褚击倒关索后取消救援",
+      "timeout": 55,
+      "settle": 0,
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button",
+        "g385_guan_suo_native_dying"
+      ],
+      "skip_if": [
+        [
+          "g385_guan_suo_dead"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g385_guan_suo_dying",
+        "battle_disabled_confirm",
+        "g385_rescue_cancel_highlight",
+        "guide_cancel"
+      ],
+      "control": "guide_cancel"
+    },
+    {
+      "label": "界许褚再击倒何太后，取消救援",
+      "timeout": 40,
+      "settle": 0,
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button",
+        "g385_he_taihou_native_dying"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g385_he_taihou_dying",
+        "battle_disabled_confirm",
+        "g385_guan_suo_dead",
+        "g385_rescue_cancel_highlight",
+        "guide_cancel"
+      ],
+      "control": "guide_cancel"
+    }
+  ]
+}

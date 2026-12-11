@@ -1,0 +1,586 @@
+{
+  "stage": 34,
+  "title": "宁我负人",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV14tXEBhEsS/?p=4",
+  "locators": {
+    "s34_objective": {
+      "region": [
+        0.033854166666666664,
+        0.06851851851851852,
+        0.16458333333333333,
+        0.14351851851851852
+      ],
+      "template": "ui/stage34/s34_objective.png",
+      "max_distance": 0.08
+    },
+    "s34_barbarian_response": {
+      "region": [
+        0.32760416666666664,
+        0.7138888888888889,
+        0.6729166666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage34/s34_barbarian_response.png",
+      "max_distance": 0.095
+    },
+    "s34_jianxiong_sk": {
+      "region": [
+        0.2708333333333333,
+        0.7138888888888889,
+        0.7354166666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage34/s34_jianxiong_sk.png",
+      "max_distance": 0.095
+    },
+    "s34_discard_prompt": {
+      "region": [
+        0.24791666666666667,
+        0.7138888888888889,
+        0.7510416666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage34/s34_discard_prompt.png",
+      "max_distance": 0.095
+    },
+    "s34_cai_dying_prompt": {
+      "region": [
+        0.32760416666666664,
+        0.7138888888888889,
+        0.6729166666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage34/s34_cai_dying_prompt.png",
+      "max_distance": 0.095
+    },
+    "s34_zhu_dying_prompt": {
+      "region": [
+        0.32760416666666664,
+        0.7138888888888889,
+        0.6729166666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage34/s34_zhu_dying_prompt.png",
+      "max_distance": 0.095
+    },
+    "s34_meng_dying_prompt": {
+      "region": [
+        0.32760416666666664,
+        0.7138888888888889,
+        0.6729166666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage34/s34_meng_dying_prompt.png",
+      "max_distance": 0.095
+    },
+    "s34_barbarian_sk_center": {
+      "region": [
+        0.4708333333333333,
+        0.39166666666666666,
+        0.5328125,
+        0.5268518518518519
+      ],
+      "template": "ui/stage34/s34_barbarian_sk_center.png",
+      "max_distance": 0.09
+    },
+    "s34_response_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage34/s34_response_cancel.png",
+      "max_distance": 0.09
+    },
+    "s34_dying_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage34/s34_dying_cancel.png",
+      "max_distance": 0.09
+    },
+    "s34_zhu_portrait": {
+      "region": [
+        0.45260416666666664,
+        0.06481481481481481,
+        0.5359375,
+        0.25
+      ],
+      "template": "ui/stage34/s34_zhu_portrait.png",
+      "max_distance": 0.098
+    },
+    "s34_zhu_1hp": {
+      "region": [
+        0.43802083333333336,
+        0.2074074074074074,
+        0.46041666666666664,
+        0.2851851851851852
+      ],
+      "template": "ui/stage34/s34_zhu_1hp.png",
+      "max_distance": 0.083
+    },
+    "s34_cai_dead": {
+      "region": [
+        0.8755208333333333,
+        0.26666666666666666,
+        0.96875,
+        0.47962962962962963
+      ],
+      "template": "ui/stage34/s34_cai_dead.png",
+      "max_distance": 0.1
+    },
+    "s34_zhu_dead": {
+      "region": [
+        0.45260416666666664,
+        0.05648148148148148,
+        0.5546875,
+        0.31851851851851853
+      ],
+      "template": "ui/stage34/s34_zhu_dead.png",
+      "max_distance": 0.1
+    },
+    "s34_crossbow_equipped": {
+      "region": [
+        0.89375,
+        0.887962962962963,
+        0.9833333333333333,
+        0.9194444444444444
+      ],
+      "template": "ui/stage34/s34_crossbow_equipped.png",
+      "max_distance": 0.092
+    },
+    "s34_hand_0": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage34/s34_hand_0.png",
+      "max_distance": 0.053
+    },
+    "s34_hand_1": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage34/s34_hand_1.png",
+      "max_distance": 0.053
+    },
+    "s34_hand_2": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage34/s34_hand_2.png",
+      "max_distance": 0.053
+    },
+    "s34_hand_3": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage34/s34_hand_3.png",
+      "max_distance": 0.053
+    },
+    "s34_hand_4": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage34/s34_hand_4.png",
+      "max_distance": 0.053
+    },
+    "s34_club6_in_second_slot": {
+      "region": [
+        0.17395833333333333,
+        0.7638888888888888,
+        0.19010416666666666,
+        0.7972222222222223
+      ],
+      "template": "ui/stage34/s34_club6_in_second_slot.png",
+      "max_distance": 0.04
+    },
+    "s34_fire_h2_ready": {
+      "hand_template": "ui/stage34/s34_fire_h2_label.png",
+      "hand_state": "ready"
+    },
+    "s34_fire_h2_raised": {
+      "hand_template": "ui/stage34/s34_fire_h2_label.png",
+      "hand_state": "raised"
+    },
+    "s34_barbarian_sk_ready": {
+      "hand_template": "ui/stage34/s34_barbarian_sk_label.png",
+      "hand_state": "ready"
+    },
+    "s34_barbarian_sk_raised": {
+      "hand_template": "ui/stage34/s34_barbarian_sk_label.png",
+      "hand_state": "raised"
+    },
+    "s34_slash_c4_ready": {
+      "hand_template": "ui/stage34/s34_slash_c4_label.png",
+      "hand_state": "ready"
+    },
+    "s34_slash_c4_raised": {
+      "hand_template": "ui/stage34/s34_slash_c4_label.png",
+      "hand_state": "raised"
+    },
+    "s34_crossbow_da_ready": {
+      "hand_template": "ui/stage34/s34_crossbow_da_label.png",
+      "hand_state": "ready"
+    },
+    "s34_crossbow_da_raised": {
+      "hand_template": "ui/stage34/s34_crossbow_da_label.png",
+      "hand_state": "raised"
+    },
+    "s34_slash_c5_ready": {
+      "hand_template": "ui/stage34/s34_slash_c5_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.029
+    },
+    "s34_slash_c5_raised": {
+      "hand_template": "ui/stage34/s34_slash_c5_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.029
+    },
+    "s34_slash_c6_ready": {
+      "hand_template": "ui/stage34/s34_slash_c6_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.029
+    },
+    "s34_slash_c6_raised": {
+      "hand_template": "ui/stage34/s34_slash_c6_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.029
+    },
+    "s34_zhu_selected": {
+      "region": [
+        0.42552083333333335,
+        0.11388888888888889,
+        0.446875,
+        0.23703703703703705
+      ],
+      "selected_glow": 0.08
+    },
+    "s34_meng_selected": {
+      "region": [
+        0.035416666666666666,
+        0.31296296296296294,
+        0.052083333333333336,
+        0.4101851851851852
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "第34关 · 确认已抬起的梅花2杀，响应首张南蛮",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s34_objective",
+        "battle_active_confirm",
+        "card_slash_club_2_raised",
+        "s34_barbarian_response",
+        "s34_hand_2"
+      ],
+      "settle": 1.25,
+      "timeout": 28
+    },
+    {
+      "label": "第34关 · 第二张黑桃K南蛮生效时取消出杀，保留梅花3杀",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s34_objective",
+        "battle_active_confirm",
+        "card_slash_club_3_raised",
+        "s34_barbarian_response",
+        "s34_barbarian_sk_center",
+        "s34_hand_1",
+        "s34_response_cancel"
+      ],
+      "settle": 1.1,
+      "timeout": 22
+    },
+    {
+      "label": "第34关 · 确认奸雄取得孟获的黑桃K南蛮入侵",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s34_objective",
+        "battle_active_confirm",
+        "s34_jianxiong_sk",
+        "s34_hand_1"
+      ],
+      "settle": 1.2,
+      "timeout": 18
+    },
+    {
+      "label": "第34关 · 选择红桃2火攻",
+      "tap": "s34_fire_h2_ready",
+      "expect": [
+        "s34_objective",
+        "battle_idle",
+        "s34_fire_h2_ready",
+        "s34_hand_4",
+        "s34_barbarian_sk_ready",
+        "s34_slash_c4_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 27
+    },
+    {
+      "label": "第34关 · 火攻指定正上方祝融",
+      "seat": "north",
+      "expect": [
+        "s34_objective",
+        "battle_disabled_confirm",
+        "s34_fire_h2_raised",
+        "s34_zhu_portrait"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第34关 · 确认火攻用于祝融",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s34_objective",
+        "battle_active_confirm",
+        "s34_fire_h2_raised",
+        "s34_zhu_selected"
+      ],
+      "settle": 1.1,
+      "timeout": 12
+    },
+    {
+      "label": "第34关 · 祝融展示南蛮时选择第三槽梅花4杀作为弃牌",
+      "tap": "s34_slash_c4_ready",
+      "expect": [
+        "s34_objective",
+        "battle_disabled_confirm",
+        "s34_slash_c4_ready",
+        "s34_discard_prompt",
+        "s34_hand_3"
+      ],
+      "settle": 0.38,
+      "timeout": 12
+    },
+    {
+      "label": "第34关 · 确认弃置梅花4杀并保留梅花3杀",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s34_objective",
+        "battle_active_confirm",
+        "s34_slash_c4_raised",
+        "s34_discard_prompt"
+      ],
+      "settle": 1.18,
+      "timeout": 12
+    },
+    {
+      "label": "第34关 · 选择黑桃K南蛮入侵",
+      "tap": "s34_barbarian_sk_ready",
+      "expect": [
+        "s34_objective",
+        "battle_idle",
+        "s34_barbarian_sk_ready",
+        "s34_hand_2",
+        "s34_zhu_1hp",
+        "card_slash_club_3_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第34关 · 确认打出黑桃K南蛮入侵",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s34_objective",
+        "battle_active_confirm",
+        "s34_barbarian_sk_raised"
+      ],
+      "settle": 1.15,
+      "timeout": 12
+    },
+    {
+      "label": "第34关 · 蔡文姬求一个桃时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s34_objective",
+        "battle_disabled_confirm",
+        "s34_cai_dying_prompt",
+        "s34_dying_cancel",
+        "s34_hand_1"
+      ],
+      "settle": 1.4,
+      "timeout": 25
+    },
+    {
+      "label": "第34关 · 蔡文姬阵亡后选择剩余的梅花3杀",
+      "tap": "card_slash_club_3_ready",
+      "expect": [
+        "s34_objective",
+        "battle_idle",
+        "card_slash_club_3_ready",
+        "s34_hand_1",
+        "s34_cai_dead"
+      ],
+      "settle": 0.35,
+      "timeout": 30
+    },
+    {
+      "label": "第34关 · 梅花3杀指定正上祝融",
+      "seat": "north",
+      "expect": [
+        "s34_objective",
+        "battle_disabled_confirm",
+        "card_slash_club_3_raised",
+        "s34_zhu_portrait"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第34关 · 确认梅花3杀用于祝融",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s34_objective",
+        "battle_active_confirm",
+        "card_slash_club_3_raised",
+        "s34_zhu_selected"
+      ],
+      "settle": 1.08,
+      "timeout": 12
+    },
+    {
+      "label": "第34关 · 祝融求一个桃时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s34_objective",
+        "battle_disabled_confirm",
+        "s34_zhu_dying_prompt",
+        "s34_dying_cancel",
+        "s34_hand_0"
+      ],
+      "settle": 1.35,
+      "timeout": 26
+    },
+    {
+      "label": "第34关 · 祝融阵亡后选择方块A诸葛连弩",
+      "tap": "s34_crossbow_da_ready",
+      "expect": [
+        "s34_objective",
+        "battle_idle",
+        "s34_crossbow_da_ready",
+        "s34_hand_3",
+        "s34_zhu_dead"
+      ],
+      "settle": 0.35,
+      "timeout": 29
+    },
+    {
+      "label": "第34关 · 确认装备方块A诸葛连弩",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s34_objective",
+        "battle_active_confirm",
+        "s34_crossbow_da_raised"
+      ],
+      "settle": 0.92,
+      "timeout": 12
+    },
+    {
+      "label": "第34关 · 装备连弩后选择第二槽梅花6杀",
+      "tap": [
+        0.2171875,
+        0.8740740740740741
+      ],
+      "expect": [
+        "s34_objective",
+        "battle_idle",
+        "s34_slash_c6_ready",
+        "s34_hand_2",
+        "s34_crossbow_equipped",
+        "s34_slash_c5_ready",
+        "s34_club6_in_second_slot"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第34关 · 确认梅花6杀用于孟获",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s34_objective",
+        "battle_active_confirm",
+        "s34_slash_c6_raised",
+        "s34_meng_selected"
+      ],
+      "settle": 1.08,
+      "timeout": 12
+    },
+    {
+      "label": "第34关 · 选择余下的梅花5杀",
+      "tap": "s34_slash_c5_ready",
+      "expect": [
+        "s34_objective",
+        "battle_idle",
+        "s34_slash_c5_ready",
+        "s34_hand_1",
+        "s34_crossbow_equipped"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第34关 · 确认梅花5杀用于孟获",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s34_objective",
+        "battle_active_confirm",
+        "s34_slash_c5_raised",
+        "s34_meng_selected"
+      ],
+      "settle": 1.15,
+      "timeout": 12
+    },
+    {
+      "label": "第34关 · 孟获求一个桃时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s34_objective",
+        "battle_disabled_confirm",
+        "s34_meng_dying_prompt",
+        "s34_dying_cancel",
+        "s34_hand_0"
+      ],
+      "settle": 0.95,
+      "timeout": 28
+    }
+  ],
+  "table_size": 4
+}

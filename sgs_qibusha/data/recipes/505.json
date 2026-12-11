@@ -1,0 +1,654 @@
+{
+  "stage": 505,
+  "title": "虐执朝纲",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=105",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g505_chained_yanliang_target": {
+      "region": [
+        0.8567708333333334,
+        0.2212962962962963,
+        0.9026041666666667,
+        0.32592592592592595
+      ],
+      "template": "ui/stage505/chained_yanliang_target.png",
+      "max_distance": 0.082
+    },
+    "g505_club10_chain_kept": {
+      "region": [
+        0.18125,
+        0.762962962962963,
+        0.2708333333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage505/club10_chain_kept.png",
+      "max_distance": 0.092
+    },
+    "g505_club10_chain_raised": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage505/club10_chain_raised.png",
+      "max_distance": 0.092
+    },
+    "g505_club10_chain_raised_with_two": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage505/club10_chain_raised_with_two.png",
+      "max_distance": 0.092
+    },
+    "g505_club10_chain_raised_with_yuanshu": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage505/club10_chain_raised_with_yuanshu.png",
+      "max_distance": 0.092
+    },
+    "g505_club10_chain_ready": {
+      "region": [
+        0.18125,
+        0.762962962962963,
+        0.2708333333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage505/club10_chain_ready.png",
+      "max_distance": 0.092
+    },
+    "g505_dongzhuo_asks_for_wine": {
+      "region": [
+        0.3609375,
+        0.7157407407407408,
+        0.6375,
+        0.7472222222222222
+      ],
+      "template": "ui/stage505/dongzhuo_asks_for_wine.png",
+      "max_distance": 0.078
+    },
+    "g505_dongzhuo_asks_for_wine_step2_0231": {
+      "region": [
+        0.3578125,
+        0.7175925925925926,
+        0.6463541666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage505/g505_dongzhuo_asks_for_wine_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g505_dongzhuo_dying": {
+      "region": [
+        0.890625,
+        0.7574074074074074,
+        0.9359375,
+        0.8962962962962963
+      ],
+      "template": "ui/stage505/dongzhuo_dying.png",
+      "max_distance": 0.082
+    },
+    "g505_dongzhuo_dying_step2_0231": {
+      "region": [
+        0.9020833333333333,
+        0.7398148148148148,
+        0.9822916666666667,
+        0.8537037037037037
+      ],
+      "template": "ui/stage505/g505_dongzhuo_dying_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g505_jiuchi_button": {
+      "region": [
+        0.7625,
+        0.7962962962962963,
+        0.8494791666666667,
+        0.8685185185185185
+      ],
+      "template": "ui/stage505/g505_jiuchi_button_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g505_jiuchi_highlighted": {
+      "region": [
+        0.7630208333333334,
+        0.7972222222222223,
+        0.8380208333333333,
+        0.8722222222222222
+      ],
+      "template": "ui/stage505/jiuchi_highlighted.png",
+      "max_distance": 0.115
+    },
+    "g505_jiuchi_highlighted_for_chain": {
+      "region": [
+        0.7630208333333334,
+        0.7972222222222223,
+        0.8380208333333333,
+        0.8722222222222222
+      ],
+      "template": "ui/stage505/jiuchi_highlighted_for_chain.png",
+      "max_distance": 0.115
+    },
+    "g505_jiuchi_in_own_turn": {
+      "region": [
+        0.7630208333333334,
+        0.7972222222222223,
+        0.8380208333333333,
+        0.8722222222222222
+      ],
+      "template": "ui/stage505/jiuchi_in_own_turn.png",
+      "max_distance": 0.11
+    },
+    "g505_spade4_thunder_slash_confirm": {
+      "region": [
+        0.07708333333333334,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.825925925925926
+      ],
+      "template": "ui/stage505/spade4_thunder_slash_confirm.png",
+      "max_distance": 0.092
+    },
+    "g505_spade4_thunder_slash_raised": {
+      "region": [
+        0.07708333333333334,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.825925925925926
+      ],
+      "template": "ui/stage505/spade4_thunder_slash_raised.png",
+      "max_distance": 0.092
+    },
+    "g505_spade4_thunder_slash_ready": {
+      "region": [
+        0.07708333333333334,
+        0.762962962962963,
+        0.16666666666666666,
+        0.8435185185185186
+      ],
+      "template": "ui/stage505/spade4_thunder_slash_ready.png",
+      "max_distance": 0.092
+    },
+    "g505_spadej_chain_as_wine": {
+      "region": [
+        0.28229166666666666,
+        0.7296296296296296,
+        0.37916666666666665,
+        0.9111111111111111
+      ],
+      "template": "ui/stage505/spadej_chain_as_wine.png",
+      "max_distance": 0.082
+    },
+    "g505_spadej_chain_for_wine": {
+      "region": [
+        0.28541666666666665,
+        0.762962962962963,
+        0.37447916666666664,
+        0.8435185185185186
+      ],
+      "template": "ui/stage505/spadej_chain_for_wine.png",
+      "max_distance": 0.092
+    },
+    "g505_spadek_barbarian_as_wine": {
+      "region": [
+        0.17708333333333334,
+        0.7314814814814815,
+        0.2734375,
+        0.9064814814814814
+      ],
+      "template": "ui/stage505/spadek_barbarian_as_wine.png",
+      "max_distance": 0.082
+    },
+    "g505_spadek_barbarian_ready": {
+      "region": [
+        0.18125,
+        0.762962962962963,
+        0.2708333333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage505/spadek_barbarian_ready.png",
+      "max_distance": 0.092
+    },
+    "g505_wansha_arrows_response": {
+      "region": [
+        0.3140625,
+        0.7157407407407408,
+        0.6479166666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage505/wansha_arrows_response.png",
+      "max_distance": 0.078
+    },
+    "g505_yanliang_confirmed_target": {
+      "region": [
+        0.8510416666666667,
+        0.4351851851851852,
+        0.9989583333333333,
+        0.549074074074074
+      ],
+      "template": "ui/stage505/yanliang_confirmed_target.png",
+      "max_distance": 0.115
+    },
+    "g505_yanliang_dead": {
+      "region": [
+        0.8817708333333333,
+        0.25,
+        0.9609375,
+        0.48703703703703705
+      ],
+      "template": "ui/stage505/yanliang_dead.png",
+      "max_distance": 0.082
+    },
+    "g505_yanliang_rescue": {
+      "region": [
+        0.33177083333333335,
+        0.7157407407407408,
+        0.6671875,
+        0.7472222222222222
+      ],
+      "template": "ui/stage505/yanliang_rescue.png",
+      "max_distance": 0.078
+    },
+    "g505_yanliang_selected_for_chain": {
+      "region": [
+        0.8510416666666667,
+        0.4398148148148148,
+        0.9973958333333334,
+        0.549074074074074
+      ],
+      "template": "ui/stage505/yanliang_selected_for_chain.png",
+      "max_distance": 0.112
+    },
+    "g505_yuanshao_arrows_native_step2_0231": {
+      "region": [
+        0.42552083333333335,
+        0.39814814814814814,
+        0.503125,
+        0.5833333333333334
+      ],
+      "template": "ui/stage505/g505_yuanshao_arrows_native_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g505_yuanshao_arrows_on_board": {
+      "region": [
+        0.41041666666666665,
+        0.40925925925925927,
+        0.5015625,
+        0.5444444444444444
+      ],
+      "template": "ui/stage505/yuanshao_arrows_on_board.png",
+      "max_distance": 0.082
+    },
+    "g505_yuanshu_can_chain": {
+      "region": [
+        0.43385416666666665,
+        0.05462962962962963,
+        0.4765625,
+        0.14814814814814814
+      ],
+      "template": "ui/stage505/yuanshu_can_chain.png",
+      "max_distance": 0.082
+    },
+    "g505_yuanshu_dying": {
+      "region": [
+        0.4796875,
+        0.09351851851851851,
+        0.5203125,
+        0.23981481481481481
+      ],
+      "template": "ui/stage505/yuanshu_dying.png",
+      "max_distance": 0.14
+    },
+    "g505_yuanshu_rescue": {
+      "region": [
+        0.33177083333333335,
+        0.7157407407407408,
+        0.6609375,
+        0.7472222222222222
+      ],
+      "template": "ui/stage505/yuanshu_rescue.png",
+      "max_distance": 0.078
+    },
+    "g505_yuanshu_selected_for_chain": {
+      "region": [
+        0.428125,
+        0.23425925925925925,
+        0.5703125,
+        0.3388888888888889
+      ],
+      "template": "ui/stage505/yuanshu_selected_for_chain.png",
+      "max_distance": 0.112
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "谋袁绍万箭时取消出闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g505_wansha_arrows_response",
+        "g505_yuanshao_arrows_on_board",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g505_dongzhuo_dying",
+          "g505_dongzhuo_asks_for_wine"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g505_dongzhuo_dying_step2_0231",
+          "g505_dongzhuo_asks_for_wine_step2_0231",
+          "g505_jiuchi_button",
+          "g505_yuanshao_arrows_native_step2_0231"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "本方濒死时发动酒池",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g505_jiuchi_button",
+      "expect": [
+        "battle_disabled_confirm",
+        "g505_dongzhuo_dying",
+        "g505_dongzhuo_asks_for_wine",
+        "g505_jiuchi_button"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g505_dongzhuo_dying_step2_0231",
+          "g505_dongzhuo_asks_for_wine_step2_0231",
+          "g505_jiuchi_button",
+          "g505_yuanshao_arrows_native_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "选择黑桃K南蛮入侵当酒自救",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.22552083333333334,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g505_jiuchi_highlighted",
+        "g505_dongzhuo_dying",
+        "g505_spadek_barbarian_ready"
+      ]
+    },
+    {
+      "label": "确认酒池自救，保留雷杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g505_spadek_barbarian_as_wine",
+        "g505_dongzhuo_dying"
+      ]
+    },
+    {
+      "label": "自动暴虐和闪电结算后，在出牌阶段再次发动酒池",
+      "timeout": 40,
+      "settle": 0.12,
+      "tap": "g505_jiuchi_in_own_turn",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g505_club10_chain_kept",
+        "g505_jiuchi_in_own_turn"
+      ]
+    },
+    {
+      "label": "选择第三槽黑桃J铁索转酒，留下梅花10铁索",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.32916666666666666,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g505_jiuchi_highlighted_for_chain",
+        "g505_spadej_chain_for_wine"
+      ]
+    },
+    {
+      "label": "确定喝酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g505_spadej_chain_as_wine"
+      ]
+    },
+    {
+      "label": "选梅花10铁索连环",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.22552083333333334,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g505_club10_chain_ready"
+      ]
+    },
+    {
+      "label": "铁索先选正上方界袁术",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4984375,
+        0.17685185185185184
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g505_club10_chain_raised",
+        "g505_yuanshu_can_chain"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g505_club10_chain_raised_with_yuanshu",
+          "g505_yuanshu_selected_for_chain"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索再选右侧界颜良文丑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9244791666666666,
+        0.35648148148148145
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g505_club10_chain_raised_with_yuanshu",
+        "g505_yuanshu_selected_for_chain"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g505_club10_chain_raised_with_two",
+          "g505_yuanshu_selected_for_chain",
+          "g505_yanliang_selected_for_chain"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认铁索只横置界袁术、界颜良文丑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g505_club10_chain_raised_with_two",
+        "g505_yuanshu_selected_for_chain",
+        "g505_yanliang_selected_for_chain"
+      ]
+    },
+    {
+      "label": "选择黑桃4雷杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.12135416666666667,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g505_spade4_thunder_slash_ready"
+      ]
+    },
+    {
+      "label": "雷杀指向右侧横置的界颜良文丑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9244791666666666,
+        0.35648148148148145
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g505_spade4_thunder_slash_raised",
+        "g505_chained_yanliang_target"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g505_spade4_thunder_slash_confirm",
+          "g505_yanliang_confirmed_target"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认酒雷杀打界颜良文丑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g505_spade4_thunder_slash_confirm",
+        "g505_yanliang_confirmed_target"
+      ]
+    },
+    {
+      "label": "第一次求桃时取消救界颜良文丑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g505_yanliang_rescue",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g505_yuanshu_rescue",
+          "g505_yanliang_dead",
+          "g505_yuanshu_dying"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "传导后取消救界袁术",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g505_yuanshu_rescue",
+        "g505_yanliang_dead",
+        "g505_yuanshu_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

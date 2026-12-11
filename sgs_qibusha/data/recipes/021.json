@@ -1,0 +1,775 @@
+{
+  "stage": 21,
+  "title": "偷天换日",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fuQUBwESd/?p=1",
+  "locators": {
+    "s21_objective": {
+      "region": [
+        0.033854166666666664,
+        0.06944444444444445,
+        0.16041666666666668,
+        0.16203703703703703
+      ],
+      "template": "ui/stage21/s21_objective.png",
+      "max_distance": 0.082
+    },
+    "s21_qixi_button": {
+      "region": [
+        0.7744791666666667,
+        0.8675925925925926,
+        0.8427083333333333,
+        0.9212962962962963
+      ],
+      "template": "ui/stage21/s21_qixi_button.png",
+      "max_distance": 0.09
+    },
+    "s21_qixi_prompt": {
+      "region": [
+        0.296875,
+        0.7129629629629629,
+        0.690625,
+        0.7481481481481481
+      ],
+      "template": "ui/stage21/s21_qixi_prompt.png",
+      "max_distance": 0.105
+    },
+    "s21_yu_name": {
+      "region": [
+        0.5796875,
+        0.06388888888888888,
+        0.6036458333333333,
+        0.1388888888888889
+      ],
+      "template": "ui/stage21/s21_yu_name.png",
+      "max_distance": 0.115
+    },
+    "s21_yue_name": {
+      "region": [
+        0.2942708333333333,
+        0.06296296296296296,
+        0.3171875,
+        0.17592592592592593
+      ],
+      "template": "ui/stage21/s21_yue_name.png",
+      "max_distance": 0.117
+    },
+    "s21_dismantle_popup": {
+      "region": [
+        0.42291666666666666,
+        0.15648148148148147,
+        0.5817708333333333,
+        0.21296296296296297
+      ],
+      "template": "ui/stage21/s21_dismantle_popup.png",
+      "max_distance": 0.092
+    },
+    "s21_yu_armor_spade2": {
+      "region": [
+        0.23385416666666667,
+        0.5148148148148148,
+        0.3171875,
+        0.5907407407407408
+      ],
+      "template": "ui/stage21/s21_yu_armor_spade2.png",
+      "max_distance": 0.077
+    },
+    "s21_yu_horse_spade_k": {
+      "region": [
+        0.440625,
+        0.5157407407407407,
+        0.5208333333333334,
+        0.5888888888888889
+      ],
+      "template": "ui/stage21/s21_yu_horse_spade_k.png",
+      "max_distance": 0.079
+    },
+    "s21_yue_dodge_diamond2": {
+      "region": [
+        0.13229166666666667,
+        0.25925925925925924,
+        0.21354166666666666,
+        0.33611111111111114
+      ],
+      "template": "ui/stage21/s21_yue_dodge_diamond2.png",
+      "max_distance": 0.076
+    },
+    "s21_qinglong_equipped": {
+      "region": [
+        0.8963541666666667,
+        0.887962962962963,
+        0.9848958333333333,
+        0.9194444444444444
+      ],
+      "template": "ui/stage21/s21_qinglong_equipped.png",
+      "max_distance": 0.095
+    },
+    "s21_qinglong_removed": {
+      "region": [
+        0.896875,
+        0.887962962962963,
+        0.9854166666666667,
+        0.9194444444444444
+      ],
+      "template": "ui/stage21/s21_qinglong_removed.png",
+      "max_distance": 0.091
+    },
+    "s21_blade_equipped": {
+      "region": [
+        0.8958333333333334,
+        0.887962962962963,
+        0.984375,
+        0.9194444444444444
+      ],
+      "template": "ui/stage21/s21_blade_equipped.png",
+      "max_distance": 0.095
+    },
+    "s21_borrow_prompt": {
+      "region": [
+        0.20104166666666667,
+        0.712037037037037,
+        0.4427083333333333,
+        0.7490740740740741
+      ],
+      "template": "ui/stage21/s21_borrow_prompt.png",
+      "max_distance": 0.105
+    },
+    "s21_yue_empty": {
+      "region": [
+        0.28958333333333336,
+        0.29444444444444445,
+        0.3177083333333333,
+        0.337037037037037
+      ],
+      "template": "ui/stage21/s21_yue_empty.png",
+      "max_distance": 0.073
+    },
+    "s21_yu_empty": {
+      "region": [
+        0.5770833333333333,
+        0.29444444444444445,
+        0.6067708333333334,
+        0.337037037037037
+      ],
+      "template": "ui/stage21/s21_yu_empty.png",
+      "max_distance": 0.073
+    },
+    "s21_yu_alive": {
+      "region": [
+        0.5838541666666667,
+        0.2064814814814815,
+        0.5979166666666667,
+        0.2898148148148148
+      ],
+      "template": "ui/stage21/s21_yu_alive.png",
+      "max_distance": 0.083
+    },
+    "s21_yu_blade_ready": {
+      "region": [
+        0.6057291666666667,
+        0.23425925925925925,
+        0.6947916666666667,
+        0.2712962962962963
+      ],
+      "template": "ui/stage21/s21_yu_blade_ready.png",
+      "max_distance": 0.095
+    },
+    "s21_yue_dying_text": {
+      "region": [
+        0.3385416666666667,
+        0.7129629629629629,
+        0.6223958333333334,
+        0.7490740740740741
+      ],
+      "template": "ui/stage21/s21_yue_dying_text.png",
+      "max_distance": 0.105
+    },
+    "s21_yue_help": {
+      "region": [
+        0.34375,
+        0.1037037037037037,
+        0.37083333333333335,
+        0.20277777777777778
+      ],
+      "template": "ui/stage21/s21_yue_help.png",
+      "max_distance": 0.1
+    },
+    "s21_cancel_rescue": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage21/s21_cancel_rescue.png",
+      "max_distance": 0.1
+    },
+    "s21_hand_5": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage21/s21_hand_5.png",
+      "max_distance": 0.053
+    },
+    "s21_hand_4": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage21/s21_hand_4.png",
+      "max_distance": 0.053
+    },
+    "s21_hand_3": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage21/s21_hand_3.png",
+      "max_distance": 0.053
+    },
+    "s21_hand_2": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage21/s21_hand_2.png",
+      "max_distance": 0.053
+    },
+    "s21_hand_1": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage21/s21_hand_1.png",
+      "max_distance": 0.053
+    },
+    "s21_yue_two_health": {
+      "region": [
+        0.29739583333333336,
+        0.18796296296296297,
+        0.3104166666666667,
+        0.29444444444444445
+      ],
+      "template": "ui/stage21/s21_yue_two_health.png",
+      "max_distance": 0.072
+    },
+    "s21_yu_hand_club5": {
+      "region": [
+        0.12916666666666668,
+        0.25555555555555554,
+        0.21458333333333332,
+        0.32407407407407407
+      ],
+      "template": "ui/stage21/s21_yu_hand_club5.png",
+      "max_distance": 0.065
+    },
+    "s21_yu_armor_removed": {
+      "region": [
+        0.2484375,
+        0.5138888888888888,
+        0.31145833333333334,
+        0.6398148148148148
+      ],
+      "template": "ui/stage21/s21_yu_armor_removed.png",
+      "max_distance": 0.069
+    },
+    "s21_yu_unselected": {
+      "region": [
+        0.5645833333333333,
+        0.12037037037037036,
+        0.5822916666666667,
+        0.2074074074074074
+      ],
+      "template": "ui/stage21/s21_yu_unselected.png",
+      "max_distance": 0.089
+    },
+    "s21_slash4_ready": {
+      "hand_template": "ui/stage21/s21_slash4_label.png",
+      "hand_state": "ready"
+    },
+    "s21_slash4_raised": {
+      "hand_template": "ui/stage21/s21_slash4_label.png",
+      "hand_state": "raised"
+    },
+    "s21_loan_k_ready": {
+      "hand_template": "ui/stage21/s21_loan_k_label.png",
+      "hand_state": "ready"
+    },
+    "s21_loan_k_raised": {
+      "hand_template": "ui/stage21/s21_loan_k_label.png",
+      "hand_state": "raised"
+    },
+    "s21_qinglong_ready": {
+      "hand_template": "ui/stage21/s21_qinglong_label.png",
+      "hand_state": "ready"
+    },
+    "s21_qinglong_raised": {
+      "hand_template": "ui/stage21/s21_qinglong_label.png",
+      "hand_state": "raised"
+    },
+    "s21_yu_selected": {
+      "region": [
+        0.565625,
+        0.12962962962962962,
+        0.58125,
+        0.20833333333333334
+      ],
+      "selected_glow": 0.08
+    },
+    "s21_yue_selected": {
+      "region": [
+        0.28072916666666664,
+        0.13148148148148148,
+        0.29739583333333336,
+        0.2074074074074074
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "第21关 · 发动奇袭准备转换梅花4杀",
+      "tap": [
+        0.8083333333333333,
+        0.8907407407407407
+      ],
+      "expect": [
+        "s21_objective",
+        "battle_idle",
+        "s21_qixi_button",
+        "s21_hand_5",
+        "s21_slash4_ready"
+      ],
+      "timeout": 16,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 奇袭选择梅花4杀",
+      "tap": "s21_slash4_ready",
+      "expect": [
+        "s21_objective",
+        "s21_qixi_prompt",
+        "battle_disabled_confirm",
+        "s21_slash4_ready"
+      ],
+      "timeout": 8,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 奇袭转过拆指定虞翻",
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s21_objective",
+        "s21_qixi_prompt",
+        "battle_disabled_confirm",
+        "s21_slash4_raised",
+        "s21_yu_name"
+      ],
+      "timeout": 8,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 确认奇袭转过拆",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s21_objective",
+        "battle_active_confirm",
+        "s21_slash4_raised",
+        "s21_yu_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.64,
+      "auxiliary": [
+        "s21_qixi_prompt"
+      ]
+    },
+    {
+      "label": "第21关 · 拆除虞翻面板里的黑桃2八卦阵",
+      "tap": [
+        0.27760416666666665,
+        0.6157407407407407
+      ],
+      "expect": [
+        "s21_objective",
+        "s21_dismantle_popup",
+        "s21_yu_armor_spade2",
+        "s21_yu_hand_club5"
+      ],
+      "timeout": 13,
+      "settle": 0.8
+    },
+    {
+      "label": "第21关 · 发动奇袭准备转换已装备的黑桃5青龙偃月刀",
+      "tap": [
+        0.8083333333333333,
+        0.8907407407407407
+      ],
+      "expect": [
+        "s21_objective",
+        "battle_idle",
+        "s21_qixi_button",
+        "s21_hand_4",
+        "s21_qinglong_equipped"
+      ],
+      "timeout": 16,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 奇袭选择已装备的黑桃5青龙偃月刀",
+      "tap": "s21_qinglong_ready",
+      "expect": [
+        "s21_objective",
+        "s21_qixi_prompt",
+        "battle_disabled_confirm",
+        "s21_qinglong_ready",
+        "s21_hand_4"
+      ],
+      "timeout": 8,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 奇袭转过拆指定虞翻",
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s21_objective",
+        "s21_qixi_prompt",
+        "battle_disabled_confirm",
+        "s21_qinglong_raised",
+        "s21_yu_name"
+      ],
+      "timeout": 8,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 确认奇袭转过拆",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s21_objective",
+        "battle_active_confirm",
+        "s21_qinglong_raised",
+        "s21_yu_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.64,
+      "auxiliary": [
+        "s21_qixi_prompt"
+      ]
+    },
+    {
+      "label": "第21关 · 拆除虞翻面板里的黑桃K大宛",
+      "tap": [
+        0.484375,
+        0.6157407407407407
+      ],
+      "expect": [
+        "s21_objective",
+        "s21_dismantle_popup",
+        "s21_yu_horse_spade_k",
+        "s21_yu_hand_club5",
+        "s21_yu_armor_removed"
+      ],
+      "timeout": 13,
+      "settle": 0.8
+    },
+    {
+      "label": "第21关 · 发动奇袭准备转换梅花3杀",
+      "tap": [
+        0.8083333333333333,
+        0.8907407407407407
+      ],
+      "expect": [
+        "s21_objective",
+        "battle_idle",
+        "s21_qixi_button",
+        "s21_hand_4",
+        "s21_qinglong_removed"
+      ],
+      "timeout": 16,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 奇袭选择梅花3杀",
+      "tap": "card_slash_club_3_ready",
+      "expect": [
+        "s21_objective",
+        "s21_qixi_prompt",
+        "battle_disabled_confirm",
+        "card_slash_club_3_ready",
+        "s21_hand_4",
+        "s21_qinglong_removed"
+      ],
+      "timeout": 8,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 奇袭转过拆指定界黄月英",
+      "tap": [
+        0.3567708333333333,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s21_objective",
+        "s21_qixi_prompt",
+        "battle_disabled_confirm",
+        "card_slash_club_3_raised",
+        "s21_yue_name"
+      ],
+      "timeout": 8,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 确认奇袭转过拆",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s21_objective",
+        "battle_active_confirm",
+        "card_slash_club_3_raised",
+        "s21_yue_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.64,
+      "auxiliary": [
+        "s21_qixi_prompt"
+      ]
+    },
+    {
+      "label": "第21关 · 拆除界黄月英面板里的方块2闪",
+      "tap": [
+        0.17447916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "s21_objective",
+        "s21_dismantle_popup",
+        "s21_yue_dodge_diamond2"
+      ],
+      "timeout": 13,
+      "settle": 0.8
+    },
+    {
+      "label": "第21关 · 选择梅花Q借刀杀人",
+      "tap": "card_borrow_club_q_ready",
+      "expect": [
+        "s21_objective",
+        "battle_idle",
+        "card_borrow_club_q_ready",
+        "s21_yue_empty",
+        "s21_hand_3"
+      ],
+      "timeout": 18,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 借刀第一目标虞翻",
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s21_objective",
+        "battle_disabled_confirm",
+        "s21_borrow_prompt",
+        "card_borrow_club_q_raised",
+        "s21_yu_name",
+        "s21_yu_unselected"
+      ],
+      "timeout": 8,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 借刀第二目标界黄月英",
+      "tap": [
+        0.3567708333333333,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s21_objective",
+        "battle_disabled_confirm",
+        "s21_borrow_prompt",
+        "card_borrow_club_q_raised",
+        "s21_yu_selected",
+        "s21_yue_name"
+      ],
+      "timeout": 8,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 借刀双目标亮框后确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s21_objective",
+        "battle_active_confirm",
+        "s21_borrow_prompt",
+        "card_borrow_club_q_raised",
+        "s21_yu_selected",
+        "s21_yue_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.78
+    },
+    {
+      "label": "第21关 · 选择梅花K借刀杀人",
+      "tap": "s21_loan_k_ready",
+      "expect": [
+        "s21_objective",
+        "battle_idle",
+        "s21_loan_k_ready",
+        "s21_yue_empty",
+        "s21_hand_2",
+        "s21_yu_empty",
+        "s21_yu_blade_ready",
+        "s21_yue_two_health"
+      ],
+      "timeout": 25,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 借刀第一目标虞翻",
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s21_objective",
+        "battle_disabled_confirm",
+        "s21_borrow_prompt",
+        "s21_loan_k_raised",
+        "s21_yu_name",
+        "s21_yu_unselected"
+      ],
+      "timeout": 8,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 借刀第二目标界黄月英",
+      "tap": [
+        0.3567708333333333,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s21_objective",
+        "battle_disabled_confirm",
+        "s21_borrow_prompt",
+        "s21_loan_k_raised",
+        "s21_yu_selected",
+        "s21_yue_name"
+      ],
+      "timeout": 8,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 借刀双目标亮框后确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s21_objective",
+        "battle_active_confirm",
+        "s21_borrow_prompt",
+        "s21_loan_k_raised",
+        "s21_yu_selected",
+        "s21_yue_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.78
+    },
+    {
+      "label": "第21关 · 收到虞翻的黑桃A古锭刀后选择装备",
+      "tap": "card_ancient_blade_spade_a_ready",
+      "expect": [
+        "s21_objective",
+        "battle_idle",
+        "card_ancient_blade_spade_a_ready",
+        "card_slash_club_2_ready"
+      ],
+      "timeout": 18,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 确认装备古锭刀",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s21_objective",
+        "battle_active_confirm",
+        "card_ancient_blade_spade_a_raised"
+      ],
+      "timeout": 8,
+      "settle": 0.72
+    },
+    {
+      "label": "第21关 · 以最后一张梅花2杀发动攻击",
+      "tap": "card_slash_club_2_ready",
+      "expect": [
+        "s21_objective",
+        "battle_idle",
+        "s21_blade_equipped",
+        "s21_yue_empty",
+        "s21_hand_1",
+        "card_slash_club_2_ready",
+        "s21_yue_two_health"
+      ],
+      "timeout": 25,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 梅花2杀指定界黄月英",
+      "tap": [
+        0.3567708333333333,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s21_objective",
+        "battle_disabled_confirm",
+        "s21_yue_name",
+        "card_slash_club_2_raised"
+      ],
+      "timeout": 8,
+      "settle": 0.36
+    },
+    {
+      "label": "第21关 · 确定梅花2杀攻击界黄月英",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s21_objective",
+        "battle_active_confirm",
+        "s21_yue_selected",
+        "card_slash_club_2_raised",
+        "s21_yue_empty"
+      ],
+      "timeout": 8,
+      "settle": 0.85
+    },
+    {
+      "label": "第21关 · 界黄月英最后求桃时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s21_objective",
+        "s21_yue_dying_text",
+        "s21_yue_help",
+        "s21_yu_alive",
+        "s21_cancel_rescue",
+        "battle_disabled_confirm"
+      ],
+      "timeout": 24,
+      "settle": 0.78
+    }
+  ]
+}

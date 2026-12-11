@@ -1,0 +1,1163 @@
+{
+  "stage": 82,
+  "title": "空盒遗恨",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1beXsBDEtr/?p=2",
+  "locators": {
+    "g82_after_2_slots_empty": {
+      "region": [
+        0.275,
+        0.8148148148148148,
+        0.296875,
+        0.8416666666666667
+      ],
+      "max_brightness": 0.53
+    },
+    "g82_after_3_slots_empty": {
+      "region": [
+        0.3734375,
+        0.8148148148148148,
+        0.3953125,
+        0.8416666666666667
+      ],
+      "max_brightness": 0.53
+    },
+    "g82_all_2_slots_present": {
+      "region": [
+        0.17708333333333334,
+        0.8148148148148148,
+        0.19895833333333332,
+        0.8416666666666667
+      ],
+      "min_brightness": 0.53
+    },
+    "g82_all_3_slots_present": {
+      "region": [
+        0.275,
+        0.8148148148148148,
+        0.296875,
+        0.8416666666666667
+      ],
+      "min_brightness": 0.53
+    },
+    "g82_cao_hujia_asks_for_dodge": {
+      "region": [
+        0.4119791666666667,
+        0.7111111111111111,
+        0.5864583333333333,
+        0.7361111111111112
+      ],
+      "template": "ui/stage82/g82_cao_hujia_asks_for_dodge.png",
+      "max_distance": 0.094
+    },
+    "g82_cao_lord_defeated": {
+      "region": [
+        0.04375,
+        0.21666666666666667,
+        0.16770833333333332,
+        0.5231481481481481
+      ],
+      "template": "ui/stage82/g82_cao_lord_defeated.png",
+      "max_distance": 0.096
+    },
+    "g82_cao_native_dying_badge": {
+      "region": [
+        0.0953125,
+        0.2962962962962963,
+        0.13072916666666667,
+        0.39351851851851855
+      ],
+      "template": "ui/stage82/official_b3faffb976dfe49ae343ead6.png",
+      "max_distance": 0.081,
+      "reference_capture": {
+        "run": "20261202_224558_a88d88",
+        "frame": "23_decline_cao_rescue.png"
+      }
+    },
+    "g82_cao_no_hand_cards": {
+      "region": [
+        0.034375,
+        0.4888888888888889,
+        0.06666666666666667,
+        0.5314814814814814
+      ],
+      "template": "ui/stage82/g82_cao_no_hand_cards.png",
+      "max_distance": 0.087
+    },
+    "g82_cao_one_hand_card": {
+      "region": [
+        0.034375,
+        0.4888888888888889,
+        0.06666666666666667,
+        0.5314814814814814
+      ],
+      "template": "ui/stage82/g82_cao_one_hand_card.png",
+      "max_distance": 0.102
+    },
+    "g82_cao_selected": {
+      "region": [
+        0.030729166666666665,
+        0.5138888888888888,
+        0.18072916666666666,
+        0.5444444444444444
+      ],
+      "selected_glow": 0.037
+    },
+    "g82_cao_single_hand_spade_k": {
+      "region": [
+        0.1203125,
+        0.25833333333333336,
+        0.1984375,
+        0.34074074074074073
+      ],
+      "template": "ui/stage82/g82_cao_single_hand_spade_k.png",
+      "max_distance": 0.081
+    },
+    "g82_caocao_dying": {
+      "region": [
+        0.353125,
+        0.7101851851851851,
+        0.571875,
+        0.7351851851851852
+      ],
+      "template": "ui/stage82/g82_caocao_dying.png",
+      "max_distance": 0.095
+    },
+    "g82_diamond6_slash_on_table": {
+      "region": [
+        0.4588541666666667,
+        0.39814814814814814,
+        0.5375,
+        0.49166666666666664
+      ],
+      "template": "ui/stage82/official_ac87dbb1817e9c91d0880f10.png",
+      "max_distance": 0.097,
+      "reference_capture": {
+        "run": "20261202_224558_a88d88",
+        "frame": "23_decline_cao_rescue.png"
+      }
+    },
+    "g82_diamond9_wine_public": {
+      "region": [
+        0.45989583333333334,
+        0.3972222222222222,
+        0.5369791666666667,
+        0.48333333333333334
+      ],
+      "template": "ui/stage82/g82_diamond9_wine_public.png",
+      "max_distance": 0.106
+    },
+    "g82_drink_wine_prompt": {
+      "region": [
+        0.25,
+        0.7111111111111111,
+        0.7583333333333333,
+        0.7361111111111112
+      ],
+      "template": "ui/stage82/g82_drink_wine_prompt.png",
+      "max_distance": 0.111
+    },
+    "g82_duel_diamond_a_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.092
+    },
+    "g82_duel_diamond_a_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.092
+    },
+    "g82_duel_target_prompt": {
+      "region": [
+        0.2421875,
+        0.7111111111111111,
+        0.7625,
+        0.7361111111111112
+      ],
+      "template": "ui/stage82/g82_duel_target_prompt.png",
+      "max_distance": 0.11
+    },
+    "g82_first_nanman_spade_k_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage82/g82_first_nanman_spade_k_ready_reference_label.png",
+      "max_distance": 0.092
+    },
+    "g82_first_nanman_spade_k_ready": {
+      "region": [
+        0.0765625,
+        0.7648148148148148,
+        0.15104166666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage82/g82_first_nanman_spade_k_ready_native_0026.png",
+      "max_distance": 0.087
+    },
+    "g82_jieming_choose_for_draw": {
+      "region": [
+        0.28177083333333336,
+        0.7092592592592593,
+        0.7177083333333333,
+        0.7361111111111112
+      ],
+      "template": "ui/stage82/g82_jieming_choose_for_draw.png",
+      "max_distance": 0.108
+    },
+    "g82_jieming_hand_empty": {
+      "region": [
+        0.07864583333333333,
+        0.8148148148148148,
+        0.10052083333333334,
+        0.8416666666666667
+      ],
+      "max_brightness": 0.53
+    },
+    "g82_mvp_title": {
+      "region": [
+        0.5255208333333333,
+        0.22962962962962963,
+        0.8614583333333333,
+        0.40185185185185185
+      ],
+      "template": "ui/stage82/g82_mvp_title.png",
+      "max_distance": 0.111
+    },
+    "g82_peach_diamond_q_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage82/g82_peach_diamond_q_ready_reference_label.png",
+      "max_distance": 0.092
+    },
+    "g82_peach_diamond_q_selected": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage82/g82_peach_diamond_q_ready_reference_label.png",
+      "max_distance": 0.092
+    },
+    "g82_peach_self_prompt": {
+      "region": [
+        0.3671875,
+        0.7092592592592593,
+        0.6390625,
+        0.737037037037037
+      ],
+      "template": "ui/stage82/g82_peach_self_prompt.png",
+      "max_distance": 0.1
+    },
+    "g82_quhu_before_selection_title": {
+      "region": [
+        0.45677083333333335,
+        0.22407407407407406,
+        0.5588541666666667,
+        0.27685185185185185
+      ],
+      "template": "ui/stage82/g82_quhu_before_selection_title.png",
+      "max_distance": 0.089
+    },
+    "g82_quhu_compare_gray_confirm": {
+      "region": [
+        0.44166666666666665,
+        0.5666666666666667,
+        0.5567708333333333,
+        0.6333333333333333
+      ],
+      "template": "ui/stage82/g82_quhu_compare_gray_confirm.png",
+      "max_distance": 0.059
+    },
+    "g82_quhu_compare_green_confirm": {
+      "region": [
+        0.44166666666666665,
+        0.5824074074074074,
+        0.5567708333333333,
+        0.6537037037037037
+      ],
+      "template": "ui/stage82/g82_quhu_compare_green_confirm.png",
+      "max_distance": 0.063
+    },
+    "g82_quhu_own_club4_slashed": {
+      "region": [
+        0.39375,
+        0.30648148148148147,
+        0.484375,
+        0.41203703703703703
+      ],
+      "template": "ui/stage82/g82_quhu_own_club4_slashed.png",
+      "max_distance": 0.095
+    },
+    "g82_quhu_skill": {
+      "region": [
+        0.7729166666666667,
+        0.8351851851851851,
+        0.846875,
+        0.9018518518518519
+      ],
+      "template": "ui/stage82/g82_quhu_skill.png",
+      "max_distance": 0.091
+    },
+    "g82_quhu_skill_activated": {
+      "region": [
+        0.7729166666666667,
+        0.8351851851851851,
+        0.846875,
+        0.9018518518518519
+      ],
+      "template": "ui/stage82/g82_quhu_skill_activated.png",
+      "max_distance": 0.093
+    },
+    "g82_quhu_target_prompt": {
+      "region": [
+        0.2604166666666667,
+        0.7101851851851851,
+        0.7645833333333333,
+        0.7361111111111112
+      ],
+      "template": "ui/stage82/g82_quhu_target_prompt.png",
+      "max_distance": 0.11
+    },
+    "g82_quhu_with_selection_title": {
+      "region": [
+        0.45416666666666666,
+        0.2388888888888889,
+        0.559375,
+        0.2916666666666667
+      ],
+      "template": "ui/stage82/g82_quhu_with_selection_title.png",
+      "max_distance": 0.085
+    },
+    "g82_second_nanman_spade_k_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage82/g82_first_nanman_spade_k_ready_reference_label.png",
+      "max_distance": 0.092
+    },
+    "g82_second_nanman_spade_k_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage82/g82_first_nanman_spade_k_ready_reference_label.png",
+      "max_distance": 0.092
+    },
+    "g82_self_peach_diamondq_played": {
+      "region": [
+        0.46041666666666664,
+        0.3962962962962963,
+        0.5359375,
+        0.4935185185185185
+      ],
+      "template": "ui/stage82/g82_self_peach_diamondq_played.png",
+      "max_distance": 0.107
+    },
+    "g82_slash_club4_compare_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage82/g82_slash_club4_ready_reference_label.png",
+      "max_distance": 0.092
+    },
+    "g82_slash_club4_dimmed_during_quhu": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage82/g82_slash_club4_dimmed_during_quhu_reference_label.png",
+      "max_distance": 0.092
+    },
+    "g82_slash_club4_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage82/g82_slash_club4_ready_reference_label.png",
+      "max_distance": 0.092
+    },
+    "g82_slash_diamond6_in_second_slot": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.092
+    },
+    "g82_slash_diamond6_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.092
+    },
+    "g82_slot_1_of_2_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g82_slot_1_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g82_slot_2_of_2_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g82_slot_2_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g82_slot_3_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g82_snatch_caocao_prompt": {
+      "region": [
+        0.315625,
+        0.7111111111111111,
+        0.6942708333333333,
+        0.7361111111111112
+      ],
+      "template": "ui/stage82/g82_snatch_caocao_prompt.png",
+      "max_distance": 0.104
+    },
+    "g82_snatch_diamond3_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage82/g82_snatch_diamond3_ready_reference_label.png",
+      "max_distance": 0.092
+    },
+    "g82_snatch_diamond3_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage82/g82_snatch_diamond3_ready_reference_label.png",
+      "max_distance": 0.092
+    },
+    "g82_snatch_panel_title": {
+      "region": [
+        0.42291666666666666,
+        0.15833333333333333,
+        0.5947916666666667,
+        0.21203703703703702
+      ],
+      "template": "ui/stage82/g82_snatch_panel_title.png",
+      "max_distance": 0.085
+    },
+    "g82_use_nanman_prompt": {
+      "region": [
+        0.259375,
+        0.7111111111111111,
+        0.753125,
+        0.7361111111111112
+      ],
+      "template": "ui/stage82/g82_use_nanman_prompt.png",
+      "max_distance": 0.109
+    },
+    "g82_wine_diamond9_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_wine_diamond_9.png",
+      "max_distance": 0.092
+    },
+    "g82_wine_diamond9_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_wine_diamond_9.png",
+      "max_distance": 0.092
+    },
+    "g82_xunyu_selected": {
+      "region": [
+        0.8552083333333333,
+        0.75,
+        0.8692708333333333,
+        0.899074074074074
+      ],
+      "selected_glow": 0.045
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage82/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261202_224558_a88d88",
+        "frame": "23_decline_cao_rescue.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选择第一槽黑桃K南蛮入侵",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 3,
+        "slot": 1
+      },
+      "expect": [
+        "battle_idle",
+        "g82_all_3_slots_present",
+        "g82_after_3_slots_empty"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g82_first_nanman_spade_k_ready"
+        ]
+      ]
+    },
+    {
+      "label": "确定首次使用黑桃K南蛮入侵",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g82_slot_1_of_3_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g82_first_nanman_spade_k_raised",
+          "g82_use_nanman_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选择第二槽方块3顺手牵羊",
+      "timeout": 45,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 3,
+        "slot": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g82_all_3_slots_present",
+        "g82_after_3_slots_empty"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g82_snatch_diamond3_ready",
+          "g82_cao_one_hand_card"
+        ]
+      ]
+    },
+    {
+      "label": "顺手牵羊指定左侧曹操",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g82_slot_2_of_3_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g82_snatch_diamond3_raised",
+          "g82_snatch_caocao_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g82_snatch_diamond3_raised",
+          "g82_snatch_caocao_prompt",
+          "g82_cao_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g82_slot_2_of_3_raised",
+          "g82_cao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对曹操使用方块3顺手牵羊",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g82_slot_2_of_3_raised",
+        "g82_cao_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g82_snatch_diamond3_raised",
+          "g82_snatch_caocao_prompt",
+          "g82_cao_selected"
+        ]
+      ]
+    },
+    {
+      "label": "点曹操手牌行唯一一格，拿回黑桃K南蛮入侵",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.17395833333333333,
+        0.3675925925925926
+      ],
+      "expect": [
+        "g82_snatch_panel_title",
+        "g82_cao_single_hand_spade_k"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g82_second_nanman_spade_k_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第三槽刚取回的黑桃K南蛮入侵",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 3,
+        "slot": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g82_all_3_slots_present",
+        "g82_after_3_slots_empty"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g82_second_nanman_spade_k_ready"
+        ]
+      ]
+    },
+    {
+      "label": "确定再次使用黑桃K南蛮入侵，等曹操再发动奸雄",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g82_slot_3_of_3_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g82_second_nanman_spade_k_raised",
+          "g82_use_nanman_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选第二槽方块Q桃给自己回血",
+      "timeout": 45,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 2,
+        "slot": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g82_all_2_slots_present",
+        "g82_after_2_slots_empty"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g82_peach_diamond_q_ready",
+          "g82_cao_one_hand_card"
+        ]
+      ]
+    },
+    {
+      "label": "确定使用方块Q桃",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g82_slot_2_of_2_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g82_peach_diamond_q_selected",
+          "g82_peach_self_prompt",
+          "g82_cao_one_hand_card"
+        ]
+      ]
+    },
+    {
+      "label": "发动右下驱虎，核对自动选中的曹操",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": "g82_quhu_skill",
+      "expect": [
+        "battle_idle",
+        "g82_slash_club4_ready",
+        "g82_self_peach_diamondq_played",
+        "g82_quhu_skill"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g82_quhu_target_prompt",
+        "g82_quhu_skill_activated",
+        "g82_cao_selected",
+        "g82_slash_club4_dimmed_during_quhu"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "驱虎未自动选人时点左侧曹操",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g82_quhu_target_prompt",
+        "g82_quhu_skill_activated"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g82_quhu_skill_activated",
+          "g82_cao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认驱虎自动选择的左侧曹操",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g82_quhu_skill_activated",
+        "g82_cao_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g82_quhu_target_prompt",
+          "g82_quhu_skill_activated",
+          "g82_cao_selected",
+          "g82_slash_club4_dimmed_during_quhu"
+        ]
+      ]
+    },
+    {
+      "label": "选择唯一的梅花4杀参加拼点",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 1,
+        "slot": 1
+      },
+      "expect": [
+        "g82_quhu_before_selection_title",
+        "g82_quhu_compare_gray_confirm",
+        "g82_slash_club4_ready"
+      ],
+      "skip_if": [
+        "g82_quhu_with_selection_title",
+        "g82_quhu_compare_green_confirm",
+        "g82_quhu_own_club4_slashed",
+        "g82_slash_club4_compare_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认提交梅花4杀与曹操拼点",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": "g82_quhu_compare_green_confirm",
+      "expect": [
+        "g82_quhu_compare_green_confirm",
+        "g82_quhu_with_selection_title"
+      ],
+      "expect_any": [
+        [
+          "g82_quhu_with_selection_title",
+          "g82_quhu_compare_green_confirm",
+          "g82_quhu_own_club4_slashed",
+          "g82_slash_club4_compare_selected"
+        ]
+      ]
+    },
+    {
+      "label": "驱虎失利受伤后，节命选择右下自己荀彧",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "guide_jieming_choose"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g82_jieming_choose_for_draw"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g82_jieming_choose_for_draw",
+          "g82_xunyu_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g82_xunyu_selected",
+          "g82_jieming_hand_empty"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认节命给自己补三张手牌",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g82_xunyu_selected",
+        "g82_jieming_hand_empty"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g82_jieming_choose_for_draw",
+          "g82_xunyu_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择第一槽方块A决斗",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 3,
+        "slot": 1
+      },
+      "expect": [
+        "battle_idle",
+        "g82_all_3_slots_present",
+        "g82_after_3_slots_empty"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g82_duel_diamond_a_ready",
+          "g82_cao_no_hand_cards"
+        ]
+      ]
+    },
+    {
+      "label": "决斗指定左侧空手曹操",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g82_slot_1_of_3_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g82_duel_diamond_a_raised",
+          "g82_duel_target_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g82_duel_diamond_a_raised",
+          "g82_duel_target_prompt",
+          "g82_cao_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g82_slot_1_of_3_raised",
+          "g82_cao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块A决斗曹操",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g82_slot_1_of_3_raised",
+        "g82_cao_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g82_duel_diamond_a_raised",
+          "g82_duel_target_prompt",
+          "g82_cao_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择第一槽方块9酒",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "count": 2,
+        "slot": 1
+      },
+      "expect": [
+        "battle_idle",
+        "g82_all_2_slots_present",
+        "g82_after_2_slots_empty"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g82_wine_diamond9_ready",
+          "g82_slash_diamond6_in_second_slot"
+        ]
+      ]
+    },
+    {
+      "label": "确定饮用方块9酒",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g82_slot_1_of_2_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g82_wine_diamond9_raised",
+          "g82_drink_wine_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "把方块6杀从第一槽拖到左侧曹操",
+      "timeout": 15,
+      "settle": 0,
+      "swipe": {
+        "start": [
+          0.11979166666666667,
+          0.8740740740740741
+        ],
+        "end": [
+          0.109375,
+          0.3675925925925926
+        ],
+        "milliseconds": 350
+      },
+      "expect": [
+        "battle_idle",
+        "g82_diamond9_wine_public",
+        "g82_slash_diamond6_ready"
+      ]
+    },
+    {
+      "label": "护驾时取消代曹操出闪；若已进入曹操濒死则跳过",
+      "timeout": 15,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "g82_cao_hujia_asks_for_dodge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g82_cao_hujia_asks_for_dodge",
+          "g82_diamond6_slash_on_table"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g82_caocao_dying",
+          "g82_diamond6_slash_on_table"
+        ],
+        [
+          "guide_cancel",
+          "g82_caocao_dying"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g82_cao_native_dying_badge"
+        ],
+        [
+          "victory"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取消曹操求桃；已阵亡或出现胜利时跳过",
+      "timeout": 20,
+      "settle": 0.27,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g82_cao_native_dying_badge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g82_caocao_dying",
+          "g82_diamond6_slash_on_table"
+        ],
+        [
+          "guide_cancel",
+          "g82_caocao_dying"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g82_cao_lord_defeated"
+        ],
+        [
+          "g82_mvp_title"
+        ],
+        [
+          "victory"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

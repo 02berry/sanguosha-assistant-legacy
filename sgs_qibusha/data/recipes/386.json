@@ -1,0 +1,673 @@
+{
+  "stage": 386,
+  "title": "巾帼不让须眉",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1JcGP6GEhu/?p=1",
+  "locators": {
+    "g386_diamond7_slash_ready": {
+      "template": "ui/stage386/g386_diamond7_slash_ready.png",
+      "region": [
+        0.171875,
+        0.762962962962963,
+        0.23333333333333334,
+        0.8083333333333333
+      ],
+      "max_distance": 0.095
+    },
+    "g386_lubuyu_ready_target": {
+      "template": "ui/stage386/g386_lubuyu_ready_target.png",
+      "region": [
+        0.309375,
+        0.05185185185185185,
+        0.4114583333333333,
+        0.27037037037037037
+      ],
+      "max_distance": 0.13
+    },
+    "g386_黑桃K_ready": {
+      "template": "ui/stage386/g386_黑桃K_ready.png",
+      "region": [
+        0.26927083333333335,
+        0.762962962962963,
+        0.3302083333333333,
+        0.8083333333333333
+      ],
+      "max_distance": 0.095
+    },
+    "g386_黑桃K_selected": {
+      "template": "ui/stage386/g386_黑桃K_selected.png",
+      "region": [
+        0.26927083333333335,
+        0.7435185185185185,
+        0.3302083333333333,
+        0.7898148148148149
+      ],
+      "max_distance": 0.095
+    },
+    "g386_黑桃K_nanman_play_prompt": {
+      "template": "ui/stage386/g386_黑桃K_nanman_play_prompt.png",
+      "region": [
+        0.28125,
+        0.7148148148148148,
+        0.7078125,
+        0.7398148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g386_梅花7_ready": {
+      "template": "ui/stage386/g386_梅花7_ready.png",
+      "region": [
+        0.1734375,
+        0.762962962962963,
+        0.234375,
+        0.8083333333333333
+      ],
+      "max_distance": 0.095
+    },
+    "g386_梅花7_selected": {
+      "template": "ui/stage386/g386_梅花7_selected.png",
+      "region": [
+        0.1734375,
+        0.7435185185185185,
+        0.234375,
+        0.7898148148148149
+      ],
+      "max_distance": 0.095
+    },
+    "g386_梅花7_nanman_play_prompt": {
+      "template": "ui/stage386/g386_梅花7_nanman_play_prompt.png",
+      "region": [
+        0.28125,
+        0.7148148148148148,
+        0.7078125,
+        0.7398148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g386_diamond3_steal_ready": {
+      "template": "ui/stage386/g386_diamond3_steal_ready.png",
+      "region": [
+        0.075,
+        0.762962962962963,
+        0.1359375,
+        0.8083333333333333
+      ],
+      "max_distance": 0.095
+    },
+    "g386_zhu_rong_right_ally": {
+      "template": "ui/stage386/g386_zhu_rong_right_ally.png",
+      "region": [
+        0.8786458333333333,
+        0.22962962962962963,
+        0.9817708333333334,
+        0.4148148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g386_steal_panel_title": {
+      "template": "ui/stage386/g386_steal_panel_title.png",
+      "region": [
+        0.421875,
+        0.14629629629629629,
+        0.6046875,
+        0.22037037037037038
+      ],
+      "max_distance": 0.105
+    },
+    "g386_steal_club7_nanman_second_slot": {
+      "template": "ui/stage386/g386_steal_club7_nanman_second_slot.png",
+      "region": [
+        0.23072916666666668,
+        0.2518518518518518,
+        0.32083333333333336,
+        0.4583333333333333
+      ],
+      "max_distance": 0.1
+    },
+    "g386_取回的梅花7_ready": {
+      "template": "ui/stage386/g386_取回的梅花7_ready.png",
+      "region": [
+        0.171875,
+        0.762962962962963,
+        0.23333333333333334,
+        0.8083333333333333
+      ],
+      "max_distance": 0.095
+    },
+    "g386_取回的梅花7_selected": {
+      "template": "ui/stage386/g386_取回的梅花7_selected.png",
+      "region": [
+        0.171875,
+        0.7435185185185185,
+        0.23333333333333334,
+        0.7898148148148149
+      ],
+      "max_distance": 0.095
+    },
+    "g386_取回的梅花7_nanman_play_prompt": {
+      "template": "ui/stage386/g386_取回的梅花7_nanman_play_prompt.png",
+      "region": [
+        0.28125,
+        0.7148148148148148,
+        0.7078125,
+        0.7398148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g386_lijian_button_ready": {
+      "template": "ui/stage386/g386_lijian_button_ready.png",
+      "region": [
+        0.7583333333333333,
+        0.8231481481481482,
+        0.8520833333333333,
+        0.9101851851851852
+      ],
+      "max_distance": 0.11
+    },
+    "g386_lijian_material_and_targets_prompt": {
+      "template": "ui/stage386/g386_lijian_material_and_targets_prompt.png",
+      "region": [
+        0.2671875,
+        0.7148148148148148,
+        0.7208333333333333,
+        0.7398148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g386_diamond2_jink_ready": {
+      "template": "ui/stage386/g386_diamond2_jink_ready.png",
+      "region": [
+        0.07395833333333333,
+        0.762962962962963,
+        0.134375,
+        0.8083333333333333
+      ],
+      "max_distance": 0.095
+    },
+    "g386_diamond2_jink_selected": {
+      "template": "ui/stage386/g386_diamond2_jink_selected.png",
+      "region": [
+        0.07395833333333333,
+        0.7435185185185185,
+        0.134375,
+        0.7898148148148149
+      ],
+      "max_distance": 0.095
+    },
+    "g386_lubuyu_lijian_first_border": {
+      "template": "ui/stage386/g386_lubuyu_lijian_first_border.png",
+      "region": [
+        0.3151041666666667,
+        0.31851851851851853,
+        0.4171875,
+        0.35185185185185186
+      ],
+      "max_distance": 0.13
+    },
+    "g386_dongzhuo_lijian_second_border": {
+      "template": "ui/stage386/g386_dongzhuo_lijian_second_border.png",
+      "region": [
+        0.1453125,
+        0.3814814814814815,
+        0.2484375,
+        0.4148148148148148
+      ],
+      "max_distance": 0.12
+    },
+    "g386_no_remaining_hand_after_lijian": {
+      "template": "ui/stage386/g386_no_remaining_hand_after_lijian.png",
+      "region": [
+        0.08541666666666667,
+        0.7814814814814814,
+        0.21458333333333332,
+        0.8870370370370371
+      ],
+      "max_distance": 0.085
+    },
+    "g386_zhu_rong_nanman_response": {
+      "template": "ui/stage386/g386_zhu_rong_nanman_response.png",
+      "region": [
+        0.3375,
+        0.7148148148148148,
+        0.6666666666666666,
+        0.7398148148148148
+      ],
+      "max_distance": 0.14
+    },
+    "g386_diamond8_slash_automatically_raised": {
+      "template": "ui/stage386/g386_diamond8_slash_automatically_raised.png",
+      "region": [
+        0.075,
+        0.7435185185185185,
+        0.1359375,
+        0.7898148148148149
+      ],
+      "max_distance": 0.095
+    },
+    "g386_heartq_jink_remaining": {
+      "template": "ui/stage386/g386_heartq_jink_remaining.png",
+      "region": [
+        0.17083333333333334,
+        0.762962962962963,
+        0.23177083333333334,
+        0.8083333333333333
+      ],
+      "max_distance": 0.095
+    },
+    "g386_lubuyu_ready_target_step2_0231": {
+      "region": [
+        0.29322916666666665,
+        0.028703703703703703,
+        0.4171875,
+        0.2962962962962963
+      ],
+      "template": "ui/stage386/g386_lubuyu_ready_target_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g386_official_club7_nanman_ready": {
+      "region": [
+        0.1734375,
+        0.7648148148148148,
+        0.26458333333333334,
+        0.837037037037037
+      ],
+      "template": "ui/stage386/g386_official_club7_nanman_ready.png",
+      "max_distance": 0.083
+    },
+    "g386_official_biyue": {
+      "region": [
+        0.37552083333333336,
+        0.7129629629629629,
+        0.6375,
+        0.7453703703703703
+      ],
+      "template": "ui/stage386/g386_official_biyue.png",
+      "max_distance": 0.085
+    },
+    "g386_official_end_phase": {
+      "region": [
+        0.004166666666666667,
+        0.6037037037037037,
+        0.0765625,
+        0.6583333333333333
+      ],
+      "template": "ui/stage386/g386_official_end_phase.png",
+      "max_distance": 0.085
+    },
+    "g386_official_dong_dying": {
+      "region": [
+        0.17135416666666667,
+        0.17685185185185184,
+        0.2125,
+        0.2898148148148148
+      ],
+      "template": "ui/stage386/g386_official_dong_dying.png",
+      "max_distance": 0.08
+    },
+    "g386_official_lubu_dying": {
+      "region": [
+        0.3375,
+        0.1037037037037037,
+        0.3770833333333333,
+        0.24722222222222223
+      ],
+      "template": "ui/stage386/g386_official_lubu_dying.png",
+      "max_distance": 0.08
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "先拖方块7杀到虎方界吕布",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g386_diamond7_slash_ready",
+        "g386_lubuyu_ready_target"
+      ],
+      "settle": 0.12,
+      "timeout": 19,
+      "swipe": {
+        "start": [
+          0.21458333333333332,
+          0.8666666666666667
+        ],
+        "end": [
+          0.34791666666666665,
+          0.1685185185185185
+        ],
+        "milliseconds": 270
+      },
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g386_diamond7_slash_ready",
+          "g386_lubuyu_ready_target_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "确认雌雄双股剑并获得方块2闪",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 0,
+      "timeout": 19,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择黑桃K南蛮入侵",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g386_黑桃K_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 19,
+      "tap": "g386_黑桃K_ready",
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g386_黑桃K_nanman_play_prompt",
+          "g386_黑桃K_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用黑桃K南蛮入侵",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 0,
+      "timeout": 19,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择梅花7南蛮入侵",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g386_梅花7_ready",
+        "g386_official_club7_nanman_ready"
+      ],
+      "settle": 0,
+      "timeout": 19,
+      "tap": "g386_official_club7_nanman_ready",
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g386_official_club7_nanman_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g386_梅花7_nanman_play_prompt",
+          "g386_梅花7_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用梅花7南蛮入侵",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 0,
+      "timeout": 19,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "拖方块3顺手牵羊到最右界祝融",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g386_diamond3_steal_ready",
+        "g386_zhu_rong_right_ally"
+      ],
+      "settle": 0.12,
+      "timeout": 19,
+      "swipe": {
+        "start": [
+          0.121875,
+          0.8731481481481481
+        ],
+        "end": [
+          0.921875,
+          0.3685185185185185
+        ],
+        "milliseconds": 270
+      }
+    },
+    {
+      "label": "取界祝融第二槽位梅花7南蛮入侵，保留黑桃K",
+      "expect": [
+        "g386_steal_panel_title",
+        "g386_steal_club7_nanman_second_slot"
+      ],
+      "settle": 0.12,
+      "timeout": 19,
+      "tap": "g386_steal_club7_nanman_second_slot"
+    },
+    {
+      "label": "选择取回的梅花7南蛮入侵",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g386_取回的梅花7_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 19,
+      "tap": "g386_取回的梅花7_ready",
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g386_取回的梅花7_nanman_play_prompt",
+          "g386_取回的梅花7_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用取回的梅花7南蛮入侵",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 0,
+      "timeout": 19,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "发动离间",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g386_lijian_button_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 19,
+      "tap": "g386_lijian_button_ready",
+      "skip_if": [
+        [
+          "g386_lijian_material_and_targets_prompt",
+          "g386_diamond2_jink_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选方块2闪作离间成本，保留已装备的双股剑",
+      "expect": [
+        "battle_disabled_confirm",
+        "g386_lijian_material_and_targets_prompt",
+        "g386_diamond2_jink_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 19,
+      "tap": "g386_diamond2_jink_ready",
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g386_lijian_material_and_targets_prompt",
+          "g386_diamond2_jink_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "依替代录像先选界吕布，界吕布先出杀",
+      "expect": [
+        "battle_disabled_confirm",
+        "g386_lijian_material_and_targets_prompt",
+        "g386_diamond2_jink_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 19,
+      "tap": [
+        0.34791666666666665,
+        0.1685185185185185
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g386_lijian_material_and_targets_prompt",
+          "g386_diamond2_jink_selected",
+          "g386_lubuyu_lijian_first_border"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "离间再选界董卓",
+      "expect": [
+        "battle_disabled_confirm",
+        "g386_lijian_material_and_targets_prompt",
+        "g386_diamond2_jink_selected",
+        "g386_lubuyu_lijian_first_border"
+      ],
+      "settle": 0.12,
+      "timeout": 19,
+      "tap": [
+        0.1875,
+        0.23981481481481481
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g386_lijian_material_and_targets_prompt",
+          "g386_diamond2_jink_selected",
+          "g386_lubuyu_lijian_first_border",
+          "g386_dongzhuo_lijian_second_border"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认界吕布与界董卓的离间决斗",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 0,
+      "timeout": 19,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "离间结算后结束出牌，等待闭月及界祝融出牌",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g386_no_remaining_hand_after_lijian"
+      ],
+      "settle": 0.12,
+      "timeout": 19,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ]
+    },
+    {
+      "label": "结束阶段确认闭月，抽两张后等待界祝融",
+      "expect": [
+        "battle_active_confirm",
+        "g386_official_biyue",
+        "g386_official_end_phase"
+      ],
+      "settle": 0,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "界董卓求一个桃，点取消",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g386_official_dong_dying"
+      ],
+      "settle": 0,
+      "timeout": 20,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ]
+    },
+    {
+      "label": "界祝融南蛮时确认自动抬起的方块8杀，保留红桃Q闪",
+      "expect": [
+        "g386_zhu_rong_nanman_response",
+        "battle_active_confirm",
+        "g386_diamond8_slash_automatically_raised",
+        "g386_heartq_jink_remaining"
+      ],
+      "settle": 0.12,
+      "timeout": 55,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "界吕布最后求桃时取消救援",
+      "expect": [
+        "guide_cancel",
+        "g386_official_lubu_dying"
+      ],
+      "settle": 0,
+      "timeout": 20,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ]
+    }
+  ],
+  "requires_manual": true
+}

@@ -1,0 +1,161 @@
+{
+  "stage": 197,
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=8",
+  "stage_name": "截粮破袁",
+  "difficulty": "困难",
+  "objective": "朱桓回合结束前击杀所有龙方角色",
+  "player": "韩浩史涣",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "confirm",
+      "source_text": "颜良文丑开始判定时确认勇略，在判定区面板选♠A闪电，留下♠10兵粮寸断。勇略转出的杀打伤颜良文丑。",
+      "source_seconds": [
+        0,
+        7
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认勇略",
+          "evidence": "颜良文丑开始判定时确认勇略",
+          "when": "颜良文丑开始判定"
+        }
+      ],
+      "postcondition": "留下♠10兵粮寸断",
+      "unresolved": [
+        {
+          "source_text": "在判定区面板选♠A闪电",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "勇略转出的杀打伤颜良文丑",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "observe",
+      "source_text": "等待颜良文丑的兵粮寸断以♥3桃判中，以及韩浩史涣的乐不思蜀以♦2闪判中。本方跳过出牌。",
+      "source_seconds": [
+        7,
+        14
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待颜良文丑的兵粮寸断以♥3桃判中",
+          "evidence": "等待颜良文丑的兵粮寸断以♥3桃判中"
+        }
+      ],
+      "postcondition": "等待颜良文丑的兵粮寸断以♥3桃判中。以及韩浩史涣的乐不思蜀以♦2闪判中。本方跳过出牌"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "弃牌阶段选♠2杀、♦3闪、♦4闪，保留♦6杀。确认慎断，用弃掉的♠2杀转化兵粮寸断，指定最右虎方队友朱桓。",
+      "source_seconds": [
+        14,
+        18
+      ],
+      "phase": "discard",
+      "inputs": [
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♠2杀",
+              "♦3闪",
+              "♦4闪"
+            ],
+            "instruction": "选♠2杀、♦3闪、♦4闪"
+          },
+          "evidence": "弃牌阶段选♠2杀、♦3闪、♦4闪",
+          "when": "弃牌阶段"
+        },
+        {
+          "op": "confirm",
+          "value": "确认慎断",
+          "evidence": "确认慎断"
+        },
+        {
+          "op": "select_target",
+          "value": "最右虎方队友朱桓",
+          "evidence": "指定最右虎方队友朱桓"
+        }
+      ],
+      "postcondition": "保留♦6杀",
+      "unresolved": [
+        {
+          "source_text": "用弃掉的♠2杀转化兵粮寸断",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "cancel",
+      "source_text": "朱桓进入判定阶段时，取消勇略，让他判定兵粮寸断。判出♦5闪后，朱桓跳过摸牌。",
+      "source_seconds": [
+        18,
+        25
+      ],
+      "phase": "judgment",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消勇略",
+          "evidence": "取消勇略",
+          "when": "朱桓进入判定阶段时"
+        }
+      ],
+      "postcondition": "判出♦5闪后",
+      "unresolved": [
+        {
+          "source_text": "让他判定兵粮寸断",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "朱桓跳过摸牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "cancel",
+      "source_text": "等待朱桓发动奋励及平寇，攻击两名龙方角色。取消右上袁绍和最左颜良文丑的求桃，等待胜利。",
+      "source_seconds": [
+        25,
+        48
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待朱桓发动奋励及平寇",
+          "evidence": "等待朱桓发动奋励及平寇"
+        },
+        {
+          "op": "cancel",
+          "value": "取消右上袁绍和最左颜良文丑的求桃",
+          "evidence": "取消右上袁绍和最左颜良文丑的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等待朱桓发动奋励及平寇。等待胜利",
+      "unresolved": [
+        {
+          "source_text": "攻击两名龙方角色",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

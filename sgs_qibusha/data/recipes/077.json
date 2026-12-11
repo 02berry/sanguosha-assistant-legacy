@@ -1,0 +1,614 @@
+{
+  "stage": 77,
+  "title": "飞戟破阵",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1qJXsBcEgE/?p=7",
+  "locators": {
+    "g77_blade_selected": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.25052083333333336,
+        0.8240740740740741
+      ],
+      "template": "ui/stage77/g77_blade_selected.png",
+      "max_distance": 0.067
+    },
+    "g77_blade_third_unselected": {
+      "region": [
+        0.2708333333333333,
+        0.762962962962963,
+        0.3484375,
+        0.8388888888888889
+      ],
+      "template": "ui/stage77/g77_blade_third_unselected.png",
+      "max_distance": 0.067
+    },
+    "g77_blade_unselected": {
+      "region": [
+        0.17291666666666666,
+        0.762962962962963,
+        0.25052083333333336,
+        0.8388888888888889
+      ],
+      "template": "ui/stage77/g77_blade_unselected.png",
+      "max_distance": 0.067
+    },
+    "g77_dismantle_selected": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.25052083333333336,
+        0.8240740740740741
+      ],
+      "template": "ui/stage77/g77_dismantle_selected.png",
+      "max_distance": 0.067
+    },
+    "g77_dismantle_title": {
+      "region": [
+        0.4239583333333333,
+        0.15555555555555556,
+        0.5796875,
+        0.20925925925925926
+      ],
+      "template": "ui/stage77/g77_dismantle_title_native_0026.png",
+      "max_distance": 0.087
+    },
+    "g77_dismantle_unselected": {
+      "region": [
+        0.17291666666666666,
+        0.762962962962963,
+        0.25052083333333336,
+        0.8388888888888889
+      ],
+      "template": "ui/stage77/g77_dismantle_unselected.png",
+      "max_distance": 0.067
+    },
+    "g77_gaoshun_defeated": {
+      "region": [
+        0.6375,
+        0.08888888888888889,
+        0.7109375,
+        0.2638888888888889
+      ],
+      "template": "ui/stage77/g77_gaoshun_defeated.png",
+      "max_distance": 0.08
+    },
+    "g77_gaoshun_selected": {
+      "region": [
+        0.5911458333333334,
+        0.32037037037037036,
+        0.7359375,
+        0.3453703703703704
+      ],
+      "selected_glow": 0.07
+    },
+    "g77_panel_blade_unselected": {
+      "region": [
+        0.12135416666666667,
+        0.5370370370370371,
+        0.20885416666666667,
+        0.6231481481481481
+      ],
+      "template": "ui/stage77/g77_panel_blade_unselected.png",
+      "max_distance": 0.079
+    },
+    "g77_panel_blade_unselected_native": {
+      "region": [
+        0.1296875,
+        0.5138888888888888,
+        0.22395833333333334,
+        0.6027777777777777
+      ],
+      "template": "ui/stage77/g77_panel_blade_unselected_native.png",
+      "max_distance": 0.084
+    },
+    "g77_panel_jink_unselected": {
+      "region": [
+        0.12760416666666666,
+        0.2518518518518518,
+        0.20364583333333333,
+        0.33055555555555555
+      ],
+      "template": "ui/stage77/g77_panel_jink_unselected.png",
+      "max_distance": 0.087
+    },
+    "g77_qiangxi_equipped_blade_selected": {
+      "region": [
+        0.06770833333333333,
+        0.7703703703703704,
+        0.15364583333333334,
+        0.85
+      ],
+      "template": "ui/stage77/official_e2cdb9e0f03512dcf30cb2ab.png",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261202_222237_b09c7a",
+        "frame": "15_qiangxi_gaoshun.png"
+      }
+    },
+    "g77_qiangxi_equipped_slot_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g77_qiangxi_lose_hp": {
+      "region": [
+        0.23697916666666666,
+        0.6055555555555555,
+        0.39427083333333335,
+        0.687962962962963
+      ],
+      "template": "ui/stage77/g77_qiangxi_lose_hp.png",
+      "max_distance": 0.102
+    },
+    "g77_qiangxi_prompt": {
+      "region": [
+        0.275,
+        0.7101851851851851,
+        0.5567708333333333,
+        0.7379629629629629
+      ],
+      "template": "ui/stage77/g77_qiangxi_prompt.png",
+      "max_distance": 0.096
+    },
+    "g77_qiangxi_skill_unselected": {
+      "region": [
+        0.78125,
+        0.8629629629629629,
+        0.8317708333333333,
+        0.9148148148148149
+      ],
+      "template": "ui/stage77/g77_qiangxi_skill_unselected.png",
+      "max_distance": 0.093
+    },
+    "g77_qiangxi_weapon_mode": {
+      "region": [
+        0.4234375,
+        0.6064814814814815,
+        0.5880208333333333,
+        0.6861111111111111
+      ],
+      "template": "ui/stage77/g77_qiangxi_weapon_mode.png",
+      "max_distance": 0.103
+    },
+    "g77_slash_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage77/g77_slash_selected.png",
+      "max_distance": 0.067
+    },
+    "g77_slash_unselected": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage77/g77_slash_unselected.png",
+      "max_distance": 0.067
+    },
+    "g77_snatch_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage77/g77_snatch_selected.png",
+      "max_distance": 0.067
+    },
+    "g77_snatch_title": {
+      "region": [
+        0.42864583333333334,
+        0.16203703703703703,
+        0.5911458333333334,
+        0.2
+      ],
+      "template": "ui/stage77/g77_snatch_title.png",
+      "max_distance": 0.065
+    },
+    "g77_snatch_title_native_0231": {
+      "region": [
+        0.42604166666666665,
+        0.16018518518518518,
+        0.5786458333333333,
+        0.20185185185185187
+      ],
+      "template": "ui/stage77/g77_snatch_title_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g77_snatch_unselected": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage77/g77_snatch_unselected.png",
+      "max_distance": 0.067
+    },
+    "g77_wine_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage77/g77_wine_selected.png",
+      "max_distance": 0.067
+    },
+    "g77_wine_selected_native": {
+      "region": [
+        0.07239583333333334,
+        0.7425925925925926,
+        0.165625,
+        0.8268518518518518
+      ],
+      "template": "ui/stage77/g77_wine_selected_native.png",
+      "max_distance": 0.084
+    },
+    "g77_wine_unselected": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage77/g77_wine_unselected.png",
+      "max_distance": 0.067
+    },
+    "g77_wine_unselected_before_snatch": {
+      "region": [
+        0.17291666666666666,
+        0.762962962962963,
+        0.25052083333333336,
+        0.8388888888888889
+      ],
+      "template": "ui/stage77/g77_wine_unselected_before_snatch.png",
+      "max_distance": 0.067
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage77/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261202_222237_b09c7a",
+        "frame": "15_qiangxi_gaoshun.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选择手牌第2张红桃Q过河拆桥，高顺",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.20677083333333332,
+        0.8740740740740741
+      ],
+      "expect": [
+        "battle_idle",
+        "g77_dismantle_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g77_dismantle_selected",
+          "g77_gaoshun_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认手牌第2张红桃Q过河拆桥，高顺",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g77_dismantle_selected",
+        "g77_gaoshun_selected"
+      ]
+    },
+    {
+      "label": "点高顺的手牌第1格方块2闪",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.17447916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "g77_dismantle_title",
+        "g77_panel_jink_unselected"
+      ]
+    },
+    {
+      "label": "选择手牌第1张方块3顺手牵羊，高顺",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.11979166666666667,
+        0.8740740740740741
+      ],
+      "expect": [
+        "battle_idle",
+        "g77_snatch_unselected",
+        "g77_wine_unselected_before_snatch"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g77_snatch_selected",
+          "g77_gaoshun_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认手牌第1张方块3顺手牵羊，高顺",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g77_snatch_selected",
+        "g77_gaoshun_selected"
+      ]
+    },
+    {
+      "label": "顺手牵羊面板取装备区第1格古锭刀",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.17447916666666666,
+        0.6027777777777777
+      ],
+      "expect": [
+        "g77_snatch_title",
+        "g77_panel_blade_unselected"
+      ],
+      "expect_any": [
+        [
+          "g77_snatch_title_native_0231",
+          "g77_panel_blade_unselected_native"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g77_blade_third_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择方块9酒",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.11979166666666667,
+        0.8740740740740741
+      ],
+      "expect": [
+        "battle_idle",
+        "g77_wine_unselected",
+        "g77_blade_third_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g77_wine_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g77_wine_selected_native"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块9酒",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g77_wine_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g77_wine_selected_native"
+        ]
+      ]
+    },
+    {
+      "label": "选择黑桃A古锭刀",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.20677083333333332,
+        0.8740740740740741
+      ],
+      "expect": [
+        "battle_idle",
+        "g77_blade_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g77_blade_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认黑桃A古锭刀",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g77_blade_selected"
+      ]
+    },
+    {
+      "label": "选择方块6杀空手高顺",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.11979166666666667,
+        0.8740740740740741
+      ],
+      "expect": [
+        "battle_idle",
+        "g77_slash_unselected"
+      ]
+    },
+    {
+      "label": "选择方块6杀空手高顺目标",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g77_slash_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g77_slash_selected",
+          "g77_gaoshun_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块6杀空手高顺",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g77_slash_selected",
+        "g77_gaoshun_selected"
+      ]
+    },
+    {
+      "label": "发动强袭",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_idle",
+        "g77_qiangxi_skill_unselected"
+      ]
+    },
+    {
+      "label": "三个选项选中间「弃置1张武器牌」",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.503125,
+        0.6518518518518519
+      ],
+      "expect": [
+        "g77_qiangxi_weapon_mode",
+        "g77_qiangxi_lose_hp"
+      ]
+    },
+    {
+      "label": "点右上高顺",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g77_qiangxi_equipped_slot_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g77_qiangxi_equipped_blade_selected",
+          "g77_qiangxi_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g77_qiangxi_equipped_slot_raised",
+          "g77_gaoshun_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g77_qiangxi_equipped_blade_selected",
+          "g77_gaoshun_selected",
+          "g77_qiangxi_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认强袭弃刀并击杀高顺",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g77_qiangxi_equipped_slot_raised",
+        "g77_gaoshun_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g77_qiangxi_equipped_blade_selected",
+          "g77_gaoshun_selected",
+          "g77_qiangxi_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "高顺求桃时取消，若已阵亡则跳过",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g77_gaoshun_defeated"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

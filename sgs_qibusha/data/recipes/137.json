@@ -1,0 +1,649 @@
+{
+  "stage": 137,
+  "title": "兵行巧计",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1Zhuu6LEb3/?p=1&t=33",
+  "locators": {
+    "g137_snatch_d3_ready": {
+      "hand_template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "hand_state": "ready"
+    },
+    "g137_snatch_d3_raised": {
+      "hand_template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "hand_state": "raised"
+    },
+    "g137_slash_c5_ready": {
+      "hand_template": "ui/stage34/s34_slash_c5_label.png",
+      "hand_state": "ready"
+    },
+    "g137_slash_c5_raised": {
+      "hand_template": "ui/stage34/s34_slash_c5_label.png",
+      "hand_state": "raised"
+    },
+    "g137_nanman_c7_ready": {
+      "hand_template": "ui/stage137/g137_nanman_club7_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.071,
+      "face_distance": 0.074
+    },
+    "g137_nanman_c7_raised": {
+      "hand_template": "ui/stage137/g137_nanman_club7_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.071,
+      "face_distance": 0.074
+    },
+    "g137_weiyan_selected": {
+      "region": [
+        0.0390625,
+        0.27037037037037037,
+        0.0515625,
+        0.487962962962963
+      ],
+      "selected_glow": 0.065
+    },
+    "g137_huaxiong_selected": {
+      "region": [
+        0.2109375,
+        0.14166666666666666,
+        0.22447916666666667,
+        0.3537037037037037
+      ],
+      "selected_glow": 0.065
+    },
+    "g137_huatuo_selected": {
+      "region": [
+        0.8479166666666667,
+        0.25925925925925924,
+        0.8630208333333333,
+        0.4935185185185185
+      ],
+      "selected_glow": 0.062
+    },
+    "g137_xusheng_selected": {
+      "region": [
+        0.6359375,
+        0.13425925925925927,
+        0.6505208333333333,
+        0.3472222222222222
+      ],
+      "selected_glow": 0.061
+    },
+    "g137_post_borrow_slot4_slash_d6": {
+      "region": [
+        0.3697916666666667,
+        0.7648148148148148,
+        0.4484375,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.092
+    },
+    "g137_snatch_title": {
+      "region": [
+        0.42864583333333334,
+        0.15925925925925927,
+        0.5911458333333334,
+        0.21388888888888888
+      ],
+      "template": "ui/stage137/g137_snatch_title.png",
+      "max_distance": 0.096
+    },
+    "g137_snatch_ancient": {
+      "region": [
+        0.13072916666666667,
+        0.5101851851851852,
+        0.22135416666666666,
+        0.725925925925926
+      ],
+      "template": "ui/stage137/g137_snatch_ancient.png",
+      "max_distance": 0.105
+    },
+    "g137_beige_club_6_discard": {
+      "region": [
+        0.3614583333333333,
+        0.7166666666666667,
+        0.7515625,
+        0.7462962962962963
+      ],
+      "template": "ui/stage137/g137_beige_club_6_discard.png",
+      "max_distance": 0.11
+    },
+    "g137_huaxiong_is_chained": {
+      "region": [
+        0.22135416666666666,
+        0.20092592592592592,
+        0.35104166666666664,
+        0.24259259259259258
+      ],
+      "template": "ui/stage137/g137_huaxiong_is_chained.png",
+      "max_distance": 0.105
+    },
+    "g137_huatuo_is_chained": {
+      "region": [
+        0.8557291666666667,
+        0.30833333333333335,
+        0.9953125,
+        0.36666666666666664
+      ],
+      "template": "ui/stage137/g137_huatuo_is_chained.png",
+      "max_distance": 0.115
+    },
+    "g137_mingce_button": {
+      "region": [
+        0.7640625,
+        0.8324074074074074,
+        0.8442708333333333,
+        0.8925925925925926
+      ],
+      "template": "ui/stage137/g137_mingce_button.png",
+      "max_distance": 0.105
+    },
+    "g137_mingce_gift_prompt": {
+      "region": [
+        0.3734375,
+        0.7157407407407408,
+        0.6484375,
+        0.7444444444444445
+      ],
+      "template": "ui/stage137/g137_mingce_gift_prompt.png",
+      "max_distance": 0.112
+    },
+    "g137_mingce_recipient_prompt": {
+      "region": [
+        0.3723958333333333,
+        0.7148148148148148,
+        0.6578125,
+        0.7435185185185185
+      ],
+      "template": "ui/stage137/g137_mingce_recipient_prompt.png",
+      "max_distance": 0.11
+    },
+    "g137_huaxiong_dead": {
+      "region": [
+        0.23020833333333332,
+        0.12314814814814815,
+        0.32916666666666666,
+        0.362962962962963
+      ],
+      "template": "ui/stage137/g137_huaxiong_dead.png",
+      "max_distance": 0.099
+    },
+    "g137_huaxiong_rescue": {
+      "region": [
+        0.3619791666666667,
+        0.7157407407407408,
+        0.4234375,
+        0.7425925925925926
+      ],
+      "template": "ui/stage137/g137_huaxiong_rescue.png",
+      "max_distance": 0.095
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "开局选择第四槽梅花Q借刀",
+      "expect": [
+        "battle_idle",
+        "card_borrow_club_q_ready",
+        "g137_snatch_d3_ready"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "card_borrow_club_q_ready"
+    },
+    {
+      "label": "先指定最左持麒麟弓的梦魏延出杀",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_borrow_club_q_raised"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.11041666666666666,
+        0.37037037037037035
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "card_borrow_club_q_raised",
+          "g137_weiyan_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "card_borrow_club_q_raised",
+          "g137_weiyan_selected",
+          "g137_huaxiong_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再指定左上华雄承受借刀的杀",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_borrow_club_q_raised",
+        "g137_weiyan_selected"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.2864583333333333,
+        0.22037037037037038
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_borrow_club_q_raised",
+          "g137_weiyan_selected",
+          "g137_huaxiong_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认借刀双目标后等待第一次悲歌结算",
+      "expect": [
+        "battle_active_confirm",
+        "card_borrow_club_q_raised",
+        "g137_weiyan_selected",
+        "g137_huaxiong_selected"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "借刀结算后选方块3顺手牵羊",
+      "expect": [
+        "battle_idle",
+        "g137_snatch_d3_ready",
+        "g137_post_borrow_slot4_slash_d6"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "g137_snatch_d3_ready"
+    },
+    {
+      "label": "指定最右华佗拿走古锭刀",
+      "expect": [
+        "battle_disabled_confirm",
+        "g137_snatch_d3_raised"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.9239583333333333,
+        0.37962962962962965
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g137_snatch_d3_raised",
+          "g137_huatuo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对华佗橙框后确认顺手牵羊",
+      "expect": [
+        "battle_active_confirm",
+        "g137_snatch_d3_raised",
+        "g137_huatuo_selected"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "从装备区拿走黑桃A古锭刀",
+      "expect": [
+        "g137_snatch_title",
+        "g137_snatch_ancient"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "g137_snatch_ancient"
+    },
+    {
+      "label": "选择顺来的黑桃A古锭刀",
+      "expect": [
+        "battle_idle",
+        "card_ancient_blade_spade_a_ready",
+        "card_slash_diamond_6_ready"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "card_ancient_blade_spade_a_ready"
+    },
+    {
+      "label": "确认装备古锭刀",
+      "expect": [
+        "battle_active_confirm",
+        "card_ancient_blade_spade_a_raised"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选方块6杀用古锭刀打空手华雄",
+      "expect": [
+        "battle_idle",
+        "card_slash_diamond_6_ready"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "card_slash_diamond_6_ready"
+    },
+    {
+      "label": "选左上空手主公华雄为出杀目标",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_slash_diamond_6_raised"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.2864583333333333,
+        0.22037037037037038
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_slash_diamond_6_raised",
+          "g137_huaxiong_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块6杀，等二次悲歌梅花判定进入弃牌",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "g137_huaxiong_selected"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "悲歌先选第三槽梅花5杀弃置",
+      "expect": [
+        "battle_disabled_confirm",
+        "g137_beige_club_6_discard",
+        "g137_slash_c5_ready",
+        "g137_nanman_c7_ready"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "g137_slash_c5_ready",
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g137_beige_club_6_discard",
+          "g137_slash_c5_raised",
+          "g137_nanman_c7_ready"
+        ],
+        [
+          "battle_active_confirm",
+          "g137_beige_club_6_discard",
+          "g137_slash_c5_raised",
+          "g137_nanman_c7_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "悲歌再选第二槽梅花7南蛮入侵",
+      "expect": [
+        "battle_disabled_confirm",
+        "g137_beige_club_6_discard",
+        "g137_slash_c5_raised",
+        "g137_nanman_c7_ready"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "g137_nanman_c7_ready",
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g137_beige_club_6_discard",
+          "g137_slash_c5_raised",
+          "g137_nanman_c7_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃梅花5杀和梅花7南蛮，保留已装备古锭刀",
+      "expect": [
+        "battle_active_confirm",
+        "g137_beige_club_6_discard",
+        "g137_slash_c5_raised",
+        "g137_nanman_c7_raised"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选剩余的黑桃J铁索连环",
+      "expect": [
+        "battle_idle",
+        "card_chain_spade_j_ready"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "card_chain_spade_j_ready"
+    },
+    {
+      "label": "先选左上华雄为铁索目标",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_chain_spade_j_raised"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.2864583333333333,
+        0.22037037037037038
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_chain_spade_j_raised",
+          "g137_huaxiong_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选最右华佗进入同一次铁索",
+      "expect": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g137_huaxiong_selected"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.9239583333333333,
+        0.37962962962962965
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_chain_spade_j_raised",
+          "g137_huaxiong_selected",
+          "g137_huatuo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对华雄和华佗均为铁索目标并确认",
+      "expect": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g137_huaxiong_selected",
+        "g137_huatuo_selected"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "两人均已横置后点击明策",
+      "expect": [
+        "battle_idle",
+        "g137_huaxiong_is_chained",
+        "g137_huatuo_is_chained",
+        "g137_mingce_button"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "g137_mingce_button"
+    },
+    {
+      "label": "明策选已装备古锭刀作为交出的牌",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g137_mingce_gift_prompt",
+        "card_ancient_blade_spade_a_ready"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "card_ancient_blade_spade_a_ready",
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "card_ancient_blade_spade_a_raised",
+          "g137_mingce_recipient_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "明策先选右上界徐盛收古锭刀",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "card_ancient_blade_spade_a_raised",
+        "g137_mingce_recipient_prompt"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.7135416666666666,
+        0.22962962962962963
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "card_ancient_blade_spade_a_raised",
+          "g137_xusheng_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "card_ancient_blade_spade_a_raised",
+          "g137_xusheng_selected",
+          "g137_huatuo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "明策再选已横置华佗为视为出杀的目标",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "card_ancient_blade_spade_a_raised",
+        "g137_xusheng_selected"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.9239583333333333,
+        0.37962962962962965
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_ancient_blade_spade_a_raised",
+          "g137_xusheng_selected",
+          "g137_huatuo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认明策，徐盛以朱雀羽扇转火",
+      "expect": [
+        "battle_active_confirm",
+        "card_ancient_blade_spade_a_raised",
+        "g137_xusheng_selected",
+        "g137_huatuo_selected"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "取消华雄求桃，等待胜利",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g137_huaxiong_rescue"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "g137_huaxiong_dead"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "stage": 217,
+  "source": "https://www.bilibili.com/video/BV1bQXYB3ENX/?p=7",
+  "stage_name": "千里良驹",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "曹休",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "用♠J铁索连环，依次选择正上孙权和自己，确认两人都进入连环状态。",
+      "source_seconds": [
+        1,
+        4
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环"
+          },
+          "evidence": "用♠J铁索连环"
+        },
+        {
+          "op": "select_target",
+          "value": "正上孙权和自己",
+          "evidence": "依次选择正上孙权和自己"
+        }
+      ],
+      "postcondition": "确认两人都进入连环状态"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♥2火攻指定自己并确认。在展示牌窗选择♣Q借刀杀人，再弃同一张♣Q借刀杀人。自己受到火焰伤害并传给孙权。",
+      "source_seconds": [
+        3,
+        9
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻指定自己",
+            "target": "自己"
+          },
+          "evidence": "用♥2火攻指定自己"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "用♥2火攻指定自己并确认"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "在展示牌窗选择♣Q借刀杀人",
+            "cards": [
+              "♣Q借刀杀人"
+            ]
+          },
+          "evidence": "在展示牌窗选择♣Q借刀杀人"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃同一张♣Q借刀杀人",
+            "cards": [
+              "♣Q借刀杀人"
+            ]
+          },
+          "evidence": "再弃同一张♣Q借刀杀人"
+        }
+      ],
+      "postcondition": "自己受到火焰伤害并传给孙权"
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "用♠3顺手牵羊拿正上孙权手里唯一的♦2闪，保留他装备区的坐骑。",
+      "source_seconds": [
+        8,
+        12
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♠3顺手牵羊拿正上孙权手里唯一的♦2闪"
+          },
+          "evidence": "用♠3顺手牵羊拿正上孙权手里唯一的♦2闪"
+        }
+      ],
+      "postcondition": "保留他装备区的坐骑"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♠4雷杀指定正上孙权并确认，放弃求桃，等待通关。",
+      "source_seconds": [
+        11,
+        16
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "用",
+            "instruction": "用♠4雷杀指定正上孙权",
+            "target": "正上孙权"
+          },
+          "evidence": "用♠4雷杀指定正上孙权"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "用♠4雷杀指定正上孙权并确认"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃求桃",
+          "evidence": "放弃求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

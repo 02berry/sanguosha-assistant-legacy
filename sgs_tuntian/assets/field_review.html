@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>屯田田格校对</title>
+<style>
+:root{color-scheme:light;--paper:#f2f3ee;--ink:#1d2d26;--muted:#586a60;--accent:#176549;--pale:#edf6f1;--rule:#d6dfd8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin:0 auto;padding:20px clamp(12px,3vw,40px) 14px;max-width:1580px}
+h1{font-size:26px;letter-spacing:.03em;margin:0}
+h2{font-size:18px;margin:0}
+p{margin:0}
+button,input,textarea{font:inherit}
+button,.button,a.button{border:1px solid var(--rule);background:#fff;color:var(--ink);padding:7px 11px;border-radius:6px;cursor:pointer;text-decoration:none;white-space:nowrap}
+button:hover,.button:hover,a.button:hover{background:var(--pale)}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+button.primary:hover{background:#104e38}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:2px solid #26785c;outline-offset:2px}
+input[type=checkbox],input[type=radio]{accent-color:var(--accent)}
+main{max-width:1580px;margin:0 auto;padding:0 clamp(12px,3vw,40px) 30px}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 292px;gap:14px;align-items:start}
+.stage,.inspector{background:#fff;border:1px solid var(--rule);border-radius:10px;min-width:0;overflow:hidden}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;flex-wrap:wrap}
+.actions,.tools,.image-nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tools label{display:inline-flex;align-items:center;gap:5px;margin-left:2px}
+#scene{position:relative;container-type:inline-size;aspect-ratio:16/9;background:#dbe2d7;overflow:hidden}
+#frame{display:block;width:100%;height:100%;object-fit:fill;user-select:none;cursor:crosshair}
+#scene[data-image-mode="path"] #frame{cursor:default}
+#state-markers,#manual-markers,#tile-markers{position:absolute;inset:0;pointer-events:none}
+#state-markers[hidden],#tile-markers[hidden]{display:none}
+.state-mark{position:absolute;translate:-50% -50%;display:grid;place-items:center;width:var(--mark-size);height:var(--mark-size);overflow:hidden;color:var(--mark-color);font:800 var(--mark-size)/1 Arial,"Segoe UI Symbol",sans-serif;-webkit-text-stroke:.08em #14271e;paint-order:stroke fill}
+ .state-mark[hidden]{display:none}
+[data-state="empty"]{--mark-color:#91ddff}
+[data-state="growing"]{--mark-color:#abffa1}
+[data-state="ripe"]{--mark-color:#ffe385}
+[data-state="unknown"]{--mark-color:#ffc6bd}
+[data-state="occluded"]{--mark-color:#f5f3ff}
+.brush-bar{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;border-top:1px solid var(--rule);padding:10px 12px}
+#brush-palette{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+#brush-palette button{display:inline-flex;align-items:center;gap:5px;padding:6px 8px;touch-action:none}
+#brush-palette [aria-pressed="true"],#show-history[aria-pressed="true"]{border-color:var(--accent);background:var(--pale);color:var(--accent);font-weight:700}
+#brush-palette b{color:var(--mark-color);background:#263b30;border-radius:3px;min-width:17px;text-align:center;font:800 15px/18px Arial,"Segoe UI Symbol",sans-serif}
+#scene.painting,#scene.painting > img{touch-action:none;cursor:crosshair}
+#scene.painting .marker{pointer-events:none}
+#state-markers .state-mark{opacity:.7}
+#sample-progress{min-width:0}
+#undo-stroke{margin-left:auto}
+#sample-empty{padding:18px 12px}
+.evidence-controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:0 12px 10px}
+.evidence-controls[hidden]{display:none}
+.evidence-controls button[aria-pressed="true"]{border-color:var(--accent);background:var(--pale);color:var(--accent);font-weight:700}
+#evidence-caption{padding:7px 12px 0}
+button.marker{position:absolute;translate:-50% calc(-100% - var(--mark-size) / 2);pointer-events:auto;display:flex;align-items:center;justify-content:center;border:0;background:none;color:#fff;padding:2px;line-height:1;font:600 clamp(10px,1vw,12px)/1 system-ui,sans-serif;text-shadow:-1px -1px 2px #101711,1px 1px 2px #101711,1px -1px 2px #101711,-1px 1px 2px #101711}
+button.marker:hover,button.marker.is-selected{background:#1c2a23d9;color:#f6ffeb;text-shadow:none;text-decoration:underline;border-radius:3px}
+button.marker.is-edited::after{content:"";position:absolute;right:-3px;top:1px;background:#ffe68a;width:4px;height:4px;border-radius:50%}
+.samples{display:flex;flex:1;min-width:0;gap:6px;overflow-x:auto;padding:2px 0}
+.samples button{padding:5px 8px;min-width:46px;font-size:13px}
+.samples button[aria-current=true]{border-color:var(--accent);background:var(--pale);color:var(--accent);font-weight:700}
+.inspector{padding:14px}
+.inspector .head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.section{border-top:1px solid var(--rule);margin-top:12px;padding-top:12px}
+.search{width:100%;border:1px solid var(--rule);border-radius:6px;padding:7px 8px}
+#tile-list{margin:5px 0 0;display:flex;flex-wrap:wrap;gap:4px;max-height:92px;overflow:auto;padding:3px}
+#tile-list button{padding:3px 6px;font-size:12px}
+#tile-list [aria-pressed=true]{border-color:var(--accent);background:var(--pale);color:var(--accent)}
+fieldset{padding:0;margin:8px 0;border:0;display:grid;grid-template-columns:1fr 1fr;gap:4px 6px}
+fieldset label{display:flex;gap:5px;align-items:center;min-height:30px;font-size:14px}
+textarea{display:block;width:100%;resize:vertical;padding:7px 8px;min-height:60px;border:1px solid var(--rule);border-radius:6px;background:#fbfcfa}
+.form-actions{display:flex;gap:6px;margin-top:8px;align-items:center}
+.muted{font-size:13px;color:var(--muted)}
+#status{min-height:20px;margin-top:8px;color:var(--accent)}
+#status.error{color:#a12b25}
+.confirm:not([hidden]){display:flex;align-items:start;gap:6px}
+#scene[hidden]{display:none}
+#sample-note{min-height:48px;margin-top:7px}
+@media(max-width:890px){.workspace{grid-template-columns:minmax(0,1fr)}.inspector{max-width:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>屯田田格批量标注</h1>
+  <div class="actions">
+    <button id="import-button" type="button">导入意见</button>
+    <input type="file" id="import-file" accept="application/json,.json" hidden>
+    <button id="export-feedback" type="button" class="primary">导出意见</button>
+  </div>
+</header>
+<main>
+  <div class="workspace">
+    <section class="stage" aria-label="原图和截图列表">
+      <div class="bar">
+        <div class="image-nav">
+          <button id="previous" type="button" aria-label="上一张截图">上一张</button>
+          <button id="next" type="button" aria-label="下一张截图">下一张</button>
+          <h2 id="sample-title"></h2>
+        </div>
+        <div class="tools">
+          <label><input id="show-predictions" type="checkbox">显示原识别</label>
+          <label><input id="toggle-labels" type="checkbox">显示编号</label>
+          <a id="open-raw" class="button" target="_blank" rel="noopener">原尺寸</a>
+          <a class="button" href="逐格特征.csv">特征表</a>
+        </div>
+      </div>
+      <div class="evidence-controls" id="experiment-views" aria-label="查看证据" hidden>
+        <button type="button" data-image-mode="raw" aria-pressed="true">原图</button>
+        <button type="button" data-image-mode="overlay" aria-pressed="false">识别图</button>
+        <button type="button" data-image-mode="path" aria-pressed="false">路径图</button>
+        <a class="button" id="experiment-statistics">本轮统计</a>
+      </div>
+      <div class="brush-bar" aria-label="田格画笔">
+        <div id="brush-palette" aria-label="选择标注状态">
+          <button type="button" data-brush-state="empty" data-state="empty" aria-pressed="false"><b>○</b>空地</button>
+          <button type="button" data-brush-state="growing" data-state="growing" aria-pressed="false"><b>1</b>生长中</button>
+          <button type="button" data-brush-state="ripe" data-state="ripe" aria-pressed="false"><b>✓</b>成熟</button>
+          <button type="button" data-brush-state="unknown" data-state="unknown" aria-pressed="false"><b>?</b>看不准</button>
+          <button type="button" data-brush-state="inspect" aria-pressed="true">逐格查看</button>
+        </div>
+        <button id="undo-stroke" type="button" disabled>撤销上一笔</button>
+        <span id="sample-progress" class="muted"></span>
+      </div>
+      <div id="scene"><img id="frame" width="960" height="540" alt="" draggable="false"><div id="state-markers" aria-hidden="true" hidden></div><div id="manual-markers" aria-hidden="true"></div><div id="tile-markers" hidden></div></div>
+      <p id="sample-empty" class="muted" hidden></p>
+      <p id="evidence-caption" class="muted" hidden></p>
+      <div class="bar">
+        <nav id="sample-list" class="samples" aria-label="选择截图"></nav>
+        <button id="show-history" type="button" aria-pressed="false">已有批注</button>
+      </div>
+    </section>
+    <aside class="inspector" aria-label="田格意见">
+      <div class="head"><h2 id="tile-title">选择一格</h2><span id="saved-count" class="muted"></span></div>
+      <p id="prediction" class="muted">点原图的田格，或输入编号。</p>
+      <div id="tile-editor" hidden>
+        <fieldset aria-label="人工确认的状态">
+          <label><input type="radio" name="tile-state" value="empty">空地</label>
+          <label><input type="radio" name="tile-state" value="growing">生长中</label>
+          <label><input type="radio" name="tile-state" value="ripe">成熟</label>
+          <label><input type="radio" name="tile-state" value="unknown">无法确定</label>
+          <label><input type="radio" name="tile-state" value="occluded">遮挡严重</label>
+        </fieldset>
+        <label for="tile-note" class="muted">本格备注</label>
+        <textarea id="tile-note" maxlength="2000" placeholder="可选"></textarea>
+        <div class="form-actions">
+          <button id="save-tile" type="button" class="primary">保存本格</button>
+          <button id="reset-tile" type="button">清除本格意见</button>
+        </div>
+      </div>
+      <div class="section">
+        <label for="tile-search" class="muted">按编号找田格</label>
+        <input id="tile-search" class="search" placeholder="例如 R007" autocomplete="off">
+        <div id="tile-list"></div>
+      </div>
+      <div class="section">
+        <label id="legacy-confirm" class="confirm" hidden><input id="confirm-sample" type="checkbox">保留此前的整图确认</label>
+        <textarea id="sample-note" maxlength="2000" placeholder="整张截图备注，例如对位偏了" aria-label="整张截图备注"></textarea>
+      </div>
+      <p id="status" class="muted" role="status" aria-live="polite"></p>
+    </aside>
+  </div>
+</main>
+<script type="application/json" id="review-data">@@REVIEW_DATA@@</script>
+<script>
+@@REVIEW_SCRIPT@@
+</script>
+</body>
+</html>
+

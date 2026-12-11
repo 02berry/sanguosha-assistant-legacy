@@ -1,0 +1,846 @@
+{
+  "stage": 364,
+  "title": "万军取首",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1YQNe6PEWm/?p=1",
+  "locators": {
+    "g364_heartq_dismantle": {
+      "region": [
+        0.07708333333333334,
+        0.7648148148148148,
+        0.16145833333333334,
+        0.8166666666666667
+      ],
+      "template": "ui/stage364/g364_heartq_dismantle.png",
+      "max_distance": 0.089
+    },
+    "g364_diamond3_snatch": {
+      "region": [
+        0.07708333333333334,
+        0.7648148148148148,
+        0.16145833333333334,
+        0.8166666666666667
+      ],
+      "template": "ui/stage364/g364_diamond3_snatch.png",
+      "max_distance": 0.089
+    },
+    "g364_dismantle_panel_title": {
+      "region": [
+        0.4114583333333333,
+        0.15648148148148147,
+        0.5880208333333333,
+        0.2064814814814815
+      ],
+      "template": "ui/stage364/g364_dismantle_panel_title.png",
+      "max_distance": 0.11
+    },
+    "g364_right_spade3_wine": {
+      "region": [
+        0.12864583333333332,
+        0.2537037037037037,
+        0.21875,
+        0.47314814814814815
+      ],
+      "template": "ui/stage364/g364_right_spade3_wine.png",
+      "max_distance": 0.11
+    },
+    "g364_snatch_panel_title": {
+      "region": [
+        0.4171875,
+        0.13703703703703704,
+        0.5963541666666666,
+        0.21296296296296297
+      ],
+      "template": "ui/stage364/g364_snatch_panel_title.png",
+      "max_distance": 0.115
+    },
+    "g364_left_diamondq_peach": {
+      "region": [
+        0.13020833333333334,
+        0.26296296296296295,
+        0.21875,
+        0.47962962962962963
+      ],
+      "template": "ui/stage364/g364_left_diamondq_peach.png",
+      "max_distance": 0.101
+    },
+    "g364_diamondq_peach_before_first_zhuifeng": {
+      "region": [
+        0.07708333333333334,
+        0.7648148148148148,
+        0.16145833333333334,
+        0.8166666666666667
+      ],
+      "template": "ui/stage364/g364_diamondq_peach_before_first_zhuifeng.png",
+      "max_distance": 0.089
+    },
+    "g364_zhuifeng_first_available": {
+      "region": [
+        0.7661458333333333,
+        0.8666666666666667,
+        0.8447916666666667,
+        0.9296296296296296
+      ],
+      "template": "ui/stage364/g364_zhuifeng_first_available.png",
+      "max_distance": 0.115
+    },
+    "g364_zhuifeng_virtual_duel": {
+      "region": [
+        0.2786458333333333,
+        0.7148148148148148,
+        0.7114583333333333,
+        0.737037037037037
+      ],
+      "template": "ui/stage364/g364_zhuifeng_virtual_duel.png",
+      "max_distance": 0.121
+    },
+    "g364_zhuifeng_first_duel_auto_selected": {
+      "region": [
+        0.17552083333333332,
+        0.7398148148148148,
+        0.2598958333333333,
+        0.7916666666666666
+      ],
+      "template": "ui/stage364/g364_zhuifeng_first_duel_auto_selected.png",
+      "max_distance": 0.089
+    },
+    "g364_left_virtual_duel_target_selected": {
+      "region": [
+        0.0375,
+        0.5148148148148148,
+        0.1734375,
+        0.5398148148148149
+      ],
+      "template": "ui/stage364/g364_left_virtual_duel_target_selected.png",
+      "max_distance": 0.12
+    },
+    "g364_quedi_first_choice_prompt": {
+      "region": [
+        0.3958333333333333,
+        0.7148148148148148,
+        0.640625,
+        0.737037037037037
+      ],
+      "template": "ui/stage364/g364_quedi_first_choice_prompt.png",
+      "max_distance": 0.121
+    },
+    "g364_quedi_take_hand_option": {
+      "region": [
+        0.28229166666666666,
+        0.6101851851851852,
+        0.42864583333333334,
+        0.687037037037037
+      ],
+      "template": "ui/stage364/g364_quedi_take_hand_option.png",
+      "max_distance": 0.105
+    },
+    "g364_quedi_first_hidden_cards_modal": {
+      "region": [
+        0.44895833333333335,
+        0.25,
+        0.5625,
+        0.3101851851851852
+      ],
+      "template": "ui/stage364/g364_quedi_first_hidden_cards_modal.png",
+      "max_distance": 0.106
+    },
+    "g364_first_sole_hidden_card": {
+      "region": [
+        0.13125,
+        0.32037037037037036,
+        0.21458333333333332,
+        0.5416666666666666
+      ],
+      "template": "ui/stage364/g364_first_sole_hidden_card.png",
+      "max_distance": 0.109
+    },
+    "g364_left_ally_enemy_dying_prompt": {
+      "region": [
+        0.37135416666666665,
+        0.7148148148148148,
+        0.6479166666666667,
+        0.737037037037037
+      ],
+      "template": "ui/stage364/g364_left_ally_enemy_dying_prompt.png",
+      "max_distance": 0.121
+    },
+    "g364_heart3_peach_held_for_next_skill": {
+      "region": [
+        0.17552083333333332,
+        0.7648148148148148,
+        0.2598958333333333,
+        0.8166666666666667
+      ],
+      "template": "ui/stage364/g364_heart3_peach_held_for_next_skill.png",
+      "max_distance": 0.089
+    },
+    "g364_diamondq_peach_held": {
+      "region": [
+        0.07708333333333334,
+        0.7648148148148148,
+        0.16145833333333334,
+        0.8166666666666667
+      ],
+      "template": "ui/stage364/g364_diamondq_peach_held.png",
+      "max_distance": 0.089
+    },
+    "g364_zhuifeng_second_available": {
+      "region": [
+        0.7677083333333333,
+        0.8666666666666667,
+        0.8447916666666667,
+        0.9296296296296296
+      ],
+      "template": "ui/stage364/g364_zhuifeng_second_available.png",
+      "max_distance": 0.11
+    },
+    "g364_spadea_guding_added_after_first_death": {
+      "region": [
+        0.27395833333333336,
+        0.7648148148148148,
+        0.35833333333333334,
+        0.8166666666666667
+      ],
+      "template": "ui/stage364/g364_spadea_guding_added_after_first_death.png",
+      "max_distance": 0.089
+    },
+    "g364_zhuifeng_second_virtual_duel": {
+      "region": [
+        0.2786458333333333,
+        0.7148148148148148,
+        0.7125,
+        0.737037037037037
+      ],
+      "template": "ui/stage364/g364_zhuifeng_second_virtual_duel.png",
+      "max_distance": 0.121
+    },
+    "g364_zhuifeng_second_duel_auto_selected": {
+      "region": [
+        0.4708333333333333,
+        0.7398148148148148,
+        0.5552083333333333,
+        0.7916666666666666
+      ],
+      "template": "ui/stage364/g364_zhuifeng_second_duel_auto_selected.png",
+      "max_distance": 0.089
+    },
+    "g364_caoc_gold_duel": {
+      "region": [
+        0.4359375,
+        0.325,
+        0.5682291666666667,
+        0.35185185185185186
+      ],
+      "template": "ui/stage364/g364_caoc_gold_duel.png",
+      "max_distance": 0.105
+    },
+    "g364_quedi_second_choice_prompt": {
+      "region": [
+        0.39479166666666665,
+        0.7148148148148148,
+        0.640625,
+        0.737037037037037
+      ],
+      "template": "ui/stage364/g364_quedi_second_choice_prompt.png",
+      "max_distance": 0.121
+    },
+    "g364_quedi_second_beishui_option": {
+      "region": [
+        0.10208333333333333,
+        0.6129629629629629,
+        0.24010416666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage364/g364_quedi_second_beishui_option.png",
+      "max_distance": 0.114
+    },
+    "g364_quedi_caoc_hidden_card_modal": {
+      "region": [
+        0.45,
+        0.25,
+        0.5614583333333333,
+        0.3148148148148148
+      ],
+      "template": "ui/stage364/g364_quedi_caoc_hidden_card_modal.png",
+      "max_distance": 0.106
+    },
+    "g364_second_sole_hidden_card": {
+      "region": [
+        0.13125,
+        0.32314814814814813,
+        0.215625,
+        0.5481481481481482
+      ],
+      "template": "ui/stage364/g364_second_sole_hidden_card.png",
+      "max_distance": 0.109
+    },
+    "g364_quedi_discard_to_damage_prompt": {
+      "region": [
+        0.30104166666666665,
+        0.7148148148148148,
+        0.7041666666666667,
+        0.737037037037037
+      ],
+      "template": "ui/stage364/g364_quedi_discard_to_damage_prompt.png",
+      "max_distance": 0.121
+    },
+    "g364_heart3_peach_in_quedi": {
+      "region": [
+        0.17552083333333332,
+        0.7648148148148148,
+        0.2598958333333333,
+        0.8166666666666667
+      ],
+      "template": "ui/stage364/g364_heart3_peach_in_quedi.png",
+      "max_distance": 0.089
+    },
+    "g364_heart3_peach_selected_for_quedi": {
+      "region": [
+        0.17552083333333332,
+        0.7398148148148148,
+        0.2598958333333333,
+        0.7916666666666666
+      ],
+      "template": "ui/stage364/g364_heart3_peach_selected_for_quedi.png",
+      "max_distance": 0.089
+    },
+    "g364_diamond9_wine_taken": {
+      "region": [
+        0.4708333333333333,
+        0.7648148148148148,
+        0.5552083333333333,
+        0.8166666666666667
+      ],
+      "template": "ui/stage364/g364_diamond9_wine_taken.png",
+      "max_distance": 0.089
+    },
+    "g364_spadea_guding_ready": {
+      "region": [
+        0.17552083333333332,
+        0.7648148148148148,
+        0.2598958333333333,
+        0.8166666666666667
+      ],
+      "template": "ui/stage364/g364_spadea_guding_ready.png",
+      "max_distance": 0.089
+    },
+    "g364_spadea_guding_raised": {
+      "region": [
+        0.17552083333333332,
+        0.7398148148148148,
+        0.2598958333333333,
+        0.7916666666666666
+      ],
+      "template": "ui/stage364/g364_spadea_guding_raised.png",
+      "max_distance": 0.089
+    },
+    "g364_diamond9_wine_ready": {
+      "region": [
+        0.2703125,
+        0.7638888888888888,
+        0.3625,
+        0.8324074074074074
+      ],
+      "template": "ui/stage364/g364_diamond9_wine_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g364_diamond9_wine_raised": {
+      "region": [
+        0.27395833333333336,
+        0.7398148148148148,
+        0.35833333333333334,
+        0.7916666666666666
+      ],
+      "template": "ui/stage364/g364_diamond9_wine_raised.png",
+      "max_distance": 0.089
+    },
+    "g364_heart10_slash_ready": {
+      "region": [
+        0.17552083333333332,
+        0.7648148148148148,
+        0.2598958333333333,
+        0.8166666666666667
+      ],
+      "template": "ui/stage364/g364_heart10_slash_ready.png",
+      "max_distance": 0.089
+    },
+    "g364_heart10_slash_raised": {
+      "region": [
+        0.17552083333333332,
+        0.7398148148148148,
+        0.2598958333333333,
+        0.7916666666666666
+      ],
+      "template": "ui/stage364/g364_heart10_slash_raised.png",
+      "max_distance": 0.089
+    },
+    "g364_slash_select_caoc_prompt": {
+      "region": [
+        0.3619791666666667,
+        0.7148148148148148,
+        0.6489583333333333,
+        0.737037037037037
+      ],
+      "template": "ui/stage364/g364_slash_select_caoc_prompt.png",
+      "max_distance": 0.121
+    },
+    "g364_caoc_gold_slash": {
+      "region": [
+        0.4359375,
+        0.325,
+        0.5682291666666667,
+        0.35185185185185186
+      ],
+      "template": "ui/stage364/g364_caoc_gold_slash.png",
+      "max_distance": 0.105
+    },
+    "g364_caoc_dying_prompt": {
+      "region": [
+        0.3723958333333333,
+        0.7148148148148148,
+        0.646875,
+        0.737037037037037
+      ],
+      "template": "ui/stage364/g364_caoc_dying_prompt.png",
+      "max_distance": 0.121
+    },
+    "g364_diamondq_peach_reserved_at_end": {
+      "region": [
+        0.07708333333333334,
+        0.7648148148148148,
+        0.16145833333333334,
+        0.8166666666666667
+      ],
+      "template": "ui/stage364/g364_diamondq_peach_reserved_at_end.png",
+      "max_distance": 0.089
+    },
+    "g364_caoc_defeated": {
+      "region": [
+        0.44166666666666665,
+        0.06296296296296296,
+        0.565625,
+        0.34814814814814815
+      ],
+      "template": "ui/stage364/g364_caoc_defeated.png",
+      "max_distance": 0.123
+    },
+    "g364_stage364_victory_title": {
+      "region": [
+        0.378125,
+        0.1398148148148148,
+        0.6328125,
+        0.4398148148148148
+      ],
+      "template": "ui/stage364/g364_stage364_victory_title.png",
+      "max_distance": 0.119
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "把红桃Q过河拆桥拖向最右忠臣",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g364_heartq_dismantle"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "swipe": {
+        "start": [
+          0.12083333333333333,
+          0.8537037037037037
+        ],
+        "end": [
+          0.9302083333333333,
+          0.35648148148148145
+        ],
+        "milliseconds": 280
+      }
+    },
+    {
+      "label": "拆桥面板选择右侧忠臣首张黑桃3酒",
+      "expect": [
+        "g364_dismantle_panel_title",
+        "g364_right_spade3_wine"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": "g364_right_spade3_wine"
+    },
+    {
+      "label": "把方块3顺手牵羊拖向最左忠臣",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g364_diamond3_snatch"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "swipe": {
+        "start": [
+          0.12083333333333333,
+          0.8537037037037037
+        ],
+        "end": [
+          0.10885416666666667,
+          0.35833333333333334
+        ],
+        "milliseconds": 280
+      }
+    },
+    {
+      "label": "顺手在左侧手牌区拿第一张方块Q桃",
+      "expect": [
+        "g364_snatch_panel_title",
+        "g364_left_diamondq_peach"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": "g364_left_diamondq_peach"
+    },
+    {
+      "label": "拿到方块Q桃后，启用第一次椎锋",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g364_diamondq_peach_before_first_zhuifeng",
+        "g364_zhuifeng_first_available"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": "g364_zhuifeng_first_available"
+    },
+    {
+      "label": "椎锋自动抬起虚拟决斗，指定最左忠臣",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g364_zhuifeng_virtual_duel",
+        "g364_zhuifeng_first_duel_auto_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": [
+        0.10885416666666667,
+        0.35833333333333334
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g364_zhuifeng_virtual_duel",
+          "g364_left_virtual_duel_target_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认左侧忠臣是第一次椎锋决斗目标",
+      "expect": [
+        "g364_zhuifeng_virtual_duel",
+        "g364_left_virtual_duel_target_selected",
+        "battle_active_confirm"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "却敌四选一，点第二项获得其手牌",
+      "expect": [
+        "g364_quedi_first_choice_prompt",
+        "g364_quedi_take_hand_option"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": "g364_quedi_take_hand_option"
+    },
+    {
+      "label": "点左侧唯一一张盖牌，取得红桃3桃",
+      "expect": [
+        "g364_quedi_first_hidden_cards_modal",
+        "g364_first_sole_hidden_card"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": "g364_first_sole_hidden_card",
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g364_left_ally_enemy_dying_prompt",
+          "g364_heart3_peach_held_for_next_skill"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "左侧忠臣进入濒死，取消救援并保留两张桃",
+      "expect": [
+        "battle_disabled_confirm",
+        "g364_left_ally_enemy_dying_prompt",
+        "g364_heart3_peach_held_for_next_skill",
+        "g364_diamondq_peach_held",
+        "guide_cancel"
+      ],
+      "settle": 0.12,
+      "timeout": 35,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g364_spadea_guding_added_after_first_death",
+          "g364_zhuifeng_second_available"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "左侧忠臣阵亡并补牌后，发动第二次椎锋",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g364_spadea_guding_added_after_first_death",
+        "g364_zhuifeng_second_available"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": "g364_zhuifeng_second_available"
+    },
+    {
+      "label": "椎锋自动抬起虚拟决斗，指定正上方主公曹冲",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g364_zhuifeng_second_virtual_duel",
+        "g364_zhuifeng_second_duel_auto_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": [
+        0.5036458333333333,
+        0.2037037037037037
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g364_zhuifeng_second_virtual_duel",
+          "g364_caoc_gold_duel"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认第二次椎锋决斗对主公曹冲",
+      "expect": [
+        "g364_zhuifeng_second_virtual_duel",
+        "g364_caoc_gold_duel",
+        "battle_active_confirm"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "对曹冲触发却敌，选最左背水",
+      "expect": [
+        "g364_quedi_second_choice_prompt",
+        "g364_quedi_second_beishui_option"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": "g364_quedi_second_beishui_option"
+    },
+    {
+      "label": "点击主公唯一盖牌取得方块9酒",
+      "expect": [
+        "g364_quedi_caoc_hidden_card_modal",
+        "g364_second_sole_hidden_card"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": "g364_second_sole_hidden_card",
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g364_quedi_discard_to_damage_prompt",
+          "g364_diamond9_wine_taken"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "留方块Q桃和酒，选第二槽红桃3桃增伤",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g364_quedi_discard_to_damage_prompt",
+        "g364_diamond9_wine_taken",
+        "g364_heart3_peach_in_quedi"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": "g364_heart3_peach_in_quedi"
+    },
+    {
+      "label": "确认弃红桃3桃，完成椎锋与却敌结算",
+      "expect": [
+        "g364_quedi_discard_to_damage_prompt",
+        "g364_heart3_peach_selected_for_quedi",
+        "battle_active_confirm"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "曹冲手牌已空，选黑桃A古锭刀",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g364_spadea_guding_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": "g364_spadea_guding_ready"
+    },
+    {
+      "label": "确认装备古锭刀",
+      "expect": [
+        "g364_spadea_guding_raised",
+        "battle_active_confirm"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "取到的方块9酒位于第3槽，选择该牌",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g364_diamond9_wine_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": "g364_diamond9_wine_ready",
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g364_diamond9_wine_ready"
+        ]
+      ]
+    },
+    {
+      "label": "确认使用方块9酒增伤",
+      "expect": [
+        "g364_diamond9_wine_raised",
+        "battle_active_confirm"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "保留桃，选择第2槽红桃10杀",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g364_heart10_slash_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": "g364_heart10_slash_ready"
+    },
+    {
+      "label": "红桃10杀指定正上方曹冲",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g364_heart10_slash_raised",
+        "g364_slash_select_caoc_prompt"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": [
+        0.5036458333333333,
+        0.2037037037037037
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g364_heart10_slash_raised",
+          "g364_caoc_gold_slash"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认酒杀攻击已选中的空手牌曹冲",
+      "expect": [
+        "g364_heart10_slash_raised",
+        "g364_caoc_gold_slash",
+        "battle_active_confirm"
+      ],
+      "settle": 0.12,
+      "timeout": 18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "曹冲濒死时取消救援，保留方块Q桃",
+      "expect": [
+        "battle_disabled_confirm",
+        "g364_caoc_dying_prompt",
+        "g364_diamondq_peach_reserved_at_end",
+        "guide_cancel"
+      ],
+      "settle": 0.12,
+      "timeout": 32,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "g364_caoc_defeated"
+        ],
+        [
+          "g364_stage364_victory_title"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

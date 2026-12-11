@@ -1,0 +1,996 @@
+{
+  "stage": 287,
+  "title": "减辎奔袭",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=87",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g287_barbarian_on_table": {
+      "region": [
+        0.4609375,
+        0.4388888888888889,
+        0.5427083333333333,
+        0.5842592592592593
+      ],
+      "template": "ui/stage287/official_12de26c528b32a3cd58ef66e.png",
+      "max_distance": 0.093,
+      "reference_capture": {
+        "run": "20261203_235343_820973",
+        "frame": "stage_287_before_step_19.png"
+      }
+    },
+    "g287_barbarian_raised": {
+      "region": [
+        0.171875,
+        0.7305555555555555,
+        0.25,
+        0.8842592592592593
+      ],
+      "template": "ui/stage287/barbarian_raised.png",
+      "max_distance": 0.073
+    },
+    "g287_barbarian_ready": {
+      "region": [
+        0.171875,
+        0.7768518518518519,
+        0.25,
+        0.9305555555555556
+      ],
+      "template": "ui/stage287/barbarian_ready.png",
+      "max_distance": 0.073
+    },
+    "g287_chain_raised": {
+      "region": [
+        0.0640625,
+        0.7305555555555555,
+        0.14166666666666666,
+        0.8842592592592593
+      ],
+      "template": "ui/stage287/chain_raised.png",
+      "max_distance": 0.073
+    },
+    "g287_chain_ready": {
+      "region": [
+        0.0640625,
+        0.7768518518518519,
+        0.14166666666666666,
+        0.9305555555555556
+      ],
+      "template": "ui/stage287/chain_ready.png",
+      "max_distance": 0.073
+    },
+    "g287_draw_option_context": {
+      "region": [
+        0.253125,
+        0.6537037037037037,
+        0.38697916666666665,
+        0.7231481481481481
+      ],
+      "template": "ui/stage287/official_3ed656785e5317fc3dd072b0.png",
+      "max_distance": 0.073,
+      "reference_capture": {
+        "run": "20261203_235343_820973",
+        "frame": "stage_287_before_step_20.png"
+      }
+    },
+    "g287_native_7_7_ready": {
+      "hand_slot_ready": {
+        "slot": 7,
+        "count": 7
+      }
+    },
+    "g287_native_3_3_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g287_native_2_2_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g287_native_2_2_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g287_native_yan_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.91,
+          0.3,
+          0.965,
+          0.429
+        ]
+      }
+    },
+    "g287_native_draw_timer": {
+      "countdown_layout": "skill_choice"
+    },
+    "g287_native_draw_left": {
+      "region": [
+        0.261,
+        0.657,
+        0.381,
+        0.726
+      ],
+      "green_button": 0.24
+    },
+    "g287_native_draw_center": {
+      "region": [
+        0.433,
+        0.657,
+        0.561,
+        0.726
+      ],
+      "green_button": 0.26
+    },
+    "g287_native_7_7_selected": {
+      "hand_slot_selected": {
+        "slot": 7,
+        "count": 7
+      }
+    },
+    "g287_native_tadun_selected": {
+      "region": [
+        0.29791666666666666,
+        0.31851851851851853,
+        0.415625,
+        0.34629629629629627
+      ],
+      "selected_glow": 0.065
+    },
+    "g287_fire_diamond_q": {
+      "region": [
+        0.6958333333333333,
+        0.7768518518518519,
+        0.7734375,
+        0.9305555555555556
+      ],
+      "template": "ui/stage287/fire_diamond_q.png",
+      "max_distance": 0.073
+    },
+    "g287_fire_diamond_q_raised": {
+      "region": [
+        0.6958333333333333,
+        0.7305555555555555,
+        0.7734375,
+        0.8842592592592593
+      ],
+      "template": "ui/stage287/fire_diamond_q_raised.png",
+      "max_distance": 0.073
+    },
+    "g287_fire_first_discard_prompt": {
+      "region": [
+        0.309375,
+        0.6925925925925925,
+        0.7114583333333333,
+        0.7388888888888889
+      ],
+      "template": "ui/stage287/fire_first_discard_prompt.png",
+      "max_distance": 0.055
+    },
+    "g287_fire_second_discard_prompt": {
+      "region": [
+        0.309375,
+        0.6925925925925925,
+        0.7114583333333333,
+        0.7388888888888889
+      ],
+      "template": "ui/stage287/fire_second_discard_prompt.png",
+      "max_distance": 0.055
+    },
+    "g287_heart2_fire_ready": {
+      "region": [
+        0.2713541666666667,
+        0.7768518518518519,
+        0.3494791666666667,
+        0.9305555555555556
+      ],
+      "template": "ui/stage287/heart2_fire_ready.png",
+      "max_distance": 0.073
+    },
+    "g287_heartq_discard_raised": {
+      "region": [
+        0.16770833333333332,
+        0.7305555555555555,
+        0.24583333333333332,
+        0.8842592592592593
+      ],
+      "template": "ui/stage287/heartq_discard_raised.png",
+      "max_distance": 0.073
+    },
+    "g287_heartq_discard_ready": {
+      "region": [
+        0.16770833333333332,
+        0.7768518518518519,
+        0.24583333333333332,
+        0.9305555555555556
+      ],
+      "template": "ui/stage287/heartq_discard_ready.png",
+      "max_distance": 0.073
+    },
+    "g287_heartq_dismantle_outcome": {
+      "region": [
+        0.16770833333333332,
+        0.7768518518518519,
+        0.24583333333333332,
+        0.9305555555555556
+      ],
+      "template": "ui/stage287/heartq_dismantle_outcome.png",
+      "max_distance": 0.073
+    },
+    "g287_heartq_on_table": {
+      "region": [
+        0.5296875,
+        0.4305555555555556,
+        0.6166666666666667,
+        0.5694444444444444
+      ],
+      "template": "ui/stage287/heartq_on_table.png",
+      "max_distance": 0.085
+    },
+    "g287_horse_raised": {
+      "region": [
+        0.3796875,
+        0.7305555555555555,
+        0.4578125,
+        0.8842592592592593
+      ],
+      "template": "ui/stage287/horse_raised.png",
+      "max_distance": 0.073
+    },
+    "g287_horse_ready": {
+      "region": [
+        0.3796875,
+        0.7768518518518519,
+        0.4578125,
+        0.9305555555555556
+      ],
+      "template": "ui/stage287/horse_ready.png",
+      "max_distance": 0.073
+    },
+    "g287_in_battle_draw_two": {
+      "region": [
+        0.43020833333333336,
+        0.6537037037037037,
+        0.5645833333333333,
+        0.7231481481481481
+      ],
+      "template": "ui/stage287/official_e6f154cb0ac266a83e3aae03.png",
+      "max_distance": 0.068,
+      "reference_capture": {
+        "run": "20261203_235343_820973",
+        "frame": "stage_287_before_step_20.png"
+      }
+    },
+    "g287_outcome": {
+      "region": [
+        0.546875,
+        0.24074074074074073,
+        0.8125,
+        0.3768518518518518
+      ],
+      "template": "ui/stage287/outcome.png",
+      "max_distance": 0.105
+    },
+    "g287_peach_discard_raised": {
+      "region": [
+        0.5916666666666667,
+        0.7305555555555555,
+        0.6697916666666667,
+        0.8842592592592593
+      ],
+      "template": "ui/stage287/peach_discard_raised.png",
+      "max_distance": 0.073
+    },
+    "g287_peach_discard_ready": {
+      "region": [
+        0.5916666666666667,
+        0.7768518518518519,
+        0.6697916666666667,
+        0.9305555555555556
+      ],
+      "template": "ui/stage287/peach_discard_ready.png",
+      "max_distance": 0.073
+    },
+    "g287_peach_ready": {
+      "region": [
+        0.5916666666666667,
+        0.7768518518518519,
+        0.6697916666666667,
+        0.9305555555555556
+      ],
+      "template": "ui/stage287/peach_ready.png",
+      "max_distance": 0.073
+    },
+    "g287_raid_second_hidden": {
+      "region": [
+        0.21822916666666667,
+        0.3925925925925926,
+        0.29635416666666664,
+        0.5925925925925926
+      ],
+      "template": "ui/stage287/raid_second_hidden.png",
+      "max_distance": 0.066
+    },
+    "g287_raid_title": {
+      "region": [
+        0.421875,
+        0.27685185185185185,
+        0.5776041666666667,
+        0.3611111111111111
+      ],
+      "template": "ui/stage287/raid_title.png",
+      "max_distance": 0.067
+    },
+    "g287_tadun_chain_available": {
+      "region": [
+        0.2703125,
+        0.046296296296296294,
+        0.37395833333333334,
+        0.2611111111111111
+      ],
+      "template": "ui/stage287/tadun_chain_available.png",
+      "max_distance": 0.1
+    },
+    "g287_tadun_chain_selected": {
+      "region": [
+        0.253125,
+        0.2611111111111111,
+        0.3958333333333333,
+        0.3074074074074074
+      ],
+      "template": "ui/stage287/tadun_chain_selected.png",
+      "max_distance": 0.072
+    },
+    "g287_tadun_chained": {
+      "region": [
+        0.27447916666666666,
+        0.053703703703703705,
+        0.37864583333333335,
+        0.26944444444444443
+      ],
+      "template": "ui/stage287/tadun_chained.png",
+      "max_distance": 0.097
+    },
+    "g287_tadun_rescue_prompt": {
+      "region": [
+        0.309375,
+        0.6925925925925925,
+        0.7114583333333333,
+        0.7388888888888889
+      ],
+      "template": "ui/stage287/tadun_rescue_prompt.png",
+      "max_distance": 0.055
+    },
+    "g287_tadun_selectable": {
+      "region": [
+        0.27447916666666666,
+        0.046296296296296294,
+        0.37395833333333334,
+        0.2462962962962963
+      ],
+      "template": "ui/stage287/tadun_selectable.png",
+      "max_distance": 0.12
+    },
+    "g287_tadun_selected_fire": {
+      "region": [
+        0.25729166666666664,
+        0.2611111111111111,
+        0.4,
+        0.3074074074074074
+      ],
+      "template": "ui/stage287/tadun_selected_fire.png",
+      "max_distance": 0.067
+    },
+    "g287_thunder_slash_ready": {
+      "region": [
+        0.37552083333333336,
+        0.7768518518518519,
+        0.453125,
+        0.9305555555555556
+      ],
+      "template": "ui/stage287/thunder_slash_ready.png",
+      "max_distance": 0.073
+    },
+    "g287_tuxi_prompt": {
+      "region": [
+        0.2828125,
+        0.7166666666666667,
+        0.5645833333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage287/g287_tuxi_prompt_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g287_yan_available": {
+      "region": [
+        0.8635416666666667,
+        0.22407407407407406,
+        0.9760416666666667,
+        0.34074074074074073
+      ],
+      "template": "ui/stage287/g287_yan_available_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g287_yan_chain_available": {
+      "region": [
+        0.8572916666666667,
+        0.18425925925925926,
+        0.9744791666666667,
+        0.47685185185185186
+      ],
+      "template": "ui/stage287/yan_chain_available.png",
+      "max_distance": 0.095
+    },
+    "g287_yan_chain_selected": {
+      "region": [
+        0.8442708333333333,
+        0.4842592592592593,
+        0.9916666666666667,
+        0.5462962962962963
+      ],
+      "template": "ui/stage287/yan_chain_selected.png",
+      "max_distance": 0.067
+    },
+    "g287_yan_rescue_prompt": {
+      "region": [
+        0.309375,
+        0.6925925925925925,
+        0.7114583333333333,
+        0.7388888888888889
+      ],
+      "template": "ui/stage287/yan_rescue_prompt.png",
+      "max_distance": 0.055
+    },
+    "g287_yan_selected_tuxi": {
+      "region": [
+        0.8442708333333333,
+        0.4925925925925926,
+        0.9916666666666667,
+        0.5462962962962963
+      ],
+      "template": "ui/stage287/yan_selected_tuxi.png",
+      "max_distance": 0.076
+    },
+    "g287_yan_selected_tuxi_live0614g": {
+      "region": [
+        0.8557291666666667,
+        0.4287037037037037,
+        0.9979166666666667,
+        0.5425925925925926
+      ],
+      "template": "ui/stage287/g287_yan_selected_tuxi_live0614g.png",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage287/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_235343_820973",
+        "frame": "stage_287_before_step_19.png"
+      }
+    },
+    "g287_table_picker_single_row_progress": {
+      "countdown_layout": "single_row_picker"
+    },
+    "g287_table_picker_530_525_72_present": {
+      "region": [
+        0.23854166666666668,
+        0.39166666666666666,
+        0.31354166666666666,
+        0.4546296296296296
+      ],
+      "min_brightness": 0.52
+    },
+    "g287_barbarian_raised__raised_slot_standard_2_2": {
+      "region": [
+        0.171875,
+        0.7305555555555555,
+        0.25,
+        0.8842592592592593
+      ],
+      "template": "ui/stage287/barbarian_raised.png",
+      "max_distance": 0.073,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 2
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328
+    },
+    "g287_heartq_discard_raised__raised_slot_standard_2_2": {
+      "region": [
+        0.16770833333333332,
+        0.7305555555555555,
+        0.24583333333333332,
+        0.8842592592592593
+      ],
+      "template": "ui/stage287/heartq_discard_raised.png",
+      "max_distance": 0.073,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 2
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328
+    },
+    "g287_barbarian_raised__raised_slot_standard_2_2__native_pose": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "native_hand_ready_standard_2_2": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g287_heartq_discard_raised__raised_slot_standard_2_2__native_pose": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "突袭只点右侧严白虎",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g287_yan_available",
+      "expect": [
+        "battle_disabled_confirm",
+        "g287_tuxi_prompt",
+        "g287_yan_available"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g287_tuxi_prompt",
+        "g287_yan_selected_tuxi"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "只在严白虎已选中时确认突袭",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g287_tuxi_prompt",
+        "g287_yan_selected_tuxi"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g287_tuxi_prompt",
+          "g287_yan_selected_tuxi_live0614g"
+        ]
+      ],
+      "skip_if": [
+        "g287_raid_title",
+        "g287_raid_second_hidden"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "skill": "突袭",
+      "take": [
+        {
+          "label": "突袭面板点右侧背面牌槽，录像显示取得红桃3桃",
+          "target": "严白虎",
+          "card": "红桃3桃",
+          "picker_slot": {
+            "area": "hand",
+            "slot": 2,
+            "count": 2,
+            "layout": "single_row"
+          },
+          "timeout": 12,
+          "auxiliary": [
+            "g287_raid_title",
+            "g287_raid_second_hidden"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "选择方块Q火攻",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 7,
+        "count": 7
+      },
+      "expect": [
+        "battle_idle",
+        "g287_native_7_7_ready",
+        "g287_peach_ready"
+      ]
+    },
+    {
+      "label": "方块Q火攻选上方蹋顿",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g287_tadun_selectable",
+      "expect": [
+        "battle_disabled_confirm",
+        "g287_native_7_7_selected",
+        "g287_tadun_selectable"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g287_native_7_7_selected",
+        "g287_native_tadun_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "蹋顿被选中后确认方块Q火攻",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g287_native_7_7_selected",
+        "g287_native_tadun_selected"
+      ]
+    },
+    {
+      "label": "蹋顿展示红桃闪后，点红桃3桃作弃牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g287_peach_discard_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g287_fire_first_discard_prompt",
+        "g287_peach_discard_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g287_fire_first_discard_prompt",
+        "g287_peach_discard_raised"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃置红桃3桃",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g287_fire_first_discard_prompt",
+        "g287_peach_discard_raised"
+      ]
+    },
+    {
+      "label": "装备前点黑桃K大宛",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g287_horse_ready",
+      "expect": [
+        "battle_idle",
+        "g287_horse_ready"
+      ]
+    },
+    {
+      "label": "确认装备黑桃K大宛",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g287_horse_raised"
+      ]
+    },
+    {
+      "label": "选黑桃J铁索连环",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g287_chain_ready",
+      "expect": [
+        "battle_idle",
+        "g287_chain_ready"
+      ]
+    },
+    {
+      "label": "铁索先点上方蹋顿",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g287_tadun_chain_available",
+      "expect": [
+        "battle_disabled_confirm",
+        "g287_chain_raised",
+        "g287_tadun_chain_available"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g287_chain_raised",
+        "g287_tadun_chain_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索再点右侧严白虎",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g287_yan_chain_available",
+      "expect": [
+        "battle_active_confirm",
+        "g287_chain_raised",
+        "g287_tadun_chain_selected",
+        "g287_yan_chain_available"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g287_chain_raised",
+        "g287_tadun_chain_selected",
+        "g287_yan_chain_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对两个描边后确认铁索",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g287_chain_raised",
+        "g287_tadun_chain_selected",
+        "g287_yan_chain_selected"
+      ]
+    },
+    {
+      "label": "3/3将黑桃4雷杀拖至已横置的蹋顿",
+      "timeout": 12,
+      "settle": 0.12,
+      "swipe": {
+        "hand_slot": {
+          "slot": 3,
+          "count": 3
+        },
+        "end": [
+          0.3307291666666667,
+          0.17685185185185184
+        ],
+        "milliseconds": 375
+      },
+      "expect": [
+        "battle_idle",
+        "g287_native_3_3_ready",
+        "g287_tadun_chained",
+        "g287_thunder_slash_ready"
+      ]
+    },
+    {
+      "label": "雷杀传导后本方取消救援，留严白虎自己用桃",
+      "timeout": 12,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "g287_native_yan_dying"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g287_native_2_2_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "雷杀离手且严白虎自救后，2/2点梅花7南蛮入侵",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g287_native_2_2_ready",
+        "g287_barbarian_ready"
+      ]
+    },
+    {
+      "label": "确认使用梅花7南蛮入侵",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g287_native_2_2_selected",
+        "g287_barbarian_raised"
+      ]
+    },
+    {
+      "label": "南蛮后严白虎再次濒死时取消救援",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g287_native_yan_dying",
+        "g287_yan_rescue_prompt",
+        "g287_barbarian_on_table"
+      ],
+      "skip_if": [
+        [
+          "g287_native_draw_timer",
+          "g287_native_draw_left",
+          "g287_native_draw_center"
+        ],
+        [
+          "battle_countdown",
+          "g287_native_draw_left",
+          "g287_native_draw_center"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "局内中间选项按「摸2张牌」",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.498,
+        0.686
+      ],
+      "expect": [
+        "g287_native_draw_timer",
+        "g287_native_draw_left",
+        "g287_native_draw_center"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "g287_native_draw_left",
+          "g287_native_draw_center"
+        ]
+      ],
+      "auxiliary": [
+        "g287_in_battle_draw_two",
+        "g287_draw_option_context"
+      ]
+    },
+    {
+      "label": "将红桃2火攻拖给蹋顿，保留红桃Q过河拆桥",
+      "timeout": 12,
+      "settle": 0.12,
+      "swipe": {
+        "hand_slot": {
+          "slot": 3,
+          "count": 3
+        },
+        "end": [
+          0.3307291666666667,
+          0.17685185185185184
+        ],
+        "milliseconds": 375
+      },
+      "expect": [
+        "battle_idle",
+        "g287_native_3_3_ready",
+        "g287_heartq_dismantle_outcome",
+        "g287_heart2_fire_ready"
+      ]
+    },
+    {
+      "label": "蹋顿展示红桃闪后选择红桃Q过河拆桥弃牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g287_native_2_2_ready",
+        "g287_fire_second_discard_prompt",
+        "g287_heartq_discard_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g287_fire_second_discard_prompt",
+        "g287_heartq_discard_raised"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃红桃Q过河拆桥",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g287_native_2_2_selected",
+        "g287_fire_second_discard_prompt",
+        "g287_heartq_discard_raised"
+      ]
+    },
+    {
+      "label": "末次火攻后取消救援蹋顿",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g287_tadun_rescue_prompt",
+        "g287_heartq_on_table"
+      ],
+      "skip_if": [
+        "g287_outcome"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

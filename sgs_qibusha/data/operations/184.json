@@ -1,0 +1,185 @@
+{
+  "stage": 184,
+  "source": "https://www.bilibili.com/video/BV1vTXDBNEUe/?p=4",
+  "stage_name": "纵玄解惑",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "虞翻",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "正上主公庞德用♦6杀，出♦2闪响应。猛进弃掉♥3桃后确认发动纵玄，在纵玄窗口把♥3桃从弃牌移到牌堆顶一行，再确认。",
+      "source_seconds": [
+        1,
+        5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦2闪",
+            "intent": "出",
+            "instruction": "出♦2闪响应"
+          },
+          "evidence": "出♦2闪响应"
+        },
+        {
+          "op": "confirm",
+          "value": "确认发动纵玄",
+          "evidence": "猛进弃掉♥3桃后确认发动纵玄",
+          "when": "猛进弃掉♥3桃"
+        },
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "再确认"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "正上主公庞德用♦6杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "在纵玄窗口把♥3桃从弃牌移到牌堆顶一行",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "observe",
+      "source_text": "等虞翻判定区的乐不思蜀翻出红桃♥3桃而失败，正常进入出牌阶段。",
+      "source_seconds": [
+        5,
+        9
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等虞翻判定区的乐不思蜀翻出红桃♥3桃而失败",
+          "evidence": "等虞翻判定区的乐不思蜀翻出红桃♥3桃而失败"
+        }
+      ],
+      "postcondition": "等虞翻判定区的乐不思蜀翻出红桃♥3桃而失败",
+      "unresolved": [
+        {
+          "source_text": "正常进入出牌阶段",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "使用♥7无中生有，摸到♣2杀和♦7杀。用♥2火攻指定虞翻自己，展示♣2杀。",
+      "source_seconds": [
+        9,
+        14
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7无中生有",
+            "intent": "使用",
+            "instruction": "使用♥7无中生有"
+          },
+          "evidence": "使用♥7无中生有"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻指定虞翻自己",
+            "target": "虞翻自己"
+          },
+          "evidence": "用♥2火攻指定虞翻自己"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♣2杀"
+            ],
+            "instruction": "展示♣2杀",
+            "intent": "展示"
+          },
+          "evidence": "展示♣2杀"
+        }
+      ],
+      "postcondition": "摸到♣2杀和♦7杀"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "响应火攻时弃掉刚展示的♣2杀。确认发动纵玄，把♣2杀放到牌堆顶一行并确认。",
+      "source_seconds": [
+        14,
+        19
+      ],
+      "inputs": [
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃掉刚展示的♣2杀",
+            "cards": [
+              "♣2杀"
+            ]
+          },
+          "evidence": "响应火攻时弃掉刚展示的♣2杀",
+          "when": "响应火攻"
+        },
+        {
+          "op": "confirm",
+          "value": "确认发动纵玄",
+          "evidence": "确认发动纵玄"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "把♣2杀放到牌堆顶一行并确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用♦7杀打正上庞德。其八卦阵翻出黑色♣2杀失败；取消其求桃，等待通关。",
+      "source_seconds": [
+        19,
+        30
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀打正上庞德",
+            "target": "正上庞德"
+          },
+          "evidence": "用♦7杀打正上庞德"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其求桃",
+          "evidence": "取消其求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "其八卦阵翻出黑色♣2杀失败。等待通关"
+    }
+  ]
+}

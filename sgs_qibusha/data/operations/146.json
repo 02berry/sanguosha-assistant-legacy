@@ -1,0 +1,196 @@
+{
+  "stage": 146,
+  "source": "https://www.bilibili.com/video/BV1JHXMBREqH/?p=6",
+  "stage_name": "严教",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "张春华",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "装备♦A诸葛连弩，再用♣7南蛮入侵。等绝情结算，使三名反贼各只剩1体力。",
+      "source_seconds": [
+        1,
+        7
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♦A诸葛连弩"
+          },
+          "evidence": "装备♦A诸葛连弩"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "用",
+            "instruction": "用♣7南蛮入侵"
+          },
+          "evidence": "再用♣7南蛮入侵"
+        },
+        {
+          "op": "wait",
+          "value": "等绝情结算",
+          "evidence": "等绝情结算"
+        }
+      ],
+      "postcondition": "等绝情结算。使三名反贼各只剩1体力"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♥2火攻指定自己。失去最后手牌后确认伤逝，摸到♦6杀。火攻要求展示时选♦6杀；接下来的同花色弃牌提示选择取消，保留这张杀。",
+      "source_seconds": [
+        7,
+        11
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻指定自己",
+            "target": "自己"
+          },
+          "evidence": "用♥2火攻指定自己"
+        },
+        {
+          "op": "confirm",
+          "value": "确认伤逝",
+          "evidence": "失去最后手牌后确认伤逝",
+          "when": "失去最后手牌"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦6杀"
+            ],
+            "instruction": "选♦6杀"
+          },
+          "evidence": "火攻要求展示时选♦6杀",
+          "when": "火攻要求展示"
+        },
+        {
+          "op": "cancel",
+          "value": "接下来的同花色弃牌提示选择取消",
+          "evidence": "接下来的同花色弃牌提示选择取消"
+        }
+      ],
+      "postcondition": "摸到♦6杀。保留这张杀"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♦6杀指定最右司马懿。确认伤逝摸到♦7杀，取消敌方濒死求桃，等待司马懿阵亡。",
+      "source_seconds": [
+        11,
+        20
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀指定最右司马懿",
+            "target": "最右司马懿"
+          },
+          "evidence": "用♦6杀指定最右司马懿"
+        },
+        {
+          "op": "confirm",
+          "value": "确认伤逝",
+          "evidence": "确认伤逝摸到♦7杀"
+        },
+        {
+          "op": "cancel",
+          "value": "取消敌方濒死求桃",
+          "evidence": "取消敌方濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待司马懿阵亡",
+          "evidence": "等待司马懿阵亡"
+        }
+      ],
+      "postcondition": "摸到♦7杀。等待司马懿阵亡"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♦7杀指定正上SP司马昭，确认伤逝摸到♦8杀，并取消敌方濒死求桃。",
+      "source_seconds": [
+        20,
+        28
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀指定正上SP司马昭",
+            "target": "正上SP司马昭"
+          },
+          "evidence": "用♦7杀指定正上SP司马昭"
+        },
+        {
+          "op": "confirm",
+          "value": "确认伤逝",
+          "evidence": "确认伤逝摸到♦8杀"
+        },
+        {
+          "op": "cancel",
+          "value": "取消敌方濒死求桃",
+          "evidence": "并取消敌方濒死求桃"
+        }
+      ],
+      "postcondition": "摸到♦8杀"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用♦8杀指定最左司马师。按提示确认伤逝并取消濒死求桃，等待通关。",
+      "source_seconds": [
+        28,
+        36
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦8杀",
+            "intent": "用",
+            "instruction": "用♦8杀指定最左司马师",
+            "target": "最左司马师"
+          },
+          "evidence": "用♦8杀指定最左司马师"
+        },
+        {
+          "op": "confirm",
+          "value": "确认伤逝",
+          "evidence": "按提示确认伤逝并取消濒死求桃"
+        },
+        {
+          "op": "cancel",
+          "value": "取消濒死求桃",
+          "evidence": "按提示确认伤逝并取消濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

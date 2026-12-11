@@ -1,0 +1,127 @@
+{
+  "stage": 248,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=48",
+  "stage_name": "天子之怒",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "神刘备",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "等结营和阳面龙怒结算，出牌阶段装备♣A诸葛连弩。",
+      "source_seconds": [
+        4,
+        9
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等结营和阳面龙怒结算",
+          "evidence": "等结营和阳面龙怒结算"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♣A诸葛连弩"
+          },
+          "evidence": "出牌阶段装备♣A诸葛连弩",
+          "when": "出牌阶段"
+        }
+      ],
+      "postcondition": "等结营和阳面龙怒结算"
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "用♥A桃园结义当火杀打神陆逊，耗掉他的闪。用♦9酒当火杀继续打神陆逊。",
+      "source_seconds": [
+        8,
+        11
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥A桃园结义",
+            "intent": "用",
+            "instruction": "用♥A桃园结义当火杀打神陆逊",
+            "target": "打神陆逊"
+          },
+          "evidence": "用♥A桃园结义当火杀打神陆逊"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "用",
+            "instruction": "用♦9酒当火杀继续打神陆逊",
+            "target": "继续打神陆逊"
+          },
+          "evidence": "用♦9酒当火杀继续打神陆逊"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "耗掉他的闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "按♥5麒麟弓、♥Q闪电、♦2闪的顺序，将三张牌依次作为火杀打神陆逊。",
+      "source_seconds": [
+        10,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "instruction": "将三张牌依次作为火杀打神陆逊",
+            "candidate": "三张牌依次",
+            "as": "火杀打神陆逊"
+          },
+          "evidence": "将三张牌依次作为火杀打神陆逊"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "按♥5麒麟弓、♥Q闪电、♦2闪的顺序",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "cancel",
+      "source_text": "取消神陆逊的濒死救援，等待胜利。",
+      "source_seconds": [
+        13,
+        18
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消神陆逊的濒死救援",
+          "evidence": "取消神陆逊的濒死救援"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利"
+    }
+  ]
+}

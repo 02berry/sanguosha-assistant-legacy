@@ -1,0 +1,665 @@
+{
+  "stage": 439,
+  "title": "秘密传递",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=39",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g439_crossbow_raised_with_yangfu_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage439/g439_crossbow_raised_with_yangfu_selected_source.png",
+      "max_distance": 0.085
+    },
+    "g439_diamond6_raised_with_yangfu_selected": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage439/official_1bfe9346c2034aa30042122f.png",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261204_111458_2c8303",
+        "frame": "stage_439_before_step_11.png"
+      }
+    },
+    "g439_diamond6_slash_for_yangfu": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage439/official_21f63976cd58d44099297497.png",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261204_111458_2c8303",
+        "frame": "stage_439_before_step_08.png"
+      }
+    },
+    "g439_diamond6_slash_for_yangfu_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.085
+    },
+    "g439_diamond6_slash_pair_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage439/official_1bfe9346c2034aa30042122f.png",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261204_111458_2c8303",
+        "frame": "stage_439_before_step_10.png"
+      }
+    },
+    "g439_diamond_a_crossbow_for_yangfu": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage439/g439_diamond_a_crossbow_for_yangfu_source.png",
+      "max_distance": 0.085
+    },
+    "g439_diamond_a_crossbow_pair_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage439/g439_diamond_a_crossbow_pair_raised_source.png",
+      "max_distance": 0.085
+    },
+    "g439_diamond_q_peach": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage439/g439_diamond_q_peach_source.png",
+      "max_distance": 0.085
+    },
+    "g439_diamond_q_peach_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage439/g439_diamond_q_peach_raised_source.png",
+      "max_distance": 0.085
+    },
+    "g439_diamond_q_peach_raised_with_heart3": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage439/g439_diamond_q_peach_raised_with_heart3_source.png",
+      "max_distance": 0.085
+    },
+    "g439_discard_down_to_hp": {
+      "region": [
+        0.32864583333333336,
+        0.7101851851851851,
+        0.7020833333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage439/official_3198d749ccc9f5f766fc809d.png",
+      "max_distance": 0.112,
+      "reference_capture": {
+        "run": "20261204_111458_2c8303",
+        "frame": "stage_439_before_step_05.png"
+      }
+    },
+    "g439_discard_gray": {
+      "region": [
+        0.40572916666666664,
+        0.6314814814814815,
+        0.5354166666666667,
+        0.687037037037037
+      ],
+      "template": "ui/stage436/g436_discard_inactive_button.png",
+      "max_distance": 0.1
+    },
+    "g439_discard_green": {
+      "region": [
+        0.40572916666666664,
+        0.6314814814814815,
+        0.5354166666666667,
+        0.687037037037037
+      ],
+      "template": "ui/stage436/g436_discard_active_button.png",
+      "max_distance": 0.1
+    },
+    "g439_heart3_peach": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage439/g439_heart3_peach_source.png",
+      "max_distance": 0.085
+    },
+    "g439_heart3_peach_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage439/g439_heart3_peach_raised_source.png",
+      "max_distance": 0.085
+    },
+    "g439_machao_dying_prompt": {
+      "region": [
+        0.36354166666666665,
+        0.7101851851851851,
+        0.6359375,
+        0.7425925925925926
+      ],
+      "template": "ui/stage439/official_1884a77c436897c7dc869fa7.png",
+      "max_distance": 0.112,
+      "reference_capture": {
+        "run": "20261204_111458_2c8303",
+        "frame": "stage_439_before_step_12.png"
+      }
+    },
+    "g439_machao_only_hidden_card": {
+      "region": [
+        0.21875,
+        0.23703703703703705,
+        0.31666666666666665,
+        0.4583333333333333
+      ],
+      "template": "ui/stage439/official_4df59b7e036657845bf27c52.png",
+      "max_distance": 0.115,
+      "reference_capture": {
+        "run": "20261204_111458_2c8303",
+        "frame": "stage_439_before_step_02.png"
+      }
+    },
+    "g439_machao_save_me": {
+      "region": [
+        0.3375,
+        0.10648148148148148,
+        0.38697916666666665,
+        0.2574074074074074
+      ],
+      "template": "ui/stage439/g439_machao_save_me.png",
+      "max_distance": 0.14
+    },
+    "g439_miji_amount_prompt": {
+      "region": [
+        0.36666666666666664,
+        0.7101851851851851,
+        0.6421875,
+        0.7425925925925926
+      ],
+      "template": "ui/stage439/g439_miji_amount_prompt.png",
+      "max_distance": 0.112
+    },
+    "g439_miji_amount_two": {
+      "region": [
+        0.20572916666666666,
+        0.6194444444444445,
+        0.3182291666666667,
+        0.6796296296296296
+      ],
+      "template": "ui/stage439/official_4007375cbe1153217e78caf5.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261204_111458_2c8303",
+        "frame": "stage_439_before_step_06.png"
+      }
+    },
+    "g439_miji_left_give_two_option": {
+      "region": [
+        0.28489583333333335,
+        0.5833333333333334,
+        0.4895833333333333,
+        0.6851851851851852
+      ],
+      "template": "ui/stage439/official_91258427429fcc49d83032e8.png",
+      "max_distance": 0.115,
+      "reference_capture": {
+        "run": "20261204_111458_2c8303",
+        "frame": "stage_439_before_step_07.png"
+      }
+    },
+    "g439_miji_offer_prompt": {
+      "region": [
+        0.36666666666666664,
+        0.7101851851851851,
+        0.6421875,
+        0.7425925925925926
+      ],
+      "template": "ui/stage439/g439_miji_offer_prompt.png",
+      "max_distance": 0.112
+    },
+    "g439_miji_two_cards_prompt": {
+      "region": [
+        0.3651041666666667,
+        0.7101851851851851,
+        0.6494791666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage439/official_c7fa4609bbb7a14f422ab416.png",
+      "max_distance": 0.112,
+      "reference_capture": {
+        "run": "20261204_111458_2c8303",
+        "frame": "stage_439_before_step_08.png"
+      }
+    },
+    "g439_yangfu_active_right_seat": {
+      "region": [
+        0.8838541666666667,
+        0.23796296296296296,
+        0.9755208333333333,
+        0.4842592592592593
+      ],
+      "template": "ui/stage439/g439_yangfu_active_right_seat.png",
+      "max_distance": 0.133
+    },
+    "g439_yangfu_selected_right_seat": {
+      "region": [
+        0.8776041666666666,
+        0.4527777777777778,
+        0.9802083333333333,
+        0.49537037037037035
+      ],
+      "template": "ui/stage439/g439_yangfu_selected_right_seat.png",
+      "max_distance": 0.14
+    },
+    "g439_zhenlie_panel_title": {
+      "region": [
+        0.42552083333333335,
+        0.09907407407407408,
+        0.56875,
+        0.16666666666666666
+      ],
+      "template": "ui/stage439/g439_zhenlie_panel_title.png",
+      "max_distance": 0.105
+    },
+    "g439_zhenlie_prompt": {
+      "region": [
+        0.3536458333333333,
+        0.7101851851851851,
+        0.6671875,
+        0.7425925925925926
+      ],
+      "template": "ui/stage439/g439_zhenlie_prompt.png",
+      "max_distance": 0.112
+    },
+    "g439_zhenlie_prompt_step2_0231": {
+      "region": [
+        0.17083333333333334,
+        0.7185185185185186,
+        0.7833333333333333,
+        0.7435185185185185
+      ],
+      "template": "ui/stage439/g439_zhenlie_prompt_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g439_table_picker_skill_table_progress": {
+      "countdown_layout": "skill_card_picker"
+    },
+    "g439_table_picker_335_333_72_present": {
+      "region": [
+        0.13697916666666668,
+        0.21388888888888888,
+        0.21197916666666666,
+        0.27685185185185185
+      ],
+      "min_brightness": 0.52
+    },
+    "discard_phase_color": {
+      "region": [
+        0.005208333333333333,
+        0.5888888888888889,
+        0.07708333333333334,
+        0.6277777777777778
+      ],
+      "orange_button": 0.1
+    },
+    "discard_phase_submit": {
+      "region": [
+        0.39895833333333336,
+        0.6259259259259259,
+        0.5385416666666667,
+        0.6925925925925925
+      ],
+      "green_button": 0.3
+    },
+    "discard_phase_standard_3_3_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "discard_phase_standard_3_3_raised": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "discard_phase_standard_3_2_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "discard_phase_standard_3_2_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g439_diamond6_slash_for_yangfu_raised__raised_slot_standard_2_3": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.085,
+      "recorded_slot_geometry": {
+        "count": 3,
+        "slot": 2
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328
+    },
+    "g439_crossbow_raised_with_yangfu_selected__raised_slot_standard_1_3": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage439/g439_crossbow_raised_with_yangfu_selected_source.png",
+      "max_distance": 0.085,
+      "recorded_slot_geometry": {
+        "count": 3,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g439_diamond_a_crossbow_pair_raised__raised_slot_standard_1_3": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage439/g439_diamond_a_crossbow_pair_raised_source.png",
+      "max_distance": 0.085,
+      "recorded_slot_geometry": {
+        "count": 3,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g439_diamond6_slash_for_yangfu_raised__raised_slot_standard_2_3__native_pose": {
+      "hand_slot_selected": {
+        "count": 3,
+        "slot": 2
+      }
+    },
+    "g439_diamond_a_crossbow_pair_raised__raised_slot_standard_1_3__native_pose": {
+      "hand_slot_selected": {
+        "count": 3,
+        "slot": 1
+      }
+    },
+    "g439_crossbow_raised_with_yangfu_selected__raised_slot_standard_1_3__native_pose": {
+      "hand_slot_selected": {
+        "count": 3,
+        "slot": 1
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "界马超顺手牵羊时确认贞烈",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g439_zhenlie_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g439_zhenlie_prompt_step2_0231"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g439_zhenlie_panel_title",
+          "g439_machao_only_hidden_card"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "skill": "贞烈",
+      "take": [
+        {
+          "label": "贞烈点界马超手牌区唯一背牌1/1",
+          "target": "界马超",
+          "card": "唯一背牌",
+          "picker_slot": {
+            "area": "hand",
+            "slot": 1,
+            "count": 1,
+            "layout": "skill_table"
+          },
+          "skip_if": [
+            "discard_phase_color"
+          ],
+          "prefer_skip": true,
+          "auxiliary": [
+            "g439_zhenlie_panel_title",
+            "g439_machao_only_hidden_card"
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "弃牌阶段",
+      "count": 3,
+      "cards": [
+        {
+          "slot": 2,
+          "card": "方块Q桃"
+        },
+        {
+          "slot": 3,
+          "card": "红桃3桃"
+        }
+      ],
+      "auxiliary": [
+        "g439_discard_green",
+        "g439_discard_down_to_hp",
+        "g439_diamond_q_peach_raised_with_heart3",
+        "g439_heart3_peach_raised"
+      ]
+    },
+    {
+      "label": "秘计数量已为2，直接点确定摸两张",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g439_miji_amount_two",
+        "g439_miji_amount_prompt"
+      ]
+    },
+    {
+      "label": "点左侧交出2张牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g439_miji_left_give_two_option",
+      "expect": [
+        "g439_miji_offer_prompt",
+        "g439_miji_left_give_two_option"
+      ]
+    },
+    {
+      "label": "先选要交出的第2槽方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g439_diamond6_slash_for_yangfu",
+      "expect": [
+        "battle_disabled_confirm",
+        "g439_miji_two_cards_prompt",
+        "g439_diamond6_slash_for_yangfu"
+      ]
+    },
+    {
+      "label": "再选首槽方块A诸葛连弩，保留第3槽红桃Q过拆",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g439_diamond_a_crossbow_for_yangfu",
+      "expect": [
+        "battle_disabled_confirm",
+        "g439_miji_two_cards_prompt",
+        "g439_diamond6_slash_for_yangfu_raised",
+        "g439_diamond_a_crossbow_for_yangfu"
+      ]
+    },
+    {
+      "label": "选择右侧队友杨阜",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g439_yangfu_active_right_seat",
+      "expect": [
+        "battle_disabled_confirm",
+        "g439_miji_two_cards_prompt",
+        "g439_diamond6_slash_pair_raised",
+        "g439_diamond_a_crossbow_pair_raised",
+        "g439_yangfu_active_right_seat"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g439_miji_two_cards_prompt",
+          "g439_yangfu_selected_right_seat",
+          "g439_diamond6_raised_with_yangfu_selected",
+          "g439_crossbow_raised_with_yangfu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对杨阜橙框和两张牌后确定交出",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g439_miji_two_cards_prompt",
+        "g439_yangfu_selected_right_seat",
+        "g439_diamond6_raised_with_yangfu_selected",
+        "g439_crossbow_raised_with_yangfu_selected"
+      ]
+    },
+    {
+      "label": "杨阜出杀后界马超濒死，取消求桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g439_machao_dying_prompt",
+        "g439_machao_save_me"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

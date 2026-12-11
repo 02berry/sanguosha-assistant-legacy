@@ -1,0 +1,265 @@
+{
+  "stage": 170,
+  "source": "https://www.bilibili.com/video/BV193XTBkEmb/?p=10",
+  "stage_name": "拒敌于外",
+  "difficulty": "噩梦",
+  "objective": "一轮内击杀所有龙方角色",
+  "player": "郭淮",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "等最左龙方SP傅肜行动。他对郭淮使用♣4杀时点取消，承受伤害并保留♦2闪。轮到郭淮时确认摸到♠K南蛮入侵和♣A决斗。",
+      "source_seconds": [
+        0,
+        9
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等最左龙方SP傅肜行动",
+          "evidence": "等最左龙方SP傅肜行动"
+        },
+        {
+          "op": "cancel",
+          "value": "他对郭淮使用♣4杀时点取消",
+          "evidence": "他对郭淮使用♣4杀时点取消"
+        },
+        {
+          "op": "confirm",
+          "value": "确认摸到♠K南蛮入侵和♣A决斗",
+          "evidence": "轮到郭淮时确认摸到♠K南蛮入侵和♣A决斗",
+          "when": "轮到郭淮"
+        }
+      ],
+      "postcondition": "等最左龙方SP傅肜行动",
+      "unresolved": [
+        {
+          "source_text": "承受伤害并保留♦2闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♣A决斗指定左上龙方向宠，再用♣2杀指定最左SP傅肜。保持这两张牌同是梅花，然后点结束出牌。",
+      "source_seconds": [
+        9,
+        20
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣A决斗",
+            "intent": "用",
+            "instruction": "用♣A决斗指定左上龙方向宠",
+            "target": "左上龙方向宠"
+          },
+          "evidence": "用♣A决斗指定左上龙方向宠"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣2杀",
+            "intent": "用",
+            "instruction": "用♣2杀指定最左SP傅肜",
+            "target": "最左SP傅肜"
+          },
+          "evidence": "再用♣2杀指定最左SP傅肜"
+        },
+        {
+          "op": "end_play",
+          "value": "点结束出牌",
+          "evidence": "然后点结束出牌"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "保持这两张牌同是梅花",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "observe",
+      "source_text": "第一次精策提示选确定。等队友潘濬以♥5赤兔发动观微，使郭淮摸牌并进入额外出牌阶段。手里新增♥2火攻、♣3杀、♥10杀、♣Q借刀杀人。",
+      "source_seconds": [
+        20,
+        24
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等队友潘濬以♥5赤兔发动观微",
+          "evidence": "等队友潘濬以♥5赤兔发动观微"
+        }
+      ],
+      "postcondition": "等队友潘濬以♥5赤兔发动观微。使郭淮摸牌并进入额外出牌阶段",
+      "unresolved": [
+        {
+          "source_text": "第一次精策提示选确定",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "手里新增♥2火攻、♣3杀、♥10杀、♣Q借刀杀人",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♥2火攻打向宠。向宠亮出♣2八卦阵后，用♣Q借刀杀人作同花色弃牌并确定。等藤甲加伤，使向宠剩1点体力。",
+      "source_seconds": [
+        24,
+        30
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻打向宠",
+            "target": "向宠"
+          },
+          "evidence": "用♥2火攻打向宠"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣2八卦阵",
+            "target": "宠亮",
+            "instruction": "向宠亮出♣2八卦阵后"
+          },
+          "evidence": "向宠亮出♣2八卦阵后"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "card": "♣Q借刀杀人",
+            "intent": "用",
+            "instruction": "用♣Q借刀杀人作同花色弃牌"
+          },
+          "evidence": "用♣Q借刀杀人作同花色弃牌"
+        },
+        {
+          "op": "confirm",
+          "value": "并确定",
+          "evidence": "用♣Q借刀杀人作同花色弃牌并确定"
+        },
+        {
+          "op": "wait",
+          "value": "等藤甲加伤",
+          "evidence": "等藤甲加伤"
+        }
+      ],
+      "postcondition": "等藤甲加伤。使向宠剩1点体力"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用♣3杀指定SP傅肜。其烈斥要求弃一张牌时选♦2闪并确认。取消SP傅肜的濒死求桃，等其阵亡。",
+      "source_seconds": [
+        30,
+        48
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣3杀",
+            "intent": "用",
+            "instruction": "用♣3杀指定SP傅肜",
+            "target": "SP傅肜"
+          },
+          "evidence": "用♣3杀指定SP傅肜"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦2闪"
+            ],
+            "instruction": "选♦2闪"
+          },
+          "evidence": "其烈斥要求弃一张牌时选♦2闪并确认",
+          "when": "其烈斥要求弃一张牌"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "其烈斥要求弃一张牌时选♦2闪并确认",
+          "when": "其烈斥要求弃一张牌"
+        },
+        {
+          "op": "cancel",
+          "value": "取消SP傅肜的濒死求桃",
+          "evidence": "取消SP傅肜的濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等其阵亡",
+          "evidence": "等其阵亡"
+        }
+      ],
+      "postcondition": "等其阵亡"
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "点结束出牌，第二次精策提示选取消。弃牌时选♥Q过河拆桥和♠5绝影，保留♠K南蛮入侵、♥10杀。等最右队友潘濬用♥7火杀击败向宠，取消向宠濒死求桃，等待通关。",
+      "source_seconds": [
+        48,
+        60
+      ],
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "点结束出牌",
+          "evidence": "点结束出牌"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♥Q过河拆桥",
+              "♠5绝影"
+            ],
+            "instruction": "选♥Q过河拆桥和♠5绝影"
+          },
+          "evidence": "弃牌时选♥Q过河拆桥和♠5绝影",
+          "when": "弃牌"
+        },
+        {
+          "op": "wait",
+          "value": "等最右队友潘濬用♥7火杀击败向宠",
+          "evidence": "等最右队友潘濬用♥7火杀击败向宠"
+        },
+        {
+          "op": "cancel",
+          "value": "取消向宠濒死求桃",
+          "evidence": "取消向宠濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "保留♠K南蛮入侵、♥10杀。等最右队友潘濬用♥7火杀击败向宠。等待通关",
+      "unresolved": [
+        {
+          "source_text": "第二次精策提示选取消",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

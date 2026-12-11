@@ -1,0 +1,568 @@
+{
+  "stage": 196,
+  "title": "勇略破局",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=7",
+  "locators": {
+    "g196_discard_active": {
+      "region": [
+        0.4046875,
+        0.6305556,
+        0.5359375,
+        0.687963
+      ],
+      "template": "ui/stage196/discard_active.png",
+      "max_distance": 0.088
+    },
+    "g196_discard_disabled_phase_prompt": {
+      "region": [
+        0.4046875,
+        0.6305556,
+        0.5359375,
+        0.687963
+      ],
+      "template": "ui/stage196/official_d749c3bab275d0ecd53441c8.png",
+      "max_distance": 0.105,
+      "reference_capture": {
+        "run": "20261203_130252_49a272",
+        "frame": "discard_three.png"
+      }
+    },
+    "g196_discard_prompt": {
+      "region": [
+        0.33541666666666664,
+        0.7157407407407408,
+        0.5875,
+        0.7444444444444445
+      ],
+      "template": "ui/stage196/official_8e5a22544db787e0e1424fac.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_130252_49a272",
+        "frame": "discard_three.png"
+      }
+    },
+    "g196_discard_slot1_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g196_discard_slot2_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g196_draw_h7_raised_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7509259,
+        0.2520833,
+        0.8268519
+      ],
+      "template": "ui/stage196/g196_draw_h7_raised_phase_prompt.png",
+      "max_distance": 0.073
+    },
+    "g196_draw_h7_ready": {
+      "region": [
+        0.1734375,
+        0.7638889,
+        0.2520833,
+        0.8398148
+      ],
+      "template": "ui/stage196/g196_draw_h7_ready.png",
+      "max_distance": 0.073,
+      "tap_point": [
+        0.20729166666666668,
+        0.875
+      ]
+    },
+    "g196_one_supply_shortage_phase_prompt": {
+      "region": [
+        0.4625,
+        0.4064815,
+        0.5369792,
+        0.4638889
+      ],
+      "template": "ui/stage196/g196_one_supply_shortage_phase_prompt.png",
+      "max_distance": 0.106
+    },
+    "g196_opening_h7_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7638889,
+        0.2520833,
+        0.8398148
+      ],
+      "template": "ui/stage196/g196_opening_h7_phase_prompt.png",
+      "max_distance": 0.073,
+      "tap_point": [
+        0.20729166666666668,
+        0.875
+      ]
+    },
+    "g196_opening_h7_source_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.762963,
+        0.2520833,
+        0.8388889
+      ],
+      "template": "ui/stage196/g196_opening_h7_source_phase_prompt.png",
+      "max_distance": 0.073
+    },
+    "g196_rescue_prompt": {
+      "region": [
+        0.3614583,
+        0.712963,
+        0.6239583,
+        0.7472222
+      ],
+      "template": "ui/stage196/rescue_prompt.png",
+      "max_distance": 0.11
+    },
+    "g196_shenduan_prompt": {
+      "region": [
+        0.375,
+        0.712963,
+        0.6229167,
+        0.7472222
+      ],
+      "template": "ui/stage196/shenduan_prompt.png",
+      "max_distance": 0.11
+    },
+    "g196_shenduan_prompt_live0614c": {
+      "region": [
+        0.2359375,
+        0.7157407407407408,
+        0.7744791666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage196/g196_shenduan_prompt_live0614c.png",
+      "max_distance": 0.084
+    },
+    "g196_slash_c2_keep": {
+      "region": [
+        0.075,
+        0.762963,
+        0.1536458,
+        0.8388889
+      ],
+      "template": "ui/stage196/slash_c2_keep.png",
+      "max_distance": 0.073
+    },
+    "g196_slash_c2_keep_phase_prompt": {
+      "region": [
+        0.075,
+        0.762963,
+        0.1536458,
+        0.8388889
+      ],
+      "template": "ui/stage196/official_67134c0e21ab68743675ce64.png",
+      "max_distance": 0.073,
+      "reference_capture": {
+        "run": "20261203_130252_49a272",
+        "frame": "discard_three.png"
+      }
+    },
+    "g196_slash_c3_convert_raised": {
+      "region": [
+        0.1734375,
+        0.7509259,
+        0.2520833,
+        0.8268519
+      ],
+      "template": "ui/stage196/slash_c3_convert_raised.png",
+      "max_distance": 0.073
+    },
+    "g196_slash_c3_convert_raised_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7509259,
+        0.2520833,
+        0.8268519
+      ],
+      "template": "ui/stage196/g196_slash_c3_convert_raised_phase_prompt.png",
+      "max_distance": 0.073
+    },
+    "g196_slash_c3_convert_ready": {
+      "region": [
+        0.1734375,
+        0.762963,
+        0.2520833,
+        0.8388889
+      ],
+      "template": "ui/stage196/slash_c3_convert_ready.png",
+      "max_distance": 0.073
+    },
+    "g196_slash_c3_end_play_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.762963,
+        0.2520833,
+        0.8388889
+      ],
+      "template": "ui/stage196/official_9658ff1b43e2ea46efb762bf.png",
+      "max_distance": 0.073,
+      "reference_capture": {
+        "run": "20261203_130252_49a272",
+        "frame": "end_play.png"
+      }
+    },
+    "g196_slash_c3_raised": {
+      "region": [
+        0.1734375,
+        0.7509259,
+        0.2520833,
+        0.8268519
+      ],
+      "template": "ui/stage196/slash_c3_raised.png",
+      "max_distance": 0.073
+    },
+    "g196_slash_c3_raised_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7509259,
+        0.2520833,
+        0.8268519
+      ],
+      "template": "ui/stage196/g196_slash_c3_raised_phase_prompt.png",
+      "max_distance": 0.073
+    },
+    "g196_slash_c3_raised_step2_0231_phase_prompt": {
+      "region": [
+        0.171875,
+        0.7425925925925926,
+        0.2635416666666667,
+        0.8203703703703704
+      ],
+      "template": "ui/stage196/g196_slash_c3_raised_step2_0231_phase_prompt.png",
+      "max_distance": 0.084
+    },
+    "g196_slash_c3_ready": {
+      "region": [
+        0.1734375,
+        0.762963,
+        0.2520833,
+        0.8388889
+      ],
+      "template": "ui/stage196/official_c6188b35f9861a4c3c87ae79.png",
+      "max_distance": 0.073,
+      "tap_point": [
+        0.20729166666666668,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_130252_49a272",
+        "frame": "discard_three.png"
+      }
+    },
+    "g196_slash_d6_raised_phase_prompt": {
+      "region": [
+        0.271875,
+        0.7509259,
+        0.3505208,
+        0.8268519
+      ],
+      "template": "ui/stage196/g196_slash_d6_raised_phase_prompt.png",
+      "max_distance": 0.073
+    },
+    "g196_slash_d6_ready": {
+      "region": [
+        0.271875,
+        0.7638889,
+        0.3505208,
+        0.8398148
+      ],
+      "template": "ui/stage196/g196_slash_d6_ready.png",
+      "max_distance": 0.073,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ]
+    },
+    "g196_table_slash_c3": {
+      "region": [
+        0.4619792,
+        0.4027778,
+        0.5333333,
+        0.4694444
+      ],
+      "template": "ui/stage196/table_slash_c3.png",
+      "max_distance": 0.095
+    },
+    "g196_table_slash_c3_phase_prompt": {
+      "region": [
+        0.4619792,
+        0.4027778,
+        0.5333333,
+        0.4694444
+      ],
+      "template": "ui/stage196/g196_table_slash_c3_phase_prompt.png",
+      "max_distance": 0.095
+    },
+    "g196_table_slash_d6_phase_prompt": {
+      "region": [
+        0.4619792,
+        0.4027778,
+        0.5333333,
+        0.4694444
+      ],
+      "template": "ui/stage196/g196_table_slash_d6_phase_prompt.png",
+      "max_distance": 0.095
+    },
+    "g196_top_selected": {
+      "region": [
+        0.42083333333333334,
+        0.12222222222222222,
+        0.4375,
+        0.24074074074074073
+      ],
+      "selected_glow": 0.09
+    },
+    "g196_yonglue_prompt": {
+      "region": [
+        0.2541667,
+        0.712963,
+        0.58125,
+        0.7472222
+      ],
+      "template": "ui/stage196/yonglue_prompt.png",
+      "max_distance": 0.11
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage196/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_130252_49a272",
+        "frame": "dying_decline.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选择红桃7无中生有",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g196_draw_h7_ready",
+        "g196_opening_h7_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g196_draw_h7_ready",
+          "g196_opening_h7_source_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "确认使用红桃7无中生有",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g196_draw_h7_raised_phase_prompt"
+      ]
+    },
+    {
+      "label": "选择方块6杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g196_slash_d6_ready"
+      ]
+    },
+    {
+      "label": "确认使用方块6杀指定正上高览",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g196_slash_d6_raised_phase_prompt",
+        "g196_top_selected"
+      ]
+    },
+    {
+      "label": "方块6杀结算后结束出牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_idle",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g196_table_slash_d6_phase_prompt",
+        "g196_slash_c3_end_play_phase_prompt"
+      ]
+    },
+    {
+      "label": "弃牌面板中选第二槽梅花3杀，保留首槽梅花2杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "g196_discard_prompt",
+        "g196_discard_disabled_phase_prompt",
+        "g196_slash_c3_ready",
+        "g196_slash_c2_keep_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "g196_discard_prompt",
+          "g196_discard_active",
+          "g196_discard_slot1_ready",
+          "g196_discard_slot2_selected"
+        ],
+        [
+          "g196_discard_prompt",
+          "g196_discard_active",
+          "g196_slash_c3_raised",
+          "g196_slash_c2_keep"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对弃牌面板和两张牌后提交",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g196_discard_active",
+      "expect": [
+        "g196_discard_prompt",
+        "g196_discard_active",
+        "g196_discard_slot1_ready",
+        "g196_discard_slot2_selected"
+      ],
+      "expect_any": [
+        [
+          "g196_discard_prompt",
+          "g196_discard_active",
+          "g196_slash_c3_raised_phase_prompt",
+          "g196_slash_c2_keep_phase_prompt"
+        ],
+        [
+          "g196_discard_prompt",
+          "g196_discard_active",
+          "g196_slash_c3_raised_step2_0231_phase_prompt",
+          "g196_slash_c2_keep_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "确认发动慎断",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g196_shenduan_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g196_shenduan_prompt_live0614c"
+        ]
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g196_shenduan_prompt",
+        "g196_slash_c3_convert_ready",
+        "g196_table_slash_c3"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择慎断可转化的梅花3杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g196_slash_c3_convert_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g196_shenduan_prompt",
+        "g196_slash_c3_convert_ready",
+        "g196_table_slash_c3_phase_prompt"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g196_shenduan_prompt",
+        "g196_slash_c3_convert_raised",
+        "g196_top_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认将梅花3杀当兵粮寸断置于已选中的高览判定区",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g196_shenduan_prompt",
+        "g196_slash_c3_convert_raised_phase_prompt",
+        "g196_top_selected"
+      ]
+    },
+    {
+      "label": "确认勇略移除唯一判定牌，等待虚拟杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g196_yonglue_prompt",
+        "g196_one_supply_shortage_phase_prompt"
+      ]
+    },
+    {
+      "label": "取消高览求桃",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g196_rescue_prompt"
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [],
+  "status": "replay_ready"
+}

@@ -1,0 +1,230 @@
+{
+  "stage": 154,
+  "source": "https://www.bilibili.com/video/BV1wqXTBdEpW/?p=4",
+  "stage_name": "面刺国贼",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "荀攸",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "开局等董卓装备♦A诸葛连弩并打出♦A决斗。取消出杀，受伤后确认智愚，摸到♦2闪并令董卓弃♦6杀。",
+      "source_seconds": [
+        1,
+        5
+      ],
+      "phase": "opening",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等董卓装备♦A诸葛连弩并打出♦A决斗",
+          "evidence": "开局等董卓装备♦A诸葛连弩并打出♦A决斗"
+        },
+        {
+          "op": "cancel",
+          "value": "取消出杀",
+          "evidence": "取消出杀"
+        },
+        {
+          "op": "confirm",
+          "value": "确认智愚",
+          "evidence": "受伤后确认智愚",
+          "when": "受伤"
+        }
+      ],
+      "postcondition": "开局等董卓装备♦A诸葛连弩并打出♦A决斗。摸到♦2闪并令董卓弃♦6杀"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "董卓打出♦7杀时取消出闪，保留♦2闪。受伤后再次确认智愚，摸到♦3顺手牵羊并令董卓弃♦8杀。",
+      "source_seconds": [
+        5,
+        11
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消出闪",
+          "evidence": "董卓打出♦7杀时取消出闪",
+          "when": "董卓打出♦7杀"
+        },
+        {
+          "op": "confirm",
+          "value": "确认智愚",
+          "evidence": "受伤后再次确认智愚",
+          "when": "受伤"
+        }
+      ],
+      "postcondition": "保留♦2闪。摸到♦3顺手牵羊并令董卓弃♦8杀"
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "轮到荀攸出牌，用♦3顺手牵羊拿走董卓的♦A诸葛连弩并装备。",
+      "source_seconds": [
+        11,
+        16
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♦3顺手牵羊拿走董卓的♦A诸葛连弩并装备"
+          },
+          "evidence": "用♦3顺手牵羊拿走董卓的♦A诸葛连弩并装备"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "轮到荀攸出牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "依次用♦10杀和♦9杀指定董卓。",
+      "source_seconds": [
+        16,
+        19
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦10杀",
+            "intent": "用",
+            "instruction": "依次用♦10杀和♦9杀指定董卓",
+            "cards": [
+              "♦10杀",
+              "♦9杀"
+            ],
+            "literal_order": true,
+            "target": "董卓"
+          },
+          "evidence": "依次用♦10杀和♦9杀指定董卓"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9杀",
+            "intent": "用",
+            "instruction": "依次用♦10杀和♦9杀指定董卓",
+            "cards": [
+              "♦10杀",
+              "♦9杀"
+            ],
+            "literal_order": true,
+            "target": "董卓"
+          },
+          "evidence": "依次用♦10杀和♦9杀指定董卓"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "发动奇策，选择菜单上排右侧的无中生有，将剩余♦2闪转为无中生有并确认。等待摸到♣2杀、♣3杀。",
+      "source_seconds": [
+        19,
+        23
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "奇策",
+          "evidence": "发动奇策"
+        },
+        {
+          "op": "choose_option",
+          "value": "选择菜单上排右侧的无中生有",
+          "evidence": "选择菜单上排右侧的无中生有"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "instruction": "将剩余♦2闪转为无中生有",
+            "candidate": "剩余♦2闪",
+            "as": "无中生有",
+            "cards": [
+              "♦2闪"
+            ]
+          },
+          "evidence": "将剩余♦2闪转为无中生有"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "将剩余♦2闪转为无中生有并确认"
+        },
+        {
+          "op": "wait",
+          "value": "等待摸到♣2杀、♣3杀",
+          "evidence": "等待摸到♣2杀、♣3杀"
+        }
+      ],
+      "postcondition": "等待摸到♣2杀、♣3杀"
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "依次用♣3杀和♣2杀指定董卓。他濒死时取消求桃，等待通关。",
+      "source_seconds": [
+        23,
+        32
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣3杀",
+            "intent": "用",
+            "instruction": "依次用♣3杀和♣2杀指定董卓",
+            "cards": [
+              "♣3杀",
+              "♣2杀"
+            ],
+            "literal_order": true,
+            "target": "董卓"
+          },
+          "evidence": "依次用♣3杀和♣2杀指定董卓"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣2杀",
+            "intent": "用",
+            "instruction": "依次用♣3杀和♣2杀指定董卓",
+            "cards": [
+              "♣3杀",
+              "♣2杀"
+            ],
+            "literal_order": true,
+            "target": "董卓"
+          },
+          "evidence": "依次用♣3杀和♣2杀指定董卓"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "他濒死时取消求桃",
+          "when": "他濒死"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

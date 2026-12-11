@@ -1,0 +1,713 @@
+{
+  "stage": 131,
+  "title": "羁旅之困",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1xmXKBFEC4/?p=1",
+  "locators": {
+    "g131_01_first_beige_choose_q_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g131_04_second_beige_choose_k_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g131_06_choose_diamond_k_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g131_beige_choose_card": {
+      "region": [
+        0.1859375,
+        0.7166666666666667,
+        0.3723958333333333,
+        0.7435185185185185
+      ],
+      "template": "ui/stage131/official_3f25fe70a6b81f6006a66b1c.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_040225_fd25af",
+        "frame": "01_first_beige_choose_q.png"
+      }
+    },
+    "g131_club_k_first_beige": {
+      "region": [
+        0.07447916666666667,
+        0.7601851851851852,
+        0.15677083333333333,
+        0.8212962962962963
+      ],
+      "template": "ui/stage131/official_655c70e838636c0f96b919b5.png",
+      "max_distance": 0.074,
+      "reference_capture": {
+        "run": "20261203_040225_fd25af",
+        "frame": "01_first_beige_choose_q.png"
+      }
+    },
+    "g131_club_q_first_beige": {
+      "region": [
+        0.17291666666666666,
+        0.7601851851851852,
+        0.2552083333333333,
+        0.8212962962962963
+      ],
+      "template": "ui/stage131/official_cbdbc79cc76bbfaa0f75bbe9.png",
+      "max_distance": 0.074,
+      "reference_capture": {
+        "run": "20261203_040225_fd25af",
+        "frame": "01_first_beige_choose_q.png"
+      }
+    },
+    "g131_diamond10_slash": {
+      "region": [
+        0.07447916666666667,
+        0.7601851851851852,
+        0.15677083333333333,
+        0.8212962962962963
+      ],
+      "template": "ui/stage131/official_c44bdf45668ff17e76e7c26e.png",
+      "max_distance": 0.074,
+      "reference_capture": {
+        "run": "20261203_040225_fd25af",
+        "frame": "06_choose_diamond_k.png"
+      }
+    },
+    "g131_diamond_k_selected": {
+      "region": [
+        0.17291666666666666,
+        0.7435185185185185,
+        0.2552083333333333,
+        0.8046296296296296
+      ],
+      "template": "ui/stage131/diamond_k_selected.png",
+      "max_distance": 0.074
+    },
+    "g131_diamond_k_slash": {
+      "region": [
+        0.17291666666666666,
+        0.7601851851851852,
+        0.2552083333333333,
+        0.8212962962962963
+      ],
+      "template": "ui/stage131/official_66b69a93008b8667225efce1.png",
+      "max_distance": 0.074,
+      "reference_capture": {
+        "run": "20261203_040225_fd25af",
+        "frame": "06_choose_diamond_k.png"
+      }
+    },
+    "g131_diamond_ten_disabled_after_slash": {
+      "region": [
+        0.07447916666666667,
+        0.7601851851851852,
+        0.15677083333333333,
+        0.8212962962962963
+      ],
+      "template": "ui/stage131/official_b5780faefa82f486a3c09953.png",
+      "max_distance": 0.074,
+      "reference_capture": {
+        "run": "20261203_040225_fd25af",
+        "frame": "08_decline_zhangfei.png"
+      }
+    },
+    "g131_first_beige_fixed_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g131_first_slash_native": {
+      "region": [
+        0.4192708333333333,
+        0.7194444444444444,
+        0.5833333333333334,
+        0.7453703703703703
+      ],
+      "template": "ui/stage131/first_slash_native.png",
+      "max_distance": 0.086
+    },
+    "g131_k_for_second_beige": {
+      "region": [
+        0.07447916666666667,
+        0.7601851851851852,
+        0.15677083333333333,
+        0.8212962962962963
+      ],
+      "template": "ui/stage131/official_655c70e838636c0f96b919b5.png",
+      "max_distance": 0.074,
+      "reference_capture": {
+        "run": "20261203_040225_fd25af",
+        "frame": "04_second_beige_choose_k.png"
+      }
+    },
+    "g131_k_for_second_beige_live0614b": {
+      "region": [
+        0.07291666666666667,
+        0.7638888888888888,
+        0.1671875,
+        0.8398148148148148
+      ],
+      "template": "ui/stage131/g131_k_for_second_beige_live0614b.png",
+      "max_distance": 0.084
+    },
+    "g131_k_gray_after_q": {
+      "region": [
+        0.07447916666666667,
+        0.7601851851851852,
+        0.15677083333333333,
+        0.8212962962962963
+      ],
+      "template": "ui/stage131/k_gray_after_q.png",
+      "max_distance": 0.074
+    },
+    "g131_k_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7435185185185185,
+        0.15677083333333333,
+        0.8046296296296296
+      ],
+      "template": "ui/stage131/k_raised.png",
+      "max_distance": 0.074
+    },
+    "g131_native_club_k_only_prompt": {
+      "region": [
+        0.07291666666666667,
+        0.7620370370370371,
+        0.1609375,
+        0.8194444444444444
+      ],
+      "template": "ui/stage131/official_5b5abc2aa9a065e29a96960a.png",
+      "max_distance": 0.082,
+      "reference_capture": {
+        "run": "20261203_040225_fd25af",
+        "frame": "04_second_beige_choose_k.png"
+      }
+    },
+    "g131_native_second_beige_prompt": {
+      "region": [
+        0.1828125,
+        0.7157407407407408,
+        0.325,
+        0.7462962962962963
+      ],
+      "template": "ui/stage131/official_a35845009ff781ffafae190e.png",
+      "max_distance": 0.082,
+      "reference_capture": {
+        "run": "20261203_040225_fd25af",
+        "frame": "01_first_beige_choose_q.png"
+      }
+    },
+    "g131_native_zhangfei_slash_response_prompt": {
+      "region": [
+        0.3453125,
+        0.712037037037037,
+        0.640625,
+        0.725925925925926
+      ],
+      "template": "ui/stage131/g131_native_zhangfei_slash_response_prompt.png",
+      "max_distance": 0.089
+    },
+    "g131_north_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.48125,
+          0.10277777777777777,
+          0.5203125,
+          0.22407407407407406
+        ]
+      }
+    },
+    "g131_q_disabled_native": {
+      "region": [
+        0.17291666666666666,
+        0.762962962962963,
+        0.25416666666666665,
+        0.8212962962962963
+      ],
+      "template": "ui/stage131/q_disabled_native.png",
+      "max_distance": 0.078
+    },
+    "g131_q_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7435185185185185,
+        0.2552083333333333,
+        0.8046296296296296
+      ],
+      "template": "ui/stage131/q_raised.png",
+      "max_distance": 0.074
+    },
+    "g131_second_beige": {
+      "region": [
+        0.37135416666666665,
+        0.7194444444444444,
+        0.6291666666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage131/second_beige.png",
+      "max_distance": 0.084
+    },
+    "g131_second_beige_live0614b": {
+      "region": [
+        0.18125,
+        0.7157407407407408,
+        0.81875,
+        0.7462962962962963
+      ],
+      "template": "ui/stage131/g131_second_beige_live0614b.png",
+      "max_distance": 0.084
+    },
+    "g131_second_slash_prompt": {
+      "region": [
+        0.4192708333333333,
+        0.7194444444444444,
+        0.5833333333333334,
+        0.7453703703703703
+      ],
+      "template": "ui/stage131/second_slash_prompt.png",
+      "max_distance": 0.08
+    },
+    "g131_second_slot_empty": {
+      "region": [
+        0.17708333333333334,
+        0.7796296296296297,
+        0.24739583333333334,
+        0.8731481481481481
+      ],
+      "template": "ui/stage131/official_e56a6042233c94017f18b63d.png",
+      "max_distance": 0.11,
+      "reference_capture": {
+        "run": "20261203_040225_fd25af",
+        "frame": "05_second_beige_confirm.png"
+      }
+    },
+    "g131_second_slot_empty_prompt": {
+      "region": [
+        0.17708333333333334,
+        0.7796296296296297,
+        0.24739583333333334,
+        0.8731481481481481
+      ],
+      "template": "ui/stage131/official_e56a6042233c94017f18b63d.png",
+      "max_distance": 0.11,
+      "reference_capture": {
+        "run": "20261203_040225_fd25af",
+        "frame": "05_second_beige_confirm.png"
+      }
+    },
+    "g131_zhangfei_dead": {
+      "region": [
+        0.4739583333333333,
+        0.08796296296296297,
+        0.5234375,
+        0.24351851851851852
+      ],
+      "template": "ui/stage131/zhangfei_dead.png",
+      "max_distance": 0.1
+    },
+    "g131_zhangfei_needs_peach_prompt": {
+      "region": [
+        0.4010416666666667,
+        0.7194444444444444,
+        0.596875,
+        0.7453703703703703
+      ],
+      "template": "ui/stage131/g131_zhangfei_needs_peach_prompt.png",
+      "max_distance": 0.085
+    },
+    "g131_zhangfei_second_d7_live0614b": {
+      "region": [
+        0.459375,
+        0.39537037037037037,
+        0.540625,
+        0.587037037037037
+      ],
+      "template": "ui/stage131/g131_zhangfei_second_d7_live0614b.png",
+      "max_distance": 0.084
+    },
+    "g131_zhangfei_selected": {
+      "region": [
+        0.4328125,
+        0.3296296296296296,
+        0.5651041666666666,
+        0.34814814814814815
+      ],
+      "template": "ui/stage131/official_405f1824a2467418aa7337ff.png",
+      "max_distance": 0.08,
+      "reference_capture": {
+        "run": "20261203_040225_fd25af",
+        "frame": "07_slash_confirm.png"
+      }
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage131/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_040225_fd25af",
+        "frame": "01_first_beige_choose_q.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "张飞出杀时若仍在无闪窗口，点取消推进悲歌",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g131_native_zhangfei_slash_response_prompt",
+        "g131_q_disabled_native"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g131_first_slash_native",
+          "g131_q_disabled_native"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g131_native_second_beige_prompt",
+          "g131_first_beige_fixed_slot_ready"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g131_native_second_beige_prompt",
+          "g131_01_first_beige_choose_q_selected"
+        ],
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g131_beige_choose_card",
+          "g131_club_k_first_beige",
+          "g131_club_q_first_beige"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g131_beige_choose_card",
+          "g131_club_k_first_beige",
+          "g131_q_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "悲歌可弃牌时选右侧梅花Q借刀",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g131_native_second_beige_prompt",
+        "g131_first_beige_fixed_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g131_beige_choose_card",
+          "g131_club_k_first_beige",
+          "g131_club_q_first_beige"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g131_01_first_beige_choose_q_selected",
+          "g131_beige_choose_card",
+          "guide_cancel"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g131_native_second_beige_prompt",
+          "g131_01_first_beige_choose_q_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃Q，红桃判定给蔡文姬回血",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g131_01_first_beige_choose_q_selected",
+        "g131_beige_choose_card",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g131_native_second_beige_prompt",
+          "g131_01_first_beige_choose_q_selected"
+        ]
+      ]
+    },
+    {
+      "label": "张飞出杀时若仍在无闪窗口，点取消推进悲歌",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g131_native_zhangfei_slash_response_prompt",
+        "g131_second_slot_empty_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g131_second_slash_prompt",
+          "g131_k_gray_after_q",
+          "g131_second_slot_empty"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g131_native_second_beige_prompt",
+          "g131_native_club_k_only_prompt",
+          "g131_second_slot_empty_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g131_native_second_beige_prompt",
+          "g131_04_second_beige_choose_k_selected",
+          "g131_second_slot_empty_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g131_native_second_beige_prompt",
+          "g131_native_club_k_only_prompt",
+          "g131_second_slot_empty_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g131_native_second_beige_prompt",
+          "g131_04_second_beige_choose_k_selected",
+          "g131_second_slot_empty_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g131_second_beige",
+          "g131_k_for_second_beige",
+          "g131_second_slot_empty"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g131_second_beige",
+          "g131_k_raised",
+          "g131_second_slot_empty"
+        ],
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g131_second_beige_live0614b",
+          "g131_k_for_second_beige_live0614b",
+          "g131_second_slot_empty",
+          "g131_zhangfei_second_d7_live0614b"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第二次悲歌选择仅剩的梅花K借刀",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g131_native_second_beige_prompt",
+        "g131_native_club_k_only_prompt",
+        "g131_second_slot_empty_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g131_second_beige",
+          "g131_k_for_second_beige",
+          "g131_second_slot_empty"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g131_native_second_beige_prompt",
+          "g131_04_second_beige_choose_k_selected",
+          "g131_second_slot_empty_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g131_second_beige",
+          "g131_k_raised",
+          "g131_second_slot_empty"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃K，让张飞弃完手牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g131_native_second_beige_prompt",
+        "g131_04_second_beige_choose_k_selected",
+        "g131_second_slot_empty_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g131_second_beige",
+          "g131_k_raised",
+          "g131_second_slot_empty"
+        ]
+      ]
+    },
+    {
+      "label": "点第二槽方块K杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g131_diamond10_slash",
+        "g131_diamond_k_slash"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g131_06_choose_diamond_k_selected",
+          "g131_zhangfei_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "唯一合法目标张飞已选中，确认出杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g131_06_choose_diamond_k_selected",
+        "g131_zhangfei_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g131_diamond_k_selected",
+          "g131_zhangfei_selected"
+        ]
+      ]
+    },
+    {
+      "label": "若求桃仍在，确认对象张飞后点取消",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g131_zhangfei_needs_peach_prompt",
+        "g131_diamond_ten_disabled_after_slash"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g131_north_dying_response"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g131_zhangfei_dead"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

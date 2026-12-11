@@ -1,0 +1,577 @@
+{
+  "stage": 149,
+  "title": "曹氏英雄",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1JHXMBREqH/?p=9",
+  "locators": {
+    "g149_archers_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_archers_heart_a.png",
+      "max_distance": 0.075
+    },
+    "g149_arrow_prompt": {
+      "region": [
+        0.28958333333333336,
+        0.7101851851851851,
+        0.6666666666666666,
+        0.7435185185185185
+      ],
+      "template": "ui/guide/g149_arrow_prompt.png",
+      "max_distance": 0.09
+    },
+    "g149_arrows_submit_card_rank_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage149/g149_arrows_submit_card_rank_prompt.png",
+      "max_distance": 0.075
+    },
+    "g149_arrows_submit_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g149_arrows_submit_video_card_rank_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/stage149/g149_arrows_submit_video_card_rank_prompt.png",
+      "max_distance": 0.085
+    },
+    "g149_arrows_submit_video_confirm": {
+      "region": [
+        0.4088541666666667,
+        0.6361111111111111,
+        0.525,
+        0.6814814814814815
+      ],
+      "template": "ui/stage149/g149_arrows_submit_video_confirm.png",
+      "max_distance": 0.062
+    },
+    "g149_borrow_dodge_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 5
+      }
+    },
+    "g149_borrow_order": {
+      "region": [
+        0.26614583333333336,
+        0.7055555555555556,
+        0.7203125,
+        0.7462962962962963
+      ],
+      "template": "ui/guide/g149_borrow_order.png",
+      "max_distance": 0.095
+    },
+    "g149_borrow_order_native_0231": {
+      "region": [
+        0.17135416666666667,
+        0.7166666666666667,
+        0.46510416666666665,
+        0.7444444444444445
+      ],
+      "template": "ui/stage149/g149_borrow_order_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g149_borrow_raised": {
+      "region": [
+        0.2713541666666667,
+        0.7481481481481481,
+        0.35,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_borrow_club_q.png",
+      "max_distance": 0.075
+    },
+    "g149_borrow_ready": {
+      "region": [
+        0.2713541666666667,
+        0.7638888888888888,
+        0.35,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_borrow_club_q.png",
+      "max_distance": 0.075
+    },
+    "g149_caoxiu_borrow_respond_jink_prompt": {
+      "region": [
+        0.34739583333333335,
+        0.7157407407407408,
+        0.6479166666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage149/official_5b6db69e838a69271c5bc8fb.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_053614_c27996",
+        "frame": "borrow_dodge.png"
+      }
+    },
+    "g149_caoxiu_dying_badge_prompt": {
+      "region": [
+        0.47760416666666666,
+        0.11203703703703703,
+        0.5192708333333333,
+        0.21296296296296297
+      ],
+      "template": "ui/stage149/g149_caoxiu_dying_badge_prompt.png",
+      "max_distance": 0.11
+    },
+    "g149_caoxiu_rescue_short_prompt": {
+      "region": [
+        0.38645833333333335,
+        0.7074074074074074,
+        0.5958333333333333,
+        0.7453703703703703
+      ],
+      "template": "ui/stage149/g149_caoxiu_rescue_short_prompt.png",
+      "max_distance": 0.11
+    },
+    "g149_caoxiu_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.46927083333333336,
+          0.1037037037037037,
+          0.5239583333333333,
+          0.22314814814814815
+        ]
+      }
+    },
+    "g149_caoxiu_selected": {
+      "region": [
+        0.4296875,
+        0.09351851851851851,
+        0.44166666666666665,
+        0.24074074074074073
+      ],
+      "selected_glow": 0.08
+    },
+    "g149_d2_jink_table": {
+      "region": [
+        0.4973958333333333,
+        0.4009259259259259,
+        0.5807291666666666,
+        0.5037037037037037
+      ],
+      "template": "ui/guide/g149_d2_jink_table.png",
+      "max_distance": 0.105
+    },
+    "g149_duel_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.075
+    },
+    "g149_duel_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.075
+    },
+    "g149_duel_table": {
+      "region": [
+        0.4588541666666667,
+        0.39537037037037037,
+        0.5364583333333334,
+        0.5018518518518519
+      ],
+      "template": "ui/guide/g149_duel_table.png",
+      "max_distance": 0.105
+    },
+    "g149_jiangchi_less_cards": {
+      "region": [
+        0.5177083333333333,
+        0.6203703703703703,
+        0.715625,
+        0.6916666666666667
+      ],
+      "template": "ui/stage149/official_2b4c76f731c54310cc8d8e81.png",
+      "max_distance": 0.11,
+      "reference_capture": {
+        "run": "20261203_053614_c27996",
+        "frame": "jiangchi_more.png"
+      }
+    },
+    "g149_jiangchi_more_cards": {
+      "region": [
+        0.284375,
+        0.6203703703703703,
+        0.4786458333333333,
+        0.6916666666666667
+      ],
+      "template": "ui/stage149/official_1cb0aa130c3f53498d4ba3bc.png",
+      "max_distance": 0.11,
+      "reference_capture": {
+        "run": "20261203_053614_c27996",
+        "frame": "jiangchi_more.png"
+      }
+    },
+    "g149_jiangchi_offer": {
+      "region": [
+        0.3125,
+        0.7166666666666667,
+        0.4869791666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage149/official_2df62898e23f3a2d27782c2d.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_053614_c27996",
+        "frame": "jiangchi_confirm.png"
+      }
+    },
+    "g149_mvp_finish": {
+      "region": [
+        0.53125,
+        0.2361111111111111,
+        0.8546875,
+        0.3972222222222222
+      ],
+      "template": "ui/guide/g149_mvp_finish.png",
+      "max_distance": 0.15
+    },
+    "g149_self_borrow_selected": {
+      "region": [
+        0.9416666666666667,
+        0.775,
+        0.996875,
+        0.9675925925925926
+      ],
+      "template": "ui/guide/g149_self_borrow_selected.png",
+      "max_distance": 0.092
+    },
+    "g149_self_borrow_selected_native_0231": {
+      "region": [
+        0.8916666666666667,
+        0.7379629629629629,
+        0.9567708333333333,
+        0.9462962962962963
+      ],
+      "template": "ui/stage149/g149_self_borrow_selected_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g149_south_answer": {
+      "region": [
+        0.4979166666666667,
+        0.39537037037037037,
+        0.578125,
+        0.5
+      ],
+      "template": "ui/guide/g149_south_answer.png",
+      "max_distance": 0.105
+    },
+    "g149_south_prompt": {
+      "region": [
+        0.28958333333333336,
+        0.7101851851851851,
+        0.6666666666666666,
+        0.7435185185185185
+      ],
+      "template": "ui/guide/g149_south_prompt.png",
+      "max_distance": 0.09
+    },
+    "g149_south_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage24/s24_barbarian_club7_label.png",
+      "max_distance": 0.075
+    },
+    "g149_south_submit_card_rank_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage149/g149_south_submit_card_rank_prompt.png",
+      "max_distance": 0.075
+    },
+    "g149_south_submit_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g149_south_submit_video_card_rank_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.75,
+        0.2515625,
+        0.825925925925926
+      ],
+      "template": "ui/stage149/g149_south_submit_video_card_rank_prompt.png",
+      "max_distance": 0.085
+    },
+    "g149_south_submit_video_confirm": {
+      "region": [
+        0.4088541666666667,
+        0.6361111111111111,
+        0.525,
+        0.6814814814814815
+      ],
+      "template": "ui/stage149/g149_south_submit_video_confirm.png",
+      "max_distance": 0.062
+    },
+    "g149_video_borrow_respond_jink_prompt": {
+      "region": [
+        0.371875,
+        0.712037037037037,
+        0.6020833333333333,
+        0.7462962962962963
+      ],
+      "template": "ui/stage149/g149_video_borrow_respond_jink_prompt.png",
+      "max_distance": 0.105
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage149/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_053614_c27996",
+        "frame": "caoxiu_dying_cancel.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "对应技能询问时确认",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g149_jiangchi_offer"
+      ],
+      "skip_if": [
+        [
+          "g149_jiangchi_more_cards",
+          "g149_jiangchi_less_cards"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "按技能选项身份点击指定按钮",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4114583333333333,
+        0.6555555555555556
+      ],
+      "expect": [
+        "g149_jiangchi_less_cards",
+        "g149_jiangchi_more_cards"
+      ]
+    },
+    {
+      "label": "选择手牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g149_borrow_ready",
+      "expect": [
+        "battle_idle",
+        "g149_borrow_ready",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "确认使用选中的牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g149_borrow_raised",
+        "g149_borrow_order",
+        "g149_caoxiu_selected",
+        "g149_self_borrow_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g149_borrow_raised",
+          "g149_borrow_order_native_0231",
+          "g149_caoxiu_selected",
+          "g149_self_borrow_selected_native_0231"
+        ]
+      ]
+    },
+    {
+      "label": "确认自动抬起的正确响应牌",
+      "timeout": 12,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g149_borrow_dodge_slot_selected",
+        "g149_caoxiu_borrow_respond_jink_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g149_borrow_dodge_slot_selected",
+          "g149_video_borrow_respond_jink_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选择手牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g149_south_ready",
+      "expect": [
+        "battle_idle",
+        "g149_south_ready",
+        "g149_d2_jink_table"
+      ]
+    },
+    {
+      "label": "确认使用选中的牌",
+      "timeout": 12,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g149_south_submit_slot_selected",
+        "g149_south_submit_card_rank_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "g149_south_submit_video_confirm",
+          "g149_south_submit_slot_selected",
+          "g149_south_submit_video_card_rank_prompt",
+          "g149_south_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选择手牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g149_duel_ready",
+      "expect": [
+        "battle_idle",
+        "g149_duel_ready",
+        "g149_south_answer"
+      ]
+    },
+    {
+      "label": "确认使用选中的牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g149_duel_raised",
+        "g149_caoxiu_selected"
+      ]
+    },
+    {
+      "label": "选择手牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g149_archers_ready",
+      "expect": [
+        "battle_idle",
+        "g149_archers_ready",
+        "g149_duel_table"
+      ]
+    },
+    {
+      "label": "确认使用选中的牌",
+      "timeout": 12,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g149_arrows_submit_slot_selected",
+        "g149_arrows_submit_card_rank_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "g149_arrows_submit_video_confirm",
+          "g149_arrows_submit_slot_selected",
+          "g149_arrows_submit_video_card_rank_prompt",
+          "g149_arrow_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "提示仍在时取消，已到后继则跳过",
+      "timeout": 24,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g149_caoxiu_seat_dying"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g149_caoxiu_rescue_short_prompt",
+          "g149_caoxiu_dying_badge_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ],
+        [
+          "g149_mvp_finish"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

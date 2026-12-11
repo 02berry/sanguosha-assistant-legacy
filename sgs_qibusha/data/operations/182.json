@@ -1,0 +1,205 @@
+{
+  "stage": 182,
+  "source": "https://www.bilibili.com/video/BV1vTXDBNEUe/?p=2",
+  "stage_name": "塞翁失马",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "潘璋马忠",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "正上SP董承装备♠A古锭刀后出♦6杀。确认八卦阵，♣A白银狮子判定失败后取消出♦2闪。受伤后选装备区♠2八卦阵确认夺刀，取得♠A古锭刀。",
+      "source_seconds": [
+        1,
+        9
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "出",
+            "instruction": "出♦6杀"
+          },
+          "evidence": "正上SP董承装备♠A古锭刀后出♦6杀",
+          "when": "正上SP董承装备♠A古锭刀"
+        },
+        {
+          "op": "confirm",
+          "value": "确认八卦阵",
+          "evidence": "确认八卦阵"
+        },
+        {
+          "op": "cancel",
+          "value": "取消出♦2闪",
+          "evidence": "♣A白银狮子判定失败后取消出♦2闪",
+          "when": "♣A白银狮子判定失败"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♠2八卦阵"
+            ],
+            "instruction": "选装备区♠2八卦阵确认夺刀"
+          },
+          "evidence": "受伤后选装备区♠2八卦阵确认夺刀",
+          "when": "受伤"
+        }
+      ],
+      "postcondition": "取得♠A古锭刀"
+    },
+    {
+      "source_step": 2,
+      "pattern": "select_card",
+      "source_text": "SP董承对潘璋马忠发动承诏。选手里♦2闪与他的♦9杀拼点，等拼点败北后取消虚拟杀响应。保留♠A古锭刀。",
+      "source_seconds": [
+        9,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦2闪",
+              "♦9杀"
+            ],
+            "instruction": "选手里♦2闪与他的♦9杀拼点"
+          },
+          "evidence": "选手里♦2闪与他的♦9杀拼点"
+        },
+        {
+          "op": "wait",
+          "value": "等拼点败北后取消虚拟杀响应",
+          "evidence": "等拼点败北后取消虚拟杀响应"
+        }
+      ],
+      "postcondition": "等拼点败北后取消虚拟杀响应。保留♠A古锭刀",
+      "unresolved": [
+        {
+          "source_text": "SP董承对潘璋马忠发动承诏",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "observe",
+      "source_text": "等左侧朱治发动安国，让SP董承从装备区收回♥5赤兔。随后朱治用铁索连环横置正上SP董承和右侧SP司马朗。等司马朗发动郡兵及潘璋马忠正常摸牌。",
+      "source_seconds": [
+        15,
+        25
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等左侧朱治发动安国",
+          "evidence": "等左侧朱治发动安国"
+        },
+        {
+          "op": "wait",
+          "value": "等司马朗发动郡兵及潘璋马忠正常摸牌",
+          "evidence": "等司马朗发动郡兵及潘璋马忠正常摸牌"
+        }
+      ],
+      "postcondition": "等左侧朱治发动安国。等司马朗发动郡兵及潘璋马忠正常摸牌",
+      "unresolved": [
+        {
+          "source_text": "让SP董承从装备区收回♥5赤兔",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "随后朱治用铁索连环横置正上SP董承和右侧SP司马朗",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♦3顺手牵羊指定右侧SP司马朗，拿他唯一的手牌♥7火杀。装备♣5的卢，再装备♠A古锭刀。",
+      "source_seconds": [
+        25,
+        31
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♦3顺手牵羊指定右侧SP司马朗",
+            "target": "右侧SP司马朗"
+          },
+          "evidence": "用♦3顺手牵羊指定右侧SP司马朗"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "拿他唯一的手牌♥7火杀",
+            "cards": [
+              "♥7火杀"
+            ],
+            "zone": "手牌"
+          },
+          "evidence": "拿他唯一的手牌♥7火杀"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣5的卢",
+            "intent": "装备",
+            "instruction": "装备♣5的卢"
+          },
+          "evidence": "装备♣5的卢"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "装备",
+            "instruction": "装备♠A古锭刀"
+          },
+          "evidence": "再装备♠A古锭刀"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 5,
+      "pattern": "use_card",
+      "source_text": "用刚拿到的♥7火杀打已空手的SP司马朗。等暗箭和古锭刀加伤，依次取消SP司马朗和受到连环传导的SP董承的求桃。",
+      "source_seconds": [
+        31,
+        55
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7火杀",
+            "intent": "用",
+            "instruction": "用刚拿到的♥7火杀打已空手的SP司马朗",
+            "target": "已空手的SP司马朗"
+          },
+          "evidence": "用刚拿到的♥7火杀打已空手的SP司马朗"
+        },
+        {
+          "op": "wait",
+          "value": "等暗箭和古锭刀加伤",
+          "evidence": "等暗箭和古锭刀加伤"
+        }
+      ],
+      "postcondition": "等暗箭和古锭刀加伤",
+      "unresolved": [
+        {
+          "source_text": "依次取消SP司马朗和受到连环传导的SP董承的求桃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

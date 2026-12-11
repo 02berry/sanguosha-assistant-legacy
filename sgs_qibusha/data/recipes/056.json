@@ -1,0 +1,89 @@
+{
+  "stage": 56,
+  "title": "连环计",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1TjXWB5Esp/?p=6",
+  "locators": {},
+  "actions": [
+    {
+      "label": "点离间",
+      "expect": [
+        "battle_idle",
+        "card_wine_diamond_9_ready",
+        "card_slash_thunder_spade_4_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 10,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ]
+    },
+    {
+      "label": "离间弃方块9酒",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_wine_diamond_9_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 10,
+      "tap": "card_wine_diamond_9_ready"
+    },
+    {
+      "label": "先点右上吕布",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_wine_diamond_9_raised"
+      ],
+      "settle": 0.23,
+      "timeout": 10,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ]
+    },
+    {
+      "label": "后点左上董卓",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_wine_diamond_9_raised"
+      ],
+      "settle": 0.23,
+      "timeout": 10,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ]
+    },
+    {
+      "label": "确认离间，吕布先杀",
+      "expect": [
+        "battle_active_confirm",
+        "card_wine_diamond_9_raised"
+      ],
+      "settle": 0.75,
+      "timeout": 10,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "等吕布阵亡，董卓弃藤甲并回到出牌阶段，选黑桃4雷杀",
+      "expect": [
+        "battle_idle",
+        "card_slash_thunder_spade_4_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 24,
+      "tap": "card_slash_thunder_spade_4_ready"
+    },
+    {
+      "label": "确认雷杀收尾",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_thunder_spade_4_raised"
+      ],
+      "settle": 0.0,
+      "timeout": 10,
+      "tap": "battle_active_confirm"
+    }
+  ]
+}

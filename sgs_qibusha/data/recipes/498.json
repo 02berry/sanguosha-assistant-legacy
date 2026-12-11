@@ -1,0 +1,614 @@
+{
+  "stage": 498,
+  "title": "势如破竹",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=98",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g498_chen_gong_defeated": {
+      "region": [
+        0.2875,
+        0.05185185185185185,
+        0.3859375,
+        0.29907407407407405
+      ],
+      "template": "ui/stage498/g498_chen_gong_defeated.png",
+      "max_distance": 0.112
+    },
+    "g498_chen_gong_drag_target": {
+      "region": [
+        0.2760416666666667,
+        0.08055555555555556,
+        0.39010416666666664,
+        0.29444444444444445
+      ],
+      "template": "ui/stage498/g498_chen_gong_drag_target.png",
+      "max_distance": 0.105
+    },
+    "g498_chen_gong_dying": {
+      "region": [
+        0.3109375,
+        0.10925925925925926,
+        0.35625,
+        0.2212962962962963
+      ],
+      "template": "ui/stage498/g498_chen_gong_dying.png",
+      "max_distance": 0.102
+    },
+    "g498_chen_gong_rescue": {
+      "region": [
+        0.34010416666666665,
+        0.7083333333333334,
+        0.6640625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage498/g498_chen_gong_rescue.png",
+      "max_distance": 0.085
+    },
+    "g498_club2_renwang": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage498/g498_club2_renwang.png",
+      "max_distance": 0.075
+    },
+    "g498_club2_renwang_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage498/g498_club2_renwang_raised.png",
+      "max_distance": 0.075
+    },
+    "g498_diamond8_slash_after_wine": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage498/g498_diamond8_slash_after_wine.png",
+      "max_distance": 0.075
+    },
+    "g498_diamond8_slash_initial": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage498/g498_diamond8_slash_initial.png",
+      "max_distance": 0.075
+    },
+    "g498_diamond_a_duel_after_wine": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage498/g498_diamond_a_duel_after_wine.png",
+      "max_distance": 0.075
+    },
+    "g498_empty_two_slots": {
+      "region": [
+        0.07291666666666667,
+        0.762962962962963,
+        0.2484375,
+        0.825925925925926
+      ],
+      "template": "ui/stage498/g498_empty_two_slots.png",
+      "max_distance": 0.117
+    },
+    "g498_heart2_fire_attack_miewu_material": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage498/g498_heart2_fire_attack_miewu_material.png",
+      "max_distance": 0.075
+    },
+    "g498_heart2_fire_attack_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage498/g498_heart2_fire_attack_ready.png",
+      "max_distance": 0.075
+    },
+    "g498_heart2_fire_attack_turned_wine": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage498/g498_heart2_fire_attack_turned_wine.png",
+      "max_distance": 0.075
+    },
+    "g498_miewu_available": {
+      "region": [
+        0.7776041666666667,
+        0.8314814814814815,
+        0.8630208333333333,
+        0.8916666666666667
+      ],
+      "template": "ui/stage498/g498_miewu_available.png",
+      "max_distance": 0.098
+    },
+    "g498_miewu_material_prompt": {
+      "region": [
+        0.042708333333333334,
+        0.7027777777777777,
+        0.9494791666666667,
+        0.75
+      ],
+      "template": "ui/stage498/g498_miewu_material_prompt.png",
+      "max_distance": 0.102
+    },
+    "g498_miewu_option_panel": {
+      "region": [
+        0.45,
+        0.21574074074074073,
+        0.5510416666666667,
+        0.27870370370370373
+      ],
+      "template": "ui/stage498/g498_miewu_option_panel.png",
+      "max_distance": 0.092
+    },
+    "g498_miewu_peach_option": {
+      "region": [
+        0.0515625,
+        0.5472222222222223,
+        0.15260416666666668,
+        0.612037037037037
+      ],
+      "template": "ui/stage498/g498_miewu_peach_option.png",
+      "max_distance": 0.1
+    },
+    "g498_miewu_wine_option": {
+      "region": [
+        0.17916666666666667,
+        0.5472222222222223,
+        0.28020833333333334,
+        0.612037037037037
+      ],
+      "template": "ui/stage498/g498_miewu_wine_option.png",
+      "max_distance": 0.095
+    },
+    "g498_renwang_equipped": {
+      "region": [
+        0.8703125,
+        0.8851851851851852,
+        0.9567708333333333,
+        0.9814814814814815
+      ],
+      "template": "ui/stage498/g498_renwang_equipped.png",
+      "max_distance": 0.116
+    },
+    "g498_spade5_jueying": {
+      "region": [
+        0.2703125,
+        0.7638888888888888,
+        0.36354166666666665,
+        0.8314814814814815
+      ],
+      "template": "ui/stage498/g498_spade5_jueying_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g498_spade5_jueying_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage498/g498_spade5_jueying_raised.png",
+      "max_distance": 0.075
+    },
+    "g498_spade_a_guding": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage498/g498_spade_a_guding.png",
+      "max_distance": 0.075
+    },
+    "g498_spade_a_guding_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage498/g498_spade_a_guding_raised.png",
+      "max_distance": 0.075
+    },
+    "g498_wine_conversion_text_on_card": {
+      "region": [
+        0.178125,
+        0.8314814814814815,
+        0.2578125,
+        0.9
+      ],
+      "template": "ui/stage498/g498_wine_conversion_text_on_card.png",
+      "max_distance": 0.087
+    },
+    "g498_wine_prompt_confirm": {
+      "region": [
+        0.23489583333333333,
+        0.7083333333333334,
+        0.7739583333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage498/g498_wine_prompt_confirm.png",
+      "max_distance": 0.095
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g498_hand_slot_ready_3_3": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g498_raised_slot_3_of_3": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g498_hand_slot_ready_1_2": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g498_raised_slot_1_of_2": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g498_hand_slot_ready_1_1": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g498_raised_slot_1_of_1": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g498_hand_slot_ready_2_5": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 5
+      }
+    },
+    "g498_equipment_in_third_slot": {
+      "hand_slot_present": {
+        "slot": 3,
+        "count": 5
+      }
+    },
+    "g498_raised_slot_2_of_2": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "fixed_hand_ready_standard_3_3": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "fixed_hand_ready_standard_1_2": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "fixed_hand_ready_standard_1_1": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "fixed_hand_ready_standard_2_5": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 5
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选黑桃5绝影",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g498_spade5_jueying",
+        "g498_hand_slot_ready_3_3"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g498_spade5_jueying",
+          "g498_hand_slot_ready_3_3"
+        ]
+      ],
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "skip_if": [
+        [
+          "g498_raised_slot_3_of_3",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定装备黑桃5绝影",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g498_raised_slot_3_of_3",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g498_spade5_jueying_raised"
+      ]
+    },
+    {
+      "label": "选黑桃A古锭刀",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g498_spade_a_guding",
+        "g498_hand_slot_ready_1_2"
+      ],
+      "hand_slot": {
+        "slot": 1,
+        "count": 2
+      },
+      "skip_if": [
+        [
+          "g498_raised_slot_1_of_2",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定装备古锭刀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g498_raised_slot_1_of_2",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g498_spade_a_guding_raised"
+      ]
+    },
+    {
+      "label": "选梅花2仁王盾",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g498_club2_renwang",
+        "g498_hand_slot_ready_1_1"
+      ],
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "skip_if": [
+        [
+          "g498_raised_slot_1_of_1",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定装备仁王盾",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g498_raised_slot_1_of_1",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g498_club2_renwang_raised"
+      ]
+    },
+    {
+      "label": "确认三件装备已就位且无手牌，结束出牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g498_empty_two_slots",
+        "g498_renwang_equipped",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "进入放权额外回合后点灭吴",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g498_miewu_available",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g498_diamond8_slash_initial",
+        "g498_heart2_fire_attack_ready",
+        "g498_miewu_available"
+      ]
+    },
+    {
+      "label": "选择手牌第2槽红桃2火攻作为灭吴材料",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "battle_disabled_confirm",
+        "g498_miewu_material_prompt",
+        "g498_heart2_fire_attack_miewu_material",
+        "g498_hand_slot_ready_2_5",
+        "g498_equipment_in_third_slot"
+      ],
+      "hand_slot": {
+        "slot": 2,
+        "count": 5
+      }
+    },
+    {
+      "label": "灭吴牌名面板点第3排第2个酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g498_miewu_wine_option",
+      "expect": [
+        "g498_miewu_option_panel",
+        "g498_miewu_peach_option",
+        "g498_miewu_wine_option"
+      ]
+    },
+    {
+      "label": "核对火攻牌上的酒字并确定使用",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g498_heart2_fire_attack_turned_wine",
+        "g498_wine_conversion_text_on_card",
+        "g498_wine_prompt_confirm",
+        "battle_active_confirm",
+        "g498_raised_slot_2_of_2"
+      ]
+    },
+    {
+      "label": "从方块8杀拖到左上谋陈宫，保留方块A决斗",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.33177083333333335,
+          0.17407407407407408
+        ],
+        "milliseconds": 280,
+        "hand_slot": {
+          "slot": 1,
+          "count": 2
+        }
+      },
+      "expect": [
+        "g498_diamond8_slash_after_wine",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g498_diamond_a_duel_after_wine",
+        "g498_chen_gong_drag_target",
+        "g498_hand_slot_ready_1_2"
+      ]
+    },
+    {
+      "label": "取消对濒死谋陈宫的救援",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g498_chen_gong_rescue",
+        "g498_chen_gong_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g498_chen_gong_defeated"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

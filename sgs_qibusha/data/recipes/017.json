@@ -1,0 +1,403 @@
+{
+  "stage": 17,
+  "title": "主领江东",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1xiQUBCE7g/?p=7",
+  "locators": {
+    "s17_objective": {
+      "region": [
+        0.033854166666666664,
+        0.06944444444444445,
+        0.15729166666666666,
+        0.13148148148148148
+      ],
+      "template": "ui/stage17/s17_objective.png",
+      "max_distance": 0.08
+    },
+    "s17_recast_button": {
+      "region": [
+        0.24166666666666667,
+        0.6305555555555555,
+        0.3177083333333333,
+        0.6888888888888889
+      ],
+      "template": "ui/stage17/s17_recast_button.png",
+      "max_distance": 0.081
+    },
+    "s17_recast_text": {
+      "region": [
+        0.2786458333333333,
+        0.7129629629629629,
+        0.38177083333333334,
+        0.7472222222222222
+      ],
+      "template": "ui/stage17/s17_recast_text.png",
+      "max_distance": 0.1
+    },
+    "s17_dismantle_window": {
+      "region": [
+        0.4239583333333333,
+        0.15925925925925927,
+        0.5755208333333334,
+        0.2111111111111111
+      ],
+      "template": "ui/stage17/s17_dismantle_window.png",
+      "max_distance": 0.092
+    },
+    "s17_enemy_diamond_j": {
+      "region": [
+        0.13072916666666667,
+        0.2611111111111111,
+        0.21197916666666666,
+        0.33611111111111114
+      ],
+      "template": "ui/stage17/s17_enemy_diamond_j.png",
+      "max_distance": 0.071
+    },
+    "s17_balance_ready": {
+      "region": [
+        0.7729166666666667,
+        0.837037037037037,
+        0.8453125,
+        0.8925925925925926
+      ],
+      "template": "ui/stage17/s17_balance_ready.png",
+      "max_distance": 0.088
+    },
+    "s17_balance_prompt": {
+      "region": [
+        0.3385416666666667,
+        0.7129629629629629,
+        0.58125,
+        0.7490740740740741
+      ],
+      "template": "ui/stage17/s17_balance_prompt.png",
+      "max_distance": 0.105
+    },
+    "s17_liu_empty": {
+      "region": [
+        0.4317708333333333,
+        0.29444444444444445,
+        0.4609375,
+        0.337037037037037
+      ],
+      "template": "ui/stage17/s17_liu_empty.png",
+      "max_distance": 0.07
+    },
+    "s17_blade_equipped": {
+      "region": [
+        0.9020833333333333,
+        0.8935185185185185,
+        0.9890625,
+        0.9138888888888889
+      ],
+      "template": "ui/stage17/s17_blade_equipped.png",
+      "max_distance": 0.07
+    },
+    "s17_liu_dying_text": {
+      "region": [
+        0.3640625,
+        0.7138888888888889,
+        0.6192708333333333,
+        0.7481481481481481
+      ],
+      "template": "ui/stage17/s17_liu_dying_text.png",
+      "max_distance": 0.105
+    },
+    "s17_liu_help": {
+      "region": [
+        0.48489583333333336,
+        0.10277777777777777,
+        0.5135416666666667,
+        0.2064814814814815
+      ],
+      "template": "ui/stage17/s17_liu_help.png",
+      "max_distance": 0.103
+    },
+    "s17_cancel_rescue": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6888888888888889
+      ],
+      "template": "ui/stage17/s17_cancel_rescue.png",
+      "max_distance": 0.095
+    },
+    "s17_wine_used": {
+      "region": [
+        0.1734375,
+        0.7675925925925926,
+        0.24322916666666666,
+        0.8194444444444444
+      ],
+      "template": "ui/stage17/s17_wine_used.png",
+      "max_distance": 0.078
+    },
+    "s17_dismantle_heart_q_ready": {
+      "hand_template": "ui/stage17/s17_dismantle_heart_q_label.png",
+      "hand_state": "ready"
+    },
+    "s17_dismantle_heart_q_raised": {
+      "hand_template": "ui/stage17/s17_dismantle_heart_q_label.png",
+      "hand_state": "raised"
+    },
+    "s17_dodge_diamond_2_ready": {
+      "hand_template": "ui/stage17/s17_dodge_diamond_2_label.png",
+      "hand_state": "ready"
+    },
+    "s17_dodge_diamond_2_raised": {
+      "hand_template": "ui/stage17/s17_dodge_diamond_2_label.png",
+      "hand_state": "raised"
+    },
+    "s17_dodge_diamond_3_ready": {
+      "hand_template": "ui/stage17/s17_dodge_diamond_3_label.png",
+      "hand_state": "ready"
+    },
+    "s17_dodge_diamond_3_raised": {
+      "hand_template": "ui/stage17/s17_dodge_diamond_3_label.png",
+      "hand_state": "raised"
+    },
+    "s17_liu_selected": {
+      "region": [
+        0.42239583333333336,
+        0.12777777777777777,
+        0.4375,
+        0.2037037037037037
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "第17关 · 选择黑桃J铁索连环",
+      "expect": [
+        "s17_objective",
+        "battle_idle",
+        "card_chain_spade_j_ready"
+      ],
+      "tap": "card_chain_spade_j_ready",
+      "timeout": 18,
+      "settle": 0.36
+    },
+    {
+      "label": "第17关 · 点击左边重铸",
+      "expect": [
+        "s17_objective",
+        "card_chain_spade_j_raised",
+        "s17_recast_button",
+        "s17_recast_text",
+        "battle_disabled_confirm"
+      ],
+      "tap": [
+        0.27708333333333335,
+        0.6620370370370371
+      ],
+      "timeout": 8,
+      "settle": 0.65
+    },
+    {
+      "label": "第17关 · 重铸后选择红桃A万箭齐发",
+      "expect": [
+        "s17_objective",
+        "battle_idle",
+        "card_archers_heart_a_ready"
+      ],
+      "tap": "card_archers_heart_a_ready",
+      "timeout": 14,
+      "settle": 0.36
+    },
+    {
+      "label": "第17关 · 确认使用万箭齐发",
+      "expect": [
+        "s17_objective",
+        "card_archers_heart_a_raised",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm",
+      "timeout": 8,
+      "settle": 0.7
+    },
+    {
+      "label": "第17关 · 刘表打出首张闪后选择红桃Q过河拆桥",
+      "expect": [
+        "s17_objective",
+        "battle_idle",
+        "s17_dismantle_heart_q_ready"
+      ],
+      "tap": "s17_dismantle_heart_q_ready",
+      "timeout": 16,
+      "settle": 0.36
+    },
+    {
+      "label": "第17关 · 确认对自动选中的刘表使用过拆",
+      "expect": [
+        "s17_objective",
+        "s17_dismantle_heart_q_raised",
+        "s17_liu_selected",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm",
+      "timeout": 8,
+      "settle": 0.36
+    },
+    {
+      "label": "第17关 · 拆除刘表手牌区的方块J闪",
+      "expect": [
+        "s17_objective",
+        "s17_dismantle_window",
+        "s17_enemy_diamond_j"
+      ],
+      "tap": [
+        0.17447916666666666,
+        0.36574074074074076
+      ],
+      "timeout": 12,
+      "settle": 0.67
+    },
+    {
+      "label": "第17关 · 刘表空手后发动制衡",
+      "expect": [
+        "s17_objective",
+        "battle_idle",
+        "s17_liu_empty",
+        "s17_balance_ready"
+      ],
+      "tap": [
+        0.8083333333333333,
+        0.8675925925925926
+      ],
+      "timeout": 13,
+      "settle": 0.36
+    },
+    {
+      "label": "第17关 · 先选择方块3闪",
+      "expect": [
+        "s17_objective",
+        "s17_balance_prompt",
+        "battle_disabled_confirm",
+        "s17_dodge_diamond_3_ready"
+      ],
+      "tap": "s17_dodge_diamond_3_ready",
+      "timeout": 8,
+      "settle": 0.36
+    },
+    {
+      "label": "第17关 · 再选择方块2闪",
+      "expect": [
+        "s17_objective",
+        "s17_balance_prompt",
+        "s17_dodge_diamond_3_raised",
+        "s17_dodge_diamond_2_ready",
+        "battle_active_confirm"
+      ],
+      "tap": "s17_dodge_diamond_2_ready",
+      "timeout": 8,
+      "settle": 0.36
+    },
+    {
+      "label": "第17关 · 核对两张闪均抬起后确认制衡",
+      "expect": [
+        "s17_objective",
+        "s17_balance_prompt",
+        "s17_dodge_diamond_3_raised",
+        "s17_dodge_diamond_2_raised",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm",
+      "timeout": 8,
+      "settle": 0.69
+    },
+    {
+      "label": "第17关 · 选择方块9酒",
+      "expect": [
+        "s17_objective",
+        "battle_idle",
+        "card_wine_diamond_9_ready",
+        "card_slash_diamond_6_ready",
+        "card_slash_club_2_ready"
+      ],
+      "tap": "card_wine_diamond_9_ready",
+      "timeout": 14,
+      "settle": 0.36
+    },
+    {
+      "label": "第17关 · 确认喝酒",
+      "expect": [
+        "s17_objective",
+        "card_wine_diamond_9_raised",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm",
+      "timeout": 8,
+      "settle": 0.65
+    },
+    {
+      "label": "第17关 · 选择黑桃A古锭刀",
+      "expect": [
+        "s17_objective",
+        "battle_idle",
+        "card_ancient_blade_spade_a_ready",
+        "card_slash_diamond_6_ready",
+        "s17_wine_used"
+      ],
+      "tap": "card_ancient_blade_spade_a_ready",
+      "timeout": 12,
+      "settle": 0.36
+    },
+    {
+      "label": "第17关 · 确认装备古锭刀",
+      "expect": [
+        "s17_objective",
+        "card_ancient_blade_spade_a_raised",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm",
+      "timeout": 8,
+      "settle": 0.65
+    },
+    {
+      "label": "第17关 · 选择方块6红杀",
+      "expect": [
+        "s17_objective",
+        "battle_idle",
+        "s17_blade_equipped",
+        "s17_liu_empty",
+        "card_slash_diamond_6_ready"
+      ],
+      "tap": "card_slash_diamond_6_ready",
+      "timeout": 12,
+      "settle": 0.36
+    },
+    {
+      "label": "第17关 · 确认红杀攻击自动选中的空手刘表",
+      "expect": [
+        "s17_objective",
+        "card_slash_diamond_6_raised",
+        "s17_liu_selected",
+        "s17_liu_empty",
+        "battle_active_confirm",
+        "s17_blade_equipped"
+      ],
+      "tap": "battle_active_confirm",
+      "timeout": 8,
+      "settle": 0.84
+    },
+    {
+      "label": "第17关 · 刘表濒死时取消救援",
+      "expect": [
+        "s17_objective",
+        "s17_liu_dying_text",
+        "s17_liu_help",
+        "s17_cancel_rescue",
+        "battle_disabled_confirm"
+      ],
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "timeout": 24,
+      "settle": 0.78
+    }
+  ]
+}

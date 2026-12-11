@@ -1,0 +1,822 @@
+{
+  "stage": 91,
+  "title": "抬棺死战",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1FVXsBKEPs/?p=1",
+  "locators": {
+    "g91_borrow_prompt": {
+      "region": [
+        0.23645833333333333,
+        0.7166666666666667,
+        0.5145833333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage91/g91_borrow_prompt_native_0026.png",
+      "max_distance": 0.087
+    },
+    "g91_club7_nanman_raised_selected": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.24479166666666666,
+        0.8185185185185185
+      ],
+      "template": "ui/stage91/g91_club7_nanman_raised_selected.png",
+      "max_distance": 0.087
+    },
+    "g91_club7_nanman_ready": {
+      "hand_template": "ui/stage91/g91_club7_nanman.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g91_clubq_borrow_ready": {
+      "hand_template": "ui/stage91/g91_clubq_borrow.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g91_diamond6_slash_raised_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.14739583333333334,
+        0.812037037037037
+      ],
+      "template": "ui/stage91/g91_diamond6_slash_raised_selected.png",
+      "max_distance": 0.081
+    },
+    "g91_diamond6_slash_ready": {
+      "hand_template": "ui/stage91/g91_diamond6_slash.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g91_diamond_a_duel_raised_selected": {
+      "region": [
+        0.1734375,
+        0.7592592592592593,
+        0.24635416666666668,
+        0.8138888888888889
+      ],
+      "template": "ui/stage91/g91_diamond_a_duel_raised_selected.png",
+      "max_distance": 0.086
+    },
+    "g91_diamond_a_duel_ready_in_slot2": {
+      "region": [
+        0.17239583333333333,
+        0.7648148148148148,
+        0.24479166666666666,
+        0.8240740740740741
+      ],
+      "template": "ui/stage91/g91_diamond_a_duel_ready_in_slot2.png",
+      "max_distance": 0.071
+    },
+    "g91_diamond_q_peach_auto_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.14739583333333334,
+        0.8185185185185185
+      ],
+      "template": "ui/stage91/g91_diamond_q_peach_auto_selected.png",
+      "max_distance": 0.085
+    },
+    "g91_duel_prompt": {
+      "region": [
+        0.25364583333333335,
+        0.7111111111111111,
+        0.71875,
+        0.7361111111111112
+      ],
+      "template": "ui/stage91/g91_duel_prompt.png",
+      "max_distance": 0.078
+    },
+    "g91_guanping_fallen": {
+      "region": [
+        0.46510416666666665,
+        0.06574074074074074,
+        0.5354166666666667,
+        0.2796296296296296
+      ],
+      "template": "ui/stage91/g91_guanping_fallen.png",
+      "max_distance": 0.082
+    },
+    "g91_guanping_native_rescue_prompt": {
+      "region": [
+        0.484375,
+        0.11481481481481481,
+        0.5114583333333333,
+        0.20462962962962963
+      ],
+      "template": "ui/stage91/g91_guanping_native_rescue_prompt.png",
+      "max_distance": 0.085
+    },
+    "g91_guanping_rescue_prompt": {
+      "region": [
+        0.4609375,
+        0.10740740740740741,
+        0.5072916666666667,
+        0.20925925925925926
+      ],
+      "template": "ui/stage91/g91_guanping_rescue_prompt.png",
+      "max_distance": 0.1
+    },
+    "g91_guanyu_fallen": {
+      "region": [
+        0.9119791666666667,
+        0.22592592592592592,
+        0.9354166666666667,
+        0.4898148148148148
+      ],
+      "template": "ui/stage91/g91_guanyu_fallen.png",
+      "max_distance": 0.072
+    },
+    "g91_heart_a_archers_raised_selected": {
+      "region": [
+        0.1734375,
+        0.7555555555555555,
+        0.24479166666666666,
+        0.8157407407407408
+      ],
+      "template": "ui/stage91/g91_heart_a_archers_raised_selected.png",
+      "max_distance": 0.079
+    },
+    "g91_heart_a_archers_ready": {
+      "hand_template": "ui/stage91/g91_heart_a_archers.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g91_nanman_is_second_slot": {
+      "region": [
+        0.17291666666666666,
+        0.7694444444444445,
+        0.21510416666666668,
+        0.8222222222222222
+      ],
+      "template": "ui/stage91/g91_nanman_is_second_slot.png",
+      "max_distance": 0.065
+    },
+    "g91_native_clubq_borrow_selected": {
+      "region": [
+        0.3697916666666667,
+        0.7416666666666667,
+        0.46145833333333336,
+        0.8166666666666667
+      ],
+      "template": "ui/stage91/g91_native_clubq_borrow_selected.png",
+      "max_distance": 0.087
+    },
+    "g91_native_guanping_selected": {
+      "region": [
+        0.4734375,
+        0.3296296296296296,
+        0.5463541666666667,
+        0.3490740740740741
+      ],
+      "selected_glow": 0.075
+    },
+    "g91_native_guanping_unselected": {
+      "region": [
+        0.4734375,
+        0.3296296296296296,
+        0.5463541666666667,
+        0.3490740740740741
+      ],
+      "unselected_glow": 0.075
+    },
+    "g91_native_guanyu_selected": {
+      "region": [
+        0.890625,
+        0.5259259259259259,
+        0.96875,
+        0.5444444444444444
+      ],
+      "selected_glow": 0.075
+    },
+    "g91_native_guanyu_unselected": {
+      "region": [
+        0.890625,
+        0.5259259259259259,
+        0.96875,
+        0.5444444444444444
+      ],
+      "unselected_glow": 0.075
+    },
+    "g91_slash_prompt": {
+      "region": [
+        0.3541666666666667,
+        0.7101851851851851,
+        0.6067708333333334,
+        0.7361111111111112
+      ],
+      "template": "ui/stage91/g91_slash_prompt.png",
+      "max_distance": 0.076
+    },
+    "g91_slot_1_of_4_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 4
+      }
+    },
+    "g91_slot_1_of_5_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 5
+      }
+    },
+    "g91_slot_2_of_2_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g91_slot_2_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g91_slot_4_of_4_raised": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g91_spade_a_duel_raised_selected": {
+      "region": [
+        0.3703125,
+        0.7490740740740741,
+        0.41510416666666666,
+        0.8157407407407408
+      ],
+      "template": "ui/stage91/g91_spade_a_duel_raised_selected.png",
+      "max_distance": 0.095
+    },
+    "g91_spade_a_duel_ready": {
+      "hand_template": "ui/stage91/g91_spade_a_duel.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g91_yujin_native_rescue_prompt": {
+      "region": [
+        0.09583333333333334,
+        0.29907407407407405,
+        0.125,
+        0.3537037037037037
+      ],
+      "template": "ui/stage91/g91_yujin_native_rescue_prompt.png",
+      "max_distance": 0.085
+    },
+    "g91_yujin_rescue_prompt": {
+      "region": [
+        0.3619791666666667,
+        0.7111111111111111,
+        0.5911458333333334,
+        0.7324074074074074
+      ],
+      "template": "ui/stage91/g91_yujin_rescue_prompt.png",
+      "max_distance": 0.075
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage91/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_000612_691938",
+        "frame": "18_guanyu_dying.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选择♣Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "battle_idle",
+        "g91_clubq_borrow_ready"
+      ]
+    },
+    {
+      "label": "先指定右侧持青龙偃月刀的关羽",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g91_slot_4_of_4_raised",
+        "g91_borrow_prompt",
+        "g91_native_guanyu_unselected",
+        "g91_native_guanping_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g91_native_clubq_borrow_selected",
+          "g91_borrow_prompt",
+          "g91_native_guanyu_unselected",
+          "g91_native_guanping_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g91_slot_4_of_4_raised",
+          "g91_borrow_prompt",
+          "g91_native_guanyu_selected",
+          "g91_native_guanping_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g91_native_clubq_borrow_selected",
+          "g91_borrow_prompt",
+          "g91_native_guanyu_selected",
+          "g91_native_guanping_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_slot_4_of_4_raised",
+          "g91_borrow_prompt",
+          "g91_native_guanyu_selected",
+          "g91_native_guanping_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_native_clubq_borrow_selected",
+          "g91_borrow_prompt",
+          "g91_native_guanyu_selected",
+          "g91_native_guanping_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "关羽已选中后指定正上关平",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g91_slot_4_of_4_raised",
+        "g91_borrow_prompt",
+        "g91_native_guanyu_selected",
+        "g91_native_guanping_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g91_native_clubq_borrow_selected",
+          "g91_borrow_prompt",
+          "g91_native_guanyu_selected",
+          "g91_native_guanping_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_slot_4_of_4_raised",
+          "g91_borrow_prompt",
+          "g91_native_guanyu_selected",
+          "g91_native_guanping_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_native_clubq_borrow_selected",
+          "g91_borrow_prompt",
+          "g91_native_guanyu_selected",
+          "g91_native_guanping_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "按关羽到关平的顺序确认借刀",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g91_slot_4_of_4_raised",
+        "g91_borrow_prompt",
+        "g91_native_guanyu_selected",
+        "g91_native_guanping_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_native_clubq_borrow_selected",
+          "g91_borrow_prompt",
+          "g91_native_guanyu_selected",
+          "g91_native_guanping_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择♦6杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 1,
+        "count": 4
+      },
+      "expect": [
+        "battle_idle",
+        "g91_diamond6_slash_ready"
+      ]
+    },
+    {
+      "label": "指定右侧关羽",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g91_slot_1_of_4_raised",
+        "g91_native_guanyu_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g91_diamond6_slash_raised_selected",
+          "g91_slash_prompt",
+          "g91_native_guanyu_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_slot_1_of_4_raised",
+          "g91_native_guanyu_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_diamond6_slash_raised_selected",
+          "g91_native_guanyu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对选中关羽后确定♦6杀",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g91_slot_1_of_4_raised",
+        "g91_native_guanyu_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_diamond6_slash_raised_selected",
+          "g91_native_guanyu_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择♣7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g91_nanman_is_second_slot",
+        "g91_club7_nanman_ready"
+      ]
+    },
+    {
+      "label": "确认♣7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g91_slot_2_of_3_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_club7_nanman_raised_selected"
+        ]
+      ]
+    },
+    {
+      "label": "正上关平濒死时取消，留下♦Q桃",
+      "timeout": 25,
+      "settle": 0.55,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g91_guanping_native_rescue_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g91_guanping_rescue_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_yujin_native_rescue_prompt",
+          "g91_slot_1_of_5_raised"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_yujin_native_rescue_prompt",
+          "g91_diamond_q_peach_auto_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_yujin_rescue_prompt",
+          "g91_diamond_q_peach_auto_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认用已自动抬起的♦Q桃救友方主公于禁",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g91_yujin_native_rescue_prompt",
+        "g91_slot_1_of_5_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_yujin_native_rescue_prompt",
+          "g91_diamond_q_peach_auto_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_yujin_rescue_prompt",
+          "g91_diamond_q_peach_auto_selected"
+        ]
+      ]
+    },
+    {
+      "label": "先选♠A决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "battle_idle",
+        "g91_spade_a_duel_ready"
+      ]
+    },
+    {
+      "label": "♠A决斗指定关羽",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g91_slot_4_of_4_raised",
+        "g91_native_guanyu_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g91_spade_a_duel_raised_selected",
+          "g91_duel_prompt",
+          "g91_native_guanyu_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_slot_4_of_4_raised",
+          "g91_native_guanyu_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_spade_a_duel_raised_selected",
+          "g91_native_guanyu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♠A决斗",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g91_slot_4_of_4_raised",
+        "g91_native_guanyu_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_spade_a_duel_raised_selected",
+          "g91_native_guanyu_selected"
+        ]
+      ]
+    },
+    {
+      "label": "再选♦A决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g91_diamond_a_duel_ready_in_slot2"
+      ]
+    },
+    {
+      "label": "♦A决斗尚未自动选中时点右侧关羽",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g91_slot_2_of_3_raised",
+        "g91_native_guanyu_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g91_diamond_a_duel_raised_selected",
+          "g91_duel_prompt",
+          "g91_native_guanyu_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_slot_2_of_3_raised",
+          "g91_native_guanyu_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_diamond_a_duel_raised_selected",
+          "g91_native_guanyu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♦A决斗",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g91_slot_2_of_3_raised",
+        "g91_native_guanyu_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_diamond_a_duel_raised_selected",
+          "g91_native_guanyu_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选♥A万箭齐发",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g91_heart_a_archers_ready"
+      ]
+    },
+    {
+      "label": "确认♥A万箭齐发",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g91_slot_2_of_2_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g91_heart_a_archers_raised_selected"
+        ]
+      ]
+    },
+    {
+      "label": "右侧关羽求桃时取消，等待胜利",
+      "timeout": 30,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g91_guanping_fallen",
+          "g91_guanyu_fallen"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g91_club7_nanman_ready",
+    "g91_clubq_borrow_ready",
+    "g91_diamond6_slash_ready",
+    "g91_heart_a_archers_ready",
+    "g91_spade_a_duel_ready"
+  ]
+}

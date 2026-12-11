@@ -1,0 +1,184 @@
+{
+  "stage": 273,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=73",
+  "stage_name": "江东伟业",
+  "difficulty": "困难",
+  "objective": "一回合内击杀地主",
+  "player": "神孙策",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "上方地主界许褚装备连弩后第一次出杀时取消出闪；【冯河】提示选择牌和对象时，选右侧第二张 ♥3【桃】，交右侧队友孙权确认。",
+      "source_seconds": [
+        8.8,
+        11.4
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消出闪",
+          "evidence": "上方地主界许褚装备连弩后第一次出杀时取消出闪",
+          "when": "上方地主界许褚装备连弩后第一次出杀"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♥3【桃】"
+            ],
+            "instruction": "选右侧第二张 ♥3【桃】"
+          },
+          "evidence": "选右侧第二张 ♥3【桃】",
+          "when": "【冯河】提示选择牌和对象时"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "交右侧队友孙权确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "observe",
+      "source_text": "第二次被杀仍取消出闪；【冯河】再把余下 ♦Q【桃】交右侧孙权。",
+      "source_seconds": [
+        12,
+        15.3
+      ],
+      "inputs": [],
+      "postcondition": "第二次被杀仍取消出闪",
+      "unresolved": [
+        {
+          "source_text": "【冯河】再把余下 ♦Q【桃】交右侧孙权",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "observe",
+      "source_text": "第三次被杀时继续取消出闪，自己空手，等待进入濒死及孙权先后用桃将自己救回；接着等自己的出牌阶段。",
+      "source_seconds": [
+        16,
+        21.8
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待进入濒死及孙权先后用桃将自己救回",
+          "evidence": "等待进入濒死及孙权先后用桃将自己救回"
+        },
+        {
+          "op": "wait",
+          "value": "等自己的出牌阶段",
+          "evidence": "接着等自己的出牌阶段"
+        }
+      ],
+      "postcondition": "第三次被杀时继续取消出闪。自己空手。等待进入濒死及孙权先后用桃将自己救回。接着等自己的出牌阶段"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "发动【英霸】指定上方地主界许褚。",
+      "source_seconds": [
+        22,
+        24
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "英霸",
+          "evidence": "发动【英霸】指定上方地主界许褚"
+        },
+        {
+          "op": "select_target",
+          "value": "上方地主界许褚",
+          "evidence": "指定上方地主界许褚"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 5,
+      "pattern": "use_card",
+      "source_text": "先出黑色A【决斗】对地主，等【覆海】摸 ♦9【酒】；再出 ♦A【决斗】对同一目标，摸 ♦9【杀】。",
+      "source_seconds": [
+        24,
+        26
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "黑色A【决斗】",
+            "intent": "出",
+            "instruction": "出黑色A【决斗】对地主"
+          },
+          "evidence": "先出黑色A【决斗】对地主"
+        },
+        {
+          "op": "wait",
+          "value": "等【覆海】摸 ♦9【酒】",
+          "evidence": "等【覆海】摸 ♦9【酒】"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A【决斗】",
+            "intent": "出",
+            "instruction": "出 ♦A【决斗】对同一目标"
+          },
+          "evidence": "再出 ♦A【决斗】对同一目标"
+        }
+      ],
+      "postcondition": "等【覆海】摸 ♦9【酒】。摸 ♦9【杀】"
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "喝 ♦9【酒】，用 ♦9【杀】打地主。取消求桃，等待胜利。",
+      "source_seconds": [
+        26,
+        33
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9【酒】",
+            "intent": "喝",
+            "instruction": "喝 ♦9【酒】"
+          },
+          "evidence": "喝 ♦9【酒】"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9【杀】",
+            "intent": "用",
+            "instruction": "用 ♦9【杀】打地主",
+            "target": "地主"
+          },
+          "evidence": "用 ♦9【杀】打地主"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利"
+    }
+  ]
+}

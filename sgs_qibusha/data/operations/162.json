@@ -1,0 +1,177 @@
+{
+  "stage": 162,
+  "source": "https://www.bilibili.com/video/BV193XTBkEmb/?p=2",
+  "stage_name": "江表三虎",
+  "difficulty": "困难",
+  "objective": "一回合内击杀主公",
+  "player": "程普",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "发动制霸，对左上主公孙策用♦Q桃拼点，赢过他的♦2闪，清空其手牌。装备♦5贯石斧。",
+      "source_seconds": [
+        1,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "制霸",
+          "evidence": "发动制霸"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦Q桃",
+            "target": "左上主公孙策",
+            "instruction": "对左上主公孙策用♦Q桃拼点"
+          },
+          "evidence": "对左上主公孙策用♦Q桃拼点"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦5贯石斧",
+            "intent": "装备",
+            "instruction": "装备♦5贯石斧"
+          },
+          "evidence": "装备♦5贯石斧"
+        }
+      ],
+      "postcondition": "清空其手牌",
+      "unresolved": [
+        {
+          "source_text": "赢过他的♦2闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♣2杀指定最左韩当。两次疠火依次确认把普通杀变火杀、加选左上孙策。取消韩当濒死求桃，等其阵亡奖励♦A诸葛连弩、♣3杀、♠4雷杀。实录中途打开牌堆查看，回放可跳过查看。",
+      "source_seconds": [
+        10,
+        22
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣2杀",
+            "intent": "用",
+            "instruction": "用♣2杀指定最左韩当",
+            "target": "最左韩当"
+          },
+          "evidence": "用♣2杀指定最左韩当"
+        },
+        {
+          "op": "cancel",
+          "value": "取消韩当濒死求桃",
+          "evidence": "取消韩当濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等其阵亡奖励♦A诸葛连弩、♣3杀、♠4雷杀",
+          "evidence": "等其阵亡奖励♦A诸葛连弩、♣3杀、♠4雷杀"
+        }
+      ],
+      "postcondition": "等其阵亡奖励♦A诸葛连弩、♣3杀、♠4雷杀",
+      "unresolved": [
+        {
+          "source_text": "两次疠火依次确认把普通杀变火杀、加选左上孙策",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "回放可跳过查看",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "装备♦A诸葛连弩。用♣3杀打最右黄盖，确认疠火转火杀，再把孙策设为额外目标。取消黄盖求桃，等其阵亡和孙策的藤甲加伤。",
+      "source_seconds": [
+        22,
+        34
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♦A诸葛连弩"
+          },
+          "evidence": "装备♦A诸葛连弩"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣3杀",
+            "intent": "用",
+            "instruction": "用♣3杀打最右黄盖",
+            "target": "最右黄盖"
+          },
+          "evidence": "用♣3杀打最右黄盖"
+        },
+        {
+          "op": "confirm",
+          "value": "确认疠火转火杀",
+          "evidence": "确认疠火转火杀"
+        },
+        {
+          "op": "select_target",
+          "value": "额外目标",
+          "evidence": "再把孙策设为额外目标"
+        },
+        {
+          "op": "cancel",
+          "value": "取消黄盖求桃",
+          "evidence": "取消黄盖求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等其阵亡和孙策的藤甲加伤",
+          "evidence": "等其阵亡和孙策的藤甲加伤"
+        }
+      ],
+      "postcondition": "等其阵亡和孙策的藤甲加伤"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♠4雷杀打孙策。取消孙策濒死求桃，等待通关。",
+      "source_seconds": [
+        34,
+        44
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "用",
+            "instruction": "用♠4雷杀打孙策",
+            "target": "孙策"
+          },
+          "evidence": "用♠4雷杀打孙策"
+        },
+        {
+          "op": "cancel",
+          "value": "取消孙策濒死求桃",
+          "evidence": "取消孙策濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "stage": 187,
+  "source": "https://www.bilibili.com/video/BV1vTXDBNEUe/?p=7",
+  "stage_name": "名震敌国",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "朱然",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "装备♠A古锭刀。发动第一次胆守，弃♦3闪，指定右上夏侯惇。在面板选择其装备区♠2藤甲弃置。",
+      "source_seconds": [
+        1,
+        5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "装备",
+            "instruction": "装备♠A古锭刀"
+          },
+          "evidence": "装备♠A古锭刀"
+        },
+        {
+          "op": "activate_skill",
+          "value": "第一次胆守",
+          "evidence": "发动第一次胆守"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♦3闪",
+            "cards": [
+              "♦3闪"
+            ]
+          },
+          "evidence": "弃♦3闪"
+        },
+        {
+          "op": "select_target",
+          "value": "右上夏侯惇",
+          "evidence": "指定右上夏侯惇"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "在面板选择其装备区♠2藤甲弃置",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "发动第二次胆守，弃♦4闪与♦5闪，指定夏侯惇，让他交出唯一的♦9酒。",
+      "source_seconds": [
+        5,
+        9
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "第二次胆守",
+          "evidence": "发动第二次胆守"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♦4闪与♦5闪",
+            "cards": [
+              "♦4闪",
+              "♦5闪"
+            ]
+          },
+          "evidence": "弃♦4闪与♦5闪"
+        },
+        {
+          "op": "select_target",
+          "value": "夏侯惇",
+          "evidence": "指定夏侯惇"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "让他交出唯一的♦9酒",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "喝♦9酒，再用♦6杀打已空手的夏侯惇。等酒杀与古锭刀加伤。夏侯惇刚烈判出黑色♣A诸葛连弩时，点右边的“受1点伤害”，保留手牌。",
+      "source_seconds": [
+        8,
+        18
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "喝",
+            "instruction": "喝♦9酒"
+          },
+          "evidence": "喝♦9酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打已空手的夏侯惇",
+            "target": "已空手的夏侯惇"
+          },
+          "evidence": "再用♦6杀打已空手的夏侯惇"
+        },
+        {
+          "op": "wait",
+          "value": "等酒杀与古锭刀加伤",
+          "evidence": "等酒杀与古锭刀加伤"
+        },
+        {
+          "op": "choose_option",
+          "value": {
+            "label": "受1点伤害",
+            "instruction": "点右边的“受1点伤害”"
+          },
+          "evidence": "点右边的“受1点伤害”",
+          "when": "夏侯惇刚烈判出黑色♣A诸葛连弩时"
+        }
+      ],
+      "postcondition": "等酒杀与古锭刀加伤。保留手牌"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♥A万箭齐发，取消右上夏侯惇的求桃。等他阵亡、补三张牌，以及左上界夏侯氏发动樵拾等后续结算。",
+      "source_seconds": [
+        18,
+        29
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥A万箭齐发",
+            "intent": "用",
+            "instruction": "用♥A万箭齐发"
+          },
+          "evidence": "用♥A万箭齐发"
+        },
+        {
+          "op": "cancel",
+          "value": "取消右上夏侯惇的求桃",
+          "evidence": "取消右上夏侯惇的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等他阵亡、补三张牌",
+          "evidence": "等他阵亡、补三张牌"
+        }
+      ],
+      "postcondition": "等他阵亡、补三张牌。以及左上界夏侯氏发动樵拾等后续结算"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "发动第三次胆守，弃♦8闪、♦9闪及装备区♠A古锭刀，指定界夏侯氏。装备手中♦A诸葛连弩。",
+      "source_seconds": [
+        29,
+        35
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "第三次胆守",
+          "evidence": "发动第三次胆守"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♦8闪、♦9闪及装备区♠A古锭刀",
+            "cards": [
+              "♦8闪",
+              "♦9闪",
+              "♠A古锭刀"
+            ],
+            "zone": "装备区"
+          },
+          "evidence": "弃♦8闪、♦9闪及装备区♠A古锭刀"
+        },
+        {
+          "op": "select_target",
+          "value": "界夏侯氏",
+          "evidence": "指定界夏侯氏"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备手中♦A诸葛连弩"
+          },
+          "evidence": "装备手中♦A诸葛连弩"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "用♦7杀攻击界夏侯氏。发动第四次胆守，弃♦2闪、♦6闪、♦7闪与装备区♦A诸葛连弩，指定界夏侯氏，等双方补牌。",
+      "source_seconds": [
+        34,
+        39
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀攻击界夏侯氏",
+            "target": "界夏侯氏"
+          },
+          "evidence": "用♦7杀攻击界夏侯氏"
+        },
+        {
+          "op": "activate_skill",
+          "value": "第四次胆守",
+          "evidence": "发动第四次胆守"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♦2闪、♦6闪、♦7闪与装备区♦A诸葛连弩",
+            "cards": [
+              "♦2闪",
+              "♦6闪",
+              "♦7闪",
+              "♦A诸葛连弩"
+            ],
+            "zone": "装备区"
+          },
+          "evidence": "弃♦2闪、♦6闪、♦7闪与装备区♦A诸葛连弩"
+        },
+        {
+          "op": "select_target",
+          "value": "界夏侯氏",
+          "evidence": "指定界夏侯氏"
+        },
+        {
+          "op": "wait",
+          "value": "等双方补牌",
+          "evidence": "等双方补牌"
+        }
+      ],
+      "postcondition": "等双方补牌"
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "用♦Q火攻指定界夏侯氏。她展示♥2闪后，弃手中♥2闪响应。取消其求桃，等待通关。",
+      "source_seconds": [
+        39,
+        49
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦Q火攻",
+            "intent": "用",
+            "instruction": "用♦Q火攻指定界夏侯氏",
+            "target": "界夏侯氏"
+          },
+          "evidence": "用♦Q火攻指定界夏侯氏"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃手中♥2闪响应",
+            "cards": [
+              "♥2闪"
+            ]
+          },
+          "evidence": "弃手中♥2闪响应"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其求桃",
+          "evidence": "取消其求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "她展示♥2闪后。等待通关"
+    }
+  ]
+}

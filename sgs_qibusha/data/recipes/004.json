@@ -1,0 +1,628 @@
+{
+  "stage": 4,
+  "title": "斩颜良诛文丑",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fvD3BREvN/?p=4",
+  "locators": {
+    "s4_header": {
+      "region": [
+        0.033854166666666664,
+        0.07037037037037037,
+        0.140625,
+        0.1259259259259259
+      ],
+      "template": "ui/stage4/s4_header.png",
+      "max_distance": 0.045
+    },
+    "s4_plain_turn": {
+      "region": [
+        0.6166666666666667,
+        0.6342592592592593,
+        0.7380208333333333,
+        0.6907407407407408
+      ],
+      "template": "ui/stage4/s4_plain_turn.png",
+      "max_distance": 0.065
+    },
+    "s4_cold_hand": {
+      "region": [
+        0.2734375,
+        0.7675925925925926,
+        0.3609375,
+        0.8175925925925925
+      ],
+      "template": "ui/stage4/s4_cold_hand.png",
+      "max_distance": 0.055
+    },
+    "s4_cold_up": {
+      "region": [
+        0.2734375,
+        0.7490740740740741,
+        0.3609375,
+        0.799074074074074
+      ],
+      "template": "ui/stage4/s4_cold_up.png",
+      "max_distance": 0.055
+    },
+    "s4_skill": {
+      "region": [
+        0.7677083333333333,
+        0.8703703703703703,
+        0.8463541666666666,
+        0.9175925925925926
+      ],
+      "template": "ui/stage4/s4_skill.png",
+      "max_distance": 0.06
+    },
+    "s4_cold_equip": {
+      "region": [
+        0.8911458333333333,
+        0.8796296296296297,
+        0.9833333333333333,
+        0.9259259259259259
+      ],
+      "template": "ui/stage4/s4_cold_equip.png",
+      "max_distance": 0.075
+    },
+    "s4_wusheng_prompt": {
+      "region": [
+        0.3072916666666667,
+        0.7129629629629629,
+        0.4817708333333333,
+        0.7481481481481481
+      ],
+      "template": "ui/stage4/s4_wusheng_prompt.png",
+      "max_distance": 0.08
+    },
+    "s4_fan": {
+      "region": [
+        0.2734375,
+        0.7675925925925926,
+        0.3609375,
+        0.8175925925925925
+      ],
+      "template": "ui/stage4/s4_fan.png",
+      "max_distance": 0.05
+    },
+    "s4_fan_up": {
+      "region": [
+        0.2734375,
+        0.7490740740740741,
+        0.3609375,
+        0.799074074074074
+      ],
+      "template": "ui/stage4/s4_fan_up.png",
+      "max_distance": 0.055
+    },
+    "s4_enemy_selected": {
+      "region": [
+        0.5567708333333333,
+        0.16296296296296298,
+        0.5734375,
+        0.29814814814814816
+      ],
+      "template": "ui/stage4/s4_enemy_selected.png",
+      "max_distance": 0.105
+    },
+    "s4_ice_prompt": {
+      "region": [
+        0.2,
+        0.7129629629629629,
+        0.3703125,
+        0.7481481481481481
+      ],
+      "template": "ui/stage4/s4_ice_prompt.png",
+      "max_distance": 0.085
+    },
+    "s4_ice_panel": {
+      "region": [
+        0.4432291666666667,
+        0.13055555555555556,
+        0.5677083333333334,
+        0.18425925925925926
+      ],
+      "template": "ui/stage4/s4_ice_panel.png",
+      "max_distance": 0.09
+    },
+    "s4_horse": {
+      "region": [
+        0.3385416666666667,
+        0.4888888888888889,
+        0.4276041666666667,
+        0.5462962962962963
+      ],
+      "template": "ui/stage4/s4_horse.png",
+      "max_distance": 0.055
+    },
+    "s4_horse_removed": {
+      "region": [
+        0.3385416666666667,
+        0.4888888888888889,
+        0.4276041666666667,
+        0.5462962962962963
+      ],
+      "template": "ui/stage4/s4_horse_removed.png",
+      "max_distance": 0.075
+    },
+    "s4_face_down": {
+      "region": [
+        0.134375,
+        0.28703703703703703,
+        0.2140625,
+        0.44166666666666665
+      ],
+      "template": "ui/stage4/s4_face_down.png",
+      "max_distance": 0.055
+    },
+    "s4_borrow": {
+      "region": [
+        0.175,
+        0.7675925925925926,
+        0.2625,
+        0.8175925925925925
+      ],
+      "template": "ui/stage4/s4_borrow.png",
+      "max_distance": 0.05
+    },
+    "s4_borrow_up": {
+      "region": [
+        0.175,
+        0.7490740740740741,
+        0.2625,
+        0.799074074074074
+      ],
+      "template": "ui/stage4/s4_borrow_up.png",
+      "max_distance": 0.055
+    },
+    "s4_borrow_prompt": {
+      "region": [
+        0.17291666666666666,
+        0.7129629629629629,
+        0.3020833333333333,
+        0.7481481481481481
+      ],
+      "template": "ui/stage4/s4_borrow_prompt.png",
+      "max_distance": 0.078
+    },
+    "s4_borrow_enemy": {
+      "region": [
+        0.5567708333333333,
+        0.16296296296296298,
+        0.5734375,
+        0.29814814814814816
+      ],
+      "template": "ui/stage4/s4_borrow_enemy.png",
+      "max_distance": 0.11
+    },
+    "s4_borrow_self": {
+      "region": [
+        0.9802083333333333,
+        0.8240740740740741,
+        0.9958333333333333,
+        0.950925925925926
+      ],
+      "template": "ui/stage4/s4_borrow_self.png",
+      "max_distance": 0.11
+    },
+    "s4_crossbow": {
+      "region": [
+        0.37135416666666665,
+        0.7675925925925926,
+        0.4588541666666667,
+        0.8175925925925925
+      ],
+      "template": "ui/stage4/s4_crossbow.png",
+      "max_distance": 0.05
+    },
+    "s4_crossbow_up": {
+      "region": [
+        0.37135416666666665,
+        0.7490740740740741,
+        0.4588541666666667,
+        0.799074074074074
+      ],
+      "template": "ui/stage4/s4_crossbow_up.png",
+      "max_distance": 0.055
+    },
+    "s4_crossbow_equip": {
+      "region": [
+        0.8911458333333333,
+        0.8796296296296297,
+        0.9833333333333333,
+        0.9259259259259259
+      ],
+      "template": "ui/stage4/s4_crossbow_equip.png",
+      "max_distance": 0.075
+    },
+    "s4_axe": {
+      "region": [
+        0.2734375,
+        0.7675925925925926,
+        0.3609375,
+        0.8175925925925925
+      ],
+      "template": "ui/stage4/s4_axe.png",
+      "max_distance": 0.055
+    },
+    "s4_axe_up": {
+      "region": [
+        0.2734375,
+        0.7490740740740741,
+        0.3609375,
+        0.799074074074074
+      ],
+      "template": "ui/stage4/s4_axe_up.png",
+      "max_distance": 0.055
+    },
+    "s4_halberd": {
+      "region": [
+        0.175,
+        0.7675925925925926,
+        0.2625,
+        0.8175925925925925
+      ],
+      "template": "ui/stage4/s4_halberd.png",
+      "max_distance": 0.055
+    },
+    "s4_halberd_up": {
+      "region": [
+        0.175,
+        0.7490740740740741,
+        0.2625,
+        0.799074074074074
+      ],
+      "template": "ui/stage4/s4_halberd_up.png",
+      "max_distance": 0.055
+    },
+    "s4_bow": {
+      "region": [
+        0.0765625,
+        0.7675925925925926,
+        0.1640625,
+        0.8175925925925925
+      ],
+      "template": "ui/stage4/s4_bow.png",
+      "max_distance": 0.055
+    },
+    "s4_bow_up": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1640625,
+        0.799074074074074
+      ],
+      "template": "ui/stage4/s4_bow_up.png",
+      "max_distance": 0.055
+    },
+    "s4_cancel": {
+      "region": [
+        0.6416666666666667,
+        0.6361111111111111,
+        0.7145833333333333,
+        0.687037037037037
+      ],
+      "template": "ui/stage4/s4_cancel.png",
+      "max_distance": 0.083
+    },
+    "s4_dying": {
+      "region": [
+        0.34270833333333334,
+        0.7111111111111111,
+        0.6473958333333333,
+        0.7481481481481481
+      ],
+      "template": "ui/stage4/s4_dying.png",
+      "max_distance": 0.083
+    }
+  },
+  "actions": [
+    {
+      "label": "第4关 · 选黑桃2寒冰剑",
+      "expect": [
+        "battle_plus",
+        "s4_header",
+        "s4_plain_turn",
+        "s4_cold_hand"
+      ],
+      "tap": [
+        0.3171875,
+        0.875
+      ],
+      "settle": 0.33,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 确定装备寒冰剑",
+      "expect": [
+        "s4_header",
+        "s4_cold_up",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "settle": 0.68,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 装备寒冰剑后发动武圣",
+      "expect": [
+        "s4_plain_turn",
+        "s4_skill",
+        "s4_cold_equip"
+      ],
+      "tap": [
+        0.809375,
+        0.8907407407407407
+      ],
+      "settle": 0.33,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 武圣选方块A朱雀羽扇",
+      "expect": [
+        "s4_wusheng_prompt",
+        "s4_fan"
+      ],
+      "tap": [
+        0.3171875,
+        0.875
+      ],
+      "settle": 0.33,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 颜良文丑自动选中后确定第一刀",
+      "expect": [
+        "s4_wusheng_prompt",
+        "s4_fan_up",
+        "s4_enemy_selected",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "settle": 0.75,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 确定发动寒冰剑",
+      "expect": [
+        "s4_ice_prompt",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "settle": 0.55,
+      "timeout": 12
+    },
+    {
+      "label": "第4关 · 寒冰剑第一弃置选梅花5的卢",
+      "expect": [
+        "s4_ice_panel",
+        "s4_horse"
+      ],
+      "tap": [
+        0.38177083333333334,
+        0.6231481481481481
+      ],
+      "settle": 0.62,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 寒冰剑第二弃置选唯一背面手牌",
+      "expect": [
+        "s4_ice_panel",
+        "s4_horse_removed",
+        "s4_face_down"
+      ],
+      "tap": [
+        0.1734375,
+        0.3675925925925926
+      ],
+      "settle": 0.75,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 选梅花Q借刀杀人",
+      "expect": [
+        "s4_plain_turn",
+        "s4_borrow"
+      ],
+      "tap": [
+        0.21875,
+        0.875
+      ],
+      "settle": 0.33,
+      "timeout": 13
+    },
+    {
+      "label": "第4关 · 确认借颜良文丑的刀对自己出杀",
+      "expect": [
+        "s4_borrow_prompt",
+        "s4_borrow_up",
+        "s4_borrow_enemy",
+        "s4_borrow_self",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "settle": 0.72,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 选择取得的方块A诸葛连弩",
+      "expect": [
+        "s4_plain_turn",
+        "s4_crossbow"
+      ],
+      "tap": [
+        0.41510416666666666,
+        0.875
+      ],
+      "settle": 0.33,
+      "timeout": 14
+    },
+    {
+      "label": "第4关 · 确定装备诸葛连弩",
+      "expect": [
+        "s4_crossbow_up",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "settle": 0.68,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 装备诸葛连弩后发动第一轮武圣",
+      "expect": [
+        "s4_plain_turn",
+        "s4_crossbow_equip",
+        "s4_skill"
+      ],
+      "tap": [
+        0.809375,
+        0.8907407407407407
+      ],
+      "settle": 0.33,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 武圣选方块5贯石斧",
+      "expect": [
+        "s4_wusheng_prompt",
+        "s4_axe"
+      ],
+      "tap": [
+        0.3171875,
+        0.875
+      ],
+      "settle": 0.33,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 颜良文丑自动选中后确定贯石斧转杀",
+      "expect": [
+        "s4_wusheng_prompt",
+        "s4_axe_up",
+        "s4_enemy_selected",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "settle": 0.75,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 装备诸葛连弩后发动第二轮武圣",
+      "expect": [
+        "s4_plain_turn",
+        "s4_crossbow_equip",
+        "s4_skill"
+      ],
+      "tap": [
+        0.809375,
+        0.8907407407407407
+      ],
+      "settle": 0.33,
+      "timeout": 14
+    },
+    {
+      "label": "第4关 · 武圣选方块Q方天画戟",
+      "expect": [
+        "s4_wusheng_prompt",
+        "s4_halberd"
+      ],
+      "tap": [
+        0.21875,
+        0.875
+      ],
+      "settle": 0.33,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 颜良文丑自动选中后确定方天画戟转杀",
+      "expect": [
+        "s4_wusheng_prompt",
+        "s4_halberd_up",
+        "s4_enemy_selected",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "settle": 0.75,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 装备诸葛连弩后发动第三轮武圣",
+      "expect": [
+        "s4_plain_turn",
+        "s4_crossbow_equip",
+        "s4_skill"
+      ],
+      "tap": [
+        0.809375,
+        0.8907407407407407
+      ],
+      "settle": 0.33,
+      "timeout": 14
+    },
+    {
+      "label": "第4关 · 武圣选红桃5麒麟弓",
+      "expect": [
+        "s4_wusheng_prompt",
+        "s4_bow"
+      ],
+      "tap": [
+        0.1203125,
+        0.875
+      ],
+      "settle": 0.33,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 颜良文丑自动选中后确定麒麟弓转杀",
+      "expect": [
+        "s4_wusheng_prompt",
+        "s4_bow_up",
+        "s4_enemy_selected",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "settle": 0.75,
+      "timeout": 9
+    },
+    {
+      "label": "第4关 · 颜良文丑濒死时拒绝救援",
+      "expect": [
+        "s4_cancel",
+        "s4_dying"
+      ],
+      "tap": [
+        0.6770833333333334,
+        0.6601851851851852
+      ],
+      "settle": 0.55,
+      "timeout": 16
+    }
+  ],
+  "calibration_notes": [
+    "22步均用本关雷电实机画面校正，包含实际的颜良文丑求桃提示。"
+  ]
+}

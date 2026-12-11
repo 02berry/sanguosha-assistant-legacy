@@ -1,0 +1,189 @@
+{
+  "stage": 207,
+  "source": "https://www.bilibili.com/video/BV1P5XhBfEm7/?p=7",
+  "stage_name": "石亭奇谋",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "朱桓",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "确认摸牌阶段的奋励，跳过摸牌。取消紧接着跳过出牌阶段的奋励，保留出牌阶段。",
+      "source_seconds": [
+        0,
+        3
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认摸牌阶段的奋励",
+          "evidence": "确认摸牌阶段的奋励"
+        },
+        {
+          "op": "cancel",
+          "value": "取消紧接着跳过出牌阶段的奋励",
+          "evidence": "取消紧接着跳过出牌阶段的奋励"
+        }
+      ],
+      "postcondition": "保留出牌阶段",
+      "unresolved": [
+        {
+          "source_text": "跳过摸牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♦3顺手牵羊指定右上曹休，取手牌区唯一的♦Q方天画戟，再装备此牌。",
+      "source_seconds": [
+        2,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♦3顺手牵羊指定右上曹休",
+            "target": "右上曹休"
+          },
+          "evidence": "用♦3顺手牵羊指定右上曹休"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "取手牌区唯一的♦Q方天画戟",
+            "cards": [
+              "♦Q方天画戟"
+            ],
+            "zone": "手牌区"
+          },
+          "evidence": "取手牌区唯一的♦Q方天画戟"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "再装备此牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "select_card",
+      "source_text": "选最后的手牌♦6杀，先点右上曹休，再点左上贾逵，利用方天画戟同时指定两人。等贾逵挽澜弃掉仁王盾并救曹休。",
+      "source_seconds": [
+        5,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦6杀"
+            ],
+            "instruction": "选最后的手牌♦6杀"
+          },
+          "evidence": "选最后的手牌♦6杀"
+        },
+        {
+          "op": "wait",
+          "value": "等贾逵挽澜弃掉仁王盾并救曹休",
+          "evidence": "等贾逵挽澜弃掉仁王盾并救曹休"
+        }
+      ],
+      "postcondition": "等贾逵挽澜弃掉仁王盾并救曹休",
+      "unresolved": [
+        {
+          "source_text": "先点右上曹休",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "再点左上贾逵",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "利用方天画戟同时指定两人",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "结束出牌。确认弃牌阶段的奋励，跳过弃牌。平寇提示出现后，依次点右上曹休、左上贾逵并确认。",
+      "source_seconds": [
+        9,
+        13
+      ],
+      "phase": "discard",
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "结束出牌",
+          "evidence": "结束出牌"
+        },
+        {
+          "op": "confirm",
+          "value": "确认弃牌阶段的奋励",
+          "evidence": "确认弃牌阶段的奋励"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "跳过弃牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "平寇提示出现后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "依次点右上曹休、左上贾逵并确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "cancel",
+      "source_text": "取消曹休求桃，等曹休阵亡和补牌。再取消贾逵求桃，等待通关。",
+      "source_seconds": [
+        12,
+        25
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消曹休求桃",
+          "evidence": "取消曹休求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等曹休阵亡和补牌",
+          "evidence": "等曹休阵亡和补牌"
+        },
+        {
+          "op": "cancel",
+          "value": "取消贾逵求桃",
+          "evidence": "再取消贾逵求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等曹休阵亡和补牌。等待通关"
+    }
+  ]
+}

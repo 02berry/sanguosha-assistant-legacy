@@ -1,0 +1,1046 @@
+{
+  "stage": 61,
+  "title": "联姻之礼",
+  "requires_manual": true,
+  "source": "https://www.bilibili.com/video/BV1fvD3BREvN/?p=61",
+  "locators": {
+    "g61_bagua_ready": {
+      "hand_template": "ui/stage61/g61_bagua.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g61_bagua_still_flat": {
+      "region": [
+        0.075,
+        0.7666666666666667,
+        0.153125,
+        0.8203703703703704
+      ],
+      "template": "ui/stage61/g61_bagua_still_flat.png",
+      "max_distance": 0.071
+    },
+    "g61_bagua_up": {
+      "region": [
+        0.0734375,
+        0.7444444444444445,
+        0.15572916666666667,
+        0.8009259259259259
+      ],
+      "template": "ui/stage61/g61_bagua_up.png",
+      "max_distance": 0.081
+    },
+    "g61_barbarian7_ready": {
+      "hand_template": "ui/stage61/g61_barbarian7.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g61_barbarian7_up": {
+      "region": [
+        0.17135416666666667,
+        0.7444444444444445,
+        0.25364583333333335,
+        0.8009259259259259
+      ],
+      "template": "ui/stage61/g61_barbarian7_up.png",
+      "max_distance": 0.081
+    },
+    "g61_bow_drop_horse": {
+      "region": [
+        0.421875,
+        0.3490740740740741,
+        0.5177083333333333,
+        0.5638888888888889
+      ],
+      "template": "ui/stage61/g61_bow_drop_horse.png",
+      "max_distance": 0.084
+    },
+    "g61_bow_panel_title": {
+      "region": [
+        0.4,
+        0.2777777777777778,
+        0.5307291666666667,
+        0.35
+      ],
+      "template": "ui/stage61/g61_bow_panel_title.png",
+      "max_distance": 0.114
+    },
+    "g61_bow_trigger": {
+      "region": [
+        0.37552083333333336,
+        0.7074074074074074,
+        0.6197916666666666,
+        0.7305555555555555
+      ],
+      "template": "ui/stage61/g61_bow_trigger.png",
+      "max_distance": 0.084
+    },
+    "g61_crossbow_held5": {
+      "region": [
+        0.4666666666666667,
+        0.7638888888888888,
+        0.5401041666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage61/g61_crossbow_held5.png",
+      "max_distance": 0.079
+    },
+    "g61_crossbow_raised": {
+      "region": [
+        0.3692708333333333,
+        0.75,
+        0.44583333333333336,
+        0.8046296296296296
+      ],
+      "template": "ui/stage61/g61_crossbow_raised.png",
+      "max_distance": 0.076
+    },
+    "g61_crossbow_ready": {
+      "hand_template": "ui/stage61/g61_crossbow.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g61_discarded_jueying": {
+      "region": [
+        0.4640625,
+        0.4,
+        0.553125,
+        0.5166666666666667
+      ],
+      "template": "ui/stage61/g61_discarded_jueying.png",
+      "max_distance": 0.118
+    },
+    "g61_fa_selected": {
+      "region": [
+        0.03125,
+        0.5101851851851852,
+        0.11197916666666667,
+        0.5333333333333333
+      ],
+      "selected_glow": 0.1
+    },
+    "g61_fa_selected_native_0231": {
+      "region": [
+        0.0005208333333333333,
+        0.4564814814814815,
+        0.14583333333333334,
+        0.5472222222222223
+      ],
+      "template": "ui/stage61/g61_fa_selected_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g61_first_xiaoji_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g61_hand_three": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage32/s32_hand_3.png",
+      "max_distance": 0.053
+    },
+    "g61_idle_during_effect": {
+      "region": [
+        0.41302083333333334,
+        0.6361111111111111,
+        0.5078125,
+        0.6796296296296296
+      ],
+      "template": "ui/stage61/g61_idle_during_effect.png",
+      "max_distance": 0.065
+    },
+    "g61_jieyin_button": {
+      "region": [
+        0.8307291666666666,
+        0.8611111111111112,
+        0.8963541666666667,
+        0.9138888888888889
+      ],
+      "template": "ui/stage61/g61_jieyin_button.png",
+      "max_distance": 0.105
+    },
+    "g61_jieyin_gray": {
+      "region": [
+        0.41302083333333334,
+        0.6388888888888888,
+        0.5078125,
+        0.6796296296296296
+      ],
+      "template": "ui/stage61/g61_jieyin_gray.png",
+      "max_distance": 0.082
+    },
+    "g61_jinyin_prompt": {
+      "region": [
+        0.22864583333333333,
+        0.7046296296296296,
+        0.6463541666666667,
+        0.7305555555555555
+      ],
+      "template": "ui/stage61/g61_jinyin_prompt.png",
+      "max_distance": 0.086
+    },
+    "g61_kirin_held5": {
+      "region": [
+        0.4666666666666667,
+        0.7638888888888888,
+        0.5401041666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage61/g61_kirin_held5.png",
+      "max_distance": 0.08
+    },
+    "g61_kirin_raised": {
+      "region": [
+        0.3703125,
+        0.7509259259259259,
+        0.44479166666666664,
+        0.8083333333333333
+      ],
+      "template": "ui/stage61/g61_kirin_raised.png",
+      "max_distance": 0.073
+    },
+    "g61_kirin_ready": {
+      "hand_template": "ui/stage61/g61_kirin.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g61_meng_dead": {
+      "region": [
+        0.6208333333333333,
+        0.058333333333333334,
+        0.7052083333333333,
+        0.26296296296296295
+      ],
+      "template": "ui/stage61/g61_meng_dead.png",
+      "max_distance": 0.114
+    },
+    "g61_meng_horse_slot_empty": {
+      "region": [
+        0.5947916666666667,
+        0.2490740740740741,
+        0.6614583333333334,
+        0.31666666666666665
+      ],
+      "template": "ui/stage61/g61_meng_horse_slot_empty.png",
+      "max_distance": 0.108
+    },
+    "g61_meng_selected": {
+      "region": [
+        0.6015625,
+        0.3296296296296296,
+        0.6875,
+        0.3472222222222222
+      ],
+      "selected_glow": 0.15
+    },
+    "g61_meng_unselected": {
+      "region": [
+        0.6015625,
+        0.3296296296296296,
+        0.6875,
+        0.3472222222222222
+      ],
+      "unselected_glow": 0.15
+    },
+    "g61_play_prompt": {
+      "region": [
+        0.37864583333333335,
+        0.7055555555555556,
+        0.5286458333333334,
+        0.7296296296296296
+      ],
+      "template": "ui/stage61/g61_play_prompt.png",
+      "max_distance": 0.091
+    },
+    "g61_second_xiaoji_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g61_slash6_raised": {
+      "region": [
+        0.3697916666666667,
+        0.7509259259259259,
+        0.44375,
+        0.8064814814814815
+      ],
+      "template": "ui/stage61/g61_slash6_raised.png",
+      "max_distance": 0.092
+    },
+    "g61_slash6_ready": {
+      "hand_template": "ui/stage61/g61_slash6.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g61_slash7_raised": {
+      "region": [
+        0.3697916666666667,
+        0.7518518518518519,
+        0.4432291666666667,
+        0.8055555555555556
+      ],
+      "template": "ui/stage61/g61_slash7_raised.png",
+      "max_distance": 0.09
+    },
+    "g61_slash7_ready": {
+      "hand_template": "ui/stage61/g61_slash7.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g61_slash8_held5": {
+      "region": [
+        0.4666666666666667,
+        0.7638888888888888,
+        0.5401041666666667,
+        0.825
+      ],
+      "template": "ui/stage61/g61_slash8_held5.png",
+      "max_distance": 0.081
+    },
+    "g61_slash8_raised": {
+      "region": [
+        0.3697916666666667,
+        0.7518518518518519,
+        0.4427083333333333,
+        0.8055555555555556
+      ],
+      "template": "ui/stage61/g61_slash8_raised.png",
+      "max_distance": 0.08
+    },
+    "g61_slash8_ready": {
+      "hand_template": "ui/stage61/g61_slash8.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g61_slash9_raised": {
+      "hand_template": "ui/stage61/g61_slash9.png",
+      "hand_state": "raised",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g61_slash9_ready": {
+      "hand_template": "ui/stage61/g61_slash9.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g61_slash_prompt": {
+      "region": [
+        0.37447916666666664,
+        0.7055555555555556,
+        0.6682291666666667,
+        0.7314814814814815
+      ],
+      "template": "ui/stage61/g61_slash_prompt.png",
+      "max_distance": 0.092
+    },
+    "g61_snatch_kirin": {
+      "region": [
+        0.12864583333333332,
+        0.5120370370370371,
+        0.2203125,
+        0.725925925925926
+      ],
+      "template": "ui/stage61/g61_snatch_kirin_live0614.png",
+      "max_distance": 0.084
+    },
+    "g61_snatch_live_title": {
+      "template": "ui/stage61/g61_snatch_live_title.png",
+      "region": [
+        0.4270833333333333,
+        0.16296296296296298,
+        0.5677083333333334,
+        0.20555555555555555
+      ],
+      "max_distance": 0.095
+    },
+    "g61_snatch_prompt": {
+      "region": [
+        0.3177083333333333,
+        0.7046296296296296,
+        0.7484375,
+        0.7305555555555555
+      ],
+      "template": "ui/stage61/g61_snatch_prompt.png",
+      "max_distance": 0.089
+    },
+    "g61_snatch_prompt_native_0231": {
+      "region": [
+        0.32135416666666666,
+        0.7157407407407408,
+        0.6036458333333333,
+        0.7453703703703703
+      ],
+      "template": "ui/stage61/g61_snatch_prompt_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g61_snatch_raised": {
+      "region": [
+        0.2713541666666667,
+        0.7490740740740741,
+        0.34427083333333336,
+        0.8055555555555556
+      ],
+      "template": "ui/stage61/g61_snatch_raised.png",
+      "max_distance": 0.092
+    },
+    "g61_snatch_raised_native_0231": {
+      "region": [
+        0.26927083333333335,
+        0.7425925925925926,
+        0.3619791666666667,
+        0.8222222222222222
+      ],
+      "template": "ui/stage61/g61_snatch_raised_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g61_snatch_ready": {
+      "hand_template": "ui/stage61/g61_snatch_ready_native_0026.png",
+      "hand_state": "ready",
+      "rank_distance": 0.036,
+      "face_distance": 0.065
+    },
+    "g61_snatch_title": {
+      "region": [
+        0.4125,
+        0.06296296296296296,
+        0.5807291666666666,
+        0.11296296296296296
+      ],
+      "template": "ui/stage61/g61_snatch_title.png",
+      "max_distance": 0.1
+    },
+    "g61_snatch_title_live0614": {
+      "region": [
+        0.42604166666666665,
+        0.1574074074074074,
+        0.5885416666666666,
+        0.2101851851851852
+      ],
+      "template": "ui/stage61/g61_snatch_title_live0614.png",
+      "max_distance": 0.084
+    },
+    "g61_spear_raised": {
+      "hand_template": "ui/stage61/g61_spear.png",
+      "hand_state": "raised",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g61_spear_ready": {
+      "hand_template": "ui/stage61/g61_spear.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g61_xiaoji_short_prompt": {
+      "region": [
+        0.47291666666666665,
+        0.7166666666666667,
+        0.5177083333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage61/g61_xiaoji_short_prompt.png",
+      "cyan_text": true,
+      "max_distance": 0.35
+    },
+    "g61_xiaojiprompt": {
+      "region": [
+        0.42239583333333336,
+        0.7064814814814815,
+        0.5635416666666667,
+        0.7305555555555555
+      ],
+      "template": "ui/stage61/g61_xiaojiprompt.png",
+      "max_distance": 0.086
+    },
+    "g61_xiaojisecond": {
+      "region": [
+        0.42239583333333336,
+        0.7064814814814815,
+        0.5635416666666667,
+        0.7305555555555555
+      ],
+      "template": "ui/stage61/g61_xiaojisecond.png",
+      "max_distance": 0.125
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "选择第三槽方块3顺手牵羊法正",
+      "timeout": 30,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 3,
+        "count": 5
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g61_snatch_ready"
+      ]
+    },
+    {
+      "label": "核对左侧法正已有橙框，确认顺手牵羊",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g61_snatch_raised",
+        "g61_snatch_prompt",
+        "g61_fa_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g61_snatch_raised_native_0231",
+          "g61_snatch_prompt_native_0231",
+          "g61_fa_selected_native_0231"
+        ]
+      ]
+    },
+    {
+      "label": "从法正的装备栏取红桃5麒麟弓",
+      "timeout": 14,
+      "settle": 0.2,
+      "picker_slot": {
+        "area": "equipment",
+        "slot": "weapon"
+      },
+      "expect": [
+        "g61_snatch_live_title"
+      ],
+      "expect_any": [
+        [
+          "g61_snatch_kirin",
+          "g61_snatch_title_live0614"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g61_kirin_held5",
+          "g61_spear_ready"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g61_snatch_kirin",
+        "g61_snatch_title"
+      ]
+    },
+    {
+      "label": "选择第二槽黑桃Q丈八蛇矛",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 2,
+        "count": 5
+      },
+      "expect": [
+        "battle_idle",
+        "g61_kirin_held5"
+      ],
+      "auxiliary": [
+        "g61_spear_ready"
+      ]
+    },
+    {
+      "label": "确认装备黑桃Q丈八蛇矛",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g61_spear_raised"
+      ]
+    },
+    {
+      "label": "选择红桃5麒麟弓替换丈八蛇矛",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g61_kirin_ready"
+      ]
+    },
+    {
+      "label": "确认麒麟弓替换丈八蛇矛",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g61_kirin_raised"
+      ]
+    },
+    {
+      "label": "第一次枭姬，摸方块6杀和方块A诸葛连弩",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g61_xiaoji_short_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g61_slash6_ready",
+          "g61_crossbow_held5"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g61_first_xiaoji_confirm",
+        "g61_xiaojiprompt"
+      ]
+    },
+    {
+      "label": "选择方块6杀，准备攻击孟获",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 4,
+        "count": 5
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g61_slash6_ready"
+      ]
+    },
+    {
+      "label": "指定右上孟获承受方块6杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g61_slash6_raised",
+        "g61_meng_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g61_slash6_raised",
+          "g61_meng_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g61_slash_prompt"
+      ]
+    },
+    {
+      "label": "确认方块6杀指向右上孟获",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g61_slash6_raised",
+        "g61_meng_selected"
+      ],
+      "auxiliary": [
+        "g61_slash_prompt"
+      ]
+    },
+    {
+      "label": "方块6杀造成伤害后确认发动麒麟弓",
+      "timeout": 14,
+      "settle": 0.08,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "kirin_skill_prompt"
+      ],
+      "skip_if": [
+        [
+          "kirin_mount_panel"
+        ],
+        [
+          "battle_idle",
+          "g61_crossbow_ready",
+          "g61_discarded_jueying"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g61_bow_trigger"
+      ]
+    },
+    {
+      "skill": "麒麟弓",
+      "take": [{
+        "label": "在麒麟弓弹窗中点弃孟获的黑桃5绝影", "target": "孟获", "card": "黑桃5绝影",
+        "picker_slot": {"area": "kirin_mount", "slot": "plus_one"}, "timeout": 14, "settle": 0.08,
+        "skip_if": [["battle_idle", "g61_crossbow_ready", "g61_discarded_jueying"],
+                    ["battle_idle", "g61_crossbow_ready", "g61_meng_horse_slot_empty"]],
+        "prefer_skip": true, "auxiliary": ["g61_bow_drop_horse", "g61_bow_panel_title"]
+      }]
+    },
+    {
+      "label": "选择第四槽方块A诸葛连弩替换麒麟弓",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "battle_idle",
+        "g61_meng_horse_slot_empty"
+      ],
+      "auxiliary": [
+        "g61_crossbow_ready"
+      ]
+    },
+    {
+      "label": "确认以诸葛连弩替换麒麟弓",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g61_crossbow_raised"
+      ]
+    },
+    {
+      "label": "第二次枭姬，摸方块7杀和方块8杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g61_xiaoji_short_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g61_slash7_ready",
+          "g61_slash8_held5"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g61_second_xiaoji_confirm",
+        "g61_xiaojisecond"
+      ]
+    },
+    {
+      "label": "选择方块7杀，准备攻击孟获",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 4,
+        "count": 5
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g61_slash7_ready"
+      ]
+    },
+    {
+      "label": "指定右上孟获承受方块7杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g61_slash7_raised",
+        "g61_meng_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g61_slash7_raised",
+          "g61_meng_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g61_slash_prompt"
+      ]
+    },
+    {
+      "label": "确认方块7杀指向右上孟获",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g61_slash7_raised",
+        "g61_meng_selected"
+      ],
+      "auxiliary": [
+        "g61_slash_prompt"
+      ]
+    },
+    {
+      "label": "选择方块8杀，准备攻击孟获",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "g61_idle_during_effect"
+      ],
+      "auxiliary": [
+        "g61_slash8_ready"
+      ]
+    },
+    {
+      "label": "指定右上孟获承受方块8杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g61_slash8_raised",
+        "g61_meng_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g61_slash8_raised",
+          "g61_meng_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g61_slash_prompt"
+      ]
+    },
+    {
+      "label": "确认方块8杀指向右上孟获",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g61_slash8_raised",
+        "g61_meng_selected"
+      ],
+      "auxiliary": [
+        "g61_slash_prompt"
+      ]
+    },
+    {
+      "label": "点击孙尚香的结姻按钮",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g61_jieyin_button",
+        "g61_idle_during_effect",
+        "g61_play_prompt",
+        "g61_hand_three",
+        "g61_bagua_ready",
+        "g61_barbarian7_ready"
+      ]
+    },
+    {
+      "label": "先选梅花7南蛮入侵，保留黑桃K南蛮",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g61_barbarian7_ready",
+        "g61_jieyin_gray",
+        "g61_jinyin_prompt",
+        "g61_bagua_ready"
+      ]
+    },
+    {
+      "label": "再选梅花2八卦阵",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g61_bagua_still_flat",
+        "battle_disabled_confirm",
+        "g61_jinyin_prompt",
+        "g61_barbarian7_up"
+      ]
+    },
+    {
+      "label": "结姻两张牌已抬起，手动点左侧法正",
+      "timeout": 12,
+      "settle": 0.18,
+      "tap": [
+        0.08072916666666667,
+        0.36666666666666664
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g61_fa_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "双材料和法正橙框同时出现后确认结姻",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g61_fa_selected"
+      ],
+      "auxiliary": [
+        "g61_jinyin_prompt",
+        "g61_barbarian7_up",
+        "g61_bagua_up"
+      ]
+    },
+    {
+      "label": "选择方块9杀，准备攻击孟获",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g61_slash9_ready"
+      ]
+    },
+    {
+      "label": "指定右上孟获承受方块9杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g61_slash9_raised",
+        "g61_meng_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g61_slash9_raised",
+          "g61_meng_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g61_slash_prompt"
+      ]
+    },
+    {
+      "label": "确认方块9杀指向右上孟获",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g61_slash9_raised",
+        "g61_meng_selected"
+      ],
+      "auxiliary": [
+        "g61_slash_prompt"
+      ]
+    },
+    {
+      "label": "孟获濒死时等待胜利或可见取消按钮",
+      "timeout": 14,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g61_meng_dead"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    }
+  ],
+  "status": "replay_ready"
+}

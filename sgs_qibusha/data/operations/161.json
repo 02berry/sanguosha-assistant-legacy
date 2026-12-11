@@ -1,0 +1,117 @@
+{
+  "stage": 161,
+  "source": "https://www.bilibili.com/video/BV193XTBkEmb/?p=1",
+  "stage_name": "得遇明主",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "程普",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "用♠J铁索连环横置左上主公孙坚和右上穿藤甲的忠臣黄盖。",
+      "source_seconds": [
+        1,
+        4
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环横置左上主公孙坚和右上穿藤甲的忠臣黄盖"
+          },
+          "evidence": "用♠J铁索连环横置左上主公孙坚和右上穿藤甲的忠臣黄盖"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♦7杀打孙坚。确认疠火把普通杀变成火杀，再额外指定黄盖并确认。等待藤甲加伤、火伤传导及疠火结算。",
+      "source_seconds": [
+        4,
+        9
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀打孙坚",
+            "target": "孙坚"
+          },
+          "evidence": "用♦7杀打孙坚"
+        },
+        {
+          "op": "confirm",
+          "value": "确认疠火把普通杀变成火杀",
+          "evidence": "确认疠火把普通杀变成火杀"
+        },
+        {
+          "op": "wait",
+          "value": "等待藤甲加伤、火伤传导及疠火结算",
+          "evidence": "等待藤甲加伤、火伤传导及疠火结算"
+        }
+      ],
+      "postcondition": "等待藤甲加伤、火伤传导及疠火结算",
+      "unresolved": [
+        {
+          "source_text": "再额外指定黄盖并确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♣A决斗指定孙坚。孙坚以手牌杀响应后，用♠4雷杀响应决斗。取消孙坚濒死求桃，等待通关。",
+      "source_seconds": [
+        9,
+        22
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣A决斗",
+            "intent": "用",
+            "instruction": "用♣A决斗指定孙坚",
+            "target": "孙坚"
+          },
+          "evidence": "用♣A决斗指定孙坚"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "用",
+            "instruction": "用♠4雷杀响应决斗"
+          },
+          "evidence": "用♠4雷杀响应决斗"
+        },
+        {
+          "op": "cancel",
+          "value": "取消孙坚濒死求桃",
+          "evidence": "取消孙坚濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关",
+      "unresolved": [
+        {
+          "source_text": "孙坚以手牌杀响应后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

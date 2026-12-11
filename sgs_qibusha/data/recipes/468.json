@@ -1,0 +1,299 @@
+{
+  "stage": 468,
+  "title": "英雄无敌",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=68",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g468_equip_fan_ready": {
+      "region": [
+        0.2828125,
+        0.7648148148148148,
+        0.3614583333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/stage468/g468_equip_fan_ready.png",
+      "max_distance": 0.091
+    },
+    "g468_equip_fan_selected": {
+      "region": [
+        0.2828125,
+        0.75,
+        0.3614583333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage468/g468_equip_fan_selected.png",
+      "max_distance": 0.091
+    },
+    "g468_fan_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g468_fan_offer": {
+      "region": [
+        0.296875,
+        0.7129629629629629,
+        0.6994791666666667,
+        0.7481481481481481
+      ],
+      "template": "ui/stage2/s2_fan_prompt.png",
+      "max_distance": 0.078
+    },
+    "g468_shanxie_button": {
+      "region": [
+        0.7635416666666667,
+        0.8342592592592593,
+        0.8489583333333334,
+        0.9027777777777778
+      ],
+      "template": "ui/stage468/g468_shanxie_button_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g468_shanxie_prompt": {
+      "region": [
+        0.2994791666666667,
+        0.7083333333333334,
+        0.7291666666666666,
+        0.7453703703703703
+      ],
+      "template": "ui/stage468/g468_shanxie_prompt.png",
+      "max_distance": 0.101
+    },
+    "g468_slash_d6_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.083
+    },
+    "g468_slash_d6_selected": {
+      "region": [
+        0.17291666666666666,
+        0.75,
+        0.2515625,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.083
+    },
+    "g468_zhuge_rescue": {
+      "region": [
+        0.34791666666666665,
+        0.7101851851851851,
+        0.578125,
+        0.7481481481481481
+      ],
+      "template": "ui/stage468/g468_zhuge_rescue.png",
+      "max_distance": 0.106
+    },
+    "g468_zhuge_selected": {
+      "region": [
+        0.4739583333333333,
+        0.3296296296296296,
+        0.5286458333333334,
+        0.3472222222222222
+      ],
+      "selected_glow": 0.115
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g468_slash_d6_selected__raised_slot_standard_2_2": {
+      "region": [
+        0.17291666666666666,
+        0.75,
+        0.2515625,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.083,
+      "recorded_slot_geometry": {
+        "count": 2,
+        "slot": 2
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328
+    },
+    "g468_slash_d6_selected__raised_slot_standard_2_2__native_pose": {
+      "hand_slot_selected": {
+        "count": 2,
+        "slot": 2
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "点王双的擅械",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g468_shanxie_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g468_shanxie_button"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g468_shanxie_button"
+        ]
+      ]
+    },
+    {
+      "label": "确定发动擅械并取得朱雀羽扇",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g468_shanxie_prompt"
+      ]
+    },
+    {
+      "label": "选择方块A朱雀羽扇",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.30625,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g468_equip_fan_ready"
+      ]
+    },
+    {
+      "label": "确定方块A朱雀羽扇",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g468_equip_fan_selected"
+      ]
+    },
+    {
+      "label": "选择方块6杀打正上方诸葛亮",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.2078125,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g468_slash_d6_ready"
+      ]
+    },
+    {
+      "label": "确定方块6杀打正上方诸葛亮",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g468_slash_d6_selected",
+        "g468_zhuge_selected"
+      ]
+    },
+    {
+      "label": "确定朱雀羽扇，将本次方块6杀转为火杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g468_fan_confirm",
+      "expect": [
+        "g468_fan_confirm",
+        "g468_fan_offer"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g468_zhuge_rescue"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "诸葛亮濒死求桃仍停留时取消",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g468_zhuge_rescue"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

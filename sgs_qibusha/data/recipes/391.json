@@ -1,0 +1,640 @@
+{
+  "stage": 391,
+  "title": "不惜躯命",
+  "requires_manual": true,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=191",
+  "locators": {
+    "g391_chain_choose_two_prompt": {
+      "region": [
+        0.28177083333333336,
+        0.7138888888888889,
+        0.7359375,
+        0.7425925925925926
+      ],
+      "template": "ui/stage391/g391_chain_choose_two_prompt.png",
+      "max_distance": 0.076
+    },
+    "g391_chain_recast_button": {
+      "region": [
+        0.22604166666666667,
+        0.6194444444444445,
+        0.32395833333333335,
+        0.6925925925925925
+      ],
+      "template": "ui/stage391/g391_chain_recast_button.png",
+      "max_distance": 0.092
+    },
+    "g391_common_recast": {
+      "region": [
+        0.228125,
+        0.6231481481481481,
+        0.2942708333333333,
+        0.6925925925925925
+      ],
+      "template": "ui/stage389/g389_official_chain_recast.png",
+      "max_distance": 0.08
+    },
+    "g391_d9_wine_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage391/g391_d9_wine_ready.png",
+      "max_distance": 0.058
+    },
+    "g391_dq_peach_first_auto_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage391/g391_dq_peach_first_auto_raised.png",
+      "max_distance": 0.058
+    },
+    "g391_dq_peach_on_table": {
+      "region": [
+        0.45625,
+        0.39351851851851855,
+        0.5380208333333333,
+        0.48703703703703705
+      ],
+      "template": "ui/stage391/g391_dq_peach_on_table.png",
+      "max_distance": 0.09
+    },
+    "g391_fenji_sunquan_draw_lose_hp": {
+      "region": [
+        0.30364583333333334,
+        0.7138888888888889,
+        0.6916666666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage391/g391_fenji_sunquan_draw_lose_hp.png",
+      "max_distance": 0.076
+    },
+    "g391_left_sunquan": {
+      "region": [
+        0.04791666666666667,
+        0.2212962962962963,
+        0.09791666666666667,
+        0.30462962962962964
+      ],
+      "template": "ui/stage391/g391_left_sunquan.png",
+      "max_distance": 0.104
+    },
+    "g391_official_d9_wine_first": {
+      "region": [
+        0.075,
+        0.7601851851851852,
+        0.16510416666666666,
+        0.8388888888888889
+      ],
+      "template": "ui/stage391/g391_official_d9_wine_first.png",
+      "max_distance": 0.08
+    },
+    "g391_official_diamond_a_duel_third": {
+      "region": [
+        0.27291666666666664,
+        0.7601851851851852,
+        0.36302083333333335,
+        0.837037037037037
+      ],
+      "template": "ui/stage391/g391_official_diamond_a_duel_third.png",
+      "max_distance": 0.08
+    },
+    "g391_official_first_diamond_q_peach_raised": {
+      "region": [
+        0.071875,
+        0.7425925925925926,
+        0.1625,
+        0.8222222222222222
+      ],
+      "template": "ui/stage391/g391_official_first_diamond_q_peach_raised.png",
+      "max_distance": 0.075
+    },
+    "g391_official_h4_fire_slash_second": {
+      "region": [
+        0.17447916666666666,
+        0.7601851851851852,
+        0.2630208333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/stage391/g391_official_h4_fire_slash_second.png",
+      "max_distance": 0.08
+    },
+    "g391_official_h7_draw_third": {
+      "region": [
+        0.27291666666666664,
+        0.7601851851851852,
+        0.3619791666666667,
+        0.8388888888888889
+      ],
+      "template": "ui/stage391/g391_official_h7_draw_third.png",
+      "max_distance": 0.08
+    },
+    "g391_official_second_h3_peach_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7425925925925926,
+        0.2630208333333333,
+        0.8240740740740741
+      ],
+      "template": "ui/stage391/g391_official_second_h3_peach_raised.png",
+      "max_distance": 0.075
+    },
+    "g391_official_spade_a_gudingdao_first": {
+      "region": [
+        0.07552083333333333,
+        0.7601851851851852,
+        0.16510416666666666,
+        0.8379629629629629
+      ],
+      "template": "ui/stage391/g391_official_spade_a_gudingdao_first.png",
+      "max_distance": 0.08
+    },
+    "g391_official_spade_j_chain_fourth": {
+      "region": [
+        0.37083333333333335,
+        0.7601851851851852,
+        0.46041666666666664,
+        0.8407407407407408
+      ],
+      "template": "ui/stage391/g391_official_spade_j_chain_fourth.png",
+      "max_distance": 0.08
+    },
+    "g391_official_wine_first_after_peach": {
+      "region": [
+        0.07604166666666666,
+        0.7601851851851852,
+        0.1640625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage391/g391_official_wine_first_after_peach.png",
+      "max_distance": 0.07
+    },
+    "g391_official_yue_jin_glow": {
+      "region": [
+        0.8572916666666667,
+        0.5037037037037037,
+        0.9994791666666667,
+        0.5462962962962963
+      ],
+      "selected_glow": 0.11
+    },
+    "g391_official_yue_jin_rescue": {
+      "region": [
+        0.925,
+        0.30185185185185187,
+        0.9630208333333333,
+        0.4564814814814815
+      ],
+      "template": "ui/stage391/g391_official_yue_jin_rescue.png",
+      "max_distance": 0.08
+    },
+    "g391_official_zhang_liao_glow": {
+      "region": [
+        0.42604166666666665,
+        0.31666666666666665,
+        0.571875,
+        0.35462962962962963
+      ],
+      "selected_glow": 0.1
+    },
+    "g391_official_zhang_liao_rescue": {
+      "region": [
+        0.48333333333333334,
+        0.1111111111111111,
+        0.5166666666666667,
+        0.2611111111111111
+      ],
+      "template": "ui/stage391/g391_official_zhang_liao_rescue.png",
+      "max_distance": 0.08
+    },
+    "g391_sa_gudingdao_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage391/g391_sa_gudingdao_ready.png",
+      "max_distance": 0.058
+    },
+    "g391_sj_chain_raised": {
+      "region": [
+        0.38645833333333335,
+        0.7444444444444445,
+        0.4786458333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage391/g391_sj_chain_raised.png",
+      "max_distance": 0.058
+    },
+    "g391_sunquan_first_dying_needs_one": {
+      "region": [
+        0.3625,
+        0.7138888888888889,
+        0.6510416666666666,
+        0.7425925925925926
+      ],
+      "template": "ui/stage391/g391_sunquan_first_dying_needs_one.png",
+      "max_distance": 0.076
+    },
+    "g391_yuejin_after_chain": {
+      "region": [
+        0.8614583333333333,
+        0.3074074074074074,
+        0.9770833333333333,
+        0.37777777777777777
+      ],
+      "template": "ui/stage391/g391_yuejin_after_chain.png",
+      "max_distance": 0.106
+    },
+    "g391_yuejin_chained_targets_confirm": {
+      "region": [
+        0.8453125,
+        0.48703703703703705,
+        0.9963541666666667,
+        0.549074074074074
+      ],
+      "template": "ui/stage391/g391_yuejin_chained_targets_confirm.png",
+      "max_distance": 0.089
+    },
+    "g391_yuejin_first_chain_target": {
+      "region": [
+        0.8453125,
+        0.48703703703703705,
+        0.9963541666666667,
+        0.549074074074074
+      ],
+      "template": "ui/stage391/g391_yuejin_first_chain_target.png",
+      "max_distance": 0.089
+    },
+    "g391_yuejin_right_seat": {
+      "region": [
+        0.8598958333333333,
+        0.23981481481481481,
+        0.8890625,
+        0.33055555555555555
+      ],
+      "template": "ui/stage391/g391_yuejin_right_seat.png",
+      "max_distance": 0.106
+    },
+    "g391_zhangliao_after_chain": {
+      "region": [
+        0.4401041666666667,
+        0.11481481481481481,
+        0.5526041666666667,
+        0.17407407407407408
+      ],
+      "template": "ui/stage391/g391_zhangliao_after_chain.png",
+      "max_distance": 0.109
+    },
+    "g391_zhangliao_north_seat": {
+      "region": [
+        0.43385416666666665,
+        0.05185185185185185,
+        0.46770833333333334,
+        0.14814814814814814
+      ],
+      "template": "ui/stage391/g391_zhangliao_north_seat.png",
+      "max_distance": 0.101
+    },
+    "g391_zhangliao_second_chain_target": {
+      "region": [
+        0.42083333333333334,
+        0.28888888888888886,
+        0.5833333333333334,
+        0.3592592592592593
+      ],
+      "template": "ui/stage391/g391_zhangliao_second_chain_target.png",
+      "max_distance": 0.094
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "用自动抬起的方块Q桃救左侧孙权",
+      "timeout": 30,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g391_sunquan_first_dying_needs_one",
+        "g391_dq_peach_first_auto_raised",
+        "g391_left_sunquan"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g391_official_first_diamond_q_peach_raised"
+        ]
+      ]
+    },
+    {
+      "label": "确定发动奋激，让孙权摸两张并失去本方1体力",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g391_fenji_sunquan_draw_lose_hp",
+        "g391_dq_peach_on_table"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g391_official_wine_first_after_peach"
+        ]
+      ]
+    },
+    {
+      "label": "选择第三槽红桃7无中生有",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.31666666666666665,
+        0.8685185185185185
+      ],
+      "expect": [
+        "g391_official_h7_draw_third"
+      ]
+    },
+    {
+      "label": "确认红桃7无中生有",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "选择第四槽黑桃J铁索连环",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4140625,
+        0.8685185185185185
+      ],
+      "expect": [
+        "g391_official_spade_j_chain_fourth"
+      ]
+    },
+    {
+      "label": "铁索先连最右反贼界乐进",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.9197916666666667,
+        0.37222222222222223
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g391_chain_choose_two_prompt",
+        "g391_chain_recast_button",
+        "g391_sj_chain_raised",
+        "g391_yuejin_right_seat"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g391_common_recast"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g391_chain_choose_two_prompt",
+          "g391_sj_chain_raised",
+          "g391_yuejin_first_chain_target"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索再连正上反贼张辽",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.5,
+        0.1824074074074074
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g391_chain_choose_two_prompt",
+        "g391_sj_chain_raised",
+        "g391_yuejin_first_chain_target",
+        "g391_zhangliao_north_seat"
+      ],
+      "expect_any": [
+        [
+          "g391_official_yue_jin_glow"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g391_chain_choose_two_prompt",
+          "g391_sj_chain_raised",
+          "g391_zhangliao_second_chain_target",
+          "g391_yuejin_chained_targets_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认铁索只选界乐进和张辽",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g391_official_yue_jin_glow",
+        "g391_official_zhang_liao_glow",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "选择第一槽方块9酒",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.11770833333333333,
+        0.8703703703703703
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g391_d9_wine_ready",
+        "g391_yuejin_after_chain",
+        "g391_zhangliao_after_chain"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g391_official_d9_wine_first"
+        ]
+      ]
+    },
+    {
+      "label": "确定饮用方块9酒",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "选择第一槽黑桃A古锭刀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.11770833333333333,
+        0.8703703703703703
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g391_sa_gudingdao_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g391_official_spade_a_gudingdao_first"
+        ]
+      ]
+    },
+    {
+      "label": "确认装备黑桃A古锭刀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "第二槽红桃4火杀直接拖给最右界乐进",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": [
+          0.21822916666666667,
+          0.8685185185185185
+        ],
+        "end": [
+          0.9197916666666667,
+          0.37222222222222223
+        ],
+        "milliseconds": 290
+      },
+      "expect": [
+        "g391_official_h4_fire_slash_second"
+      ]
+    },
+    {
+      "label": "取消救援最右濒死的界乐进",
+      "timeout": 28,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g391_official_yue_jin_rescue",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g391_official_second_h3_peach_raised",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "用自动抬起的红桃3桃救左侧孙权",
+      "timeout": 30,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g391_official_second_h3_peach_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "第三槽方块A决斗直接拖给正上张辽",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": [
+          0.31666666666666665,
+          0.8694444444444445
+        ],
+        "end": [
+          0.5,
+          0.16111111111111112
+        ],
+        "milliseconds": 270
+      },
+      "expect": [
+        "g391_official_diamond_a_duel_third"
+      ]
+    },
+    {
+      "label": "取消救援濒死的张辽",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g391_official_zhang_liao_rescue",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

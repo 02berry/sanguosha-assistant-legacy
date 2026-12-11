@@ -1,0 +1,249 @@
+{
+  "stage": 211,
+  "title": "天子之争",
+  "source": "https://www.bilibili.com/video/BV1bQXYB3ENX/?p=1",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g211_duel_response": {
+      "region": [
+        0.34322916666666664,
+        0.7166666666666667,
+        0.6052083333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage211/g211_duel_response_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g211_guojia_dying": {
+      "region": [
+        0.3697916666666667,
+        0.7083333333333334,
+        0.6140625,
+        0.7296296296296296
+      ],
+      "template": "ui/stage211/g211_guojia_dying.png",
+      "max_distance": 0.073
+    },
+    "g211_guojia_selected": {
+      "region": [
+        0.46197916666666666,
+        0.29907407407407405,
+        0.5380208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage211/g211_guojia_selected.png",
+      "max_distance": 0.069
+    },
+    "g211_guojia_selected_live0614d": {
+      "region": [
+        0.4239583333333333,
+        0.25925925925925924,
+        0.5770833333333333,
+        0.3611111111111111
+      ],
+      "template": "ui/stage211/g211_guojia_selected_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g211_jink_auto": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/stage211/g211_jink_auto.png",
+      "max_distance": 0.07
+    },
+    "g211_jink_auto_step2_0231": {
+      "region": [
+        0.1734375,
+        0.7481481481481481,
+        0.2625,
+        0.8185185185185185
+      ],
+      "template": "ui/stage211/g211_jink_auto_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g211_slash_d7": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/stage211/g211_slash_d7.png",
+      "max_distance": 0.07
+    },
+    "g211_slash_d7_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7657407407407407,
+        0.15052083333333333,
+        0.8462962962962963
+      ],
+      "template": "ui/stage211/g211_slash_d7_raised.png",
+      "max_distance": 0.07
+    },
+    "g211_slash_d7_raised_live0614d": {
+      "region": [
+        0.0734375,
+        0.7435185185185185,
+        0.16666666666666666,
+        0.8333333333333334
+      ],
+      "template": "ui/stage211/g211_slash_d7_raised_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g211_slash_response": {
+      "region": [
+        0.359375,
+        0.7083333333333334,
+        0.6536458333333334,
+        0.7296296296296296
+      ],
+      "template": "ui/stage211/g211_slash_response.png",
+      "max_distance": 0.073
+    },
+    "g211_slash_response_step2_0231": {
+      "region": [
+        0.3411458333333333,
+        0.7175925925925926,
+        0.5880208333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage211/g211_slash_response_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "郭嘉决斗时取消出杀，保留方块7杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g211_duel_response",
+        "battle_active_confirm",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "郭嘉使用杀时，确认已自动选中的方块2闪",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g211_jink_auto",
+        "g211_slash_response",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g211_jink_auto_step2_0231",
+          "g211_slash_response_step2_0231",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "出牌阶段选择第一槽方块7杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g211_slash_d7",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g211_slash_d7"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g211_slash_d7_raised",
+        "g211_guojia_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对郭嘉已自动选中，确认方块7杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g211_slash_d7_raised",
+        "g211_guojia_selected",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g211_slash_d7_raised_live0614d",
+          "g211_guojia_selected_live0614d",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "郭嘉濒死时取消救援",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g211_guojia_dying",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

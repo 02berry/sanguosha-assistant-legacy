@@ -1,0 +1,76 @@
+{
+  "stage": 202,
+  "source": "https://www.bilibili.com/video/BV1P5XhBfEm7/?p=2",
+  "stage_name": "卧牛山之斗",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "周仓",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "用♥2火攻指定正上反贼赵云。他展示♦2闪时，选手里的♦6杀作为同花色弃牌，确认火攻。",
+      "source_seconds": [
+        1,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻指定正上反贼赵云",
+            "target": "正上反贼赵云"
+          },
+          "evidence": "用♥2火攻指定正上反贼赵云"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦6杀"
+            ],
+            "instruction": "选手里的♦6杀作为同花色弃牌"
+          },
+          "evidence": "选手里的♦6杀作为同花色弃牌"
+        },
+        {
+          "op": "confirm",
+          "value": "确认火攻",
+          "evidence": "确认火攻"
+        }
+      ],
+      "postcondition": "他展示♦2闪时"
+    },
+    {
+      "source_step": 2,
+      "pattern": "cancel",
+      "source_text": "等待火焰伤害结算，取消赵云求桃并等待通关。",
+      "source_seconds": [
+        5,
+        14
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待火焰伤害结算",
+          "evidence": "等待火焰伤害结算"
+        },
+        {
+          "op": "cancel",
+          "value": "取消赵云求桃",
+          "evidence": "取消赵云求桃并等待通关"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "取消赵云求桃并等待通关"
+        }
+      ],
+      "postcondition": "等待火焰伤害结算。等待通关"
+    }
+  ]
+}

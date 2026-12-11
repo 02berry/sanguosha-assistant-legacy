@@ -1,0 +1,831 @@
+{
+  "stage": 143,
+  "title": "喻以刀兵",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1JHXMBREqH/?p=3",
+  "locators": {
+    "g143_00_chain_spade_j_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g143_04_equip_self_vine_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g143_06_fire_attack_heart2_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g143_10_choose_reveal_duel_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g143_12_choose_duel_as_fuel_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g143_18_snatch_sunquans_hand_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g143_22_fire_slash_sunquan_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g143_duel_auto_raised": {
+      "hand_template": "ui/hand/card_duel_diamond_a.png",
+      "hand_state": "auto_raised"
+    },
+    "g143_fire_attack_heart2_raised": {
+      "hand_template": "ui/stage35/s35_fire_h2_label.png",
+      "hand_state": "raised"
+    },
+    "g143_fire_attack_heart2_ready": {
+      "hand_template": "ui/stage35/s35_fire_h2_label.png",
+      "hand_state": "ready"
+    },
+    "g143_fire_discard_duel": {
+      "region": [
+        0.5208333333333334,
+        0.712037037037037,
+        0.671875,
+        0.7481481481481481
+      ],
+      "template": "ui/g143_fire_discard_duel.png",
+      "max_distance": 0.11
+    },
+    "g143_fire_discard_duel_native_0231": {
+      "region": [
+        0.3229166666666667,
+        0.7166666666666667,
+        0.6083333333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage143/g143_fire_discard_duel_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g143_fire_discard_duel_phase_prompt": {
+      "region": [
+        0.5208333333333334,
+        0.712037037037037,
+        0.671875,
+        0.7481481481481481
+      ],
+      "template": "ui/stage143/g143_fire_discard_duel_phase_prompt.png",
+      "max_distance": 0.11
+    },
+    "g143_fire_show_duel": {
+      "region": [
+        0.5010416666666667,
+        0.7175925925925926,
+        0.6208333333333333,
+        0.7435185185185185
+      ],
+      "template": "ui/stage143/g143_fire_show_duel_native_0026.png",
+      "max_distance": 0.08
+    },
+    "g143_fire_show_duel_phase_prompt": {
+      "region": [
+        0.5010416666666667,
+        0.7175925925925926,
+        0.6208333333333333,
+        0.7435185185185185
+      ],
+      "template": "ui/stage143/g143_fire_show_duel_phase_prompt.png",
+      "max_distance": 0.08
+    },
+    "g143_fire_slash_diamond4_raised": {
+      "hand_template": "ui/hand/guide143_fire_slash_diamond_4.png",
+      "hand_state": "raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.09
+    },
+    "g143_fire_slash_diamond4_ready": {
+      "hand_template": "ui/hand/guide143_fire_slash_diamond_4.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.09
+    },
+    "g143_ganlu_mode_prompt": {
+      "region": [
+        0.29322916666666665,
+        0.7148148148148148,
+        0.40677083333333336,
+        0.7425925925925926
+      ],
+      "template": "ui/stage143/g143_ganlu_mode_prompt.png",
+      "max_distance": 0.093
+    },
+    "g143_ganlu_native_button_prompt": {
+      "region": [
+        0.7838541666666666,
+        0.8472222222222222,
+        0.8322916666666667,
+        0.8787037037037037
+      ],
+      "template": "ui/stage143/g143_ganlu_native_button_prompt.png",
+      "max_distance": 0.1
+    },
+    "g143_ganlu_ready": {
+      "region": [
+        0.7770833333333333,
+        0.8675925925925926,
+        0.8354166666666667,
+        0.9064814814814814
+      ],
+      "template": "ui/stage143/g143_ganlu_ready.png",
+      "max_distance": 0.12
+    },
+    "g143_ganlu_used": {
+      "region": [
+        0.7770833333333333,
+        0.8675925925925926,
+        0.8354166666666667,
+        0.9064814814814814
+      ],
+      "template": "ui/stage143/g143_ganlu_used.png",
+      "max_distance": 0.13
+    },
+    "g143_native_fire_duel_pair_prompt": {
+      "region": [
+        0.4203125,
+        0.4,
+        0.5630208333333333,
+        0.4685185185185185
+      ],
+      "template": "ui/stage143/g143_native_fire_duel_pair_prompt.png",
+      "max_distance": 0.08
+    },
+    "g143_native_fire_fuel_prompt": {
+      "region": [
+        0.5359375,
+        0.7175925925925926,
+        0.6661458333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage143/g143_native_fire_fuel_prompt.png",
+      "max_distance": 0.08
+    },
+    "g143_self_border": {
+      "region": [
+        0.8567708333333334,
+        0.7546296296296297,
+        0.8645833333333334,
+        0.8657407407407407
+      ],
+      "selected_glow": 0.07
+    },
+    "g143_self_unselected": {
+      "region": [
+        0.8567708333333334,
+        0.7546296296296297,
+        0.8645833333333334,
+        0.8657407407407407
+      ],
+      "unselected_glow": 0.07
+    },
+    "g143_snatch_diamond3_raised": {
+      "hand_template": "ui/stage20/s20_snatch_diamond3_label.png",
+      "hand_state": "raised"
+    },
+    "g143_snatch_diamond3_ready": {
+      "hand_template": "ui/stage20/s20_snatch_diamond3_label.png",
+      "hand_state": "ready"
+    },
+    "g143_snatch_disabled": {
+      "hand_template": "ui/stage20/s20_snatch_diamond3_label.png",
+      "hand_state": "disabled"
+    },
+    "g143_snatch_fire4_slot": {
+      "region": [
+        0.12239583333333333,
+        0.22962962962962963,
+        0.19947916666666668,
+        0.29907407407407405
+      ],
+      "template": "ui/g143_snatch_fire4_slot.png",
+      "max_distance": 0.11
+    },
+    "g143_snatch_panel": {
+      "region": [
+        0.4276041666666667,
+        0.15833333333333333,
+        0.58125,
+        0.21203703703703702
+      ],
+      "template": "ui/stage143/official_0eb52bb9692d12a61113b2bf.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261203_043251_81c6a8",
+        "frame": "21_take_diamond4_fire_slash.png"
+      }
+    },
+    "g143_spade2_vine_raised": {
+      "hand_template": "ui/stage37/s37_vine_s2_label.png",
+      "hand_state": "raised"
+    },
+    "g143_spade2_vine_ready": {
+      "hand_template": "ui/stage37/s37_vine_s2_label.png",
+      "hand_state": "ready"
+    },
+    "g143_sun_border": {
+      "region": [
+        0.4328125,
+        0.10740740740740741,
+        0.440625,
+        0.25555555555555554
+      ],
+      "selected_glow": 0.075
+    },
+    "g143_sun_dying_prompt": {
+      "region": [
+        0.36770833333333336,
+        0.7148148148148148,
+        0.49947916666666664,
+        0.7416666666666667
+      ],
+      "template": "ui/stage143/g143_sun_dying_prompt.png",
+      "max_distance": 0.105
+    },
+    "g143_sun_unselected": {
+      "region": [
+        0.4328125,
+        0.10740740740740741,
+        0.440625,
+        0.25555555555555554
+      ],
+      "unselected_glow": 0.075
+    },
+    "g143_sunquan_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.4791666666666667,
+          0.10740740740740741,
+          0.5208333333333334,
+          0.23703703703703705
+        ]
+      }
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage143/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_043251_81c6a8",
+        "frame": "25_decline_sunquan_rescue.png"
+      }
+    },
+    "packed_unique_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "packed_unique_picker_first_full": {
+      "region": [
+        0.12864583333333332,
+        0.25,
+        0.21458333333333332,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.6
+    },
+    "packed_unique_picker_second_empty": {
+      "region": [
+        0.23020833333333332,
+        0.25,
+        0.31614583333333335,
+        0.2916666666666667
+      ],
+      "max_brightness": 0.48
+    }
+  },
+  "actions": [
+    {
+      "label": "选择黑桃J铁索连环",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 5,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "card_chain_spade_j_ready"
+      ]
+    },
+    {
+      "label": "横置孙权",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "card_chain_spade_j_raised",
+        "g143_sun_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_chain_spade_j_raised",
+          "g143_sun_border"
+        ],
+        [
+          "battle_disabled_confirm",
+          "card_chain_spade_j_raised",
+          "g143_sun_border"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选自己吴国太",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g143_sun_border",
+        "g143_self_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g143_sun_border",
+        "g143_self_border"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对吴国太和孙权双边框后确认",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g143_00_chain_spade_j_selected",
+        "g143_sun_border",
+        "g143_self_border"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "card_chain_spade_j_raised",
+          "g143_sun_border",
+          "g143_self_border"
+        ]
+      ]
+    },
+    {
+      "label": "先给自己装备黑桃2藤甲",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g143_spade2_vine_ready"
+      ]
+    },
+    {
+      "label": "确认装备藤甲",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g143_04_equip_self_vine_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g143_spade2_vine_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选择红桃2火攻",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g143_fire_attack_heart2_ready",
+        "card_duel_diamond_a_ready"
+      ]
+    },
+    {
+      "label": "若选中孙权或尚未选目标，直接点吴国太改为火攻自己",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g143_fire_attack_heart2_raised",
+        "g143_sun_border",
+        "g143_self_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g143_fire_attack_heart2_raised",
+          "g143_sun_unselected",
+          "g143_self_unselected"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g143_fire_attack_heart2_raised",
+        "g143_self_border"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对自己选中后确认火攻",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g143_06_fire_attack_heart2_selected",
+        "g143_self_border",
+        "g143_sun_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g143_fire_attack_heart2_raised",
+          "g143_self_border",
+          "g143_sun_unselected"
+        ]
+      ]
+    },
+    {
+      "label": "在展示手牌阶段固定选方块A决斗",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g143_fire_show_duel",
+        "card_duel_diamond_a_ready"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g143_fire_show_duel",
+        "g143_duel_auto_raised"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认展示方块A决斗",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g143_10_choose_reveal_duel_selected",
+        "g143_fire_show_duel_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g143_fire_show_duel",
+          "g143_duel_auto_raised"
+        ]
+      ]
+    },
+    {
+      "label": "在火攻弃牌阶段选同一张方块A决斗",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g143_fire_discard_duel",
+        "card_duel_diamond_a_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g143_fire_discard_duel_native_0231",
+          "card_duel_diamond_a_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g143_native_fire_fuel_prompt",
+          "g143_12_choose_duel_as_fuel_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g143_fire_discard_duel",
+          "g143_duel_auto_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃决斗，藤甲增伤经铁索传给孙权",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g143_native_fire_fuel_prompt",
+        "g143_12_choose_duel_as_fuel_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g143_fire_discard_duel_phase_prompt",
+          "g143_duel_auto_raised"
+        ]
+      ],
+      "auxiliary": [
+        "g143_native_fire_duel_pair_prompt"
+      ]
+    },
+    {
+      "label": "连环伤害结算后，方块3顺手牵羊尚灰，点甘露",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.8057291666666667,
+        0.887962962962963
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g143_ganlu_native_button_prompt"
+      ],
+      "auxiliary": [
+        "g143_ganlu_ready",
+        "g143_snatch_disabled"
+      ]
+    },
+    {
+      "label": "甘露选正上孙权",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g143_snatch_disabled",
+        "g143_ganlu_mode_prompt",
+        "g143_sun_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g143_ganlu_mode_prompt",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g143_sun_border"
+        ],
+        [
+          "battle_countdown",
+          "g143_ganlu_mode_prompt",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g143_sun_border",
+          "g143_self_border"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "甘露再选吴国太",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g143_snatch_disabled",
+        "g143_sun_border",
+        "g143_ganlu_mode_prompt",
+        "g143_self_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "g143_ganlu_mode_prompt",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g143_sun_border",
+          "g143_self_border"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认交换装备，吴国太取得坐骑以后才可顺手",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g143_snatch_disabled",
+        "g143_sun_border",
+        "g143_self_border",
+        "g143_ganlu_mode_prompt"
+      ]
+    },
+    {
+      "label": "选择方块3顺手牵羊所需手牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g143_snatch_diamond3_ready",
+        "g143_ganlu_used"
+      ]
+    },
+    {
+      "label": "确认方块3顺手牵羊",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g143_18_snatch_sunquans_hand_selected",
+        "g143_sun_border"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g143_snatch_diamond3_raised",
+          "g143_sun_border"
+        ]
+      ]
+    },
+    {
+      "label": "取孙权唯一手牌方块4火杀，保留其藤甲",
+      "timeout": 14,
+      "settle": 0.12,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "g143_snatch_panel",
+        "packed_unique_picker_countdown",
+        "packed_unique_picker_first_full",
+        "packed_unique_picker_second_empty"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g143_fire_slash_diamond4_ready"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g143_snatch_fire4_slot"
+      ]
+    },
+    {
+      "label": "选择方块4火杀孙权所需手牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g143_fire_slash_diamond4_ready"
+      ]
+    },
+    {
+      "label": "确认方块4火杀孙权",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g143_22_fire_slash_sunquan_selected",
+        "g143_sun_border"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g143_fire_slash_diamond4_raised",
+          "g143_sun_border"
+        ]
+      ]
+    },
+    {
+      "label": "出现孙权求桃时再取消，无牌跳过时自动等胜利。",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g143_sun_dying_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g143_sunquan_seat_dying"
+        ]
+      ]
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_diamond_a_ready",
+    "g143_duel_auto_raised",
+    "g143_fire_attack_heart2_raised",
+    "g143_fire_attack_heart2_ready",
+    "g143_fire_slash_diamond4_raised",
+    "g143_fire_slash_diamond4_ready",
+    "g143_snatch_diamond3_raised",
+    "g143_snatch_diamond3_ready",
+    "g143_snatch_disabled",
+    "g143_spade2_vine_raised",
+    "g143_spade2_vine_ready"
+  ]
+}

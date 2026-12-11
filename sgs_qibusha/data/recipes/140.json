@@ -1,0 +1,843 @@
+{
+  "stage": 140,
+  "title": "旋风之势",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1Zhuu6LEb3/?p=1&t=195",
+  "locators": {
+    "g140_00_select_qinglong_selected": {
+      "hand_slot_selected": {
+        "slot": 5,
+        "count": 6,
+        "layout": "standard"
+      }
+    },
+    "g140_08_select_bow_for_fire_attack_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g140_10_select_ancient_blade_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g140_17_select_last_slash_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g140_ancient_blade_second_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g140_back1": {
+      "region": [
+        0.12916666666666668,
+        0.2388888888888889,
+        0.21979166666666666,
+        0.4305555555555556
+      ],
+      "template": "ui/stage140/official_36ae91c672b0b89aec49964b.png",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "20261203_042027_1238f0",
+        "frame": "14_discard_last_hidden_card.png"
+      }
+    },
+    "g140_back2": {
+      "region": [
+        0.23333333333333334,
+        0.2388888888888889,
+        0.32135416666666666,
+        0.4305555555555556
+      ],
+      "template": "ui/stage140/g140_back2.png",
+      "max_distance": 0.094
+    },
+    "g140_back3": {
+      "region": [
+        0.33645833333333336,
+        0.23796296296296296,
+        0.4239583333333333,
+        0.43148148148148147
+      ],
+      "template": "ui/stage140/g140_back3.png",
+      "max_distance": 0.094
+    },
+    "g140_bow_h5_raised": {
+      "hand_template": "ui/stage18/s18_bow_heart_5_label.png",
+      "hand_state": "raised"
+    },
+    "g140_bow_h5_ready": {
+      "hand_template": "ui/stage18/s18_bow_heart_5_label.png",
+      "hand_state": "ready"
+    },
+    "g140_empty1": {
+      "region": [
+        0.12864583333333332,
+        0.23796296296296296,
+        0.2203125,
+        0.4287037037037037
+      ],
+      "template": "ui/stage140/official_d3c9c26e5006d14f07d37c6c.png",
+      "max_distance": 0.082,
+      "reference_capture": {
+        "run": "20261203_042027_1238f0",
+        "frame": "16_discard_vine_armor.png"
+      }
+    },
+    "g140_empty2": {
+      "region": [
+        0.234375,
+        0.2388888888888889,
+        0.32135416666666666,
+        0.4305555555555556
+      ],
+      "template": "ui/stage140/official_d55d13221637440a74f4e3e7.png",
+      "max_distance": 0.082,
+      "reference_capture": {
+        "run": "20261203_042027_1238f0",
+        "frame": "14_discard_last_hidden_card.png"
+      }
+    },
+    "g140_empty3": {
+      "region": [
+        0.33541666666666664,
+        0.23796296296296296,
+        0.4234375,
+        0.4305555555555556
+      ],
+      "template": "ui/stage140/g140_empty3.png",
+      "max_distance": 0.082
+    },
+    "g140_fire_discard": {
+      "region": [
+        0.3140625,
+        0.7157407407407408,
+        0.65625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage140/g140_fire_discard.png",
+      "max_distance": 0.115
+    },
+    "g140_fire_discard_prompt": {
+      "region": [
+        0.3140625,
+        0.7157407407407408,
+        0.65625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage140/g140_fire_discard_prompt.png",
+      "max_distance": 0.115
+    },
+    "g140_fire_h2_ready": {
+      "hand_template": "ui/stage12/s12_fire_heart_2_label.png",
+      "hand_state": "ready"
+    },
+    "g140_fire_slot2": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage12/s12_fire_heart_2_label.png",
+      "max_distance": 0.095
+    },
+    "g140_huang_zu_card_count_0_phase_prompt": {
+      "region": [
+        0.43645833333333334,
+        0.29814814814814816,
+        0.453125,
+        0.33240740740740743
+      ],
+      "template": "ui/stage140/official_950ddd589bec8d501b62bfdb.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_042027_1238f0",
+        "frame": "18_confirm_last_slash.png"
+      }
+    },
+    "g140_huang_zu_card_count_1": {
+      "region": [
+        0.43645833333333334,
+        0.29814814814814816,
+        0.453125,
+        0.33240740740740743
+      ],
+      "template": "ui/stage140/g140_huang_zu_card_count_1.png",
+      "max_distance": 0.095
+    },
+    "g140_huang_zu_card_count_1_native_0231": {
+      "region": [
+        0.4348958333333333,
+        0.2953703703703704,
+        0.465625,
+        0.3416666666666667
+      ],
+      "template": "ui/stage140/g140_huang_zu_card_count_1_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g140_huang_zu_card_count_1_phase_prompt": {
+      "region": [
+        0.43645833333333334,
+        0.29814814814814816,
+        0.453125,
+        0.33240740740740743
+      ],
+      "template": "ui/stage140/g140_huang_zu_card_count_1_phase_prompt.png",
+      "max_distance": 0.095
+    },
+    "g140_huang_zu_card_count_2_phase_prompt": {
+      "region": [
+        0.43645833333333334,
+        0.29814814814814816,
+        0.453125,
+        0.33240740740740743
+      ],
+      "template": "ui/stage140/g140_huang_zu_card_count_2_phase_prompt.png",
+      "max_distance": 0.095
+    },
+    "g140_huang_zu_card_count_3": {
+      "region": [
+        0.43854166666666666,
+        0.2953703703703704,
+        0.46197916666666666,
+        0.33240740740740743
+      ],
+      "template": "ui/stage140/g140_huang_zu_card_count_3_native_0026.png",
+      "max_distance": 0.08
+    },
+    "g140_huang_zu_card_count_3_phase_prompt": {
+      "region": [
+        0.43854166666666666,
+        0.2953703703703704,
+        0.46197916666666666,
+        0.33240740740740743
+      ],
+      "template": "ui/stage140/g140_huang_zu_card_count_3_phase_prompt.png",
+      "max_distance": 0.08
+    },
+    "g140_huang_zu_dead": {
+      "region": [
+        0.4635416666666667,
+        0.08055555555555556,
+        0.5333333333333333,
+        0.25462962962962965
+      ],
+      "template": "ui/stage140/g140_huang_zu_dead.png",
+      "max_distance": 0.1
+    },
+    "g140_huang_zu_rescue_phase_prompt": {
+      "region": [
+        0.33645833333333336,
+        0.7166666666666667,
+        0.64375,
+        0.7425925925925926
+      ],
+      "template": "ui/stage140/official_32186c8556a65afef8b683ce.png",
+      "max_distance": 0.112,
+      "reference_capture": {
+        "run": "20261203_042027_1238f0",
+        "frame": "19_decline_dying_rescue.png"
+      }
+    },
+    "g140_huang_zu_vine_equipped": {
+      "region": [
+        0.46041666666666664,
+        0.26481481481481484,
+        0.5270833333333333,
+        0.3
+      ],
+      "template": "ui/stage140/g140_huang_zu_vine_equipped.png",
+      "max_distance": 0.09
+    },
+    "g140_huang_zu_vine_removed_phase_prompt": {
+      "region": [
+        0.46041666666666664,
+        0.26481481481481484,
+        0.5270833333333333,
+        0.3
+      ],
+      "template": "ui/stage140/g140_huang_zu_vine_removed_phase_prompt.png",
+      "max_distance": 0.09
+    },
+    "g140_native_ancient_blade_equipped_prompt": {
+      "region": [
+        0.9130208333333333,
+        0.8944444444444445,
+        0.9817708333333334,
+        0.9175925925925926
+      ],
+      "template": "ui/stage140/g140_native_ancient_blade_equipped_prompt.png",
+      "max_distance": 0.075
+    },
+    "g140_native_xuanfeng_offer_prompt": {
+      "region": [
+        0.4348958333333333,
+        0.7175925925925926,
+        0.5640625,
+        0.7490740740740741
+      ],
+      "template": "ui/stage140/official_661ae49da054599e73f51457.png",
+      "max_distance": 0.08,
+      "reference_capture": {
+        "run": "20261203_042027_1238f0",
+        "frame": "12_trigger_ancient_xuanfeng.png"
+      }
+    },
+    "g140_qinglong_s5_raised": {
+      "hand_template": "ui/stage21/s21_qinglong_label.png",
+      "hand_state": "raised"
+    },
+    "g140_qinglong_s5_ready": {
+      "hand_template": "ui/stage21/s21_qinglong_label.png",
+      "hand_state": "ready"
+    },
+    "g140_slash_club3_second_slot_number": {
+      "region": [
+        0.17135416666666667,
+        0.7648148148148148,
+        0.18802083333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage140/g140_slash_club3_second_slot_number.png",
+      "max_distance": 0.085
+    },
+    "g140_vine_spade2": {
+      "region": [
+        0.23489583333333333,
+        0.48148148148148145,
+        0.3234375,
+        0.6916666666666667
+      ],
+      "template": "ui/stage140/official_1bf2b185ebd914cd90ca7ee5.png",
+      "max_distance": 0.092,
+      "reference_capture": {
+        "run": "20261203_042027_1238f0",
+        "frame": "16_discard_vine_armor.png"
+      }
+    },
+    "g140_xuanfeng_offer_phase_prompt": {
+      "region": [
+        0.409375,
+        0.7166666666666667,
+        0.5317708333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage140/official_775d9d1300b19873cc66270e.png",
+      "max_distance": 0.099,
+      "reference_capture": {
+        "run": "20261203_042027_1238f0",
+        "frame": "12_trigger_ancient_xuanfeng.png"
+      }
+    },
+    "g140_xuanfeng_repeat_target_phase_prompt": {
+      "region": [
+        0.3072916666666667,
+        0.7157407407407408,
+        0.6723958333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage140/official_b69b1b832b2ee9add86d2a6c.png",
+      "max_distance": 0.103,
+      "reference_capture": {
+        "run": "20261203_042027_1238f0",
+        "frame": "15_confirm_xuanfeng_with_zero_cards.png"
+      }
+    },
+    "g140_xuanfeng_target": {
+      "region": [
+        0.3380208333333333,
+        0.7148148148148148,
+        0.6203125,
+        0.7444444444444445
+      ],
+      "template": "ui/stage140/g140_xuanfeng_target.png",
+      "max_distance": 0.102
+    },
+    "g140_xuanfeng_target_phase_prompt": {
+      "region": [
+        0.3380208333333333,
+        0.7148148148148148,
+        0.6203125,
+        0.7444444444444445
+      ],
+      "template": "ui/stage140/official_edc9eaae7fbd1a339887085b.png",
+      "max_distance": 0.102,
+      "reference_capture": {
+        "run": "20261203_042027_1238f0",
+        "frame": "13_confirm_xuanfeng_with_one_card.png"
+      }
+    },
+    "g140_xuanfeng_title": {
+      "region": [
+        0.4588541666666667,
+        0.12777777777777777,
+        0.5567708333333333,
+        0.17777777777777778
+      ],
+      "template": "ui/stage140/official_12418bf61937e1191866bb23.png",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "20261203_042027_1238f0",
+        "frame": "16_discard_vine_armor.png"
+      }
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage140/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_042027_1238f0",
+        "frame": "19_decline_dying_rescue.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "先选黑桃5青龙偃月刀",
+      "timeout": 14,
+      "settle": 0.1,
+      "hand_slot": {
+        "slot": 5,
+        "count": 6,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g140_qinglong_s5_ready",
+        "g140_fire_h2_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g140_00_select_qinglong_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "装备青龙偃月刀替换青釭剑",
+      "timeout": 14,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g140_00_select_qinglong_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g140_qinglong_s5_raised"
+        ]
+      ]
+    },
+    {
+      "label": "更换青龙后发动旋风，黄祖现有三张手牌",
+      "timeout": 14,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g140_xuanfeng_offer_phase_prompt",
+        "g140_huang_zu_card_count_3_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g140_xuanfeng_target",
+          "guide_north_selected",
+          "g140_huang_zu_card_count_3"
+        ],
+        [
+          "g140_xuanfeng_title",
+          "g140_back1",
+          "g140_back2",
+          "g140_back3"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认选择三张手牌的黄祖",
+      "timeout": 14,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g140_xuanfeng_target_phase_prompt",
+        "guide_north_selected",
+        "g140_huang_zu_card_count_3_phase_prompt"
+      ],
+      "skip_if": [
+        "g140_xuanfeng_title",
+        "g140_back1",
+        "g140_back2",
+        "g140_back3"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "旋风第一轮点手牌第三槽，录像弃红桃3桃",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": "g140_back3",
+      "expect": [
+        "g140_xuanfeng_title",
+        "g140_back1",
+        "g140_back2",
+        "g140_back3"
+      ]
+    },
+    {
+      "label": "确认再次对黄祖发动旋风，核对其两张手牌",
+      "timeout": 14,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g140_xuanfeng_repeat_target_phase_prompt",
+        "guide_north_selected",
+        "g140_huang_zu_card_count_2_phase_prompt"
+      ],
+      "skip_if": [
+        "g140_xuanfeng_title",
+        "g140_back1",
+        "g140_back2",
+        "g140_empty3"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "旋风第二轮点余下两张手牌的第一槽，录像弃红桃2闪",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": "g140_back1",
+      "expect": [
+        "g140_xuanfeng_title",
+        "g140_back1",
+        "g140_back2",
+        "g140_empty3"
+      ]
+    },
+    {
+      "label": "将第二槽红桃2火攻拖到北位黄祖",
+      "timeout": 14,
+      "settle": 0.1,
+      "swipe": {
+        "end": [
+          0.4979166666666667,
+          0.1574074074074074
+        ],
+        "milliseconds": 650,
+        "hand_slot": {
+          "slot": 2,
+          "count": 5,
+          "layout": "standard"
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "g140_fire_h2_ready",
+        "g140_fire_slot2",
+        "g140_huang_zu_card_count_1_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g140_fire_h2_ready",
+          "g140_fire_slot2",
+          "g140_huang_zu_card_count_1_native_0231"
+        ]
+      ]
+    },
+    {
+      "label": "选红桃5麒麟弓作为火攻同花色弃牌",
+      "timeout": 14,
+      "settle": 0.1,
+      "hand_slot": {
+        "slot": 1,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g140_fire_discard",
+        "g140_bow_h5_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g140_08_select_bow_for_fire_attack_selected",
+          "g140_fire_discard_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g140_fire_discard",
+          "g140_bow_h5_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃红桃5麒麟弓，藤甲黄祖受到2点火焰伤害",
+      "timeout": 14,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g140_08_select_bow_for_fire_attack_selected",
+        "g140_fire_discard_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g140_fire_discard",
+          "g140_bow_h5_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选黑桃A古锭刀替换青龙偃月刀",
+      "timeout": 14,
+      "settle": 0.1,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g140_ancient_blade_second_slot_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g140_10_select_ancient_blade_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "card_ancient_blade_spade_a_ready",
+        "g140_huang_zu_card_count_1"
+      ]
+    },
+    {
+      "label": "确认装备古锭刀",
+      "timeout": 14,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g140_10_select_ancient_blade_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "card_ancient_blade_spade_a_raised"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g140_native_ancient_blade_equipped_prompt",
+          "g140_native_xuanfeng_offer_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "装备古锭刀后发动旋风",
+      "timeout": 14,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g140_native_ancient_blade_equipped_prompt",
+        "g140_native_xuanfeng_offer_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g140_xuanfeng_offer_phase_prompt",
+          "g140_huang_zu_card_count_1_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g140_xuanfeng_target",
+          "guide_north_selected",
+          "g140_huang_zu_card_count_1"
+        ],
+        [
+          "g140_xuanfeng_title",
+          "g140_back1",
+          "g140_empty2"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认旋风目标是仅剩一张手牌的黄祖",
+      "timeout": 14,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g140_xuanfeng_target_phase_prompt",
+        "guide_north_selected",
+        "g140_huang_zu_card_count_1_phase_prompt"
+      ],
+      "skip_if": [
+        "g140_xuanfeng_title",
+        "g140_back1",
+        "g140_empty2"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "弃最后一张背面牌红桃K闪，保留本次装备区不动",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": "g140_back1",
+      "expect": [
+        "g140_xuanfeng_title",
+        "g140_back1",
+        "g140_empty2"
+      ]
+    },
+    {
+      "label": "确认最后一次旋风，黄祖已空手但有藤甲",
+      "timeout": 14,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g140_xuanfeng_repeat_target_phase_prompt",
+        "guide_north_selected",
+        "g140_huang_zu_card_count_0_phase_prompt",
+        "g140_huang_zu_vine_equipped"
+      ],
+      "skip_if": [
+        "g140_xuanfeng_title",
+        "g140_empty1",
+        "g140_vine_spade2"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "在空手的旋风窗口弃置黑桃2藤甲",
+      "timeout": 14,
+      "settle": 0.1,
+      "tap": "g140_vine_spade2",
+      "expect": [
+        "g140_xuanfeng_title",
+        "g140_empty1",
+        "g140_vine_spade2"
+      ]
+    },
+    {
+      "label": "独立核对点数3，点击第二槽梅花杀",
+      "timeout": 14,
+      "settle": 0.1,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g140_huang_zu_card_count_0_phase_prompt",
+        "g140_huang_zu_vine_removed_phase_prompt",
+        "card_slash_club_3_ready",
+        "g140_slash_club3_second_slot_number"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g140_17_select_last_slash_selected",
+          "guide_north_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对空手黄祖被选中，确认古锭刀杀",
+      "timeout": 14,
+      "settle": 0.1,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g140_17_select_last_slash_selected",
+        "guide_north_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "card_slash_club_3_raised",
+          "guide_north_selected",
+          "g140_huang_zu_card_count_0_phase_prompt",
+          "g140_huang_zu_vine_removed_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "取消黄祖求桃，等待胜利",
+      "timeout": 14,
+      "settle": 0.1,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g140_huang_zu_rescue_phase_prompt"
+      ],
+      "skip_if": [
+        "g140_huang_zu_dead"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "g140_bow_h5_raised",
+    "g140_bow_h5_ready",
+    "g140_fire_h2_ready",
+    "g140_qinglong_s5_raised",
+    "g140_qinglong_s5_ready"
+  ]
+}

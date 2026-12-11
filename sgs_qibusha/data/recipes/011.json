@@ -1,0 +1,561 @@
+{
+  "stage": 11,
+  "title": "上方谷之战",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fvD3BREvN/?p=11",
+  "locators": {
+    "s11_guanxing_prompt": {
+      "region": [
+        0.3807291666666667,
+        0.7129629629629629,
+        0.6041666666666666,
+        0.7490740740740741
+      ],
+      "template": "ui/stage11/s11_guanxing_prompt.png",
+      "max_distance": 0.1
+    },
+    "s11_stars_window": {
+      "region": [
+        0.45989583333333334,
+        0.08333333333333333,
+        0.5510416666666667,
+        0.13055555555555556
+      ],
+      "template": "ui/stage11/s11_stars_window.png",
+      "max_distance": 0.081
+    },
+    "s11_stars_confirm": {
+      "region": [
+        0.45416666666666666,
+        0.7203703703703703,
+        0.5432291666666667,
+        0.7703703703703704
+      ],
+      "template": "ui/stage11/s11_stars_confirm.png",
+      "max_distance": 0.075
+    },
+    "s11_borrow_prompt": {
+      "region": [
+        0.19791666666666666,
+        0.7157407407407408,
+        0.43125,
+        0.7481481481481481
+      ],
+      "template": "ui/stage11/s11_borrow_prompt.png",
+      "max_distance": 0.095
+    },
+    "s11_weiyan_name": {
+      "region": [
+        0.5807291666666666,
+        0.06481481481481481,
+        0.6015625,
+        0.1425925925925926
+      ],
+      "template": "ui/stage11/s11_weiyan_name.png",
+      "max_distance": 0.12
+    },
+    "s11_simayi_name": {
+      "region": [
+        0.8661458333333333,
+        0.25925925925925924,
+        0.8864583333333333,
+        0.3416666666666667
+      ],
+      "template": "ui/stage11/s11_simayi_name.png",
+      "max_distance": 0.13
+    },
+    "s11_feedback_received": {
+      "region": [
+        0.8677083333333333,
+        0.48148148148148145,
+        0.8875,
+        0.5259259259259259
+      ],
+      "template": "ui/stage11/s11_feedback_received.png",
+      "max_distance": 0.08
+    },
+    "s11_fire_prompt": {
+      "region": [
+        0.30104166666666665,
+        0.7157407407407408,
+        0.5270833333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage11/s11_fire_prompt.png",
+      "max_distance": 0.096
+    },
+    "s11_discard_prompt": {
+      "region": [
+        0.4473958333333333,
+        0.7157407407407408,
+        0.6302083333333334,
+        0.7490740740740741
+      ],
+      "template": "ui/stage11/s11_discard_prompt.png",
+      "max_distance": 0.098
+    },
+    "s11_objective": {
+      "region": [
+        0.034375,
+        0.06944444444444445,
+        0.15885416666666666,
+        0.16111111111111112
+      ],
+      "template": "ui/stage11/s11_objective.png",
+      "max_distance": 0.075
+    },
+    "s11_revealed_knife": {
+      "region": [
+        0.5010416666666667,
+        0.4027777777777778,
+        0.5776041666666667,
+        0.4564814814814815
+      ],
+      "template": "ui/stage11/s11_revealed_knife.png",
+      "max_distance": 0.072
+    },
+    "s11_snatch_spade_3_ready": {
+      "hand_template": "ui/stage11/s11_snatch_spade_3_label.png",
+      "hand_state": "ready"
+    },
+    "s11_snatch_spade_3_raised": {
+      "hand_template": "ui/stage11/s11_snatch_spade_3_label.png",
+      "hand_state": "raised"
+    },
+    "s11_fire_heart_2_ready": {
+      "hand_template": "ui/stage11/s11_fire_heart_2_label.png",
+      "hand_state": "ready"
+    },
+    "s11_fire_heart_2_raised": {
+      "hand_template": "ui/stage11/s11_fire_heart_2_label.png",
+      "hand_state": "raised"
+    },
+    "s11_thunder_spade_6_ready": {
+      "hand_template": "ui/stage11/s11_thunder_spade_6_label.png",
+      "hand_state": "ready"
+    },
+    "s11_thunder_spade_6_raised": {
+      "hand_template": "ui/stage11/s11_thunder_spade_6_label.png",
+      "hand_state": "raised"
+    },
+    "s11_harvest_heart_3_ready": {
+      "hand_template": "ui/stage11/s11_harvest_heart_3_label.png",
+      "hand_state": "ready"
+    },
+    "s11_harvest_heart_3_raised": {
+      "hand_template": "ui/stage11/s11_harvest_heart_3_label.png",
+      "hand_state": "raised"
+    },
+    "s11_thunder_spade_5_ready": {
+      "hand_template": "ui/stage11/s11_thunder_spade_5_label.png",
+      "hand_state": "ready"
+    },
+    "s11_thunder_spade_5_raised": {
+      "hand_template": "ui/stage11/s11_thunder_spade_5_label.png",
+      "hand_state": "raised"
+    },
+    "s11_snatch_t1": {
+      "hand_template": "ui/stage11/s11_snatch_spade_3_label.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "top",
+        "column": 1
+      }
+    },
+    "s11_fire_t2": {
+      "hand_template": "ui/stage11/s11_fire_heart_2_label.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "top",
+        "column": 2
+      }
+    },
+    "s11_loan_t3": {
+      "hand_template": "ui/hand/card_borrow_club_q.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "top",
+        "column": 3
+      }
+    },
+    "s11_thunder_t4": {
+      "hand_template": "ui/stage11/s11_thunder_spade_6_label.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "top",
+        "column": 4
+      }
+    },
+    "s11_harvest_t5": {
+      "hand_template": "ui/stage11/s11_harvest_heart_3_label.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "top",
+        "column": 5
+      }
+    },
+    "s11_thunder_t3": {
+      "hand_template": "ui/stage11/s11_thunder_spade_6_label.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "top",
+        "column": 3
+      }
+    },
+    "s11_harvest_t4": {
+      "hand_template": "ui/stage11/s11_harvest_heart_3_label.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "top",
+        "column": 4
+      }
+    },
+    "s11_loan_b1": {
+      "hand_template": "ui/hand/card_borrow_club_q.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "bottom",
+        "column": 1
+      }
+    },
+    "s11_harvest_t3": {
+      "hand_template": "ui/stage11/s11_harvest_heart_3_label.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "top",
+        "column": 3
+      }
+    },
+    "s11_thunder_b2": {
+      "hand_template": "ui/stage11/s11_thunder_spade_6_label.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "bottom",
+        "column": 2
+      }
+    },
+    "s11_harvest_b3": {
+      "hand_template": "ui/stage11/s11_harvest_heart_3_label.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "bottom",
+        "column": 3
+      }
+    },
+    "s11_loan_t2": {
+      "hand_template": "ui/hand/card_borrow_club_q.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "top",
+        "column": 2
+      }
+    },
+    "s11_fire_t3": {
+      "hand_template": "ui/stage11/s11_fire_heart_2_label.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "top",
+        "column": 3
+      }
+    },
+    "s11_thunder_b1": {
+      "hand_template": "ui/stage11/s11_thunder_spade_6_label.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "bottom",
+        "column": 1
+      }
+    },
+    "s11_harvest_b2": {
+      "hand_template": "ui/stage11/s11_harvest_heart_3_label.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "bottom",
+        "column": 2
+      }
+    },
+    "s11_loan_t1": {
+      "hand_template": "ui/hand/card_borrow_club_q.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "top",
+        "column": 1
+      }
+    },
+    "s11_snatch_b3": {
+      "hand_template": "ui/stage11/s11_snatch_spade_3_label.png",
+      "guanxing_slot": {
+        "columns": 5,
+        "row": "bottom",
+        "column": 3
+      }
+    },
+    "s11_weiyan_selected": {
+      "region": [
+        0.5671875,
+        0.1259259259259259,
+        0.58125,
+        0.2064814814814815
+      ],
+      "selected_glow": 0.08
+    },
+    "s11_simayi_selected": {
+      "region": [
+        0.8536458333333333,
+        0.3175925925925926,
+        0.8682291666666667,
+        0.4046296296296296
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "第11关 · 确认发动观星",
+      "expect": [
+        "s11_guanxing_prompt",
+        "battle_active_confirm",
+        "s11_objective",
+        "battle_plus"
+      ],
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "第11关 · 将♣Q借刀杀人从顶3移到底1",
+      "expect": [
+        "s11_stars_window",
+        "s11_snatch_t1",
+        "s11_fire_t2",
+        "s11_loan_t3",
+        "s11_thunder_t4",
+        "s11_harvest_t5"
+      ],
+      "swipe": {
+        "start": [
+          0.4947916666666667,
+          0.2861111111111111
+        ],
+        "end": [
+          0.2760416666666667,
+          0.5398148148148149
+        ],
+        "milliseconds": 640
+      },
+      "settle": 0.44
+    },
+    {
+      "label": "第11关 · 将♠6雷杀从顶3移到底2",
+      "expect": [
+        "s11_stars_window",
+        "s11_snatch_t1",
+        "s11_fire_t2",
+        "s11_thunder_t3",
+        "s11_harvest_t4",
+        "s11_loan_b1"
+      ],
+      "swipe": {
+        "start": [
+          0.4947916666666667,
+          0.2861111111111111
+        ],
+        "end": [
+          0.3854166666666667,
+          0.5398148148148149
+        ],
+        "milliseconds": 640
+      },
+      "settle": 0.44
+    },
+    {
+      "label": "第11关 · 将♥3五谷丰登从顶3移到底3",
+      "expect": [
+        "s11_stars_window",
+        "s11_snatch_t1",
+        "s11_fire_t2",
+        "s11_harvest_t3",
+        "s11_loan_b1",
+        "s11_thunder_b2"
+      ],
+      "swipe": {
+        "start": [
+          0.4947916666666667,
+          0.2861111111111111
+        ],
+        "end": [
+          0.4947916666666667,
+          0.5398148148148149
+        ],
+        "milliseconds": 640
+      },
+      "settle": 0.44
+    },
+    {
+      "label": "第11关 · 将♣Q借刀杀人从底1移到顶2",
+      "expect": [
+        "s11_stars_window",
+        "s11_snatch_t1",
+        "s11_fire_t2",
+        "s11_loan_b1",
+        "s11_thunder_b2",
+        "s11_harvest_b3"
+      ],
+      "swipe": {
+        "start": [
+          0.2760416666666667,
+          0.5398148148148149
+        ],
+        "end": [
+          0.3729166666666667,
+          0.2861111111111111
+        ],
+        "milliseconds": 640
+      },
+      "settle": 0.44
+    },
+    {
+      "label": "第11关 · 将♠3顺手牵羊从顶1移到底3",
+      "expect": [
+        "s11_stars_window",
+        "s11_snatch_t1",
+        "s11_loan_t2",
+        "s11_fire_t3",
+        "s11_thunder_b1",
+        "s11_harvest_b2"
+      ],
+      "swipe": {
+        "start": [
+          0.2760416666666667,
+          0.2861111111111111
+        ],
+        "end": [
+          0.4947916666666667,
+          0.5398148148148149
+        ],
+        "milliseconds": 640
+      },
+      "settle": 0.44
+    },
+    {
+      "label": "第11关 · 牌序核对后完成观星",
+      "expect": [
+        "s11_stars_window",
+        "s11_loan_t1",
+        "s11_fire_t2",
+        "s11_thunder_b1",
+        "s11_harvest_b2",
+        "s11_snatch_b3",
+        "s11_stars_confirm"
+      ],
+      "settle": 0.65,
+      "tap": [
+        0.49895833333333334,
+        0.7462962962962963
+      ]
+    },
+    {
+      "label": "第11关 · 选择♣Q借刀杀人",
+      "expect": [
+        "battle_idle",
+        "card_borrow_club_q_ready",
+        "s11_fire_heart_2_ready"
+      ],
+      "timeout": 15,
+      "tap": "card_borrow_club_q_ready"
+    },
+    {
+      "label": "第11关 · 借刀首先指定魏延",
+      "expect": [
+        "card_borrow_club_q_raised",
+        "s11_borrow_prompt",
+        "battle_disabled_confirm",
+        "s11_weiyan_name"
+      ],
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ]
+    },
+    {
+      "label": "第11关 · 借刀再指定最右侧主公司马懿",
+      "expect": [
+        "card_borrow_club_q_raised",
+        "s11_borrow_prompt",
+        "battle_disabled_confirm",
+        "s11_weiyan_selected",
+        "s11_simayi_name"
+      ],
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ]
+    },
+    {
+      "label": "第11关 · 确认令魏延出杀攻击司马懿",
+      "expect": [
+        "card_borrow_club_q_raised",
+        "s11_borrow_prompt",
+        "s11_weiyan_selected",
+        "s11_simayi_selected",
+        "battle_active_confirm"
+      ],
+      "settle": 0.8,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "第11关 · 等待反馈获得青龙偃月刀，选择♥2火攻",
+      "expect": [
+        "battle_idle",
+        "s11_fire_heart_2_ready",
+        "s11_thunder_spade_5_ready",
+        "s11_feedback_received"
+      ],
+      "timeout": 20,
+      "tap": "s11_fire_heart_2_ready"
+    },
+    {
+      "label": "第11关 · 将火攻指定司马懿",
+      "expect": [
+        "s11_fire_heart_2_raised",
+        "s11_fire_prompt",
+        "battle_disabled_confirm",
+        "s11_simayi_name"
+      ],
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ]
+    },
+    {
+      "label": "第11关 · 确认对司马懿火攻",
+      "expect": [
+        "s11_fire_heart_2_raised",
+        "s11_fire_prompt",
+        "s11_simayi_selected",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "第11关 · 对方展示黑桃青龙偃月刀后选择同花色的♠5雷杀",
+      "expect": [
+        "s11_thunder_spade_5_ready",
+        "s11_discard_prompt",
+        "battle_disabled_confirm",
+        "s11_revealed_knife"
+      ],
+      "timeout": 15,
+      "tap": "s11_thunder_spade_5_ready"
+    },
+    {
+      "label": "第11关 · 确认弃置♠5雷杀，触发藤甲增伤",
+      "expect": [
+        "s11_thunder_spade_5_raised",
+        "s11_discard_prompt",
+        "battle_active_confirm",
+        "s11_revealed_knife"
+      ],
+      "settle": 0.7,
+      "tap": "battle_active_confirm"
+    }
+  ]
+}

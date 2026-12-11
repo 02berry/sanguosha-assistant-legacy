@@ -1,0 +1,153 @@
+{
+  "stage": 268,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=68",
+  "stage_name": "护主于危",
+  "difficulty": "普通",
+  "objective": "一轮内保护主公存活",
+  "player": "于禁",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "用已经装备的【诸葛连弩】，按 ♦6、♦7、♦8、♦9 的顺序将四张【杀】逐张打到右上张飞。前三次消耗闪，第四次造成伤害。",
+      "source_seconds": [
+        6.8,
+        14.3
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6【杀】",
+            "target": "右上张飞"
+          },
+          "evidence": "按 ♦6、♦7、♦8、♦9 的顺序将四张【杀】逐张打到右上张飞"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7【杀】",
+            "target": "右上张飞"
+          },
+          "evidence": "按 ♦6、♦7、♦8、♦9 的顺序将四张【杀】逐张打到右上张飞"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦8【杀】",
+            "target": "右上张飞"
+          },
+          "evidence": "按 ♦6、♦7、♦8、♦9 的顺序将四张【杀】逐张打到右上张飞"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9【杀】",
+            "target": "右上张飞"
+          },
+          "evidence": "按 ♦6、♦7、♦8、♦9 的顺序将四张【杀】逐张打到右上张飞"
+        }
+      ],
+      "postcondition": "前三次消耗闪，第四次造成伤害"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "对左上主公曹操用 ♥Q【过河拆桥】，选掉其手牌中的 ♥2【闪】，保留装备的 ♥K【爪黄飞电】。",
+      "source_seconds": [
+        24,
+        28.8
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥Q【过河拆桥】",
+            "target": "左上主公曹操",
+            "instruction": "对左上主公曹操用 ♥Q【过河拆桥】"
+          },
+          "evidence": "对左上主公曹操用 ♥Q【过河拆桥】"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♥2【闪】"
+            ],
+            "instruction": "选掉其手牌中的 ♥2【闪】"
+          },
+          "evidence": "选掉其手牌中的 ♥2【闪】"
+        }
+      ],
+      "postcondition": "保留装备的 ♥K【爪黄飞电】"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "点结束出牌。弃牌结束时发动【节钺】，选自己的黑色2【仁王盾】弃置，并指定右上张飞；在下一窗选掉张飞装备区的 ♥5【赤兔】。",
+      "source_seconds": [
+        29,
+        34.5
+      ],
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "点结束出牌",
+          "evidence": "点结束出牌"
+        },
+        {
+          "op": "activate_skill",
+          "value": "节钺",
+          "evidence": "弃牌结束时发动【节钺】",
+          "when": "弃牌结束"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "黑色2【仁王盾】"
+            ],
+            "instruction": "选自己的黑色2【仁王盾】弃置"
+          },
+          "evidence": "选自己的黑色2【仁王盾】弃置"
+        },
+        {
+          "op": "select_target",
+          "value": "右上张飞",
+          "evidence": "并指定右上张飞"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "在下一窗选掉张飞装备区的 ♥5【赤兔】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "confirm",
+      "source_text": "等张飞、曹操依次行动，确认一轮内曹操存活并出现胜利。",
+      "source_seconds": [
+        34.5,
+        40
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等张飞、曹操依次行动",
+          "evidence": "等张飞、曹操依次行动"
+        },
+        {
+          "op": "confirm",
+          "value": "确认一轮内曹操存活并出现胜利",
+          "evidence": "确认一轮内曹操存活并出现胜利"
+        }
+      ],
+      "postcondition": "等张飞、曹操依次行动"
+    }
+  ]
+}

@@ -1,0 +1,1081 @@
+{
+  "stage": 402,
+  "title": "情深顾剑",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=2",
+  "locators": {
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "s402_diamond_a_duel": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.105
+    },
+    "s402_diamond_q_peach_active": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage25/s25_peach_diamond_q_label.png",
+      "max_distance": 0.105
+    },
+    "s402_diamond_q_peach_auto": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage25/s25_peach_diamond_q_label.png",
+      "max_distance": 0.12
+    },
+    "s402_duel_on_table": {
+      "region": [
+        0.46041666666666664,
+        0.39166666666666666,
+        0.5364583333333334,
+        0.5
+      ],
+      "template": "ui/stage402/duel_on_table.png",
+      "max_distance": 0.155
+    },
+    "s402_duel_requires_slash": {
+      "region": [
+        0.36302083333333335,
+        0.7111111111111111,
+        0.6354166666666666,
+        0.7453703703703703
+      ],
+      "template": "ui/stage402/duel_requires_slash.png",
+      "max_distance": 0.115
+    },
+    "s402_grant_azure_present": {
+      "region": [
+        0.6890625,
+        0.7111111111111111,
+        0.7354166666666667,
+        0.7462962962962963
+      ],
+      "cyan_text": 0.075
+    },
+    "s402_menghuo_dying_icon": {
+      "region": [
+        0.48020833333333335,
+        0.11666666666666667,
+        0.5161458333333333,
+        0.21666666666666667
+      ],
+      "template": "ui/stage402/menghuo_dying_icon.png",
+      "max_distance": 0.15
+    },
+    "s402_menghuo_dying_prompt": {
+      "region": [
+        0.3854166666666667,
+        0.7092592592592593,
+        0.6229166666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage402/menghuo_dying_prompt.png",
+      "max_distance": 0.13
+    },
+    "s402_official_baosanniang_gold": {
+      "region": [
+        0.8619791666666666,
+        0.9796296296296296,
+        0.99375,
+        0.9990740740740741
+      ],
+      "selected_glow": 0.11
+    },
+    "s402_official_baosanniang_not_gold": {
+      "region": [
+        0.8619791666666666,
+        0.9796296296296296,
+        0.99375,
+        0.9990740740740741
+      ],
+      "unselected_glow": 0.11
+    },
+    "s402_official_count_three": {
+      "region": [
+        0.2942708333333333,
+        0.6333333333333333,
+        0.3151041666666667,
+        0.6787037037037037
+      ],
+      "template": "ui/stage402/s402_official_count_three.png",
+      "max_distance": 0.085
+    },
+    "s402_official_count_zero": {
+      "region": [
+        0.2942708333333333,
+        0.6324074074074074,
+        0.31354166666666666,
+        0.6759259259259259
+      ],
+      "template": "ui/stage402/s402_official_count_zero.png",
+      "max_distance": 0.07
+    },
+    "s402_official_dangxian_azure": {
+      "region": [
+        0.6890625,
+        0.7111111111111111,
+        0.7354166666666667,
+        0.7462962962962963
+      ],
+      "template": "ui/stage402/s402_official_dangxian_azure.png",
+      "max_distance": 0.37,
+      "cyan_text": true
+    },
+    "s402_official_dq_peach_lifted": {
+      "region": [
+        0.07552083333333333,
+        0.7453703703703703,
+        0.15833333333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage402/s402_official_dq_peach_lifted.png",
+      "max_distance": 0.103
+    },
+    "s402_official_dq_peach_while_dueling": {
+      "region": [
+        0.07604166666666666,
+        0.7638888888888888,
+        0.159375,
+        0.8361111111111111
+      ],
+      "template": "ui/stage402/s402_official_dq_peach_while_dueling.png",
+      "max_distance": 0.103
+    },
+    "s402_official_orange_confirm": {
+      "region": [
+        0.384375,
+        0.6157407407407407,
+        0.5619791666666667,
+        0.7064814814814815
+      ],
+      "template": "ui/stage402/s402_official_orange_confirm.png",
+      "max_distance": 0.1
+    },
+    "s402_official_pick_crossbow_left": {
+      "region": [
+        0.31666666666666665,
+        0.21944444444444444,
+        0.41041666666666665,
+        0.32037037037037036
+      ],
+      "template": "ui/stage402/s402_official_pick_crossbow_left.png",
+      "max_distance": 0.105
+    },
+    "s402_official_plus_ready": {
+      "region": [
+        0.25052083333333336,
+        0.6333333333333333,
+        0.2869791666666667,
+        0.6814814814814815
+      ],
+      "template": "ui/stage402/s402_official_plus_ready.png",
+      "max_distance": 0.095
+    },
+    "s402_official_shuyong_cyan": {
+      "region": [
+        0.35885416666666664,
+        0.7175925925925926,
+        0.4140625,
+        0.7462962962962963
+      ],
+      "template": "ui/stage402/s402_official_shuyong_cyan.png",
+      "max_distance": 0.42,
+      "cyan_text": true
+    },
+    "s402_official_wusheng_azure": {
+      "region": [
+        0.6890625,
+        0.7111111111111111,
+        0.7354166666666667,
+        0.7462962962962963
+      ],
+      "template": "ui/stage402/s402_official_wusheng_azure.png",
+      "max_distance": 0.37,
+      "cyan_text": true
+    },
+    "s402_official_wusheng_pressed": {
+      "region": [
+        0.7630208333333334,
+        0.6925925925925925,
+        0.8541666666666666,
+        0.7675925925925926
+      ],
+      "template": "ui/stage402/s402_official_wusheng_pressed.png",
+      "max_distance": 0.1
+    },
+    "s402_official_wusheng_three_skills": {
+      "region": [
+        0.7630208333333334,
+        0.6953703703703704,
+        0.8536458333333333,
+        0.7675925925925926
+      ],
+      "template": "ui/stage402/s402_official_wusheng_three_skills.png",
+      "max_distance": 0.1
+    },
+    "s402_official_xushen_available": {
+      "region": [
+        0.7640625,
+        0.8351851851851851,
+        0.8510416666666667,
+        0.9064814814814814
+      ],
+      "template": "ui/stage402/s402_official_xushen_available.png",
+      "max_distance": 0.097
+    },
+    "s402_official_zhiman_cyan": {
+      "region": [
+        0.28541666666666665,
+        0.7175925925925926,
+        0.3458333333333333,
+        0.7453703703703703
+      ],
+      "template": "ui/stage402/s402_official_zhiman_cyan.png",
+      "max_distance": 0.44,
+      "cyan_text": true
+    },
+    "s402_own_rescue_prompt": {
+      "region": [
+        0.39114583333333336,
+        0.7101851851851851,
+        0.6109375,
+        0.7472222222222222
+      ],
+      "template": "ui/stage402/own_rescue_prompt.png",
+      "max_distance": 0.12
+    },
+    "s402_shuyong_menghuo_crossbow_lower": {
+      "region": [
+        0.12916666666666668,
+        0.5111111111111111,
+        0.215625,
+        0.6861111111111111
+      ],
+      "template": "ui/stage402/shuyong_menghuo_crossbow_lower.png",
+      "max_distance": 0.13
+    },
+    "s402_shuyong_menghuo_diamond_j_jink": {
+      "region": [
+        0.12760416666666666,
+        0.25277777777777777,
+        0.21458333333333332,
+        0.42407407407407405
+      ],
+      "template": "ui/stage402/shuyong_menghuo_diamond_j_jink.png",
+      "max_distance": 0.13
+    },
+    "s402_shuyong_panel_title": {
+      "region": [
+        0.43020833333333336,
+        0.15925925925925927,
+        0.5697916666666667,
+        0.21944444444444444
+      ],
+      "template": "ui/stage402/shuyong_panel_title.png",
+      "max_distance": 0.127
+    },
+    "s402_slash_2_jink_gray": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage402/slash_2_jink_gray.png",
+      "max_distance": 0.104
+    },
+    "s402_slash_3_jink_gray": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage402/slash_3_jink_gray.png",
+      "max_distance": 0.104
+    },
+    "s402_slash_4_jink_gray": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage402/slash_4_jink_gray.png",
+      "max_distance": 0.104
+    },
+    "s402_slash_j_jink_gray": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage402/slash_j_jink_gray.png",
+      "max_distance": 0.104
+    },
+    "s402_wusheng_ready": {
+      "region": [
+        0.7661458333333333,
+        0.7648148148148148,
+        0.853125,
+        0.837037037037037
+      ],
+      "template": "ui/stage402/wusheng_ready.png",
+      "max_distance": 0.125
+    },
+    "s402_xushen_choose_number": {
+      "region": [
+        0.359375,
+        0.7092592592592593,
+        0.6322916666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage402/xushen_choose_number.png",
+      "max_distance": 0.118
+    },
+    "s402_xushen_count_0": {
+      "region": [
+        0.2942708333333333,
+        0.6324074074074074,
+        0.3125,
+        0.675
+      ],
+      "template": "ui/stage402/xushen_count_0.png",
+      "max_distance": 0.027
+    },
+    "s402_xushen_count_1": {
+      "region": [
+        0.2942708333333333,
+        0.6324074074074074,
+        0.3125,
+        0.675
+      ],
+      "template": "ui/stage402/xushen_count_1.png",
+      "max_distance": 0.027
+    },
+    "s402_xushen_count_2": {
+      "region": [
+        0.2942708333333333,
+        0.6324074074074074,
+        0.3125,
+        0.675
+      ],
+      "template": "ui/stage402/xushen_count_2.png",
+      "max_distance": 0.027
+    },
+    "s402_xushen_count_3": {
+      "region": [
+        0.2942708333333333,
+        0.6324074074074074,
+        0.3125,
+        0.675
+      ],
+      "template": "ui/stage402/xushen_count_3.png",
+      "max_distance": 0.027
+    },
+    "s402_xushen_orange_confirmation": {
+      "region": [
+        0.4078125,
+        0.6324074074074074,
+        0.5348958333333333,
+        0.6851851851851852
+      ],
+      "template": "ui/stage402/xushen_orange_confirmation.png",
+      "max_distance": 0.105
+    },
+    "s402_xushen_ready": {
+      "region": [
+        0.7661458333333333,
+        0.8546296296296296,
+        0.853125,
+        0.9287037037037037
+      ],
+      "template": "ui/stage402/xushen_ready.png",
+      "max_distance": 0.115
+    }
+  },
+  "actions": [
+    {
+      "label": "选择第二槽方块A决斗",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s402_diamond_a_duel"
+      ]
+    },
+    {
+      "label": "确定方块A决斗指定自动选中的孟获",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "孟获出杀后取消决斗响应",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s402_duel_requires_slash",
+        "s402_duel_on_table"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "s402_official_dq_peach_while_dueling"
+        ]
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s402_diamond_q_peach_active"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点击右下许身",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.80625,
+        0.8675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s402_xushen_ready",
+        "s402_diamond_q_peach_active"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "s402_official_xushen_available"
+        ]
+      ]
+    },
+    {
+      "label": "点加号把许身张数从0调到1",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.26666666666666666,
+        0.6601851851851852
+      ],
+      "expect": [
+        "s402_xushen_choose_number",
+        "s402_xushen_count_0",
+        "battle_disabled_confirm"
+      ],
+      "expect_any": [
+        [
+          "s402_official_plus_ready",
+          "s402_official_count_zero"
+        ]
+      ]
+    },
+    {
+      "label": "点加号把许身张数从1调到2",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.26666666666666666,
+        0.6601851851851852
+      ],
+      "expect": [
+        "s402_xushen_choose_number",
+        "s402_xushen_count_1",
+        "s402_xushen_orange_confirmation"
+      ],
+      "expect_any": [
+        [
+          "s402_official_plus_ready"
+        ]
+      ]
+    },
+    {
+      "label": "点加号把许身张数从2调到3",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.26666666666666666,
+        0.6601851851851852
+      ],
+      "expect": [
+        "s402_xushen_choose_number",
+        "s402_xushen_count_2",
+        "s402_xushen_orange_confirmation"
+      ],
+      "expect_any": [
+        [
+          "s402_official_plus_ready"
+        ]
+      ]
+    },
+    {
+      "label": "确认许身摸3并失去3点体力",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4713541666666667,
+        0.6611111111111111
+      ],
+      "expect": [
+        "s402_xushen_choose_number",
+        "s402_xushen_count_3",
+        "s402_xushen_orange_confirmation"
+      ],
+      "expect_any": [
+        [
+          "s402_official_count_three",
+          "s402_official_orange_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "确认已自动选中的方块Q桃救自己",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s402_own_rescue_prompt",
+        "s402_diamond_q_peach_auto"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "s402_official_dq_peach_lifted"
+        ]
+      ]
+    },
+    {
+      "label": "武圣授技时选择右下鲍三娘",
+      "timeout": 3.0,
+      "settle": 0,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s402_official_wusheng_azure",
+        "s402_official_baosanniang_not_gold"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "s402_official_wusheng_azure",
+          "s402_official_baosanniang_not_gold"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "s402_official_wusheng_azure",
+          "s402_official_baosanniang_gold"
+        ]
+      ],
+      "prefer_skip": false
+    },
+    {
+      "label": "鲍三娘亮框后，确定授予武圣",
+      "timeout": 3.0,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "s402_official_wusheng_azure",
+        "s402_official_baosanniang_gold"
+      ]
+    },
+    {
+      "label": "当先授技时选择右下鲍三娘",
+      "timeout": 3.0,
+      "settle": 0,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s402_official_dangxian_azure",
+        "s402_official_baosanniang_not_gold"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "s402_official_dangxian_azure",
+          "s402_official_baosanniang_not_gold"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "s402_official_dangxian_azure",
+          "s402_official_baosanniang_gold"
+        ]
+      ],
+      "prefer_skip": false
+    },
+    {
+      "label": "鲍三娘亮框后，确定授予当先",
+      "timeout": 3.0,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "s402_official_dangxian_azure",
+        "s402_official_baosanniang_gold"
+      ]
+    },
+    {
+      "label": "制蛮授技时选择右下鲍三娘",
+      "timeout": 3.0,
+      "settle": 0,
+      "unless": [
+        "s402_official_wusheng_azure",
+        "s402_official_dangxian_azure"
+      ],
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s402_grant_azure_present",
+        "s402_official_baosanniang_not_gold"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "s402_grant_azure_present",
+          "s402_official_baosanniang_not_gold"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "s402_grant_azure_present",
+          "s402_official_baosanniang_gold"
+        ]
+      ],
+      "prefer_skip": false
+    },
+    {
+      "label": "鲍三娘亮框后，确定授予制蛮",
+      "timeout": 3.0,
+      "settle": 0,
+      "unless": [
+        "s402_official_wusheng_azure",
+        "s402_official_dangxian_azure"
+      ],
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "s402_grant_azure_present",
+        "s402_official_baosanniang_gold"
+      ]
+    },
+    {
+      "label": "点右上武圣准备将方块4闪当杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.80625,
+        0.7324074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s402_wusheng_ready",
+        "s402_slash_4_jink_gray"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "s402_official_wusheng_three_skills"
+        ]
+      ]
+    },
+    {
+      "label": "武圣选择第3槽方块4闪",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "expect": [
+        "s402_official_wusheng_pressed"
+      ]
+    },
+    {
+      "label": "确认方块4闪化杀指定已自动选中的孟获",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "第一次姝勇确定取牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s402_official_shuyong_cyan"
+      ]
+    },
+    {
+      "label": "姝勇取孟获手牌区唯一的方块J闪",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.17083333333333334,
+        0.3592592592592593
+      ],
+      "expect": [
+        "s402_shuyong_panel_title",
+        "s402_shuyong_menghuo_diamond_j_jink",
+        "s402_shuyong_menghuo_crossbow_lower"
+      ]
+    },
+    {
+      "label": "第一次制蛮确定免去伤害并取装备",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s402_official_zhiman_cyan"
+      ]
+    },
+    {
+      "label": "制蛮取装备区左边方块A诸葛连弩",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.3640625,
+        0.34814814814814815
+      ],
+      "expect": [
+        "s402_official_pick_crossbow_left"
+      ]
+    },
+    {
+      "label": "选择第四槽方块A诸葛连弩",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "确认装备方块A诸葛连弩",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "点右上武圣准备将方块J闪当杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.80625,
+        0.7324074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s402_wusheng_ready",
+        "s402_slash_j_jink_gray"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "s402_official_wusheng_three_skills"
+        ]
+      ]
+    },
+    {
+      "label": "武圣选择第3槽方块J闪",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "expect": [
+        "s402_official_wusheng_pressed"
+      ]
+    },
+    {
+      "label": "确认方块J闪化杀指定已自动选中的孟获",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "方块J武圣杀后取消姝勇取牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "s402_official_shuyong_cyan"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "s402_official_zhiman_cyan"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "方块J武圣杀后取消制蛮造成伤害",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "s402_official_zhiman_cyan"
+      ]
+    },
+    {
+      "label": "点右上武圣准备将方块3闪当杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.80625,
+        0.7324074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s402_wusheng_ready",
+        "s402_slash_3_jink_gray"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "s402_official_wusheng_three_skills"
+        ]
+      ]
+    },
+    {
+      "label": "武圣选择第2槽方块3闪",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "s402_official_wusheng_pressed"
+      ]
+    },
+    {
+      "label": "确认方块3闪化杀指定已自动选中的孟获",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "方块3武圣杀后取消姝勇取牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "s402_official_shuyong_cyan"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "s402_official_zhiman_cyan"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "方块3武圣杀后取消制蛮造成伤害",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "s402_official_zhiman_cyan"
+      ]
+    },
+    {
+      "label": "点右上武圣准备将方块2闪当杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.80625,
+        0.7324074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s402_wusheng_ready",
+        "s402_slash_2_jink_gray"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "s402_official_wusheng_three_skills"
+        ]
+      ]
+    },
+    {
+      "label": "武圣选择第1槽方块2闪",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "s402_official_wusheng_pressed"
+      ]
+    },
+    {
+      "label": "确认方块2闪化杀指定已自动选中的孟获",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "方块2武圣杀后取消姝勇取牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "s402_official_shuyong_cyan"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "s402_official_zhiman_cyan"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "方块2武圣杀后取消制蛮造成伤害",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "s402_official_zhiman_cyan"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "s402_menghuo_dying_prompt",
+          "s402_menghuo_dying_icon"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "孟获濒死无桃时取消",
+      "timeout": 25,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s402_menghuo_dying_prompt",
+        "s402_menghuo_dying_icon"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

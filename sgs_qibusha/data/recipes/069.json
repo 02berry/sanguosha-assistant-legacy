@@ -1,0 +1,1273 @@
+{
+  "stage": 69,
+  "title": "血海浮沉",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1jdXpBZEms/?p=9",
+  "locators": {
+    "g69_borrow_discard_up": {
+      "region": [
+        0.07291666666666667,
+        0.7388888888888889,
+        0.15260416666666668,
+        0.7870370370370371
+      ],
+      "template": "ui/stage69/g69_borrow_discard_up.png",
+      "max_distance": 0.08
+    },
+    "g69_borrow_ready": {
+      "region": [
+        0.07395833333333333,
+        0.7620370370370371,
+        0.15364583333333334,
+        0.8111111111111111
+      ],
+      "template": "ui/stage69/g69_borrow_ready.png",
+      "max_distance": 0.062
+    },
+    "g69_borrow_right_gray": {
+      "region": [
+        0.171875,
+        0.7574074074074074,
+        0.25833333333333336,
+        0.8240740740740741
+      ],
+      "template": "ui/stage69/g69_borrow_right_gray.png",
+      "max_distance": 0.077
+    },
+    "g69_borrow_show_ready": {
+      "region": [
+        0.07395833333333333,
+        0.7620370370370371,
+        0.15364583333333334,
+        0.8111111111111111
+      ],
+      "template": "ui/stage69/g69_borrow_show_ready.png",
+      "max_distance": 0.072
+    },
+    "g69_borrow_show_up": {
+      "region": [
+        0.07291666666666667,
+        0.7388888888888889,
+        0.15260416666666668,
+        0.7870370370370371
+      ],
+      "template": "ui/stage69/g69_borrow_show_up.png",
+      "max_distance": 0.08
+    },
+    "g69_chain_queen_raised": {
+      "hand_template": "ui/stage69/g69_chain_queen.png",
+      "hand_state": "raised",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g69_chain_queen_ready": {
+      "hand_template": "ui/stage69/g69_chain_queen.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g69_chain_ten_raised": {
+      "hand_template": "ui/stage69/g69_chain_ten.png",
+      "hand_state": "raised",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g69_chain_ten_ready": {
+      "hand_template": "ui/stage69/g69_chain_ten.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g69_discard_lv_prompt": {
+      "region": [
+        0.32447916666666665,
+        0.7055555555555556,
+        0.6890625,
+        0.7305555555555555
+      ],
+      "template": "ui/stage69/g69_discard_lv_prompt.png",
+      "max_distance": 0.083
+    },
+    "g69_discard_self_prompt": {
+      "region": [
+        0.31302083333333336,
+        0.7055555555555556,
+        0.7239583333333334,
+        0.7305555555555555
+      ],
+      "template": "ui/stage69/g69_discard_self_prompt.png",
+      "max_distance": 0.083
+    },
+    "g69_duel_prompt": {
+      "region": [
+        0.3229166666666667,
+        0.7064814814814815,
+        0.75,
+        0.7305555555555555
+      ],
+      "template": "ui/stage69/g69_duel_prompt.png",
+      "max_distance": 0.085
+    },
+    "g69_duel_spade_position": {
+      "region": [
+        0.17239583333333333,
+        0.7638888888888888,
+        0.25104166666666666,
+        0.8111111111111111
+      ],
+      "template": "ui/stage69/g69_duel_spade_position.png",
+      "max_distance": 0.075
+    },
+    "g69_fire_lv_show_jink": {
+      "region": [
+        0.5098958333333333,
+        0.4101851851851852,
+        0.5541666666666667,
+        0.4824074074074074
+      ],
+      "template": "ui/stage69/g69_fire_lv_show_jink.png",
+      "max_distance": 0.13
+    },
+    "g69_fire_target_prompt": {
+      "region": [
+        0.27447916666666666,
+        0.7055555555555556,
+        0.7291666666666666,
+        0.7296296296296296
+      ],
+      "template": "ui/stage69/g69_fire_target_prompt.png",
+      "max_distance": 0.085
+    },
+    "g69_fire_three_raised": {
+      "hand_template": "ui/stage69/g69_fire_three.png",
+      "hand_state": "raised",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g69_fire_three_ready": {
+      "hand_template": "ui/stage69/g69_fire_three.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g69_fire_two_ready": {
+      "hand_template": "ui/stage69/g69_fire_two.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g69_fire_two_selected_up": {
+      "region": [
+        0.07395833333333333,
+        0.7416666666666667,
+        0.1546875,
+        0.7925925925925926
+      ],
+      "template": "ui/stage69/g69_fire_two_selected_up.png",
+      "max_distance": 0.075
+    },
+    "g69_fire_two_up_fixed": {
+      "region": [
+        0.07395833333333333,
+        0.7453703703703703,
+        0.1546875,
+        0.7962962962962963
+      ],
+      "template": "ui/stage69/g69_fire_two_up_fixed.png",
+      "max_distance": 0.078
+    },
+    "g69_fourth_spade_duel_gray": {
+      "region": [
+        0.3697916666666667,
+        0.7592592592592593,
+        0.43072916666666666,
+        0.8212962962962963
+      ],
+      "template": "ui/stage69/g69_fourth_spade_duel_gray.png",
+      "max_distance": 0.075
+    },
+    "g69_halberd": {
+      "region": [
+        0.3515625,
+        0.7055555555555556,
+        0.6552083333333333,
+        0.7305555555555555
+      ],
+      "template": "ui/stage69/g69_halberd.png",
+      "max_distance": 0.082
+    },
+    "g69_lv_chained": {
+      "region": [
+        0.07864583333333333,
+        0.2351851851851852,
+        0.20104166666666667,
+        0.26666666666666666
+      ],
+      "template": "ui/stage69/g69_lv_chained.png",
+      "max_distance": 0.14
+    },
+    "g69_lv_dead": {
+      "region": [
+        0.10729166666666666,
+        0.10462962962962963,
+        0.17864583333333334,
+        0.33425925925925926
+      ],
+      "template": "ui/stage69/g69_lv_dead.png",
+      "max_distance": 0.147
+    },
+    "g69_lv_dying": {
+      "region": [
+        0.365625,
+        0.7064814814814815,
+        0.65625,
+        0.7305555555555555
+      ],
+      "template": "ui/stage69/g69_lv_dying.png",
+      "max_distance": 0.081
+    },
+    "g69_lv_selected": {
+      "region": [
+        0.12083333333333333,
+        0.22407407407407406,
+        0.13177083333333334,
+        0.3861111111111111
+      ],
+      "selected_glow": 0.065
+    },
+    "g69_lv_unselected": {
+      "region": [
+        0.12083333333333333,
+        0.22407407407407406,
+        0.13177083333333334,
+        0.3861111111111111
+      ],
+      "unselected_glow": 0.065
+    },
+    "g69_native_snatch_title": {
+      "template": "ui/stage69/official_9ed5eb33ad71a480e37d996a.png",
+      "region": [
+        0.4270833333333333,
+        0.16296296296296298,
+        0.5677083333333334,
+        0.20555555555555555
+      ],
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261202_205550_493092",
+        "frame": "35_take_only_slash.png"
+      }
+    },
+    "g69_response_bar": {
+      "countdown_layout": "battle"
+    },
+    "g69_self_chained": {
+      "region": [
+        0.928125,
+        0.8453703703703703,
+        0.990625,
+        0.8740740740740741
+      ],
+      "template": "ui/stage69/g69_self_chained.png",
+      "max_distance": 0.14
+    },
+    "g69_self_selected": {
+      "region": [
+        0.9901041666666667,
+        0.7972222222222223,
+        0.9963541666666667,
+        0.9351851851851852
+      ],
+      "selected_glow": 0.08
+    },
+    "g69_self_unselected": {
+      "region": [
+        0.9901041666666667,
+        0.7972222222222223,
+        0.9963541666666667,
+        0.9351851851851852
+      ],
+      "unselected_glow": 0.08
+    },
+    "g69_show_prompt": {
+      "region": [
+        0.32395833333333335,
+        0.7055555555555556,
+        0.6890625,
+        0.7305555555555555
+      ],
+      "template": "ui/stage69/g69_show_prompt.png",
+      "max_distance": 0.083
+    },
+    "g69_snatch_panel_title": {
+      "region": [
+        0.41354166666666664,
+        0.058333333333333334,
+        0.5828125,
+        0.11851851851851852
+      ],
+      "template": "ui/stage69/g69_snatch_panel_title.png",
+      "max_distance": 0.086
+    },
+    "g69_snatch_prompt": {
+      "region": [
+        0.321875,
+        0.7064814814814815,
+        0.71875,
+        0.7305555555555555
+      ],
+      "template": "ui/stage69/g69_snatch_prompt.png",
+      "max_distance": 0.084
+    },
+    "g69_snatch_raised": {
+      "hand_template": "ui/stage69/g69_snatch.png",
+      "hand_state": "raised",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g69_snatch_ready": {
+      "hand_template": "ui/stage69/g69_snatch.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g69_snatch_slash": {
+      "region": [
+        0.125,
+        0.25925925925925924,
+        0.20989583333333334,
+        0.4074074074074074
+      ],
+      "template": "ui/stage69/g69_snatch_slash.png",
+      "max_distance": 0.079
+    },
+    "g69_snatched_slash": {
+      "region": [
+        0.2713541666666667,
+        0.7648148148148148,
+        0.334375,
+        0.8175925925925925
+      ],
+      "template": "ui/stage69/g69_snatched_slash.png",
+      "max_distance": 0.083
+    },
+    "g69_sun_chained": {
+      "region": [
+        0.9265625,
+        0.337037037037037,
+        0.9729166666666667,
+        0.3731481481481482
+      ],
+      "template": "ui/stage69/g69_sun_chained.png",
+      "max_distance": 0.101
+    },
+    "g69_sun_selected": {
+      "region": [
+        0.8932291666666666,
+        0.5157407407407407,
+        0.9739583333333334,
+        0.5398148148148149
+      ],
+      "selected_glow": 0.08
+    },
+    "g69_sun_unselected": {
+      "region": [
+        0.8932291666666666,
+        0.5157407407407407,
+        0.9739583333333334,
+        0.5398148148148149
+      ],
+      "unselected_glow": 0.08
+    },
+    "g69_zhuge_chained": {
+      "region": [
+        0.27239583333333334,
+        0.21388888888888888,
+        0.396875,
+        0.24814814814814815
+      ],
+      "template": "ui/stage69/g69_zhuge_chained.png",
+      "max_distance": 0.14
+    },
+    "g69_zhuge_dead": {
+      "region": [
+        0.2890625,
+        0.044444444444444446,
+        0.39010416666666664,
+        0.3148148148148148
+      ],
+      "template": "ui/stage69/g69_zhuge_dead.png",
+      "max_distance": 0.123
+    },
+    "g69_zhuge_dying": {
+      "region": [
+        0.3703125,
+        0.7064814814814815,
+        0.6463541666666667,
+        0.7296296296296296
+      ],
+      "template": "ui/stage69/g69_zhuge_dying.png",
+      "max_distance": 0.083
+    },
+    "g69_zhuge_selected": {
+      "region": [
+        0.3182291666666667,
+        0.3314814814814815,
+        0.4046875,
+        0.3472222222222222
+      ],
+      "selected_glow": 0.08
+    },
+    "g69_zhuge_unselected": {
+      "region": [
+        0.3182291666666667,
+        0.3314814814814815,
+        0.4046875,
+        0.3472222222222222
+      ],
+      "unselected_glow": 0.08
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage69/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261202_205550_493092",
+        "frame": "37_zhuge_last_dying.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选择黑桃J铁索连环",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "expect": [
+        "card_chain_spade_j_ready",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "铁索黑桃J第一目标吕凯",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.17864583333333334,
+        0.25462962962962965
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "card_chain_spade_j_raised",
+        "g69_lv_unselected",
+        "g69_self_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_chain_spade_j_raised",
+          "g69_lv_selected",
+          "g69_self_unselected"
+        ],
+        [
+          "battle_active_confirm",
+          "card_chain_spade_j_raised",
+          "g69_lv_selected",
+          "g69_self_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索黑桃J第二目标魏延自己",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g69_lv_selected",
+        "g69_self_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_chain_spade_j_raised",
+          "g69_lv_selected",
+          "g69_self_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对黑桃J铁索的两人橙框后确认",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g69_lv_selected",
+        "g69_self_selected"
+      ]
+    },
+    {
+      "label": "选择第一槽红桃2火攻",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2
+      },
+      "expect": [
+        "g69_fire_two_ready",
+        "battle_idle",
+        "g69_lv_chained",
+        "g69_borrow_right_gray"
+      ]
+    },
+    {
+      "label": "红桃2火攻仅选自己",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g69_fire_two_up_fixed",
+        "g69_self_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g69_self_selected",
+          "g69_fire_two_selected_up"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g69_fire_target_prompt"
+      ]
+    },
+    {
+      "label": "自己已选中，确认红桃2火攻",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g69_fire_two_selected_up",
+        "g69_self_selected"
+      ],
+      "auxiliary": [
+        "g69_fire_target_prompt"
+      ]
+    },
+    {
+      "label": "展示唯一梅花Q借刀杀人",
+      "timeout": 14,
+      "settle": 0.2,
+      "unless": [
+        "guide_cancel"
+      ],
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "g69_borrow_show_ready",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g69_borrow_show_up",
+          "g69_show_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g69_show_prompt"
+      ]
+    },
+    {
+      "label": "确定向自己展示梅花Q借刀杀人",
+      "timeout": 14,
+      "settle": 0.2,
+      "unless": [
+        "guide_cancel"
+      ],
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g69_borrow_show_up"
+      ],
+      "auxiliary": [
+        "g69_show_prompt"
+      ]
+    },
+    {
+      "label": "选择刚展示的同一张梅花Q借刀杀人",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "g69_borrow_ready",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g69_borrow_discard_up",
+          "g69_discard_self_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g69_discard_self_prompt"
+      ]
+    },
+    {
+      "label": "确认弃借刀，自伤并传到吕凯",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g69_borrow_discard_up",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g69_discard_self_prompt"
+      ]
+    },
+    {
+      "label": "选择黑桃10铁索连环",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 3,
+        "count": 4
+      },
+      "expect": [
+        "g69_chain_ten_ready",
+        "battle_idle",
+        "g69_chain_queen_ready"
+      ]
+    },
+    {
+      "label": "铁索黑桃10第一目标吕凯",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.17864583333333334,
+        0.25462962962962965
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g69_chain_ten_raised",
+        "g69_lv_unselected",
+        "g69_zhuge_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g69_chain_ten_raised",
+          "g69_lv_selected",
+          "g69_zhuge_unselected"
+        ],
+        [
+          "battle_active_confirm",
+          "g69_chain_ten_raised",
+          "g69_lv_selected",
+          "g69_zhuge_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索黑桃10第二目标诸葛恪",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g69_chain_ten_raised",
+        "g69_lv_selected",
+        "g69_zhuge_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g69_chain_ten_raised",
+          "g69_lv_selected",
+          "g69_zhuge_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对黑桃10铁索的两人橙框后确认",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g69_chain_ten_raised",
+        "g69_lv_selected",
+        "g69_zhuge_selected"
+      ]
+    },
+    {
+      "label": "选择梅花Q铁索连环",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "expect": [
+        "g69_chain_queen_ready",
+        "battle_idle",
+        "card_slash_thunder_spade_4_ready"
+      ]
+    },
+    {
+      "label": "铁索梅花Q第一目标孙尚香",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g69_chain_queen_raised",
+        "g69_sun_unselected",
+        "g69_self_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g69_chain_queen_raised",
+          "g69_sun_selected",
+          "g69_self_unselected"
+        ],
+        [
+          "battle_active_confirm",
+          "g69_chain_queen_raised",
+          "g69_sun_selected",
+          "g69_self_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索梅花Q第二目标魏延自己",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g69_chain_queen_raised",
+        "g69_sun_selected",
+        "g69_self_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g69_chain_queen_raised",
+          "g69_sun_selected",
+          "g69_self_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对梅花Q铁索的两人橙框后确认",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g69_chain_queen_raised",
+        "g69_sun_selected",
+        "g69_self_selected"
+      ]
+    },
+    {
+      "label": "选择第二槽红桃3火攻",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "g69_fire_three_ready",
+        "battle_idle",
+        "g69_lv_chained",
+        "g69_zhuge_chained",
+        "g69_sun_chained",
+        "g69_self_chained"
+      ]
+    },
+    {
+      "label": "红桃3火攻指定左上吕凯",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.17864583333333334,
+        0.25462962962962965
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g69_fire_three_raised",
+        "g69_lv_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g69_lv_selected",
+          "g69_fire_three_raised"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g69_fire_target_prompt"
+      ]
+    },
+    {
+      "label": "只在吕凯被选中时确认红桃3火攻",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g69_lv_selected",
+        "g69_fire_three_raised"
+      ],
+      "auxiliary": [
+        "g69_fire_target_prompt"
+      ]
+    },
+    {
+      "label": "拒绝弃牌，保留最后一张黑桃4雷杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g69_response_bar"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "card_slash_thunder_spade_4_ready",
+          "g69_lv_chained"
+        ],
+        [
+          "battle_idle",
+          "card_slash_thunder_spade_4_ready"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g69_discard_lv_prompt",
+        "g69_fire_lv_show_jink"
+      ]
+    },
+    {
+      "label": "选择最后一张黑桃4雷杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "card_slash_thunder_spade_4_ready",
+        "battle_idle",
+        "g69_lv_chained",
+        "g69_zhuge_chained",
+        "g69_sun_chained",
+        "g69_self_chained"
+      ]
+    },
+    {
+      "label": "方天画戟第一目标右侧孙尚香",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "card_slash_thunder_spade_4_raised",
+        "g69_halberd",
+        "g69_sun_unselected",
+        "g69_zhuge_unselected",
+        "g69_lv_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_slash_thunder_spade_4_raised",
+          "g69_halberd",
+          "g69_sun_selected",
+          "g69_zhuge_unselected",
+          "g69_lv_unselected"
+        ],
+        [
+          "battle_active_confirm",
+          "card_slash_thunder_spade_4_raised",
+          "g69_halberd",
+          "g69_sun_selected",
+          "g69_zhuge_selected",
+          "g69_lv_unselected"
+        ],
+        [
+          "battle_active_confirm",
+          "card_slash_thunder_spade_4_raised",
+          "g69_halberd",
+          "g69_sun_selected",
+          "g69_zhuge_selected",
+          "g69_lv_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "方天画戟第二目标上侧诸葛恪",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_thunder_spade_4_raised",
+        "g69_halberd",
+        "g69_sun_selected",
+        "g69_zhuge_unselected",
+        "g69_lv_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_slash_thunder_spade_4_raised",
+          "g69_halberd",
+          "g69_sun_selected",
+          "g69_zhuge_selected",
+          "g69_lv_unselected"
+        ],
+        [
+          "battle_active_confirm",
+          "card_slash_thunder_spade_4_raised",
+          "g69_halberd",
+          "g69_sun_selected",
+          "g69_zhuge_selected",
+          "g69_lv_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "方天画戟第三目标左上吕凯",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.17864583333333334,
+        0.25462962962962965
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_thunder_spade_4_raised",
+        "g69_halberd",
+        "g69_sun_selected",
+        "g69_zhuge_selected",
+        "g69_lv_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_slash_thunder_spade_4_raised",
+          "g69_halberd",
+          "g69_sun_selected",
+          "g69_zhuge_selected",
+          "g69_lv_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "三目标均已选中，确认黑桃4雷杀",
+      "timeout": 35,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_thunder_spade_4_raised",
+        "g69_halberd",
+        "g69_sun_selected",
+        "g69_zhuge_selected",
+        "g69_lv_selected"
+      ]
+    },
+    {
+      "label": "诸葛恪第一次濒死时拒绝用桃，再等其自行出酒",
+      "timeout": 32,
+      "settle": 0.2,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g69_zhuge_dying",
+        "g69_fourth_spade_duel_gray"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "card_duel_diamond_a_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第二槽方块A决斗",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4
+      },
+      "expect": [
+        "card_duel_diamond_a_ready",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "指定已经空手的左上吕凯",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.17864583333333334,
+        0.25462962962962965
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "card_duel_diamond_a_raised",
+        "g69_lv_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_duel_diamond_a_raised",
+          "g69_lv_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g69_duel_prompt"
+      ]
+    },
+    {
+      "label": "确认只对吕凯使用方块A决斗",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_duel_diamond_a_raised",
+        "g69_lv_selected"
+      ],
+      "auxiliary": [
+        "g69_duel_prompt"
+      ]
+    },
+    {
+      "label": "吕凯濒死，无桃时取消，已阵亡则跳过",
+      "timeout": 32,
+      "settle": 0.2,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g69_lv_dying"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g69_lv_dead",
+          "g69_snatch_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第一槽方块3顺手牵羊",
+      "timeout": 14,
+      "settle": 0.2,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "expect": [
+        "g69_snatch_ready",
+        "battle_idle",
+        "g69_lv_dead"
+      ]
+    },
+    {
+      "label": "顺手牵羊已抬起并提示选目标时点上方座位",
+      "timeout": 14,
+      "settle": 0.2,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g69_snatch_raised",
+        "g69_zhuge_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g69_snatch_raised",
+          "g69_zhuge_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g69_snatch_prompt"
+      ]
+    },
+    {
+      "label": "核对诸葛恪橙框后确认顺手牵羊",
+      "timeout": 14,
+      "settle": 0.2,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g69_snatch_raised",
+        "g69_zhuge_selected"
+      ],
+      "auxiliary": [
+        "g69_snatch_prompt"
+      ]
+    },
+    {
+      "label": "从顺手弹窗取走唯一梅花2杀",
+      "timeout": 14,
+      "settle": 0.2,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "g69_native_snatch_title"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g69_snatched_slash",
+          "g69_duel_spade_position"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g69_snatch_slash",
+        "g69_snatch_panel_title"
+      ]
+    },
+    {
+      "label": "将第二槽梅花A决斗拖给空手的上方诸葛恪",
+      "timeout": 14,
+      "settle": 0.35,
+      "swipe": {
+        "end": [
+          0.3609375,
+          0.15925925925925927
+        ],
+        "milliseconds": 460,
+        "hand_slot": {
+          "count": 3,
+          "slot": 2
+        }
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g69_duel_spade_position",
+        "g69_snatched_slash",
+        "g69_lv_dead"
+      ]
+    },
+    {
+      "label": "核对吕凯已死，拒绝救援最后一名敌将诸葛恪",
+      "timeout": 32,
+      "settle": 0.2,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g69_zhuge_dying",
+        "g69_lv_dead"
+      ],
+      "skip_if": [
+        [
+          "g69_lv_dead",
+          "g69_zhuge_dead"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "g69_chain_queen_raised",
+    "g69_chain_queen_ready",
+    "g69_chain_ten_raised",
+    "g69_chain_ten_ready",
+    "g69_fire_three_raised",
+    "g69_fire_three_ready",
+    "g69_fire_two_ready",
+    "g69_snatch_raised",
+    "g69_snatch_ready"
+  ]
+}

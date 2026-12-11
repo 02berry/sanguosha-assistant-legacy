@@ -1,0 +1,468 @@
+{
+  "stage": 138,
+  "title": "自相矛盾",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1xmXKBFEC4/?p=8",
+  "locators": {
+    "g138_draw_h7_ready": {
+      "hand_template": "ui/stage35/s35_draw_h7_label.png",
+      "hand_state": "ready"
+    },
+    "g138_draw_h7_raised": {
+      "hand_template": "ui/stage35/s35_draw_h7_label.png",
+      "hand_state": "raised"
+    },
+    "g138_slash_h10_ready": {
+      "hand_template": "ui/stage15/s15_slash_heart_10_label.png",
+      "hand_state": "ready"
+    },
+    "g138_slash_h10_raised": {
+      "hand_template": "ui/stage15/s15_slash_heart_10_label.png",
+      "hand_state": "raised"
+    },
+    "g138_huang_zhong_selected": {
+      "region": [
+        0.25364583333333335,
+        0.1111111111111111,
+        0.29739583333333336,
+        0.24166666666666667
+      ],
+      "selected_glow": 0.027
+    },
+    "g138_xiahou_yuan_selected": {
+      "region": [
+        0.5557291666666667,
+        0.12222222222222222,
+        0.6161458333333333,
+        0.22685185185185186
+      ],
+      "selected_glow": 0.023
+    },
+    "g138_duel_response": {
+      "region": [
+        0.35052083333333334,
+        0.7148148148148148,
+        0.6432291666666666,
+        0.7425925925925926
+      ],
+      "template": "ui/stage138/g138_duel_response.png",
+      "max_distance": 0.115
+    },
+    "g138_xuanhuo_button": {
+      "region": [
+        0.7671875,
+        0.8407407407407408,
+        0.8463541666666666,
+        0.8944444444444445
+      ],
+      "template": "ui/stage138/g138_xuanhuo_button.png",
+      "max_distance": 0.1
+    },
+    "g138_xuanhuo_prompt": {
+      "region": [
+        0.2921875,
+        0.7157407407407408,
+        0.5291666666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage138/g138_xuanhuo_prompt_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g138_post_borrow_slash_slot2": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage15/s15_slash_heart_10_label.png",
+      "max_distance": 0.072
+    },
+    "g138_xuanhuo_steal_title": {
+      "region": [
+        0.4661458333333333,
+        0.13055555555555556,
+        0.5546875,
+        0.1787037037037037
+      ],
+      "template": "ui/stage138/g138_xuanhuo_steal_title.png",
+      "max_distance": 0.09
+    },
+    "g138_xuanhuo_blade": {
+      "region": [
+        0.12864583333333332,
+        0.47962962962962963,
+        0.21927083333333333,
+        0.5805555555555556
+      ],
+      "template": "ui/stage138/g138_xuanhuo_blade_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g138_xuanhuo_keep": {
+      "region": [
+        0.5072916666666667,
+        0.6111111111111112,
+        0.6947916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage138/g138_xuanhuo_keep.png",
+      "max_distance": 0.085
+    },
+    "g138_xiahou_yuan_rescue": {
+      "region": [
+        0.3260416666666667,
+        0.7157407407407408,
+        0.5833333333333334,
+        0.7425925925925926
+      ],
+      "template": "ui/stage138/g138_xiahou_yuan_rescue.png",
+      "max_distance": 0.118
+    },
+    "g138_xiahou_yuan_dead": {
+      "region": [
+        0.6145833333333334,
+        0.07592592592592592,
+        0.6770833333333334,
+        0.24537037037037038
+      ],
+      "template": "ui/stage138/g138_xiahou_yuan_dead.png",
+      "max_distance": 0.1
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "选择方块A决斗",
+      "expect": [
+        "battle_idle",
+        "card_duel_diamond_a_ready",
+        "g138_draw_h7_ready",
+        "card_borrow_club_q_ready"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "card_duel_diamond_a_ready"
+    },
+    {
+      "label": "指定右上夏侯渊",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_duel_diamond_a_raised"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.640625,
+        0.15833333333333333
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_duel_diamond_a_raised",
+          "g138_xiahou_yuan_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对夏侯渊使用决斗",
+      "expect": [
+        "battle_active_confirm",
+        "card_duel_diamond_a_raised",
+        "g138_xiahou_yuan_selected"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "决斗中取消出杀，等法正受伤后取得红桃10杀",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g138_duel_response"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g138_slash_h10_ready",
+          "card_borrow_club_q_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择梅花Q借刀",
+      "expect": [
+        "battle_idle",
+        "g138_slash_h10_ready",
+        "card_borrow_club_q_ready"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "card_borrow_club_q_ready"
+    },
+    {
+      "label": "先定左上持古锭刀的黄忠为出杀方",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_borrow_club_q_raised"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.3567708333333333,
+        0.15648148148148147
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "card_borrow_club_q_raised",
+          "g138_huang_zhong_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "card_borrow_club_q_raised",
+          "g138_huang_zhong_selected",
+          "g138_xiahou_yuan_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选右上夏侯渊为受杀者",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_borrow_club_q_raised",
+        "g138_huang_zhong_selected"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.640625,
+        0.15833333333333333
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_borrow_club_q_raised",
+          "g138_huang_zhong_selected",
+          "g138_xiahou_yuan_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "双橙框正确后确认借刀",
+      "expect": [
+        "battle_active_confirm",
+        "card_borrow_club_q_raised",
+        "g138_huang_zhong_selected",
+        "g138_xiahou_yuan_selected"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "借刀结算后点法正的眩惑",
+      "expect": [
+        "battle_idle",
+        "g138_draw_h7_ready",
+        "g138_post_borrow_slash_slot2",
+        "g138_xuanhuo_button"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "g138_xuanhuo_button"
+    },
+    {
+      "label": "眩惑选择红桃7无中生有",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g138_xuanhuo_prompt",
+        "g138_draw_h7_ready"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "g138_draw_h7_ready",
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g138_xuanhuo_prompt",
+          "g138_draw_h7_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "把无中生有交给左上黄忠",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g138_xuanhuo_prompt",
+        "g138_draw_h7_raised"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.3567708333333333,
+        0.15648148148148147
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g138_draw_h7_raised",
+          "g138_huang_zhong_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对红桃7无中生有与黄忠后确认眩惑",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g138_draw_h7_raised",
+        "g138_huang_zhong_selected"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "从眩惑装备区取得黄忠的黑桃A古锭刀",
+      "expect": [
+        "g138_xuanhuo_steal_title",
+        "g138_xuanhuo_blade"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "g138_xuanhuo_blade"
+    },
+    {
+      "label": "点右边留给自己",
+      "expect": [
+        "g138_xuanhuo_keep"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "g138_xuanhuo_keep"
+    },
+    {
+      "label": "选择黑桃A古锭刀装备",
+      "expect": [
+        "battle_idle",
+        "card_ancient_blade_spade_a_ready",
+        "g138_slash_h10_ready"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "card_ancient_blade_spade_a_ready"
+    },
+    {
+      "label": "确认装备黑桃A古锭刀",
+      "expect": [
+        "battle_active_confirm",
+        "card_ancient_blade_spade_a_raised"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择红桃10杀，出牌前已装备古锭刀",
+      "expect": [
+        "battle_idle",
+        "g138_slash_h10_ready"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": "g138_slash_h10_ready"
+    },
+    {
+      "label": "选择夏侯渊为古锭刀杀的目标",
+      "expect": [
+        "battle_disabled_confirm",
+        "g138_slash_h10_raised"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.640625,
+        0.15833333333333333
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g138_slash_h10_raised",
+          "g138_xiahou_yuan_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对夏侯渊橙框与红桃10杀后确认",
+      "expect": [
+        "battle_active_confirm",
+        "g138_slash_h10_raised",
+        "g138_xiahou_yuan_selected"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "夏侯渊濒死时取消求桃",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g138_xiahou_yuan_rescue"
+      ],
+      "settle": 0.1,
+      "timeout": 14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "g138_xiahou_yuan_dead"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

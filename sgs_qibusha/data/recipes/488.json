@@ -1,0 +1,914 @@
+{
+  "stage": 488,
+  "title": "绵竹阻备",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=88",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g488_club2_bagua_taken": {
+      "template": "ui/stage488/g488_club2_bagua_taken.png",
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g488_club2_bagua_taken_suit_rank": {
+      "template": "ui/stage488/g488_club2_bagua_taken_suit_rank.png",
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.2869791666666667,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g488_crossbow_equipped": {
+      "template": "ui/stage488/g488_crossbow_equipped.png",
+      "region": [
+        0.8802083333333334,
+        0.9101851851851852,
+        0.98125,
+        0.9462962962962963
+      ],
+      "max_distance": 0.13
+    },
+    "g488_diamond2_jink_material": {
+      "template": "ui/stage17/s17_dodge_diamond_2_label.png",
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g488_diamond2_jink_material_raised": {
+      "template": "ui/stage17/s17_dodge_diamond_2_label.png",
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g488_diamond2_jink_material_raised_suit_rank": {
+      "template": "ui/stage488/g488_diamond2_jink_material_raised_suit_rank.png",
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.3854166666666667,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076
+    },
+    "g488_diamond2_jink_material_suit_rank": {
+      "template": "ui/stage488/g488_diamond2_jink_material_suit_rank.png",
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.3854166666666667,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g488_diamond2_jink_obtained": {
+      "template": "ui/stage488/g488_diamond2_jink_obtained.png",
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.5463541666666667,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g488_diamond2_jink_obtained_suit_rank": {
+      "template": "ui/stage488/g488_diamond2_jink_obtained_suit_rank.png",
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.48385416666666664,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g488_diamonda_crossbow": {
+      "template": "ui/stage15/s15_crossbow_diamond_a_label.png",
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g488_diamonda_crossbow_raised": {
+      "template": "ui/stage15/s15_crossbow_diamond_a_label.png",
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g488_diamonda_crossbow_raised_suit_rank": {
+      "template": "ui/stage488/g488_diamonda_crossbow_raised_suit_rank.png",
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.090625,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076
+    },
+    "g488_diamonda_crossbow_suit_rank": {
+      "template": "ui/stage488/g488_diamonda_crossbow_suit_rank.png",
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.090625,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g488_duliang_choose_instruction": {
+      "template": "ui/stage488/g488_duliang_choose_instruction.png",
+      "region": [
+        0.3307291666666667,
+        0.7157407407407408,
+        0.5927083333333333,
+        0.7314814814814815
+      ],
+      "max_distance": 0.123
+    },
+    "g488_duliang_choose_instruction_step2_0231": {
+      "region": [
+        0.24791666666666667,
+        0.7175925925925926,
+        0.7604166666666666,
+        0.7435185185185185
+      ],
+      "template": "ui/stage488/g488_duliang_choose_instruction_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g488_duliang_extra_draw_option": {
+      "template": "ui/stage488/g488_duliang_extra_draw_option.png",
+      "region": [
+        0.5239583333333333,
+        0.6277777777777778,
+        0.6744791666666666,
+        0.6675925925925926
+      ],
+      "max_distance": 0.108
+    },
+    "g488_duliang_panel": {
+      "template": "ui/stage488/g488_duliang_panel.png",
+      "region": [
+        0.45989583333333334,
+        0.275,
+        0.5338541666666666,
+        0.30833333333333335
+      ],
+      "max_distance": 0.111
+    },
+    "g488_duliang_ready": {
+      "template": "ui/stage488/g488_duliang_ready.png",
+      "region": [
+        0.7645833333333333,
+        0.8546296296296296,
+        0.8447916666666667,
+        0.9009259259259259
+      ],
+      "max_distance": 0.125
+    },
+    "g488_duliang_sole_card_back": {
+      "template": "ui/stage488/g488_duliang_sole_card_back.png",
+      "region": [
+        0.13333333333333333,
+        0.38333333333333336,
+        0.21510416666666668,
+        0.5212962962962963
+      ],
+      "max_distance": 0.116
+    },
+    "g488_duliang_watch_deck_option": {
+      "template": "ui/stage488/g488_duliang_watch_deck_option.png",
+      "region": [
+        0.3296875,
+        0.6277777777777778,
+        0.48020833333333335,
+        0.6675925925925926
+      ],
+      "max_distance": 0.108
+    },
+    "g488_heart10_fire_slash": {
+      "template": "ui/stage488/g488_heart10_fire_slash.png",
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g488_heart10_fire_slash_raised": {
+      "template": "ui/stage488/g488_heart10_fire_slash_raised.png",
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g488_heart10_fire_slash_raised_suit_rank": {
+      "template": "ui/stage488/g488_heart10_fire_slash_raised_suit_rank.png",
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.090625,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076
+    },
+    "g488_heart10_fire_slash_suit_rank": {
+      "template": "ui/stage488/g488_heart10_fire_slash_suit_rank.png",
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.090625,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g488_heart7_draw_two": {
+      "template": "ui/stage31/s31_draw_h7_label.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g488_heart7_draw_two_raised": {
+      "template": "ui/stage31/s31_draw_h7_label.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g488_heart7_draw_two_raised_suit_rank": {
+      "template": "ui/stage488/g488_heart7_draw_two_raised_suit_rank.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.1890625,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076
+    },
+    "g488_heart7_draw_two_suit_rank": {
+      "template": "ui/stage488/g488_heart7_draw_two_suit_rank.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.1890625,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g488_liubei_dying": {
+      "template": "ui/stage488/g488_liubei_dying.png",
+      "region": [
+        0.46458333333333335,
+        0.12962962962962962,
+        0.525,
+        0.23981481481481481
+      ],
+      "max_distance": 0.12
+    },
+    "g488_liubei_dying_request": {
+      "template": "ui/stage488/g488_liubei_dying_request.png",
+      "region": [
+        0.375,
+        0.7138888888888889,
+        0.5651041666666666,
+        0.7314814814814815
+      ],
+      "max_distance": 0.1
+    },
+    "g488_liubei_out": {
+      "template": "ui/stage488/g488_liubei_out.png",
+      "region": [
+        0.45989583333333334,
+        0.07037037037037037,
+        0.5432291666666667,
+        0.29814814814814816
+      ],
+      "max_distance": 0.135
+    },
+    "g488_liubei_selected_fire_slash": {
+      "template": "ui/stage488/g488_liubei_selected_fire_slash.png",
+      "region": [
+        0.44427083333333334,
+        0.33240740740740743,
+        0.559375,
+        0.35462962962962963
+      ],
+      "max_distance": 0.122
+    },
+    "g488_liubei_selected_for_spear": {
+      "template": "ui/stage488/g488_liubei_selected_for_spear.png",
+      "region": [
+        0.44427083333333334,
+        0.33240740740740743,
+        0.559375,
+        0.35462962962962963
+      ],
+      "max_distance": 0.122
+    },
+    "g488_liubei_selected_top": {
+      "template": "ui/stage488/g488_liubei_selected_top.png",
+      "region": [
+        0.44583333333333336,
+        0.3314814814814815,
+        0.553125,
+        0.35555555555555557
+      ],
+      "max_distance": 0.114
+    },
+    "g488_liubei_selected_top_step2_0231": {
+      "region": [
+        0.42864583333333334,
+        0.2972222222222222,
+        0.571875,
+        0.35648148148148145
+      ],
+      "template": "ui/stage488/g488_liubei_selected_top_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g488_liubei_two_cards": {
+      "template": "ui/stage488/g488_liubei_two_cards.png",
+      "region": [
+        0.43125,
+        0.3074074074074074,
+        0.45989583333333334,
+        0.3425925925925926
+      ],
+      "max_distance": 0.115
+    },
+    "g488_panel_club2_bagua_armor": {
+      "template": "ui/stage488/g488_panel_club2_bagua_armor.png",
+      "region": [
+        0.23020833333333332,
+        0.5074074074074074,
+        0.32447916666666665,
+        0.7092592592592593
+      ],
+      "max_distance": 0.11
+    },
+    "g488_snatch_diamond3": {
+      "template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g488_snatch_diamond3_raised": {
+      "template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g488_snatch_diamond3_raised_suit_rank": {
+      "template": "ui/stage488/g488_snatch_diamond3_raised_suit_rank.png",
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.2869791666666667,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076
+    },
+    "g488_snatch_diamond3_suit_rank": {
+      "template": "ui/stage488/g488_snatch_diamond3_suit_rank.png",
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.2869791666666667,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g488_snatch_panel": {
+      "template": "ui/stage488/g488_snatch_panel.png",
+      "region": [
+        0.4427083333333333,
+        0.15833333333333333,
+        0.54375,
+        0.2111111111111111
+      ],
+      "max_distance": 0.11
+    },
+    "g488_spadea_lightning_material": {
+      "template": "ui/stage488/g488_spadea_lightning_material.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g488_spadea_lightning_material_raised": {
+      "template": "ui/stage488/g488_spadea_lightning_material_raised.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g488_spadea_lightning_material_raised_suit_rank": {
+      "template": "ui/stage488/g488_spadea_lightning_material_raised_suit_rank.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.1890625,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076
+    },
+    "g488_spadea_lightning_material_suit_rank": {
+      "template": "ui/stage488/g488_spadea_lightning_material_suit_rank.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.1890625,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g488_spadeq_spear": {
+      "template": "ui/stage488/g488_spadeq_spear.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g488_spadeq_spear_raised": {
+      "template": "ui/stage488/g488_spadeq_spear_raised.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g488_spadeq_spear_raised_suit_rank": {
+      "template": "ui/stage488/g488_spadeq_spear_raised_suit_rank.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.1890625,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076
+    },
+    "g488_spadeq_spear_suit_rank": {
+      "template": "ui/stage488/g488_spadeq_spear_suit_rank.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.1890625,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g488_spear_btn": {
+      "template": "ui/stage488/g488_spear_btn.png",
+      "region": [
+        0.7604166666666666,
+        0.7685185185185185,
+        0.8463541666666666,
+        0.8157407407407408
+      ],
+      "max_distance": 0.13
+    },
+    "g488_spear_choose_two_cards": {
+      "template": "ui/stage488/g488_spear_choose_two_cards.png",
+      "region": [
+        0.36666666666666664,
+        0.7138888888888889,
+        0.5651041666666666,
+        0.7314814814814815
+      ],
+      "max_distance": 0.117
+    },
+    "g488_spear_equipped": {
+      "template": "ui/stage488/g488_spear_equipped.png",
+      "region": [
+        0.8822916666666667,
+        0.9120370370370371,
+        0.9869791666666666,
+        0.9472222222222222
+      ],
+      "max_distance": 0.13
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g488_table_picker_single_row_lower_progress": {
+      "countdown_layout": "judgment",
+      "countdown_control_row": "lower"
+    },
+    "g488_table_picker_335_496_72_present": {
+      "region": [
+        0.13697916666666668,
+        0.3648148148148148,
+        0.21197916666666666,
+        0.42777777777777776
+      ],
+      "min_brightness": 0.52
+    },
+    "duliang_option_777": {
+      "region": [
+        0.34739583333333335,
+        0.6305555555555555,
+        0.46197916666666666,
+        0.6814814814814815
+      ],
+      "green_button": 0.24
+    },
+    "duliang_option_1135": {
+      "region": [
+        0.5338541666666666,
+        0.6305555555555555,
+        0.6484375,
+        0.6814814814814815
+      ],
+      "green_button": 0.24
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "发动督粮，唯一目标刘备自动选中",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g488_duliang_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g488_duliang_ready"
+      ]
+    },
+    {
+      "label": "核对刘备橙框并确定发动督粮",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g488_liubei_selected_top",
+        "g488_duliang_choose_instruction"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g488_liubei_selected_top_step2_0231",
+          "g488_duliang_choose_instruction_step2_0231"
+        ]
+      ]
+    },
+    {
+      "skill": "督粮",
+      "take": [
+        {
+          "label": "督粮从刘备取得1/1槽方块2闪",
+          "target": "刘备",
+          "card": "方块2闪",
+          "picker_slot": {
+            "area": "hand",
+            "slot": 1,
+            "count": 1,
+            "layout": "single_row_lower"
+          }
+        }
+      ]
+    },
+    {
+      "skill": "督粮选项",
+      "option": "观看牌堆"
+    },
+    {
+      "label": "抬起♠Q丈八蛇矛",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.215625,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g488_spadeq_spear",
+        "g488_spadeq_spear_suit_rank",
+        "g488_liubei_two_cards"
+      ]
+    },
+    {
+      "label": "确定装备♠Q丈八蛇矛",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g488_spadeq_spear_raised",
+        "g488_spadeq_spear_raised_suit_rank"
+      ]
+    },
+    {
+      "label": "点击装备产生的丈八蛇矛技能",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g488_spear_btn",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g488_spear_btn",
+        "g488_spear_equipped"
+      ]
+    },
+    {
+      "label": "选择♠A闪电为第一张丈八材料",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.215625,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g488_spear_choose_two_cards",
+        "g488_liubei_selected_for_spear",
+        "g488_spadea_lightning_material",
+        "g488_spadea_lightning_material_suit_rank"
+      ]
+    },
+    {
+      "label": "选择♦2闪为第二张丈八材料",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4125,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g488_spear_choose_two_cards",
+        "g488_spadea_lightning_material_raised",
+        "g488_spadea_lightning_material_raised_suit_rank",
+        "g488_diamond2_jink_material",
+        "g488_diamond2_jink_material_suit_rank"
+      ]
+    },
+    {
+      "label": "核对♠A闪电与♦2闪都已抬起，确定对刘备出杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g488_spear_choose_two_cards",
+        "g488_spadea_lightning_material_raised",
+        "g488_spadea_lightning_material_raised_suit_rank",
+        "g488_diamond2_jink_material_raised",
+        "g488_diamond2_jink_material_raised_suit_rank",
+        "g488_liubei_selected_for_spear"
+      ]
+    },
+    {
+      "label": "抬起♥7无中生有",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.215625,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g488_heart7_draw_two",
+        "g488_heart7_draw_two_suit_rank",
+        "g488_spear_equipped"
+      ]
+    },
+    {
+      "label": "确定无中生有，摸出♥10火杀和♦3顺手牵羊",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g488_heart7_draw_two_raised",
+        "g488_heart7_draw_two_raised_suit_rank"
+      ]
+    },
+    {
+      "label": "抬起♦3顺手牵羊",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.3140625,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g488_snatch_diamond3",
+        "g488_snatch_diamond3_suit_rank"
+      ]
+    },
+    {
+      "label": "核对刘备橙框并确认出顺手牵羊",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g488_snatch_diamond3_raised",
+        "g488_snatch_diamond3_raised_suit_rank",
+        "g488_liubei_selected_for_spear"
+      ]
+    },
+    {
+      "label": "点击装备栏♣2八卦阵，保留刘备上排两张手牌",
+      "timeout": 18,
+      "settle": 0,
+      "picker_slot": {
+        "area": "equipment",
+        "slot": "armor"
+      },
+      "expect": [
+        "table_picker_timer",
+        "table_picker_armor_full"
+      ],
+      "auxiliary": [
+        "g488_snatch_panel",
+        "g488_panel_club2_bagua_armor"
+      ]
+    },
+    {
+      "label": "抬起♦A诸葛连弩",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.1171875,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g488_diamonda_crossbow",
+        "g488_diamonda_crossbow_suit_rank",
+        "g488_club2_bagua_taken",
+        "g488_club2_bagua_taken_suit_rank"
+      ]
+    },
+    {
+      "label": "确定装备诸葛连弩替换丈八蛇矛",
+      "timeout": 18,
+      "settle": 0.04,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g488_diamonda_crossbow_raised",
+        "g488_diamonda_crossbow_raised_suit_rank",
+        "g488_club2_bagua_taken",
+        "g488_club2_bagua_taken_suit_rank"
+      ]
+    },
+    {
+      "label": "抬起♥10火杀",
+      "timeout": 18,
+      "settle": 0.04,
+      "tap": [
+        0.1171875,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g488_crossbow_equipped",
+        "g488_heart10_fire_slash",
+        "g488_heart10_fire_slash_suit_rank"
+      ]
+    },
+    {
+      "label": "确认以♥10火杀攻击刘备",
+      "timeout": 18,
+      "settle": 0.04,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g488_liubei_selected_fire_slash",
+        "g488_heart10_fire_slash_raised",
+        "g488_heart10_fire_slash_raised_suit_rank"
+      ]
+    },
+    {
+      "label": "刘备濒死，取消救援",
+      "timeout": 18,
+      "settle": 0.08,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g488_liubei_dying_request",
+        "g488_liubei_dying"
+      ],
+      "skip_if": [
+        "g488_liubei_out"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "stage": 151,
+  "source": "https://www.bilibili.com/video/BV1wqXTBdEpW/?p=1",
+  "stage_name": "鄢陵自守",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀所有反贼",
+  "player": "曹彰",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "摸牌时确认将驰，选择右侧「少摸牌且杀次数+1」，等摸到♦7杀。",
+      "source_seconds": [
+        1,
+        4
+      ],
+      "phase": "draw",
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认将驰",
+          "evidence": "摸牌时确认将驰",
+          "when": "摸牌"
+        },
+        {
+          "op": "choose_option",
+          "value": {
+            "label": "少摸牌且杀次数+1",
+            "instruction": "选择右侧「少摸牌且杀次数+1」"
+          },
+          "evidence": "选择右侧「少摸牌且杀次数+1」"
+        },
+        {
+          "op": "wait",
+          "value": "等摸到♦7杀",
+          "evidence": "等摸到♦7杀"
+        }
+      ],
+      "postcondition": "等摸到♦7杀"
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "装备♠5青龙偃月刀，等钟繇佐定补到♦3顺手牵羊。用顺手牵羊取最右SP贾逵装备区的♠A古锭刀并装备。等钟繇佐定补到♠3酒，喝酒后再等佐定补到♦8杀。",
+      "source_seconds": [
+        4,
+        12
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠5青龙偃月刀",
+            "intent": "装备",
+            "instruction": "装备♠5青龙偃月刀"
+          },
+          "evidence": "装备♠5青龙偃月刀"
+        },
+        {
+          "op": "wait",
+          "value": "等钟繇佐定补到♦3顺手牵羊",
+          "evidence": "等钟繇佐定补到♦3顺手牵羊"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "顺手牵羊",
+            "intent": "用",
+            "instruction": "用顺手牵羊取最右SP贾逵装备区的♠A古锭刀并装备"
+          },
+          "evidence": "用顺手牵羊取最右SP贾逵装备区的♠A古锭刀并装备"
+        },
+        {
+          "op": "wait",
+          "value": "等钟繇佐定补到♠3酒",
+          "evidence": "等钟繇佐定补到♠3酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "酒",
+            "intent": "喝",
+            "instruction": "喝酒后再等佐定补到♦8杀"
+          },
+          "evidence": "喝酒后再等佐定补到♦8杀"
+        }
+      ],
+      "postcondition": "等钟繇佐定补到♦3顺手牵羊。等钟繇佐定补到♠3酒"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♦8杀打最右空手的SP贾逵。取消其求桃，等阵亡奖励♦6杀、♥Q过河拆桥、♦A决斗。",
+      "source_seconds": [
+        12,
+        25
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦8杀",
+            "intent": "用",
+            "instruction": "用♦8杀打最右空手的SP贾逵",
+            "target": "最右空手的SP贾逵"
+          },
+          "evidence": "用♦8杀打最右空手的SP贾逵"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其求桃",
+          "evidence": "取消其求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等阵亡奖励♦6杀、♥Q过河拆桥、♦A决斗",
+          "evidence": "等阵亡奖励♦6杀、♥Q过河拆桥、♦A决斗"
+        }
+      ],
+      "postcondition": "等阵亡奖励♦6杀、♥Q过河拆桥、♦A决斗"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♥Q过河拆桥指定最左内奸曹植，弃掉他唯一的♦Q桃。用♦6杀打右上曹丕，曹丕濒死时取消求桃。等曹丕阵亡、曹植落英收入♣2仁王盾，并摸到♥A万箭齐发、♣A决斗和♣7南蛮入侵。",
+      "source_seconds": [
+        24,
+        38
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥Q过河拆桥",
+            "intent": "用",
+            "instruction": "用♥Q过河拆桥指定最左内奸曹植",
+            "target": "最左内奸曹植"
+          },
+          "evidence": "用♥Q过河拆桥指定最左内奸曹植"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃掉他唯一的♦Q桃",
+            "cards": [
+              "♦Q桃"
+            ]
+          },
+          "evidence": "弃掉他唯一的♦Q桃"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打右上曹丕",
+            "target": "右上曹丕"
+          },
+          "evidence": "用♦6杀打右上曹丕"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "曹丕濒死时取消求桃",
+          "when": "曹丕濒死"
+        },
+        {
+          "op": "wait",
+          "value": "等曹丕阵亡、曹植落英收入♣2仁王盾",
+          "evidence": "等曹丕阵亡、曹植落英收入♣2仁王盾"
+        }
+      ],
+      "postcondition": "等曹丕阵亡、曹植落英收入♣2仁王盾。并摸到♥A万箭齐发、♣A决斗和♣7南蛮入侵"
+    },
+    {
+      "source_step": 5,
+      "pattern": "use_card",
+      "source_text": "依次用♦A决斗、♣A决斗打最左曹植，使其降到1点体力。",
+      "source_seconds": [
+        36,
+        43
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "依次用♦A决斗、♣A决斗打最左曹植",
+            "cards": [
+              "♦A决斗",
+              "♣A决斗"
+            ],
+            "literal_order": true,
+            "target": "最左曹植"
+          },
+          "evidence": "依次用♦A决斗、♣A决斗打最左曹植"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣A决斗",
+            "intent": "用",
+            "instruction": "依次用♦A决斗、♣A决斗打最左曹植",
+            "cards": [
+              "♦A决斗",
+              "♣A决斗"
+            ],
+            "literal_order": true,
+            "target": "最左曹植"
+          },
+          "evidence": "依次用♦A决斗、♣A决斗打最左曹植"
+        }
+      ],
+      "postcondition": "使其降到1点体力"
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "用♣7南蛮入侵，取消曹植濒死求桃，等其用酒诗自救。接着用♥A万箭齐发，先取消钟繇、再取消曹植的求桃，等二人阵亡并通关。",
+      "source_seconds": [
+        43,
+        65
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "用",
+            "instruction": "用♣7南蛮入侵"
+          },
+          "evidence": "用♣7南蛮入侵"
+        },
+        {
+          "op": "cancel",
+          "value": "取消曹植濒死求桃",
+          "evidence": "取消曹植濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等其用酒诗自救",
+          "evidence": "等其用酒诗自救"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥A万箭齐发",
+            "intent": "用",
+            "instruction": "用♥A万箭齐发"
+          },
+          "evidence": "接着用♥A万箭齐发"
+        },
+        {
+          "op": "cancel",
+          "value": "取消钟繇、",
+          "evidence": "先取消钟繇、再取消曹植的求桃"
+        },
+        {
+          "op": "cancel",
+          "value": "取消曹植的求桃",
+          "evidence": "先取消钟繇、再取消曹植的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等二人阵亡并通关",
+          "evidence": "等二人阵亡并通关"
+        }
+      ],
+      "postcondition": "等其用酒诗自救。等二人阵亡并通关"
+    }
+  ]
+}

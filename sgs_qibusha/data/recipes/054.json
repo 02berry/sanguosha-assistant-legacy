@@ -1,0 +1,525 @@
+{
+  "stage": 54,
+  "title": "勾心斗角",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1TjXWB5Esp/?p=4",
+  "locators": {
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "s54_chen_gong_1_peach": {
+      "region": [
+        0.3645833333333333,
+        0.712037037037037,
+        0.46979166666666666,
+        0.75
+      ],
+      "template": "ui/stage54/s54_chen_gong_1_peach.png",
+      "max_distance": 0.057
+    },
+    "s54_chen_gui": {
+      "region": [
+        0.6302083333333334,
+        0.04814814814814815,
+        0.6578125,
+        0.09166666666666666
+      ],
+      "template": "ui/stage54/s54_chen_gui.png",
+      "max_distance": 0.13
+    },
+    "s54_chen_gui_2_peaches": {
+      "region": [
+        0.36614583333333334,
+        0.7111111111111111,
+        0.46927083333333336,
+        0.75
+      ],
+      "template": "ui/stage54/s54_chen_gui_2_peaches.png",
+      "max_distance": 0.057
+    },
+    "s54_chen_gui_fallen": {
+      "region": [
+        0.615625,
+        0.07685185185185185,
+        0.6583333333333333,
+        0.2388888888888889
+      ],
+      "template": "ui/stage54/s54_chen_gui_fallen.png",
+      "max_distance": 0.096
+    },
+    "s54_club5_thunder_raised": {
+      "region": [
+        0.35833333333333334,
+        0.7435185185185185,
+        0.440625,
+        0.8138888888888889
+      ],
+      "template": "ui/stage54/s54_club5_thunder_raised_native_0012.png",
+      "max_distance": 0.092
+    },
+    "s54_club5_thunder_ready": {
+      "region": [
+        0.3619791666666667,
+        0.7685185185185185,
+        0.421875,
+        0.8194444444444444
+      ],
+      "template": "ui/stage54/s54_club5_thunder_ready_native_2359.png",
+      "max_distance": 0.092
+    },
+    "s54_diamond6_slash_2nd_slot": {
+      "region": [
+        0.17291666666666666,
+        0.7620370370370371,
+        0.19322916666666667,
+        0.8138888888888889
+      ],
+      "template": "ui/stage54/s54_diamond6_slash_2nd_slot.png",
+      "max_distance": 0.055
+    },
+    "s54_diamond_a_duel_4th_slot": {
+      "region": [
+        0.34322916666666664,
+        0.7666666666666667,
+        0.3984375,
+        0.8222222222222222
+      ],
+      "template": "ui/stage54/s54_diamond_a_duel_4th_slot.png",
+      "max_distance": 0.09
+    },
+    "s54_diamondq_peach_raised": {
+      "region": [
+        0.3703125,
+        0.7518518518518519,
+        0.42552083333333335,
+        0.8074074074074075
+      ],
+      "template": "ui/stage54/s54_diamondq_peach_raised.png",
+      "max_distance": 0.09
+    },
+    "s54_diamondq_peach_ready": {
+      "region": [
+        0.3703125,
+        0.7666666666666667,
+        0.42552083333333335,
+        0.8222222222222222
+      ],
+      "template": "ui/stage54/s54_diamondq_peach_ready.png",
+      "max_distance": 0.09
+    },
+    "s54_fire_slash_3rd_slot": {
+      "region": [
+        0.271875,
+        0.7666666666666667,
+        0.32708333333333334,
+        0.8222222222222222
+      ],
+      "template": "ui/stage54/s54_fire_slash_3rd_slot.png",
+      "max_distance": 0.09
+    },
+    "s54_heart4_fire_slash_2nd_slot": {
+      "region": [
+        0.1734375,
+        0.7666666666666667,
+        0.22864583333333333,
+        0.8222222222222222
+      ],
+      "template": "ui/stage54/s54_heart4_fire_slash_2nd_slot.png",
+      "max_distance": 0.09
+    },
+    "s54_spade4_thunder_raised": {
+      "region": [
+        0.075,
+        0.7518518518518519,
+        0.13020833333333334,
+        0.8074074074074075
+      ],
+      "template": "ui/stage54/s54_spade4_thunder_raised.png",
+      "max_distance": 0.09
+    },
+    "s54_spade4_thunder_ready": {
+      "region": [
+        0.075,
+        0.7666666666666667,
+        0.13020833333333334,
+        0.8222222222222222
+      ],
+      "template": "ui/stage54/s54_spade4_thunder_ready.png",
+      "max_distance": 0.09
+    },
+    "s54_spade6_thunder_raised": {
+      "region": [
+        0.3703125,
+        0.7518518518518519,
+        0.42552083333333335,
+        0.8074074074074075
+      ],
+      "template": "ui/stage54/s54_spade6_thunder_raised.png",
+      "max_distance": 0.09
+    },
+    "s54_spade6_thunder_ready": {
+      "region": [
+        0.3703125,
+        0.7666666666666667,
+        0.42552083333333335,
+        0.8222222222222222
+      ],
+      "template": "ui/stage54/s54_spade6_thunder_ready.png",
+      "max_distance": 0.09
+    },
+    "s54_spade_a_ancient_blade_raised": {
+      "region": [
+        0.075,
+        0.7518518518518519,
+        0.13020833333333334,
+        0.8074074074074075
+      ],
+      "template": "ui/stage54/s54_spade_a_ancient_blade_raised.png",
+      "max_distance": 0.09
+    },
+    "s54_spade_a_ancient_blade_ready": {
+      "region": [
+        0.075,
+        0.7666666666666667,
+        0.13020833333333334,
+        0.8222222222222222
+      ],
+      "template": "ui/stage54/s54_spade_a_ancient_blade_ready.png",
+      "max_distance": 0.09
+    },
+    "s54_spade_a_duel_5th_slot": {
+      "region": [
+        0.3260416666666667,
+        0.7638888888888888,
+        0.3796875,
+        0.8203703703703704
+      ],
+      "template": "ui/stage54/s54_spade_a_duel_5th_slot_native_2353.png",
+      "max_distance": 0.09
+    },
+    "s54_zhou_xian": {
+      "region": [
+        0.31145833333333334,
+        0.7185185185185186,
+        0.39375,
+        0.7444444444444445
+      ],
+      "template": "ui/stage54/s54_zhou_xian_native_2359.png",
+      "max_distance": 0.092
+    },
+    "s54_zhou_xian_confirm_flash": {
+      "region": [
+        0.4046875,
+        0.6333333333333333,
+        0.5364583333333334,
+        0.6861111111111111
+      ],
+      "template": "ui/stage54/s54_zhou_xian_confirm_flash.png",
+      "max_distance": 0.058
+    }
+  },
+  "actions": [
+    {
+      "label": "拖黑桃A决斗到右上陈珪",
+      "timeout": 15,
+      "settle": 0.6,
+      "swipe": {
+        "start": [
+          0.3567708333333333,
+          0.8657407407407407
+        ],
+        "end": [
+          0.6359375,
+          0.17407407407407408
+        ],
+        "milliseconds": 300
+      },
+      "expect": [
+        "battle_idle",
+        "s54_spade_a_duel_5th_slot",
+        "s54_chen_gui"
+      ]
+    },
+    {
+      "label": "第一次州贤弃黑色5雷杀",
+      "timeout": 15,
+      "settle": 0.34,
+      "tap": [
+        0.40989583333333335,
+        0.8657407407407407
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s54_zhou_xian",
+        "s54_club5_thunder_ready"
+      ]
+    },
+    {
+      "label": "确定弃黑色5雷杀",
+      "timeout": 15,
+      "settle": 0.6,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s54_zhou_xian",
+        "s54_club5_thunder_raised"
+      ]
+    },
+    {
+      "label": "拖方块A决斗到右上陈珪",
+      "timeout": 15,
+      "settle": 0.6,
+      "swipe": {
+        "start": [
+          0.378125,
+          0.8657407407407407
+        ],
+        "end": [
+          0.6359375,
+          0.17407407407407408
+        ],
+        "milliseconds": 300
+      },
+      "expect": [
+        "battle_idle",
+        "s54_diamond_a_duel_4th_slot",
+        "s54_chen_gui"
+      ]
+    },
+    {
+      "label": "第二次州贤弃黑色6雷杀",
+      "timeout": 15,
+      "settle": 0.34,
+      "hand_slot": {
+        "slot": 4,
+        "count": 6
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "s54_zhou_xian",
+        "s54_spade6_thunder_ready"
+      ]
+    },
+    {
+      "label": "确定弃黑色6雷杀",
+      "timeout": 15,
+      "settle": 0.6,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s54_zhou_xian",
+        "s54_spade6_thunder_raised"
+      ]
+    },
+    {
+      "label": "拖方块6杀到右上陈珪",
+      "timeout": 15,
+      "settle": 0.6,
+      "swipe": {
+        "end": [
+          0.6359375,
+          0.17407407407407408
+        ],
+        "milliseconds": 300,
+        "hand_slot": {
+          "slot": 2,
+          "count": 5
+        }
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "s54_diamond6_slash_2nd_slot",
+        "s54_chen_gui"
+      ]
+    },
+    {
+      "label": "第三次州贤弃方块Q桃",
+      "timeout": 15,
+      "settle": 0.34,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "s54_zhou_xian",
+        "s54_diamondq_peach_ready"
+      ],
+      "skip_if": [
+        [
+          "s54_zhou_xian_confirm_flash",
+          "s54_zhou_xian",
+          "s54_diamondq_peach_raised"
+        ],
+        [
+          "battle_active_confirm",
+          "s54_zhou_xian",
+          "s54_diamondq_peach_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定弃方块Q桃",
+      "timeout": 15,
+      "settle": 0.6,
+      "tap": [
+        0.46979166666666666,
+        0.662962962962963
+      ],
+      "expect": [
+        "s54_zhou_xian_confirm_flash",
+        "s54_zhou_xian",
+        "s54_diamondq_peach_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "s54_zhou_xian",
+          "s54_diamondq_peach_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选择黑桃A古锭刀",
+      "timeout": 15,
+      "settle": 0.34,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "s54_spade_a_ancient_blade_ready",
+        "s54_fire_slash_3rd_slot"
+      ]
+    },
+    {
+      "label": "确定装备黑桃A古锭刀",
+      "timeout": 15,
+      "settle": 0.62,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s54_spade_a_ancient_blade_raised"
+      ]
+    },
+    {
+      "label": "拖红桃4火杀到右上陈珪",
+      "timeout": 15,
+      "settle": 0.6,
+      "swipe": {
+        "end": [
+          0.6359375,
+          0.17407407407407408
+        ],
+        "milliseconds": 300,
+        "hand_slot": {
+          "slot": 2,
+          "count": 2
+        }
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "s54_heart4_fire_slash_2nd_slot",
+        "s54_chen_gui"
+      ]
+    },
+    {
+      "label": "第四次州贤弃黑桃4雷杀",
+      "timeout": 15,
+      "settle": 0.34,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "s54_zhou_xian"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "s54_zhou_xian",
+          "s54_spade4_thunder_raised"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "s54_spade4_thunder_ready"
+      ]
+    },
+    {
+      "label": "确定弃黑桃4雷杀，古锭刀加伤",
+      "timeout": 15,
+      "settle": 0.6,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s54_zhou_xian"
+      ],
+      "auxiliary": [
+        "s54_spade4_thunder_raised"
+      ]
+    },
+    {
+      "label": "陈珪求2桃时取消",
+      "timeout": 15,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "s54_chen_gong_1_peach",
+          "s54_chen_gui_fallen"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first",
+      "auxiliary": [
+        "s54_chen_gui_2_peaches"
+      ]
+    },
+    {
+      "label": "陈珪已阵亡，陈宫求1桃时取消",
+      "timeout": 26,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "next",
+      "auxiliary": [
+        "s54_chen_gong_1_peach",
+        "s54_chen_gui_fallen"
+      ]
+    }
+  ],
+  "status": "replay_ready"
+}

@@ -1,0 +1,740 @@
+{
+  "stage": 115,
+  "title": "兵无常势",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1iuX8BVEHd/?p=5",
+  "locators": {
+    "g115_01_pick_collateral_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g115_04_pick_thunder_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g115_09_pick_peach_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g115_collateral_spadeq_raised": {
+      "hand_template": "ui/stage115/collateral_spadeq_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g115_collateral_spadeq_ready": {
+      "hand_template": "ui/stage115/collateral_spadeq_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g115_field_card_countdown": {
+      "countdown_layout": "field_card_picker"
+    },
+    "g115_field_lower_full": {
+      "region": [
+        0.7213541666666666,
+        0.47962962962962963,
+        0.8098958333333334,
+        0.5314814814814814
+      ],
+      "min_brightness": 0.63
+    },
+    "g115_field_upper_empty": {
+      "region": [
+        0.7213541666666666,
+        0.2111111111111111,
+        0.8098958333333334,
+        0.2796296296296296
+      ],
+      "max_brightness": 0.42
+    },
+    "g115_field_upper_full": {
+      "region": [
+        0.7213541666666666,
+        0.2111111111111111,
+        0.8098958333333334,
+        0.2796296296296296
+      ],
+      "min_brightness": 0.6
+    },
+    "g115_guotu_dead": {
+      "region": [
+        0.45677083333333335,
+        0.058333333333333334,
+        0.5322916666666667,
+        0.29907407407407405
+      ],
+      "template": "ui/stage115/guotu_dead.png",
+      "max_distance": 0.068
+    },
+    "g115_guotu_dying_prompt": {
+      "region": [
+        0.3671875,
+        0.7138888888888889,
+        0.56875,
+        0.7342592592592593
+      ],
+      "template": "ui/stage115/g115_guotu_dying_prompt.png",
+      "max_distance": 0.066
+    },
+    "g115_move_on_play_instruction": {
+      "region": [
+        0.378125,
+        0.7129629629629629,
+        0.5958333333333333,
+        0.7314814814814815
+      ],
+      "template": "ui/stage115/move_on_play_instruction.png",
+      "max_distance": 0.069
+    },
+    "g115_move_on_play_option": {
+      "region": [
+        0.28802083333333334,
+        0.5657407407407408,
+        0.5375,
+        0.6444444444444445
+      ],
+      "template": "ui/stage115/move_on_play_option.png",
+      "max_distance": 0.074
+    },
+    "g115_move_panel_confirm": {
+      "region": [
+        0.5286458333333334,
+        0.6972222222222222,
+        0.6125,
+        0.7444444444444445
+      ],
+      "template": "ui/stage115/move_panel_confirm.png",
+      "max_distance": 0.073
+    },
+    "g115_move_panel_disabled": {
+      "region": [
+        0.5286458333333334,
+        0.6972222222222222,
+        0.6125,
+        0.7444444444444445
+      ],
+      "template": "ui/stage115/move_panel_disabled.png",
+      "max_distance": 0.075
+    },
+    "g115_move_targets_prompt": {
+      "region": [
+        0.3385416666666667,
+        0.7111111111111111,
+        0.6640625,
+        0.7222222222222222
+      ],
+      "template": "ui/stage115/g115_move_targets_prompt.png",
+      "max_distance": 0.08
+    },
+    "g115_native_draw_phase_option_prompt": {
+      "region": [
+        0.2942708333333333,
+        0.6361111111111111,
+        0.5255208333333333,
+        0.675
+      ],
+      "template": "ui/stage115/g115_native_draw_phase_option_prompt.png",
+      "max_distance": 0.08
+    },
+    "g115_native_field_confirm": {
+      "region": [
+        0.44947916666666665,
+        0.7333333333333333,
+        0.5484375,
+        0.7481481481481481
+      ],
+      "template": "ui/stage115/g115_native_field_confirm.png",
+      "max_distance": 0.045
+    },
+    "g115_native_judgment_cost_prompt": {
+      "region": [
+        0.4635416666666667,
+        0.7138888888888889,
+        0.6447916666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage115/g115_native_judgment_cost_prompt.png",
+      "max_distance": 0.08
+    },
+    "g115_native_play_phase_option_prompt": {
+      "region": [
+        0.2942708333333333,
+        0.6361111111111111,
+        0.5255208333333333,
+        0.675
+      ],
+      "template": "ui/stage115/g115_native_play_phase_option_prompt.png",
+      "max_distance": 0.08
+    },
+    "g115_north_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.48125,
+          0.10277777777777777,
+          0.5203125,
+          0.22407407407407406
+        ]
+      }
+    },
+    "g115_north_lightning": {
+      "region": [
+        0.725,
+        0.2361111111111111,
+        0.8098958333333334,
+        0.42962962962962964
+      ],
+      "template": "ui/stage115/north_lightning.png",
+      "max_distance": 0.072
+    },
+    "g115_north_selected_right_border": {
+      "region": [
+        0.4510416666666667,
+        0.3287037037037037,
+        0.5536458333333333,
+        0.34814814814814815
+      ],
+      "selected_glow": 0.08
+    },
+    "g115_north_unselected": {
+      "region": [
+        0.4510416666666667,
+        0.3287037037037037,
+        0.5536458333333333,
+        0.34814814814814815
+      ],
+      "unselected_glow": 0.08
+    },
+    "g115_own_lightning": {
+      "region": [
+        0.725,
+        0.47685185185185186,
+        0.8098958333333334,
+        0.6638888888888889
+      ],
+      "template": "ui/stage115/own_lightning.png",
+      "max_distance": 0.071
+    },
+    "g115_peach_diamondq_raised": {
+      "hand_template": "ui/stage25/s25_peach_diamond_q_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g115_peach_diamondq_ready": {
+      "hand_template": "ui/stage25/s25_peach_diamond_q_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g115_qiaobian_hand_card": {
+      "region": [
+        0.13385416666666666,
+        0.3861111111111111,
+        0.2015625,
+        0.5046296296296297
+      ],
+      "template": "ui/stage115/qiaobian_hand_card.png",
+      "max_distance": 0.071
+    },
+    "g115_self_selected_left_border": {
+      "region": [
+        0.8515625,
+        0.7796296296296297,
+        0.8640625,
+        0.9416666666666667
+      ],
+      "selected_glow": 0.075
+    },
+    "g115_skip_judgment_instruction": {
+      "region": [
+        0.378125,
+        0.7129629629629629,
+        0.5958333333333333,
+        0.7314814814814815
+      ],
+      "template": "ui/stage115/skip_judgment_instruction.png",
+      "max_distance": 0.067
+    },
+    "g115_skip_judgment_option": {
+      "region": [
+        0.30520833333333336,
+        0.625,
+        0.525,
+        0.6759259259259259
+      ],
+      "template": "ui/stage115/g115_skip_judgment_option_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g115_steal_on_draw_instruction": {
+      "region": [
+        0.378125,
+        0.7129629629629629,
+        0.5958333333333333,
+        0.7314814814814815
+      ],
+      "template": "ui/stage115/steal_on_draw_instruction.png",
+      "max_distance": 0.071
+    },
+    "g115_steal_on_draw_option": {
+      "region": [
+        0.28802083333333334,
+        0.5657407407407408,
+        0.5375,
+        0.6444444444444445
+      ],
+      "template": "ui/stage115/steal_on_draw_option.png",
+      "max_distance": 0.074
+    },
+    "g115_steal_target_instruction": {
+      "region": [
+        0.3729166666666667,
+        0.7129629629629629,
+        0.5958333333333333,
+        0.7314814814814815
+      ],
+      "template": "ui/stage115/steal_target_instruction.png",
+      "max_distance": 0.065
+    },
+    "g115_thunder_spade4_raised": {
+      "hand_template": "ui/stage115/thunder_spade4_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g115_thunder_spade4_ready": {
+      "hand_template": "ui/stage115/thunder_spade4_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage115/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_023912_e4c08e",
+        "frame": "15_decline_rescue.png"
+      }
+    },
+    "picker_single_row_countdown": {
+      "countdown_layout": "single_row_picker"
+    },
+    "picker_single_row_first_full": {
+      "region": [
+        0.1328125,
+        0.37592592592592594,
+        0.2140625,
+        0.425
+      ],
+      "min_brightness": 0.57
+    },
+    "picker_single_row_second_empty": {
+      "region": [
+        0.23385416666666667,
+        0.37592592592592594,
+        0.31614583333333335,
+        0.425
+      ],
+      "max_brightness": 0.44
+    }
+  },
+  "actions": [
+    {
+      "label": "判定阶段进入巧变，选择弃牌跳过判定",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": "g115_skip_judgment_option",
+      "expect": [
+        "g115_skip_judgment_option"
+      ]
+    },
+    {
+      "label": "选梅花Q借刀杀人作为跳判定的代价",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g115_native_judgment_cost_prompt",
+        "g115_collateral_spadeq_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g115_skip_judgment_instruction",
+          "g115_collateral_spadeq_ready"
+        ]
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g115_native_judgment_cost_prompt",
+        "g115_01_pick_collateral_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃梅花Q借刀杀人，保留自己的闪电",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g115_native_judgment_cost_prompt",
+        "g115_01_pick_collateral_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g115_collateral_spadeq_raised",
+          "g115_skip_judgment_instruction"
+        ]
+      ]
+    },
+    {
+      "label": "摸牌阶段进入巧变，选择弃牌摸其他角色手牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4114583333333333,
+        0.6527777777777778
+      ],
+      "expect": [
+        "battle_countdown",
+        "g115_native_draw_phase_option_prompt"
+      ],
+      "expect_any": [
+        [
+          "g115_steal_on_draw_option"
+        ]
+      ]
+    },
+    {
+      "label": "选♠4雷杀作为巧变摸牌的代价",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g115_steal_on_draw_instruction",
+        "g115_thunder_spade4_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g115_steal_on_draw_instruction",
+          "g115_thunder_spade4_ready"
+        ]
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g115_steal_on_draw_instruction",
+        "g115_04_pick_thunder_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃♠4雷杀，进入摸牌目标选择",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g115_steal_on_draw_instruction",
+        "g115_04_pick_thunder_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g115_thunder_spade4_raised",
+          "g115_steal_on_draw_instruction"
+        ]
+      ]
+    },
+    {
+      "label": "确认已自动选中的郭图逢纪",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_north_selected",
+        "g115_steal_target_instruction"
+      ]
+    },
+    {
+      "label": "点郭图逢纪唯一的背面手牌，取得♦Q桃",
+      "timeout": 15,
+      "settle": 0,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1,
+        "layout": "single_row"
+      },
+      "expect": [
+        "picker_single_row_countdown",
+        "picker_single_row_first_full",
+        "picker_single_row_second_empty"
+      ],
+      "expect_any": [
+        [
+          "g115_qiaobian_hand_card"
+        ]
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "g115_native_play_phase_option_prompt"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "出牌阶段进入巧变，选择弃牌移动场上一张牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4114583333333333,
+        0.6527777777777778
+      ],
+      "expect": [
+        "battle_countdown",
+        "g115_native_play_phase_option_prompt"
+      ],
+      "expect_any": [
+        [
+          "g115_move_on_play_option"
+        ]
+      ]
+    },
+    {
+      "label": "选♦Q桃作为巧变移动的代价",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g115_move_on_play_instruction",
+        "g115_peach_diamondq_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g115_peach_diamondq_ready",
+          "g115_move_on_play_instruction"
+        ]
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g115_move_on_play_instruction",
+        "g115_09_pick_peach_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃♦Q桃，进入移牌目标选择",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g115_move_on_play_instruction",
+        "g115_09_pick_peach_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g115_peach_diamondq_raised",
+          "g115_move_on_play_instruction"
+        ]
+      ]
+    },
+    {
+      "label": "巧变移动场上的牌时先点正上郭图逢纪",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g115_north_unselected",
+        "g115_move_targets_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g115_north_selected_right_border",
+          "g115_move_targets_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g115_north_selected_right_border",
+          "g115_self_selected_left_border",
+          "g115_move_targets_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第一目标郭图逢纪已选中，再指定自己",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.9604166666666667,
+        0.8111111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g115_north_selected_right_border",
+        "g115_move_targets_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g115_north_selected_right_border",
+          "g115_self_selected_left_border",
+          "g115_move_targets_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认郭图逢纪和张郃作为移牌双方",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g115_north_selected_right_border",
+        "g115_self_selected_left_border",
+        "g115_move_targets_prompt"
+      ]
+    },
+    {
+      "label": "点击张郃一侧的♠A闪电，保留古锭刀",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.7666666666666667,
+        0.5787037037037037
+      ],
+      "expect": [
+        "g115_field_card_countdown",
+        "g115_field_upper_empty",
+        "g115_field_lower_full"
+      ],
+      "expect_any": [
+        [
+          "g115_move_panel_disabled",
+          "g115_own_lightning"
+        ]
+      ],
+      "skip_if": [
+        "g115_field_card_countdown",
+        "g115_field_upper_full",
+        "g115_native_field_confirm"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认闪电已移到郭图逢纪的判定区",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.5,
+        0.7601851851851852
+      ],
+      "expect": [
+        "g115_field_card_countdown",
+        "g115_field_upper_full",
+        "g115_native_field_confirm"
+      ],
+      "expect_any": [
+        [
+          "g115_move_panel_confirm",
+          "g115_north_lightning"
+        ]
+      ]
+    },
+    {
+      "label": "♠9酒触发闪电后，取消郭图逢纪求桃",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g115_north_dying_response"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g115_guotu_dying_prompt"
+        ]
+      ],
+      "skip_if": [
+        "g115_guotu_dead"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g115_collateral_spadeq_raised",
+    "g115_collateral_spadeq_ready",
+    "g115_peach_diamondq_raised",
+    "g115_peach_diamondq_ready",
+    "g115_thunder_spade4_raised",
+    "g115_thunder_spade4_ready"
+  ]
+}

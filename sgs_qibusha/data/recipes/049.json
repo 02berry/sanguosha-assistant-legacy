@@ -1,0 +1,1038 @@
+{
+  "stage": 49,
+  "title": "出水芙蓉",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1wpXHBaE1m/?p=9",
+  "locators": {
+    "g49_anda_prompt": {
+      "region": [
+        0.2703125,
+        0.7101851851851851,
+        0.7166666666666667,
+        0.7314814814814815
+      ],
+      "template": "ui/stage49/anda_prompt.png",
+      "max_distance": 0.113
+    },
+    "g49_barbarian_club7_raised": {
+      "hand_template": "ui/stage49/barbarian_club7_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_barbarian_club7_ready": {
+      "hand_template": "ui/stage49/barbarian_club7_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_double_spade2_raised": {
+      "hand_template": "ui/stage49/double_spade2_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_double_spade2_ready": {
+      "hand_template": "ui/stage49/double_spade2_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_double_swords_trigger": {
+      "region": [
+        0.2625,
+        0.7101851851851851,
+        0.5796875,
+        0.7324074074074074
+      ],
+      "template": "ui/stage49/double_swords_trigger.png",
+      "max_distance": 0.111
+    },
+    "g49_draw_heart7_raised": {
+      "hand_template": "ui/stage49/draw_heart7_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_draw_heart7_ready": {
+      "hand_template": "ui/stage49/draw_heart7_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_duel_club_a_raised": {
+      "hand_template": "ui/stage49/duel_club_a_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_duel_club_a_ready": {
+      "hand_template": "ui/stage49/duel_club_a_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_fire_heart2_raised": {
+      "hand_template": "ui/stage49/fire_heart2_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_fire_heart2_raised_native_0231": {
+      "region": [
+        0.43125,
+        0.7425925925925926,
+        0.5223958333333333,
+        0.8212962962962963
+      ],
+      "template": "ui/stage49/g49_fire_heart2_raised_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g49_fire_heart2_ready": {
+      "hand_template": "ui/stage49/fire_heart2_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_fire_heart3_raised": {
+      "hand_template": "ui/stage49/fire_heart3_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_fire_heart3_ready": {
+      "hand_template": "ui/stage49/fire_heart3_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_judged_bagua_club2": {
+      "region": [
+        0.475,
+        0.2675925925925926,
+        0.5651041666666666,
+        0.3287037037037037
+      ],
+      "template": "ui/stage49/judged_bagua_club2.png",
+      "max_distance": 0.058
+    },
+    "g49_judged_barbarian_club7": {
+      "region": [
+        0.475,
+        0.2675925925925926,
+        0.5651041666666666,
+        0.3287037037037037
+      ],
+      "template": "ui/stage49/judged_barbarian_club7.png",
+      "max_distance": 0.058
+    },
+    "g49_judged_double_spade2": {
+      "region": [
+        0.475,
+        0.2675925925925926,
+        0.5651041666666666,
+        0.3287037037037037
+      ],
+      "template": "ui/stage49/judged_double_spade2.png",
+      "max_distance": 0.058
+    },
+    "g49_judged_duel_club_a": {
+      "region": [
+        0.475,
+        0.2675925925925926,
+        0.5651041666666666,
+        0.3287037037037037
+      ],
+      "template": "ui/stage49/judged_duel_club_a.png",
+      "max_distance": 0.058
+    },
+    "g49_judged_snatch_spade3": {
+      "region": [
+        0.475,
+        0.2675925925925926,
+        0.5651041666666666,
+        0.3287037037037037
+      ],
+      "template": "ui/stage49/judged_snatch_spade3.png",
+      "max_distance": 0.058
+    },
+    "g49_judged_vine_spade2": {
+      "region": [
+        0.475,
+        0.2675925925925926,
+        0.5651041666666666,
+        0.3287037037037037
+      ],
+      "template": "ui/stage49/judged_vine_spade2.png",
+      "max_distance": 0.058
+    },
+    "g49_lightning_heartq_raised": {
+      "hand_template": "ui/stage49/lightning_heartq_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_lightning_heartq_ready": {
+      "hand_template": "ui/stage49/lightning_heartq_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_luoshen_continue": {
+      "region": [
+        0.4473958333333333,
+        0.5351851851851852,
+        0.5520833333333334,
+        0.5916666666666667
+      ],
+      "template": "ui/stage49/luoshen_continue.png",
+      "max_distance": 0.09
+    },
+    "g49_luoshen_start": {
+      "region": [
+        0.32083333333333336,
+        0.7101851851851851,
+        0.6796875,
+        0.7324074074074074
+      ],
+      "template": "ui/stage49/luoshen_start.png",
+      "max_distance": 0.11
+    },
+    "g49_luoshen_title": {
+      "region": [
+        0.4635416666666667,
+        0.1712962962962963,
+        0.5458333333333333,
+        0.21666666666666667
+      ],
+      "template": "ui/stage49/luoshen_title.png",
+      "max_distance": 0.088
+    },
+    "g49_pan_dead": {
+      "region": [
+        0.6140625,
+        0.07592592592592592,
+        0.6791666666666667,
+        0.29444444444444445
+      ],
+      "template": "ui/stage49/pan_dead.png",
+      "max_distance": 0.077
+    },
+    "g49_pan_dying": {
+      "region": [
+        0.3328125,
+        0.7111111111111111,
+        0.6515625,
+        0.7314814814814815
+      ],
+      "template": "ui/stage49/pan_dying.png",
+      "max_distance": 0.108
+    },
+    "g49_pan_fire_reveal": {
+      "region": [
+        0.25625,
+        0.7101851851851851,
+        0.7479166666666667,
+        0.7305555555555555
+      ],
+      "template": "ui/stage49/pan_fire_reveal.png",
+      "max_distance": 0.113
+    },
+    "g49_pan_hp_one": {
+      "region": [
+        0.5828125,
+        0.18055555555555555,
+        0.5973958333333333,
+        0.2861111111111111
+      ],
+      "template": "ui/stage49/pan_hp_one.png",
+      "max_distance": 0.086
+    },
+    "g49_pan_identity": {
+      "region": [
+        0.5786458333333333,
+        0.06018518518518518,
+        0.5989583333333334,
+        0.13425925925925927
+      ],
+      "template": "ui/stage49/pan_identity.png",
+      "max_distance": 0.097
+    },
+    "g49_pan_one_hand": {
+      "region": [
+        0.5817708333333333,
+        0.2962962962962963,
+        0.6020833333333333,
+        0.3314814814814815
+      ],
+      "template": "ui/stage49/pan_one_hand.png",
+      "max_distance": 0.11
+    },
+    "g49_pan_selected": {
+      "region": [
+        0.5682291666666667,
+        0.1037037037037037,
+        0.5802083333333333,
+        0.25833333333333336
+      ],
+      "selected_glow": 0.072
+    },
+    "g49_pan_unselected": {
+      "region": [
+        0.5682291666666667,
+        0.1037037037037037,
+        0.5802083333333333,
+        0.25833333333333336
+      ],
+      "unselected_glow": 0.072
+    },
+    "g49_shield_equipped_by_pan": {
+      "region": [
+        0.6057291666666667,
+        0.26944444444444443,
+        0.6875,
+        0.2972222222222222
+      ],
+      "template": "ui/stage49/shield_equipped_by_pan.png",
+      "max_distance": 0.094
+    },
+    "g49_slash_club2_raised": {
+      "hand_template": "ui/stage49/slash_club2_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_slash_club2_ready": {
+      "hand_template": "ui/stage49/slash_club2_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_slash_diamond6_raised": {
+      "hand_template": "ui/stage49/slash_diamond6_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_slash_diamond6_ready": {
+      "hand_template": "ui/stage49/slash_diamond6_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_snatch_renwang": {
+      "region": [
+        0.23541666666666666,
+        0.5074074074074074,
+        0.32447916666666665,
+        0.5722222222222222
+      ],
+      "template": "ui/stage49/g49_snatch_renwang_native_0012.png",
+      "max_distance": 0.092
+    },
+    "g49_snatch_spade3_ready": {
+      "hand_template": "ui/stage49/snatch_spade3_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_snatch_title": {
+      "region": [
+        0.4244791666666667,
+        0.15462962962962962,
+        0.5786458333333333,
+        0.20833333333333334
+      ],
+      "template": "ui/stage49/g49_snatch_title_native_0012.png",
+      "max_distance": 0.092
+    },
+    "g49_sword_drawn_d7": {
+      "region": [
+        0.6104166666666667,
+        0.7611111111111111,
+        0.6911458333333333,
+        0.8287037037037037
+      ],
+      "template": "ui/stage49/g49_sword_drawn_d7_native_0026.png",
+      "max_distance": 0.085
+    },
+    "g49_vine_spade2_raised": {
+      "hand_template": "ui/stage49/vine_spade2_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_vine_spade2_ready": {
+      "hand_template": "ui/stage49/vine_spade2_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.065
+    },
+    "g49_wu_dying": {
+      "region": [
+        0.3645833333333333,
+        0.7101851851851851,
+        0.6401041666666667,
+        0.7324074074074074
+      ],
+      "template": "ui/stage49/wu_dying.png",
+      "max_distance": 0.106
+    },
+    "g49_wu_fire_reveal": {
+      "region": [
+        0.32395833333333335,
+        0.7111111111111111,
+        0.6760416666666667,
+        0.7314814814814815
+      ],
+      "template": "ui/stage49/wu_fire_reveal.png",
+      "max_distance": 0.112
+    },
+    "g49_wu_selected": {
+      "region": [
+        0.2828125,
+        0.10277777777777777,
+        0.29583333333333334,
+        0.25833333333333336
+      ],
+      "selected_glow": 0.072
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "s49_anda_cyan": {
+      "region": [
+        0.20364583333333333,
+        0.7138888888888889,
+        0.24791666666666667,
+        0.7462962962962963
+      ],
+      "cyan_text": 0.072
+    },
+    "s49_swords_cyan": {
+      "region": [
+        0.31145833333333334,
+        0.7111111111111111,
+        0.41302083333333334,
+        0.7472222222222222
+      ],
+      "cyan_text": 0.085
+    }
+  },
+  "actions": [
+    {
+      "label": "准备阶段确定发动洛神",
+      "timeout": 23,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g49_luoshen_start"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g49_double_spade2_ready",
+        "g49_duel_club_a_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "洛神判出黑桃2雌雄双股剑，点半屏确定继续",
+      "timeout": 23,
+      "settle": 0.18,
+      "tap": "g49_luoshen_continue",
+      "expect": [
+        "g49_luoshen_continue",
+        "g49_judged_double_spade2"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g49_double_spade2_ready",
+        "g49_duel_club_a_ready"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g49_luoshen_title"
+      ]
+    },
+    {
+      "label": "洛神判出黑桃2藤甲，点半屏确定继续",
+      "timeout": 23,
+      "settle": 0.18,
+      "tap": "g49_luoshen_continue",
+      "expect": [
+        "g49_luoshen_continue",
+        "g49_judged_vine_spade2"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g49_double_spade2_ready",
+        "g49_duel_club_a_ready"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g49_luoshen_title"
+      ]
+    },
+    {
+      "label": "洛神判出梅花2八卦阵，点半屏确定继续",
+      "timeout": 23,
+      "settle": 0.18,
+      "tap": "g49_luoshen_continue",
+      "expect": [
+        "g49_luoshen_continue",
+        "g49_judged_bagua_club2"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g49_double_spade2_ready",
+        "g49_duel_club_a_ready"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g49_luoshen_title"
+      ]
+    },
+    {
+      "label": "洛神判出梅花7南蛮入侵，点半屏确定继续",
+      "timeout": 23,
+      "settle": 0.18,
+      "tap": "g49_luoshen_continue",
+      "expect": [
+        "g49_luoshen_continue",
+        "g49_judged_barbarian_club7"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g49_double_spade2_ready",
+        "g49_duel_club_a_ready"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g49_luoshen_title"
+      ]
+    },
+    {
+      "label": "洛神判出梅花A决斗，点半屏确定继续",
+      "timeout": 23,
+      "settle": 0.18,
+      "tap": "g49_luoshen_continue",
+      "expect": [
+        "g49_luoshen_continue",
+        "g49_judged_duel_club_a"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g49_double_spade2_ready",
+        "g49_duel_club_a_ready"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g49_luoshen_title"
+      ]
+    },
+    {
+      "label": "洛神判出黑桃3顺手牵羊，点半屏确定继续",
+      "timeout": 23,
+      "settle": 0.18,
+      "tap": "g49_luoshen_continue",
+      "expect": [
+        "g49_luoshen_continue",
+        "g49_judged_snatch_spade3"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g49_double_spade2_ready",
+        "g49_duel_club_a_ready"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g49_luoshen_title"
+      ]
+    },
+    {
+      "label": "选择黑桃2雌雄双股剑",
+      "timeout": 23,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 1,
+        "count": 8
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g49_double_spade2_ready"
+      ]
+    },
+    {
+      "label": "确认装备雌雄双股剑",
+      "timeout": 23,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g49_double_spade2_raised"
+      ]
+    },
+    {
+      "label": "把黑桃3顺手牵羊拖向右上界潘璋马忠",
+      "timeout": 23,
+      "settle": 0.18,
+      "swipe": {
+        "end": [
+          0.6432291666666666,
+          0.1574074074074074
+        ],
+        "milliseconds": 240,
+        "hand_slot": {
+          "slot": 5,
+          "count": 7
+        }
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g49_snatch_spade3_ready",
+        "g49_shield_equipped_by_pan",
+        "g49_pan_identity"
+      ]
+    },
+    {
+      "label": "点击界潘璋马忠装备区的梅花2仁王盾",
+      "timeout": 23,
+      "settle": 0.18,
+      "tap": [
+        0.275,
+        0.6175925925925926
+      ],
+      "expect": [
+        "g49_snatch_title"
+      ],
+      "auxiliary": [
+        "g49_snatch_renwang"
+      ]
+    },
+    {
+      "label": "选择梅花2普通杀",
+      "timeout": 23,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 6,
+        "count": 7
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g49_slash_club2_ready"
+      ]
+    },
+    {
+      "label": "点击右上界潘璋马忠，把他设为梅花2杀目标",
+      "timeout": 23,
+      "settle": 0.18,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g49_pan_unselected"
+      ],
+      "auxiliary": [
+        "g49_slash_club2_raised",
+        "g49_pan_identity"
+      ]
+    },
+    {
+      "label": "核对橙框后确认梅花2杀",
+      "timeout": 23,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g49_pan_selected"
+      ],
+      "auxiliary": [
+        "g49_slash_club2_raised"
+      ]
+    },
+    {
+      "label": "确认发动雌雄双股剑技能",
+      "timeout": 23,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s49_swords_cyan"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g49_fire_heart2_ready",
+        "g49_pan_one_hand",
+        "g49_sword_drawn_d7"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g49_double_swords_trigger"
+      ]
+    },
+    {
+      "label": "选择红桃2火攻",
+      "timeout": 23,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 5,
+        "count": 7
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g49_fire_heart2_ready"
+      ]
+    },
+    {
+      "label": "把红桃2火攻指定给右上界潘璋马忠",
+      "timeout": 23,
+      "settle": 0.18,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g49_pan_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g49_fire_heart2_raised_native_0231",
+          "g49_pan_identity",
+          "g49_pan_unselected"
+        ]
+      ],
+      "auxiliary": [
+        "g49_fire_heart2_raised",
+        "g49_pan_identity"
+      ]
+    },
+    {
+      "label": "确认向界潘璋马忠使用红桃2火攻",
+      "timeout": 23,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g49_pan_selected"
+      ],
+      "auxiliary": [
+        "g49_fire_heart2_raised"
+      ]
+    },
+    {
+      "label": "选黑桃2藤甲作为火攻弃牌",
+      "timeout": 23,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 1,
+        "count": 6
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g49_pan_fire_reveal",
+        "g49_vine_spade2_ready"
+      ]
+    },
+    {
+      "label": "确定弃黑桃2藤甲，引燃界潘璋马忠并连环传伤至吴珂",
+      "timeout": 23,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g49_pan_fire_reveal",
+        "g49_vine_spade2_raised"
+      ]
+    },
+    {
+      "label": "选择红桃7无中生有",
+      "timeout": 23,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 5,
+        "count": 5
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g49_draw_heart7_ready"
+      ]
+    },
+    {
+      "label": "确认无中生有",
+      "timeout": 23,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g49_draw_heart7_raised"
+      ]
+    },
+    {
+      "label": "选择梅花A决斗",
+      "timeout": 23,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 3,
+        "count": 6
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g49_duel_club_a_ready"
+      ]
+    },
+    {
+      "label": "把梅花A决斗指定给右上界潘璋马忠",
+      "timeout": 23,
+      "settle": 0.18,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g49_pan_unselected"
+      ],
+      "auxiliary": [
+        "g49_duel_club_a_raised",
+        "g49_pan_identity"
+      ]
+    },
+    {
+      "label": "确认对界潘璋马忠使用梅花A决斗",
+      "timeout": 23,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g49_pan_selected"
+      ],
+      "auxiliary": [
+        "g49_duel_club_a_raised"
+      ]
+    },
+    {
+      "label": "选择梅花7南蛮入侵",
+      "timeout": 23,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 2,
+        "count": 5
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g49_pan_hp_one",
+        "g49_barbarian_club7_ready"
+      ]
+    },
+    {
+      "label": "确认梅花7南蛮入侵",
+      "timeout": 23,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g49_barbarian_club7_raised"
+      ]
+    },
+    {
+      "label": "谙达先选方块6杀",
+      "timeout": 23,
+      "settle": 0.08,
+      "hand_slot": {
+        "slot": 3,
+        "count": 4
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "s49_anda_cyan"
+      ],
+      "auxiliary": [
+        "g49_anda_prompt",
+        "g49_slash_diamond6_ready"
+      ]
+    },
+    {
+      "label": "谙达再选梅花3过河拆桥",
+      "timeout": 23,
+      "settle": 0.08,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "s49_anda_cyan"
+      ],
+      "auxiliary": [
+        "g49_anda_prompt",
+        "g49_slash_diamond6_raised"
+      ]
+    },
+    {
+      "label": "确定交给界潘璋马忠方块6杀和梅花3过河拆桥",
+      "timeout": 23,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g49_anda_prompt"
+      ]
+    },
+    {
+      "label": "界潘璋马忠求桃，按红条取消",
+      "timeout": 23,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g49_fire_heart3_ready"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first",
+      "auxiliary": [
+        "g49_pan_dying"
+      ]
+    },
+    {
+      "label": "选择击杀奖励中的红桃3火攻",
+      "timeout": 23,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 5,
+        "count": 5
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g49_pan_dead",
+        "g49_fire_heart3_ready"
+      ]
+    },
+    {
+      "label": "确认对自动选中的吴珂用红桃3火攻",
+      "timeout": 23,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g49_pan_dead",
+        "g49_fire_heart3_raised",
+        "g49_wu_selected"
+      ]
+    },
+    {
+      "label": "选红桃Q闪电作为火攻弃牌",
+      "timeout": 23,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g49_lightning_heartq_raised"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g49_wu_fire_reveal",
+        "g49_lightning_heartq_ready"
+      ]
+    },
+    {
+      "label": "确认弃红桃Q闪电，引燃吴珂",
+      "timeout": 23,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g49_wu_fire_reveal",
+        "g49_lightning_heartq_raised"
+      ]
+    },
+    {
+      "label": "吴珂求桃，按红条取消",
+      "timeout": 23,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first",
+      "auxiliary": [
+        "g49_wu_dying",
+        "g49_pan_dead"
+      ]
+    }
+  ],
+  "status": "replay_ready"
+}

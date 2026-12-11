@@ -1,0 +1,176 @@
+{
+  "stage": 176,
+  "source": "https://www.bilibili.com/video/BV1YUX5BhEDs/?p=6",
+  "stage_name": "游说刘璋",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "简雍",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "发动巧说指定正上刘璋。选♦5贯石斧与他拼点，赢过♦2闪后确认纵适，拿到对方的♦2闪。",
+      "source_seconds": [
+        1,
+        9
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "巧说",
+          "evidence": "发动巧说指定正上刘璋"
+        },
+        {
+          "op": "select_target",
+          "value": "正上刘璋",
+          "evidence": "指定正上刘璋"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦5贯石斧"
+            ],
+            "instruction": "选♦5贯石斧与他拼点"
+          },
+          "evidence": "选♦5贯石斧与他拼点"
+        },
+        {
+          "op": "confirm",
+          "value": "确认纵适",
+          "evidence": "赢过♦2闪后确认纵适",
+          "when": "赢过♦2闪"
+        }
+      ],
+      "postcondition": "拿到对方的♦2闪"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "使用♥3五谷丰登。巧说出现变更目标提示时，选刘璋并确定，把他移出五谷的目标。领取五谷翻出的♠A决斗。",
+      "source_seconds": [
+        9,
+        13
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥3五谷丰登",
+            "intent": "使用",
+            "instruction": "使用♥3五谷丰登"
+          },
+          "evidence": "使用♥3五谷丰登"
+        },
+        {
+          "op": "choose_option",
+          "value": "选刘璋",
+          "evidence": "选刘璋",
+          "when": "巧说出现变更目标提示时"
+        },
+        {
+          "op": "confirm",
+          "value": "并确定",
+          "evidence": "选刘璋并确定"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "把他移出五谷的目标",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "领取五谷翻出的♠A决斗",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♥2火攻指定刘璋。他展示仅剩的♦2闪时，弃自己手里的♦2闪并确认火伤。",
+      "source_seconds": [
+        13,
+        17
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻指定刘璋",
+            "target": "刘璋"
+          },
+          "evidence": "用♥2火攻指定刘璋"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃自己手里的♦2闪并确认火伤",
+            "cards": [
+              "♦2闪"
+            ]
+          },
+          "evidence": "弃自己手里的♦2闪并确认火伤"
+        }
+      ],
+      "postcondition": "他展示仅剩的♦2闪时"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "依次用♣A决斗、♠A决斗打刘璋。刘璋濒死时取消求桃，等待通关。",
+      "source_seconds": [
+        16,
+        27
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣A决斗",
+            "intent": "用",
+            "instruction": "依次用♣A决斗、♠A决斗打刘璋",
+            "cards": [
+              "♣A决斗",
+              "♠A决斗"
+            ],
+            "literal_order": true,
+            "target": "刘璋"
+          },
+          "evidence": "依次用♣A决斗、♠A决斗打刘璋"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A决斗",
+            "intent": "用",
+            "instruction": "依次用♣A决斗、♠A决斗打刘璋",
+            "cards": [
+              "♣A决斗",
+              "♠A决斗"
+            ],
+            "literal_order": true,
+            "target": "刘璋"
+          },
+          "evidence": "依次用♣A决斗、♠A决斗打刘璋"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "刘璋濒死时取消求桃",
+          "when": "刘璋濒死"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

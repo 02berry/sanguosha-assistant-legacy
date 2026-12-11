@@ -1,0 +1,951 @@
+{
+  "stage": 395,
+  "title": "余音袅袅",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=195",
+  "locators": {
+    "g395_borrow_two_targets": {
+      "region": [
+        0.215625,
+        0.7083333333333334,
+        0.78125,
+        0.7444444444444445
+      ],
+      "template": "ui/stage395/g395_borrow_two_targets.png",
+      "max_distance": 0.087
+    },
+    "g395_cancel_terminal_sunce_peach": {
+      "region": [
+        0.61875,
+        0.6277777777777778,
+        0.7328125,
+        0.6953703703703704
+      ],
+      "template": "ui/stage395/g395_cancel_terminal_sunce_peach.png",
+      "max_distance": 0.09
+    },
+    "g395_chain_targets": {
+      "region": [
+        0.215625,
+        0.7083333333333334,
+        0.78125,
+        0.7444444444444445
+      ],
+      "template": "ui/stage395/g395_chain_targets.png",
+      "max_distance": 0.087
+    },
+    "g395_choose_club_q_borrow_hand": {
+      "region": [
+        0.3692708333333333,
+        0.7648148148148148,
+        0.4479166666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage395/g395_choose_club_q_borrow_hand_source.png",
+      "max_distance": 0.085
+    },
+    "g395_club_j_chain_one_target": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage395/g395_club_j_chain_one_target_source.png",
+      "max_distance": 0.085
+    },
+    "g395_club_j_chain_ready_to_select_targets": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage395/g395_club_j_chain_ready_to_select_targets_source.png",
+      "max_distance": 0.085
+    },
+    "g395_club_q_borrow_target_stage": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage395/g395_club_q_borrow_target_stage_source.png",
+      "max_distance": 0.085
+    },
+    "g395_confirm_yinhui_target": {
+      "region": [
+        0.38697916666666665,
+        0.6305555555555555,
+        0.55,
+        0.6953703703703704
+      ],
+      "template": "ui/stage395/g395_confirm_yinhui_target.png",
+      "max_distance": 0.09
+    },
+    "g395_daqiao_chain_selected_first": {
+      "region": [
+        0.42239583333333336,
+        0.041666666666666664,
+        0.4354166666666667,
+        0.3148148148148148
+      ],
+      "template": "ui/stage395/g395_daqiao_chain_selected_first.png",
+      "max_distance": 0.064
+    },
+    "g395_daqiao_defeated": {
+      "region": [
+        0.42239583333333336,
+        0.041666666666666664,
+        0.5484375,
+        0.30462962962962964
+      ],
+      "template": "ui/stage395/g395_daqiao_defeated.png",
+      "max_distance": 0.13
+    },
+    "g395_official_club_q_borrow_4": {
+      "region": [
+        0.37083333333333335,
+        0.7601851851851852,
+        0.4609375,
+        0.8388888888888889
+      ],
+      "template": "ui/stage395/g395_official_club_q_borrow_4.png",
+      "max_distance": 0.08
+    },
+    "g395_official_club_q_borrow_table": {
+      "region": [
+        0.46197916666666666,
+        0.39814814814814814,
+        0.5364583333333334,
+        0.45925925925925926
+      ],
+      "template": "ui/stage395/g395_official_club_q_borrow_table.png",
+      "max_distance": 0.08
+    },
+    "g395_official_daqiao_glow": {
+      "region": [
+        0.4078125,
+        0.3148148148148148,
+        0.5510416666666667,
+        0.3509259259259259
+      ],
+      "selected_glow": 0.11
+    },
+    "g395_official_daqiao_rescue": {
+      "region": [
+        0.4588541666666667,
+        0.11018518518518519,
+        0.4953125,
+        0.262037037037037
+      ],
+      "template": "ui/stage395/g395_official_daqiao_rescue.png",
+      "max_distance": 0.08
+    },
+    "g395_official_diamond_a_duel_1": {
+      "region": [
+        0.07604166666666666,
+        0.7601851851851852,
+        0.16510416666666666,
+        0.837037037037037
+      ],
+      "template": "ui/stage395/g395_official_diamond_a_duel_1.png",
+      "max_distance": 0.08
+    },
+    "g395_official_heyun_panel_title": {
+      "region": [
+        0.4401041666666667,
+        0.09722222222222222,
+        0.5630208333333333,
+        0.17407407407407408
+      ],
+      "template": "ui/stage395/g395_official_heyun_panel_title.png",
+      "max_distance": 0.08
+    },
+    "g395_official_heyun_ready": {
+      "region": [
+        0.7755208333333333,
+        0.8435185185185186,
+        0.8364583333333333,
+        0.8981481481481481
+      ],
+      "template": "ui/stage395/g395_official_heyun_ready.png",
+      "max_distance": 0.08
+    },
+    "g395_official_heyun_self_glow": {
+      "region": [
+        0.8630208333333333,
+        0.9611111111111111,
+        0.9994791666666667,
+        0.9972222222222222
+      ],
+      "selected_glow": 0.07
+    },
+    "g395_official_left_zhouyu_glow": {
+      "region": [
+        0.034895833333333334,
+        0.5055555555555555,
+        0.1875,
+        0.5472222222222223
+      ],
+      "selected_glow": 0.11
+    },
+    "g395_official_spade2_sword_6": {
+      "region": [
+        0.5661458333333333,
+        0.7601851851851852,
+        0.6552083333333333,
+        0.8388888888888889
+      ],
+      "template": "ui/stage395/g395_official_spade2_sword_6.png",
+      "max_distance": 0.08
+    },
+    "g395_official_spade4_thunder_4": {
+      "region": [
+        0.37135416666666665,
+        0.7601851851851852,
+        0.45989583333333334,
+        0.8388888888888889
+      ],
+      "template": "ui/stage395/g395_official_spade4_thunder_4.png",
+      "max_distance": 0.08
+    },
+    "g395_official_spade4_thunder_table": {
+      "region": [
+        0.4625,
+        0.39814814814814814,
+        0.5359375,
+        0.45925925925925926
+      ],
+      "template": "ui/stage395/g395_official_spade4_thunder_table.png",
+      "max_distance": 0.08
+    },
+    "g395_official_spade_j_chain_4": {
+      "region": [
+        0.37083333333333335,
+        0.7601851851851852,
+        0.4609375,
+        0.8388888888888889
+      ],
+      "template": "ui/stage395/g395_official_spade_j_chain_4.png",
+      "max_distance": 0.08
+    },
+    "g395_official_sunce_club_q_on_table": {
+      "region": [
+        0.503125,
+        0.39814814814814814,
+        0.5770833333333333,
+        0.46296296296296297
+      ],
+      "template": "ui/stage395/g395_official_sunce_club_q_on_table.png",
+      "max_distance": 0.08
+    },
+    "g395_official_sunce_glow": {
+      "region": [
+        0.5729166666666666,
+        0.3148148148148148,
+        0.7161458333333334,
+        0.3509259259259259
+      ],
+      "selected_glow": 0.11
+    },
+    "g395_official_sunce_one_yeyan_label": {
+      "region": [
+        0.5666666666666667,
+        0.5203703703703704,
+        0.6515625,
+        0.5703703703703704
+      ],
+      "template": "ui/stage395/g395_official_sunce_one_yeyan_label.png",
+      "max_distance": 0.08
+    },
+    "g395_official_sunce_rescue": {
+      "region": [
+        0.6255208333333333,
+        0.11018518518518519,
+        0.6604166666666667,
+        0.2611111111111111
+      ],
+      "template": "ui/stage395/g395_official_sunce_rescue.png",
+      "max_distance": 0.08
+    },
+    "g395_official_yeyan_right_option": {
+      "region": [
+        0.5723958333333333,
+        0.3388888888888889,
+        0.6739583333333333,
+        0.3824074074074074
+      ],
+      "template": "ui/stage395/g395_official_yeyan_right_option.png",
+      "max_distance": 0.08
+    },
+    "g395_official_yeyan_skill_ready": {
+      "region": [
+        0.7640625,
+        0.7453703703703703,
+        0.8473958333333333,
+        0.8157407407407408
+      ],
+      "template": "ui/stage395/g395_official_yeyan_skill_ready.png",
+      "max_distance": 0.08
+    },
+    "g395_official_yeyan_two_recipients_one_each": {
+      "region": [
+        0.4609375,
+        0.5231481481481481,
+        0.6494791666666667,
+        0.5648148148148148
+      ],
+      "template": "ui/stage395/g395_official_yeyan_two_recipients_one_each.png",
+      "max_distance": 0.08
+    },
+    "g395_official_zhouyu_uses_slash": {
+      "region": [
+        0.09427083333333333,
+        0.30277777777777776,
+        0.12447916666666667,
+        0.44351851851851853
+      ],
+      "template": "ui/stage395/g395_official_zhouyu_uses_slash.png",
+      "max_distance": 0.08
+    },
+    "g395_second_fire_token": {
+      "region": [
+        0.46458333333333335,
+        0.37777777777777777,
+        0.5380208333333333,
+        0.5361111111111111
+      ],
+      "template": "ui/stage395/g395_second_fire_token.png",
+      "max_distance": 0.09
+    },
+    "g395_shared_diamond_a_duel_table": {
+      "region": [
+        0.46197916666666666,
+        0.39814814814814814,
+        0.5359375,
+        0.4583333333333333
+      ],
+      "template": "ui/stage393/g393_official_lumeng_diamond_a_duel_table.png",
+      "max_distance": 0.08
+    },
+    "g395_shared_heyun_active": {
+      "region": [
+        0.7598958333333333,
+        0.8231481481481482,
+        0.8572916666666667,
+        0.9120370370370371
+      ],
+      "template": "ui/stage394/g394_official_heyun_active.png",
+      "max_distance": 0.08
+    },
+    "g395_shared_recast_active": {
+      "region": [
+        0.228125,
+        0.6231481481481481,
+        0.2942708333333333,
+        0.6925925925925925
+      ],
+      "template": "ui/stage389/g389_official_chain_recast.png",
+      "max_distance": 0.08
+    },
+    "g395_shared_skill_panel_confirm": {
+      "region": [
+        0.4239583333333333,
+        0.75,
+        0.5770833333333333,
+        0.8203703703703704
+      ],
+      "template": "ui/stage394/g394_official_yinhui_confirm_ready.png",
+      "max_distance": 0.08
+    },
+    "g395_third_fire_token": {
+      "region": [
+        0.5671875,
+        0.37777777777777777,
+        0.6390625,
+        0.5342592592592592
+      ],
+      "template": "ui/stage395/g395_third_fire_token.png",
+      "max_distance": 0.09
+    },
+    "g395_yeyan_title": {
+      "region": [
+        0.46458333333333335,
+        0.26851851851851855,
+        0.5671875,
+        0.3435185185185185
+      ],
+      "template": "ui/stage395/g395_yeyan_title.png",
+      "max_distance": 0.09
+    },
+    "g395_yinhui_target_prompt": {
+      "region": [
+        0.215625,
+        0.7083333333333334,
+        0.78125,
+        0.7444444444444445
+      ],
+      "template": "ui/stage395/g395_yinhui_target_prompt.png",
+      "max_distance": 0.087
+    },
+    "g395_yinhui_target_prompt_pilot0555": {
+      "region": [
+        0.31614583333333335,
+        0.7185185185185186,
+        0.68125,
+        0.7444444444444445
+      ],
+      "template": "ui/stage395/g395_yinhui_target_prompt_pilot0555.png",
+      "max_distance": 0.084
+    },
+    "g395_yinhui_target_prompt_step2_0231": {
+      "region": [
+        0.3145833333333333,
+        0.7175925925925926,
+        0.6791666666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage395/g395_yinhui_target_prompt_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g395_zhou_yu_borrow_lender": {
+      "region": [
+        0.0109375,
+        0.20555555555555555,
+        0.023958333333333335,
+        0.47129629629629627
+      ],
+      "template": "ui/stage395/g395_zhou_yu_borrow_lender.png",
+      "max_distance": 0.064
+    },
+    "g395_zhou_yu_yinhui_selected_pilot0555": {
+      "region": [
+        0.0390625,
+        0.4981481481481482,
+        0.1859375,
+        0.562037037037037
+      ],
+      "template": "ui/stage395/g395_zhou_yu_yinhui_selected_pilot0555.png",
+      "max_distance": 0.084
+    },
+    "g395_zhouyu_native_left_step2_0231": {
+      "region": [
+        0.04635416666666667,
+        0.22314814814814815,
+        0.175,
+        0.4648148148148148
+      ],
+      "template": "ui/stage395/g395_zhouyu_native_left_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "音洄提示点最左队友神周瑜",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.07552083333333333,
+        0.3435185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g395_yinhui_target_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g395_yinhui_target_prompt_step2_0231",
+          "g395_zhouyu_native_left_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "确定音洄目标是神周瑜",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g395_official_left_zhouyu_glow"
+      ],
+      "expect_any": [
+        [
+          "g395_yinhui_target_prompt_pilot0555",
+          "g395_zhou_yu_yinhui_selected_pilot0555",
+          "g395_confirm_yinhui_target",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "音洄能力选项点右侧业炎",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.625,
+        0.41388888888888886
+      ],
+      "expect": [
+        "g395_official_yeyan_right_option"
+      ],
+      "skip_if": [
+        [
+          "g395_official_yeyan_skill_ready",
+          "battle_idle"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对右项业炎选中后点弹窗确认",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.5,
+        0.7870370370370371
+      ],
+      "expect": [
+        "g395_shared_skill_panel_confirm"
+      ],
+      "skip_if": [
+        [
+          "g395_official_yeyan_skill_ready",
+          "battle_idle"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点第四槽黑桃J铁索连环",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4140625,
+        0.8712962962962963
+      ],
+      "expect": [
+        "g395_official_spade_j_chain_4"
+      ]
+    },
+    {
+      "label": "点上方偏左界大乔",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.48385416666666664,
+        0.14814814814814814
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g395_club_j_chain_ready_to_select_targets",
+        "g395_chain_targets"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g395_shared_recast_active"
+        ]
+      ]
+    },
+    {
+      "label": "点右上界孙策",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6729166666666667,
+        0.1638888888888889
+      ],
+      "expect": [
+        "g395_club_j_chain_one_target",
+        "g395_daqiao_chain_selected_first"
+      ],
+      "expect_any": [
+        [
+          "g395_official_daqiao_glow"
+        ]
+      ]
+    },
+    {
+      "label": "核对界大乔和界孙策后确定铁索",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g395_official_daqiao_glow",
+        "g395_official_sunce_glow",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "点右下业炎打开火伤分配",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.8057291666666667,
+        0.7787037037037037
+      ],
+      "expect": [
+        "battle_idle",
+        "g395_official_yeyan_skill_ready"
+      ],
+      "skip_if": [
+        [
+          "g395_yeyan_title",
+          "g395_third_fire_token"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "拖最右火焰×1到右上界孙策",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.6041666666666666,
+          0.46111111111111114
+        ],
+        "end": [
+          0.6729166666666667,
+          0.1638888888888889
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g395_third_fire_token",
+        "g395_yeyan_title"
+      ]
+    },
+    {
+      "label": "拖中间火焰×1到上方界大乔",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": [
+          0.4984375,
+          0.46111111111111114
+        ],
+        "end": [
+          0.48385416666666664,
+          0.14814814814814814
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g395_second_fire_token",
+        "g395_official_sunce_one_yeyan_label"
+      ]
+    },
+    {
+      "label": "界大乔和界孙策均分到1点后确认业炎",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.5,
+        0.6083333333333333
+      ],
+      "expect": [
+        "g395_official_yeyan_two_recipients_one_each"
+      ]
+    },
+    {
+      "label": "界大乔求桃时取消",
+      "timeout": 28,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g395_official_daqiao_rescue",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "大乔阵亡后发动合韵",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.8057291666666667,
+        0.8675925925925926
+      ],
+      "expect": [
+        "battle_idle",
+        "g395_official_heyun_ready"
+      ]
+    },
+    {
+      "label": "选择右下小乔自己",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.925,
+        0.8268518518518518
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g395_shared_heyun_active"
+      ]
+    },
+    {
+      "label": "确认合韵增益给自己",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g395_official_heyun_self_glow"
+      ]
+    },
+    {
+      "label": "合韵三选一，选最右业炎",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.7515625,
+        0.4166666666666667
+      ],
+      "expect": [
+        "g395_official_heyun_panel_title"
+      ]
+    },
+    {
+      "label": "确认失去业炎，摸两张牌",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.5,
+        0.7870370370370371
+      ],
+      "expect": [
+        "g395_shared_skill_panel_confirm"
+      ]
+    },
+    {
+      "label": "点第四槽梅花Q借刀杀人",
+      "timeout": 22,
+      "settle": 0,
+      "tap": [
+        0.41458333333333336,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g395_daqiao_defeated",
+        "g395_choose_club_q_borrow_hand"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g395_official_club_q_borrow_4"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g395_club_q_borrow_target_stage",
+          "g395_borrow_two_targets"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "借刀先选最左持刀神周瑜",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.07552083333333333,
+        0.3435185185185185
+      ],
+      "expect": [
+        "g395_official_zhouyu_uses_slash"
+      ]
+    },
+    {
+      "label": "借刀再选右上界孙策",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6729166666666667,
+        0.1638888888888889
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g395_borrow_two_targets",
+        "g395_zhou_yu_borrow_lender"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g395_official_left_zhouyu_glow"
+        ]
+      ]
+    },
+    {
+      "label": "核对神周瑜和界孙策后确定借刀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "取消借刀的无懈响应，保留梅花K无懈",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g395_official_club_q_borrow_table",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "点第六槽黑桃2雌雄双股剑",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6114583333333333,
+        0.8722222222222222
+      ],
+      "expect": [
+        "g395_official_spade2_sword_6"
+      ]
+    },
+    {
+      "label": "确认装备雌雄双股剑",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "第四槽黑桃4雷杀直接拖给右上界孙策",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": [
+          0.41510416666666666,
+          0.8703703703703703
+        ],
+        "end": [
+          0.6442708333333333,
+          0.16574074074074074
+        ],
+        "milliseconds": 270
+      },
+      "expect": [
+        "g395_official_spade4_thunder_4"
+      ]
+    },
+    {
+      "label": "确定发动雌雄双股剑",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g395_official_spade4_thunder_table",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "首槽方块A决斗直接拖给右上界孙策",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": [
+          0.11770833333333333,
+          0.8703703703703703
+        ],
+        "end": [
+          0.6442708333333333,
+          0.16574074074074074
+        ],
+        "milliseconds": 270
+      },
+      "expect": [
+        "g395_official_diamond_a_duel_1"
+      ]
+    },
+    {
+      "label": "决斗尚将生效时先取消无懈",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g395_shared_diamond_a_duel_table",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "确认用梅花K无懈反制孙策的梅花Q无懈",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g395_official_sunce_club_q_on_table",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "界孙策濒死求桃时取消",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g395_cancel_terminal_sunce_peach",
+      "expect": [
+        "g395_official_sunce_rescue",
+        "g395_cancel_terminal_sunce_peach"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

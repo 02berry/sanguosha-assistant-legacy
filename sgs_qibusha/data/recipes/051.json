@@ -1,0 +1,526 @@
+{
+  "stage": 51,
+  "title": "救死扶伤",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1TjXWB5Esp/?p=1",
+  "locators": {
+    "s51_qingnang_discard_prompt": {
+      "region": [
+        0.4979166666666667,
+        0.7138888888888889,
+        0.7760416666666666,
+        0.7472222222222222
+      ],
+      "template": "ui/stage51/s51_qingnang_discard_prompt_native_2359.png",
+      "max_distance": 0.095
+    },
+    "s51_fa_dying_prompt": {
+      "region": [
+        0.3671875,
+        0.7111111111111111,
+        0.4583333333333333,
+        0.75
+      ],
+      "template": "ui/stage51/s51_fa_dying_prompt.png",
+      "max_distance": 0.053
+    },
+    "s51_fz_reward_text": {
+      "region": [
+        0.25677083333333334,
+        0.6518518518518519,
+        0.3890625,
+        0.7083333333333334
+      ],
+      "template": "ui/stage51/fa_reward_heal_alternative.png",
+      "max_distance": 0.095
+    },
+    "s51_duel_response_prompt": {
+      "region": [
+        0.36822916666666666,
+        0.7157407407407408,
+        0.5072916666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage51/cao_duel_response_native.png",
+      "max_distance": 0.086
+    },
+    "s51_cao_dying_prompt": {
+      "region": [
+        0.36666666666666664,
+        0.7111111111111111,
+        0.45677083333333335,
+        0.7509259259259259
+      ],
+      "template": "ui/stage51/s51_cao_dying_prompt.png",
+      "max_distance": 0.053
+    },
+    "s51_qingnang_button": {
+      "region": [
+        0.775,
+        0.774074074074074,
+        0.8364583333333333,
+        0.8379629629629629
+      ],
+      "template": "ui/stage51/s51_qingnang_button.png",
+      "max_distance": 0.068
+    },
+    "s51_qingnang_discard_lifting": {
+      "region": [
+        0.07447916666666667,
+        0.7601851851851852,
+        0.13541666666666666,
+        0.8185185185185185
+      ],
+      "template": "ui/stage51/s51_qingnang_discard_lifting.png",
+      "max_distance": 0.043
+    },
+    "s51_duel_2nd_slot": {
+      "region": [
+        0.1734375,
+        0.7638888888888888,
+        0.24947916666666667,
+        0.8268518518518518
+      ],
+      "template": "ui/stage51/s51_duel_2nd_slot.png",
+      "max_distance": 0.072
+    },
+    "s51_fa_fallen": {
+      "region": [
+        0.9098958333333333,
+        0.26851851851851855,
+        0.9619791666666667,
+        0.4564814814814815
+      ],
+      "template": "ui/stage51/fa_fallen_stamp_native.png",
+      "max_distance": 0.088
+    },
+    "s51_barbarian_1st_slot": {
+      "region": [
+        0.075,
+        0.762962962962963,
+        0.14947916666666666,
+        0.825
+      ],
+      "template": "ui/stage51/s51_barbarian_1st_slot.png",
+      "max_distance": 0.083
+    },
+    "s51_fz_draw_button": {
+      "region": [
+        0.4552083333333333,
+        0.6481481481481481,
+        0.5463541666666667,
+        0.7185185185185186
+      ],
+      "template": "ui/stage51/s51_fz_draw_button.png",
+      "max_distance": 0.105
+    },
+    "s51_chain_ready": {
+      "hand_template": "ui/stage51/s51_chain_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.062,
+      "face_distance": 0.075
+    },
+    "s51_chain_raised": {
+      "hand_template": "ui/stage51/s51_chain_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.062,
+      "face_distance": 0.075
+    },
+    "s51_qingnang_discard_card_ready": {
+      "hand_template": "ui/stage51/s51_qingnang_discard_card_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.062,
+      "face_distance": 0.075
+    },
+    "s51_qingnang_discard_card_raised": {
+      "hand_template": "ui/stage51/s51_qingnang_discard_card_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.062,
+      "face_distance": 0.075
+    },
+    "s51_fire_ready": {
+      "hand_template": "ui/stage51/s51_fire_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.062,
+      "face_distance": 0.075
+    },
+    "s51_fire_raised": {
+      "hand_template": "ui/stage51/s51_fire_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.062,
+      "face_distance": 0.075
+    },
+    "s51_duel_ready": {
+      "hand_template": "ui/stage51/s51_duel_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.062,
+      "face_distance": 0.075
+    },
+    "s51_duel_raised": {
+      "hand_template": "ui/stage51/s51_duel_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.062,
+      "face_distance": 0.075
+    },
+    "s51_duel_response_card_raised": {
+      "hand_template": "ui/stage51/s51_duel_response_card_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.062,
+      "face_distance": 0.075
+    },
+    "s51_barbarian_ready": {
+      "hand_template": "ui/stage51/s51_barbarian_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.062,
+      "face_distance": 0.075
+    },
+    "s51_barbarian_raised": {
+      "hand_template": "ui/stage51/s51_barbarian_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.062,
+      "face_distance": 0.075
+    },
+    "s51_cao_selected": {
+      "region": [
+        0.3541666666666667,
+        0.3314814814814815,
+        0.38177083333333334,
+        0.35
+      ],
+      "selected_glow": 0.1080188679245283
+    },
+    "s51_cao_unselected": {
+      "region": [
+        0.3541666666666667,
+        0.3314814814814815,
+        0.38177083333333334,
+        0.35
+      ],
+      "unselected_glow": 0.1080188679245283
+    },
+    "s51_cao_portrait": {
+      "region": [
+        0.29375,
+        0.06851851851851852,
+        0.3151041666666667,
+        0.13148148148148148
+      ],
+      "template": "ui/stage51/s51_cao_portrait_native_2353.png",
+      "max_distance": 0.09
+    },
+    "s51_fa_selected": {
+      "region": [
+        0.8921875,
+        0.5268518518518519,
+        0.9213541666666667,
+        0.5453703703703704
+      ],
+      "selected_glow": 0.09375
+    },
+    "s51_fa_unselected": {
+      "region": [
+        0.8921875,
+        0.5268518518518519,
+        0.9213541666666667,
+        0.5453703703703704
+      ],
+      "unselected_glow": 0.09375
+    },
+    "s51_fa_portrait": {
+      "region": [
+        0.8619791666666666,
+        0.25,
+        0.88125,
+        0.3194444444444444
+      ],
+      "template": "ui/stage51/s51_fa_portrait_native_2353.png",
+      "max_distance": 0.09
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "选择♠J铁索连环",
+      "expect": [
+        "battle_idle",
+        "s51_chain_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 15,
+      "tap": "s51_chain_ready"
+    },
+    {
+      "label": "指定曹操",
+      "expect": [
+        "battle_disabled_confirm",
+        "s51_chain_raised",
+        "s51_cao_portrait",
+        "s51_cao_unselected"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": [
+        0.36770833333333336,
+        0.18055555555555555
+      ]
+    },
+    {
+      "label": "指定法正",
+      "expect": [
+        "battle_active_confirm",
+        "s51_chain_raised",
+        "s51_fa_portrait",
+        "s51_cao_selected",
+        "s51_fa_unselected"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": [
+        0.9072916666666667,
+        0.39166666666666666
+      ]
+    },
+    {
+      "label": "确认♠J铁索连环",
+      "expect": [
+        "battle_active_confirm",
+        "s51_chain_raised",
+        "s51_cao_selected",
+        "s51_fa_selected"
+      ],
+      "settle": 1.06,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "发动青囊",
+      "expect": [
+        "battle_idle",
+        "s51_qingnang_button",
+        "s51_duel_2nd_slot"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": "s51_qingnang_button"
+    },
+    {
+      "label": "选♣5雷杀作为青囊弃牌",
+      "expect": [
+        "battle_disabled_confirm",
+        "s51_qingnang_discard_card_ready",
+        "s51_qingnang_discard_prompt"
+      ],
+      "settle": 0.35,
+      "timeout": 14,
+      "tap": "s51_qingnang_discard_card_ready"
+    },
+    {
+      "label": "青囊选定右侧受伤的法正",
+      "expect": [
+        "battle_disabled_confirm",
+        "s51_qingnang_discard_card_raised",
+        "s51_qingnang_discard_prompt",
+        "s51_fa_portrait",
+        "s51_fa_unselected"
+      ],
+      "settle": 0.22,
+      "timeout": 12,
+      "tap": [
+        0.9072916666666667,
+        0.39166666666666666
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "s51_qingnang_discard_lifting",
+          "s51_qingnang_discard_prompt",
+          "s51_fa_portrait",
+          "s51_fa_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "s51_qingnang_discard_card_raised",
+          "s51_qingnang_discard_prompt",
+          "s51_fa_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认以青囊治法正",
+      "expect": [
+        "battle_active_confirm",
+        "s51_qingnang_discard_card_raised",
+        "s51_qingnang_discard_prompt",
+        "s51_fa_selected"
+      ],
+      "settle": 1.3,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择♥4火杀",
+      "expect": [
+        "battle_idle",
+        "s51_fire_ready",
+        "s51_barbarian_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 15,
+      "tap": "s51_fire_ready"
+    },
+    {
+      "label": "确认♥4火杀",
+      "expect": [
+        "battle_active_confirm",
+        "s51_fire_raised",
+        "s51_fa_selected"
+      ],
+      "settle": 0.7,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "法正求桃时取消",
+      "expect": [
+        "battle_disabled_confirm",
+        "s51_fa_dying_prompt",
+        "guide_cancel"
+      ],
+      "settle": 1.15,
+      "timeout": 15,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "s51_fz_draw_button",
+          "s51_fz_reward_text"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "法正阵亡后选中间「摸2张牌」",
+      "expect": [
+        "s51_fz_reward_text",
+        "s51_fz_draw_button"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": "s51_fz_draw_button"
+    },
+    {
+      "label": "选择♦A决斗",
+      "expect": [
+        "battle_idle",
+        "s51_duel_ready",
+        "s51_fa_fallen"
+      ],
+      "settle": 0.35,
+      "timeout": 15,
+      "tap": "s51_duel_ready"
+    },
+    {
+      "label": "确认♦A决斗",
+      "expect": [
+        "battle_active_confirm",
+        "s51_duel_raised",
+        "s51_cao_selected"
+      ],
+      "settle": 0.66,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "响应曹操决斗，确定♥10杀",
+      "expect": [
+        "battle_active_confirm",
+        "s51_duel_response_card_raised",
+        "s51_duel_response_prompt"
+      ],
+      "settle": 1.15,
+      "timeout": 16,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择黑7南蛮入侵",
+      "expect": [
+        "battle_idle",
+        "s51_barbarian_ready",
+        "s51_barbarian_1st_slot",
+        "s51_fa_fallen"
+      ],
+      "settle": 0.35,
+      "timeout": 15,
+      "tap": "s51_barbarian_ready"
+    },
+    {
+      "label": "确认黑7南蛮入侵",
+      "expect": [
+        "battle_active_confirm",
+        "s51_barbarian_raised"
+      ],
+      "settle": 0.64,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "曹操求桃时取消",
+      "expect": [
+        "battle_disabled_confirm",
+        "s51_cao_dying_prompt",
+        "guide_cancel"
+      ],
+      "settle": 1.25,
+      "timeout": 17,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [
+    "s51_duel_response_card_raised",
+    "s51_fire_raised"
+  ]
+}

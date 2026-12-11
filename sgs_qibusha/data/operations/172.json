@@ -1,0 +1,155 @@
+{
+  "stage": 172,
+  "source": "https://www.bilibili.com/video/BV1YUX5BhEDs/?p=2",
+  "stage_name": "驻守新城",
+  "difficulty": "困难",
+  "objective": "一回合内击杀主公",
+  "player": "满宠",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "使用♠K南蛮入侵，等待主公孙权与左上界周泰结算。保留♠7杀、♦K骅骝、♥7无中生有和♥2火攻。",
+      "source_seconds": [
+        1,
+        5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠K南蛮入侵",
+            "intent": "使用",
+            "instruction": "使用♠K南蛮入侵"
+          },
+          "evidence": "使用♠K南蛮入侵"
+        },
+        {
+          "op": "wait",
+          "value": "等待主公孙权与左上界周泰结算",
+          "evidence": "等待主公孙权与左上界周泰结算"
+        }
+      ],
+      "postcondition": "等待主公孙权与左上界周泰结算。保留♠7杀、♦K骅骝、♥7无中生有和♥2火攻"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "发动峻刑，弃手牌♦K骅骝并指定界周泰。等他弃掉♦Q桃。",
+      "source_seconds": [
+        5,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "峻刑",
+          "evidence": "发动峻刑"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃手牌♦K骅骝并指定界周泰",
+            "cards": [
+              "♦K骅骝"
+            ],
+            "zone": "手牌"
+          },
+          "evidence": "弃手牌♦K骅骝并指定界周泰"
+        },
+        {
+          "op": "wait",
+          "value": "等他弃掉♦Q桃",
+          "evidence": "等他弃掉♦Q桃"
+        }
+      ],
+      "postcondition": "等他弃掉♦Q桃"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♠7杀打界周泰。取消其求桃，等右上孙权用桃救界周泰，孙权手牌剩下1张。",
+      "source_seconds": [
+        9,
+        13
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠7杀",
+            "intent": "用",
+            "instruction": "用♠7杀打界周泰",
+            "target": "界周泰"
+          },
+          "evidence": "用♠7杀打界周泰"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其求桃",
+          "evidence": "取消其求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等右上孙权用桃救界周泰",
+          "evidence": "等右上孙权用桃救界周泰"
+        }
+      ],
+      "postcondition": "等右上孙权用桃救界周泰",
+      "unresolved": [
+        {
+          "source_text": "孙权手牌剩下1张",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♥2火攻指定孙权。他展示♥2闪时，弃♥7无中生有并确认。取消孙权濒死求桃，等待通关。",
+      "source_seconds": [
+        13,
+        25
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻指定孙权",
+            "target": "孙权"
+          },
+          "evidence": "用♥2火攻指定孙权"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♥7无中生有",
+            "cards": [
+              "♥7无中生有"
+            ]
+          },
+          "evidence": "弃♥7无中生有"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "弃♥7无中生有并确认"
+        },
+        {
+          "op": "cancel",
+          "value": "取消孙权濒死求桃",
+          "evidence": "取消孙权濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "他展示♥2闪时。等待通关"
+    }
+  ]
+}

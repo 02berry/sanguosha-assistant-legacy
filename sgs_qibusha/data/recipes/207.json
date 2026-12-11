@@ -1,0 +1,723 @@
+{
+  "stage": 207,
+  "title": "石亭奇谋",
+  "source": "https://www.bilibili.com/video/BV1P5XhBfEm7/?p=7",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g207_caoxiu_dying": {
+      "region": [
+        0.3619792,
+        0.712963,
+        0.4109375,
+        0.7472222
+      ],
+      "template": "ui/stage207/caoxiu_dying.png",
+      "max_distance": 0.078
+    },
+    "g207_caoxiu_name": {
+      "region": [
+        0.603125,
+        0.0675926,
+        0.6223958,
+        0.125
+      ],
+      "template": "ui/stage207/caoxiu_name.png",
+      "max_distance": 0.11
+    },
+    "g207_caoxiu_name_live0614d": {
+      "region": [
+        0.5770833333333333,
+        0.02962962962962963,
+        0.7109375,
+        0.32407407407407407
+      ],
+      "template": "ui/stage207/g207_caoxiu_name_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g207_caoxiu_selected": {
+      "region": [
+        0.6197916666666666,
+        0.3296296296296296,
+        0.7135416666666666,
+        0.3509259259259259
+      ],
+      "selected_glow": 0.11
+    },
+    "g207_empty_hand": {
+      "region": [
+        0.0755208,
+        0.7694444,
+        0.1541667,
+        0.8472222
+      ],
+      "template": "ui/stage207/empty_hand.png",
+      "max_distance": 0.075
+    },
+    "g207_fenli_skip_discard": {
+      "region": [
+        0.5510417,
+        0.712963,
+        0.5734375,
+        0.7472222
+      ],
+      "template": "ui/stage207/fenli_skip_discard.png",
+      "max_distance": 0.065
+    },
+    "g207_fenli_skip_draw": {
+      "region": [
+        0.37916666666666665,
+        0.7175925925925926,
+        0.6447916666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage206/g206_fenli_skip_draw_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g207_fenli_skip_play": {
+      "region": [
+        0.5510417,
+        0.712963,
+        0.5734375,
+        0.7472222
+      ],
+      "template": "ui/stage207/fenli_skip_play.png",
+      "max_distance": 0.065
+    },
+    "g207_fenli_skip_play_step2_0231": {
+      "region": [
+        0.35572916666666665,
+        0.7175925925925926,
+        0.665625,
+        0.7444444444444445
+      ],
+      "template": "ui/stage207/g207_fenli_skip_play_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g207_halberd_dq_in_panel": {
+      "region": [
+        0.1234375,
+        0.2592593,
+        0.2052083,
+        0.3333333
+      ],
+      "template": "ui/stage207/halberd_dq_in_panel.png",
+      "max_distance": 0.1
+    },
+    "g207_halberd_dq_raised": {
+      "region": [
+        0.1734375,
+        0.7509259,
+        0.2520833,
+        0.8268519
+      ],
+      "template": "ui/stage207/halberd_dq_raised.png",
+      "max_distance": 0.073
+    },
+    "g207_halberd_dq_ready": {
+      "region": [
+        0.1734375,
+        0.762963,
+        0.2520833,
+        0.8388889
+      ],
+      "template": "ui/stage207/halberd_dq_ready.png",
+      "max_distance": 0.073
+    },
+    "g207_halberd_installed": {
+      "region": [
+        0.81875,
+        0.8916667,
+        0.9104167,
+        0.9296296
+      ],
+      "template": "ui/stage207/halberd_installed.png",
+      "max_distance": 0.12
+    },
+    "g207_halberd_two_target_prompt": {
+      "region": [
+        0.3229167,
+        0.712963,
+        0.6932292,
+        0.7472222
+      ],
+      "template": "ui/stage207/halberd_two_target_prompt.png",
+      "max_distance": 0.11
+    },
+    "g207_jiakui_name": {
+      "region": [
+        0.2729167,
+        0.0666667,
+        0.2916667,
+        0.125
+      ],
+      "template": "ui/stage207/jiakui_name.png",
+      "max_distance": 0.11
+    },
+    "g207_jiakui_selected": {
+      "region": [
+        0.2875,
+        0.3296296296296296,
+        0.3848958333333333,
+        0.3509259259259259
+      ],
+      "selected_glow": 0.11
+    },
+    "g207_pingkou_two_target_prompt": {
+      "region": [
+        0.3317708,
+        0.712963,
+        0.69375,
+        0.7472222
+      ],
+      "template": "ui/stage207/pingkou_two_target_prompt.png",
+      "max_distance": 0.11
+    },
+    "g207_rescue_prompt": {
+      "region": [
+        0.3619792,
+        0.712963,
+        0.4109375,
+        0.7472222
+      ],
+      "template": "ui/stage207/rescue_prompt.png",
+      "max_distance": 0.078
+    },
+    "g207_reward_jink_d2_dark": {
+      "region": [
+        0.075,
+        0.762963,
+        0.1536458,
+        0.8388889
+      ],
+      "template": "ui/stage207/reward_jink_d2_dark.png",
+      "max_distance": 0.073
+    },
+    "g207_slash_d6_raised": {
+      "region": [
+        0.075,
+        0.7481481,
+        0.1536458,
+        0.8240741
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.073
+    },
+    "g207_slash_d6_raised_one": {
+      "region": [
+        0.075,
+        0.7481481,
+        0.1536458,
+        0.8240741
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.073
+    },
+    "g207_slash_d6_raised_two": {
+      "region": [
+        0.075,
+        0.7481481,
+        0.1536458,
+        0.8240741
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.073
+    },
+    "g207_slash_d6_ready": {
+      "region": [
+        0.075,
+        0.7638889,
+        0.1536458,
+        0.8398148
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.073
+    },
+    "g207_steal_d3_raised": {
+      "region": [
+        0.075,
+        0.7509259,
+        0.1536458,
+        0.8268519
+      ],
+      "template": "ui/stage207/steal_d3_raised.png",
+      "max_distance": 0.073
+    },
+    "g207_steal_d3_raised_targeted": {
+      "region": [
+        0.075,
+        0.7509259,
+        0.1536458,
+        0.8268519
+      ],
+      "template": "ui/stage207/steal_d3_raised_targeted.png",
+      "max_distance": 0.073
+    },
+    "g207_steal_d3_ready": {
+      "region": [
+        0.075,
+        0.762963,
+        0.1536458,
+        0.8388889
+      ],
+      "template": "ui/stage207/steal_d3_ready.png",
+      "max_distance": 0.073
+    },
+    "g207_steal_hand_row": {
+      "region": [
+        0.0807292,
+        0.287037,
+        0.1130208,
+        0.4425926
+      ],
+      "template": "ui/stage207/steal_hand_row.png",
+      "max_distance": 0.1
+    },
+    "g207_steal_panel_title": {
+      "region": [
+        0.4307292,
+        0.1564815,
+        0.5776042,
+        0.2111111
+      ],
+      "template": "ui/stage207/steal_panel_title.png",
+      "max_distance": 0.105
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "packed_unique_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "packed_unique_picker_first_full": {
+      "region": [
+        0.12864583333333332,
+        0.25,
+        0.21458333333333332,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.6
+    },
+    "packed_unique_picker_second_empty": {
+      "region": [
+        0.23020833333333332,
+        0.25,
+        0.31614583333333335,
+        0.2916666666666667
+      ],
+      "max_brightness": 0.48
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "确认奋励跳过摸牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g207_fenli_skip_draw",
+        "g207_fenli_skip_play"
+      ]
+    },
+    {
+      "label": "取消奋励跳过出牌，进入出牌阶段",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g207_fenli_skip_play",
+        "g207_fenli_skip_play_step2_0231",
+        "g207_steal_d3_ready"
+      ]
+    },
+    {
+      "label": "点方块3顺手牵羊",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.1143229,
+        0.80092595
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 3,
+        "label": "点方块3顺手牵羊",
+        "count": 2,
+        "slot": 1,
+        "card": "方块3顺手牵羊",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g207_steal_d3_ready"
+      ]
+    },
+    {
+      "label": "选择右上曹休为顺手目标",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.665625,
+        0.18518518518518517
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g207_caoxiu_name",
+        "g207_caoxiu_name_live0614d",
+        "g207_steal_d3_raised",
+        "g207_steal_d3_raised_targeted"
+      ]
+    },
+    {
+      "label": "确认对右上曹休使用顺手",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g207_caoxiu_selected"
+      ],
+      "auxiliary": [
+        "g207_steal_d3_raised_targeted"
+      ]
+    },
+    {
+      "label": "收取曹休唯一手牌方块Q方天画戟",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.17447916666666666,
+        0.33611111111111114
+      ],
+      "expect": [
+        "packed_unique_picker_countdown",
+        "packed_unique_picker_first_full",
+        "packed_unique_picker_second_empty"
+      ],
+      "fixed_picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect_any": [
+        [
+          "packed_unique_picker_countdown",
+          "packed_unique_picker_second_empty"
+        ]
+      ],
+      "auxiliary": [
+        "guide_snatch_title",
+        "g207_steal_hand_row",
+        "g207_halberd_dq_in_panel"
+      ]
+    },
+    {
+      "label": "选择方块Q方天画戟",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.21276040000000002,
+        0.80092595
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 7,
+        "label": "选择方块Q方天画戟",
+        "count": 2,
+        "slot": 2,
+        "card": "方块Q方天画戟",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g207_halberd_dq_ready"
+      ]
+    },
+    {
+      "label": "确认使用方块Q方天画戟",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g207_halberd_dq_raised"
+      ]
+    },
+    {
+      "label": "装备方天画戟后，选唯一手牌方块6杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.1143229,
+        0.80185185
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 9,
+        "label": "装备方天画戟后，选唯一手牌方块6杀",
+        "count": 1,
+        "slot": 1,
+        "card": "方块6杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g207_halberd_installed",
+        "g207_slash_d6_ready"
+      ]
+    },
+    {
+      "label": "方天画戟第一目标点右上曹休",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.665625,
+        0.1824074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g207_caoxiu_name",
+        "g207_slash_d6_raised",
+        "g207_halberd_two_target_prompt",
+        "g207_slash_d6_raised_one"
+      ]
+    },
+    {
+      "label": "方天画戟第二目标点左上贾逵",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.3328125,
+        0.17962962962962964
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g207_caoxiu_selected"
+      ],
+      "auxiliary": [
+        "g207_jiakui_name",
+        "g207_slash_d6_raised_one",
+        "g207_halberd_two_target_prompt",
+        "g207_slash_d6_raised_two"
+      ]
+    },
+    {
+      "label": "两人均选中后确认方块6杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g207_caoxiu_selected",
+        "g207_jiakui_selected"
+      ],
+      "auxiliary": [
+        "g207_slash_d6_raised_two",
+        "g207_halberd_two_target_prompt"
+      ]
+    },
+    {
+      "label": "等待挽澜处理后结束出牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "g207_empty_hand"
+      ]
+    },
+    {
+      "label": "确认奋励跳过弃牌，以便本轮发动可选两人的平寇",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g207_fenli_skip_discard",
+        "g207_pingkou_two_target_prompt"
+      ]
+    },
+    {
+      "label": "平寇第一目标选择右上曹休",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.665625,
+        0.18611111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g207_caoxiu_name",
+        "g207_pingkou_two_target_prompt"
+      ]
+    },
+    {
+      "label": "平寇第二目标选择左上贾逵",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.3328125,
+        0.18055555555555555
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g207_caoxiu_selected"
+      ],
+      "auxiliary": [
+        "g207_jiakui_name",
+        "g207_pingkou_two_target_prompt"
+      ]
+    },
+    {
+      "label": "确认对曹休和贾逵发动平寇",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g207_caoxiu_selected",
+        "g207_jiakui_selected"
+      ],
+      "auxiliary": [
+        "g207_pingkou_two_target_prompt"
+      ]
+    },
+    {
+      "label": "取消曹休求桃后等贾逵进入求桃",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g207_caoxiu_dying",
+        "g207_rescue_prompt",
+        "g207_reward_jink_d2_dark"
+      ]
+    },
+    {
+      "label": "取消贾逵求桃",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "prefer_skip": true,
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "auxiliary": [
+        "g207_rescue_prompt"
+      ]
+    }
+  ]
+}

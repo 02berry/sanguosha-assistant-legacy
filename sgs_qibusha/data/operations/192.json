@@ -1,0 +1,170 @@
+{
+  "stage": 192,
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=2",
+  "stage_name": "魔士毒计",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "李儒",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "用♥Q过河拆桥打正上庞统，弃其唯一的♦2闪。然后用♦6杀打庞统，触发涅槃并等待他恢复体力和重摸三张。",
+      "source_seconds": [
+        1,
+        4
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥Q过河拆桥",
+            "intent": "用",
+            "instruction": "用♥Q过河拆桥打正上庞统",
+            "target": "正上庞统"
+          },
+          "evidence": "用♥Q过河拆桥打正上庞统"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃其唯一的♦2闪",
+            "cards": [
+              "♦2闪"
+            ]
+          },
+          "evidence": "弃其唯一的♦2闪"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打庞统",
+            "target": "庞统"
+          },
+          "evidence": "然后用♦6杀打庞统"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "触发涅槃并等待他恢复体力和重摸三张",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "发动灭计，用♠J铁索连环作为黑色锦囊，并指定庞统，等他弃掉两张闪。",
+      "source_seconds": [
+        6,
+        13
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "灭计",
+          "evidence": "发动灭计"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环作为黑色锦囊"
+          },
+          "evidence": "用♠J铁索连环作为黑色锦囊"
+        },
+        {
+          "op": "select_target",
+          "value": "庞统",
+          "evidence": "并指定庞统"
+        },
+        {
+          "op": "wait",
+          "value": "等他弃掉两张闪",
+          "evidence": "等他弃掉两张闪"
+        }
+      ],
+      "postcondition": "等他弃掉两张闪"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♠3过河拆桥打庞统，选手牌区的最后一张♦4闪。点焚城后按橙色确定，等庞统受到2点火焰伤害。",
+      "source_seconds": [
+        12,
+        16
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠3过河拆桥",
+            "intent": "用",
+            "instruction": "用♠3过河拆桥打庞统",
+            "target": "庞统"
+          },
+          "evidence": "用♠3过河拆桥打庞统"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦4闪"
+            ],
+            "instruction": "选手牌区的最后一张♦4闪"
+          },
+          "evidence": "选手牌区的最后一张♦4闪"
+        },
+        {
+          "op": "wait",
+          "value": "等庞统受到2点火焰伤害",
+          "evidence": "等庞统受到2点火焰伤害"
+        }
+      ],
+      "postcondition": "等庞统受到2点火焰伤害",
+      "unresolved": [
+        {
+          "source_text": "点焚城后按橙色确定",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "点结束出牌。选择空手庞统并确认发动绝策，取消求桃，等待通关。",
+      "source_seconds": [
+        16,
+        27
+      ],
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "点结束出牌",
+          "evidence": "点结束出牌"
+        },
+        {
+          "op": "choose_option",
+          "value": "选择空手庞统并确认发动绝策",
+          "evidence": "选择空手庞统并确认发动绝策"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

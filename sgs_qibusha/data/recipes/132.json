@@ -1,0 +1,128 @@
+{
+  "stage": 132,
+  "title": "饮酒适度",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1xmXKBFEC4/?p=2",
+  "locators": {
+    "g132_dodge_raised": {
+      "hand_template": "ui/stage17/s17_dodge_diamond_2_label.png",
+      "hand_state": "auto_raised"
+    },
+    "g132_peach_raised": {
+      "hand_template": "ui/stage25/s25_peach_diamond_q_label.png",
+      "hand_state": "auto_raised"
+    },
+    "g132_fire_disabled": {
+      "hand_template": "ui/hand/card_slash_fire_heart_4.png",
+      "hand_state": "disabled"
+    },
+    "g132_dismantle_disabled": {
+      "hand_template": "ui/stage17/s17_dismantle_heart_q_label.png",
+      "hand_state": "disabled"
+    },
+    "g132_wine_center": {
+      "text": [
+        "酒"
+      ],
+      "region": [
+        0.4635416666666667,
+        0.40370370370370373,
+        0.55625,
+        0.6129629629629629
+      ],
+      "scale": 1.75
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "确认方块2闪",
+      "expect": [
+        "battle_active_confirm",
+        "g132_dodge_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "确认桃自救",
+      "expect": [
+        "battle_active_confirm",
+        "g132_peach_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "回到曹植的出牌阶段点酒诗",
+      "expect": [
+        "battle_idle",
+        "card_slash_fire_heart_4_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ]
+    },
+    {
+      "label": "确认酒诗翻面喝酒",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g132_fire_disabled",
+        "g132_dismantle_disabled"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm",
+      "skip_if": [
+        "battle_idle",
+        "card_slash_fire_heart_4_ready",
+        "g132_wine_center"
+      ]
+    },
+    {
+      "label": "选择火杀典韦所需手牌",
+      "expect": [
+        "battle_idle",
+        "card_slash_fire_heart_4_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "card_slash_fire_heart_4_ready"
+    },
+    {
+      "label": "确认火杀典韦",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_fire_heart_4_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "只有典韦求桃仍显示时点取消。无牌跳过后可直接胜利。",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "guide_cancel"
+    }
+  ]
+}

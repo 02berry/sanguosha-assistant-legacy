@@ -1,0 +1,989 @@
+{
+  "stage": 114,
+  "title": "联合抗敌",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1iuX8BVEHd/?p=4",
+  "locators": {
+    "g114_01_give_diamond7_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 6,
+        "layout": "standard"
+      }
+    },
+    "g114_02_give_diamond6_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 6,
+        "layout": "standard"
+      }
+    },
+    "g114_03_give_heart10_selected": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 6,
+        "layout": "standard"
+      }
+    },
+    "g114_05_choose_draw2_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g114_07_choose_collateral_selected": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g114_12_choose_wine_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g114_16_choose_arrows_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g114_clubq_collateral_raised": {
+      "hand_template": "ui/stage114/clubq_collateral_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g114_clubq_collateral_ready": {
+      "hand_template": "ui/stage114/clubq_collateral_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g114_collateral_prompt": {
+      "region": [
+        0.2552083333333333,
+        0.712037037037037,
+        0.6567708333333333,
+        0.7342592592592593
+      ],
+      "template": "ui/stage114/collateral_prompt.png",
+      "max_distance": 0.073
+    },
+    "g114_diamond6_slash_raised": {
+      "hand_template": "ui/stage114/diamond6_slash_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g114_diamond6_slash_ready": {
+      "hand_template": "ui/stage114/diamond6_slash_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g114_diamond7_slash_raised": {
+      "hand_template": "ui/stage114/diamond7_slash_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g114_diamond7_slash_ready": {
+      "hand_template": "ui/stage114/diamond7_slash_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g114_diamond9_wine_raised": {
+      "hand_template": "ui/stage114/diamond9_wine_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g114_diamond9_wine_ready": {
+      "hand_template": "ui/stage114/diamond9_wine_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g114_fazheng_collateral_selected": {
+      "region": [
+        0.4510416666666667,
+        0.3287037037037037,
+        0.5536458333333333,
+        0.34814814814814815
+      ],
+      "selected_glow": 0.08
+    },
+    "g114_fazheng_collateral_unselected": {
+      "region": [
+        0.4510416666666667,
+        0.3287037037037037,
+        0.5536458333333333,
+        0.34814814814814815
+      ],
+      "unselected_glow": 0.08
+    },
+    "g114_fazheng_dead": {
+      "region": [
+        0.4515625,
+        0.03981481481481482,
+        0.5375,
+        0.3037037037037037
+      ],
+      "template": "ui/stage114/fazheng_dead.png",
+      "max_distance": 0.085
+    },
+    "g114_fazheng_final_rescue_phase_prompt": {
+      "region": [
+        0.34375,
+        0.7111111111111111,
+        0.6015625,
+        0.7342592592592593
+      ],
+      "template": "ui/stage114/g114_fazheng_final_rescue_phase_prompt.png",
+      "max_distance": 0.066
+    },
+    "g114_fazheng_first_rescue_phase_prompt": {
+      "region": [
+        0.34375,
+        0.712037037037037,
+        0.6015625,
+        0.7342592592592593
+      ],
+      "template": "ui/stage114/g114_fazheng_first_rescue_phase_prompt.png",
+      "max_distance": 0.066
+    },
+    "g114_fazheng_target": {
+      "region": [
+        0.4427083333333333,
+        0.03796296296296296,
+        0.5557291666666667,
+        0.28425925925925927
+      ],
+      "template": "ui/stage114/fazheng_target.png",
+      "max_distance": 0.108
+    },
+    "g114_haoshi_diamond7_left_slot": {
+      "region": [
+        0.171875,
+        0.7638888888888888,
+        0.19010416666666666,
+        0.8166666666666667
+      ],
+      "template": "ui/stage114/haoshi_diamond7_left_slot.png",
+      "max_distance": 0.059
+    },
+    "g114_haoshi_gift_prompt": {
+      "region": [
+        0.3390625,
+        0.712037037037037,
+        0.5932291666666667,
+        0.7342592592592593
+      ],
+      "template": "ui/stage114/haoshi_gift_prompt.png",
+      "max_distance": 0.07
+    },
+    "g114_haoshi_prompt": {
+      "region": [
+        0.20260416666666667,
+        0.7175925925925926,
+        0.28802083333333334,
+        0.7425925925925926
+      ],
+      "template": "ui/stage112/haoshi_phrase_native.png",
+      "max_distance": 0.042
+    },
+    "g114_heart10_fire_slash_ready": {
+      "hand_template": "ui/stage114/heart10_fire_slash_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g114_heart10_slash_raised": {
+      "hand_template": "ui/stage114/heart10_slash_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g114_heart10_slash_ready": {
+      "hand_template": "ui/stage114/heart10_slash_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g114_heart7_draw2_raised": {
+      "hand_template": "ui/stage114/heart7_draw2_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g114_heart7_draw2_ready": {
+      "hand_template": "ui/stage114/heart7_draw2_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g114_hearta_archery_raised": {
+      "hand_template": "ui/stage114/hearta_archery_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g114_hearta_archery_ready": {
+      "hand_template": "ui/stage114/hearta_archery_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g114_native_collateral_prompt": {
+      "region": [
+        0.17135416666666667,
+        0.7129629629629629,
+        0.40208333333333335,
+        0.7453703703703703
+      ],
+      "template": "ui/stage114/g114_native_collateral_prompt.png",
+      "max_distance": 0.09
+    },
+    "g114_native_gift_prompt": {
+      "region": [
+        0.3177083333333333,
+        0.7138888888888889,
+        0.515625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage114/g114_native_gift_prompt.png",
+      "max_distance": 0.08
+    },
+    "g114_native_opening_fazheng_rescue_prompt": {
+      "region": [
+        0.3515625,
+        0.7138888888888889,
+        0.5015625,
+        0.7453703703703703
+      ],
+      "template": "ui/stage114/official_401387b28161dd0447b346f5.png",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261203_023057_3a80a1",
+        "frame": "18_decline_final_fazheng_rescue.png"
+      }
+    },
+    "g114_native_sun_dying_prompt": {
+      "region": [
+        0.3380208333333333,
+        0.7148148148148148,
+        0.5020833333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage114/official_d38d6f0f0fe568562f7ba7cc.png",
+      "max_distance": 0.088,
+      "reference_capture": {
+        "run": "20261203_023057_3a80a1",
+        "frame": "15_decline_sunshangxiang_rescue.png"
+      }
+    },
+    "g114_native_wine_fire_prompt": {
+      "region": [
+        0.45989583333333334,
+        0.4,
+        0.5145833333333333,
+        0.44907407407407407
+      ],
+      "template": "ui/stage114/official_2cc66083cfc90f52fe3109bc.png",
+      "max_distance": 0.088,
+      "reference_capture": {
+        "run": "20261203_023057_3a80a1",
+        "frame": "15_decline_sunshangxiang_rescue.png"
+      }
+    },
+    "g114_native_xuchu_gift_selected": {
+      "region": [
+        0.051041666666666666,
+        0.5185185185185185,
+        0.1578125,
+        0.5462962962962963
+      ],
+      "selected_glow": 0.055
+    },
+    "g114_opening_diamond_k_prompt": {
+      "region": [
+        0.45989583333333334,
+        0.4,
+        0.4859375,
+        0.45092592592592595
+      ],
+      "template": "ui/stage114/g114_opening_diamond_k_prompt.png",
+      "max_distance": 0.085
+    },
+    "g114_reward_archery_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g114_sunshangxiang_dead": {
+      "region": [
+        0.9270833333333334,
+        0.26851851851851855,
+        0.9989583333333333,
+        0.4935185185185185
+      ],
+      "template": "ui/stage114/sunshangxiang_dead.png",
+      "max_distance": 0.085
+    },
+    "g114_sunshangxiang_drag_target": {
+      "region": [
+        0.9166666666666666,
+        0.26851851851851855,
+        0.9916666666666667,
+        0.47962962962962963
+      ],
+      "template": "ui/stage114/sunshangxiang_drag_target.png",
+      "max_distance": 0.12
+    },
+    "g114_sunshangxiang_rescue_phase_prompt": {
+      "region": [
+        0.34375,
+        0.7111111111111111,
+        0.6015625,
+        0.7342592592592593
+      ],
+      "template": "ui/stage114/g114_sunshangxiang_rescue_phase_prompt.png",
+      "max_distance": 0.066
+    },
+    "g114_table_archery_phase_prompt": {
+      "region": [
+        0.5869791666666667,
+        0.3675925925925926,
+        0.646875,
+        0.42592592592592593
+      ],
+      "template": "ui/stage114/official_0b5643c3d8d102c38ec12408.png",
+      "max_distance": 0.082,
+      "reference_capture": {
+        "run": "20261203_023057_3a80a1",
+        "frame": "18_decline_final_fazheng_rescue.png"
+      }
+    },
+    "g114_table_diamond6_slash_phase_prompt": {
+      "region": [
+        0.5098958333333333,
+        0.4398148148148148,
+        0.5526041666666667,
+        0.4888888888888889
+      ],
+      "template": "ui/stage114/g114_table_diamond6_slash_phase_prompt.png",
+      "max_distance": 0.083
+    },
+    "g114_table_fire_slash_phase_prompt": {
+      "region": [
+        0.4703125,
+        0.3787037037037037,
+        0.525,
+        0.42962962962962964
+      ],
+      "template": "ui/stage114/g114_table_fire_slash_phase_prompt.png",
+      "max_distance": 0.082
+    },
+    "g114_xuchu_collateral_selected": {
+      "region": [
+        0.051041666666666666,
+        0.5185185185185185,
+        0.1578125,
+        0.5462962962962963
+      ],
+      "selected_glow": 0.055
+    },
+    "g114_xuchu_collateral_target": {
+      "region": [
+        0.005208333333333333,
+        0.27870370370370373,
+        0.07864583333333333,
+        0.47962962962962963
+      ],
+      "template": "ui/stage114/xuchu_collateral_target.png",
+      "max_distance": 0.115
+    },
+    "g114_xuchu_collateral_unselected": {
+      "region": [
+        0.051041666666666666,
+        0.5185185185185185,
+        0.1578125,
+        0.5462962962962963
+      ],
+      "unselected_glow": 0.055
+    },
+    "g114_xuchu_gift_selected": {
+      "region": [
+        0.096875,
+        0.30833333333333335,
+        0.11041666666666666,
+        0.45185185185185184
+      ],
+      "template": "ui/stage114/xuchu_gift_selected.png",
+      "max_distance": 0.094
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage114/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_023057_3a80a1",
+        "frame": "15_decline_sunshangxiang_rescue.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "许褚开场方块K杀后，取消法正求桃",
+      "timeout": 30,
+      "settle": 0.06,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g114_native_opening_fazheng_rescue_prompt",
+        "g114_opening_diamond_k_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g114_haoshi_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g114_native_gift_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "等待许褚裸衣和法正结算后，确认发动好施",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g114_haoshi_prompt"
+      ]
+    },
+    {
+      "label": "选♦7杀作为好施赠牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 2,
+        "count": 6,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g114_native_gift_prompt",
+        "g114_native_xuchu_gift_selected",
+        "g114_diamond7_slash_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g114_haoshi_gift_prompt",
+          "g114_diamond7_slash_ready",
+          "g114_haoshi_diamond7_left_slot"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g114_native_gift_prompt",
+          "g114_native_xuchu_gift_selected",
+          "g114_01_give_diamond7_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♦6杀作为好施赠牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 1,
+        "count": 6,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g114_native_gift_prompt",
+        "g114_native_xuchu_gift_selected",
+        "g114_01_give_diamond7_selected",
+        "g114_diamond6_slash_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g114_haoshi_gift_prompt",
+          "g114_diamond7_slash_raised",
+          "g114_diamond6_slash_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g114_native_gift_prompt",
+          "g114_native_xuchu_gift_selected",
+          "g114_01_give_diamond7_selected",
+          "g114_02_give_diamond6_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♥10杀作为第三张好施赠牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 4,
+        "count": 6,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g114_native_gift_prompt",
+        "g114_native_xuchu_gift_selected",
+        "g114_01_give_diamond7_selected",
+        "g114_02_give_diamond6_selected",
+        "g114_heart10_slash_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g114_haoshi_gift_prompt",
+          "g114_diamond6_slash_raised",
+          "g114_diamond7_slash_raised",
+          "g114_heart10_slash_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g114_native_gift_prompt",
+          "g114_native_xuchu_gift_selected",
+          "g114_01_give_diamond7_selected",
+          "g114_02_give_diamond6_selected",
+          "g114_03_give_heart10_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g114_native_gift_prompt",
+          "g114_native_xuchu_gift_selected",
+          "g114_01_give_diamond7_selected",
+          "g114_02_give_diamond6_selected",
+          "g114_03_give_heart10_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "好施确认三张牌交给已选中的左侧界许褚",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g114_native_gift_prompt",
+        "g114_native_xuchu_gift_selected",
+        "g114_01_give_diamond7_selected",
+        "g114_02_give_diamond6_selected",
+        "g114_03_give_heart10_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g114_haoshi_gift_prompt",
+          "g114_xuchu_gift_selected",
+          "g114_diamond6_slash_raised",
+          "g114_diamond7_slash_raised",
+          "g114_heart10_slash_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选♥7无中生有",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g114_heart7_draw2_ready"
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g114_05_choose_draw2_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用无中生有，摸到火杀和借刀",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g114_05_choose_draw2_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g114_heart7_draw2_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选♣Q借刀杀人",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g114_clubq_collateral_ready"
+      ]
+    },
+    {
+      "label": "先指定最左界许褚出杀",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g114_07_choose_collateral_selected",
+        "g114_native_collateral_prompt",
+        "g114_xuchu_collateral_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g114_clubq_collateral_raised",
+          "g114_collateral_prompt",
+          "g114_xuchu_collateral_target"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g114_07_choose_collateral_selected",
+          "g114_native_collateral_prompt",
+          "g114_xuchu_collateral_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g114_07_choose_collateral_selected",
+          "g114_xuchu_collateral_selected",
+          "g114_fazheng_collateral_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再指定正上界法正承担这张杀",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g114_07_choose_collateral_selected",
+        "g114_native_collateral_prompt",
+        "g114_xuchu_collateral_selected",
+        "g114_fazheng_collateral_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g114_clubq_collateral_raised",
+          "g114_collateral_prompt",
+          "g114_xuchu_collateral_selected",
+          "g114_fazheng_target"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g114_07_choose_collateral_selected",
+          "g114_xuchu_collateral_selected",
+          "g114_fazheng_collateral_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认借刀，等待许褚对法正出♦6杀",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g114_07_choose_collateral_selected",
+        "g114_xuchu_collateral_selected",
+        "g114_fazheng_collateral_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g114_07_choose_collateral_selected",
+          "g114_xuchu_collateral_selected",
+          "g114_fazheng_collateral_selected",
+          "g114_collateral_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "取消界法正第一次求桃，等待恩怨结束",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g114_native_opening_fazheng_rescue_prompt",
+        "g114_table_diamond6_slash_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g114_fazheng_first_rescue_phase_prompt",
+          "g114_table_diamond6_slash_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g114_diamond9_wine_ready",
+        "g114_heart10_fire_slash_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择♦9酒",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g114_diamond9_wine_ready",
+        "g114_heart10_fire_slash_ready"
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g114_12_choose_wine_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认饮用♦9酒",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g114_12_choose_wine_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g114_diamond9_wine_raised"
+        ]
+      ]
+    },
+    {
+      "label": "将♥10火杀拖到最右SP孙尚香，等待求桃",
+      "timeout": 15,
+      "settle": 0.18,
+      "swipe": {
+        "end": [
+          0.9609375,
+          0.4111111111111111
+        ],
+        "milliseconds": 425,
+        "hand_slot": {
+          "slot": 2,
+          "count": 2,
+          "layout": "standard"
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "g114_heart10_fire_slash_ready",
+        "g114_sunshangxiang_drag_target"
+      ]
+    },
+    {
+      "label": "取消孙尚香求桃，等待她阵亡并摸奖励牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g114_native_sun_dying_prompt",
+        "g114_native_wine_fire_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g114_sunshangxiang_rescue_phase_prompt",
+          "g114_table_fire_slash_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g114_hearta_archery_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♥A万箭齐发",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g114_reward_archery_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g114_hearta_archery_ready"
+        ]
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g114_16_choose_arrows_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认万箭齐发，等界法正再次求桃",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g114_16_choose_arrows_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g114_hearta_archery_raised"
+        ]
+      ]
+    },
+    {
+      "label": "取消界法正最终求桃，等待双反阵亡",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g114_native_opening_fazheng_rescue_prompt",
+        "g114_table_archery_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g114_fazheng_final_rescue_phase_prompt",
+          "g114_table_archery_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "g114_fazheng_dead",
+        "g114_sunshangxiang_dead"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g114_clubq_collateral_raised",
+    "g114_clubq_collateral_ready",
+    "g114_diamond6_slash_raised",
+    "g114_diamond6_slash_ready",
+    "g114_diamond7_slash_raised",
+    "g114_diamond7_slash_ready",
+    "g114_diamond9_wine_raised",
+    "g114_diamond9_wine_ready",
+    "g114_heart10_fire_slash_ready",
+    "g114_heart10_slash_raised",
+    "g114_heart10_slash_ready",
+    "g114_heart7_draw2_raised",
+    "g114_heart7_draw2_ready",
+    "g114_hearta_archery_raised",
+    "g114_hearta_archery_ready"
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "stage": 159,
+  "source": "https://www.bilibili.com/video/BV1wqXTBdEpW/?p=9",
+  "stage_name": "北伐建功",
+  "difficulty": "困难",
+  "objective": "第二个回合结束前击杀所有反贼和内奸",
+  "player": "廖化",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "等最左主公刘禅放权。进入廖化的额外回合，先在当先的出牌阶段用♦7杀打最右邓艾，然后点结束出牌。等正常摸到♠J铁索连环、♠4雷杀。",
+      "source_seconds": [
+        0,
+        6
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等最左主公刘禅放权",
+          "evidence": "等最左主公刘禅放权"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀打最右邓艾",
+            "target": "最右邓艾"
+          },
+          "evidence": "先在当先的出牌阶段用♦7杀打最右邓艾",
+          "when": "在当先的出牌阶段"
+        },
+        {
+          "op": "end_play",
+          "value": "点结束出牌",
+          "evidence": "然后点结束出牌"
+        },
+        {
+          "op": "wait",
+          "value": "等正常摸到♠J铁索连环、♠4雷杀",
+          "evidence": "等正常摸到♠J铁索连环、♠4雷杀"
+        }
+      ],
+      "postcondition": "等最左主公刘禅放权。进入廖化的额外回合。等正常摸到♠J铁索连环、♠4雷杀"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♦A决斗和♦6杀指定邓艾。点结束出牌，等待紧接着的下一回合。下一次当先出牌时用♠4雷杀打邓艾。",
+      "source_seconds": [
+        6,
+        14
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗和♦6杀指定邓艾",
+            "target": "邓艾"
+          },
+          "evidence": "用♦A决斗和♦6杀指定邓艾"
+        },
+        {
+          "op": "end_play",
+          "value": "点结束出牌",
+          "evidence": "点结束出牌"
+        },
+        {
+          "op": "wait",
+          "value": "等待紧接着的下一回合",
+          "evidence": "等待紧接着的下一回合"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "用",
+            "instruction": "用♠4雷杀打邓艾",
+            "target": "邓艾"
+          },
+          "evidence": "下一次当先出牌时用♠4雷杀打邓艾",
+          "when": "下一次当先出牌"
+        }
+      ],
+      "postcondition": "等待紧接着的下一回合"
+    },
+    {
+      "source_step": 3,
+      "pattern": "cancel",
+      "source_text": "取消邓艾濒死求桃并等待阵亡奖励♠A古锭刀、♥7火杀、♦2闪。结束本次当先阶段，等摸到♦9酒、♠3酒。",
+      "source_seconds": [
+        13,
+        23
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消邓艾濒死求桃",
+          "evidence": "取消邓艾濒死求桃并等待阵亡奖励♠A古锭刀、♥7火杀、♦2闪"
+        },
+        {
+          "op": "wait",
+          "value": "等待阵亡奖励♠A古锭刀、♥7火杀、♦2闪",
+          "evidence": "取消邓艾濒死求桃并等待阵亡奖励♠A古锭刀、♥7火杀、♦2闪"
+        },
+        {
+          "op": "wait",
+          "value": "等摸到♦9酒、♠3酒",
+          "evidence": "等摸到♦9酒、♠3酒"
+        }
+      ],
+      "postcondition": "等待阵亡奖励♠A古锭刀、♥7火杀、♦2闪。等摸到♦9酒、♠3酒",
+      "unresolved": [
+        {
+          "source_text": "结束本次当先阶段",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "喝♦9酒，装备♠A古锭刀。使用♠J铁索连环横置两个上方角色：装备藤甲的反贼郭淮和内奸司马懿。",
+      "source_seconds": [
+        22,
+        27
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "喝",
+            "instruction": "喝♦9酒"
+          },
+          "evidence": "喝♦9酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "装备",
+            "instruction": "装备♠A古锭刀"
+          },
+          "evidence": "装备♠A古锭刀"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "使用",
+            "instruction": "使用♠J铁索连环横置两个上方角色：装备藤甲的反贼郭淮和内奸司马懿"
+          },
+          "evidence": "使用♠J铁索连环横置两个上方角色：装备藤甲的反贼郭淮和内奸司马懿"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用♥7火杀打左上空手、有藤甲的郭淮。取消郭淮与司马懿的濒死求桃，等铁索伤害结算并通关。",
+      "source_seconds": [
+        27,
+        50
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7火杀",
+            "intent": "用",
+            "instruction": "用♥7火杀打左上空手、有藤甲的郭淮",
+            "target": "左上空手、有藤甲的郭淮"
+          },
+          "evidence": "用♥7火杀打左上空手、有藤甲的郭淮"
+        },
+        {
+          "op": "cancel",
+          "value": "取消郭淮与司马懿的濒死求桃",
+          "evidence": "取消郭淮与司马懿的濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等铁索伤害结算并通关",
+          "evidence": "等铁索伤害结算并通关"
+        }
+      ],
+      "postcondition": "等铁索伤害结算并通关"
+    }
+  ]
+}

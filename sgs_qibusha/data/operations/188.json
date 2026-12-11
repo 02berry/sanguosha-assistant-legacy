@@ -1,0 +1,352 @@
+{
+  "stage": 188,
+  "source": "https://www.bilibili.com/video/BV1vTXDBNEUe/?p=8",
+  "stage_name": "胆破重围",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀所有反贼",
+  "player": "朱然",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "依次使用♠K南蛮入侵、♣7南蛮入侵，逐张等待对三名角色结算完。",
+      "source_seconds": [
+        1,
+        11
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠K南蛮入侵",
+            "intent": "使用",
+            "instruction": "依次使用♠K南蛮入侵、♣7南蛮入侵",
+            "cards": [
+              "♠K南蛮入侵",
+              "♣7南蛮入侵"
+            ],
+            "literal_order": true
+          },
+          "evidence": "依次使用♠K南蛮入侵、♣7南蛮入侵"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "使用",
+            "instruction": "依次使用♠K南蛮入侵、♣7南蛮入侵",
+            "cards": [
+              "♠K南蛮入侵",
+              "♣7南蛮入侵"
+            ],
+            "literal_order": true
+          },
+          "evidence": "依次使用♠K南蛮入侵、♣7南蛮入侵"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "逐张等待对三名角色结算完",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "发动第一次胆守，弃♦5闪，指定左侧沙摩柯，在面板选装备区♠2雌雄双股剑弃置。",
+      "source_seconds": [
+        11,
+        14
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "第一次胆守",
+          "evidence": "发动第一次胆守"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♦5闪",
+            "cards": [
+              "♦5闪"
+            ]
+          },
+          "evidence": "弃♦5闪"
+        },
+        {
+          "op": "select_target",
+          "value": "左侧沙摩柯",
+          "evidence": "指定左侧沙摩柯"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "在面板选装备区♠2雌雄双股剑弃置",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "发动第二次胆守，弃♦6闪与♦7闪，指定沙摩柯，等他交出♦Q桃。",
+      "source_seconds": [
+        14,
+        18
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "第二次胆守",
+          "evidence": "发动第二次胆守"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♦6闪与♦7闪",
+            "cards": [
+              "♦6闪",
+              "♦7闪"
+            ]
+          },
+          "evidence": "弃♦6闪与♦7闪"
+        },
+        {
+          "op": "select_target",
+          "value": "沙摩柯",
+          "evidence": "指定沙摩柯"
+        },
+        {
+          "op": "wait",
+          "value": "等他交出♦Q桃",
+          "evidence": "等他交出♦Q桃"
+        }
+      ],
+      "postcondition": "等他交出♦Q桃"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "发动第三次胆守，弃♦8、♦9、♦10三张闪，指定左侧沙摩柯造成伤害。",
+      "source_seconds": [
+        18,
+        21
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "第三次胆守",
+          "evidence": "发动第三次胆守"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♦8、♦9、♦10三张闪"
+          },
+          "evidence": "弃♦8、♦9、♦10三张闪"
+        },
+        {
+          "op": "select_target",
+          "value": "左侧沙摩柯造成伤害",
+          "evidence": "指定左侧沙摩柯造成伤害"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "发动第四次胆守，选♦J闪、一张♦2闪、♦3闪和♦4闪，指定右侧忠臣步骘。保留最左的♦2闪，等双方各摸两张。",
+      "source_seconds": [
+        21,
+        26
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "第四次胆守",
+          "evidence": "发动第四次胆守"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦J闪",
+              "♦2闪",
+              "♦3闪",
+              "♦4闪"
+            ],
+            "instruction": "选♦J闪、一张♦2闪、♦3闪和♦4闪"
+          },
+          "evidence": "选♦J闪、一张♦2闪、♦3闪和♦4闪"
+        },
+        {
+          "op": "select_target",
+          "value": "右侧忠臣步骘",
+          "evidence": "指定右侧忠臣步骘"
+        },
+        {
+          "op": "wait",
+          "value": "等双方各摸两张",
+          "evidence": "等双方各摸两张"
+        }
+      ],
+      "postcondition": "保留最左的♦2闪。等双方各摸两张"
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "用♥A万箭齐发。右侧步骘濒死时用♦Q桃救他。等正上反贼出闪，取消左侧沙摩柯求桃，等其阵亡和发放奖牌。",
+      "source_seconds": [
+        26,
+        38
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥A万箭齐发",
+            "intent": "用",
+            "instruction": "用♥A万箭齐发"
+          },
+          "evidence": "用♥A万箭齐发"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦Q桃",
+            "intent": "用",
+            "instruction": "用♦Q桃救他",
+            "target": "他"
+          },
+          "evidence": "右侧步骘濒死时用♦Q桃救他",
+          "when": "右侧步骘濒死"
+        },
+        {
+          "op": "wait",
+          "value": "等正上反贼出闪",
+          "evidence": "等正上反贼出闪"
+        },
+        {
+          "op": "cancel",
+          "value": "取消左侧沙摩柯求桃",
+          "evidence": "取消左侧沙摩柯求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等其阵亡和发放奖牌",
+          "evidence": "等其阵亡和发放奖牌"
+        }
+      ],
+      "postcondition": "等正上反贼出闪。等其阵亡和发放奖牌"
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "发动第五次胆守，弃此时全部五张闪（♦2，♥2、♥8、♥9、♥J），指定右侧步骘，等待摸到♣Q借刀杀人。",
+      "source_seconds": [
+        38,
+        45
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "第五次胆守",
+          "evidence": "发动第五次胆守"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃此时全部五张闪（♦2，♥2、♥8、♥9、♥J）"
+          },
+          "evidence": "弃此时全部五张闪（♦2，♥2、♥8、♥9、♥J）"
+        },
+        {
+          "op": "select_target",
+          "value": "右侧步骘",
+          "evidence": "指定右侧步骘"
+        },
+        {
+          "op": "wait",
+          "value": "等待摸到♣Q借刀杀人",
+          "evidence": "等待摸到♣Q借刀杀人"
+        }
+      ],
+      "postcondition": "等待摸到♣Q借刀杀人"
+    },
+    {
+      "source_step": 8,
+      "pattern": "source_sequence",
+      "source_text": "用♣Q借刀杀人先选右侧持贯石斧的步骘，再选正上反贼。等步骘出♦7杀、反贼出♦J闪抵消，再等弘德和贯石斧结算。",
+      "source_seconds": [
+        45,
+        51
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣Q借刀杀人",
+            "intent": "用",
+            "instruction": "用♣Q借刀杀人先选右侧持贯石斧的步骘",
+            "target": "右侧持贯石斧的步骘"
+          },
+          "evidence": "用♣Q借刀杀人先选右侧持贯石斧的步骘"
+        },
+        {
+          "op": "select_target",
+          "value": "正上反贼",
+          "evidence": "再选正上反贼"
+        },
+        {
+          "op": "wait",
+          "value": "等步骘出♦7杀、反贼出♦J闪抵消",
+          "evidence": "等步骘出♦7杀、反贼出♦J闪抵消"
+        },
+        {
+          "op": "wait",
+          "value": "等弘德和贯石斧结算",
+          "evidence": "再等弘德和贯石斧结算"
+        }
+      ],
+      "postcondition": "等步骘出♦7杀、反贼出♦J闪抵消。再等弘德和贯石斧结算"
+    },
+    {
+      "source_step": 9,
+      "pattern": "source_sequence",
+      "source_text": "用保留的♦A决斗攻击正上最后一名反贼。取消求桃，等待通关。",
+      "source_seconds": [
+        51,
+        61
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用保留的♦A决斗攻击正上最后一名反贼",
+            "target": "正上最后一名反贼"
+          },
+          "evidence": "用保留的♦A决斗攻击正上最后一名反贼"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

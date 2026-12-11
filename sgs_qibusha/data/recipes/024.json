@@ -1,0 +1,263 @@
+{
+  "stage": 24,
+  "title": "跨江击表",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fuQUBwESd/?p=4",
+  "locators": {
+    "s24_objective": {
+      "region": [
+        0.033854166666666664,
+        0.06944444444444445,
+        0.16354166666666667,
+        0.14351851851851852
+      ],
+      "template": "ui/stage24/s24_objective.png",
+      "max_distance": 0.085
+    },
+    "s24_skill": {
+      "region": [
+        0.7760416666666666,
+        0.8666666666666667,
+        0.840625,
+        0.9148148148148149
+      ],
+      "template": "ui/stage24/s24_skill.png",
+      "max_distance": 0.092
+    },
+    "s24_kurou_prompt": {
+      "region": [
+        0.3802083333333333,
+        0.7138888888888889,
+        0.6161458333333333,
+        0.7490740740740741
+      ],
+      "template": "ui/stage24/s24_kurou_prompt.png",
+      "max_distance": 0.105
+    },
+    "s24_self_dying": {
+      "region": [
+        0.32708333333333334,
+        0.7138888888888889,
+        0.6697916666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage24/s24_self_dying.png",
+      "max_distance": 0.105
+    },
+    "s24_liu_portrait": {
+      "region": [
+        0.5802083333333333,
+        0.062037037037037036,
+        0.6010416666666667,
+        0.15
+      ],
+      "template": "ui/stage24/s24_liu_portrait.png",
+      "max_distance": 0.095
+    },
+    "s24_liu_dying": {
+      "region": [
+        0.3572916666666667,
+        0.7138888888888889,
+        0.6348958333333333,
+        0.7490740740740741
+      ],
+      "template": "ui/stage24/s24_liu_dying.png",
+      "max_distance": 0.105
+    },
+    "s24_liu_help": {
+      "region": [
+        0.6197916666666666,
+        0.1037037037037037,
+        0.65,
+        0.2074074074074074
+      ],
+      "template": "ui/stage24/s24_liu_help.png",
+      "max_distance": 0.1
+    },
+    "s24_rescue_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage24/s24_rescue_cancel.png",
+      "max_distance": 0.1
+    },
+    "s24_barbarian_club7_ready": {
+      "hand_template": "ui/stage24/s24_barbarian_club7_label.png",
+      "hand_state": "ready"
+    },
+    "s24_barbarian_club7_raised": {
+      "hand_template": "ui/stage24/s24_barbarian_club7_label.png",
+      "hand_state": "raised"
+    },
+    "s24_liu_selected": {
+      "region": [
+        0.565625,
+        0.12962962962962962,
+        0.58125,
+        0.20833333333333334
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "expect": [
+        "s24_objective",
+        "battle_idle",
+        "card_wine_diamond_9_ready",
+        "card_slash_diamond_6_ready",
+        "s24_skill"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": [
+        0.809375,
+        0.8907407407407407
+      ],
+      "label": "第24关 · 点右下苦肉"
+    },
+    {
+      "expect": [
+        "s24_objective",
+        "battle_active_confirm",
+        "s24_kurou_prompt"
+      ],
+      "settle": 0.75,
+      "timeout": 12,
+      "tap": "battle_active_confirm",
+      "label": "第24关 · 确认发动苦肉"
+    },
+    {
+      "expect": [
+        "s24_objective",
+        "battle_active_confirm",
+        "card_wine_diamond_9_raised",
+        "s24_self_dying"
+      ],
+      "settle": 1.25,
+      "timeout": 12,
+      "tap": "battle_active_confirm",
+      "label": "第24关 · 确认已抬起的方块9酒自救"
+    },
+    {
+      "expect": [
+        "s24_objective",
+        "battle_idle",
+        "card_slash_diamond_6_ready",
+        "card_duel_diamond_a_ready",
+        "s24_barbarian_club7_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": "card_slash_diamond_6_ready",
+      "label": "第24关 · 选择方块6杀"
+    },
+    {
+      "expect": [
+        "s24_objective",
+        "battle_disabled_confirm",
+        "card_slash_diamond_6_raised",
+        "s24_liu_portrait"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": [
+        0.6328125,
+        0.18055555555555555
+      ],
+      "label": "第24关 · 普通杀指定右上刘表"
+    },
+    {
+      "expect": [
+        "s24_objective",
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "s24_liu_selected"
+      ],
+      "settle": 1.2,
+      "timeout": 12,
+      "tap": "battle_active_confirm",
+      "label": "第24关 · 确认方块6杀对刘表"
+    },
+    {
+      "expect": [
+        "s24_objective",
+        "battle_idle",
+        "card_duel_diamond_a_ready",
+        "s24_barbarian_club7_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": "card_duel_diamond_a_ready",
+      "label": "第24关 · 选择方块A决斗"
+    },
+    {
+      "expect": [
+        "s24_objective",
+        "battle_disabled_confirm",
+        "card_duel_diamond_a_raised",
+        "s24_liu_portrait"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": [
+        0.6328125,
+        0.18055555555555555
+      ],
+      "label": "第24关 · 决斗指定右上刘表"
+    },
+    {
+      "expect": [
+        "s24_objective",
+        "battle_active_confirm",
+        "card_duel_diamond_a_raised",
+        "s24_liu_selected"
+      ],
+      "settle": 1.6,
+      "timeout": 12,
+      "tap": "battle_active_confirm",
+      "label": "第24关 · 确认方块A决斗对刘表"
+    },
+    {
+      "expect": [
+        "s24_objective",
+        "battle_idle",
+        "s24_barbarian_club7_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": "s24_barbarian_club7_ready",
+      "label": "第24关 · 选择梅花7南蛮入侵"
+    },
+    {
+      "expect": [
+        "s24_objective",
+        "battle_active_confirm",
+        "s24_barbarian_club7_raised"
+      ],
+      "settle": 1.65,
+      "timeout": 12,
+      "tap": "battle_active_confirm",
+      "label": "第24关 · 确认梅花7南蛮入侵"
+    },
+    {
+      "expect": [
+        "s24_objective",
+        "battle_disabled_confirm",
+        "s24_liu_dying",
+        "s24_liu_help",
+        "s24_rescue_cancel"
+      ],
+      "settle": 0.8,
+      "timeout": 24,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "label": "第24关 · 刘表濒死时取消救援"
+    }
+  ]
+}

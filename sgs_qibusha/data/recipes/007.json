@@ -1,0 +1,840 @@
+{
+  "stage": 7,
+  "title": "虎父无犬子",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fvD3BREvN/?p=7",
+  "locators": {
+    "s7_header": {
+      "region": [
+        0.033854166666666664,
+        0.07037037037037037,
+        0.13802083333333334,
+        0.12407407407407407
+      ],
+      "template": "ui/stage7/s7_header.png",
+      "max_distance": 0.05
+    },
+    "s7_normal": {
+      "region": [
+        0.6166666666666667,
+        0.6342592592592593,
+        0.7380208333333333,
+        0.6907407407407408
+      ],
+      "template": "ui/stage7/s7_normal.png",
+      "max_distance": 0.07
+    },
+    "s7_skill_ready": {
+      "region": [
+        0.7682291666666666,
+        0.8722222222222222,
+        0.8442708333333333,
+        0.9203703703703704
+      ],
+      "template": "ui/stage7/s7_skill_ready.png",
+      "max_distance": 0.075
+    },
+    "s7_peach": {
+      "region": [
+        0.2703125,
+        0.7694444444444445,
+        0.35989583333333336,
+        0.8388888888888889
+      ],
+      "template": "ui/stage7/s7_peach.png",
+      "max_distance": 0.08
+    },
+    "s7_peach_up": {
+      "region": [
+        0.26927083333333335,
+        0.75,
+        0.3640625,
+        0.8305555555555556
+      ],
+      "template": "ui/stage7/s7_peach_up.png",
+      "max_distance": 0.058
+    },
+    "s7_hua_name": {
+      "region": [
+        0.4119791666666667,
+        0.06481481481481481,
+        0.4322916666666667,
+        0.14444444444444443
+      ],
+      "template": "ui/stage7/s7_hua_name.png",
+      "max_distance": 0.11
+    },
+    "s7_hua_border": {
+      "region": [
+        0.525,
+        0.16944444444444445,
+        0.5489583333333333,
+        0.30833333333333335
+      ],
+      "template": "ui/stage7/s7_hua_border.png",
+      "max_distance": 0.1
+    },
+    "s7_wusheng": {
+      "region": [
+        0.31197916666666664,
+        0.7148148148148148,
+        0.5677083333333334,
+        0.7453703703703703
+      ],
+      "template": "ui/stage7/s7_wusheng.png",
+      "max_distance": 0.1
+    },
+    "s7_bow_prompt": {
+      "region": [
+        0.28854166666666664,
+        0.712037037037037,
+        0.46041666666666664,
+        0.7453703703703703
+      ],
+      "template": "ui/stage7/s7_bow_prompt.png",
+      "max_distance": 0.092
+    },
+    "s7_peach_convert": {
+      "region": [
+        0.46041666666666664,
+        0.4009259259259259,
+        0.47291666666666665,
+        0.44722222222222224
+      ],
+      "template": "ui/stage7/s7_peach_convert.png",
+      "max_distance": 0.08
+    },
+    "s7_modal_horse": {
+      "region": [
+        0.3963541666666667,
+        0.6527777777777778,
+        0.6078125,
+        0.6898148148148148
+      ],
+      "template": "ui/stage7/s7_modal_horse.png",
+      "max_distance": 0.072
+    },
+    "s7_dilu": {
+      "region": [
+        0.4234375,
+        0.3490740740740741,
+        0.5125,
+        0.4324074074074074
+      ],
+      "template": "ui/stage7/s7_dilu.png",
+      "max_distance": 0.091
+    },
+    "s7_draw_button": {
+      "region": [
+        0.5411458333333333,
+        0.6231481481481481,
+        0.6401041666666667,
+        0.6824074074074075
+      ],
+      "template": "ui/stage7/s7_draw_button.png",
+      "max_distance": 0.088
+    },
+    "s7_draw_prompt": {
+      "region": [
+        0.27291666666666664,
+        0.7129629629629629,
+        0.5041666666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage7/s7_draw_prompt.png",
+      "max_distance": 0.1
+    },
+    "s7_borrow_four": {
+      "region": [
+        0.36770833333333336,
+        0.7620370370370371,
+        0.46145833333333336,
+        0.9120370370370371
+      ],
+      "template": "ui/stage7/s7_borrow_four.png",
+      "max_distance": 0.07
+    },
+    "s7_red_duel": {
+      "region": [
+        0.0734375,
+        0.7685185185185185,
+        0.16458333333333333,
+        0.8351851851851851
+      ],
+      "template": "ui/stage7/s7_red_duel.png",
+      "max_distance": 0.075
+    },
+    "s7_red_duel_up": {
+      "region": [
+        0.07135416666666666,
+        0.75,
+        0.1671875,
+        0.8305555555555556
+      ],
+      "template": "ui/stage7/s7_red_duel_up.png",
+      "max_distance": 0.062
+    },
+    "s7_ju_name": {
+      "region": [
+        0.5791666666666667,
+        0.06666666666666667,
+        0.6010416666666667,
+        0.1425925925925926
+      ],
+      "template": "ui/stage7/s7_ju_name.png",
+      "max_distance": 0.11
+    },
+    "s7_ju_border": {
+      "region": [
+        0.5677083333333334,
+        0.125,
+        0.5833333333333334,
+        0.2037037037037037
+      ],
+      "template": "ui/stage7/s7_ju_border.png",
+      "max_distance": 0.104
+    },
+    "s7_red_duel_convert": {
+      "region": [
+        0.46041666666666664,
+        0.4009259259259259,
+        0.47291666666666665,
+        0.44722222222222224
+      ],
+      "template": "ui/stage7/s7_red_duel_convert.png",
+      "max_distance": 0.08
+    },
+    "s7_zhuahuang": {
+      "region": [
+        0.4234375,
+        0.3490740740740741,
+        0.5125,
+        0.4324074074074074
+      ],
+      "template": "ui/stage7/s7_zhuahuang.png",
+      "max_distance": 0.092
+    },
+    "s7_borrow_three": {
+      "region": [
+        0.2713541666666667,
+        0.762962962962963,
+        0.3625,
+        0.8287037037037037
+      ],
+      "template": "ui/stage7/s7_borrow_three.png",
+      "max_distance": 0.085
+    },
+    "s7_equipped_bow": {
+      "region": [
+        0.36822916666666666,
+        0.7685185185185185,
+        0.46145833333333336,
+        0.9055555555555556
+      ],
+      "template": "ui/stage7/s7_equipped_bow.png",
+      "max_distance": 0.08
+    },
+    "s7_equipped_bow_up": {
+      "region": [
+        0.3651041666666667,
+        0.737037037037037,
+        0.4640625,
+        0.8296296296296296
+      ],
+      "template": "ui/stage7/s7_equipped_bow_up.png",
+      "max_distance": 0.068
+    },
+    "s7_normal_nanman": {
+      "region": [
+        0.171875,
+        0.7648148148148148,
+        0.26510416666666664,
+        0.8379629629629629
+      ],
+      "template": "ui/stage7/s7_normal_nanman.png",
+      "max_distance": 0.085
+    },
+    "s7_skill_disabled": {
+      "region": [
+        0.7682291666666666,
+        0.8722222222222222,
+        0.8442708333333333,
+        0.9203703703703704
+      ],
+      "template": "ui/stage7/s7_skill_disabled.png",
+      "max_distance": 0.08
+    },
+    "s7_nanman_up": {
+      "region": [
+        0.16770833333333332,
+        0.7379629629629629,
+        0.2677083333333333,
+        0.8342592592592593
+      ],
+      "template": "ui/stage7/s7_nanman_up.png",
+      "max_distance": 0.072
+    },
+    "s7_nanman_prompt": {
+      "region": [
+        0.2671875,
+        0.7157407407407408,
+        0.4609375,
+        0.7472222222222222
+      ],
+      "template": "ui/stage7/s7_nanman_prompt.png",
+      "max_distance": 0.1
+    },
+    "s7_hua_dying": {
+      "region": [
+        0.3489583333333333,
+        0.7138888888888889,
+        0.44583333333333336,
+        0.7472222222222222
+      ],
+      "template": "ui/stage7/s7_hua_dying.png",
+      "max_distance": 0.09
+    },
+    "s7_hua_help": {
+      "region": [
+        0.4546875,
+        0.1037037037037037,
+        0.49322916666666666,
+        0.20092592592592592
+      ],
+      "template": "ui/stage7/s7_hua_help.png",
+      "max_distance": 0.095
+    },
+    "s7_guan_dying": {
+      "region": [
+        0.36302083333333335,
+        0.7148148148148148,
+        0.4432291666666667,
+        0.7481481481481481
+      ],
+      "template": "ui/stage7/s7_guan_dying.png",
+      "max_distance": 0.09
+    },
+    "s7_guan_help": {
+      "region": [
+        0.08854166666666667,
+        0.29907407407407405,
+        0.13125,
+        0.3925925925925926
+      ],
+      "template": "ui/stage7/s7_guan_help.png",
+      "max_distance": 0.095
+    },
+    "s7_hua_dead": {
+      "region": [
+        0.44114583333333335,
+        0.075,
+        0.5161458333333333,
+        0.2935185185185185
+      ],
+      "template": "ui/stage7/s7_hua_dead.png",
+      "max_distance": 0.098
+    },
+    "s7_club_duel": {
+      "region": [
+        0.07552083333333333,
+        0.7675925925925926,
+        0.1640625,
+        0.8388888888888889
+      ],
+      "template": "ui/stage7/s7_club_duel.png",
+      "max_distance": 0.079
+    },
+    "s7_club_duel_up": {
+      "region": [
+        0.0703125,
+        0.737037037037037,
+        0.16875,
+        0.8379629629629629
+      ],
+      "template": "ui/stage7/s7_club_duel_up.png",
+      "max_distance": 0.072
+    },
+    "s7_duel_prompt": {
+      "region": [
+        0.3651041666666667,
+        0.7148148148148148,
+        0.6119791666666666,
+        0.7472222222222222
+      ],
+      "template": "ui/stage7/s7_duel_prompt.png",
+      "max_distance": 0.1
+    },
+    "s7_ju_dying": {
+      "region": [
+        0.3619791666666667,
+        0.7129629629629629,
+        0.4432291666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage7/s7_ju_dying.png",
+      "max_distance": 0.09
+    },
+    "s7_ju_help": {
+      "region": [
+        0.6255208333333333,
+        0.10833333333333334,
+        0.6640625,
+        0.2037037037037037
+      ],
+      "template": "ui/stage7/s7_ju_help.png",
+      "max_distance": 0.096
+    },
+    "s7_cancel_rescue": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6888888888888889
+      ],
+      "template": "ui/stage7/s7_cancel_rescue.png",
+      "max_distance": 0.1
+    },
+    "s7_duel_red_pending": {
+      "region": [
+        0.07395833333333333,
+        0.7675925925925926,
+        0.165625,
+        0.8416666666666667
+      ],
+      "template": "ui/stage7/s7_duel_red_pending.png",
+      "max_distance": 0.05
+    },
+    "s7_duel_club_pending": {
+      "region": [
+        0.07395833333333333,
+        0.7675925925925926,
+        0.165625,
+        0.8416666666666667
+      ],
+      "template": "ui/stage7/s7_duel_club_pending.png",
+      "max_distance": 0.05
+    },
+    "s7_gray_confirm": {
+      "region": [
+        0.41302083333333334,
+        0.6333333333333333,
+        0.5213541666666667,
+        0.687962962962963
+      ],
+      "template": "ui/stage7/s7_gray_confirm.png",
+      "max_distance": 0.085
+    },
+    "s7_ju_last_card": {
+      "region": [
+        0.5833333333333334,
+        0.29814814814814816,
+        0.603125,
+        0.3314814814814815
+      ],
+      "template": "ui/stage7/s7_ju_last_card.png",
+      "max_distance": 0.056
+    }
+  },
+  "actions": [
+    {
+      "label": "第7关 · 点击武圣准备选桃",
+      "tap": [
+        0.8098958333333334,
+        0.8888888888888888
+      ],
+      "expect": [
+        "s7_header",
+        "s7_normal",
+        "s7_skill_ready",
+        "s7_peach"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第7关 · 武圣选择方块Q桃",
+      "tap": [
+        0.3177083333333333,
+        0.8703703703703703
+      ],
+      "expect": [
+        "s7_header",
+        "s7_wusheng",
+        "s7_peach"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第7关 · 方块Q桃转杀指定界华雄",
+      "tap": [
+        0.4765625,
+        0.14814814814814814
+      ],
+      "expect": [
+        "s7_header",
+        "s7_wusheng",
+        "s7_peach_up",
+        "s7_hua_name",
+        "s7_gray_confirm"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第7关 · 确认对界华雄出杀",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s7_header",
+        "s7_wusheng",
+        "s7_peach_up",
+        "s7_hua_border",
+        "battle_active_confirm"
+      ],
+      "timeout": 8,
+      "settle": 0.68
+    },
+    {
+      "label": "第7关 · 等待关平龙吟并确认发动麒麟弓",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s7_header",
+        "s7_bow_prompt",
+        "s7_peach_convert",
+        "battle_active_confirm",
+        "s7_duel_red_pending"
+      ],
+      "timeout": 15,
+      "settle": 0.48
+    },
+    {
+      "label": "第7关 · 选择界华雄装备区的梅花5的卢",
+      "tap": [
+        0.46875,
+        0.4861111111111111
+      ],
+      "expect": [
+        "s7_header",
+        "s7_modal_horse",
+        "s7_dilu"
+      ],
+      "timeout": 10,
+      "settle": 0.68
+    },
+    {
+      "label": "第7关 · 耀武选择摸1张牌",
+      "tap": [
+        0.5885416666666666,
+        0.6574074074074074
+      ],
+      "expect": [
+        "s7_header",
+        "s7_draw_prompt",
+        "s7_draw_button"
+      ],
+      "timeout": 14,
+      "settle": 0.65
+    },
+    {
+      "label": "第7关 · 摸到借刀杀人后再次点击武圣",
+      "tap": [
+        0.8098958333333334,
+        0.8888888888888888
+      ],
+      "expect": [
+        "s7_header",
+        "s7_normal",
+        "s7_skill_ready",
+        "s7_borrow_four"
+      ],
+      "timeout": 12,
+      "settle": 0.35
+    },
+    {
+      "label": "第7关 · 武圣选择方块A决斗",
+      "tap": [
+        0.11979166666666667,
+        0.8703703703703703
+      ],
+      "expect": [
+        "s7_header",
+        "s7_wusheng",
+        "s7_red_duel",
+        "s7_borrow_four"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第7关 · 方块A决斗转杀指定沮授",
+      "tap": [
+        0.6432291666666666,
+        0.1527777777777778
+      ],
+      "expect": [
+        "s7_header",
+        "s7_wusheng",
+        "s7_red_duel_up",
+        "s7_ju_name",
+        "s7_gray_confirm"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第7关 · 确认第一次对沮授出杀",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s7_header",
+        "s7_wusheng",
+        "s7_red_duel_up",
+        "s7_ju_border",
+        "battle_active_confirm"
+      ],
+      "timeout": 8,
+      "settle": 0.7
+    },
+    {
+      "label": "第7关 · 等待第二次龙吟并确认发动麒麟弓",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s7_header",
+        "s7_bow_prompt",
+        "s7_red_duel_convert",
+        "battle_active_confirm",
+        "s7_duel_club_pending"
+      ],
+      "timeout": 15,
+      "settle": 0.5
+    },
+    {
+      "label": "第7关 · 选择沮授装备区的红桃K爪黄飞电",
+      "tap": [
+        0.46875,
+        0.49074074074074076
+      ],
+      "expect": [
+        "s7_header",
+        "s7_modal_horse",
+        "s7_zhuahuang"
+      ],
+      "timeout": 10,
+      "settle": 0.7
+    },
+    {
+      "label": "第7关 · 爪黄飞电离场后第三次点击武圣",
+      "tap": [
+        0.8098958333333334,
+        0.8888888888888888
+      ],
+      "expect": [
+        "s7_header",
+        "s7_normal",
+        "s7_skill_ready",
+        "s7_borrow_three"
+      ],
+      "timeout": 12,
+      "settle": 0.35
+    },
+    {
+      "label": "第7关 · 武圣选择已装备的红桃5麒麟弓",
+      "tap": [
+        0.4166666666666667,
+        0.875
+      ],
+      "expect": [
+        "s7_header",
+        "s7_wusheng",
+        "s7_equipped_bow"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第7关 · 麒麟弓转杀指定沮授",
+      "tap": [
+        0.6432291666666666,
+        0.1527777777777778
+      ],
+      "expect": [
+        "s7_header",
+        "s7_wusheng",
+        "s7_equipped_bow_up",
+        "s7_ju_name",
+        "s7_gray_confirm"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第7关 · 确认第二次对沮授出杀",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s7_header",
+        "s7_wusheng",
+        "s7_equipped_bow_up",
+        "s7_ju_border",
+        "battle_active_confirm"
+      ],
+      "timeout": 8,
+      "settle": 0.7
+    },
+    {
+      "label": "第7关 · 龙吟结束后选择梅花7南蛮入侵",
+      "tap": [
+        0.21875,
+        0.8703703703703703
+      ],
+      "expect": [
+        "s7_header",
+        "s7_normal",
+        "s7_normal_nanman",
+        "s7_skill_disabled"
+      ],
+      "timeout": 14,
+      "settle": 0.35
+    },
+    {
+      "label": "第7关 · 确认使用南蛮入侵",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s7_header",
+        "s7_nanman_up",
+        "s7_nanman_prompt",
+        "battle_active_confirm"
+      ],
+      "timeout": 8,
+      "settle": 0.8
+    },
+    {
+      "label": "第7关 · 界华雄濒死时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s7_header",
+        "s7_hua_dying",
+        "s7_hua_help",
+        "s7_cancel_rescue"
+      ],
+      "timeout": 24,
+      "settle": 0.72
+    },
+    {
+      "label": "第7关 · 界华雄阵亡后取消救援关平",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s7_header",
+        "s7_guan_dying",
+        "s7_guan_help",
+        "s7_hua_dead",
+        "s7_cancel_rescue"
+      ],
+      "timeout": 24,
+      "settle": 0.7
+    },
+    {
+      "label": "第7关 · 关平获救且回到出牌阶段，选择梅花A决斗",
+      "tap": [
+        0.11979166666666667,
+        0.8703703703703703
+      ],
+      "expect": [
+        "s7_header",
+        "s7_normal",
+        "s7_hua_dead",
+        "s7_club_duel"
+      ],
+      "timeout": 24,
+      "settle": 0.35
+    },
+    {
+      "label": "第7关 · 梅花A决斗指定沮授",
+      "tap": [
+        0.6432291666666666,
+        0.1527777777777778
+      ],
+      "expect": [
+        "s7_header",
+        "s7_duel_prompt",
+        "s7_club_duel_up",
+        "s7_hua_dead",
+        "s7_ju_name",
+        "s7_gray_confirm"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第7关 · 确认对沮授使用决斗",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s7_header",
+        "s7_duel_prompt",
+        "s7_club_duel_up",
+        "s7_ju_border",
+        "battle_active_confirm"
+      ],
+      "timeout": 8,
+      "settle": 0.7
+    },
+    {
+      "label": "第7关 · 沮授濒死时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s7_header",
+        "s7_ju_dying",
+        "s7_ju_help",
+        "s7_hua_dead",
+        "s7_cancel_rescue"
+      ],
+      "timeout": 24,
+      "settle": 0.75
+    },
+    {
+      "label": "第7关 · 沮授用酒后再次拒绝救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s7_header",
+        "s7_ju_dying",
+        "s7_ju_help",
+        "s7_hua_dead",
+        "s7_cancel_rescue",
+        "s7_ju_last_card"
+      ],
+      "timeout": 24,
+      "settle": 0.75
+    }
+  ]
+}

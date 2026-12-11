@@ -1,0 +1,1436 @@
+{
+  "stage": 99,
+  "title": "绝粮困兽",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1FVXsBKEPs/?p=9",
+  "locators": {
+    "g99_00_choose_qinggang_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 5
+      }
+    },
+    "g99_02_select_dismantle_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 4
+      }
+    },
+    "g99_06_select_thunder_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g99_14_use_crossbow_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g99_18_use_spade5_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g99_crossbow_in_second_slot_state_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7638888888888888,
+        0.23541666666666666,
+        0.825
+      ],
+      "template": "ui/stage99/g99_crossbow_in_second_slot_state_prompt.png",
+      "max_distance": 0.071
+    },
+    "g99_crossbow_used_as_supply_state_prompt": {
+      "region": [
+        0.17239583333333333,
+        0.7481481481481481,
+        0.24479166666666666,
+        0.8685185185185185
+      ],
+      "template": "ui/stage99/g99_crossbow_used_as_supply_state_prompt.png",
+      "max_distance": 0.079
+    },
+    "g99_dismantle_native_prompt_short": {
+      "region": [
+        0.37083333333333335,
+        0.7148148148148148,
+        0.4979166666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage99/g99_dismantle_native_prompt_short.png",
+      "max_distance": 0.085
+    },
+    "g99_dismantle_title_state_prompt": {
+      "region": [
+        0.421875,
+        0.15648148148148147,
+        0.5729166666666666,
+        0.17777777777777778
+      ],
+      "template": "ui/stage99/g99_dismantle_title_state_prompt.png",
+      "max_distance": 0.072
+    },
+    "g99_duanliang_prompt_state_prompt": {
+      "region": [
+        0.30833333333333335,
+        0.7129629629629629,
+        0.6197916666666666,
+        0.7351851851851852
+      ],
+      "template": "ui/stage99/g99_duanliang_prompt_state_prompt.png",
+      "max_distance": 0.074
+    },
+    "g99_duanliang_skill_state_prompt": {
+      "region": [
+        0.8354166666666667,
+        0.8805555555555555,
+        0.8760416666666667,
+        0.9212962962962963
+      ],
+      "template": "ui/stage99/g99_duanliang_skill_state_prompt.png",
+      "max_distance": 0.105
+    },
+    "g99_equip_extended_slot_3_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g99_first_thunder_rank_state_prompt": {
+      "region": [
+        0.07395833333333333,
+        0.7638888888888888,
+        0.09427083333333333,
+        0.8157407407407408
+      ],
+      "template": "ui/stage99/g99_first_thunder_rank_state_prompt.png",
+      "max_distance": 0.049
+    },
+    "g99_heartq_dismantle_raised_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage99/g99_heartq_dismantle_raised_state_prompt.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g99_heartq_dismantle_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage99/g99_heartq_dismantle_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g99_huatuo_dead_state_prompt": {
+      "region": [
+        0.93125,
+        0.23703703703703705,
+        0.9994791666666667,
+        0.4935185185185185
+      ],
+      "template": "ui/stage99/g99_huatuo_dead_state_prompt.png",
+      "max_distance": 0.09
+    },
+    "g99_huatuo_native_supply_marker_prompt": {
+      "region": [
+        0.9786458333333333,
+        0.5472222222222223,
+        0.9994791666666667,
+        0.5824074074074074
+      ],
+      "template": "ui/stage99/official_9016cf616868d1d82c372d97.png",
+      "max_distance": 0.068,
+      "reference_capture": {
+        "run": "20261203_010510_018c53",
+        "frame": "21_end_play.png"
+      }
+    },
+    "g99_huatuo_selected_edge": {
+      "region": [
+        0.8911458333333333,
+        0.524074074074074,
+        0.98125,
+        0.5472222222222223
+      ],
+      "selected_glow": 0.065
+    },
+    "g99_huatuo_selected_state_prompt": {
+      "region": [
+        0.9208333333333333,
+        0.29907407407407405,
+        0.934375,
+        0.44722222222222224
+      ],
+      "template": "ui/stage99/g99_huatuo_selected_state_prompt.png",
+      "max_distance": 0.078
+    },
+    "g99_huatuo_supply_marker_state_prompt": {
+      "region": [
+        0.9776041666666667,
+        0.49166666666666664,
+        0.9989583333333333,
+        0.5583333333333333
+      ],
+      "template": "ui/stage99/g99_huatuo_supply_marker_state_prompt.png",
+      "max_distance": 0.086
+    },
+    "g99_huatuo_unselected_edge": {
+      "region": [
+        0.8911458333333333,
+        0.524074074074074,
+        0.98125,
+        0.5472222222222223
+      ],
+      "unselected_glow": 0.065
+    },
+    "g99_native_dismantle_picker_title": {
+      "region": [
+        0.4234375,
+        0.16296296296296298,
+        0.5770833333333333,
+        0.20833333333333334
+      ],
+      "template": "ui/stage99/g99_native_dismantle_picker_title.png",
+      "max_distance": 0.085
+    },
+    "g99_native_duanliang_active_prompt": {
+      "region": [
+        0.7755208333333333,
+        0.8564814814814815,
+        0.8453125,
+        0.9074074074074074
+      ],
+      "template": "ui/stage99/g99_native_duanliang_active_prompt.png",
+      "max_distance": 0.092
+    },
+    "g99_native_duanliang_ready_prompt": {
+      "region": [
+        0.7755208333333333,
+        0.8583333333333333,
+        0.8453125,
+        0.9083333333333333
+      ],
+      "template": "ui/stage99/g99_native_duanliang_ready_prompt.png",
+      "max_distance": 0.087
+    },
+    "g99_native_qinggang_equipped_prompt": {
+      "region": [
+        0.9083333333333333,
+        0.8787037037037037,
+        0.9822916666666667,
+        0.9231481481481482
+      ],
+      "template": "ui/stage99/g99_native_qinggang_equipped_prompt.png",
+      "max_distance": 0.087
+    },
+    "g99_native_thunder_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g99_no_stale_material_after_1_prompt": {
+      "region": [
+        0.19583333333333333,
+        0.7768518518518519,
+        0.22708333333333333,
+        0.8138888888888889
+      ],
+      "max_brightness": 0.53
+    },
+    "g99_no_stale_material_after_2_prompt": {
+      "region": [
+        0.29375,
+        0.7768518518518519,
+        0.325,
+        0.8138888888888889
+      ],
+      "max_brightness": 0.53
+    },
+    "g99_single_diamondjink_state_prompt": {
+      "region": [
+        0.121875,
+        0.25833333333333336,
+        0.20885416666666667,
+        0.38055555555555554
+      ],
+      "template": "ui/stage99/g99_single_diamondjink_state_prompt.png",
+      "max_distance": 0.07
+    },
+    "g99_slash_used_as_supply_state_prompt": {
+      "region": [
+        0.07395833333333333,
+        0.7490740740740741,
+        0.14270833333333333,
+        0.8694444444444445
+      ],
+      "template": "ui/stage99/g99_slash_used_as_supply_state_prompt.png",
+      "max_distance": 0.075
+    },
+    "g99_spade4_thunder_raised_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage99/g99_spade4_thunder_raised_state_prompt.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g99_spade4_thunder_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage99/g99_spade4_thunder_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g99_spade5_slash_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage99/g99_spade5_slash_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g99_spade6_sword_raised_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage99/g99_spade6_sword_raised_state_prompt.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g99_spade6_sword_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage99/g99_spade6_sword_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g99_spadea_crossbow_raised_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage99/g99_spadea_crossbow_raised_state_prompt.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g99_supply_previous_card_consumed_14_state_prompt": {
+      "region": [
+        0.2760416666666667,
+        0.7796296296296297,
+        0.30520833333333336,
+        0.8583333333333333
+      ],
+      "template": "ui/stage99/g99_supply_previous_card_consumed_14_state_prompt.png",
+      "max_distance": 0.067
+    },
+    "g99_supply_previous_card_consumed_18_state_prompt": {
+      "region": [
+        0.17760416666666667,
+        0.7796296296296297,
+        0.20677083333333332,
+        0.8583333333333333
+      ],
+      "template": "ui/stage99/g99_supply_previous_card_consumed_18_state_prompt.png",
+      "max_distance": 0.067
+    },
+    "g99_supply_slot_1_conversion_prompt": {
+      "region": [
+        0.0828125,
+        0.8425925925925926,
+        0.15729166666666666,
+        0.8777777777777778
+      ],
+      "template": "ui/stage99/g99_supply_slot_1_conversion_prompt.png",
+      "max_distance": 0.1
+    },
+    "g99_supply_slot_1_ready": {
+      "hand_slot_ready": {
+        "count": 1,
+        "slot": 1
+      }
+    },
+    "g99_supply_slot_1_selected": {
+      "hand_slot_selected": {
+        "count": 1,
+        "slot": 1
+      }
+    },
+    "g99_supply_slot_2_conversion_prompt": {
+      "region": [
+        0.18125,
+        0.8425925925925926,
+        0.2557291666666667,
+        0.8777777777777778
+      ],
+      "template": "ui/stage99/g99_supply_slot_2_conversion_prompt.png",
+      "max_distance": 0.1
+    },
+    "g99_supply_slot_2_ready": {
+      "hand_slot_ready": {
+        "count": 2,
+        "slot": 2
+      }
+    },
+    "g99_supply_slot_2_selected": {
+      "hand_slot_selected": {
+        "count": 2,
+        "slot": 2
+      }
+    },
+    "g99_supply_slot_3_conversion_prompt": {
+      "region": [
+        0.2791666666666667,
+        0.8425925925925926,
+        0.3536458333333333,
+        0.8777777777777778
+      ],
+      "template": "ui/stage99/g99_supply_slot_3_conversion_prompt.png",
+      "max_distance": 0.1
+    },
+    "g99_supply_slot_3_ready": {
+      "hand_slot_ready": {
+        "count": 3,
+        "slot": 3
+      }
+    },
+    "g99_supply_slot_3_selected": {
+      "hand_slot_selected": {
+        "count": 3,
+        "slot": 3
+      }
+    },
+    "g99_sword_equipped_slot_state_prompt": {
+      "region": [
+        0.2703125,
+        0.7657407407407407,
+        0.3515625,
+        0.8333333333333334
+      ],
+      "template": "ui/stage99/g99_sword_equipped_slot_state_prompt.png",
+      "max_distance": 0.07
+    },
+    "g99_sword_used_as_supply_state_prompt": {
+      "region": [
+        0.2713541666666667,
+        0.7462962962962963,
+        0.3489583333333333,
+        0.8657407407407407
+      ],
+      "template": "ui/stage99/g99_sword_used_as_supply_state_prompt.png",
+      "max_distance": 0.079
+    },
+    "g99_weiyan_dead_state_prompt": {
+      "region": [
+        0.6041666666666666,
+        0.041666666666666664,
+        0.7375,
+        0.3175925925925926
+      ],
+      "template": "ui/stage99/g99_weiyan_dead_state_prompt.png",
+      "max_distance": 0.086
+    },
+    "g99_weiyan_native_supply_marker_prompt": {
+      "region": [
+        0.6932291666666667,
+        0.3537037037037037,
+        0.7135416666666666,
+        0.39351851851851855
+      ],
+      "template": "ui/stage99/official_669c10f867e903d7ab1200c2.png",
+      "max_distance": 0.068,
+      "reference_capture": {
+        "run": "20261203_010510_018c53",
+        "frame": "21_end_play.png"
+      }
+    },
+    "g99_weiyan_selected_edge": {
+      "region": [
+        0.6020833333333333,
+        0.3296296296296296,
+        0.6822916666666666,
+        0.34814814814814815
+      ],
+      "selected_glow": 0.065
+    },
+    "g99_weiyan_selected_state_prompt": {
+      "region": [
+        0.5958333333333333,
+        0.10833333333333334,
+        0.6072916666666667,
+        0.24444444444444444
+      ],
+      "template": "ui/stage99/g99_weiyan_selected_state_prompt.png",
+      "max_distance": 0.075
+    },
+    "g99_weiyan_supply_marker_state_prompt": {
+      "region": [
+        0.71875,
+        0.31851851851851853,
+        0.7484375,
+        0.3712962962962963
+      ],
+      "template": "ui/stage99/g99_weiyan_supply_marker_state_prompt.png",
+      "max_distance": 0.083
+    },
+    "g99_weiyan_unselected_edge": {
+      "region": [
+        0.6020833333333333,
+        0.3296296296296296,
+        0.6822916666666666,
+        0.34814814814814815
+      ],
+      "unselected_glow": 0.065
+    },
+    "g99_yuanshu_dead_state_prompt": {
+      "region": [
+        0.265625,
+        0.041666666666666664,
+        0.39166666666666666,
+        0.3175925925925926
+      ],
+      "template": "ui/stage99/g99_yuanshu_dead_state_prompt.png",
+      "max_distance": 0.088
+    },
+    "g99_yuanshu_native_supply_marker_prompt": {
+      "region": [
+        0.4088541666666667,
+        0.35462962962962963,
+        0.43020833333333336,
+        0.39351851851851855
+      ],
+      "template": "ui/stage99/g99_yuanshu_native_supply_marker_prompt.png",
+      "max_distance": 0.068
+    },
+    "g99_yuanshu_selected_edge": {
+      "region": [
+        0.3182291666666667,
+        0.3287037037037037,
+        0.40729166666666666,
+        0.34814814814814815
+      ],
+      "selected_glow": 0.065
+    },
+    "g99_yuanshu_selected_state_prompt": {
+      "region": [
+        0.2682291666666667,
+        0.10740740740740741,
+        0.28072916666666664,
+        0.25092592592592594
+      ],
+      "template": "ui/stage99/g99_yuanshu_selected_state_prompt.png",
+      "max_distance": 0.076
+    },
+    "g99_yuanshu_supply_marker_state_prompt": {
+      "region": [
+        0.384375,
+        0.31851851851851853,
+        0.41354166666666664,
+        0.3712962962962963
+      ],
+      "template": "ui/stage99/g99_yuanshu_supply_marker_state_prompt.png",
+      "max_distance": 0.083
+    },
+    "g99_yuanshu_unselected_edge": {
+      "region": [
+        0.3182291666666667,
+        0.3287037037037037,
+        0.40729166666666666,
+        0.34814814814814815
+      ],
+      "unselected_glow": 0.065
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage99/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_010510_018c53",
+        "frame": "23_decline_weiyan_rescue.png"
+      }
+    },
+    "packed_unique_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "packed_unique_picker_first_full": {
+      "region": [
+        0.12864583333333332,
+        0.25,
+        0.21458333333333332,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.6
+    },
+    "packed_unique_picker_second_empty": {
+      "region": [
+        0.23020833333333332,
+        0.25,
+        0.31614583333333335,
+        0.2916666666666667
+      ],
+      "max_brightness": 0.48
+    }
+  },
+  "actions": [
+    {
+      "label": "开局选择♠6青釭剑，若默认抬起连弩则改选",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 4,
+        "count": 5
+      },
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g99_spadea_crossbow_raised_state_prompt",
+        "g99_spade6_sword_ready_state_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g99_spade6_sword_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_00_choose_qinggang_hand_slot_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认装备♠6青釭剑",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g99_00_choose_qinggang_hand_slot_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g99_spade6_sword_raised_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选择♥Q过河拆桥",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 3,
+        "count": 4
+      },
+      "expect": [
+        "battle_idle",
+        "g99_heartq_dismantle_ready_state_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_02_select_dismantle_hand_slot_selected",
+          "g99_weiyan_selected_edge",
+          "g99_dismantle_native_prompt_short"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "指定右上势魏延为过河拆桥目标",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g99_02_select_dismantle_hand_slot_selected",
+        "g99_dismantle_native_prompt_short",
+        "g99_weiyan_unselected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g99_heartq_dismantle_raised_state_prompt",
+          "g99_weiyan_unselected_edge"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_02_select_dismantle_hand_slot_selected",
+          "g99_weiyan_selected_edge",
+          "g99_dismantle_native_prompt_short"
+        ],
+        [
+          "battle_active_confirm",
+          "g99_heartq_dismantle_raised_state_prompt",
+          "g99_weiyan_selected_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认过河拆桥指定势魏延",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g99_02_select_dismantle_hand_slot_selected",
+        "g99_weiyan_selected_edge",
+        "g99_dismantle_native_prompt_short"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g99_heartq_dismantle_raised_state_prompt",
+          "g99_weiyan_selected_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "点手牌第一槽唯一♦2闪",
+      "timeout": 15,
+      "settle": 0.18,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "g99_native_dismantle_picker_title",
+        "packed_unique_picker_countdown",
+        "packed_unique_picker_first_full",
+        "packed_unique_picker_second_empty"
+      ],
+      "expect_any": [
+        [
+          "g99_dismantle_title_state_prompt",
+          "g99_single_diamondjink_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选择♠4雷杀",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g99_native_thunder_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g99_spade4_thunder_ready_state_prompt",
+          "g99_first_thunder_rank_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_06_select_thunder_hand_slot_selected",
+          "g99_yuanshu_selected_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "雷杀选择左上界袁术",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g99_spade4_thunder_raised_state_prompt",
+        "g99_yuanshu_unselected_edge"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_06_select_thunder_hand_slot_selected",
+          "g99_yuanshu_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g99_spade4_thunder_raised_state_prompt",
+          "g99_yuanshu_selected_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对左上界袁术使用♠4雷杀",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g99_06_select_thunder_hand_slot_selected",
+        "g99_yuanshu_selected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g99_spade4_thunder_raised_state_prompt",
+          "g99_yuanshu_selected_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "发动第一次断粮，展开当前装备牌和手牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.8057291666666667,
+        0.8898148148148148
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g99_native_duanliang_ready_prompt",
+        "g99_native_qinggang_equipped_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g99_duanliang_skill_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_3_ready"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_3_selected",
+          "g99_supply_slot_3_conversion_prompt",
+          "g99_huatuo_unselected_edge"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_3_selected",
+          "g99_supply_slot_3_conversion_prompt",
+          "g99_huatuo_selected_edge"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g99_native_duanliang_active_prompt",
+          "g99_equip_extended_slot_3_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点装备区对应的已装备♠6青釭剑",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g99_native_duanliang_active_prompt",
+        "g99_supply_slot_3_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g99_native_duanliang_active_prompt",
+          "g99_equip_extended_slot_3_ready"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g99_duanliang_prompt_state_prompt",
+          "g99_sword_equipped_slot_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_3_selected",
+          "g99_supply_slot_3_conversion_prompt",
+          "g99_huatuo_unselected_edge"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_3_selected",
+          "g99_supply_slot_3_conversion_prompt",
+          "g99_huatuo_selected_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "断粮指定最右界华佗",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g99_native_duanliang_active_prompt",
+        "g99_supply_slot_3_selected",
+        "g99_supply_slot_3_conversion_prompt",
+        "g99_huatuo_unselected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g99_duanliang_prompt_state_prompt",
+          "g99_sword_used_as_supply_state_prompt",
+          "g99_huatuo_unselected_edge"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_3_selected",
+          "g99_supply_slot_3_conversion_prompt",
+          "g99_huatuo_selected_edge"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_huatuo_selected_edge",
+          "g99_sword_used_as_supply_state_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g99_duanliang_prompt_state_prompt",
+          "g99_sword_used_as_supply_state_prompt",
+          "g99_huatuo_selected_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认把青釭剑转换的兵粮寸断贴给界华佗",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g99_native_duanliang_active_prompt",
+        "g99_supply_slot_3_selected",
+        "g99_supply_slot_3_conversion_prompt",
+        "g99_huatuo_selected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_huatuo_selected_edge",
+          "g99_sword_used_as_supply_state_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g99_duanliang_prompt_state_prompt",
+          "g99_sword_used_as_supply_state_prompt",
+          "g99_huatuo_selected_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "再次发动断粮，准备选手牌诸葛连弩",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.8057291666666667,
+        0.8898148148148148
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g99_native_duanliang_ready_prompt",
+        "g99_no_stale_material_after_2_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g99_duanliang_skill_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_2_ready"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_2_selected",
+          "g99_supply_slot_2_conversion_prompt",
+          "g99_weiyan_unselected_edge"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_2_selected",
+          "g99_supply_slot_2_conversion_prompt",
+          "g99_weiyan_selected_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择♠A诸葛连弩转换兵粮寸断",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g99_native_duanliang_active_prompt",
+        "g99_supply_slot_2_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g99_duanliang_prompt_state_prompt",
+          "g99_crossbow_in_second_slot_state_prompt",
+          "g99_supply_previous_card_consumed_14_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_2_selected",
+          "g99_supply_slot_2_conversion_prompt",
+          "g99_weiyan_unselected_edge"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_2_selected",
+          "g99_supply_slot_2_conversion_prompt",
+          "g99_weiyan_selected_edge"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_14_use_crossbow_hand_slot_selected",
+          "g99_weiyan_selected_edge",
+          "g99_crossbow_used_as_supply_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "指定右上势魏延",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g99_native_duanliang_active_prompt",
+        "g99_supply_slot_2_selected",
+        "g99_supply_slot_2_conversion_prompt",
+        "g99_weiyan_unselected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g99_duanliang_prompt_state_prompt",
+          "g99_crossbow_used_as_supply_state_prompt",
+          "g99_weiyan_unselected_edge"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_2_selected",
+          "g99_supply_slot_2_conversion_prompt",
+          "g99_weiyan_selected_edge"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_14_use_crossbow_hand_slot_selected",
+          "g99_weiyan_selected_edge",
+          "g99_crossbow_used_as_supply_state_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g99_duanliang_prompt_state_prompt",
+          "g99_crossbow_used_as_supply_state_prompt",
+          "g99_weiyan_selected_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认贴兵粮给势魏延",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g99_native_duanliang_active_prompt",
+        "g99_supply_slot_2_selected",
+        "g99_supply_slot_2_conversion_prompt",
+        "g99_weiyan_selected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_14_use_crossbow_hand_slot_selected",
+          "g99_weiyan_selected_edge",
+          "g99_crossbow_used_as_supply_state_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g99_duanliang_prompt_state_prompt",
+          "g99_crossbow_used_as_supply_state_prompt",
+          "g99_weiyan_selected_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "第三次发动断粮",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.8057291666666667,
+        0.8898148148148148
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g99_native_duanliang_ready_prompt",
+        "g99_no_stale_material_after_1_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g99_duanliang_skill_state_prompt",
+          "g99_weiyan_supply_marker_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_1_ready"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_1_selected",
+          "g99_supply_slot_1_conversion_prompt",
+          "g99_yuanshu_unselected_edge"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_1_selected",
+          "g99_supply_slot_1_conversion_prompt",
+          "g99_yuanshu_selected_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♠5杀转换成兵粮寸断",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g99_native_duanliang_active_prompt",
+        "g99_supply_slot_1_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g99_duanliang_prompt_state_prompt",
+          "g99_spade5_slash_ready_state_prompt",
+          "g99_supply_previous_card_consumed_18_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_1_selected",
+          "g99_supply_slot_1_conversion_prompt",
+          "g99_yuanshu_unselected_edge"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_1_selected",
+          "g99_supply_slot_1_conversion_prompt",
+          "g99_yuanshu_selected_edge"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_18_use_spade5_hand_slot_selected",
+          "g99_yuanshu_selected_edge",
+          "g99_slash_used_as_supply_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "指定左上界袁术",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g99_native_duanliang_active_prompt",
+        "g99_supply_slot_1_selected",
+        "g99_supply_slot_1_conversion_prompt",
+        "g99_yuanshu_unselected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g99_duanliang_prompt_state_prompt",
+          "g99_slash_used_as_supply_state_prompt",
+          "g99_yuanshu_unselected_edge"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_native_duanliang_active_prompt",
+          "g99_supply_slot_1_selected",
+          "g99_supply_slot_1_conversion_prompt",
+          "g99_yuanshu_selected_edge"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_18_use_spade5_hand_slot_selected",
+          "g99_yuanshu_selected_edge",
+          "g99_slash_used_as_supply_state_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g99_duanliang_prompt_state_prompt",
+          "g99_slash_used_as_supply_state_prompt",
+          "g99_yuanshu_selected_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认贴兵粮给界袁术，手牌清空",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g99_native_duanliang_active_prompt",
+        "g99_supply_slot_1_selected",
+        "g99_supply_slot_1_conversion_prompt",
+        "g99_yuanshu_selected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g99_18_use_spade5_hand_slot_selected",
+          "g99_yuanshu_selected_edge",
+          "g99_slash_used_as_supply_state_prompt"
+        ],
+        [
+          "battle_active_confirm",
+          "g99_duanliang_prompt_state_prompt",
+          "g99_slash_used_as_supply_state_prompt",
+          "g99_yuanshu_selected_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "三名敌人均出现兵粮标记，结束出牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_idle",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g99_yuanshu_native_supply_marker_prompt",
+        "g99_weiyan_native_supply_marker_prompt",
+        "g99_huatuo_native_supply_marker_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g99_weiyan_supply_marker_state_prompt",
+          "g99_yuanshu_supply_marker_state_prompt",
+          "g99_huatuo_supply_marker_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "界华佗濒死时取消求桃",
+      "timeout": 30,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g99_huatuo_dead_state_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    },
+    {
+      "label": "势魏延濒死时取消求桃",
+      "timeout": 30,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g99_weiyan_dead_state_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "next"
+    },
+    {
+      "label": "界袁术濒死时取消求桃，等待获胜",
+      "timeout": 30,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g99_yuanshu_dead_state_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "next"
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g99_heartq_dismantle_raised_state_prompt",
+    "g99_heartq_dismantle_ready_state_prompt",
+    "g99_spade4_thunder_raised_state_prompt",
+    "g99_spade4_thunder_ready_state_prompt",
+    "g99_spade5_slash_ready_state_prompt",
+    "g99_spade6_sword_raised_state_prompt",
+    "g99_spade6_sword_ready_state_prompt",
+    "g99_spadea_crossbow_raised_state_prompt"
+  ]
+}

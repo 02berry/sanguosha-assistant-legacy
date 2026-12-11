@@ -1,0 +1,196 @@
+{
+  "stage": 155,
+  "source": "https://www.bilibili.com/video/BV1wqXTBdEpW/?p=5",
+  "stage_name": "水淹下邳",
+  "difficulty": "困难",
+  "objective": "一回合内取得内奸胜利",
+  "player": "荀攸",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "用♠J铁索连环横置左上忠臣陈宫和右上主公界吕布。",
+      "source_seconds": [
+        1,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环横置左上忠臣陈宫和右上主公界吕布"
+          },
+          "evidence": "用♠J铁索连环横置左上忠臣陈宫和右上主公界吕布"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "用♥Q过河拆桥指定陈宫，等陈宫自动用♣Q无懈可击抵消。其手牌剩一张♦Q桃。",
+      "source_seconds": [
+        5,
+        9
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥Q过河拆桥",
+            "intent": "用",
+            "instruction": "用♥Q过河拆桥指定陈宫",
+            "target": "陈宫"
+          },
+          "evidence": "用♥Q过河拆桥指定陈宫"
+        },
+        {
+          "op": "wait",
+          "value": "等陈宫自动用♣Q无懈可击抵消",
+          "evidence": "等陈宫自动用♣Q无懈可击抵消"
+        }
+      ],
+      "postcondition": "等陈宫自动用♣Q无懈可击抵消",
+      "unresolved": [
+        {
+          "source_text": "其手牌剩一张♦Q桃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "用♣7南蛮入侵，等界吕布受伤、陈宫濒死后用♦Q桃自救并触发智迟。",
+      "source_seconds": [
+        9,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "用",
+            "instruction": "用♣7南蛮入侵"
+          },
+          "evidence": "用♣7南蛮入侵"
+        },
+        {
+          "op": "wait",
+          "value": "等界吕布受伤、陈宫濒死后用♦Q桃自救并触发智迟",
+          "evidence": "等界吕布受伤、陈宫濒死后用♦Q桃自救并触发智迟"
+        }
+      ],
+      "postcondition": "等界吕布受伤、陈宫濒死后用♦Q桃自救并触发智迟"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♦A决斗指定界吕布，将他打到2点体力。再用♠4雷杀指定界吕布，雷伤经铁索传给陈宫。取消陈宫濒死求桃，等陈宫阵亡，此时界吕布剩1点体力。",
+      "source_seconds": [
+        15,
+        25
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗指定界吕布",
+            "target": "界吕布"
+          },
+          "evidence": "用♦A决斗指定界吕布"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "用",
+            "instruction": "用♠4雷杀指定界吕布",
+            "target": "界吕布"
+          },
+          "evidence": "再用♠4雷杀指定界吕布"
+        },
+        {
+          "op": "cancel",
+          "value": "取消陈宫濒死求桃",
+          "evidence": "取消陈宫濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等陈宫阵亡",
+          "evidence": "等陈宫阵亡"
+        }
+      ],
+      "postcondition": "等陈宫阵亡",
+      "unresolved": [
+        {
+          "source_text": "将他打到2点体力",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "雷伤经铁索传给陈宫",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "此时界吕布剩1点体力",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "发动奇策，选菜单第二排第二项南蛮入侵，将手中最后的♠2雌雄双股剑当作南蛮入侵并确认。取消界吕布求桃，等待内奸胜利。",
+      "source_seconds": [
+        25,
+        37
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "奇策",
+          "evidence": "发动奇策"
+        },
+        {
+          "op": "choose_option",
+          "value": "选菜单第二排第二项南蛮入侵",
+          "evidence": "选菜单第二排第二项南蛮入侵"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "instruction": "将手中最后的♠2雌雄双股剑当作南蛮入侵",
+            "candidate": "手中最后的♠2雌雄双股剑",
+            "as": "南蛮入侵",
+            "cards": [
+              "♠2雌雄双股剑"
+            ]
+          },
+          "evidence": "将手中最后的♠2雌雄双股剑当作南蛮入侵"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "将手中最后的♠2雌雄双股剑当作南蛮入侵并确认"
+        },
+        {
+          "op": "cancel",
+          "value": "取消界吕布求桃",
+          "evidence": "取消界吕布求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待内奸胜利",
+          "evidence": "等待内奸胜利"
+        }
+      ],
+      "postcondition": "等待内奸胜利"
+    }
+  ]
+}

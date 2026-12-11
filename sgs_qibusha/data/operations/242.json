@@ -1,0 +1,394 @@
+{
+  "stage": 242,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=42",
+  "stage_name": "乱世终焉",
+  "difficulty": "噩梦",
+  "objective": "一轮内取得内奸胜利",
+  "player": "神司马懿",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "左侧诸葛诞出杀时取消用♦2闪。等到五谷丰登，取分到自己的♦8杀。保留手里的♦2闪。",
+      "source_seconds": [
+        0,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消用♦2闪",
+          "evidence": "左侧诸葛诞出杀时取消用♦2闪",
+          "when": "左侧诸葛诞出杀"
+        },
+        {
+          "op": "wait",
+          "value": "等到五谷丰登",
+          "evidence": "等到五谷丰登"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "取分到自己的♦8杀",
+            "cards": [
+              "♦8杀"
+            ]
+          },
+          "evidence": "取分到自己的♦8杀"
+        }
+      ],
+      "postcondition": "等到五谷丰登。保留手里的♦2闪"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "己方回合拜印后用极略选「获得技能」，再选完杀并确认。用♥8无中生有，确认集智。",
+      "source_seconds": [
+        9,
+        17
+      ],
+      "inputs": [
+        {
+          "op": "choose_option",
+          "value": "选完杀",
+          "evidence": "选完杀"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "再选完杀并确认"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥8无中生有",
+            "intent": "用",
+            "instruction": "用♥8无中生有"
+          },
+          "evidence": "用♥8无中生有"
+        },
+        {
+          "op": "confirm",
+          "value": "确认集智",
+          "evidence": "确认集智"
+        }
+      ],
+      "postcondition": "己方回合拜印后用极略选「获得技能」"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♥A万箭齐发并确认集智，等刘禅、孙皓和诸葛诞结算。喝♦9酒，用♦10杀打正上刘禅。朱雀羽扇询问时确认转火杀。刘禅触发享乐时交♦2闪，放弃其濒死救援。",
+      "source_seconds": [
+        16,
+        28
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥A万箭齐发",
+            "intent": "用",
+            "instruction": "用♥A万箭齐发并确认集智"
+          },
+          "evidence": "用♥A万箭齐发并确认集智"
+        },
+        {
+          "op": "wait",
+          "value": "等刘禅、孙皓和诸葛诞结算",
+          "evidence": "等刘禅、孙皓和诸葛诞结算"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "喝",
+            "instruction": "喝♦9酒"
+          },
+          "evidence": "喝♦9酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦10杀",
+            "intent": "用",
+            "instruction": "用♦10杀打正上刘禅",
+            "target": "正上刘禅"
+          },
+          "evidence": "用♦10杀打正上刘禅"
+        },
+        {
+          "op": "confirm",
+          "value": "确认转火杀",
+          "evidence": "朱雀羽扇询问时确认转火杀",
+          "when": "朱雀羽扇询问"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃其濒死救援",
+          "evidence": "放弃其濒死救援"
+        }
+      ],
+      "postcondition": "等刘禅、孙皓和诸葛诞结算",
+      "unresolved": [
+        {
+          "source_text": "刘禅触发享乐时交♦2闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "连破选「获得一个额外回合」并结束当前回合。新回合极略选「获得技能」再选制衡。",
+      "source_seconds": [
+        27,
+        36
+      ],
+      "inputs": [
+        {
+          "op": "choose_option",
+          "value": "获得一个额外回合",
+          "evidence": "连破选「获得一个额外回合」"
+        },
+        {
+          "op": "end_play",
+          "value": "结束当前回合",
+          "evidence": "并结束当前回合"
+        },
+        {
+          "op": "choose_option",
+          "value": "获得技能",
+          "evidence": "新回合极略选「获得技能」"
+        },
+        {
+          "op": "choose_option",
+          "value": "制衡",
+          "evidence": "再选制衡"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 5,
+      "pattern": "observe",
+      "source_text": "用制衡弃全部5张手牌，保留装备区♦A朱雀羽扇。摸到三张♦2、♦3、♦4闪，以及♣3酒、♦3顺手牵羊。",
+      "source_seconds": [
+        35,
+        54
+      ],
+      "inputs": [],
+      "postcondition": "保留装备区♦A朱雀羽扇。摸到三张♦2、♦3、♦4闪",
+      "unresolved": [
+        {
+          "source_text": "用制衡弃全部5张手牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "以及♣3酒、♦3顺手牵羊",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "用♦3顺手牵羊指定最右孙皓，拿他唯一手牌♦7杀并确认集智。用集智摸到的♠J铁索连环串联左诸葛诞和右孙皓。",
+      "source_seconds": [
+        52,
+        61
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♦3顺手牵羊指定最右孙皓",
+            "target": "最右孙皓"
+          },
+          "evidence": "用♦3顺手牵羊指定最右孙皓"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "拿他唯一手牌♦7杀并确认集智",
+            "cards": [
+              "♦7杀"
+            ],
+            "zone": "手牌"
+          },
+          "evidence": "拿他唯一手牌♦7杀并确认集智"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "用集智摸到的♠J铁索连环串联左诸葛诞和右孙皓",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "确认集智后对左侧诸葛诞用♥Q过河拆桥，拆他唯一手牌♦Q桃，保留装备。确认集智并拿到♦A决斗。",
+      "source_seconds": [
+        60,
+        66
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认集智后对左侧诸葛诞用♥Q过河拆桥",
+          "evidence": "确认集智后对左侧诸葛诞用♥Q过河拆桥"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "拆他唯一手牌♦Q桃",
+            "cards": [
+              "♦Q桃"
+            ],
+            "zone": "手牌"
+          },
+          "evidence": "拆他唯一手牌♦Q桃"
+        },
+        {
+          "op": "confirm",
+          "value": "确认集智并",
+          "evidence": "确认集智并拿到♦A决斗"
+        }
+      ],
+      "postcondition": "保留装备。拿到♦A决斗"
+    },
+    {
+      "source_step": 8,
+      "pattern": "source_sequence",
+      "source_text": "喝♣3酒，用♦7杀指定右孙皓，确认朱雀羽扇转火杀，使火伤传给左诸葛诞。之后用♦A决斗打剩余体力最低的左诸葛诞，确认集智，放弃其求桃。",
+      "source_seconds": [
+        65,
+        80
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣3酒",
+            "intent": "喝",
+            "instruction": "喝♣3酒"
+          },
+          "evidence": "喝♣3酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀指定右孙皓",
+            "target": "右孙皓"
+          },
+          "evidence": "用♦7杀指定右孙皓"
+        },
+        {
+          "op": "confirm",
+          "value": "确认朱雀羽扇转火杀",
+          "evidence": "确认朱雀羽扇转火杀"
+        },
+        {
+          "op": "confirm",
+          "value": "确认集智",
+          "evidence": "确认集智"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃其求桃",
+          "evidence": "放弃其求桃"
+        }
+      ],
+      "postcondition": "使火伤传给左诸葛诞",
+      "unresolved": [
+        {
+          "source_text": "之后用♦A决斗打剩余体力最低的左诸葛诞",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 9,
+      "pattern": "end_play",
+      "source_text": "连破再选「获得一个额外回合」。装备集智摸到的♣2八卦阵，再结束当前出牌。",
+      "source_seconds": [
+        79,
+        92
+      ],
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "结束当前出牌",
+          "evidence": "再结束当前出牌"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "连破再选「获得一个额外回合」",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "装备集智摸到的♣2八卦阵",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 10,
+      "pattern": "source_sequence",
+      "source_text": "新回合用制衡同时选三张闪、两张桃、装备区的朱雀羽扇和八卦阵，弃7张。得到六张桃和♠4雷杀，使用♠4雷杀打最右孙皓，取消求桃并等待内奸胜利。",
+      "source_seconds": [
+        91,
+        107
+      ],
+      "inputs": [
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "zone": "装备区",
+            "instruction": "选三张闪、两张桃、装备区的朱雀羽扇和八卦阵"
+          },
+          "evidence": "新回合用制衡同时选三张闪、两张桃、装备区的朱雀羽扇和八卦阵",
+          "when": "新回合用制衡同"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃7张"
+          },
+          "evidence": "弃7张"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "使用",
+            "instruction": "使用♠4雷杀打最右孙皓",
+            "target": "最右孙皓"
+          },
+          "evidence": "使用♠4雷杀打最右孙皓"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃并等待内奸胜利"
+        },
+        {
+          "op": "wait",
+          "value": "等待内奸胜利",
+          "evidence": "取消求桃并等待内奸胜利"
+        }
+      ],
+      "postcondition": "得到六张桃和♠4雷杀。等待内奸胜利"
+    }
+  ]
+}

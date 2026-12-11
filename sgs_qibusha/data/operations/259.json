@@ -1,0 +1,180 @@
+{
+  "stage": 259,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=59",
+  "stage_name": "赤壁之火",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼且忠臣存活",
+  "player": "神周瑜",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "使用♠Q铁索连环，只选左侧反贼张辽。上方神曹操和右侧忠臣黄盖已在连环状态，保持原样。",
+      "source_seconds": [
+        15.4,
+        18
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠Q铁索连环",
+            "intent": "使用",
+            "instruction": "使用♠Q铁索连环"
+          },
+          "evidence": "使用♠Q铁索连环"
+        },
+        {
+          "op": "select_target",
+          "value": "左侧反贼张辽",
+          "evidence": "只选左侧反贼张辽"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "上方神曹操和右侧忠臣黄盖已在连环状态",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "保持原样",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "对右侧穿藤甲的黄盖使用♥4火杀。火伤经铁索传到神曹操和张辽。",
+      "source_seconds": [
+        18.4,
+        21.7
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥4火杀",
+            "target": "右侧穿藤甲的黄盖",
+            "instruction": "对右侧穿藤甲的黄盖使用♥4火杀"
+          },
+          "evidence": "对右侧穿藤甲的黄盖使用♥4火杀"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "火伤经铁索传到神曹操和张辽",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "observe",
+      "source_text": "等神曹操自动反复结算【归心】。主录中♠7杀和♦6杀是技能拿走的牌。保持黄盖存活，等火杀结算完成。",
+      "source_seconds": [
+        21.7,
+        28.8
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等神曹操自动反复结算【归心】",
+          "evidence": "等神曹操自动反复结算【归心】"
+        },
+        {
+          "op": "wait",
+          "value": "等火杀结算完成",
+          "evidence": "等火杀结算完成"
+        }
+      ],
+      "postcondition": "等神曹操自动反复结算【归心】。等火杀结算完成",
+      "unresolved": [
+        {
+          "source_text": "保持黄盖存活",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "使用♠J铁索连环，同时选左侧张辽和上方神曹操，使两名反贼连环。",
+      "source_seconds": [
+        28.8,
+        31.1
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "使用",
+            "instruction": "使用♠J铁索连环"
+          },
+          "evidence": "使用♠J铁索连环"
+        },
+        {
+          "op": "select_target",
+          "value": "左侧张辽和上方神曹操",
+          "evidence": "同时选左侧张辽和上方神曹操"
+        }
+      ],
+      "postcondition": "使两名反贼连环"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "发动【业炎】，将两枚一伤火焰分别拖给左侧张辽和上方神曹操各一枚，保留第三枚未分配，确认。",
+      "source_seconds": [
+        32,
+        41.7
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "业炎",
+          "evidence": "发动【业炎】"
+        },
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "确认"
+        }
+      ],
+      "postcondition": "保留第三枚未分配",
+      "unresolved": [
+        {
+          "source_text": "将两枚一伤火焰分别拖给左侧张辽和上方神曹操各一枚",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "cancel",
+      "source_text": "求桃提示出现时取消，等两名反贼阵亡且黄盖存活。",
+      "source_seconds": [
+        41.7,
+        57.2
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消",
+          "evidence": "求桃提示出现时取消",
+          "when": "求桃提示"
+        },
+        {
+          "op": "wait",
+          "value": "等两名反贼阵亡且黄盖存活",
+          "evidence": "等两名反贼阵亡且黄盖存活"
+        }
+      ],
+      "postcondition": "等两名反贼阵亡且黄盖存活"
+    }
+  ]
+}

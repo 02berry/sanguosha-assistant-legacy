@@ -1,0 +1,298 @@
+{
+  "stage": 180,
+  "source": "https://www.bilibili.com/video/BV1YUX5BhEDs/?p=10",
+  "stage_name": "螟蛉之殇",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀所有反贼和内奸",
+  "player": "刘封",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "pick_from_zone",
+      "source_text": "准备阶段陷嗣指定最右周妃和左上界邓艾。先选周妃手牌区三张背面牌的中间一张，事后可见为♦7杀。再取界邓艾装备区♠2藤甲。等周妃良姻、界邓艾屯田及正常摸牌。",
+      "source_seconds": [
+        0,
+        13
+      ],
+      "phase": "prepare",
+      "inputs": [
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "zone": "手牌区",
+            "instruction": "选周妃手牌区三张背面牌的中间一张"
+          },
+          "evidence": "先选周妃手牌区三张背面牌的中间一张"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "取界邓艾装备区♠2藤甲",
+            "cards": [
+              "♠2藤甲"
+            ],
+            "zone": "装备区"
+          },
+          "evidence": "再取界邓艾装备区♠2藤甲"
+        },
+        {
+          "op": "wait",
+          "value": "等周妃良姻、界邓艾屯田及正常摸牌",
+          "evidence": "等周妃良姻、界邓艾屯田及正常摸牌"
+        }
+      ],
+      "postcondition": "等周妃良姻、界邓艾屯田及正常摸牌",
+      "unresolved": [
+        {
+          "source_text": "准备阶段陷嗣指定最右周妃和左上界邓艾",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "事后可见为♦7杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "重铸♠Q铁索连环，拿到♥A万箭齐发。使用♣Q借刀杀人，依次指定右上持古锭刀的忠臣SP马超和刘封自己。",
+      "source_seconds": [
+        13,
+        17
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠Q铁索连环",
+            "intent": "重铸",
+            "instruction": "重铸♠Q铁索连环"
+          },
+          "evidence": "重铸♠Q铁索连环"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣Q借刀杀人",
+            "intent": "使用",
+            "instruction": "使用♣Q借刀杀人"
+          },
+          "evidence": "使用♣Q借刀杀人"
+        },
+        {
+          "op": "select_target",
+          "value": "右上持古锭刀的忠臣SP马超和刘封自己",
+          "evidence": "依次指定右上持古锭刀的忠臣SP马超和刘封自己"
+        }
+      ],
+      "postcondition": "拿到♥A万箭齐发"
+    },
+    {
+      "source_step": 3,
+      "pattern": "cancel",
+      "source_text": "SP马超用两张逆当杀，借誓仇同时打刘封、刘禅和界邓艾。取消自己出闪，保留♦2闪。等刘禅享乐令杀对他无效、界邓艾出闪并触发屯田，以及周妃良姻补♦9酒。",
+      "source_seconds": [
+        17,
+        28
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消自己出闪",
+          "evidence": "取消自己出闪"
+        },
+        {
+          "op": "wait",
+          "value": "等刘禅享乐令杀对他无效、界邓艾出闪并触发屯田",
+          "evidence": "等刘禅享乐令杀对他无效、界邓艾出闪并触发屯田"
+        }
+      ],
+      "postcondition": "保留♦2闪。等刘禅享乐令杀对他无效、界邓艾出闪并触发屯田",
+      "unresolved": [
+        {
+          "source_text": "SP马超用两张逆当杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "借誓仇同时打刘封、刘禅和界邓艾",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "以及周妃良姻补♦9酒",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♥A万箭齐发。取消刘禅的濒死求桃，等刘禅阵亡和发三张奖励牌，再等万箭对其余角色结算完毕。",
+      "source_seconds": [
+        28,
+        45
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥A万箭齐发",
+            "intent": "用",
+            "instruction": "用♥A万箭齐发"
+          },
+          "evidence": "用♥A万箭齐发"
+        },
+        {
+          "op": "cancel",
+          "value": "取消刘禅的濒死求桃",
+          "evidence": "取消刘禅的濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等刘禅阵亡和发三张奖励牌",
+          "evidence": "等刘禅阵亡和发三张奖励牌"
+        },
+        {
+          "op": "wait",
+          "value": "等万箭对其余角色结算完毕",
+          "evidence": "再等万箭对其余角色结算完毕"
+        }
+      ],
+      "postcondition": "等刘禅阵亡和发三张奖励牌。再等万箭对其余角色结算完毕"
+    },
+    {
+      "source_step": 5,
+      "pattern": "use_card",
+      "source_text": "喝♦9酒，装备♥5麒麟弓。用剩下的♠J铁索连环横置最左内奸严颜与左上反贼界邓艾。用♠4雷杀打界邓艾，让雷伤传给严颜。",
+      "source_seconds": [
+        45,
+        57
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "喝",
+            "instruction": "喝♦9酒"
+          },
+          "evidence": "喝♦9酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥5麒麟弓",
+            "intent": "装备",
+            "instruction": "装备♥5麒麟弓"
+          },
+          "evidence": "装备♥5麒麟弓"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用剩下的♠J铁索连环横置最左内奸严颜与左上反贼界邓艾"
+          },
+          "evidence": "用剩下的♠J铁索连环横置最左内奸严颜与左上反贼界邓艾"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "用",
+            "instruction": "用♠4雷杀打界邓艾",
+            "target": "界邓艾"
+          },
+          "evidence": "用♠4雷杀打界邓艾"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "让雷伤传给严颜",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "装备♦A诸葛连弩。用♠7杀打最左严颜，等待拒战令刘封摸到♣5杀。取消严颜的求桃，等其阵亡。",
+      "source_seconds": [
+        57,
+        69
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♦A诸葛连弩"
+          },
+          "evidence": "装备♦A诸葛连弩"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠7杀",
+            "intent": "用",
+            "instruction": "用♠7杀打最左严颜",
+            "target": "最左严颜"
+          },
+          "evidence": "用♠7杀打最左严颜"
+        },
+        {
+          "op": "wait",
+          "value": "等待拒战令刘封摸到♣5杀",
+          "evidence": "等待拒战令刘封摸到♣5杀"
+        },
+        {
+          "op": "cancel",
+          "value": "取消严颜的求桃",
+          "evidence": "取消严颜的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等其阵亡",
+          "evidence": "等其阵亡"
+        }
+      ],
+      "postcondition": "等待拒战令刘封摸到♣5杀。等其阵亡"
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "用♣5杀指定左上界邓艾，取消其濒死求桃，等待通关。",
+      "source_seconds": [
+        69,
+        81
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣5杀",
+            "intent": "用",
+            "instruction": "用♣5杀指定左上界邓艾",
+            "target": "左上界邓艾"
+          },
+          "evidence": "用♣5杀指定左上界邓艾"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其濒死求桃",
+          "evidence": "取消其濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

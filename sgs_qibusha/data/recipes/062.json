@@ -1,0 +1,89 @@
+{
+  "stage": 62,
+  "title": "逞勇魔将",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1jdXpBZEms/?p=2",
+  "locators": {},
+  "actions": [
+    {
+      "label": "选择梅花Q借刀杀人",
+      "expect": [
+        "battle_idle",
+        "card_borrow_club_q_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "card_borrow_club_q_ready"
+    },
+    {
+      "label": "唯一合法组合神赵云杀华雄自己，自动选完确认",
+      "expect": [
+        "battle_active_confirm",
+        "card_borrow_club_q_raised"
+      ],
+      "settle": 1.15,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择方块9酒",
+      "expect": [
+        "battle_idle",
+        "card_wine_diamond_9_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "card_wine_diamond_9_ready"
+    },
+    {
+      "label": "确认方块9酒",
+      "expect": [
+        "battle_active_confirm",
+        "card_wine_diamond_9_raised"
+      ],
+      "settle": 0.52,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择黑桃A古锭刀",
+      "expect": [
+        "battle_idle",
+        "card_ancient_blade_spade_a_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "card_ancient_blade_spade_a_ready"
+    },
+    {
+      "label": "确认黑桃A古锭刀",
+      "expect": [
+        "battle_active_confirm",
+        "card_ancient_blade_spade_a_raised"
+      ],
+      "settle": 0.52,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择方块6杀空手神赵云",
+      "expect": [
+        "battle_idle",
+        "card_slash_diamond_6_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "card_slash_diamond_6_ready"
+    },
+    {
+      "label": "确认方块6杀空手神赵云",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised"
+      ],
+      "settle": 0,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    }
+  ]
+}

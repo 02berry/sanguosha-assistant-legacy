@@ -1,0 +1,987 @@
+{
+  "stage": 87,
+  "title": "北海显义",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1beXsBDEtr/?p=7",
+  "locators": {
+    "g87_black_ten_right": {
+      "region": [
+        0.21979166666666666,
+        0.2833333333333333,
+        0.30833333333333335,
+        0.3851851851851852
+      ],
+      "template": "ui/stage87/g87_black_ten_right.png",
+      "max_distance": 0.075
+    },
+    "g87_borrow_first_prompt": {
+      "region": [
+        0.23645833333333333,
+        0.7166666666666667,
+        0.5145833333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage87/g87_borrow_first_prompt_native_0026.png",
+      "max_distance": 0.087
+    },
+    "g87_borrow_ordered": {
+      "region": [
+        0.271875,
+        0.7111111111111111,
+        0.5302083333333333,
+        0.7314814814814815
+      ],
+      "template": "ui/stage87/g87_borrow_ordered.png",
+      "max_distance": 0.078
+    },
+    "g87_borrow_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.25052083333333336,
+        0.8240740740740741
+      ],
+      "template": "ui/stage87/g87_borrow_raised.png",
+      "max_distance": 0.067
+    },
+    "g87_borrow_ready": {
+      "region": [
+        0.17291666666666666,
+        0.762962962962963,
+        0.25052083333333336,
+        0.8388888888888889
+      ],
+      "template": "ui/stage87/g87_borrow_ready.png",
+      "max_distance": 0.067
+    },
+    "g87_borrow_second_prompt": {
+      "region": [
+        0.2734375,
+        0.7111111111111111,
+        0.5338541666666666,
+        0.7314814814814815
+      ],
+      "template": "ui/stage87/g87_borrow_second_prompt.png",
+      "max_distance": 0.078
+    },
+    "g87_first_ten_after_snatch": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage87/g87_first_ten_after_snatch.png",
+      "max_distance": 0.055
+    },
+    "g87_four_rank": {
+      "region": [
+        0.17291666666666666,
+        0.762962962962963,
+        0.1890625,
+        0.8203703703703704
+      ],
+      "template": "ui/stage87/official_1b32ad59ea82b62dcd4a790d.png",
+      "max_distance": 0.065,
+      "reference_capture": {
+        "run": "20261202_234918_6886d4",
+        "frame": "16_slash4_pick.png"
+      }
+    },
+    "g87_kongrong_selected": {
+      "region": [
+        0.25677083333333334,
+        0.31203703703703706,
+        0.40729166666666666,
+        0.34444444444444444
+      ],
+      "selected_glow": 0.045
+    },
+    "g87_kongrong_unselected": {
+      "region": [
+        0.25677083333333334,
+        0.31203703703703706,
+        0.40729166666666666,
+        0.34444444444444444
+      ],
+      "unselected_glow": 0.045
+    },
+    "g87_mayuanyi_defeated": {
+      "region": [
+        0.634375,
+        0.07407407407407407,
+        0.7125,
+        0.2601851851851852
+      ],
+      "template": "ui/stage87/g87_mayuanyi_defeated.png",
+      "max_distance": 0.087
+    },
+    "g87_mayuanyi_dying": {
+      "region": [
+        0.65,
+        0.09722222222222222,
+        0.6770833333333334,
+        0.225
+      ],
+      "template": "ui/stage87/g87_mayuanyi_dying.png",
+      "max_distance": 0.094
+    },
+    "g87_mayuanyi_selected": {
+      "region": [
+        0.5911458333333334,
+        0.3138888888888889,
+        0.7359375,
+        0.34629629629629627
+      ],
+      "selected_glow": 0.058
+    },
+    "g87_mayuanyi_unselected": {
+      "region": [
+        0.5911458333333334,
+        0.3138888888888889,
+        0.7359375,
+        0.34629629629629627
+      ],
+      "unselected_glow": 0.058
+    },
+    "g87_native_stolen_ten_rank": {
+      "region": [
+        0.4713541666666667,
+        0.7648148148148148,
+        0.49166666666666664,
+        0.8212962962962963
+      ],
+      "template": "ui/stage87/g87_native_stolen_ten_rank.png",
+      "max_distance": 0.085
+    },
+    "g87_native_tianyi_button": {
+      "region": [
+        0.765625,
+        0.8453703703703703,
+        0.8479166666666667,
+        0.8898148148148148
+      ],
+      "template": "ui/stage87/g87_native_tianyi_button.png",
+      "max_distance": 0.085
+    },
+    "g87_pindian_third_ten": {
+      "region": [
+        0.2708333333333333,
+        0.762962962962963,
+        0.3484375,
+        0.8388888888888889
+      ],
+      "template": "ui/stage87/official_9a5b8c28bd95231ff6546c43.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_234918_6886d4",
+        "frame": "11_tianyi_pick.png"
+      }
+    },
+    "g87_pindian_third_ten_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3484375,
+        0.8240740740740741
+      ],
+      "template": "ui/stage87/g87_pindian_third_ten_raised.png",
+      "max_distance": 0.067
+    },
+    "g87_red_ten_left": {
+      "region": [
+        0.12135416666666667,
+        0.2833333333333333,
+        0.209375,
+        0.38333333333333336
+      ],
+      "template": "ui/stage87/g87_red_ten_left.png",
+      "max_distance": 0.075
+    },
+    "g87_slash_four_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.25052083333333336,
+        0.8240740740740741
+      ],
+      "template": "ui/stage87/official_9e7df120a1f74c0995a24acc.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_234918_6886d4",
+        "frame": "18_slash4_ok.png"
+      }
+    },
+    "g87_slash_four_ready": {
+      "region": [
+        0.17291666666666666,
+        0.762962962962963,
+        0.25052083333333336,
+        0.8388888888888889
+      ],
+      "template": "ui/stage87/official_580724fc0f453fe57440eb89.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_234918_6886d4",
+        "frame": "16_slash4_pick.png"
+      }
+    },
+    "g87_slash_four_selected_early": {
+      "region": [
+        0.16822916666666668,
+        0.7416666666666667,
+        0.20208333333333334,
+        0.862037037037037
+      ],
+      "template": "ui/stage87/g87_slash_four_selected_early.png",
+      "max_distance": 0.055
+    },
+    "g87_slot_1_of_5_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 5
+      }
+    },
+    "g87_slot_2_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g87_slot_2_of_6_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 6
+      }
+    },
+    "g87_slot_4_of_4_raised": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g87_snatch_panel": {
+      "region": [
+        0.4296875,
+        0.16203703703703703,
+        0.5911458333333334,
+        0.2
+      ],
+      "template": "ui/stage87/g87_snatch_panel.png",
+      "max_distance": 0.065
+    },
+    "g87_snatch_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "g87_snatch_picker_slot_1": {
+      "region": [
+        0.12864583333333332,
+        0.25,
+        0.21458333333333332,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.62
+    },
+    "g87_snatch_picker_slot_2": {
+      "region": [
+        0.23020833333333332,
+        0.25,
+        0.31614583333333335,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.62
+    },
+    "g87_snatch_picker_slot_3": {
+      "region": [
+        0.33177083333333335,
+        0.25,
+        0.41770833333333335,
+        0.2916666666666667
+      ],
+      "max_brightness": 0.48
+    },
+    "g87_snatch_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage87/g87_snatch_raised.png",
+      "max_distance": 0.067
+    },
+    "g87_snatch_ready": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage87/g87_snatch_ready.png",
+      "max_distance": 0.067
+    },
+    "g87_stolen_ten_fifth": {
+      "region": [
+        0.46770833333333334,
+        0.762962962962963,
+        0.5453125,
+        0.8388888888888889
+      ],
+      "template": "ui/stage87/g87_stolen_ten_fifth.png",
+      "max_distance": 0.067
+    },
+    "g87_stolen_ten_fourth": {
+      "region": [
+        0.3692708333333333,
+        0.762962962962963,
+        0.446875,
+        0.8388888888888889
+      ],
+      "template": "ui/stage87/official_f4c9d239350e58facff1984e.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_234918_6886d4",
+        "frame": "13_slash10_pick.png"
+      }
+    },
+    "g87_stolen_ten_raised": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.446875,
+        0.8240740740740741
+      ],
+      "template": "ui/stage87/official_5af7235d29ed5497fa7da2c9.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_234918_6886d4",
+        "frame": "15_slash10_ok.png"
+      }
+    },
+    "g87_third_ten_on_left": {
+      "region": [
+        0.39427083333333335,
+        0.3111111111111111,
+        0.48125,
+        0.3851851851851852
+      ],
+      "template": "ui/stage87/official_4f12a3751adaa41bcee22359.png",
+      "max_distance": 0.079,
+      "reference_capture": {
+        "run": "20261202_234918_6886d4",
+        "frame": "12_tianyi_ok.png"
+      }
+    },
+    "g87_tianyi_active": {
+      "region": [
+        0.7786458333333334,
+        0.8518518518518519,
+        0.834375,
+        0.9111111111111111
+      ],
+      "template": "ui/stage87/official_c30af52c07453ca90a192c4d.png",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261202_234918_6886d4",
+        "frame": "09_tianyi_target.png"
+      }
+    },
+    "g87_tianyi_button": {
+      "region": [
+        0.7786458333333334,
+        0.8518518518518519,
+        0.834375,
+        0.9111111111111111
+      ],
+      "template": "ui/stage87/g87_tianyi_button.png",
+      "max_distance": 0.08
+    },
+    "g87_tianyi_confirm_active": {
+      "region": [
+        0.446875,
+        0.5824074074074074,
+        0.5546875,
+        0.6462962962962963
+      ],
+      "template": "ui/stage87/official_792274e00ad6c78ccb4d6708.png",
+      "max_distance": 0.068,
+      "reference_capture": {
+        "run": "20261202_234918_6886d4",
+        "frame": "12_tianyi_ok.png"
+      }
+    },
+    "g87_tianyi_confirm_disabled": {
+      "region": [
+        0.446875,
+        0.5824074074074074,
+        0.5546875,
+        0.6462962962962963
+      ],
+      "template": "ui/stage87/official_b64c1911c6bde9aad17f9e56.png",
+      "max_distance": 0.055,
+      "reference_capture": {
+        "run": "20261202_234918_6886d4",
+        "frame": "11_tianyi_pick.png"
+      }
+    },
+    "g87_tianyi_target_prompt": {
+      "region": [
+        0.3229166666666667,
+        0.712037037037037,
+        0.578125,
+        0.7314814814814815
+      ],
+      "template": "ui/stage87/g87_tianyi_target_prompt.png",
+      "max_distance": 0.068
+    },
+    "g87_tianyi_title": {
+      "region": [
+        0.46041666666666664,
+        0.22314814814814815,
+        0.5583333333333333,
+        0.2740740740740741
+      ],
+      "template": "ui/stage87/official_2d4cd59452083e6782fcf4bf.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261202_234918_6886d4",
+        "frame": "11_tianyi_pick.png"
+      }
+    },
+    "g87_tianyi_title_selected": {
+      "region": [
+        0.46041666666666664,
+        0.24074074074074073,
+        0.5583333333333333,
+        0.29074074074074074
+      ],
+      "template": "ui/stage87/official_718fe3404885a96f16f232f6.png",
+      "max_distance": 0.089,
+      "reference_capture": {
+        "run": "20261202_234918_6886d4",
+        "frame": "12_tianyi_ok.png"
+      }
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage87/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261202_234918_6886d4",
+        "frame": "09_tianyi_target.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选♣Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "slot": 2,
+        "count": 6
+      },
+      "expect": [
+        "battle_idle",
+        "g87_borrow_ready"
+      ]
+    },
+    {
+      "label": "指定持青釭剑的左上孔融",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g87_slot_2_of_6_raised",
+        "g87_kongrong_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g87_borrow_raised",
+          "g87_borrow_first_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g87_borrow_raised",
+          "g87_kongrong_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g87_borrow_raised",
+          "g87_kongrong_selected",
+          "g87_borrow_second_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g87_slot_2_of_6_raised",
+          "g87_kongrong_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g87_slot_2_of_6_raised",
+          "g87_kongrong_selected",
+          "g87_mayuanyi_selected"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g87_borrow_raised",
+          "g87_kongrong_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "指定右上马元义",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g87_slot_2_of_6_raised",
+        "g87_kongrong_selected",
+        "g87_mayuanyi_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g87_borrow_raised",
+          "g87_kongrong_selected",
+          "g87_borrow_second_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g87_borrow_raised",
+          "g87_kongrong_selected",
+          "g87_mayuanyi_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g87_borrow_raised",
+          "g87_kongrong_selected",
+          "g87_mayuanyi_selected",
+          "g87_borrow_ordered"
+        ],
+        [
+          "battle_active_confirm",
+          "g87_slot_2_of_6_raised",
+          "g87_kongrong_selected",
+          "g87_mayuanyi_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♣Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g87_slot_2_of_6_raised",
+        "g87_kongrong_selected",
+        "g87_mayuanyi_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g87_borrow_raised",
+          "g87_kongrong_selected",
+          "g87_mayuanyi_selected",
+          "g87_borrow_ordered"
+        ]
+      ]
+    },
+    {
+      "label": "选♦3顺手牵羊",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "slot": 1,
+        "count": 5
+      },
+      "expect": [
+        "battle_idle",
+        "g87_snatch_ready"
+      ]
+    },
+    {
+      "label": "指定右上马元义",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g87_slot_1_of_5_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g87_snatch_raised"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g87_snatch_raised",
+          "g87_mayuanyi_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g87_slot_1_of_5_raised",
+          "g87_mayuanyi_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♦3顺手牵羊",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g87_slot_1_of_5_raised",
+        "g87_mayuanyi_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g87_snatch_raised",
+          "g87_mayuanyi_selected"
+        ]
+      ]
+    },
+    {
+      "label": "拿马元义右侧黑色10杀，保留左侧♥10杀",
+      "timeout": 18,
+      "settle": 0.16,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "g87_snatch_picker_countdown",
+        "g87_snatch_picker_slot_1",
+        "g87_snatch_picker_slot_2",
+        "g87_snatch_picker_slot_3"
+      ],
+      "expect_any": [
+        [
+          "g87_snatch_panel",
+          "g87_red_ten_left",
+          "g87_black_ten_right"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g87_native_tianyi_button",
+          "g87_native_stolen_ten_rank"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "发动天义",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.8036458333333333,
+        0.8601851851851852
+      ],
+      "expect": [
+        "battle_idle",
+        "g87_native_tianyi_button",
+        "g87_native_stolen_ten_rank"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g87_tianyi_button",
+          "g87_stolen_ten_fifth",
+          "g87_first_ten_after_snatch"
+        ],
+        [
+          "battle_idle",
+          "g87_tianyi_button",
+          "g87_stolen_ten_fifth"
+        ]
+      ]
+    },
+    {
+      "label": "天义指定左上孔融",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g87_kongrong_unselected",
+        "g87_tianyi_active"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g87_tianyi_active",
+          "g87_tianyi_target_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g87_kongrong_selected",
+          "g87_tianyi_active",
+          "g87_tianyi_target_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g87_kongrong_selected",
+          "g87_tianyi_active"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认与孔融拼点",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g87_kongrong_selected",
+        "g87_tianyi_active"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g87_kongrong_selected",
+          "g87_tianyi_active",
+          "g87_tianyi_target_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "拼点面板选择己方第3槽黑色10杀",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "slot": 3,
+        "count": 5
+      },
+      "expect": [
+        "g87_tianyi_title",
+        "g87_tianyi_confirm_disabled",
+        "g87_pindian_third_ten"
+      ],
+      "skip_if": [
+        [
+          "g87_tianyi_title_selected",
+          "g87_tianyi_confirm_active",
+          "g87_third_ten_on_left",
+          "g87_pindian_third_ten_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "在拼点面板中央确定，赢过♦2闪",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.5,
+        0.6148148148148148
+      ],
+      "expect": [
+        "g87_tianyi_confirm_active",
+        "g87_third_ten_on_left"
+      ],
+      "expect_any": [
+        [
+          "g87_tianyi_title_selected",
+          "g87_tianyi_confirm_active",
+          "g87_third_ten_on_left",
+          "g87_pindian_third_ten_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选刚取得的最右黑色10杀",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "battle_idle",
+        "g87_stolen_ten_fourth"
+      ]
+    },
+    {
+      "label": "指定右上马元义",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g87_slot_4_of_4_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g87_stolen_ten_raised"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g87_stolen_ten_raised",
+          "g87_mayuanyi_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g87_slot_4_of_4_raised",
+          "g87_mayuanyi_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认刚取得的最右黑色10杀",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g87_slot_4_of_4_raised",
+        "g87_mayuanyi_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g87_stolen_ten_raised",
+          "g87_mayuanyi_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选第二槽黑色4杀",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g87_slash_four_ready",
+        "g87_four_rank"
+      ]
+    },
+    {
+      "label": "指定右上马元义",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g87_slot_2_of_3_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g87_slash_four_selected_early"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g87_slash_four_raised",
+          "g87_mayuanyi_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g87_slot_2_of_3_raised",
+          "g87_mayuanyi_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认第二槽黑色4杀",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g87_slot_2_of_3_raised",
+        "g87_mayuanyi_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g87_slash_four_raised",
+          "g87_mayuanyi_selected"
+        ]
+      ]
+    },
+    {
+      "label": "马元义求桃时取消，若已阵亡则跳过",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "g87_mayuanyi_dying"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g87_mayuanyi_dying"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g87_mayuanyi_defeated"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

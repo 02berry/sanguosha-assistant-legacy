@@ -1,0 +1,603 @@
+{
+  "stage": 434,
+  "title": "奋武扬威",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=34",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g434_d9_wine_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage434/g434_d9_wine_raised.png",
+      "max_distance": 0.047
+    },
+    "g434_d9_wine_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage434/g434_d9_wine_ready.png",
+      "max_distance": 0.058
+    },
+    "g434_guding_equipped": {
+      "region": [
+        0.890625,
+        0.8675925925925926,
+        0.9770833333333333,
+        0.9194444444444444
+      ],
+      "template": "ui/stage434/g434_guding_equipped.png",
+      "max_distance": 0.075
+    },
+    "g434_h4_fire_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage434/g434_h4_fire_slash_raised.png",
+      "max_distance": 0.047
+    },
+    "g434_h4_fire_slash_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage434/g434_h4_fire_slash_ready.png",
+      "max_distance": 0.058
+    },
+    "g434_heqi_orange_target": {
+      "region": [
+        0.8494791666666667,
+        0.9425925925925925,
+        0.9828125,
+        0.9972222222222222
+      ],
+      "template": "ui/stage434/g434_heqi_orange_target.png",
+      "max_distance": 0.087
+    },
+    "g434_heqi_unselected_portrait": {
+      "region": [
+        0.8494791666666667,
+        0.9425925925925925,
+        0.9828125,
+        0.9972222222222222
+      ],
+      "template": "ui/stage434/g434_heqi_unselected_portrait.png",
+      "max_distance": 0.087
+    },
+    "g434_qizhou_mark_card_prompt": {
+      "region": [
+        0.24375,
+        0.700925925925926,
+        0.7708333333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage434/g434_qizhou_mark_card_prompt.png",
+      "max_distance": 0.069
+    },
+    "g434_qizhou_player_prompt": {
+      "region": [
+        0.2526041666666667,
+        0.6981481481481482,
+        0.7473958333333334,
+        0.7425925925925926
+      ],
+      "template": "ui/stage434/g434_qizhou_player_prompt.png",
+      "max_distance": 0.071
+    },
+    "g434_s4_converted_to_duel_and_raised": {
+      "region": [
+        0.07604166666666666,
+        0.7444444444444445,
+        0.16510416666666666,
+        0.8777777777777778
+      ],
+      "template": "ui/stage434/g434_s4_converted_to_duel_and_raised.png",
+      "max_distance": 0.054
+    },
+    "g434_s4_shanxi_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage434/g434_s4_shanxi_ready.png",
+      "max_distance": 0.058
+    },
+    "g434_s4_thunder_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage434/g434_s4_thunder_slash_raised.png",
+      "max_distance": 0.046
+    },
+    "g434_s4_thunder_slash_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage434/g434_s4_thunder_slash_ready.png",
+      "max_distance": 0.058
+    },
+    "g434_s_a_guding_raised": {
+      "region": [
+        0.38645833333333335,
+        0.7444444444444445,
+        0.4786458333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage434/g434_s_a_guding_raised.png",
+      "max_distance": 0.048
+    },
+    "g434_s_a_guding_ready": {
+      "region": [
+        0.38645833333333335,
+        0.7574074074074074,
+        0.4786458333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage434/g434_s_a_guding_ready.png",
+      "max_distance": 0.058
+    },
+    "g434_s_a_guding_ready_step2_0231": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4625,
+        0.8333333333333334
+      ],
+      "template": "ui/stage434/g434_s_a_guding_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g434_shanxi_choose_material_prompt": {
+      "region": [
+        0.27708333333333335,
+        0.7027777777777777,
+        0.7239583333333334,
+        0.7398148148148148
+      ],
+      "template": "ui/stage434/g434_shanxi_choose_material_prompt.png",
+      "max_distance": 0.072
+    },
+    "g434_shanxi_skill_enabled": {
+      "region": [
+        0.7515625,
+        0.8564814814814815,
+        0.8380208333333333,
+        0.9611111111111111
+      ],
+      "template": "ui/stage434/g434_shanxi_skill_enabled.png",
+      "max_distance": 0.088
+    },
+    "g434_zhangliao_dead": {
+      "region": [
+        0.43385416666666665,
+        0.06759259259259259,
+        0.5734375,
+        0.2916666666666667
+      ],
+      "template": "ui/stage434/g434_zhangliao_dead.png",
+      "max_distance": 0.1
+    },
+    "g434_zhangliao_no_hand_cards": {
+      "region": [
+        0.4296875,
+        0.29444444444444445,
+        0.46041666666666664,
+        0.3388888888888889
+      ],
+      "template": "ui/stage434/g434_zhangliao_no_hand_cards.png",
+      "max_distance": 0.073
+    },
+    "g434_zhangliao_orange_duel_target": {
+      "region": [
+        0.42083333333333334,
+        0.2916666666666667,
+        0.5776041666666667,
+        0.3648148148148148
+      ],
+      "template": "ui/stage434/g434_zhangliao_orange_duel_target.png",
+      "max_distance": 0.079
+    },
+    "g434_zhangliao_orange_slash_target": {
+      "region": [
+        0.42083333333333334,
+        0.28888888888888886,
+        0.5776041666666667,
+        0.3648148148148148
+      ],
+      "template": "ui/stage434/g434_zhangliao_orange_slash_target.png",
+      "max_distance": 0.082
+    },
+    "g434_zhangliao_rescue_mark": {
+      "region": [
+        0.478125,
+        0.09907407407407408,
+        0.5348958333333333,
+        0.2916666666666667
+      ],
+      "template": "ui/stage434/g434_zhangliao_rescue_mark.png",
+      "max_distance": 0.085
+    },
+    "g434_zhangliao_rescue_prompt": {
+      "region": [
+        0.3109375,
+        0.7055555555555556,
+        0.6890625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage434/g434_zhangliao_rescue_prompt.png",
+      "max_distance": 0.07
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g434_s4_thunder_slash_raised__raised_slot_standard_1_3": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage434/g434_s4_thunder_slash_raised.png",
+      "max_distance": 0.046,
+      "recorded_slot_geometry": {
+        "count": 3,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g434_s4_converted_to_duel_and_raised__raised_slot_standard_1_3": {
+      "region": [
+        0.07604166666666666,
+        0.7444444444444445,
+        0.16510416666666666,
+        0.8777777777777778
+      ],
+      "template": "ui/stage434/g434_s4_converted_to_duel_and_raised.png",
+      "max_distance": 0.054,
+      "recorded_slot_geometry": {
+        "count": 3,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g434_d9_wine_raised__raised_slot_standard_1_2": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage434/g434_d9_wine_raised.png",
+      "max_distance": 0.047,
+      "recorded_slot_geometry": {
+        "count": 2,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g434_h4_fire_slash_raised__raised_slot_standard_1_1": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage434/g434_h4_fire_slash_raised.png",
+      "max_distance": 0.047,
+      "recorded_slot_geometry": {
+        "count": 1,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "native_hand_ready_standard_3_1": {
+      "hand_slot_ready": {
+        "count": 3,
+        "slot": 1
+      }
+    },
+    "g434_s4_thunder_slash_raised__raised_slot_standard_1_3__native_pose": {
+      "hand_slot_selected": {
+        "count": 3,
+        "slot": 1
+      }
+    },
+    "g434_s4_converted_to_duel_and_raised__raised_slot_standard_1_3__native_pose": {
+      "hand_slot_selected": {
+        "count": 3,
+        "slot": 1
+      }
+    },
+    "g434_d9_wine_raised__raised_slot_standard_1_2__native_pose": {
+      "hand_slot_selected": {
+        "count": 2,
+        "slot": 1
+      }
+    },
+    "g434_h4_fire_slash_raised__raised_slot_standard_1_1__native_pose": {
+      "hand_slot_selected": {
+        "count": 1,
+        "slot": 1
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择第四槽黑桃A古锭刀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4244791666666667,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g434_s_a_guding_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g434_s_a_guding_ready_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "确认已抬起的黑桃A古锭刀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g434_s_a_guding_raised"
+      ]
+    },
+    {
+      "label": "绮胄应机牌选择右下自己的势·贺齐",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9244791666666666,
+        0.799074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g434_qizhou_player_prompt",
+        "g434_guding_equipped",
+        "g434_heqi_unselected_portrait"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g434_qizhou_player_prompt",
+          "g434_heqi_orange_target"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对自己已选中后确认应机牌所属角色",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g434_qizhou_player_prompt",
+        "g434_heqi_orange_target"
+      ]
+    },
+    {
+      "label": "应机牌标记选择首槽黑桃4雷杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.1125,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g434_qizhou_mark_card_prompt",
+        "g434_s4_thunder_slash_ready"
+      ]
+    },
+    {
+      "label": "确认黑桃4雷杀已抬起，提交绮胄标记",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g434_qizhou_mark_card_prompt",
+        "g434_s4_thunder_slash_raised"
+      ]
+    },
+    {
+      "label": "点击已可用的闪袭技能",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g434_shanxi_skill_enabled",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g434_shanxi_skill_enabled",
+        "g434_s4_thunder_slash_ready"
+      ]
+    },
+    {
+      "label": "闪袭选择首槽黑桃4雷杀当决斗",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.1125,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g434_shanxi_choose_material_prompt",
+        "g434_s4_shanxi_ready"
+      ]
+    },
+    {
+      "label": "核对雷杀已转成决斗和正上界张辽橙框，确认",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g434_s4_converted_to_duel_and_raised",
+        "g434_zhangliao_orange_duel_target"
+      ]
+    },
+    {
+      "label": "核对张辽已经空手，选首槽方块9酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.1125,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g434_zhangliao_no_hand_cards",
+        "g434_d9_wine_ready"
+      ]
+    },
+    {
+      "label": "确认使用已抬起的方块9酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g434_d9_wine_raised",
+        "g434_zhangliao_no_hand_cards"
+      ]
+    },
+    {
+      "label": "选择唯一手牌红桃4火杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.1125,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g434_h4_fire_slash_ready",
+        "g434_zhangliao_no_hand_cards"
+      ]
+    },
+    {
+      "label": "核对红桃4火杀已抬起及界张辽橙框后确认",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g434_h4_fire_slash_raised",
+        "g434_zhangliao_orange_slash_target"
+      ]
+    },
+    {
+      "label": "界张辽濒死时取消求桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g434_zhangliao_rescue_prompt",
+        "g434_zhangliao_rescue_mark",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g434_zhangliao_dead"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

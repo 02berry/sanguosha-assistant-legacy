@@ -1,0 +1,3091 @@
+{
+  "stage": 510,
+  "title": "魏武遗风",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=110",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g510_barbarian_nullification_for_liushan": {
+      "region": [
+        0.3182291666666667,
+        0.7157407407407408,
+        0.7416666666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/barbarian_nullification_for_liushan.png",
+      "max_distance": 0.078
+    },
+    "g510_barbarian_on_table": {
+      "region": [
+        0.45729166666666665,
+        0.39814814814814814,
+        0.5395833333333333,
+        0.5861111111111111
+      ],
+      "template": "ui/stage510/barbarian_on_table.png",
+      "max_distance": 0.082
+    },
+    "g510_barbarian_raised": {
+      "region": [
+        0.3890625,
+        0.7444444444444445,
+        0.4786458333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/barbarian_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_barbarian_ready": {
+      "region": [
+        0.3890625,
+        0.762962962962963,
+        0.4786458333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/barbarian_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_barbarian_ready_step2_0231": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4630208333333333,
+        0.8324074074074074
+      ],
+      "template": "ui/stage510/g510_barbarian_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g510_borrow_sword_ready": {
+      "region": [
+        0.49322916666666666,
+        0.762962962962963,
+        0.5828125,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/borrow_sword_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_borrow_with_first_target_raised": {
+      "region": [
+        0.49322916666666666,
+        0.7444444444444445,
+        0.5828125,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/borrow_with_first_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_borrow_with_no_target_raised": {
+      "region": [
+        0.49322916666666666,
+        0.7444444444444445,
+        0.5828125,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/borrow_with_no_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_borrow_with_two_targets_raised": {
+      "region": [
+        0.49322916666666666,
+        0.7444444444444445,
+        0.5828125,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/borrow_with_two_targets_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_caocao_selected": {
+      "region": [
+        0.0421875,
+        0.5009259259259259,
+        0.1796875,
+        0.55
+      ],
+      "selected_glow": 0.055
+    },
+    "g510_chain_for_first_zhengrong_post": {
+      "region": [
+        0.4546875,
+        0.39351851851851855,
+        0.5411458333333333,
+        0.5731481481481482
+      ],
+      "template": "ui/stage510/chain_for_first_zhengrong_post.png",
+      "max_distance": 0.115
+    },
+    "g510_chain_for_first_zhengrong_pre": {
+      "region": [
+        0.4546875,
+        0.39351851851851855,
+        0.5411458333333333,
+        0.5731481481481482
+      ],
+      "template": "ui/stage510/chain_for_first_zhengrong_pre.png",
+      "max_distance": 0.115
+    },
+    "g510_club2_on_dongzhuo_ready": {
+      "region": [
+        0.3890625,
+        0.762962962962963,
+        0.4786458333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/club2_on_dongzhuo_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_club2_waits_during_cao_zhengrong": {
+      "region": [
+        0.3890625,
+        0.762962962962963,
+        0.4786458333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/club2_waits_during_cao_zhengrong.png",
+      "max_distance": 0.085
+    },
+    "g510_club3_for_zhengrong": {
+      "region": [
+        0.45729166666666665,
+        0.39351851851851855,
+        0.5395833333333333,
+        0.5777777777777777
+      ],
+      "template": "ui/stage510/club3_for_zhengrong.png",
+      "max_distance": 0.082
+    },
+    "g510_club3_on_dongzhuo_ready": {
+      "region": [
+        0.49322916666666666,
+        0.762962962962963,
+        0.5828125,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/club3_on_dongzhuo_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_club4_on_dongzhuo_ready": {
+      "region": [
+        0.5973958333333333,
+        0.762962962962963,
+        0.6864583333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/club4_on_dongzhuo_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_crossbow_only_card_at_end_phase": {
+      "region": [
+        0.07708333333333334,
+        0.762962962962963,
+        0.16666666666666666,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/crossbow_only_card_at_end_phase.png",
+      "max_distance": 0.092
+    },
+    "g510_diamond6_on_zhenji_ready": {
+      "region": [
+        0.07708333333333334,
+        0.762962962962963,
+        0.16666666666666666,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/diamond6_on_zhenji_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_diamond6_on_zhenji_with_no_target_raised": {
+      "region": [
+        0.07708333333333334,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/diamond6_on_zhenji_with_no_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_diamond6_on_zhenji_with_target_raised": {
+      "region": [
+        0.07708333333333334,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/diamond6_on_zhenji_with_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_diamondk_on_dongzhuo_ready": {
+      "region": [
+        0.07708333333333334,
+        0.762962962962963,
+        0.16666666666666666,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/diamondk_on_dongzhuo_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_diamondq_nullify_for_discard": {
+      "region": [
+        0.18125,
+        0.762962962962963,
+        0.2708333333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/diamondq_nullify_for_discard.png",
+      "max_distance": 0.092
+    },
+    "g510_diamondq_nullify_for_discard_raised": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/diamondq_nullify_for_discard_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_dongzhuo_dying": {
+      "region": [
+        0.3463541666666667,
+        0.7157407407407408,
+        0.6640625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/dongzhuo_dying.png",
+      "max_distance": 0.078
+    },
+    "g510_dongzhuo_save_me": {
+      "region": [
+        0.2171875,
+        0.16944444444444445,
+        0.27447916666666666,
+        0.26296296296296295
+      ],
+      "template": "ui/stage510/dongzhuo_save_me.png",
+      "max_distance": 0.12
+    },
+    "g510_dongzhuo_selected": {
+      "region": [
+        0.2203125,
+        0.37962962962962965,
+        0.353125,
+        0.4185185185185185
+      ],
+      "selected_glow": 0.075
+    },
+    "g510_drink_diamond9_wine_raised": {
+      "region": [
+        0.28541666666666665,
+        0.7444444444444445,
+        0.37447916666666664,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/drink_diamond9_wine_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_drink_diamond9_wine_ready": {
+      "region": [
+        0.28541666666666665,
+        0.762962962962963,
+        0.37447916666666664,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/drink_diamond9_wine_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_equip_crossbow_raised": {
+      "region": [
+        0.07708333333333334,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/equip_crossbow_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_equip_crossbow_ready": {
+      "region": [
+        0.07708333333333334,
+        0.762962962962963,
+        0.16666666666666666,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/equip_crossbow_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_equip_qilin_bow_raised": {
+      "region": [
+        0.49322916666666666,
+        0.7444444444444445,
+        0.5828125,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/equip_qilin_bow_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_equip_qilin_bow_ready": {
+      "region": [
+        0.49322916666666666,
+        0.762962962962963,
+        0.5828125,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/equip_qilin_bow_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_equip_red_hare_raised": {
+      "region": [
+        0.49322916666666666,
+        0.7444444444444445,
+        0.5828125,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/equip_red_hare_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_equip_red_hare_ready": {
+      "region": [
+        0.49322916666666666,
+        0.762962962962963,
+        0.5828125,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/equip_red_hare_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_fire_attack_matching_suit_prompt": {
+      "region": [
+        0.34010416666666665,
+        0.7157407407407408,
+        0.6817708333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/fire_attack_matching_suit_prompt.png",
+      "max_distance": 0.078
+    },
+    "g510_fire_attack_nullification_zhenji": {
+      "region": [
+        0.3770833333333333,
+        0.7157407407407408,
+        0.6859375,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/fire_attack_nullification_zhenji.png",
+      "max_distance": 0.078
+    },
+    "g510_fire_attack_on_table": {
+      "region": [
+        0.45625,
+        0.39351851851851855,
+        0.5395833333333333,
+        0.5777777777777777
+      ],
+      "template": "ui/stage510/fire_attack_on_table.png",
+      "max_distance": 0.082
+    },
+    "g510_fire_attack_ready": {
+      "region": [
+        0.18125,
+        0.762962962962963,
+        0.2708333333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/fire_attack_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_fire_attack_with_no_target_raised": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/fire_attack_with_no_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_fire_attack_with_target_raised": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/fire_attack_with_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_fire_for_second_zhengrong_post": {
+      "region": [
+        0.4546875,
+        0.39351851851851855,
+        0.5411458333333333,
+        0.5731481481481482
+      ],
+      "template": "ui/stage510/fire_for_second_zhengrong_post.png",
+      "max_distance": 0.115
+    },
+    "g510_fire_for_second_zhengrong_pre": {
+      "region": [
+        0.4546875,
+        0.39351851851851855,
+        0.5411458333333333,
+        0.5731481481481482
+      ],
+      "template": "ui/stage510/fire_for_second_zhengrong_pre.png",
+      "max_distance": 0.115
+    },
+    "g510_first_zhengrong_appears": {
+      "region": [
+        0.334375,
+        0.7157407407407408,
+        0.6583333333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/first_zhengrong_appears.png",
+      "max_distance": 0.078
+    },
+    "g510_heart10_for_zhengrong_post": {
+      "region": [
+        0.3416666666666667,
+        0.39814814814814814,
+        0.4119791666666667,
+        0.5518518518518518
+      ],
+      "template": "ui/stage510/heart10_for_zhengrong_post.png",
+      "max_distance": 0.115
+    },
+    "g510_heart10_for_zhengrong_pre": {
+      "region": [
+        0.3416666666666667,
+        0.39814814814814814,
+        0.4119791666666667,
+        0.5518518518518518
+      ],
+      "template": "ui/stage510/heart10_for_zhengrong_pre.png",
+      "max_distance": 0.115
+    },
+    "g510_heartj_on_zhenji_ready": {
+      "region": [
+        0.7015625,
+        0.762962962962963,
+        0.790625,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/heartj_on_zhenji_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_hongju_green_confirm": {
+      "region": [
+        0.44114583333333335,
+        0.7296296296296296,
+        0.5583333333333333,
+        0.8018518518518518
+      ],
+      "template": "ui/stage510/hongju_green_confirm.png",
+      "max_distance": 0.09
+    },
+    "g510_hongju_panel_title": {
+      "region": [
+        0.45729166666666665,
+        0.1175925925925926,
+        0.5598958333333334,
+        0.17962962962962964
+      ],
+      "template": "ui/stage510/hongju_panel_title.png",
+      "max_distance": 0.082
+    },
+    "g510_hongju_selected_diamond2_border": {
+      "region": [
+        0.359375,
+        0.41944444444444445,
+        0.4354166666666667,
+        0.43703703703703706
+      ],
+      "template": "ui/stage510/hongju_selected_diamond2_border.png",
+      "max_distance": 0.08
+    },
+    "g510_hongju_selected_diamond3_border": {
+      "region": [
+        0.4635416666666667,
+        0.41944444444444445,
+        0.5348958333333333,
+        0.4398148148148148
+      ],
+      "template": "ui/stage510/hongju_selected_diamond3_border.png",
+      "max_distance": 0.08
+    },
+    "g510_hongju_selected_diamond9_border": {
+      "region": [
+        0.4635416666666667,
+        0.6722222222222223,
+        0.5348958333333333,
+        0.687037037037037
+      ],
+      "template": "ui/stage510/hongju_selected_diamond9_border.png",
+      "max_distance": 0.08
+    },
+    "g510_hongju_selected_hare_border": {
+      "region": [
+        0.2526041666666667,
+        0.6694444444444444,
+        0.32395833333333335,
+        0.687037037037037
+      ],
+      "template": "ui/stage510/hongju_selected_hare_border.png",
+      "max_distance": 0.08
+    },
+    "g510_hongju_storage_label": {
+      "region": [
+        0.1921875,
+        0.4527777777777778,
+        0.23489583333333333,
+        0.674074074074074
+      ],
+      "template": "ui/stage510/hongju_storage_label.png",
+      "max_distance": 0.082
+    },
+    "g510_hongju_unselected_diamond2_dodge": {
+      "region": [
+        0.34322916666666664,
+        0.20277777777777778,
+        0.4427083333333333,
+        0.4324074074074074
+      ],
+      "template": "ui/stage510/hongju_unselected_diamond2_dodge.png",
+      "max_distance": 0.1
+    },
+    "g510_hongju_unselected_diamond3_dodge": {
+      "region": [
+        0.44583333333333336,
+        0.20277777777777778,
+        0.54375,
+        0.4324074074074074
+      ],
+      "template": "ui/stage510/hongju_unselected_diamond3_dodge.png",
+      "max_distance": 0.1
+    },
+    "g510_hongju_unselected_diamond9_wine": {
+      "region": [
+        0.44583333333333336,
+        0.44814814814814813,
+        0.54375,
+        0.6768518518518518
+      ],
+      "template": "ui/stage510/hongju_unselected_diamond9_wine.png",
+      "max_distance": 0.1
+    },
+    "g510_hongju_unselected_red_hare": {
+      "region": [
+        0.240625,
+        0.44537037037037036,
+        0.3390625,
+        0.6768518518518518
+      ],
+      "template": "ui/stage510/hongju_unselected_red_hare.png",
+      "max_distance": 0.1
+    },
+    "g510_ignore_current_nullification_round": {
+      "region": [
+        0.1921875,
+        0.6305555555555555,
+        0.32395833333333335,
+        0.687037037037037
+      ],
+      "template": "ui/stage510/ignore_current_nullification_round.png",
+      "max_distance": 0.082
+    },
+    "g510_indulgence_for_zhengrong_post": {
+      "region": [
+        0.4546875,
+        0.39351851851851855,
+        0.5411458333333333,
+        0.5731481481481482
+      ],
+      "template": "ui/stage510/indulgence_for_zhengrong_post.png",
+      "max_distance": 0.115
+    },
+    "g510_indulgence_for_zhengrong_pre": {
+      "region": [
+        0.4546875,
+        0.39351851851851855,
+        0.5411458333333333,
+        0.5731481481481482
+      ],
+      "template": "ui/stage510/indulgence_for_zhengrong_pre.png",
+      "max_distance": 0.115
+    },
+    "g510_indulgence_ready": {
+      "region": [
+        0.18125,
+        0.762962962962963,
+        0.2708333333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/indulgence_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_indulgence_with_no_target_raised": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/indulgence_with_no_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_indulgence_with_target_raised": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/indulgence_with_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_iron_chain_after_barbarian": {
+      "region": [
+        0.18125,
+        0.762962962962963,
+        0.2708333333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/iron_chain_after_barbarian.png",
+      "max_distance": 0.092
+    },
+    "g510_iron_chain_first_nullification_zhenji": {
+      "region": [
+        0.42083333333333334,
+        0.7157407407407408,
+        0.6114583333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/iron_chain_first_nullification_zhenji.png",
+      "max_distance": 0.078
+    },
+    "g510_iron_chain_next_nullification_dongzhuo": {
+      "region": [
+        0.42083333333333334,
+        0.7157407407407408,
+        0.6114583333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/iron_chain_next_nullification_dongzhuo.png",
+      "max_distance": 0.078
+    },
+    "g510_iron_chain_no_target_raised": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/iron_chain_no_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_iron_chain_on_table": {
+      "region": [
+        0.45729166666666665,
+        0.39814814814814814,
+        0.5395833333333333,
+        0.5907407407407408
+      ],
+      "template": "ui/stage510/iron_chain_on_table.png",
+      "max_distance": 0.102
+    },
+    "g510_iron_chain_ready": {
+      "region": [
+        0.18125,
+        0.762962962962963,
+        0.2708333333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/iron_chain_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_iron_chain_two_selected_raised": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/iron_chain_two_selected_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_iron_chain_zhenji_selected_raised": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/iron_chain_zhenji_selected_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_last_zhengrong_prompt": {
+      "region": [
+        0.3359375,
+        0.7157407407407408,
+        0.6640625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/last_zhengrong_prompt.png",
+      "max_distance": 0.078
+    },
+    "g510_left_heart10_on_dongzhuo_ready": {
+      "region": [
+        0.18125,
+        0.762962962962963,
+        0.2708333333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/left_heart10_on_dongzhuo_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_left_heart10_on_dongzhuo_with_no_target_raised": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/left_heart10_on_dongzhuo_with_no_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_left_heart10_on_dongzhuo_with_target_raised": {
+      "region": [
+        0.18125,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/left_heart10_on_dongzhuo_with_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_liushan_crossbow_in_equipment_row": {
+      "region": [
+        0.121875,
+        0.5074074074074074,
+        0.20989583333333334,
+        0.7296296296296296
+      ],
+      "template": "ui/stage510/liushan_crossbow_in_equipment_row.png",
+      "max_distance": 0.082
+    },
+    "g510_liushan_selected": {
+      "region": [
+        0.8557291666666667,
+        0.5055555555555555,
+        0.9885416666666667,
+        0.5388888888888889
+      ],
+      "selected_glow": 0.025
+    },
+    "g510_only_one_hand_card_during_liushan_zhengrong": {
+      "region": [
+        0.17708333333333334,
+        0.762962962962963,
+        0.2708333333333333,
+        0.9268518518518518
+      ],
+      "template": "ui/stage510/only_one_hand_card_during_liushan_zhengrong.png",
+      "max_distance": 0.09
+    },
+    "g510_qingce1_before_skill": {
+      "region": [
+        0.3890625,
+        0.762962962962963,
+        0.4786458333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/qingce1_before_skill.png",
+      "max_distance": 0.092
+    },
+    "g510_qingce1_equipment_to_remove": {
+      "region": [
+        0.22291666666666668,
+        0.36944444444444446,
+        0.3182291666666667,
+        0.6037037037037037
+      ],
+      "template": "ui/stage510/qingce1_equipment_to_remove.png",
+      "max_distance": 0.1
+    },
+    "g510_qingce1_qingce_panel_title": {
+      "region": [
+        0.45729166666666665,
+        0.28425925925925927,
+        0.5614583333333333,
+        0.34629629629629627
+      ],
+      "template": "ui/stage510/qingce1_qingce_panel_title.png",
+      "max_distance": 0.082
+    },
+    "g510_qingce1_qingce_prompt": {
+      "region": [
+        0.29322916666666665,
+        0.7157407407407408,
+        0.7005208333333334,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/qingce1_qingce_prompt.png",
+      "max_distance": 0.078
+    },
+    "g510_qingce1_rong_raised": {
+      "region": [
+        0.3890625,
+        0.7444444444444445,
+        0.4786458333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/qingce1_rong_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_qingce1_rong_unselected": {
+      "region": [
+        0.3890625,
+        0.762962962962963,
+        0.4786458333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/qingce1_rong_unselected.png",
+      "max_distance": 0.092
+    },
+    "g510_qingce1_skill_button": {
+      "region": [
+        0.7572916666666667,
+        0.8305555555555556,
+        0.84375,
+        0.8981481481481481
+      ],
+      "template": "ui/stage510/qingce1_skill_button.png",
+      "max_distance": 0.098
+    },
+    "g510_qingce2_before_skill": {
+      "region": [
+        0.3890625,
+        0.762962962962963,
+        0.4786458333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/qingce2_before_skill.png",
+      "max_distance": 0.092
+    },
+    "g510_qingce2_equipment_to_remove": {
+      "region": [
+        0.32395833333333335,
+        0.36944444444444446,
+        0.42239583333333336,
+        0.6037037037037037
+      ],
+      "template": "ui/stage510/qingce2_equipment_to_remove.png",
+      "max_distance": 0.1
+    },
+    "g510_qingce2_qingce_panel_title": {
+      "region": [
+        0.45729166666666665,
+        0.28425925925925927,
+        0.5614583333333333,
+        0.34629629629629627
+      ],
+      "template": "ui/stage510/qingce2_qingce_panel_title.png",
+      "max_distance": 0.082
+    },
+    "g510_qingce2_qingce_prompt": {
+      "region": [
+        0.29322916666666665,
+        0.7157407407407408,
+        0.7005208333333334,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/qingce2_qingce_prompt.png",
+      "max_distance": 0.078
+    },
+    "g510_qingce2_rong_raised": {
+      "region": [
+        0.3890625,
+        0.7444444444444445,
+        0.4786458333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/qingce2_rong_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_qingce2_rong_unselected": {
+      "region": [
+        0.3890625,
+        0.762962962962963,
+        0.4786458333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/qingce2_rong_unselected.png",
+      "max_distance": 0.092
+    },
+    "g510_qingce2_skill_button": {
+      "region": [
+        0.7572916666666667,
+        0.8305555555555556,
+        0.84375,
+        0.8981481481481481
+      ],
+      "template": "ui/stage510/qingce2_skill_button.png",
+      "max_distance": 0.098
+    },
+    "g510_remaining_heart10_for_last_zhengrong": {
+      "region": [
+        0.45729166666666665,
+        0.39351851851851855,
+        0.5395833333333333,
+        0.5731481481481482
+      ],
+      "template": "ui/stage510/remaining_heart10_for_last_zhengrong.png",
+      "max_distance": 0.11
+    },
+    "g510_right_heart10_on_zhenji_ready": {
+      "region": [
+        0.3890625,
+        0.762962962962963,
+        0.4786458333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/right_heart10_on_zhenji_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_snatch_nullification_liushan": {
+      "region": [
+        0.37552083333333336,
+        0.7157407407407408,
+        0.7036458333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/snatch_nullification_liushan.png",
+      "max_distance": 0.078
+    },
+    "g510_snatch_on_table": {
+      "region": [
+        0.45729166666666665,
+        0.39351851851851855,
+        0.5364583333333334,
+        0.5777777777777777
+      ],
+      "template": "ui/stage510/snatch_on_table.png",
+      "max_distance": 0.082
+    },
+    "g510_snatch_panel_title": {
+      "region": [
+        0.41354166666666664,
+        0.15648148148148147,
+        0.6010416666666667,
+        0.21851851851851853
+      ],
+      "template": "ui/stage510/snatch_panel_title.png",
+      "max_distance": 0.082
+    },
+    "g510_snatch_ready": {
+      "region": [
+        0.28541666666666665,
+        0.762962962962963,
+        0.37447916666666664,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/snatch_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_snatch_with_no_target_raised": {
+      "region": [
+        0.28541666666666665,
+        0.7444444444444445,
+        0.37447916666666664,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/snatch_with_no_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_snatch_with_target_raised": {
+      "region": [
+        0.28541666666666665,
+        0.7444444444444445,
+        0.37447916666666664,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/snatch_with_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_supply_for_third_zhengrong_post": {
+      "region": [
+        0.4546875,
+        0.39351851851851855,
+        0.5411458333333333,
+        0.5731481481481482
+      ],
+      "template": "ui/stage510/supply_for_third_zhengrong_post.png",
+      "max_distance": 0.115
+    },
+    "g510_supply_for_third_zhengrong_pre": {
+      "region": [
+        0.4546875,
+        0.39351851851851855,
+        0.5411458333333333,
+        0.5731481481481482
+      ],
+      "template": "ui/stage510/supply_for_third_zhengrong_pre.png",
+      "max_distance": 0.115
+    },
+    "g510_supply_shortage_ready": {
+      "region": [
+        0.28541666666666665,
+        0.762962962962963,
+        0.37447916666666664,
+        0.8435185185185186
+      ],
+      "template": "ui/stage510/supply_shortage_ready.png",
+      "max_distance": 0.092
+    },
+    "g510_supply_shortage_with_no_target_raised": {
+      "region": [
+        0.28541666666666665,
+        0.7444444444444445,
+        0.37447916666666664,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/supply_shortage_with_no_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_supply_shortage_with_target_raised": {
+      "region": [
+        0.28541666666666665,
+        0.7444444444444445,
+        0.37447916666666664,
+        0.825925925925926
+      ],
+      "template": "ui/stage510/supply_shortage_with_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g510_wuguotai_defeated": {
+      "region": [
+        0.7067708333333333,
+        0.125,
+        0.8015625,
+        0.375
+      ],
+      "template": "ui/stage510/wuguotai_defeated.png",
+      "max_distance": 0.082
+    },
+    "g510_wuguotai_dying": {
+      "region": [
+        0.3463541666666667,
+        0.7157407407407408,
+        0.6598958333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/wuguotai_dying.png",
+      "max_distance": 0.078
+    },
+    "g510_wuguotai_selected": {
+      "region": [
+        0.646875,
+        0.37962962962962965,
+        0.7864583333333334,
+        0.4203703703703704
+      ],
+      "selected_glow": 0.07
+    },
+    "g510_zhengrong1_confirm_prompt": {
+      "region": [
+        0.3359375,
+        0.7157407407407408,
+        0.6625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/zhengrong1_confirm_prompt.png",
+      "max_distance": 0.078
+    },
+    "g510_zhengrong1_target_prompt": {
+      "region": [
+        0.3359375,
+        0.7157407407407408,
+        0.6625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/zhengrong1_target_prompt.png",
+      "max_distance": 0.078
+    },
+    "g510_zhengrong2_confirm_prompt": {
+      "region": [
+        0.3359375,
+        0.7157407407407408,
+        0.6625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/zhengrong2_confirm_prompt.png",
+      "max_distance": 0.078
+    },
+    "g510_zhengrong2_target_prompt": {
+      "region": [
+        0.3359375,
+        0.7157407407407408,
+        0.6625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/zhengrong2_target_prompt.png",
+      "max_distance": 0.078
+    },
+    "g510_zhengrong3_confirm_prompt": {
+      "region": [
+        0.3359375,
+        0.7157407407407408,
+        0.6625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/zhengrong3_confirm_prompt.png",
+      "max_distance": 0.078
+    },
+    "g510_zhengrong3_target_prompt": {
+      "region": [
+        0.3359375,
+        0.7157407407407408,
+        0.6625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/zhengrong3_target_prompt.png",
+      "max_distance": 0.078
+    },
+    "g510_zhengrong4_confirm_prompt": {
+      "region": [
+        0.3359375,
+        0.7157407407407408,
+        0.6625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/zhengrong4_confirm_prompt.png",
+      "max_distance": 0.078
+    },
+    "g510_zhengrong4_target_prompt": {
+      "region": [
+        0.3359375,
+        0.7157407407407408,
+        0.6625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/zhengrong4_target_prompt.png",
+      "max_distance": 0.078
+    },
+    "g510_zhengrong5_confirm_prompt": {
+      "region": [
+        0.3359375,
+        0.7157407407407408,
+        0.6625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/zhengrong5_confirm_prompt.png",
+      "max_distance": 0.078
+    },
+    "g510_zhengrong5_target_prompt": {
+      "region": [
+        0.3359375,
+        0.7157407407407408,
+        0.6625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/zhengrong5_target_prompt.png",
+      "max_distance": 0.078
+    },
+    "g510_zhengrong_club3_cao_prompt": {
+      "region": [
+        0.3359375,
+        0.7157407407407408,
+        0.6640625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/zhengrong_club3_cao_prompt.png",
+      "max_distance": 0.078
+    },
+    "g510_zhengrong_club3_right_liushan_selected": {
+      "region": [
+        0.8541666666666666,
+        0.5055555555555555,
+        0.9901041666666667,
+        0.549074074074074
+      ],
+      "template": "ui/stage510/zhengrong_club3_right_liushan_selected.png",
+      "max_distance": 0.08
+    },
+    "g510_zhenji_defeated_zhengrong": {
+      "region": [
+        0.30520833333333336,
+        0.7157407407407408,
+        0.690625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/zhenji_defeated_zhengrong.png",
+      "max_distance": 0.078
+    },
+    "g510_zhenji_dying": {
+      "region": [
+        0.2994791666666667,
+        0.7157407407407408,
+        0.6770833333333334,
+        0.7472222222222222
+      ],
+      "template": "ui/stage510/zhenji_dying.png",
+      "max_distance": 0.078
+    },
+    "g510_zhenji_save_me": {
+      "region": [
+        0.4661458333333333,
+        0.11481481481481481,
+        0.5234375,
+        0.2212962962962963
+      ],
+      "template": "ui/stage510/zhenji_save_me.png",
+      "max_distance": 0.12
+    },
+    "g510_zhenji_selected": {
+      "region": [
+        0.4328125,
+        0.3074074074074074,
+        0.5614583333333333,
+        0.34629629629629627
+      ],
+      "selected_glow": 0.032
+    },
+    "g510_zhenji_shows_diamond9": {
+      "region": [
+        0.5015625,
+        0.40925925925925927,
+        0.5734375,
+        0.5342592592592592
+      ],
+      "template": "ui/stage510/zhenji_shows_diamond9.png",
+      "max_distance": 0.125
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g510_raised_slot_2_of_5": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 5
+      }
+    },
+    "g510_chain_response_zhenji_glyph": {
+      "region": [
+        0.3802083333333333,
+        0.712037037037037,
+        0.42083333333333334,
+        0.7462962962962963
+      ],
+      "template": "ui/stage510/chain_response_zhenji_glyph.png",
+      "cyan_text": true,
+      "max_distance": 0.33
+    },
+    "g510_chain_response_dongzhuo_glyph": {
+      "region": [
+        0.3802083333333333,
+        0.712037037037037,
+        0.42083333333333334,
+        0.7462962962962963
+      ],
+      "template": "ui/stage510/chain_response_dongzhuo_glyph.png",
+      "cyan_text": true,
+      "max_distance": 0.33
+    },
+    "g510_hongju_native_timer": {
+      "countdown_layout": "field_card_picker"
+    },
+    "g510_hongju_native_confirm": {
+      "region": [
+        0.4473958333333333,
+        0.7388888888888889,
+        0.5494791666666666,
+        0.7935185185185185
+      ],
+      "green_button": 0.26
+    },
+    "g510_hongju_native_555_616_ready": {
+      "region": [
+        0.2552083333333333,
+        0.462037037037037,
+        0.32708333333333334,
+        0.4787037037037037
+      ],
+      "min_brightness": 0.52
+    },
+    "g510_hongju_native_555_616_selected": {
+      "region": [
+        0.246875,
+        0.675,
+        0.33125,
+        0.6833333333333333
+      ],
+      "min_brightness": 0.64
+    },
+    "g510_hongju_native_750_344_ready": {
+      "region": [
+        0.3567708333333333,
+        0.2101851851851852,
+        0.42864583333333334,
+        0.22685185185185186
+      ],
+      "min_brightness": 0.52
+    },
+    "g510_hongju_native_750_344_selected": {
+      "region": [
+        0.3484375,
+        0.4305555555555556,
+        0.4328125,
+        0.4388888888888889
+      ],
+      "min_brightness": 0.64
+    },
+    "g510_hongju_native_750_616_ready": {
+      "region": [
+        0.3567708333333333,
+        0.462037037037037,
+        0.42864583333333334,
+        0.4787037037037037
+      ],
+      "min_brightness": 0.52
+    },
+    "g510_hongju_native_750_616_selected": {
+      "region": [
+        0.3484375,
+        0.675,
+        0.4328125,
+        0.6833333333333333
+      ],
+      "min_brightness": 0.64
+    },
+    "g510_hongju_native_946_344_ready": {
+      "region": [
+        0.4588541666666667,
+        0.2101851851851852,
+        0.5307291666666667,
+        0.22685185185185186
+      ],
+      "min_brightness": 0.52
+    },
+    "g510_hongju_native_946_344_selected": {
+      "region": [
+        0.4505208333333333,
+        0.4305555555555556,
+        0.5348958333333333,
+        0.4388888888888889
+      ],
+      "min_brightness": 0.64
+    },
+    "g510_fixed_hand_ready_standard_7_7": {
+      "hand_slot_ready": {
+        "slot": 7,
+        "count": 7
+      }
+    },
+    "g510_fixed_hand_ready_standard_5_6": {
+      "hand_slot_ready": {
+        "slot": 5,
+        "count": 6
+      }
+    },
+    "g510_raised_slot_5_of_6": {
+      "hand_slot_selected": {
+        "slot": 5,
+        "count": 6
+      }
+    },
+    "g510_fixed_hand_ready_standard_1_5": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 5
+      }
+    },
+    "g510_raised_slot_1_of_5": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 5
+      }
+    },
+    "g510_fixed_hand_ready_standard_4_4": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g510_raised_slot_6_of_7": {
+      "hand_slot_selected": {
+        "slot": 6,
+        "count": 7
+      }
+    },
+    "g510_raised_slot_4_of_4": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g510_fixed_hand_ready_standard_3_3": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g510_raised_slot_3_of_3": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g510_fixed_hand_ready_standard_2_2": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g510_raised_slot_2_of_2": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g510_fixed_hand_ready_standard_1_1": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g510_raised_slot_1_of_1": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "native_card_picker_timer": {
+      "countdown_layout": "card_picker"
+    },
+    "native_shared_pick_timer": {
+      "countdown_layout": "shared_pick"
+    },
+    "native_shared_pick_response_timer": {
+      "countdown_layout": "shared_pick_response"
+    },
+    "native_single_row_picker_timer": {
+      "countdown_layout": "single_row_picker"
+    },
+    "native_single_row_picker_confirm_timer": {
+      "countdown_layout": "single_row_picker_confirm"
+    },
+    "native_field_card_picker_timer": {
+      "countdown_layout": "field_card_picker"
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择黑桃7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.43333333333333335,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g510_barbarian_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g510_barbarian_ready_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "确定黑桃7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_barbarian_raised"
+      ]
+    },
+    {
+      "label": "无懈提示选择本轮忽略，保留方块Q无懈可击",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g510_ignore_current_nullification_round",
+      "expect": [
+        "g510_barbarian_on_table",
+        "g510_barbarian_nullification_for_liushan",
+        "g510_ignore_current_nullification_round"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g510_iron_chain_after_barbarian"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择黑桃J铁索连环",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.22552083333333334,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g510_iron_chain_ready"
+      ]
+    },
+    {
+      "label": "铁索先选正上SP甄姬",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.496875,
+        0.16944444444444445
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g510_raised_slot_2_of_5"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g510_raised_slot_2_of_5",
+          "g510_zhenji_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g510_iron_chain_no_target_raised",
+        "g510_iron_chain_zhenji_selected_raised"
+      ]
+    },
+    {
+      "label": "铁索再选左上董卓",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.2864583333333333,
+        0.2175925925925926
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_raised_slot_2_of_5",
+        "g510_zhenji_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g510_raised_slot_2_of_5",
+          "g510_zhenji_selected",
+          "g510_dongzhuo_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g510_iron_chain_zhenji_selected_raised",
+        "g510_iron_chain_two_selected_raised"
+      ]
+    },
+    {
+      "label": "确认连环这两人",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_raised_slot_2_of_5",
+        "g510_zhenji_selected",
+        "g510_dongzhuo_selected"
+      ],
+      "auxiliary": [
+        "g510_iron_chain_two_selected_raised"
+      ]
+    },
+    {
+      "label": "取消SP甄姬的铁索无懈",
+      "timeout": 22,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "guide_cancel",
+        "g510_chain_response_zhenji_glyph"
+      ],
+      "auxiliary": [
+        "g510_iron_chain_first_nullification_zhenji",
+        "g510_iron_chain_on_table",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "guide_cancel",
+          "g510_chain_response_dongzhuo_glyph"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取消董卓的铁索无懈",
+      "timeout": 22,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "guide_cancel",
+        "g510_chain_response_dongzhuo_glyph"
+      ],
+      "auxiliary": [
+        "g510_iron_chain_next_nullification_dongzhuo",
+        "g510_iron_chain_on_table",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "第一次征荣选吴国太",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.7140625,
+        0.2175925925925926
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g510_wuguotai_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g510_zhengrong1_target_prompt",
+        "g510_chain_for_first_zhengrong_pre"
+      ],
+      "unless": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "第一次征荣选吴国太并确定",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_wuguotai_selected"
+      ],
+      "auxiliary": [
+        "g510_zhengrong1_confirm_prompt",
+        "g510_chain_for_first_zhengrong_post"
+      ]
+    },
+    {
+      "label": "选择方块3顺手牵羊",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.32916666666666666,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g510_snatch_ready"
+      ]
+    },
+    {
+      "label": "指定方块3顺手牵羊的目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9182291666666667,
+        0.35648148148148145
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g510_snatch_with_no_target_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g510_snatch_with_target_raised",
+          "g510_liushan_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用方块3顺手牵羊",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_snatch_with_target_raised",
+        "g510_liushan_selected"
+      ]
+    },
+    {
+      "label": "取消顺手牵羊的无懈询问",
+      "timeout": 22,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g510_snatch_nullification_liushan",
+        "g510_snatch_on_table",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g510_snatch_panel_title",
+          "g510_liushan_crossbow_in_equipment_row"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "在顺手牵羊窗口取刘禅的方块A诸葛连弩",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g510_liushan_crossbow_in_equipment_row",
+      "expect": [
+        "g510_snatch_panel_title",
+        "g510_liushan_crossbow_in_equipment_row"
+      ]
+    },
+    {
+      "label": "选择红桃2火攻",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.22552083333333334,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g510_fire_attack_ready"
+      ]
+    },
+    {
+      "label": "指定红桃2火攻的目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.496875,
+        0.16944444444444445
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g510_fire_attack_with_no_target_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g510_fire_attack_with_target_raised",
+          "g510_zhenji_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用红桃2火攻",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_fire_attack_with_target_raised",
+        "g510_zhenji_selected"
+      ]
+    },
+    {
+      "label": "火攻无懈询问点取消，方块Q无懈留作弃牌",
+      "timeout": 22,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g510_fire_attack_nullification_zhenji",
+        "g510_fire_attack_on_table",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g510_fire_attack_matching_suit_prompt",
+          "g510_zhenji_shows_diamond9"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "SP甄姬展示方块9，选方块Q无懈当同花色弃牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.22552083333333334,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g510_fire_attack_matching_suit_prompt",
+        "g510_zhenji_shows_diamond9",
+        "g510_diamondq_nullify_for_discard"
+      ]
+    },
+    {
+      "label": "确认弃方块Q无懈，结算火焰传导",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_fire_attack_matching_suit_prompt",
+        "g510_diamondq_nullify_for_discard_raised",
+        "g510_zhenji_shows_diamond9"
+      ]
+    },
+    {
+      "label": "不救濒死吴国太，继续传导",
+      "timeout": 30,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g510_wuguotai_dying",
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g510_wuguotai_defeated"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "火攻传导后征荣左上董卓",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.2864583333333333,
+        0.2175925925925926
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g510_dongzhuo_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g510_zhengrong2_target_prompt",
+        "g510_fire_for_second_zhengrong_pre"
+      ],
+      "unless": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "火攻传导后征荣左上董卓并确定",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_dongzhuo_selected"
+      ],
+      "auxiliary": [
+        "g510_zhengrong2_confirm_prompt",
+        "g510_fire_for_second_zhengrong_post"
+      ]
+    },
+    {
+      "label": "选择梅花Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.5375,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g510_borrow_sword_ready"
+      ]
+    },
+    {
+      "label": "借刀先点持麒麟弓的董卓",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.2864583333333333,
+        0.2175925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g510_borrow_with_no_target_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g510_borrow_with_first_target_raised",
+          "g510_dongzhuo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "借刀再点正上SP甄姬作出杀目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.496875,
+        0.16944444444444445
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g510_borrow_with_first_target_raised",
+        "g510_dongzhuo_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g510_borrow_with_two_targets_raised",
+          "g510_dongzhuo_selected",
+          "g510_zhenji_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定借刀目标后等待获得麒麟弓",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_borrow_with_two_targets_raised",
+        "g510_dongzhuo_selected",
+        "g510_zhenji_selected"
+      ]
+    },
+    {
+      "label": "选择红桃5麒麟弓",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.5375,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g510_equip_qilin_bow_ready"
+      ]
+    },
+    {
+      "label": "确定红桃5麒麟弓",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_equip_qilin_bow_raised"
+      ]
+    },
+    {
+      "label": "选择黑桃10兵粮寸断",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.32916666666666666,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g510_supply_shortage_ready"
+      ]
+    },
+    {
+      "label": "指定黑桃10兵粮寸断的目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9182291666666667,
+        0.35648148148148145
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g510_supply_shortage_with_no_target_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g510_supply_shortage_with_target_raised",
+          "g510_liushan_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用黑桃10兵粮寸断",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_supply_shortage_with_target_raised",
+        "g510_liushan_selected"
+      ]
+    },
+    {
+      "label": "兵粮寸断后征荣董卓",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.2864583333333333,
+        0.2175925925925926
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g510_dongzhuo_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g510_zhengrong3_target_prompt",
+        "g510_supply_for_third_zhengrong_pre"
+      ],
+      "unless": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "兵粮寸断后征荣董卓并确定",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_dongzhuo_selected"
+      ],
+      "auxiliary": [
+        "g510_zhengrong3_confirm_prompt",
+        "g510_supply_for_third_zhengrong_post"
+      ]
+    },
+    {
+      "label": "选择方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.12135416666666667,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g510_diamond6_on_zhenji_ready"
+      ]
+    },
+    {
+      "label": "指定方块6杀的目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.496875,
+        0.16944444444444445
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g510_diamond6_on_zhenji_with_no_target_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g510_diamond6_on_zhenji_with_target_raised",
+          "g510_zhenji_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_diamond6_on_zhenji_with_target_raised",
+        "g510_zhenji_selected"
+      ]
+    },
+    {
+      "label": "选择红桃6乐不思蜀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.22552083333333334,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g510_indulgence_ready"
+      ]
+    },
+    {
+      "label": "指定红桃6乐不思蜀的目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.2864583333333333,
+        0.2175925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g510_indulgence_with_no_target_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g510_indulgence_with_target_raised",
+          "g510_dongzhuo_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用红桃6乐不思蜀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_indulgence_with_target_raised",
+        "g510_dongzhuo_selected"
+      ]
+    },
+    {
+      "label": "乐不思蜀后再次征荣董卓",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.2864583333333333,
+        0.2175925925925926
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g510_dongzhuo_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g510_zhengrong4_target_prompt",
+        "g510_indulgence_for_zhengrong_pre"
+      ],
+      "unless": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "乐不思蜀后再次征荣董卓并确定",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_dongzhuo_selected"
+      ],
+      "auxiliary": [
+        "g510_zhengrong4_confirm_prompt",
+        "g510_indulgence_for_zhengrong_post"
+      ]
+    },
+    {
+      "label": "保留方块A诸葛连弩，结束出牌等待刘禅放权",
+      "timeout": 25,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g510_crossbow_only_card_at_end_phase"
+      ]
+    },
+    {
+      "label": "鸿举选择荣区1/4红桃5赤兔",
+      "timeout": 26,
+      "settle": 0,
+      "tap": [
+        0.2890625,
+        0.5703703703703704
+      ],
+      "expect": [
+        "g510_hongju_native_timer",
+        "g510_hongju_native_555_616_ready"
+      ],
+      "skip_if": [
+        [
+          "g510_hongju_native_timer",
+          "g510_hongju_native_555_616_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g510_hongju_storage_label",
+        "g510_hongju_unselected_red_hare"
+      ]
+    },
+    {
+      "label": "鸿举选择手牌区2/5方块2闪",
+      "timeout": 26,
+      "settle": 0,
+      "tap": [
+        0.390625,
+        0.31851851851851853
+      ],
+      "expect": [
+        "g510_hongju_native_timer",
+        "g510_hongju_native_750_344_ready",
+        "g510_hongju_native_555_616_selected"
+      ],
+      "skip_if": [
+        [
+          "g510_hongju_native_timer",
+          "g510_hongju_native_750_344_selected",
+          "g510_hongju_native_555_616_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g510_hongju_panel_title",
+        "g510_hongju_selected_hare_border",
+        "g510_hongju_unselected_diamond2_dodge"
+      ]
+    },
+    {
+      "label": "鸿举选择荣区2/4方块9酒",
+      "timeout": 26,
+      "settle": 0,
+      "tap": [
+        0.390625,
+        0.5703703703703704
+      ],
+      "expect": [
+        "g510_hongju_native_timer",
+        "g510_hongju_native_750_616_ready",
+        "g510_hongju_native_555_616_selected",
+        "g510_hongju_native_750_344_selected"
+      ],
+      "skip_if": [
+        [
+          "g510_hongju_native_timer",
+          "g510_hongju_native_750_616_selected",
+          "g510_hongju_native_555_616_selected",
+          "g510_hongju_native_750_344_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g510_hongju_panel_title",
+        "g510_hongju_selected_hare_border",
+        "g510_hongju_selected_diamond2_border",
+        "g510_hongju_unselected_diamond9_wine"
+      ]
+    },
+    {
+      "label": "鸿举选择手牌区3/5方块3闪",
+      "timeout": 26,
+      "settle": 0,
+      "tap": [
+        0.49270833333333336,
+        0.31851851851851853
+      ],
+      "expect": [
+        "g510_hongju_native_timer",
+        "g510_hongju_native_946_344_ready",
+        "g510_hongju_native_555_616_selected",
+        "g510_hongju_native_750_344_selected",
+        "g510_hongju_native_750_616_selected"
+      ],
+      "skip_if": [
+        [
+          "g510_hongju_native_timer",
+          "g510_hongju_native_946_344_selected",
+          "g510_hongju_native_555_616_selected",
+          "g510_hongju_native_750_344_selected",
+          "g510_hongju_native_750_616_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g510_hongju_panel_title",
+        "g510_hongju_selected_hare_border",
+        "g510_hongju_selected_diamond2_border",
+        "g510_hongju_selected_diamond9_border",
+        "g510_hongju_unselected_diamond3_dodge"
+      ]
+    },
+    {
+      "label": "确认两张闪换赤兔和酒",
+      "timeout": 25,
+      "settle": 0,
+      "tap": [
+        0.5,
+        0.7648148148148148
+      ],
+      "expect": [
+        "g510_hongju_native_timer",
+        "g510_hongju_native_confirm",
+        "g510_hongju_native_555_616_selected",
+        "g510_hongju_native_750_344_selected",
+        "g510_hongju_native_750_616_selected",
+        "g510_hongju_native_946_344_selected"
+      ],
+      "auxiliary": [
+        "g510_hongju_panel_title",
+        "g510_hongju_storage_label",
+        "g510_hongju_selected_hare_border",
+        "g510_hongju_selected_diamond2_border",
+        "g510_hongju_selected_diamond9_border",
+        "g510_hongju_selected_diamond3_border",
+        "g510_hongju_green_confirm"
+      ]
+    },
+    {
+      "label": "点右下清侧",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g510_qingce1_skill_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g510_qingce1_before_skill",
+        "g510_qingce1_skill_button"
+      ]
+    },
+    {
+      "label": "清侧消耗方块3闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.43333333333333335,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g510_qingce1_qingce_prompt",
+        "g510_qingce1_rong_unselected"
+      ]
+    },
+    {
+      "label": "清侧确认左上董卓已选中",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_qingce1_qingce_prompt",
+        "g510_qingce1_rong_raised",
+        "g510_dongzhuo_selected"
+      ]
+    },
+    {
+      "label": "在董卓装备区弃置黑桃2藤甲",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g510_qingce1_equipment_to_remove",
+      "expect": [
+        "g510_qingce1_qingce_panel_title",
+        "g510_qingce1_equipment_to_remove"
+      ]
+    },
+    {
+      "label": "原步骤误选6/7红桃10杀时取消选牌",
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g510_raised_slot_6_of_7"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g510_fixed_hand_ready_standard_7_7"
+        ]
+      ],
+      "prefer_skip": true,
+      "timeout": 18,
+      "settle": 0
+    },
+    {
+      "label": "将红桃J杀拖到正上SP甄姬",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.496875,
+          0.16944444444444445
+        ],
+        "milliseconds": 300,
+        "hand_slot": {
+          "slot": 7,
+          "count": 7
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "g510_fixed_hand_ready_standard_7_7"
+      ],
+      "auxiliary": [
+        "g510_heartj_on_zhenji_ready"
+      ]
+    },
+    {
+      "label": "选择红桃5赤兔",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "battle_idle",
+        "g510_fixed_hand_ready_standard_5_6"
+      ],
+      "auxiliary": [
+        "g510_equip_red_hare_ready"
+      ],
+      "hand_slot": {
+        "slot": 5,
+        "count": 6
+      },
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g510_raised_slot_5_of_6"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定红桃5赤兔",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_raised_slot_5_of_6"
+      ],
+      "auxiliary": [
+        "g510_equip_red_hare_raised"
+      ]
+    },
+    {
+      "label": "选择方块A诸葛连弩",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "battle_idle",
+        "g510_fixed_hand_ready_standard_1_5"
+      ],
+      "auxiliary": [
+        "g510_equip_crossbow_ready"
+      ],
+      "hand_slot": {
+        "slot": 1,
+        "count": 5
+      },
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g510_raised_slot_1_of_5"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定方块A诸葛连弩",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_raised_slot_1_of_5"
+      ],
+      "auxiliary": [
+        "g510_equip_crossbow_raised"
+      ]
+    },
+    {
+      "label": "将右侧红桃10杀拖到正上SP甄姬",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.496875,
+          0.16944444444444445
+        ],
+        "milliseconds": 300,
+        "hand_slot": {
+          "slot": 4,
+          "count": 4
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "g510_fixed_hand_ready_standard_4_4"
+      ],
+      "auxiliary": [
+        "g510_right_heart10_on_zhenji_ready"
+      ]
+    },
+    {
+      "label": "取消SP甄姬濒死求救",
+      "timeout": 27,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g510_zhenji_dying",
+        "battle_disabled_confirm",
+        "g510_zhenji_save_me",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g510_zhenji_defeated_zhengrong"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "SP甄姬阵亡后征荣选董卓",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.2864583333333333,
+        0.2175925925925926
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g510_dongzhuo_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g510_zhengrong5_target_prompt",
+        "g510_heart10_for_zhengrong_pre"
+      ],
+      "unless": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "SP甄姬阵亡后征荣选董卓并确定",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_dongzhuo_selected"
+      ],
+      "auxiliary": [
+        "g510_zhengrong5_confirm_prompt",
+        "g510_heart10_for_zhengrong_post"
+      ]
+    },
+    {
+      "label": "点右下清侧",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g510_qingce2_skill_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g510_qingce2_before_skill",
+        "g510_qingce2_skill_button"
+      ]
+    },
+    {
+      "label": "清侧消耗梅花3酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.43333333333333335,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g510_qingce2_qingce_prompt",
+        "g510_qingce2_rong_unselected"
+      ]
+    },
+    {
+      "label": "清侧确认左上董卓已选中",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_qingce2_qingce_prompt",
+        "g510_qingce2_rong_raised",
+        "g510_dongzhuo_selected"
+      ]
+    },
+    {
+      "label": "在董卓装备区弃置红桃K爪黄飞电",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g510_qingce2_equipment_to_remove",
+      "expect": [
+        "g510_qingce2_qingce_panel_title",
+        "g510_qingce2_equipment_to_remove"
+      ]
+    },
+    {
+      "label": "从手牌拖出梅花4杀到左上董卓",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.6395833333333333,
+          0.8564814814814815
+        ],
+        "end": [
+          0.2864583333333333,
+          0.2175925925925926
+        ],
+        "milliseconds": 300
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g510_club4_on_dongzhuo_ready"
+      ]
+    },
+    {
+      "label": "从手牌拖出梅花3杀到左上董卓",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.5359375,
+          0.8564814814814815
+        ],
+        "end": [
+          0.2864583333333333,
+          0.2175925925925926
+        ],
+        "milliseconds": 300
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g510_club3_on_dongzhuo_ready"
+      ]
+    },
+    {
+      "label": "梅花3杀后征荣改选左侧曹操",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.109375,
+        0.3472222222222222
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g510_liushan_selected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g510_caocao_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g510_zhengrong_club3_cao_prompt",
+        "g510_club3_for_zhengrong",
+        "g510_club2_waits_during_cao_zhengrong"
+      ],
+      "unless": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "确认征荣曹操并收走其唯一手牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_zhengrong_club3_cao_prompt",
+        "g510_club3_for_zhengrong",
+        "g510_club2_waits_during_cao_zhengrong",
+        "g510_caocao_selected"
+      ]
+    },
+    {
+      "label": "从手牌拖出梅花2杀到左上董卓",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.2864583333333333,
+          0.2175925925925926
+        ],
+        "milliseconds": 300,
+        "hand_slot": {
+          "slot": 4,
+          "count": 4
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "g510_fixed_hand_ready_standard_4_4"
+      ],
+      "auxiliary": [
+        "battle_disabled_confirm",
+        "g510_club2_on_dongzhuo_ready"
+      ]
+    },
+    {
+      "label": "选择清侧后保留的一张酒",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "battle_idle",
+        "g510_fixed_hand_ready_standard_3_3"
+      ],
+      "auxiliary": [
+        "battle_disabled_confirm",
+        "g510_drink_diamond9_wine_ready"
+      ],
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g510_raised_slot_3_of_3"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认用酒",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_drink_diamond9_wine_raised",
+        "g510_raised_slot_3_of_3"
+      ]
+    },
+    {
+      "label": "选择剩下的红桃10杀",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "battle_idle",
+        "g510_fixed_hand_ready_standard_2_2"
+      ],
+      "auxiliary": [
+        "battle_disabled_confirm",
+        "g510_left_heart10_on_dongzhuo_ready"
+      ],
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g510_raised_slot_2_of_2"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "指定剩下的红桃10杀的目标",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.2864583333333333,
+        0.2175925925925926
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g510_raised_slot_2_of_2"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g510_raised_slot_2_of_2",
+          "g510_dongzhuo_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g510_left_heart10_on_dongzhuo_with_no_target_raised"
+      ]
+    },
+    {
+      "label": "确认使用剩下的红桃10杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_left_heart10_on_dongzhuo_with_target_raised",
+        "g510_dongzhuo_selected",
+        "g510_raised_slot_2_of_2"
+      ]
+    },
+    {
+      "label": "最后一次征荣选择右侧刘禅",
+      "tap": [
+        0.9182291666666667,
+        0.3537037037037037
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm"
+      ],
+      "unless": [
+        "battle_idle"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g510_liushan_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "timeout": 18,
+      "settle": 0
+    },
+    {
+      "label": "确认最后一次征荣已自动选择右侧刘禅",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g510_last_zhengrong_prompt",
+        "g510_remaining_heart10_for_last_zhengrong",
+        "g510_only_one_hand_card_during_liushan_zhengrong",
+        "g510_liushan_selected"
+      ]
+    },
+    {
+      "label": "从手牌拖出方块K杀到左上董卓",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.2864583333333333,
+          0.2175925925925926
+        ],
+        "milliseconds": 300,
+        "hand_slot": {
+          "slot": 1,
+          "count": 1
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "g510_fixed_hand_ready_standard_1_1"
+      ],
+      "auxiliary": [
+        "battle_disabled_confirm",
+        "g510_diamondk_on_dongzhuo_ready"
+      ]
+    },
+    {
+      "label": "取消董卓濒死求救，等待三名反贼阵亡后的结算",
+      "timeout": 25,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g510_dongzhuo_dying",
+        "g510_dongzhuo_save_me",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

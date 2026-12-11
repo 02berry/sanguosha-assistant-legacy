@@ -1,0 +1,654 @@
+{
+  "stage": 92,
+  "title": "一战相识",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1FVXsBKEPs/?p=2",
+  "locators": {
+    "g92_01_snatch_pick_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g92_04_wine_pick_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g92_06_slash_pick_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g92_09_duel_pay_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g92_clubq_borrow_raised_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage92/g92_clubq_borrow_raised_state_prompt.png",
+      "hand_state": "raised",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g92_clubq_borrow_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage92/g92_clubq_borrow_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g92_diamond3_snatch_raised_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage92/g92_diamond3_snatch_raised_state_prompt.png",
+      "hand_state": "raised",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g92_diamond3_snatch_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage92/g92_diamond3_snatch_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g92_diamond9_wine_raised_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage92/g92_diamond9_wine_raised_state_prompt.png",
+      "hand_state": "raised",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g92_diamond9_wine_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage92/g92_diamond9_wine_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g92_heart10_slash_raised_visual_state_prompt": {
+      "region": [
+        0.1734375,
+        0.75,
+        0.246875,
+        0.8194444444444444
+      ],
+      "template": "ui/stage92/g92_heart10_slash_raised_visual_state_prompt.png",
+      "max_distance": 0.08
+    },
+    "g92_heart10_slash_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage92/g92_heart10_slash_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g92_next_hand_slot_empty": {
+      "region": [
+        0.19322916666666667,
+        0.7935185185185185,
+        0.21458333333333332,
+        0.8324074074074074
+      ],
+      "max_brightness": 0.53
+    },
+    "g92_one_card_left_state_prompt": {
+      "region": [
+        0.8078125,
+        0.95,
+        0.8395833333333333,
+        0.9888888888888889
+      ],
+      "template": "ui/stage92/g92_one_card_left_state_prompt.png",
+      "max_distance": 0.075
+    },
+    "g92_phase_confirm_button": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/stage92/g92_phase_confirm_button.png",
+      "max_distance": 0.045
+    },
+    "g92_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "g92_picker_first_full": {
+      "region": [
+        0.12864583333333332,
+        0.25,
+        0.21458333333333332,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.6
+    },
+    "g92_picker_second_empty": {
+      "region": [
+        0.23020833333333332,
+        0.25,
+        0.31614583333333335,
+        0.2916666666666667
+      ],
+      "max_brightness": 0.48
+    },
+    "g92_shuangxiong_button_state_prompt": {
+      "region": [
+        0.7708333333333334,
+        0.8796296296296297,
+        0.8395833333333333,
+        0.9157407407407407
+      ],
+      "template": "ui/stage92/g92_shuangxiong_button_state_prompt.png",
+      "max_distance": 0.09
+    },
+    "g92_shuangxiong_convert_prompt_state_prompt": {
+      "region": [
+        0.3359375,
+        0.7138888888888889,
+        0.6041666666666666,
+        0.7361111111111112
+      ],
+      "template": "ui/stage92/g92_shuangxiong_convert_prompt_state_prompt.png",
+      "max_distance": 0.079
+    },
+    "g92_shuangxiong_draw_prompt_native_short": {
+      "region": [
+        0.1109375,
+        0.7148148148148148,
+        0.23854166666666668,
+        0.7453703703703703
+      ],
+      "template": "ui/stage92/g92_shuangxiong_draw_prompt_native_short.png",
+      "max_distance": 0.08
+    },
+    "g92_shuangxiong_draw_prompt_state_prompt": {
+      "region": [
+        0.21770833333333334,
+        0.7166666666666667,
+        0.43385416666666665,
+        0.7435185185185185
+      ],
+      "template": "ui/stage92/g92_shuangxiong_draw_prompt_state_prompt.png",
+      "max_distance": 0.087
+    },
+    "g92_single_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g92_snatch_native_unselected": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.15833333333333333,
+        0.8287037037037037
+      ],
+      "template": "ui/stage92/g92_snatch_native_unselected.png",
+      "max_distance": 0.08
+    },
+    "g92_snatch_title_state_prompt": {
+      "region": [
+        0.4244791666666667,
+        0.15555555555555556,
+        0.5661458333333333,
+        0.2074074074074074
+      ],
+      "template": "ui/stage92/g92_snatch_title_state_prompt.png",
+      "max_distance": 0.105
+    },
+    "g92_top_panel_diamond9_wine_state_prompt": {
+      "region": [
+        0.13229166666666667,
+        0.25833333333333336,
+        0.209375,
+        0.46296296296296297
+      ],
+      "template": "ui/stage92/g92_top_panel_diamond9_wine_state_prompt.png",
+      "max_distance": 0.083
+    },
+    "g92_yuan_selected_edge": {
+      "region": [
+        0.459375,
+        0.3296296296296296,
+        0.546875,
+        0.34814814814814815
+      ],
+      "selected_glow": 0.06
+    },
+    "g92_yuan_unselected_edge": {
+      "region": [
+        0.459375,
+        0.3296296296296296,
+        0.546875,
+        0.34814814814814815
+      ],
+      "unselected_glow": 0.06
+    },
+    "g92_yuanshao_selected_state_prompt": {
+      "region": [
+        0.4328125,
+        0.29259259259259257,
+        0.45,
+        0.34074074074074073
+      ],
+      "template": "ui/stage92/g92_yuanshao_selected_state_prompt.png",
+      "max_distance": 0.149
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage92/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_001034_620bdb",
+        "frame": "11_decline_yuanshao.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "摸牌阶段确认发动双雄，判红桃",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g92_shuangxiong_draw_prompt_native_short"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g92_shuangxiong_draw_prompt_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g92_snatch_native_unselected",
+          "g92_heart10_slash_ready_state_prompt"
+        ],
+        [
+          "battle_idle",
+          "g92_diamond3_snatch_ready_state_prompt",
+          "g92_heart10_slash_ready_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♦3顺手牵羊",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g92_snatch_native_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g92_diamond3_snatch_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g92_01_snatch_pick_hand_slot_selected",
+          "g92_yuan_selected_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "袁绍尚未自动选中时点正上座位",
+      "timeout": 18,
+      "settle": 0.54,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g92_01_snatch_pick_hand_slot_selected",
+        "g92_yuan_unselected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "g92_01_snatch_pick_hand_slot_selected",
+          "g92_diamond3_snatch_raised_state_prompt",
+          "g92_yuan_unselected_edge"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g92_01_snatch_pick_hand_slot_selected",
+          "g92_yuan_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g92_diamond3_snatch_raised_state_prompt",
+          "g92_yuanshao_selected_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认已自动选中正上袁绍的顺手牵羊",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g92_01_snatch_pick_hand_slot_selected",
+        "g92_yuan_selected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g92_diamond3_snatch_raised_state_prompt",
+          "g92_yuanshao_selected_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "取袁绍上排唯一的♦9酒，保留下排武器",
+      "timeout": 18,
+      "settle": 0.45,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "g92_picker_countdown",
+        "g92_picker_first_full",
+        "g92_picker_second_empty"
+      ],
+      "expect_any": [
+        [
+          "g92_snatch_title_state_prompt",
+          "g92_top_panel_diamond9_wine_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g92_diamond9_wine_ready_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♦9酒",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g92_diamond9_wine_ready_state_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g92_04_wine_pick_hand_slot_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认喝♦9酒",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g92_04_wine_pick_hand_slot_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g92_diamond9_wine_raised_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选♥10酒杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g92_heart10_slash_ready_state_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g92_06_slash_pick_hand_slot_selected",
+          "g92_yuan_selected_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "袁绍尚未自动选中时点正上座位",
+      "timeout": 18,
+      "settle": 0.54,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g92_06_slash_pick_hand_slot_selected",
+        "g92_yuan_unselected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "g92_06_slash_pick_hand_slot_selected",
+          "g92_heart10_slash_raised_visual_state_prompt",
+          "g92_yuan_unselected_edge"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g92_06_slash_pick_hand_slot_selected",
+          "g92_yuan_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g92_heart10_slash_raised_visual_state_prompt",
+          "g92_yuanshao_selected_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认已自动选中正上袁绍的♥10酒杀",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g92_06_slash_pick_hand_slot_selected",
+        "g92_yuan_selected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g92_heart10_slash_raised_visual_state_prompt",
+          "g92_yuanshao_selected_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "发动双雄，将黑色牌转为决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.8036458333333333,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_idle",
+        "g92_single_hand_slot_ready",
+        "g92_next_hand_slot_empty",
+        "g92_shuangxiong_button_state_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g92_shuangxiong_button_state_prompt",
+          "g92_clubq_borrow_ready_state_prompt",
+          "g92_one_card_left_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选♣Q借刀杀人转决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g92_single_hand_slot_ready",
+        "g92_next_hand_slot_empty"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g92_shuangxiong_convert_prompt_state_prompt",
+          "g92_clubq_borrow_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g92_09_duel_pay_hand_slot_selected",
+          "g92_yuan_selected_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "袁绍尚未自动选中时点正上座位",
+      "timeout": 22,
+      "settle": 0.54,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g92_09_duel_pay_hand_slot_selected",
+        "g92_yuan_unselected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "g92_09_duel_pay_hand_slot_selected",
+          "g92_shuangxiong_convert_prompt_state_prompt",
+          "g92_yuan_unselected_edge"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g92_09_duel_pay_hand_slot_selected",
+          "g92_yuan_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g92_shuangxiong_convert_prompt_state_prompt",
+          "g92_clubq_borrow_raised_state_prompt",
+          "g92_yuanshao_selected_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认双雄决斗，核对袁绍已自动选中",
+      "timeout": 22,
+      "settle": 0.54,
+      "tap": "g92_phase_confirm_button",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g92_09_duel_pay_hand_slot_selected",
+        "g92_yuan_selected_edge",
+        "g92_phase_confirm_button"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g92_shuangxiong_convert_prompt_state_prompt",
+          "g92_clubq_borrow_raised_state_prompt",
+          "g92_yuanshao_selected_state_prompt",
+          "g92_phase_confirm_button"
+        ]
+      ]
+    },
+    {
+      "label": "袁绍求桃时按红条取消",
+      "timeout": 22,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "rescue_countdown": "first"
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g92_clubq_borrow_raised_state_prompt",
+    "g92_clubq_borrow_ready_state_prompt",
+    "g92_diamond3_snatch_raised_state_prompt",
+    "g92_diamond3_snatch_ready_state_prompt",
+    "g92_diamond9_wine_raised_state_prompt",
+    "g92_diamond9_wine_ready_state_prompt",
+    "g92_heart10_slash_ready_state_prompt"
+  ]
+}

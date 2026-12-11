@@ -1,0 +1,573 @@
+{
+  "stage": 208,
+  "title": "舌战卧龙",
+  "source": "https://www.bilibili.com/video/BV1P5XhBfEm7/?p=8",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g208_duel_da_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7601851851851852,
+        0.15052083333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/stage208/g208_duel_da_selected.png",
+      "max_distance": 0.07
+    },
+    "g208_duel_da_slot1": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/stage208/g208_duel_da_slot1.png",
+      "max_distance": 0.07
+    },
+    "g208_duel_da_slot2": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/stage208/g208_duel_da_slot2.png",
+      "max_distance": 0.07
+    },
+    "g208_duel_da_slot3": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/stage208/g208_duel_da_slot3.png",
+      "max_distance": 0.07
+    },
+    "g208_duel_target": {
+      "region": [
+        0.27708333333333335,
+        0.7083333333333334,
+        0.784375,
+        0.7296296296296296
+      ],
+      "template": "ui/stage208/g208_duel_target.png",
+      "max_distance": 0.073
+    },
+    "g208_equipped_crossbow": {
+      "region": [
+        0.4671875,
+        0.7685185185185185,
+        0.5432291666666667,
+        0.8490740740740741
+      ],
+      "template": "ui/stage208/g208_equipped_crossbow.png",
+      "max_distance": 0.077
+    },
+    "g208_jink_d2_selected": {
+      "region": [
+        0.2708333333333333,
+        0.7601851851851852,
+        0.346875,
+        0.8407407407407408
+      ],
+      "template": "ui/stage208/g208_jink_d2_selected.png",
+      "max_distance": 0.052
+    },
+    "g208_jink_d2_selected_live0614d": {
+      "region": [
+        0.2708333333333333,
+        0.7462962962962963,
+        0.36302083333333335,
+        0.8731481481481481
+      ],
+      "template": "ui/stage208/g208_jink_d2_selected_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g208_jink_d2_start": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/stage208/g208_jink_d2_start.png",
+      "max_distance": 0.057
+    },
+    "g208_jink_d2_unselected": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.346875,
+        0.8490740740740741
+      ],
+      "template": "ui/stage208/g208_jink_d2_unselected.png",
+      "max_distance": 0.063
+    },
+    "g208_jink_dj_both_selected": {
+      "region": [
+        0.36875,
+        0.7601851851851852,
+        0.4453125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage208/g208_jink_dj_both_selected.png",
+      "max_distance": 0.055
+    },
+    "g208_jink_dj_selected": {
+      "region": [
+        0.36875,
+        0.7601851851851852,
+        0.4453125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage208/g208_jink_dj_selected.png",
+      "max_distance": 0.051
+    },
+    "g208_jink_dj_selected_step2_0231": {
+      "region": [
+        0.36822916666666666,
+        0.7472222222222222,
+        0.4588541666666667,
+        0.8185185185185185
+      ],
+      "template": "ui/stage208/g208_jink_dj_selected_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g208_jink_dj_start": {
+      "region": [
+        0.36875,
+        0.7685185185185185,
+        0.4453125,
+        0.8490740740740741
+      ],
+      "template": "ui/stage208/g208_jink_dj_start.png",
+      "max_distance": 0.057
+    },
+    "g208_jink_dj_unselected": {
+      "region": [
+        0.36875,
+        0.7685185185185185,
+        0.4453125,
+        0.8490740740740741
+      ],
+      "template": "ui/stage208/g208_jink_dj_unselected.png",
+      "max_distance": 0.058
+    },
+    "g208_second_slash_prompt": {
+      "region": [
+        0.3651041666666667,
+        0.7083333333333334,
+        0.6640625,
+        0.7296296296296296
+      ],
+      "template": "ui/stage208/g208_second_slash_prompt.png",
+      "max_distance": 0.073
+    },
+    "g208_shenxing": {
+      "region": [
+        0.7609375,
+        0.8435185185185186,
+        0.8401041666666667,
+        0.8981481481481481
+      ],
+      "template": "ui/stage208/g208_shenxing.png",
+      "max_distance": 0.08
+    },
+    "g208_shenxing_discard": {
+      "region": [
+        0.2921875,
+        0.7157407407407408,
+        0.5854166666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage208/g208_shenxing_discard_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g208_slash_d6_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8490740740740741
+      ],
+      "template": "ui/stage208/g208_slash_d6_ready.png",
+      "max_distance": 0.07
+    },
+    "g208_slash_d6_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7657407407407407,
+        0.15052083333333333,
+        0.8462962962962963
+      ],
+      "template": "ui/stage208/g208_slash_d6_selected.png",
+      "max_distance": 0.07
+    },
+    "g208_slash_d7_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7685185185185185,
+        0.24895833333333334,
+        0.8490740740740741
+      ],
+      "template": "ui/stage208/g208_slash_d7_ready.png",
+      "max_distance": 0.07
+    },
+    "g208_slash_d7_selected": {
+      "region": [
+        0.17291666666666666,
+        0.7657407407407407,
+        0.24895833333333334,
+        0.8462962962962963
+      ],
+      "template": "ui/stage208/g208_slash_d7_selected.png",
+      "max_distance": 0.07
+    },
+    "g208_slash_target_prompt": {
+      "region": [
+        0.3651041666666667,
+        0.7083333333333334,
+        0.6640625,
+        0.7296296296296296
+      ],
+      "template": "ui/stage208/g208_slash_target_prompt.png",
+      "max_distance": 0.073
+    },
+    "g208_wolong_dying": {
+      "region": [
+        0.3255208333333333,
+        0.7083333333333334,
+        0.6817708333333333,
+        0.7296296296296296
+      ],
+      "template": "ui/stage208/g208_wolong_dying.png",
+      "max_distance": 0.073
+    },
+    "g208_wolong_selected_duel": {
+      "region": [
+        0.428125,
+        0.20833333333333334,
+        0.4473958333333333,
+        0.3101851851851852
+      ],
+      "template": "ui/stage208/g208_wolong_selected_duel.png",
+      "max_distance": 0.11
+    },
+    "g208_wolong_selected_first": {
+      "region": [
+        0.46197916666666666,
+        0.29907407407407405,
+        0.5380208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage208/g208_wolong_selected_first.png",
+      "max_distance": 0.069
+    },
+    "g208_wolong_selected_second": {
+      "region": [
+        0.46197916666666666,
+        0.29907407407407405,
+        0.5380208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage208/g208_wolong_selected_second.png",
+      "max_distance": 0.069
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "手牌有两张指定闪时点慎行",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.8005208333333333,
+        0.8708333333333333
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "auxiliary": [
+        "g208_jink_d2_start",
+        "g208_jink_dj_start",
+        "g208_shenxing"
+      ]
+    },
+    {
+      "label": "慎行先选第四槽方块J闪",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.40703125,
+        0.8087962962962962
+      ],
+      "expect": [
+        "battle_countdown"
+      ],
+      "recorded_hand_slot": {
+        "step": 2,
+        "label": "慎行先选第四槽方块J闪",
+        "count": 4,
+        "slot": 3,
+        "card": "♦2闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g208_shenxing_discard",
+        "g208_equipped_crossbow",
+        "g208_jink_dj_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_idle"
+        ],
+        [
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "第四槽方块J闪已抬起，再选第三槽方块2闪",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.30885416666666665,
+        0.8087962962962962
+      ],
+      "expect": [
+        "battle_countdown"
+      ],
+      "recorded_hand_slot": {
+        "step": 3,
+        "label": "第四槽方块J闪已抬起，再选第三槽方块2闪",
+        "count": 4,
+        "slot": 3,
+        "card": "♦2闪",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g208_shenxing_discard",
+        "g208_equipped_crossbow",
+        "g208_jink_dj_selected",
+        "g208_jink_d2_unselected",
+        "g208_jink_dj_selected_step2_0231"
+      ],
+      "expect_any": [
+        [
+          "battle_idle"
+        ],
+        [
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "两张闪已抬起且连弩仍在原位，确认慎行",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g208_shenxing_discard",
+        "g208_equipped_crossbow",
+        "g208_jink_dj_both_selected",
+        "g208_jink_d2_selected",
+        "g208_jink_d2_selected_live0614d"
+      ]
+    },
+    {
+      "label": "摸到方块A决斗后选择第二槽方块7杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.2109375,
+        0.8087962962962962
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 5,
+        "label": "摸到方块A决斗后选择第二槽方块7杀",
+        "count": 3,
+        "slot": 2,
+        "card": "♦7杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g208_duel_da_slot3",
+        "g208_slash_d7_ready"
+      ]
+    },
+    {
+      "label": "核对卧龙诸葛已被自动选中，确认方块7杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g208_slash_d7_selected",
+        "g208_slash_target_prompt",
+        "g208_wolong_selected_first"
+      ]
+    },
+    {
+      "label": "红判八阵结算后选择第一槽方块6杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.11249999999999999,
+        0.8087962962962962
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 7,
+        "label": "红判八阵结算后选择第一槽方块6杀",
+        "count": 2,
+        "slot": 1,
+        "card": "♦6杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g208_duel_da_slot2",
+        "g208_slash_d6_ready"
+      ]
+    },
+    {
+      "label": "确认卧龙诸葛为方块6杀目标",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g208_slash_d6_selected",
+        "g208_second_slash_prompt",
+        "g208_wolong_selected_second"
+      ]
+    },
+    {
+      "label": "黑判八阵和伤害结算后选择唯一方块A决斗",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.11249999999999999,
+        0.8087962962962962
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 9,
+        "label": "黑判八阵和伤害结算后选择唯一方块A决斗",
+        "count": 1,
+        "slot": 1,
+        "card": "♦A决斗",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 3
+      },
+      "auxiliary": [
+        "g208_duel_da_slot1"
+      ]
+    },
+    {
+      "label": "确认以已选中的卧龙诸葛为决斗目标",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g208_duel_target",
+        "g208_duel_da_selected",
+        "g208_wolong_selected_duel"
+      ]
+    },
+    {
+      "label": "卧龙诸葛濒死时取消救援",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g208_wolong_dying"
+      ]
+    }
+  ]
+}

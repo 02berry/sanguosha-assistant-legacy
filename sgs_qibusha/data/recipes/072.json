@@ -1,0 +1,376 @@
+{
+  "stage": 72,
+  "title": "誓护主公",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1qJXsBcEgE/?p=2",
+  "locators": {
+    "g72_lion_club_a_ready": {
+      "hand_template": "ui/stage20/s20_lion_club_a_label.png",
+      "hand_state": "ready"
+    },
+    "g72_lion_club_a_raised": {
+      "hand_template": "ui/stage20/s20_lion_club_a_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.041
+    },
+    "g72_shield_club2_ready": {
+      "hand_template": "ui/hand/guide72_renwang_club2.png",
+      "hand_state": "ready",
+      "rank_distance": 0.072,
+      "face_distance": 0.088
+    },
+    "g72_shield_club2_raised": {
+      "hand_template": "ui/hand/guide72_renwang_club2.png",
+      "hand_state": "raised",
+      "rank_distance": 0.072,
+      "face_distance": 0.088
+    },
+    "g72_clubq_nullification_raised": {
+      "hand_template": "ui/stage9/s9_nullify_club_q_label.png",
+      "hand_state": "auto_raised"
+    },
+    "g72_diamond2_jink_ready": {
+      "hand_template": "ui/stage17/s17_dodge_diamond_2_label.png",
+      "hand_state": "ready"
+    },
+    "g72_diamond2_jink_raised": {
+      "hand_template": "ui/stage17/s17_dodge_diamond_2_label.png",
+      "hand_state": "auto_raised"
+    },
+    "g72_diamondq_peach_ready": {
+      "hand_template": "ui/stage25/s25_peach_diamond_q_label.png",
+      "hand_state": "ready"
+    },
+    "g72_diamondq_peach_raised": {
+      "hand_template": "ui/stage25/s25_peach_diamond_q_label.png",
+      "hand_state": "auto_raised"
+    },
+    "g72_supply_shortage_panel": {
+      "region": [
+        0.43333333333333335,
+        0.09722222222222222,
+        0.5572916666666666,
+        0.13425925925925927
+      ],
+      "template": "ui/g72_supply_shortage_panel.png",
+      "max_distance": 0.105
+    },
+    "g72_dismantle_caoren": {
+      "region": [
+        0.4661458333333333,
+        0.5009259259259259,
+        0.5291666666666667,
+        0.5694444444444444
+      ],
+      "template": "ui/stage72_dismantle_on_caoren_native.png",
+      "max_distance": 0.055
+    },
+    "g72_chain_cao": {
+      "region": [
+        0.3203125,
+        0.7157407407407408,
+        0.46927083333333336,
+        0.7416666666666667
+      ],
+      "template": "ui/stage72_chain_on_caocao_native.png",
+      "max_distance": 0.075
+    },
+    "g72_hujia_prompt": {
+      "region": [
+        0.425,
+        0.7157407407407408,
+        0.5770833333333333,
+        0.7416666666666667
+      ],
+      "template": "ui/g72_hujia_prompt_native.png",
+      "max_distance": 0.074
+    },
+    "g72_incoming_fire": {
+      "region": [
+        0.41770833333333335,
+        0.4064814814814815,
+        0.4744791666666667,
+        0.48055555555555557
+      ],
+      "template": "ui/g72_incoming_fire.png",
+      "max_distance": 0.086
+    },
+    "g72_incoming_black": {
+      "region": [
+        0.41875,
+        0.40555555555555556,
+        0.4947916666666667,
+        0.47962962962962963
+      ],
+      "template": "ui/g72_incoming_black.png",
+      "max_distance": 0.108
+    },
+    "g72_incoming_heart_a": {
+      "region": [
+        0.45989583333333334,
+        0.40555555555555556,
+        0.5302083333333333,
+        0.48333333333333334
+      ],
+      "template": "ui/g72_incoming_heart_a.png",
+      "max_distance": 0.105
+    },
+    "g72_caocao_dying": {
+      "region": [
+        0.3671875,
+        0.7157407407407408,
+        0.553125,
+        0.7518518518518519
+      ],
+      "template": "ui/g72_caocao_dying.png",
+      "max_distance": 0.109
+    },
+    "g72_jushou_native": {
+      "region": [
+        0.43854166666666666,
+        0.7157407407407408,
+        0.4869791666666667,
+        0.75
+      ],
+      "template": "ui/g72_jushou_native.png",
+      "max_distance": 0.085
+    },
+    "g72_caocao_dying_native": {
+      "region": [
+        0.3651041666666667,
+        0.7157407407407408,
+        0.475,
+        0.7481481481481481
+      ],
+      "template": "ui/g72_caocao_dying_native.png",
+      "max_distance": 0.115
+    },
+    "g72_gray_peach_slot3": {
+      "region": [
+        0.2703125,
+        0.7657407407407407,
+        0.33125,
+        0.8287037037037037
+      ],
+      "template": "ui/g72_gray_peach_slot3.png",
+      "max_distance": 0.075
+    },
+    "g72_gray_peach_slot2": {
+      "region": [
+        0.171875,
+        0.7657407407407407,
+        0.2328125,
+        0.8287037037037037
+      ],
+      "template": "ui/g72_gray_peach_slot2.png",
+      "max_distance": 0.075
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "选梅花A白银狮子",
+      "expect": [
+        "battle_idle",
+        "g72_lion_club_a_ready",
+        "g72_shield_club2_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g72_lion_club_a_ready"
+    },
+    {
+      "label": "确认先上白银狮子",
+      "expect": [
+        "battle_active_confirm",
+        "g72_lion_club_a_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选梅花2仁王盾替下狮子用于回血",
+      "expect": [
+        "battle_idle",
+        "g72_shield_club2_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g72_shield_club2_ready"
+    },
+    {
+      "label": "确认仁王盾",
+      "expect": [
+        "battle_active_confirm",
+        "g72_shield_club2_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "保留藤甲和方块2闪后结束出牌",
+      "expect": [
+        "battle_idle"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_idle"
+    },
+    {
+      "label": "据守摸三张并翻面",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g72_jushou_native"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm",
+      "skip_if": [
+        [
+          "g72_supply_shortage_panel",
+          "judgment_upper_cancel"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "兵粮寸断判定时保留黑色Q无懈，点判定面板取消",
+      "expect": [
+        "g72_supply_shortage_panel",
+        "judgment_upper_cancel"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "judgment_upper_cancel"
+    },
+    {
+      "label": "允许过河拆桥对曹仁生效，拆仁王盾",
+      "expect": [
+        "guide_cancel",
+        "g72_dismantle_caoren"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "guide_cancel"
+    },
+    {
+      "label": "确认黑色Q无懈，保住未横置的曹操",
+      "expect": [
+        "battle_active_confirm",
+        "g72_chain_cao",
+        "g72_clubq_nullification_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "确认第一次护驾",
+      "expect": [
+        "battle_active_confirm",
+        "g72_hujia_prompt",
+        "g72_incoming_fire",
+        "g72_diamond2_jink_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm",
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g72_hujia_prompt",
+          "g72_diamond2_jink_raised",
+          "g72_diamond2_jink_ready"
+        ]
+      ]
+    },
+    {
+      "label": "确认第二次护驾",
+      "expect": [
+        "battle_active_confirm",
+        "g72_hujia_prompt",
+        "g72_incoming_black",
+        "g72_diamond2_jink_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm",
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g72_hujia_prompt",
+          "g72_diamond2_jink_raised",
+          "g72_gray_peach_slot3"
+        ]
+      ]
+    },
+    {
+      "label": "第三次护驾没有闪，只在红桃A转杀的护驾时取消",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g72_hujia_prompt",
+        "g72_incoming_heart_a"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "guide_cancel",
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g72_hujia_prompt",
+          "g72_gray_peach_slot2"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g72_caocao_dying",
+          "g72_diamondq_peach_ready"
+        ],
+        [
+          "battle_active_confirm",
+          "g72_caocao_dying",
+          "g72_diamondq_peach_raised"
+        ],
+        [
+          "battle_active_confirm",
+          "g72_caocao_dying_native",
+          "g72_diamondq_peach_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认救回曹操，等关羽回合结束胜利",
+      "expect": [
+        "battle_active_confirm",
+        "g72_caocao_dying",
+        "g72_diamondq_peach_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm",
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g72_caocao_dying_native",
+          "g72_diamondq_peach_raised"
+        ]
+      ]
+    }
+  ]
+}

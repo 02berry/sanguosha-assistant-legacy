@@ -1,0 +1,125 @@
+{
+  "stage": 128,
+  "title": "刚柔并济",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1exXPBiErT/?p=8",
+  "locators": {
+    "g128_vine_ready": {
+      "hand_template": "ui/stage37/s37_vine_s2_label.png",
+      "hand_state": "ready"
+    },
+    "g128_vine_raised": {
+      "hand_template": "ui/stage37/s37_vine_s2_label.png",
+      "hand_state": "auto_raised"
+    },
+    "g128_duel_disabled": {
+      "hand_template": "ui/hand/card_duel_diamond_a.png",
+      "hand_state": "disabled"
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "点右侧直谏",
+      "expect": [
+        "battle_idle",
+        "g128_vine_ready",
+        "card_duel_diamond_a_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ]
+    },
+    {
+      "label": "选择唯一可用装备黑桃2藤甲",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g128_duel_disabled",
+        "g128_vine_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g128_vine_ready",
+      "skip_if": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g128_vine_raised"
+      ]
+    },
+    {
+      "label": "确认给陶谦装备藤甲",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g128_vine_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "直谏摸红桃4火杀后选方块A决斗",
+      "expect": [
+        "battle_idle",
+        "card_duel_diamond_a_ready",
+        "card_slash_fire_heart_4_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "card_duel_diamond_a_ready"
+    },
+    {
+      "label": "确认决斗",
+      "expect": [
+        "battle_active_confirm",
+        "card_duel_diamond_a_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "出红桃4火杀",
+      "expect": [
+        "battle_idle",
+        "card_slash_fire_heart_4_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "card_slash_fire_heart_4_ready"
+    },
+    {
+      "label": "确认火杀及藤甲增伤",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_fire_heart_4_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "出现陶谦濒死按钮才取消。无牌跳过开时可直接进入结算。",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "guide_cancel"
+    }
+  ]
+}

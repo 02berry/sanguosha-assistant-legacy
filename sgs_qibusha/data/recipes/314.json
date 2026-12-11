@@ -1,0 +1,980 @@
+{
+  "stage": 314,
+  "title": "最毒妇人",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=114",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g314_borrow_order": {
+      "region": [
+        0.43125,
+        0.7083333333333334,
+        0.615625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage314/borrow_order.png",
+      "max_distance": 0.084
+    },
+    "g314_borrow_sk_second": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/borrow_sk_second.png",
+      "max_distance": 0.082
+    },
+    "g314_borrow_sk_second_dark": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/borrow_sk_second_dark.png",
+      "max_distance": 0.062
+    },
+    "g314_borrow_sk_second_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/stage314/borrow_sk_second_raised.png",
+      "max_distance": 0.082
+    },
+    "g314_borrow_sq_fourth": {
+      "region": [
+        0.36875,
+        0.7638888888888888,
+        0.46041666666666664,
+        0.837037037037037
+      ],
+      "template": "ui/stage314/g314_borrow_sq_fourth_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g314_borrow_sq_fourth_raised": {
+      "region": [
+        0.3692708333333333,
+        0.7490740740740741,
+        0.4479166666666667,
+        0.825
+      ],
+      "template": "ui/stage314/borrow_sq_fourth_raised.png",
+      "max_distance": 0.082
+    },
+    "g314_d3jink_fourth": {
+      "region": [
+        0.3692708333333333,
+        0.7648148148148148,
+        0.4479166666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/d3jink_fourth.png",
+      "max_distance": 0.064
+    },
+    "g314_d3jink_third": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/d3jink_third.png",
+      "max_distance": 0.064
+    },
+    "g314_d4jink_fifth": {
+      "region": [
+        0.46770833333333334,
+        0.7648148148148148,
+        0.5463541666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/d4jink_fifth.png",
+      "max_distance": 0.067
+    },
+    "g314_d5jink_fifth": {
+      "region": [
+        0.46770833333333334,
+        0.7648148148148148,
+        0.5463541666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/d5jink_fifth.png",
+      "max_distance": 0.064
+    },
+    "g314_d5jink_sixth": {
+      "region": [
+        0.565625,
+        0.7648148148148148,
+        0.5817708333333333,
+        0.8157407407407408
+      ],
+      "template": "ui/stage314/d5jink_sixth.png",
+      "max_distance": 0.07
+    },
+    "g314_d8_slash_on_table": {
+      "region": [
+        0.46041666666666664,
+        0.39351851851851855,
+        0.5380208333333333,
+        0.5388888888888889
+      ],
+      "template": "ui/stage314/d8_slash_on_table.png",
+      "max_distance": 0.075
+    },
+    "g314_discard_one_option": {
+      "region": [
+        0.3078125,
+        0.625,
+        0.43697916666666664,
+        0.6768518518518518
+      ],
+      "template": "ui/stage314/discard_one_option.png",
+      "max_distance": 0.089
+    },
+    "g314_double_swords_prompt": {
+      "region": [
+        0.23489583333333333,
+        0.7111111111111111,
+        0.403125,
+        0.75
+      ],
+      "template": "ui/stage314/double_swords_prompt.png",
+      "max_distance": 0.112
+    },
+    "g314_first_borrow_q_on_table": {
+      "region": [
+        0.4166666666666667,
+        0.39351851851851855,
+        0.453125,
+        0.4527777777777778
+      ],
+      "template": "ui/stage314/first_borrow_q_on_table.png",
+      "max_distance": 0.035
+    },
+    "g314_huang_selected": {
+      "region": [
+        0.8567708333333334,
+        0.9527777777777777,
+        0.9947916666666666,
+        0.9972222222222222
+      ],
+      "selected_glow": 0.061
+    },
+    "g314_jink_d2": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage17/s17_dodge_diamond_2_label.png",
+      "max_distance": 0.09
+    },
+    "g314_jink_d2_dark": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/jink_d2_dark.png",
+      "max_distance": 0.051
+    },
+    "g314_jink_d2_up": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/stage17/s17_dodge_diamond_2_label.png",
+      "max_distance": 0.09
+    },
+    "g314_jink_d7": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/jink_d7.png",
+      "max_distance": 0.071
+    },
+    "g314_jink_d7_dark": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/jink_d7_dark.png",
+      "max_distance": 0.051
+    },
+    "g314_jink_d7_up": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/stage314/jink_d7_up.png",
+      "max_distance": 0.082
+    },
+    "g314_kuru_button": {
+      "region": [
+        0.7677083333333333,
+        0.8435185185185186,
+        0.8395833333333333,
+        0.8935185185185185
+      ],
+      "template": "ui/stage314/kuru_button.png",
+      "max_distance": 0.085
+    },
+    "g314_kuru_discard_prompt": {
+      "region": [
+        0.22291666666666668,
+        0.7138888888888889,
+        0.4796875,
+        0.7472222222222222
+      ],
+      "template": "ui/stage314/kuru_discard_prompt.png",
+      "max_distance": 0.078
+    },
+    "g314_let_zhang_draw_option": {
+      "region": [
+        0.48802083333333335,
+        0.625,
+        0.690625,
+        0.6768518518518518
+      ],
+      "template": "ui/stage314/let_zhang_draw_option.png",
+      "max_distance": 0.087
+    },
+    "g314_lightning_sa": {
+      "region": [
+        0.565625,
+        0.7648148148148148,
+        0.6442708333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/lightning_sa.png",
+      "max_distance": 0.069
+    },
+    "g314_lightning_sa_raised": {
+      "region": [
+        0.565625,
+        0.7490740740740741,
+        0.6442708333333333,
+        0.825
+      ],
+      "template": "ui/stage314/lightning_sa_raised.png",
+      "max_distance": 0.079
+    },
+    "g314_need_jink_prompt": {
+      "region": [
+        0.3375,
+        0.7111111111111111,
+        0.6463541666666667,
+        0.75
+      ],
+      "template": "ui/stage314/need_jink_prompt.png",
+      "max_distance": 0.075
+    },
+    "g314_peach_dq_second_dark": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/peach_dq_second_dark.png",
+      "max_distance": 0.054
+    },
+    "g314_second_borrow_k_on_table": {
+      "region": [
+        0.4166666666666667,
+        0.39351851851851855,
+        0.453125,
+        0.4527777777777778
+      ],
+      "template": "ui/stage314/second_borrow_k_on_table.png",
+      "max_distance": 0.033
+    },
+    "g314_slash_c2_fifth": {
+      "region": [
+        0.46770833333333334,
+        0.7648148148148148,
+        0.5463541666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/slash_c2_fifth.png",
+      "max_distance": 0.067
+    },
+    "g314_slash_c2_raised": {
+      "region": [
+        0.22760416666666666,
+        0.7490740740740741,
+        0.30625,
+        0.825
+      ],
+      "template": "ui/stage314/slash_c2_raised.png",
+      "max_distance": 0.07
+    },
+    "g314_slash_c2_raised_rank": {
+      "region": [
+        0.22760416666666666,
+        0.7490740740740741,
+        0.24375,
+        0.8
+      ],
+      "template": "ui/stage314/slash_c2_raised_rank.png",
+      "max_distance": 0.07
+    },
+    "g314_slash_c2_ready": {
+      "region": [
+        0.22760416666666666,
+        0.7648148148148148,
+        0.30625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/slash_c2_ready.png",
+      "max_distance": 0.065
+    },
+    "g314_slash_c2_ready_rank": {
+      "region": [
+        0.22760416666666666,
+        0.7648148148148148,
+        0.24375,
+        0.8157407407407408
+      ],
+      "template": "ui/stage314/slash_c2_ready_rank.png",
+      "max_distance": 0.07
+    },
+    "g314_slash_d10_raised": {
+      "region": [
+        0.4322916666666667,
+        0.7490740740740741,
+        0.5109375,
+        0.825
+      ],
+      "template": "ui/stage314/slash_d10_raised.png",
+      "max_distance": 0.07
+    },
+    "g314_slash_d10_raised_rank": {
+      "region": [
+        0.4322916666666667,
+        0.7490740740740741,
+        0.4484375,
+        0.8
+      ],
+      "template": "ui/stage314/slash_d10_raised_rank.png",
+      "max_distance": 0.07
+    },
+    "g314_slash_d10_ready": {
+      "region": [
+        0.4322916666666667,
+        0.7648148148148148,
+        0.5109375,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/slash_d10_ready.png",
+      "max_distance": 0.065
+    },
+    "g314_slash_d10_ready_rank": {
+      "region": [
+        0.4322916666666667,
+        0.7648148148148148,
+        0.4484375,
+        0.8157407407407408
+      ],
+      "template": "ui/stage314/slash_d10_ready_rank.png",
+      "max_distance": 0.07
+    },
+    "g314_slash_d10_sixth_rank": {
+      "region": [
+        0.4578125,
+        0.7648148148148148,
+        0.4739583333333333,
+        0.8157407407407408
+      ],
+      "template": "ui/stage314/slash_d10_sixth_rank.png",
+      "max_distance": 0.07
+    },
+    "g314_slash_d8_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/stage314/slash_d8_raised.png",
+      "max_distance": 0.07
+    },
+    "g314_slash_d8_raised_rank": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.090625,
+        0.8
+      ],
+      "template": "ui/stage314/slash_d8_raised_rank.png",
+      "max_distance": 0.07
+    },
+    "g314_slash_d8_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/slash_d8_ready.png",
+      "max_distance": 0.065
+    },
+    "g314_slash_d8_ready_rank": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.090625,
+        0.8157407407407408
+      ],
+      "template": "ui/stage314/slash_d8_ready_rank.png",
+      "max_distance": 0.07
+    },
+    "g314_slash_d9_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7490740740740741,
+        0.3494791666666667,
+        0.825
+      ],
+      "template": "ui/stage314/slash_d9_raised.png",
+      "max_distance": 0.07
+    },
+    "g314_slash_d9_raised_rank": {
+      "region": [
+        0.2708333333333333,
+        0.7490740740740741,
+        0.2869791666666667,
+        0.8
+      ],
+      "template": "ui/stage314/slash_d9_raised_rank.png",
+      "max_distance": 0.07
+    },
+    "g314_slash_d9_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage314/slash_d9_ready.png",
+      "max_distance": 0.065
+    },
+    "g314_slash_d9_ready_rank": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.2869791666666667,
+        0.8157407407407408
+      ],
+      "template": "ui/stage314/slash_d9_ready_rank.png",
+      "max_distance": 0.07
+    },
+    "g314_slash_target_prompt": {
+      "region": [
+        0.34322916666666664,
+        0.7138888888888889,
+        0.6302083333333334,
+        0.7472222222222222
+      ],
+      "template": "ui/stage314/slash_target_prompt.png",
+      "max_distance": 0.087
+    },
+    "g314_zhang_defeated": {
+      "region": [
+        0.4708333333333333,
+        0.09351851851851851,
+        0.5411458333333333,
+        0.29907407407407405
+      ],
+      "template": "ui/stage314/zhang_defeated.png",
+      "max_distance": 0.08
+    },
+    "g314_zhang_dying_prompt": {
+      "region": [
+        0.3328125,
+        0.7111111111111111,
+        0.6494791666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage314/zhang_dying_prompt.png",
+      "max_distance": 0.076
+    },
+    "g314_zhang_selected": {
+      "region": [
+        0.428125,
+        0.14351851851851852,
+        0.4401041666666667,
+        0.2916666666666667
+      ],
+      "selected_glow": 0.1
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "kurou_standard_6_6_ready": {
+      "hand_slot_ready": {
+        "slot": 6,
+        "count": 6
+      }
+    },
+    "kurou_standard_6_6_selected": {
+      "hand_slot_selected": {
+        "slot": 6,
+        "count": 6
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "先选择第四槽黑桃Q借刀杀人",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g314_borrow_sq_fourth",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g314_borrow_sq_fourth"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g314_borrow_sq_fourth"
+        ]
+      ]
+    },
+    {
+      "label": "核对张春华和本方已选，确定黑桃Q借刀",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g314_borrow_sq_fourth_raised",
+        "g314_borrow_order",
+        "g314_zhang_selected",
+        "g314_huang_selected"
+      ]
+    },
+    {
+      "label": "雌雄双股剑第一次询问选择弃1张手牌",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g314_discard_one_option",
+      "expect": [
+        "g314_double_swords_prompt",
+        "g314_discard_one_option",
+        "g314_let_zhang_draw_option",
+        "g314_jink_d7_dark",
+        "g314_first_borrow_q_on_table"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g314_double_swords_prompt",
+          "g314_jink_d7",
+          "g314_first_borrow_q_on_table"
+        ],
+        [
+          "battle_active_confirm",
+          "g314_double_swords_prompt",
+          "g314_jink_d7_up",
+          "g314_first_borrow_q_on_table"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第二槽方块7闪作为双股剑弃牌",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g314_jink_d7",
+      "expect": [
+        "battle_disabled_confirm",
+        "g314_double_swords_prompt",
+        "g314_jink_d7",
+        "g314_first_borrow_q_on_table"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g314_double_swords_prompt",
+          "g314_jink_d7_up",
+          "g314_first_borrow_q_on_table"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定弃置方块7闪，保留各张杀",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g314_double_swords_prompt",
+        "g314_jink_d7_up",
+        "g314_first_borrow_q_on_table"
+      ]
+    },
+    {
+      "label": "取消对张春华第一张杀的出闪响应",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g314_need_jink_prompt",
+        "g314_borrow_sk_second_dark"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g314_borrow_sk_second",
+          "g314_slash_c2_fifth"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第二槽黑桃K借刀杀人",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g314_borrow_sk_second",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g314_borrow_sk_second",
+        "g314_slash_c2_fifth"
+      ]
+    },
+    {
+      "label": "核对借刀目标顺序后确定黑桃K借刀",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g314_borrow_sk_second_raised",
+        "g314_borrow_order",
+        "g314_zhang_selected",
+        "g314_huang_selected"
+      ]
+    },
+    {
+      "label": "第二次雌雄双股剑选择弃1张手牌",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g314_discard_one_option",
+      "expect": [
+        "g314_double_swords_prompt",
+        "g314_discard_one_option",
+        "g314_let_zhang_draw_option",
+        "g314_jink_d2_dark",
+        "g314_second_borrow_k_on_table"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g314_double_swords_prompt",
+          "g314_jink_d2",
+          "g314_second_borrow_k_on_table"
+        ],
+        [
+          "battle_active_confirm",
+          "g314_double_swords_prompt",
+          "g314_jink_d2_up",
+          "g314_second_borrow_k_on_table"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第二槽方块2闪弃置",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g314_jink_d2",
+      "expect": [
+        "battle_disabled_confirm",
+        "g314_double_swords_prompt",
+        "g314_jink_d2",
+        "g314_second_borrow_k_on_table"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g314_double_swords_prompt",
+          "g314_jink_d2_up",
+          "g314_second_borrow_k_on_table"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃置方块2闪",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g314_double_swords_prompt",
+        "g314_jink_d2_up",
+        "g314_second_borrow_k_on_table"
+      ]
+    },
+    {
+      "label": "取消第二张杀的出闪以进入诈降",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g314_need_jink_prompt",
+        "g314_peach_dq_second_dark"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g314_lightning_sa",
+          "g314_kuru_button"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对第六槽闪电后点右下苦肉",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g314_kuru_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g314_lightning_sa",
+        "g314_kuru_button"
+      ]
+    },
+    {
+      "skill": "苦肉",
+      "hand_slot": {
+        "slot": 6,
+        "count": 6
+      },
+      "card": "黑桃A闪电",
+      "auxiliary": [
+        "g314_kuru_discard_prompt",
+        "g314_lightning_sa"
+      ]
+    },
+    {
+      "label": "选第3槽梅花2杀",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g314_slash_c2_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g314_slash_c2_ready",
+        "g314_slash_c2_ready_rank",
+        "g314_slash_d10_sixth_rank"
+      ]
+    },
+    {
+      "label": "确认对张春华打出梅花2杀",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g314_slash_target_prompt",
+        "g314_slash_c2_raised",
+        "g314_slash_c2_raised_rank",
+        "g314_zhang_selected"
+      ]
+    },
+    {
+      "label": "选第5槽方块10杀",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g314_slash_d10_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g314_slash_d10_ready",
+        "g314_slash_d10_ready_rank",
+        "g314_d3jink_fourth"
+      ]
+    },
+    {
+      "label": "确认对张春华打出方块10杀",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g314_slash_target_prompt",
+        "g314_slash_d10_raised",
+        "g314_slash_d10_raised_rank",
+        "g314_zhang_selected"
+      ]
+    },
+    {
+      "label": "选第3槽方块9杀",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g314_slash_d9_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g314_slash_d9_ready",
+        "g314_slash_d9_ready_rank",
+        "g314_d5jink_sixth",
+        "g314_d4jink_fifth"
+      ]
+    },
+    {
+      "label": "确认对张春华打出方块9杀",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g314_slash_target_prompt",
+        "g314_slash_d9_raised",
+        "g314_slash_d9_raised_rank",
+        "g314_zhang_selected"
+      ]
+    },
+    {
+      "label": "选第1槽方块8杀",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g314_slash_d8_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g314_slash_d8_ready",
+        "g314_slash_d8_ready_rank",
+        "g314_d3jink_third",
+        "g314_d5jink_fifth"
+      ]
+    },
+    {
+      "label": "确认对张春华打出方块8杀",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g314_slash_target_prompt",
+        "g314_slash_d8_raised",
+        "g314_slash_d8_raised_rank",
+        "g314_zhang_selected"
+      ]
+    },
+    {
+      "label": "取消张春华濒死求桃或等自动结算",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g314_zhang_dying_prompt",
+        "g314_d8_slash_on_table"
+      ],
+      "skip_if": [
+        [
+          "g314_zhang_defeated"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

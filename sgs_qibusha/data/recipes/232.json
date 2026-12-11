@@ -1,0 +1,1215 @@
+{
+  "stage": 232,
+  "title": "辽东称王",
+  "source": "https://www.bilibili.com/video/BV1rtXvBvE4u/?p=2",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g232_back_1": {
+      "region": [
+        0.12291666666666666,
+        0.30462962962962964,
+        0.21354166666666666,
+        0.4398148148148148
+      ],
+      "template": "ui/stage232/back_1.png",
+      "max_distance": 0.092
+    },
+    "g232_back_2": {
+      "region": [
+        0.22708333333333333,
+        0.30462962962962964,
+        0.3177083333333333,
+        0.4398148148148148
+      ],
+      "template": "ui/stage232/back_2.png",
+      "max_distance": 0.092
+    },
+    "g232_back_3": {
+      "region": [
+        0.3296875,
+        0.30462962962962964,
+        0.4203125,
+        0.4398148148148148
+      ],
+      "template": "ui/stage232/back_3.png",
+      "max_distance": 0.092
+    },
+    "g232_back_4": {
+      "region": [
+        0.43125,
+        0.30462962962962964,
+        0.521875,
+        0.4398148148148148
+      ],
+      "template": "ui/stage232/back_4.png",
+      "max_distance": 0.092
+    },
+    "g232_blade": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_ancient_blade_spade_a.png",
+      "max_distance": 0.081
+    },
+    "g232_blade_panel": {
+      "region": [
+        0.12135416666666667,
+        0.4740740740740741,
+        0.20989583333333334,
+        0.5351851851851852
+      ],
+      "template": "ui/stage232/blade_panel.png",
+      "max_distance": 0.068
+    },
+    "g232_blade_up": {
+      "region": [
+        0.2708333333333333,
+        0.7490740740740741,
+        0.3494791666666667,
+        0.825
+      ],
+      "template": "ui/hand/card_ancient_blade_spade_a.png",
+      "max_distance": 0.081
+    },
+    "g232_cao_back": {
+      "region": [
+        0.121875,
+        0.3074074074074074,
+        0.21302083333333333,
+        0.44166666666666665
+      ],
+      "template": "ui/stage232/cao_back.png",
+      "max_distance": 0.095
+    },
+    "g232_cao_chained": {
+      "region": [
+        0.4473958333333333,
+        0.13425925925925927,
+        0.5479166666666667,
+        0.2
+      ],
+      "template": "ui/stage232/cao_chained.png",
+      "max_distance": 0.106
+    },
+    "g232_cao_dead": {
+      "region": [
+        0.45364583333333336,
+        0.06481481481481481,
+        0.5338541666666666,
+        0.2851851851851852
+      ],
+      "template": "ui/stage232/cao_dead.png",
+      "max_distance": 0.116
+    },
+    "g232_cao_dying": {
+      "region": [
+        0.47708333333333336,
+        0.10277777777777777,
+        0.515625,
+        0.2175925925925926
+      ],
+      "template": "ui/stage232/cao_dying.png",
+      "max_distance": 0.125
+    },
+    "g232_cao_horse": {
+      "region": [
+        0.3265625,
+        0.4722222222222222,
+        0.4171875,
+        0.5296296296296297
+      ],
+      "template": "ui/stage232/cao_horse.png",
+      "max_distance": 0.1
+    },
+    "g232_cao_rescue": {
+      "region": [
+        0.3375,
+        0.7111111111111111,
+        0.628125,
+        0.7361111111111112
+      ],
+      "template": "ui/stage232/cao_rescue.png",
+      "max_distance": 0.115
+    },
+    "g232_cao_role": {
+      "region": [
+        0.43697916666666664,
+        0.05648148148148148,
+        0.45729166666666665,
+        0.19537037037037036
+      ],
+      "template": "ui/stage232/cao_role.png",
+      "max_distance": 0.13
+    },
+    "g232_cao_selected": {
+      "region": [
+        0.42916666666666664,
+        0.075,
+        0.4354166666666667,
+        0.29814814814814816
+      ],
+      "selected_glow": 0.1
+    },
+    "g232_chain": {
+      "region": [
+        0.3692708333333333,
+        0.7648148148148148,
+        0.4479166666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage232/chain.png",
+      "max_distance": 0.081
+    },
+    "g232_chain_selected": {
+      "region": [
+        0.3692708333333333,
+        0.7490740740740741,
+        0.4479166666666667,
+        0.825
+      ],
+      "template": "ui/stage232/chain_selected.png",
+      "max_distance": 0.081
+    },
+    "g232_chain_table": {
+      "region": [
+        0.4588541666666667,
+        0.3972222222222222,
+        0.540625,
+        0.45185185185185184
+      ],
+      "template": "ui/stage232/chain_table.png",
+      "max_distance": 0.102
+    },
+    "g232_chain_up": {
+      "region": [
+        0.3692708333333333,
+        0.7490740740740741,
+        0.4479166666666667,
+        0.825
+      ],
+      "template": "ui/stage232/chain_up.png",
+      "max_distance": 0.081
+    },
+    "g232_color_prompt": {
+      "region": [
+        0.3338541666666667,
+        0.7101851851851851,
+        0.6494791666666667,
+        0.737037037037037
+      ],
+      "template": "ui/stage232/color_prompt.png",
+      "max_distance": 0.102
+    },
+    "g232_color_prompt_live0614e": {
+      "region": [
+        0.3723958333333333,
+        0.7148148148148148,
+        0.6317708333333333,
+        0.7453703703703703
+      ],
+      "template": "ui/stage232/g232_color_prompt_live0614e.png",
+      "max_distance": 0.084
+    },
+    "g232_color_prompt_step2_0231": {
+      "region": [
+        0.39166666666666666,
+        0.7194444444444444,
+        0.609375,
+        0.7435185185185185
+      ],
+      "template": "ui/stage232/g232_color_prompt_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g232_count_0": {
+      "region": [
+        0.5505208333333333,
+        0.712037037037037,
+        0.7291666666666666,
+        0.7361111111111112
+      ],
+      "template": "ui/stage232/count_0.png",
+      "max_distance": 0.096
+    },
+    "g232_count_1": {
+      "region": [
+        0.5505208333333333,
+        0.712037037037037,
+        0.7291666666666666,
+        0.7361111111111112
+      ],
+      "template": "ui/stage232/count_1.png",
+      "max_distance": 0.096
+    },
+    "g232_count_2": {
+      "region": [
+        0.5505208333333333,
+        0.712037037037037,
+        0.7291666666666666,
+        0.7361111111111112
+      ],
+      "template": "ui/stage232/count_2.png",
+      "max_distance": 0.096
+    },
+    "g232_count_3": {
+      "region": [
+        0.5505208333333333,
+        0.712037037037037,
+        0.7291666666666666,
+        0.7361111111111112
+      ],
+      "template": "ui/stage232/count_3.png",
+      "max_distance": 0.096
+    },
+    "g232_d2": {
+      "region": [
+        0.07239583333333334,
+        0.7601851851851852,
+        0.16458333333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage232/g232_d2_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g232_d2_jink_third": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage232/d2_jink_third.png",
+      "max_distance": 0.081
+    },
+    "g232_d2_opening": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage232/d2_opening.png",
+      "max_distance": 0.081
+    },
+    "g232_d2_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/stage232/d2_up.png",
+      "max_distance": 0.081
+    },
+    "g232_d6_up": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.081
+    },
+    "g232_fire": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/stage232/fire.png",
+      "max_distance": 0.081
+    },
+    "g232_fire_final": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/stage232/fire_final.png",
+      "max_distance": 0.081
+    },
+    "g232_fire_third": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage232/fire_third.png",
+      "max_distance": 0.081
+    },
+    "g232_fire_up": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/stage232/fire_up.png",
+      "max_distance": 0.081
+    },
+    "g232_lightning_up": {
+      "region": [
+        0.2708333333333333,
+        0.7490740740740741,
+        0.3494791666666667,
+        0.825
+      ],
+      "template": "ui/stage232/lightning_up.png",
+      "max_distance": 0.081
+    },
+    "g232_lightning_up_live0614e": {
+      "region": [
+        0.26927083333333335,
+        0.7435185185185185,
+        0.3645833333333333,
+        0.8398148148148148
+      ],
+      "template": "ui/stage232/g232_lightning_up_live0614e.png",
+      "max_distance": 0.084
+    },
+    "g232_nanman": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage27/s27_barbarian_c7_label.png",
+      "max_distance": 0.081
+    },
+    "g232_nanman_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/stage27/s27_barbarian_c7_label.png",
+      "max_distance": 0.081
+    },
+    "g232_peach_high": {
+      "region": [
+        0.3692708333333333,
+        0.7342592592592593,
+        0.4479166666666667,
+        0.8101851851851852
+      ],
+      "template": "ui/stage232/peach_high.png",
+      "max_distance": 0.081
+    },
+    "g232_peach_up": {
+      "region": [
+        0.3692708333333333,
+        0.7490740740740741,
+        0.4479166666666667,
+        0.825
+      ],
+      "template": "ui/stage232/peach_up.png",
+      "max_distance": 0.081
+    },
+    "g232_proc_prompt": {
+      "region": [
+        0.14270833333333333,
+        0.7166666666666667,
+        0.4265625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage231/g231_huaiyi_trigger_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g232_self_rescue": {
+      "region": [
+        0.3078125,
+        0.712037037037037,
+        0.6807291666666667,
+        0.737037037037037
+      ],
+      "template": "ui/stage232/self_rescue.png",
+      "max_distance": 0.115
+    },
+    "g232_sima_chained": {
+      "region": [
+        0.8630208333333333,
+        0.3296296296296296,
+        0.984375,
+        0.40555555555555556
+      ],
+      "template": "ui/stage232/sima_chained.png",
+      "max_distance": 0.108
+    },
+    "g232_sima_horse": {
+      "region": [
+        0.328125,
+        0.4722222222222222,
+        0.4171875,
+        0.5287037037037037
+      ],
+      "template": "ui/stage232/sima_horse.png",
+      "max_distance": 0.1
+    },
+    "g232_sima_rescue": {
+      "region": [
+        0.334375,
+        0.7111111111111111,
+        0.6322916666666667,
+        0.737037037037037
+      ],
+      "template": "ui/stage232/sima_rescue.png",
+      "max_distance": 0.112
+    },
+    "g232_sima_role": {
+      "region": [
+        0.8640625,
+        0.23703703703703705,
+        0.8921875,
+        0.3787037037037037
+      ],
+      "template": "ui/stage232/sima_role.png",
+      "max_distance": 0.125
+    },
+    "g232_sima_selected": {
+      "region": [
+        0.8682291666666667,
+        0.5138888888888888,
+        0.9947916666666666,
+        0.5537037037037037
+      ],
+      "selected_glow": 0.035
+    },
+    "g232_skill": {
+      "region": [
+        0.7640625,
+        0.8453703703703703,
+        0.8395833333333333,
+        0.8861111111111111
+      ],
+      "template": "ui/stage232/skill.png",
+      "max_distance": 0.112
+    },
+    "g232_skill_panel": {
+      "region": [
+        0.45729166666666665,
+        0.13703703703703704,
+        0.5494791666666666,
+        0.18333333333333332
+      ],
+      "template": "ui/stage232/skill_panel.png",
+      "max_distance": 0.106
+    },
+    "g232_sun_dead": {
+      "region": [
+        0.071875,
+        0.26296296296296295,
+        0.15416666666666667,
+        0.48055555555555557
+      ],
+      "template": "ui/stage232/sun_dead.png",
+      "max_distance": 0.118
+    },
+    "g232_sun_dying": {
+      "region": [
+        0.10052083333333334,
+        0.287962962962963,
+        0.13802083333333334,
+        0.4064814814814815
+      ],
+      "template": "ui/stage232/sun_dying.png",
+      "max_distance": 0.128
+    },
+    "g232_sun_rescue": {
+      "region": [
+        0.3375,
+        0.7111111111111111,
+        0.628125,
+        0.7361111111111112
+      ],
+      "template": "ui/stage232/sun_rescue.png",
+      "max_distance": 0.115
+    },
+    "g232_sun_role": {
+      "region": [
+        0.05260416666666667,
+        0.25,
+        0.07864583333333333,
+        0.387037037037037
+      ],
+      "template": "ui/stage232/sun_role.png",
+      "max_distance": 0.134
+    },
+    "g232_sun_selected": {
+      "region": [
+        0.04739583333333333,
+        0.5138888888888888,
+        0.178125,
+        0.5537037037037037
+      ],
+      "selected_glow": 0.038
+    },
+    "g232_wine": {
+      "region": [
+        0.46770833333333334,
+        0.7648148148148148,
+        0.5463541666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_wine_diamond_9.png",
+      "max_distance": 0.081
+    },
+    "g232_wine_table": {
+      "region": [
+        0.4510416666666667,
+        0.4324074074074074,
+        0.5291666666666667,
+        0.4861111111111111
+      ],
+      "template": "ui/stage232/wine_table.png",
+      "max_distance": 0.11
+    },
+    "g232_wine_up": {
+      "region": [
+        0.46770833333333334,
+        0.7490740740740741,
+        0.5463541666666667,
+        0.825
+      ],
+      "template": "ui/hand/card_wine_diamond_9.png",
+      "max_distance": 0.081
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g232_native_red_1": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 5
+      }
+    },
+    "g232_native_red_2": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 5
+      }
+    },
+    "g232_native_red_3": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 5
+      }
+    },
+    "g232_native_color_first_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 5
+      }
+    },
+    "g232_native_picker_weapon_empty": {
+      "region": [
+        0.13802083333333334,
+        0.48703703703703705,
+        0.21614583333333334,
+        0.5648148148148148
+      ],
+      "max_brightness": 0.39
+    },
+    "g232_native_picker_horse_empty": {
+      "region": [
+        0.3463541666666667,
+        0.48703703703703705,
+        0.4244791666666667,
+        0.5648148148148148
+      ],
+      "max_brightness": 0.39
+    },
+    "g232_native_huaiyi_left_disabled": {
+      "region": [
+        0.12760416666666666,
+        0.7620370370370371,
+        0.1578125,
+        0.7870370370370371
+      ],
+      "max_brightness": 0.53
+    },
+    "g232_native_huaiyi_second_disabled": {
+      "region": [
+        0.22708333333333333,
+        0.7592592592592593,
+        0.2578125,
+        0.7833333333333333
+      ],
+      "max_brightness": 0.53
+    },
+    "g232_color_selection_caption": {
+      "region": [
+        0.3776041666666667,
+        0.7083333333333334,
+        0.625,
+        0.7555555555555555
+      ],
+      "text": [
+        "弃置颜色的牌",
+        "弃置0页色的牌",
+        "弃置页色的牌"
+      ],
+      "scale": 1.4
+    },
+    "battle_readonly_reveal": {
+      "region": [
+        0.4322916666666667,
+        0.7101851851851851,
+        0.5661458333333333,
+        0.7444444444444445
+      ],
+      "text": [
+        "展示所有"
+      ],
+      "scale": 1.6
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "skill": "怀异",
+      "trigger": [
+        {
+          "label": "发动怀异",
+          "timeout": 14,
+          "settle": 0.12,
+          "tap": "g232_skill",
+          "expect": [
+            "battle_idle",
+            "g232_skill",
+            "g232_d2_opening"
+          ]
+        },
+        {
+          "label": "确认发动怀异",
+          "timeout": 14,
+          "settle": 0.12,
+          "tap": [
+            0.4708333333333333,
+            0.6592592592592592
+          ],
+          "expect": [
+            "battle_active_confirm",
+            "g232_proc_prompt"
+          ]
+        }
+      ],
+      "color": [
+        {
+          "label": "选方片2闪以指定红色",
+          "timeout": 14,
+          "settle": 0,
+          "expect": [
+            "battle_countdown",
+            "battle_disabled_confirm",
+            "g232_native_color_first_ready"
+          ],
+          "hand_slot": {
+            "slot": 1,
+            "count": 5
+          },
+          "skip_if": [
+            "battle_countdown",
+            "battle_active_confirm",
+            "g232_native_red_1",
+            "g232_native_red_2",
+            "g232_native_red_3"
+          ],
+          "prefer_skip": true,
+          "expect_any": [
+            [
+              "battle_disabled_confirm",
+              "g232_native_color_first_ready",
+              "g232_color_selection_caption"
+            ]
+          ],
+          "unless": [
+            "battle_idle"
+          ]
+        },
+        {
+          "label": "确认弃三张红色牌",
+          "timeout": 14,
+          "settle": 0,
+          "tap": [
+            0.4708333333333333,
+            0.6592592592592592
+          ],
+          "expect": [
+            "battle_countdown",
+            "battle_active_confirm",
+            "g232_native_red_1",
+            "g232_native_red_2",
+            "g232_native_red_3"
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "label": "怀异先选左侧孙权",
+          "timeout": 14,
+          "settle": 0,
+          "tap": [
+            0.109375,
+            0.3675925925925926
+          ],
+          "expect": [
+            "battle_countdown",
+            "g232_native_huaiyi_left_disabled",
+            "g232_native_huaiyi_second_disabled",
+            "battle_disabled_confirm"
+          ],
+          "skip_if": [
+            "battle_countdown",
+            "g232_native_huaiyi_left_disabled",
+            "g232_native_huaiyi_second_disabled",
+            "battle_active_confirm",
+            "g232_sun_selected"
+          ],
+          "prefer_skip": true
+        },
+        {
+          "label": "怀异再选正上曹叡",
+          "timeout": 14,
+          "settle": 0,
+          "tap": [
+            0.5,
+            0.1574074074074074
+          ],
+          "expect": [
+            "battle_countdown",
+            "g232_native_huaiyi_left_disabled",
+            "g232_native_huaiyi_second_disabled",
+            "battle_active_confirm",
+            "g232_sun_selected"
+          ],
+          "skip_if": [
+            "battle_countdown",
+            "g232_native_huaiyi_left_disabled",
+            "g232_native_huaiyi_second_disabled",
+            "battle_active_confirm",
+            "g232_sun_selected",
+            "g232_cao_selected"
+          ],
+          "prefer_skip": true
+        },
+        {
+          "label": "怀异再选右侧司马懿",
+          "timeout": 14,
+          "settle": 0,
+          "tap": [
+            0.9296875,
+            0.3611111111111111
+          ],
+          "expect": [
+            "battle_countdown",
+            "g232_native_huaiyi_left_disabled",
+            "g232_native_huaiyi_second_disabled",
+            "battle_active_confirm",
+            "g232_sun_selected",
+            "g232_cao_selected"
+          ],
+          "skip_if": [
+            "battle_countdown",
+            "g232_native_huaiyi_left_disabled",
+            "g232_native_huaiyi_second_disabled",
+            "battle_active_confirm",
+            "g232_sun_selected",
+            "g232_cao_selected",
+            "g232_sima_selected"
+          ],
+          "prefer_skip": true
+        },
+        {
+          "label": "确认怀异指定三人",
+          "timeout": 14,
+          "settle": 0,
+          "tap": [
+            0.4708333333333333,
+            0.6592592592592592
+          ],
+          "expect": [
+            "battle_countdown",
+            "g232_native_huaiyi_left_disabled",
+            "g232_native_huaiyi_second_disabled",
+            "battle_active_confirm",
+            "g232_sun_selected",
+            "g232_cao_selected",
+            "g232_sima_selected"
+          ]
+        }
+      ],
+      "take": [
+        {
+          "target": "司马懿",
+          "card": "第3张背面手牌",
+          "label": "点司马懿从左第3张背面手牌",
+          "picker_slot": {
+            "area": "hand",
+            "slot": 3,
+            "count": 4
+          },
+          "check": [
+            "hand_1",
+            "hand_3",
+            "hand_4",
+            "plus_one"
+          ]
+        },
+        {
+          "target": "曹叡",
+          "card": "唯一手牌",
+          "label": "取曹叡的唯一手牌",
+          "picker_slot": {
+            "area": "hand",
+            "slot": 1,
+            "count": 1
+          },
+          "check": [
+            "hand_1",
+            "hand_2_empty",
+            "minus_one"
+          ]
+        },
+        {
+          "target": "孙权",
+          "card": "黑桃A古锭刀",
+          "label": "取孙权装备区第一槽黑桃A古锭刀",
+          "picker_slot": {
+            "area": "equipment",
+            "slot": "weapon"
+          },
+          "check": [
+            "weapon",
+            "hand_1_empty"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "确认自动抬起的方片Q桃自救",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g232_self_rescue",
+        "g232_peach_up"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g232_self_rescue",
+          "g232_peach_high"
+        ]
+      ]
+    },
+    {
+      "label": "选择梅花7南蛮入侵",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g232_nanman",
+      "expect": [
+        "battle_idle",
+        "g232_nanman",
+        "g232_fire_third"
+      ]
+    },
+    {
+      "label": "确认使用南蛮入侵",
+      "timeout": 23,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g232_nanman_up"
+      ]
+    },
+    {
+      "label": "孙权濒死时取消求桃",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g232_sun_rescue",
+        "g232_sun_dying"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g232_sun_dead",
+          "g232_wine"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择方片9酒",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g232_wine",
+      "expect": [
+        "battle_idle",
+        "g232_wine",
+        "g232_sun_dead"
+      ]
+    },
+    {
+      "label": "确认喝方片9酒",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g232_wine_up"
+      ]
+    },
+    {
+      "label": "选择黑桃J铁索连环",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g232_chain",
+      "expect": [
+        "battle_idle",
+        "g232_chain",
+        "g232_wine_table"
+      ]
+    },
+    {
+      "label": "铁索先点正上曹叡",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g232_chain_up"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g232_chain_selected",
+          "g232_cao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索加选右侧司马懿",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g232_chain_selected",
+        "g232_cao_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g232_chain_selected",
+          "g232_cao_selected",
+          "g232_sima_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认串联曹叡和司马懿",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g232_chain_selected",
+        "g232_cao_selected",
+        "g232_sima_selected"
+      ]
+    },
+    {
+      "label": "选择黑桃A古锭刀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g232_blade",
+      "expect": [
+        "battle_idle",
+        "g232_blade",
+        "g232_cao_chained",
+        "g232_sima_chained",
+        "g232_chain_table"
+      ]
+    },
+    {
+      "label": "确认装备古锭刀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g232_blade_up"
+      ]
+    },
+    {
+      "label": "选择红桃4火杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g232_fire",
+      "expect": [
+        "battle_idle",
+        "g232_fire",
+        "g232_cao_chained",
+        "g232_sima_chained",
+        "g232_d2_jink_third"
+      ]
+    },
+    {
+      "label": "火杀指定正上曹叡",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g232_fire_up",
+        "g232_cao_role"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g232_fire_final",
+          "g232_cao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对曹叡使用火杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g232_fire_final",
+        "g232_cao_selected"
+      ]
+    },
+    {
+      "label": "曹叡濒死时取消求桃",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g232_cao_rescue",
+        "g232_cao_dying"
+      ],
+      "skip_if": [
+        [
+          "guide_cancel",
+          "g232_sima_rescue",
+          "g232_cao_dead"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "司马懿濒死时取消求桃",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g232_sima_rescue",
+        "g232_cao_dead"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

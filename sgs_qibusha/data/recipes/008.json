@@ -1,0 +1,1006 @@
+{
+  "stage": 8,
+  "title": "万夫不当",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1uMQSBQEos/?p=8",
+  "locators": {
+    "s8_header": {
+      "region": [
+        0.034375,
+        0.007407407407407408,
+        0.15833333333333333,
+        0.04351851851851852
+      ],
+      "template": "ui/stage8/s8_header.png",
+      "max_distance": 0.055
+    },
+    "s8_normal": {
+      "region": [
+        0.6166666666666667,
+        0.6342592592592593,
+        0.7380208333333333,
+        0.6907407407407408
+      ],
+      "template": "ui/stage8/s8_normal.png",
+      "max_distance": 0.072
+    },
+    "s8_gray_confirm": {
+      "region": [
+        0.41302083333333334,
+        0.6333333333333333,
+        0.5213541666666667,
+        0.687962962962963
+      ],
+      "template": "ui/stage8/s8_gray_confirm.png",
+      "max_distance": 0.085
+    },
+    "s8_slash_prompt": {
+      "region": [
+        0.36354166666666665,
+        0.7129629629629629,
+        0.6296875,
+        0.7490740740740741
+      ],
+      "template": "ui/stage8/s8_slash_prompt.png",
+      "max_distance": 0.096
+    },
+    "s8_cancel_rescue": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6888888888888889
+      ],
+      "template": "ui/stage8/s8_cancel_rescue.png",
+      "max_distance": 0.092
+    },
+    "s8_dian_name": {
+      "region": [
+        0.8661458333333333,
+        0.25833333333333336,
+        0.8848958333333333,
+        0.3212962962962963
+      ],
+      "template": "ui/stage8/s8_dian_name.png",
+      "max_distance": 0.11
+    },
+    "s8_dian_selected": {
+      "region": [
+        0.8526041666666667,
+        0.3212962962962963,
+        0.8713541666666667,
+        0.41388888888888886
+      ],
+      "template": "ui/stage8/s8_dian_selected.png",
+      "max_distance": 0.128
+    },
+    "s8_cao_name": {
+      "region": [
+        0.04739583333333333,
+        0.2574074074074074,
+        0.0671875,
+        0.3212962962962963
+      ],
+      "template": "ui/stage8/s8_cao_name.png",
+      "max_distance": 0.11
+    },
+    "s8_cao_selected": {
+      "region": [
+        0.0359375,
+        0.3138888888888889,
+        0.053125,
+        0.40555555555555556
+      ],
+      "template": "ui/stage8/s8_cao_selected.png",
+      "max_distance": 0.128
+    },
+    "s8_xia_name": {
+      "region": [
+        0.5786458333333333,
+        0.06388888888888888,
+        0.5994791666666667,
+        0.1425925925925926
+      ],
+      "template": "ui/stage8/s8_xia_name.png",
+      "max_distance": 0.11
+    },
+    "s8_xia_selected": {
+      "region": [
+        0.5661458333333333,
+        0.125,
+        0.5833333333333334,
+        0.2074074074074074
+      ],
+      "template": "ui/stage8/s8_xia_selected.png",
+      "max_distance": 0.128
+    },
+    "s8_zhang_selected": {
+      "region": [
+        0.28125,
+        0.125,
+        0.29791666666666666,
+        0.20833333333333334
+      ],
+      "template": "ui/stage8/s8_zhang_selected.png",
+      "max_distance": 0.128
+    },
+    "s8_rank_0": {
+      "region": [
+        0.17239583333333333,
+        0.7675925925925926,
+        0.19375,
+        0.8277777777777777
+      ],
+      "template": "ui/stage8/s8_rank_0.png",
+      "max_distance": 0.045
+    },
+    "s8_rank_up_0": {
+      "region": [
+        0.17239583333333333,
+        0.7481481481481481,
+        0.19322916666666667,
+        0.8083333333333333
+      ],
+      "template": "ui/stage8/s8_rank_up_0.png",
+      "max_distance": 0.062
+    },
+    "s8_rank_3": {
+      "region": [
+        0.07395833333333333,
+        0.7675925925925926,
+        0.0953125,
+        0.8277777777777777
+      ],
+      "template": "ui/stage8/s8_rank_3.png",
+      "max_distance": 0.045
+    },
+    "s8_rank_up_3": {
+      "region": [
+        0.07395833333333333,
+        0.7481481481481481,
+        0.09479166666666666,
+        0.8083333333333333
+      ],
+      "template": "ui/stage8/s8_rank_up_3.png",
+      "max_distance": 0.062
+    },
+    "s8_rank_7": {
+      "region": [
+        0.07395833333333333,
+        0.7675925925925926,
+        0.0953125,
+        0.8277777777777777
+      ],
+      "template": "ui/stage8/s8_rank_7.png",
+      "max_distance": 0.045
+    },
+    "s8_rank_up_7": {
+      "region": [
+        0.07395833333333333,
+        0.7481481481481481,
+        0.09479166666666666,
+        0.8083333333333333
+      ],
+      "template": "ui/stage8/s8_rank_up_7.png",
+      "max_distance": 0.062
+    },
+    "s8_rank_10": {
+      "region": [
+        0.17239583333333333,
+        0.7675925925925926,
+        0.19375,
+        0.8277777777777777
+      ],
+      "template": "ui/stage8/s8_rank_10.png",
+      "max_distance": 0.045
+    },
+    "s8_rank_up_10": {
+      "region": [
+        0.17239583333333333,
+        0.7481481481481481,
+        0.19322916666666667,
+        0.8083333333333333
+      ],
+      "template": "ui/stage8/s8_rank_up_10.png",
+      "max_distance": 0.062
+    },
+    "s8_rank_14": {
+      "region": [
+        0.07395833333333333,
+        0.7675925925925926,
+        0.0953125,
+        0.8277777777777777
+      ],
+      "template": "ui/stage8/s8_rank_14.png",
+      "max_distance": 0.045
+    },
+    "s8_rank_up_14": {
+      "region": [
+        0.07395833333333333,
+        0.7481481481481481,
+        0.09479166666666666,
+        0.8083333333333333
+      ],
+      "template": "ui/stage8/s8_rank_up_14.png",
+      "max_distance": 0.062
+    },
+    "s8_rank_18": {
+      "region": [
+        0.07395833333333333,
+        0.7675925925925926,
+        0.0953125,
+        0.8277777777777777
+      ],
+      "template": "ui/stage8/s8_rank_18.png",
+      "max_distance": 0.045
+    },
+    "s8_rank_up_18": {
+      "region": [
+        0.07395833333333333,
+        0.7481481481481481,
+        0.09479166666666666,
+        0.8083333333333333
+      ],
+      "template": "ui/stage8/s8_rank_up_18.png",
+      "max_distance": 0.062
+    },
+    "s8_rank_21": {
+      "region": [
+        0.2708333333333333,
+        0.7675925925925926,
+        0.2921875,
+        0.8277777777777777
+      ],
+      "template": "ui/stage8/s8_rank_21.png",
+      "max_distance": 0.045
+    },
+    "s8_rank_up_21": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.2916666666666667,
+        0.8083333333333333
+      ],
+      "template": "ui/stage8/s8_rank_up_21.png",
+      "max_distance": 0.062
+    },
+    "s8_rank_24": {
+      "region": [
+        0.17239583333333333,
+        0.7675925925925926,
+        0.19375,
+        0.8277777777777777
+      ],
+      "template": "ui/stage8/s8_rank_24.png",
+      "max_distance": 0.045
+    },
+    "s8_rank_up_24": {
+      "region": [
+        0.17239583333333333,
+        0.7481481481481481,
+        0.19322916666666667,
+        0.8083333333333333
+      ],
+      "template": "ui/stage8/s8_rank_up_24.png",
+      "max_distance": 0.062
+    },
+    "s8_rank_27": {
+      "region": [
+        0.2708333333333333,
+        0.7675925925925926,
+        0.2921875,
+        0.8277777777777777
+      ],
+      "template": "ui/stage8/s8_rank_27.png",
+      "max_distance": 0.045
+    },
+    "s8_rank_up_27": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.2916666666666667,
+        0.8083333333333333
+      ],
+      "template": "ui/stage8/s8_rank_up_27.png",
+      "max_distance": 0.062
+    },
+    "s8_dian_rescue_face": {
+      "region": [
+        0.9119791666666667,
+        0.3,
+        0.9473958333333333,
+        0.39814814814814814
+      ],
+      "template": "ui/stage8/s8_dian_rescue_face.png",
+      "max_distance": 0.098
+    },
+    "s8_dian_rescue_text": {
+      "region": [
+        0.35208333333333336,
+        0.7129629629629629,
+        0.4354166666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage8/s8_dian_rescue_text.png",
+      "max_distance": 0.091
+    },
+    "s8_xia_rescue_face": {
+      "region": [
+        0.6239583333333333,
+        0.10740740740740741,
+        0.6609375,
+        0.20555555555555555
+      ],
+      "template": "ui/stage8/s8_xia_rescue_face.png",
+      "max_distance": 0.098
+    },
+    "s8_xia_rescue_text": {
+      "region": [
+        0.35208333333333336,
+        0.7129629629629629,
+        0.4354166666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage8/s8_xia_rescue_text.png",
+      "max_distance": 0.091
+    },
+    "s8_cao_rescue_face": {
+      "region": [
+        0.0921875,
+        0.29907407407407405,
+        0.1296875,
+        0.39814814814814814
+      ],
+      "template": "ui/stage8/s8_cao_rescue_face.png",
+      "max_distance": 0.098
+    },
+    "s8_cao_rescue_text": {
+      "region": [
+        0.35208333333333336,
+        0.7129629629629629,
+        0.4354166666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage8/s8_cao_rescue_text.png",
+      "max_distance": 0.091
+    },
+    "s8_zhang_rescue_face": {
+      "region": [
+        0.3385416666666667,
+        0.10740740740740741,
+        0.37604166666666666,
+        0.20555555555555555
+      ],
+      "template": "ui/stage8/s8_zhang_rescue_face.png",
+      "max_distance": 0.098
+    },
+    "s8_zhang_rescue_text": {
+      "region": [
+        0.35208333333333336,
+        0.7129629629629629,
+        0.4354166666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage8/s8_zhang_rescue_text.png",
+      "max_distance": 0.091
+    },
+    "s8_hp_dian_full": {
+      "region": [
+        0.8682291666666667,
+        0.4185185185185185,
+        0.8822916666666667,
+        0.4842592592592593
+      ],
+      "template": "ui/stage8/s8_hp_dian_full.png",
+      "max_distance": 0.047
+    },
+    "s8_hp_dian_wounded": {
+      "region": [
+        0.8682291666666667,
+        0.4185185185185185,
+        0.8822916666666667,
+        0.4842592592592593
+      ],
+      "template": "ui/stage8/s8_hp_dian_wounded.png",
+      "max_distance": 0.047
+    },
+    "s8_hp_cao_full": {
+      "region": [
+        0.05,
+        0.4101851851851852,
+        0.0640625,
+        0.48333333333333334
+      ],
+      "template": "ui/stage8/s8_hp_cao_full.png",
+      "max_distance": 0.047
+    },
+    "s8_hp_xia_full": {
+      "region": [
+        0.5833333333333334,
+        0.21203703703703702,
+        0.5979166666666667,
+        0.28888888888888886
+      ],
+      "template": "ui/stage8/s8_hp_xia_full.png",
+      "max_distance": 0.047
+    },
+    "s8_hp_cao_wounded": {
+      "region": [
+        0.05,
+        0.4101851851851852,
+        0.0640625,
+        0.48333333333333334
+      ],
+      "template": "ui/stage8/s8_hp_cao_wounded.png",
+      "max_distance": 0.047
+    },
+    "s8_hp_zhang_full": {
+      "region": [
+        0.296875,
+        0.18981481481481483,
+        0.3125,
+        0.28703703703703703
+      ],
+      "template": "ui/stage8/s8_hp_zhang_full.png",
+      "max_distance": 0.035
+    },
+    "s8_hp_zhang_three": {
+      "region": [
+        0.296875,
+        0.18981481481481483,
+        0.3125,
+        0.28703703703703703
+      ],
+      "template": "ui/stage8/s8_hp_zhang_three.png",
+      "max_distance": 0.035
+    },
+    "s8_hp_zhang_two": {
+      "region": [
+        0.296875,
+        0.18981481481481483,
+        0.3125,
+        0.28703703703703703
+      ],
+      "template": "ui/stage8/s8_hp_zhang_two.png",
+      "max_distance": 0.035
+    },
+    "s8_hp_zhang_one": {
+      "region": [
+        0.296875,
+        0.18981481481481483,
+        0.3125,
+        0.28703703703703703
+      ],
+      "template": "ui/stage8/s8_hp_zhang_one.png",
+      "max_distance": 0.035
+    },
+    "s8_cao_dead": {
+      "region": [
+        0.09166666666666666,
+        0.2759259259259259,
+        0.1484375,
+        0.48333333333333334
+      ],
+      "template": "ui/stage8/s8_cao_dead.png",
+      "max_distance": 0.08
+    },
+    "s8_cao_one": {
+      "region": [
+        0.05,
+        0.4101851851851852,
+        0.0640625,
+        0.48333333333333334
+      ],
+      "template": "ui/stage8/s8_cao_one.png",
+      "max_distance": 0.046
+    },
+    "s8_objective": {
+      "region": [
+        0.03333333333333333,
+        0.06944444444444445,
+        0.15416666666666667,
+        0.13148148148148148
+      ],
+      "template": "ui/stage8/s8_objective.png",
+      "max_distance": 0.078
+    },
+    "s8_player": {
+      "region": [
+        0.865625,
+        0.7194444444444444,
+        0.8864583333333333,
+        0.7814814814814814
+      ],
+      "template": "ui/stage8/s8_player.png",
+      "max_distance": 0.085
+    },
+    "s8_xia_dead": {
+      "region": [
+        0.61875,
+        0.07314814814814814,
+        0.6776041666666667,
+        0.2851851851851852
+      ],
+      "template": "ui/stage8/s8_xia_dead.png",
+      "max_distance": 0.085
+    }
+  },
+  "actions": [
+    {
+      "label": "第8关 · 选择梅花3杀",
+      "tap": [
+        0.21822916666666667,
+        0.8722222222222222
+      ],
+      "expect": [
+        "s8_header",
+        "s8_normal",
+        "s8_rank_0",
+        "s8_hp_dian_full",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 20,
+      "settle": 0.35
+    },
+    {
+      "label": "第8关 · 梅花3杀指定典韦",
+      "tap": [
+        0.9322916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "s8_slash_prompt",
+        "s8_rank_up_0",
+        "s8_gray_confirm",
+        "s8_dian_name",
+        "s8_hp_dian_full",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第8关 · 确认用梅花3杀攻击典韦",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s8_slash_prompt",
+        "s8_rank_up_0",
+        "s8_dian_selected",
+        "battle_active_confirm",
+        "s8_hp_dian_full",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 8,
+      "settle": 1.1
+    },
+    {
+      "label": "第8关 · 选择梅花2杀",
+      "tap": [
+        0.11979166666666667,
+        0.8722222222222222
+      ],
+      "expect": [
+        "s8_normal",
+        "s8_rank_3",
+        "s8_hp_dian_wounded",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 20,
+      "settle": 0.35
+    },
+    {
+      "label": "第8关 · 梅花2杀指定典韦",
+      "tap": [
+        0.9322916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "s8_slash_prompt",
+        "s8_rank_up_3",
+        "s8_gray_confirm",
+        "s8_dian_name",
+        "s8_hp_dian_wounded",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第8关 · 确认用梅花2杀攻击典韦",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s8_slash_prompt",
+        "s8_rank_up_3",
+        "s8_dian_selected",
+        "battle_active_confirm",
+        "s8_hp_dian_wounded",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 8,
+      "settle": 1.1
+    },
+    {
+      "label": "第8关 · 典韦濒死时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s8_dian_rescue_face",
+        "s8_dian_rescue_text",
+        "s8_cancel_rescue",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 20,
+      "settle": 0.8
+    },
+    {
+      "label": "第8关 · 选择方块6杀",
+      "tap": [
+        0.11979166666666667,
+        0.8722222222222222
+      ],
+      "expect": [
+        "s8_normal",
+        "s8_rank_7",
+        "s8_hp_cao_full",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 20,
+      "settle": 0.35
+    },
+    {
+      "label": "第8关 · 方块6杀指定曹仁",
+      "tap": [
+        0.1171875,
+        0.36018518518518516
+      ],
+      "expect": [
+        "s8_slash_prompt",
+        "s8_rank_up_7",
+        "s8_gray_confirm",
+        "s8_cao_name",
+        "s8_hp_cao_full",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第8关 · 确认用方块6杀攻击曹仁",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s8_slash_prompt",
+        "s8_rank_up_7",
+        "s8_cao_selected",
+        "battle_active_confirm",
+        "s8_hp_cao_full",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 8,
+      "settle": 1.1
+    },
+    {
+      "label": "第8关 · 选择红桃4火杀",
+      "tap": [
+        0.21822916666666667,
+        0.8722222222222222
+      ],
+      "expect": [
+        "s8_normal",
+        "s8_rank_10",
+        "s8_hp_xia_full",
+        "s8_cao_one",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 20,
+      "settle": 0.35
+    },
+    {
+      "label": "第8关 · 红桃4火杀指定夏侯渊",
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s8_slash_prompt",
+        "s8_rank_up_10",
+        "s8_gray_confirm",
+        "s8_xia_name",
+        "s8_hp_xia_full",
+        "s8_cao_one",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第8关 · 确认用红桃4火杀攻击夏侯渊",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s8_slash_prompt",
+        "s8_rank_up_10",
+        "s8_xia_selected",
+        "battle_active_confirm",
+        "s8_hp_xia_full",
+        "s8_cao_one",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 8,
+      "settle": 1
+    },
+    {
+      "label": "第8关 · 夏侯渊濒死时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s8_xia_rescue_face",
+        "s8_xia_rescue_text",
+        "s8_cancel_rescue",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 20,
+      "settle": 0.8
+    },
+    {
+      "label": "第8关 · 选择黑桃4雷杀",
+      "tap": [
+        0.11979166666666667,
+        0.8722222222222222
+      ],
+      "expect": [
+        "s8_normal",
+        "s8_rank_14",
+        "s8_hp_cao_wounded",
+        "s8_objective",
+        "s8_player",
+        "s8_xia_dead"
+      ],
+      "timeout": 20,
+      "settle": 0.35
+    },
+    {
+      "label": "第8关 · 黑桃4雷杀指定曹仁",
+      "tap": [
+        0.1171875,
+        0.36018518518518516
+      ],
+      "expect": [
+        "s8_slash_prompt",
+        "s8_rank_up_14",
+        "s8_gray_confirm",
+        "s8_cao_name",
+        "s8_hp_cao_wounded",
+        "s8_objective",
+        "s8_player",
+        "s8_xia_dead"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第8关 · 确认用黑桃4雷杀攻击曹仁",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s8_slash_prompt",
+        "s8_rank_up_14",
+        "s8_cao_selected",
+        "battle_active_confirm",
+        "s8_hp_cao_wounded",
+        "s8_objective",
+        "s8_player",
+        "s8_xia_dead"
+      ],
+      "timeout": 8,
+      "settle": 1.1
+    },
+    {
+      "label": "第8关 · 曹仁濒死时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s8_cao_rescue_face",
+        "s8_cao_rescue_text",
+        "s8_cancel_rescue",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 20,
+      "settle": 0.8
+    },
+    {
+      "label": "第8关 · 选择方块7杀",
+      "tap": [
+        0.11979166666666667,
+        0.8722222222222222
+      ],
+      "expect": [
+        "s8_normal",
+        "s8_rank_18",
+        "s8_hp_zhang_full",
+        "s8_cao_dead",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 20,
+      "settle": 0.35
+    },
+    {
+      "label": "第8关 · 张郃自动成为唯一目标后，确认用方块7杀攻击张郃",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s8_slash_prompt",
+        "s8_rank_up_18",
+        "s8_zhang_selected",
+        "battle_active_confirm",
+        "s8_hp_zhang_full",
+        "s8_cao_dead",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 8,
+      "settle": 0.9
+    },
+    {
+      "label": "第8关 · 选择方块8杀",
+      "tap": [
+        0.31666666666666665,
+        0.8722222222222222
+      ],
+      "expect": [
+        "s8_normal",
+        "s8_rank_21",
+        "s8_hp_zhang_three",
+        "s8_cao_dead",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 20,
+      "settle": 0.35
+    },
+    {
+      "label": "第8关 · 张郃自动成为唯一目标后，确认用方块8杀攻击张郃",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s8_slash_prompt",
+        "s8_rank_up_21",
+        "s8_zhang_selected",
+        "battle_active_confirm",
+        "s8_hp_zhang_three",
+        "s8_cao_dead",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 8,
+      "settle": 0.9
+    },
+    {
+      "label": "第8关 · 选择红桃7火杀",
+      "tap": [
+        0.21822916666666667,
+        0.8722222222222222
+      ],
+      "expect": [
+        "s8_normal",
+        "s8_rank_24",
+        "s8_hp_zhang_two",
+        "s8_cao_dead",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 20,
+      "settle": 0.35
+    },
+    {
+      "label": "第8关 · 张郃自动成为唯一目标后，确认用红桃7火杀攻击张郃",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s8_slash_prompt",
+        "s8_rank_up_24",
+        "s8_zhang_selected",
+        "battle_active_confirm",
+        "s8_hp_zhang_two",
+        "s8_cao_dead",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 8,
+      "settle": 0.9
+    },
+    {
+      "label": "第8关 · 选择红桃10火杀",
+      "tap": [
+        0.31666666666666665,
+        0.8722222222222222
+      ],
+      "expect": [
+        "s8_normal",
+        "s8_rank_27",
+        "s8_hp_zhang_one",
+        "s8_cao_dead",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 20,
+      "settle": 0.35
+    },
+    {
+      "label": "第8关 · 张郃自动成为唯一目标后，确认用红桃10火杀攻击张郃",
+      "tap": [
+        0.4661458333333333,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s8_slash_prompt",
+        "s8_rank_up_27",
+        "s8_zhang_selected",
+        "battle_active_confirm",
+        "s8_hp_zhang_one",
+        "s8_cao_dead",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 8,
+      "settle": 1
+    },
+    {
+      "label": "第8关 · 张郃濒死时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s8_zhang_rescue_face",
+        "s8_zhang_rescue_text",
+        "s8_cancel_rescue",
+        "s8_cao_dead",
+        "s8_objective",
+        "s8_player"
+      ],
+      "timeout": 20,
+      "settle": 0.8
+    }
+  ]
+}

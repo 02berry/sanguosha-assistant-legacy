@@ -1,0 +1,691 @@
+{
+  "stage": 429,
+  "title": "化敌为友",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=29",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g429_bagua_in_equipment_row_stays": {
+      "region": [
+        0.2203125,
+        0.5,
+        0.3125,
+        0.6092592592592593
+      ],
+      "template": "ui/stage429/g429_bagua_in_equipment_row_stays.png",
+      "max_distance": 0.069
+    },
+    "g429_c3_slash_acquired_second_slot": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage429/g429_c3_slash_acquired_second_slot.png",
+      "max_distance": 0.053
+    },
+    "g429_c3_slash_converted_to_dismantle": {
+      "region": [
+        0.07447916666666667,
+        0.7425925925925926,
+        0.16666666666666666,
+        0.875
+      ],
+      "template": "ui/stage429/g429_c3_slash_converted_to_dismantle.png",
+      "max_distance": 0.055
+    },
+    "g429_c3_slash_ready_as_material": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage429/g429_c3_slash_ready_as_material.png",
+      "max_distance": 0.051
+    },
+    "g429_c7_south_on_table": {
+      "region": [
+        0.5015625,
+        0.39814814814814814,
+        0.5890625,
+        0.5314814814814814
+      ],
+      "template": "ui/stage429/g429_c7_south_on_table.png",
+      "max_distance": 0.092
+    },
+    "g429_c7_south_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage429/g429_c7_south_raised.png",
+      "max_distance": 0.046
+    },
+    "g429_c7_south_ready_first_slot": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage429/g429_c7_south_ready_first_slot.png",
+      "max_distance": 0.053
+    },
+    "g429_c7_south_second_slot": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage429/g429_c7_south_second_slot.png",
+      "max_distance": 0.051
+    },
+    "g429_dismantle_panel_title": {
+      "region": [
+        0.4166666666666667,
+        0.14351851851851852,
+        0.5833333333333334,
+        0.20555555555555555
+      ],
+      "template": "ui/stage429/g429_dismantle_panel_title.png",
+      "max_distance": 0.077
+    },
+    "g429_fenwei_prompt": {
+      "region": [
+        0.41041666666666665,
+        0.7055555555555556,
+        0.59375,
+        0.7398148148148148
+      ],
+      "template": "ui/stage429/g429_fenwei_prompt.png",
+      "max_distance": 0.07
+    },
+    "g429_gan_ning_not_targeted_by_fenwei": {
+      "region": [
+        0.8494791666666667,
+        0.9453703703703704,
+        0.9859375,
+        0.9944444444444445
+      ],
+      "template": "ui/stage429/g429_gan_ning_not_targeted_by_fenwei.png",
+      "max_distance": 0.078
+    },
+    "g429_h3_harvest_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage429/g429_h3_harvest_raised.png",
+      "max_distance": 0.049
+    },
+    "g429_h3_harvest_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage429/g429_h3_harvest_ready.png",
+      "max_distance": 0.044
+    },
+    "g429_h4_harvest_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage429/g429_h4_harvest_raised.png",
+      "max_distance": 0.046
+    },
+    "g429_h4_harvest_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage429/g429_h4_harvest_ready.png",
+      "max_distance": 0.045
+    },
+    "g429_h4_harvest_ready_step2_0231": {
+      "region": [
+        0.17135416666666667,
+        0.7638888888888888,
+        0.26458333333333334,
+        0.8324074074074074
+      ],
+      "template": "ui/stage429/g429_h4_harvest_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g429_h4_harvest_table": {
+      "region": [
+        0.4588541666666667,
+        0.39351851851851855,
+        0.5395833333333333,
+        0.5574074074074075
+      ],
+      "template": "ui/stage429/g429_h4_harvest_table.png",
+      "max_distance": 0.075
+    },
+    "g429_harvest_first_left_c2_slash": {
+      "region": [
+        0.4046875,
+        0.22962962962962963,
+        0.49114583333333334,
+        0.33611111111111114
+      ],
+      "template": "ui/stage429/g429_harvest_first_left_c2_slash.png",
+      "max_distance": 0.058
+    },
+    "g429_harvest_first_right_c3_slash": {
+      "region": [
+        0.5015625,
+        0.22962962962962963,
+        0.590625,
+        0.33611111111111114
+      ],
+      "template": "ui/stage429/g429_harvest_first_right_c3_slash.png",
+      "max_distance": 0.053
+    },
+    "g429_harvest_panel_title": {
+      "region": [
+        0.428125,
+        0.1537037037037037,
+        0.5744791666666667,
+        0.23703703703703705
+      ],
+      "template": "ui/stage429/g429_harvest_panel_title.png",
+      "max_distance": 0.081
+    },
+    "g429_harvest_second_left_d6_slash": {
+      "region": [
+        0.4046875,
+        0.22962962962962963,
+        0.49114583333333334,
+        0.33611111111111114
+      ],
+      "template": "ui/stage429/g429_harvest_second_left_d6_slash.png",
+      "max_distance": 0.058
+    },
+    "g429_harvest_second_right_c7_south": {
+      "region": [
+        0.5015625,
+        0.22962962962962963,
+        0.590625,
+        0.33611111111111114
+      ],
+      "template": "ui/stage429/g429_harvest_second_right_c7_south.png",
+      "max_distance": 0.055
+    },
+    "g429_lingtong_d6_slash_in_hand_row": {
+      "region": [
+        0.11770833333333333,
+        0.24444444444444444,
+        0.20677083333333332,
+        0.36203703703703705
+      ],
+      "template": "ui/stage429/g429_lingtong_d6_slash_in_hand_row.png",
+      "max_distance": 0.062
+    },
+    "g429_lingtong_defeated": {
+      "region": [
+        0.43385416666666665,
+        0.07777777777777778,
+        0.5703125,
+        0.32592592592592595
+      ],
+      "template": "ui/stage429/g429_lingtong_defeated.png",
+      "max_distance": 0.105
+    },
+    "g429_lingtong_dismantle_orange_border": {
+      "region": [
+        0.42239583333333336,
+        0.2814814814814815,
+        0.5791666666666667,
+        0.36203703703703705
+      ],
+      "template": "ui/stage429/g429_lingtong_dismantle_orange_border.png",
+      "max_distance": 0.078
+    },
+    "g429_lingtong_dying_prompt": {
+      "region": [
+        0.3536458333333333,
+        0.7055555555555556,
+        0.6536458333333334,
+        0.7425925925925926
+      ],
+      "template": "ui/stage429/g429_lingtong_dying_prompt.png",
+      "max_distance": 0.064
+    },
+    "g429_lingtong_fenwei_orange_border": {
+      "region": [
+        0.4239583333333333,
+        0.29444444444444445,
+        0.5791666666666667,
+        0.36203703703703705
+      ],
+      "template": "ui/stage429/g429_lingtong_fenwei_orange_border.png",
+      "max_distance": 0.086
+    },
+    "g429_lingtong_hand_count_zero": {
+      "region": [
+        0.4296875,
+        0.29444444444444445,
+        0.46041666666666664,
+        0.3388888888888889
+      ],
+      "template": "ui/stage429/g429_lingtong_hand_count_zero.png",
+      "max_distance": 0.068
+    },
+    "g429_lingtong_no_orange_border": {
+      "region": [
+        0.4239583333333333,
+        0.29444444444444445,
+        0.5791666666666667,
+        0.36203703703703705
+      ],
+      "template": "ui/stage429/g429_lingtong_no_orange_border.png",
+      "max_distance": 0.067
+    },
+    "g429_qixi_discard_trick_material_prompt": {
+      "region": [
+        0.25833333333333336,
+        0.7027777777777777,
+        0.7447916666666666,
+        0.7398148148148148
+      ],
+      "template": "ui/stage429/g429_qixi_discard_trick_material_prompt.png",
+      "max_distance": 0.071
+    },
+    "g429_qixi_enabled_skill": {
+      "region": [
+        0.746875,
+        0.862037037037037,
+        0.846875,
+        0.9555555555555556
+      ],
+      "template": "ui/stage429/g429_qixi_enabled_skill.png",
+      "max_distance": 0.083
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g429_table_picker_standard_progress": {
+      "countdown_layout": "card_picker"
+    },
+    "g429_table_picker_335_363_72_present": {
+      "region": [
+        0.13697916666666668,
+        0.24166666666666667,
+        0.21197916666666666,
+        0.30462962962962964
+      ],
+      "min_brightness": 0.52
+    },
+    "g429_h3_harvest_raised__raised_slot_standard_1_2": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage429/g429_h3_harvest_raised.png",
+      "max_distance": 0.049,
+      "recorded_slot_geometry": {
+        "count": 2,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g429_c7_south_raised__raised_slot_standard_1_1": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage429/g429_c7_south_raised.png",
+      "max_distance": 0.046,
+      "recorded_slot_geometry": {
+        "count": 1,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "native_card_picker_timer": {
+      "countdown_layout": "card_picker"
+    },
+    "native_shared_pick_timer": {
+      "countdown_layout": "shared_pick"
+    },
+    "native_shared_pick_response_timer": {
+      "countdown_layout": "shared_pick_response"
+    },
+    "native_single_row_picker_timer": {
+      "countdown_layout": "single_row_picker"
+    },
+    "native_single_row_picker_confirm_timer": {
+      "countdown_layout": "single_row_picker_confirm"
+    },
+    "native_field_card_picker_timer": {
+      "countdown_layout": "field_card_picker"
+    },
+    "g429_h3_harvest_raised__raised_slot_standard_1_2__native_pose": {
+      "hand_slot_selected": {
+        "count": 2,
+        "slot": 1
+      }
+    },
+    "native_hand_ready_standard_2_1": {
+      "hand_slot_ready": {
+        "count": 2,
+        "slot": 1
+      }
+    },
+    "g429_c7_south_raised__raised_slot_standard_1_1__native_pose": {
+      "hand_slot_selected": {
+        "count": 1,
+        "slot": 1
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择第二槽红桃4五谷丰登",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.21666666666666667,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g429_h4_harvest_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g429_h4_harvest_ready_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "确认使用红桃4五谷丰登",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g429_h4_harvest_raised"
+      ]
+    },
+    {
+      "label": "第一轮红桃4五谷丰登时确认奋威，进入目标选择",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "battle_nirvana_confirm",
+      "expect": [
+        "battle_nirvana_confirm",
+        "g429_fenwei_prompt",
+        "g429_h4_harvest_table"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g429_fenwei_prompt",
+          "g429_h4_harvest_table",
+          "g429_lingtong_no_orange_border"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "奋威只选上方凌统",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.22962962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g429_fenwei_prompt",
+        "g429_h4_harvest_table",
+        "g429_lingtong_no_orange_border"
+      ],
+      "skip_if": [
+        [
+          "battle_nirvana_confirm",
+          "g429_fenwei_prompt",
+          "g429_lingtong_fenwei_orange_border",
+          "g429_gan_ning_not_targeted_by_fenwei"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对凌统橙框已亮且界甘宁未选中后确认奋威",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "battle_nirvana_confirm",
+      "expect": [
+        "battle_nirvana_confirm",
+        "g429_fenwei_prompt",
+        "g429_h4_harvest_table",
+        "g429_lingtong_fenwei_orange_border",
+        "g429_gan_ning_not_targeted_by_fenwei"
+      ]
+    },
+    {
+      "label": "第一轮五谷取右侧梅花3杀，留下左侧梅花2杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g429_harvest_first_right_c3_slash",
+      "expect": [
+        "g429_harvest_panel_title",
+        "g429_harvest_first_left_c2_slash",
+        "g429_harvest_first_right_c3_slash"
+      ]
+    },
+    {
+      "label": "选择首槽红桃3五谷丰登",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.1125,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g429_h3_harvest_ready",
+        "g429_c3_slash_acquired_second_slot"
+      ]
+    },
+    {
+      "label": "确认第二轮红桃3五谷丰登",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g429_h3_harvest_raised"
+      ]
+    },
+    {
+      "label": "第二轮五谷取右侧梅花7南蛮，给凌统留下方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g429_harvest_second_right_c7_south",
+      "expect": [
+        "g429_harvest_panel_title",
+        "g429_harvest_second_left_d6_slash",
+        "g429_harvest_second_right_c7_south"
+      ]
+    },
+    {
+      "label": "点击右下已可用的奇袭技能",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g429_qixi_enabled_skill",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g429_qixi_enabled_skill",
+        "g429_c3_slash_ready_as_material",
+        "g429_c7_south_second_slot"
+      ]
+    },
+    {
+      "label": "奇袭选择首槽梅花3杀作过河拆桥",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.1125,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g429_qixi_discard_trick_material_prompt",
+        "g429_c3_slash_ready_as_material",
+        "g429_c7_south_second_slot"
+      ]
+    },
+    {
+      "label": "核对梅花3杀变成过河拆桥，已自动选择凌统后确定",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g429_c3_slash_converted_to_dismantle",
+        "g429_lingtong_dismantle_orange_border"
+      ]
+    },
+    {
+      "skill": "过河拆桥",
+      "take": [
+        {
+          "label": "拆掉上排手牌方块6杀，装备区八卦阵保留",
+          "target": "凌统",
+          "card": "方块6杀",
+          "picker_slot": {
+            "area": "hand",
+            "slot": 1,
+            "count": 1
+          },
+          "auxiliary": [
+            "g429_dismantle_panel_title",
+            "g429_bagua_in_equipment_row_stays",
+            "g429_lingtong_d6_slash_in_hand_row"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "核对凌统空手，选择梅花7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.1125,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g429_c7_south_ready_first_slot",
+        "g429_lingtong_hand_count_zero"
+      ]
+    },
+    {
+      "label": "确认使用梅花7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g429_c7_south_raised",
+        "g429_lingtong_hand_count_zero"
+      ]
+    },
+    {
+      "label": "凌统无杀进入濒死后取消求桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g429_lingtong_dying_prompt",
+        "g429_c7_south_on_table",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g429_lingtong_defeated"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

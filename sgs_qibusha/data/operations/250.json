@@ -1,0 +1,138 @@
+{
+  "stage": 250,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=50",
+  "stage_name": "别来无恙",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "神关羽",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "在已有♠2寒冰剑时，将♥A桃园结义用武神当杀打正上曹操。确认寒冰剑，用两次选择分别弃他的♠5的卢和唯一手牌♦Q桃。",
+      "source_seconds": [
+        0,
+        5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "instruction": "将♥A桃园结义用武神当杀打正上曹操",
+            "candidate": "♥A桃园结义用武神",
+            "as": "杀打正上曹操",
+            "cards": [
+              "♥A桃园结义"
+            ]
+          },
+          "evidence": "将♥A桃园结义用武神当杀打正上曹操",
+          "when": "在已有♠2寒冰剑时"
+        },
+        {
+          "op": "confirm",
+          "value": "确认寒冰剑",
+          "evidence": "确认寒冰剑"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "用两次选择分别弃他的♠5的卢和唯一手牌♦Q桃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♠Q借刀杀人，先指定曹操，再指定自己。曹操空手无杀，交出♦A诸葛连弩，取得后立即装备。",
+      "source_seconds": [
+        4,
+        9
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠Q借刀杀人",
+            "intent": "用",
+            "instruction": "用♠Q借刀杀人"
+          },
+          "evidence": "用♠Q借刀杀人"
+        },
+        {
+          "op": "select_target",
+          "value": "曹操",
+          "evidence": "先指定曹操"
+        },
+        {
+          "op": "select_target",
+          "value": "自己",
+          "evidence": "再指定自己"
+        }
+      ],
+      "postcondition": "取得后立即装备",
+      "unresolved": [
+        {
+          "source_text": "曹操空手无杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "交出♦A诸葛连弩",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "observe",
+      "source_text": "按♥K爪黄飞电、♥5麒麟弓、♥5赤兔的顺序，分别用武神转杀并指定曹操，等每张结算。",
+      "source_seconds": [
+        8,
+        14
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等每张结算",
+          "evidence": "等每张结算"
+        }
+      ],
+      "postcondition": "等每张结算",
+      "unresolved": [
+        {
+          "source_text": "按♥K爪黄飞电、♥5麒麟弓、♥5赤兔的顺序",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "分别用武神转杀并指定曹操",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "cancel",
+      "source_text": "放弃曹操的濒死救援，等待通关。",
+      "source_seconds": [
+        13,
+        16
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "放弃曹操的濒死救援",
+          "evidence": "放弃曹操的濒死救援"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

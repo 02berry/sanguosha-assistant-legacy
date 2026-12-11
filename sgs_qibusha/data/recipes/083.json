@@ -1,0 +1,222 @@
+{
+  "stage": 83,
+  "title": "卧龙凤雏",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1beXsBDEtr/?p=3",
+  "locators": {
+    "s83_club2_dimmed": {
+      "hand_template": "ui/hand/card_slash_club_2.png",
+      "hand_state": "disabled"
+    },
+    "s83_self_selected": {
+      "region": [
+        0.8505208333333333,
+        0.7685185185185185,
+        0.8661458333333333,
+        0.850925925925926
+      ],
+      "selected_glow": 0.08
+    },
+    "s83_zhuge_selected": {
+      "region": [
+        0.421875,
+        0.1287037037037037,
+        0.43802083333333336,
+        0.20555555555555555
+      ],
+      "selected_glow": 0.08
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "点庞统连环",
+      "expect": [
+        "battle_idle",
+        "s83_club2_dimmed"
+      ],
+      "settle": 0.24,
+      "timeout": 14,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ]
+    },
+    {
+      "label": "用第2张梅花2杀转换铁索连环",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_slash_club_2_ready"
+      ],
+      "settle": 0.24,
+      "timeout": 14,
+      "tap": "card_slash_club_2_ready"
+    },
+    {
+      "label": "铁索先选庞统自身",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "settle": 0.24,
+      "timeout": 14,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s83_self_selected"
+      ]
+    },
+    {
+      "label": "铁索再选北位诸葛亮",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 0.24,
+      "timeout": 14,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s83_self_selected",
+        "s83_zhuge_selected"
+      ]
+    },
+    {
+      "label": "确认自己和诸葛亮均横置",
+      "expect": [
+        "battle_active_confirm",
+        "s83_self_selected",
+        "s83_zhuge_selected"
+      ],
+      "settle": 0.5,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择剩下手牌第2张红桃2火攻自身",
+      "expect": [
+        "battle_idle"
+      ],
+      "settle": 0.24,
+      "timeout": 14,
+      "tap": [
+        0.20677083333333332,
+        0.8740740740740741
+      ]
+    },
+    {
+      "label": "选择剩下手牌第2张红桃2火攻自身目标",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "settle": 0.24,
+      "timeout": 14,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s83_self_selected"
+      ]
+    },
+    {
+      "label": "确认剩下手牌第2张红桃2火攻自身",
+      "expect": [
+        "battle_active_confirm",
+        "s83_self_selected"
+      ],
+      "settle": 0.47,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "展示唯一方块6杀",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_slash_diamond_6_ready"
+      ],
+      "settle": 0.24,
+      "timeout": 14,
+      "tap": "card_slash_diamond_6_ready",
+      "skip_if": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised"
+      ]
+    },
+    {
+      "label": "确认展示方块6杀",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised"
+      ],
+      "settle": 0.43,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "弃同花色提示，再选同一张方块6杀",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_slash_diamond_6_ready"
+      ],
+      "settle": 0.24,
+      "timeout": 14,
+      "tap": "card_slash_diamond_6_ready",
+      "skip_if": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised"
+      ]
+    },
+    {
+      "label": "确认弃牌，自伤触发涅槃",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised"
+      ],
+      "settle": 0.82,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "在橙色涅槃按钮确认复活",
+      "expect": [
+        "battle_nirvana_confirm",
+        "battle_nirvana_prompt"
+      ],
+      "settle": 0.13,
+      "timeout": 12,
+      "tap": "battle_nirvana_confirm",
+      "skip_if": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "诸葛亮受连环伤害后求桃，放弃救援",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "settle": 0,
+      "timeout": 22,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ]
+    }
+  ]
+}

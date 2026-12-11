@@ -1,0 +1,649 @@
+{
+  "stage": 22,
+  "title": "大战合肥",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fuQUBwESd/?p=2",
+  "locators": {
+    "s22_objective": {
+      "region": [
+        0.034895833333333334,
+        0.07037037037037037,
+        0.16197916666666667,
+        0.15833333333333333
+      ],
+      "template": "ui/stage22/s22_objective.png",
+      "max_distance": 0.07
+    },
+    "s22_skill": {
+      "region": [
+        0.7776041666666667,
+        0.8731481481481481,
+        0.8427083333333333,
+        0.9157407407407407
+      ],
+      "template": "ui/stage22/s22_skill.png",
+      "max_distance": 0.125
+    },
+    "s22_qixi_prompt": {
+      "region": [
+        0.35520833333333335,
+        0.712037037037037,
+        0.6416666666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage22/s22_qixi_prompt.png",
+      "max_distance": 0.12
+    },
+    "s22_target_lu": {
+      "region": [
+        0.8666666666666667,
+        0.2601851851851852,
+        0.8833333333333333,
+        0.33240740740740743
+      ],
+      "template": "ui/stage22/s22_target_lu.png",
+      "max_distance": 0.14
+    },
+    "s22_target_zhang": {
+      "region": [
+        0.04739583333333333,
+        0.262037037037037,
+        0.065625,
+        0.3148148148148148
+      ],
+      "template": "ui/stage22/s22_target_zhang.png",
+      "max_distance": 0.13
+    },
+    "s22_target_sun": {
+      "region": [
+        0.29375,
+        0.06666666666666667,
+        0.31145833333333334,
+        0.1175925925925926
+      ],
+      "template": "ui/stage22/s22_target_sun.png",
+      "max_distance": 0.13
+    },
+    "s22_popup": {
+      "region": [
+        0.4270833333333333,
+        0.16203703703703703,
+        0.5729166666666666,
+        0.2074074074074074
+      ],
+      "template": "ui/stage22/s22_popup.png",
+      "max_distance": 0.12
+    },
+    "s22_popup_second": {
+      "region": [
+        0.4270833333333333,
+        0.16203703703703703,
+        0.5729166666666666,
+        0.2074074074074074
+      ],
+      "template": "ui/stage22/s22_popup_second.png",
+      "max_distance": 0.12
+    },
+    "s22_dodge_6": {
+      "region": [
+        0.12916666666666668,
+        0.2564814814814815,
+        0.20104166666666667,
+        0.33796296296296297
+      ],
+      "template": "ui/stage22/s22_dodge_6.png",
+      "max_distance": 0.095
+    },
+    "s22_dodge_10": {
+      "region": [
+        0.12916666666666668,
+        0.2564814814814815,
+        0.20104166666666667,
+        0.33796296296296297
+      ],
+      "template": "ui/stage22/s22_dodge_10.png",
+      "max_distance": 0.095
+    },
+    "s22_lid_dying": {
+      "region": [
+        0.365625,
+        0.7129629629629629,
+        0.40989583333333335,
+        0.7472222222222222
+      ],
+      "template": "ui/stage22/s22_lid_dying.png",
+      "max_distance": 0.095
+    },
+    "s22_sun_dying_one": {
+      "region": [
+        0.36354166666666665,
+        0.712037037037037,
+        0.4953125,
+        0.7472222222222222
+      ],
+      "template": "ui/stage22/s22_sun_dying_one.png",
+      "max_distance": 0.1
+    },
+    "s22_peach_one": {
+      "region": [
+        0.5598958333333334,
+        0.7129629629629629,
+        0.6234375,
+        0.7472222222222222
+      ],
+      "template": "ui/stage22/s22_peach_one.png",
+      "max_distance": 0.1
+    },
+    "s22_peach_two": {
+      "region": [
+        0.5598958333333334,
+        0.7129629629629629,
+        0.6234375,
+        0.7472222222222222
+      ],
+      "template": "ui/stage22/s22_peach_two.png",
+      "max_distance": 0.1
+    },
+    "s22_sun_dying_two": {
+      "region": [
+        0.3619791666666667,
+        0.712037037037037,
+        0.496875,
+        0.7462962962962963
+      ],
+      "template": "ui/stage22/s22_sun_dying_two.png",
+      "max_distance": 0.1
+    },
+    "s22_zhang_dying": {
+      "region": [
+        0.365625,
+        0.7129629629629629,
+        0.40989583333333335,
+        0.7472222222222222
+      ],
+      "template": "ui/stage22/s22_zhang_dying.png",
+      "max_distance": 0.095
+    },
+    "s22_cancel": {
+      "region": [
+        0.6380208333333334,
+        0.6388888888888888,
+        0.7151041666666667,
+        0.6888888888888889
+      ],
+      "template": "ui/stage22/s22_cancel.png",
+      "max_distance": 0.13
+    },
+    "s22_lu_one": {
+      "region": [
+        0.8666666666666667,
+        0.48703703703703705,
+        0.8895833333333333,
+        0.525
+      ],
+      "template": "ui/stage22/s22_lu_one.png",
+      "max_distance": 0.12
+    },
+    "s22_sun_empty": {
+      "region": [
+        0.29739583333333336,
+        0.29259259259259257,
+        0.3177083333333333,
+        0.33055555555555555
+      ],
+      "template": "ui/stage22/s22_sun_empty.png",
+      "max_distance": 0.13
+    },
+    "s22_blade_equipped": {
+      "region": [
+        0.9229166666666667,
+        0.8870370370370371,
+        0.9802083333333333,
+        0.9231481481481482
+      ],
+      "template": "ui/stage22/s22_blade_equipped.png",
+      "max_distance": 0.13
+    },
+    "s22_sun_chain": {
+      "region": [
+        0.3229166666666667,
+        0.1398148148148148,
+        0.40520833333333334,
+        0.16666666666666666
+      ],
+      "template": "ui/stage22/s22_sun_chain.png",
+      "max_distance": 0.13
+    },
+    "s22_zhang_chain": {
+      "region": [
+        0.07135416666666666,
+        0.3296296296296296,
+        0.15364583333333334,
+        0.35648148148148145
+      ],
+      "template": "ui/stage22/s22_zhang_chain.png",
+      "max_distance": 0.14
+    },
+    "s22_dodge_6_rank": {
+      "region": [
+        0.12916666666666668,
+        0.2601851851851852,
+        0.14427083333333332,
+        0.2898148148148148
+      ],
+      "template": "ui/stage22/s22_dodge_6_rank.png",
+      "max_distance": 0.079
+    },
+    "s22_dodge_10_rank": {
+      "region": [
+        0.12916666666666668,
+        0.2601851851851852,
+        0.14427083333333332,
+        0.2898148148148148
+      ],
+      "template": "ui/stage22/s22_dodge_10_rank.png",
+      "max_distance": 0.079
+    },
+    "s22_south_club_7_ready": {
+      "hand_template": "ui/stage22/s22_south_club_7_label.png",
+      "hand_state": "ready"
+    },
+    "s22_south_club_7_raised": {
+      "hand_template": "ui/stage22/s22_south_club_7_label.png",
+      "hand_state": "raised"
+    },
+    "s22_wine_spade_9_ready": {
+      "hand_template": "ui/stage22/s22_wine_spade_9_label.png",
+      "hand_state": "ready"
+    },
+    "s22_wine_spade_9_raised": {
+      "hand_template": "ui/stage22/s22_wine_spade_9_label.png",
+      "hand_state": "raised"
+    },
+    "s22_peach_diamond_q_ready": {
+      "hand_template": "ui/stage22/s22_peach_diamond_q_label.png",
+      "hand_state": "ready"
+    },
+    "s22_peach_diamond_q_raised": {
+      "hand_template": "ui/stage22/s22_peach_diamond_q_label.png",
+      "hand_state": "raised"
+    },
+    "s22_lu_selected": {
+      "region": [
+        0.9895833333333334,
+        0.3675925925925926,
+        0.9984375,
+        0.4777777777777778
+      ],
+      "selected_glow": 0.1
+    },
+    "s22_zhang_selected": {
+      "region": [
+        0.07552083333333333,
+        0.5231481481481481,
+        0.14895833333333333,
+        0.5444444444444444
+      ],
+      "selected_glow": 0.1
+    },
+    "s22_sun_selected": {
+      "region": [
+        0.3265625,
+        0.3287037037037037,
+        0.39895833333333336,
+        0.35185185185185186
+      ],
+      "selected_glow": 0.1
+    }
+  },
+  "actions": [
+    {
+      "label": "奇袭 · 发动",
+      "tap": [
+        0.8072916666666666,
+        0.8907407407407407
+      ],
+      "expect": [
+        "battle_idle",
+        "s22_skill",
+        "s22_objective",
+        "card_slash_club_2_ready"
+      ],
+      "timeout": 24,
+      "settle": 0.48
+    },
+    {
+      "label": "奇袭 · ♣2杀转过河拆桥",
+      "tap": "card_slash_club_2_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s22_qixi_prompt",
+        "card_slash_club_2_ready"
+      ],
+      "timeout": 12,
+      "settle": 0.48
+    },
+    {
+      "label": "第一次奇袭 · 指定界陆逊",
+      "tap": [
+        0.9276041666666667,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s22_target_lu",
+        "card_slash_club_2_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.48
+    },
+    {
+      "label": "第一次奇袭 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s22_lu_selected",
+        "card_slash_club_2_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.85
+    },
+    {
+      "label": "过河拆桥 · 拆界陆逊♦6闪",
+      "tap": [
+        0.17291666666666666,
+        0.3592592592592593
+      ],
+      "expect": [
+        "s22_popup",
+        "s22_dodge_6",
+        "s22_dodge_6_rank"
+      ],
+      "timeout": 18,
+      "settle": 0.8
+    },
+    {
+      "label": "使用♥A万箭齐发 · 选牌",
+      "tap": "card_archers_heart_a_ready",
+      "expect": [
+        "battle_idle",
+        "card_archers_heart_a_ready"
+      ],
+      "timeout": 16
+    },
+    {
+      "label": "使用♥A万箭齐发 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_archers_heart_a_raised"
+      ],
+      "settle": 0.98
+    },
+    {
+      "label": "使用♣7南蛮入侵 · 选牌",
+      "tap": "s22_south_club_7_ready",
+      "expect": [
+        "battle_idle",
+        "s22_south_club_7_ready"
+      ],
+      "timeout": 24
+    },
+    {
+      "label": "使用♣7南蛮入侵 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s22_south_club_7_raised"
+      ],
+      "settle": 0.92
+    },
+    {
+      "label": "SP李典求桃 · 取消",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s22_lid_dying",
+        "s22_cancel"
+      ],
+      "timeout": 25,
+      "settle": 1.05
+    },
+    {
+      "label": "孙权求1桃 · 用♦Q桃救援",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s22_sun_dying_one",
+        "s22_peach_one",
+        "s22_peach_diamond_q_raised"
+      ],
+      "timeout": 36,
+      "settle": 0.95
+    },
+    {
+      "label": "奇袭 · 再次发动",
+      "tap": [
+        0.8072916666666666,
+        0.8907407407407407
+      ],
+      "expect": [
+        "battle_idle",
+        "s22_skill",
+        "card_wine_diamond_9_ready",
+        "card_slash_thunder_spade_4_ready"
+      ],
+      "timeout": 20,
+      "settle": 0.48
+    },
+    {
+      "label": "奇袭 · ♠9酒转过河拆桥",
+      "tap": "s22_wine_spade_9_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s22_qixi_prompt",
+        "s22_wine_spade_9_ready"
+      ],
+      "timeout": 12,
+      "settle": 0.48
+    },
+    {
+      "label": "第二次奇袭 · 指定界陆逊",
+      "tap": [
+        0.9276041666666667,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s22_target_lu",
+        "s22_wine_spade_9_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.48
+    },
+    {
+      "label": "第二次奇袭 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s22_lu_selected",
+        "s22_wine_spade_9_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.85
+    },
+    {
+      "label": "过河拆桥 · 拆界陆逊♦10闪",
+      "tap": [
+        0.17291666666666666,
+        0.3592592592592593
+      ],
+      "expect": [
+        "s22_popup_second",
+        "s22_dodge_10",
+        "s22_dodge_10_rank"
+      ],
+      "timeout": 18,
+      "settle": 1.25
+    },
+    {
+      "label": "喝♦9酒 · 选牌",
+      "tap": "card_wine_diamond_9_ready",
+      "expect": [
+        "battle_idle",
+        "card_wine_diamond_9_ready",
+        "s22_lu_one"
+      ],
+      "timeout": 16
+    },
+    {
+      "label": "喝♦9酒 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_wine_diamond_9_raised"
+      ],
+      "settle": 0.55
+    },
+    {
+      "label": "♠J铁索连环 · 选牌",
+      "tap": "card_chain_spade_j_ready",
+      "expect": [
+        "battle_idle",
+        "card_chain_spade_j_ready"
+      ],
+      "timeout": 12,
+      "settle": 0.48
+    },
+    {
+      "label": "铁索连环 · 指定张辽",
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s22_target_zhang",
+        "card_chain_spade_j_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.48
+    },
+    {
+      "label": "铁索连环 · 指定界陆逊",
+      "tap": [
+        0.9276041666666667,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s22_target_lu",
+        "s22_zhang_selected",
+        "card_chain_spade_j_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.48
+    },
+    {
+      "label": "铁索连环 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s22_zhang_selected",
+        "s22_lu_selected",
+        "card_chain_spade_j_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.83
+    },
+    {
+      "label": "装备♠A古锭刀 · 选牌",
+      "tap": "card_ancient_blade_spade_a_ready",
+      "expect": [
+        "battle_idle",
+        "card_ancient_blade_spade_a_ready"
+      ],
+      "timeout": 16
+    },
+    {
+      "label": "装备♠A古锭刀 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_ancient_blade_spade_a_raised"
+      ],
+      "settle": 0.68
+    },
+    {
+      "label": "♠4雷杀 · 选牌",
+      "tap": "card_slash_thunder_spade_4_ready",
+      "expect": [
+        "battle_idle",
+        "s22_blade_equipped",
+        "card_slash_thunder_spade_4_ready"
+      ],
+      "timeout": 12,
+      "settle": 0.48
+    },
+    {
+      "label": "♠4雷杀 · 指定孙权",
+      "tap": [
+        0.3572916666666667,
+        0.16666666666666666
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s22_target_sun",
+        "s22_sun_empty",
+        "s22_sun_chain",
+        "s22_zhang_chain",
+        "card_slash_thunder_spade_4_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.48
+    },
+    {
+      "label": "♠4雷杀 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s22_sun_selected",
+        "card_slash_thunder_spade_4_raised"
+      ],
+      "timeout": 12,
+      "settle": 1.25
+    },
+    {
+      "label": "孙权求2桃 · 取消，等待界陆逊救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s22_sun_dying_two",
+        "s22_peach_two",
+        "s22_cancel"
+      ],
+      "timeout": 34,
+      "settle": 1.3
+    },
+    {
+      "label": "张辽求桃 · 取消",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s22_zhang_dying",
+        "s22_cancel"
+      ],
+      "timeout": 30,
+      "settle": 1.05
+    }
+  ]
+}

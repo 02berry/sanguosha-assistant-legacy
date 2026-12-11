@@ -1,0 +1,323 @@
+{
+  "stage": 58,
+  "title": "谁是傀儡",
+  "requires_manual": true,
+  "source": "https://www.bilibili.com/video/BV1TjXWB5Esp/?p=8",
+  "locators": {
+    "g58_barbarian_spade_7_raised": {
+      "hand_template": "ui/stage58/g58_barbarian_spade_7.png",
+      "hand_state": "raised",
+      "rank_distance": 0.065,
+      "face_distance": 0.085
+    },
+    "g58_barbarian_spade_7_ready": {
+      "hand_template": "ui/stage58/g58_barbarian_spade_7.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.085
+    },
+    "g58_biyue_prompt": {
+      "template": "ui/stage58/g58_biyue_prompt.png",
+      "region": [
+        0.47708333333333336,
+        0.7175925925925926,
+        0.5140625,
+        0.7425925925925926
+      ],
+      "max_distance": 0.085
+    },
+    "g58_caocao_dying_prompt": {
+      "template": "ui/stage58/g58_caocao_dying_prompt.png",
+      "region": [
+        0.36354166666666665,
+        0.7138888888888889,
+        0.4109375,
+        0.7462962962962963
+      ],
+      "max_distance": 0.08
+    },
+    "g58_caocao_rescue": {
+      "template": "ui/stage58/g58_caocao_rescue.png",
+      "region": [
+        0.3578125,
+        0.7092592592592593,
+        0.5479166666666667,
+        0.7314814814814815
+      ],
+      "max_distance": 0.079
+    },
+    "g58_chain_on_table": {
+      "template": "ui/stage58/g58_chain_on_table.png",
+      "region": [
+        0.4505208333333333,
+        0.3638888888888889,
+        0.5255208333333333,
+        0.5314814814814814
+      ],
+      "max_distance": 0.1
+    },
+    "g58_dongzhuo_dying_prompt": {
+      "template": "ui/stage58/g58_dongzhuo_dying_prompt.png",
+      "region": [
+        0.36354166666666665,
+        0.7138888888888889,
+        0.4109375,
+        0.7462962962962963
+      ],
+      "max_distance": 0.08
+    },
+    "g58_dongzhuo_rescue": {
+      "template": "ui/stage58/g58_dongzhuo_rescue.png",
+      "region": [
+        0.3578125,
+        0.7092592592592593,
+        0.5479166666666667,
+        0.7314814814814815
+      ],
+      "max_distance": 0.079
+    },
+    "g58_dongzhuo_selected": {
+      "region": [
+        0.090625,
+        0.2777777777777778,
+        0.1109375,
+        0.5166666666666667
+      ],
+      "selected_glow": 0.036
+    },
+    "g58_peach_rescue_sunce": {
+      "template": "ui/stage58/g58_peach_rescue_sunce.png",
+      "region": [
+        0.36614583333333334,
+        0.7092592592592593,
+        0.5458333333333333,
+        0.7314814814814815
+      ],
+      "max_distance": 0.085
+    },
+    "g58_response_bar": {
+      "countdown_layout": "battle"
+    },
+    "g58_sunce_avatar": {
+      "region": [
+        0.8864583333333333,
+        0.22407407407407406,
+        0.95,
+        0.30092592592592593
+      ],
+      "template": "ui/stage58/g58_sunce_avatar_native_2353.png",
+      "max_distance": 0.081
+    },
+    "g58_sunce_defeated": {
+      "template": "ui/stage58/g58_sunce_defeated.png",
+      "region": [
+        0.9239583333333333,
+        0.2796296296296296,
+        0.9583333333333334,
+        0.49722222222222223
+      ],
+      "max_distance": 0.1
+    },
+    "g58_sunce_dying_prompt": {
+      "template": "ui/stage58/g58_sunce_dying_prompt.png",
+      "region": [
+        0.36354166666666665,
+        0.7138888888888889,
+        0.4109375,
+        0.7462962962962963
+      ],
+      "max_distance": 0.08
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "拖动红桃4火杀至右侧孙策",
+      "timeout": 12,
+      "settle": 0.23,
+      "swipe": {
+        "end": [
+          0.9557291666666666,
+          0.36574074074074076
+        ],
+        "milliseconds": 450,
+        "hand_slot": {
+          "slot": 1,
+          "count": 5
+        }
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "card_slash_fire_heart_4_ready",
+        "g58_sunce_avatar"
+      ]
+    },
+    {
+      "label": "仅在孙策濒死时取消，保留红桃3桃",
+      "timeout": 22,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "g58_response_bar",
+        "g58_sunce_dying_prompt"
+      ],
+      "auxiliary": [
+        "g58_peach_rescue_sunce"
+      ]
+    },
+    {
+      "label": "孙策阵亡后选择梅花7南蛮入侵",
+      "timeout": 12,
+      "settle": 0.23,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g58_barbarian_spade_7_ready",
+        "g58_sunce_defeated"
+      ]
+    },
+    {
+      "label": "确认梅花7南蛮入侵",
+      "timeout": 12,
+      "settle": 0.23,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g58_barbarian_spade_7_raised",
+        "g58_sunce_defeated"
+      ]
+    },
+    {
+      "label": "选择黑桃J铁索连环",
+      "timeout": 12,
+      "settle": 0.23,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "card_chain_spade_j_ready",
+        "g58_sunce_defeated"
+      ]
+    },
+    {
+      "label": "铁索先选左侧董卓",
+      "timeout": 12,
+      "settle": 0.23,
+      "tap": [
+        0.09114583333333333,
+        0.36574074074074076
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "card_chain_spade_j_raised"
+      ]
+    },
+    {
+      "label": "董卓已选中后再选正上曹操",
+      "timeout": 12,
+      "settle": 0.23,
+      "tap": [
+        0.4984375,
+        0.1527777777777778
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g58_dongzhuo_selected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g58_dongzhuo_selected",
+        "guide_north_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "同时核对董卓与曹操选中后确认",
+      "timeout": 12,
+      "settle": 0.23,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g58_dongzhuo_selected",
+        "guide_north_selected"
+      ]
+    },
+    {
+      "label": "铁索结算后结束出牌",
+      "timeout": 12,
+      "settle": 0.23,
+      "control": "battle_idle",
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g58_chain_on_table"
+      ]
+    },
+    {
+      "label": "取消闭月以保留用于闪电判定的牌堆",
+      "timeout": 20,
+      "settle": 0.23,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g58_biyue_prompt"
+      ]
+    },
+    {
+      "label": "闪电命中董卓后取消救援",
+      "timeout": 27,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "g58_response_bar",
+        "g58_dongzhuo_dying_prompt"
+      ],
+      "auxiliary": [
+        "g58_dongzhuo_rescue"
+      ]
+    },
+    {
+      "label": "曹操因传导濒死后取消救援",
+      "timeout": 20,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "g58_response_bar",
+        "g58_caocao_dying_prompt"
+      ],
+      "auxiliary": [
+        "g58_caocao_rescue"
+      ]
+    }
+  ],
+  "status": "replay_ready"
+}

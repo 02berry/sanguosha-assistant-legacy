@@ -1,0 +1,212 @@
+{
+  "stage": 232,
+  "source": "https://www.bilibili.com/video/BV1rtXvBvE4u/?p=2",
+  "stage_name": "辽东称王",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼和内奸",
+  "player": "公孙渊",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "发动怀异并选择红色，弃掉♦2闪、♦6杀、♥Q闪电，保留♣7南蛮入侵与♣2杀。",
+      "source_seconds": [
+        1,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "怀异并",
+          "evidence": "发动怀异并选择红色"
+        },
+        {
+          "op": "choose_option",
+          "value": "选择红色",
+          "evidence": "选择红色"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃掉♦2闪、♦6杀、♥Q闪电",
+            "cards": [
+              "♦2闪",
+              "♦6杀",
+              "♥Q闪电"
+            ]
+          },
+          "evidence": "弃掉♦2闪、♦6杀、♥Q闪电"
+        }
+      ],
+      "postcondition": "保留♣7南蛮入侵与♣2杀"
+    },
+    {
+      "source_step": 2,
+      "pattern": "select_target",
+      "source_text": "选择右侧司马懿、正上曹叡、左侧孙权共3人。司马懿牌窗从左选第3张背面手牌拿♥4火杀，曹叡牌窗拿唯一手牌♦9桃，孙权牌窗拿♠A古锭刀。",
+      "source_seconds": [
+        9,
+        13
+      ],
+      "inputs": [
+        {
+          "op": "select_target",
+          "value": "右侧司马懿、正上曹叡、左侧孙权共3人",
+          "evidence": "选择右侧司马懿、正上曹叡、左侧孙权共3人"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "司马懿牌窗从左选第3张背面手牌拿♥4火杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "曹叡牌窗拿唯一手牌♦9桃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "孙权牌窗拿♠A古锭刀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "怀异扣掉1体力导致自己濒死时使用拿到的♦9桃自救。",
+      "source_seconds": [
+        12,
+        17
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9桃",
+            "target": "自己",
+            "intent": "自救"
+          },
+          "evidence": "使用拿到的♦9桃自救"
+        }
+      ],
+      "postcondition": "怀异扣掉1体力后自救"
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "使用♣7南蛮入侵，等右侧司马懿出杀、曹叡受伤并发动恢拓。左侧孙权濒死时放弃救援，等击杀奖励摸到♠J铁索连环、♦9酒、♦3闪。",
+      "source_seconds": [
+        17,
+        33
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "使用",
+            "instruction": "使用♣7南蛮入侵"
+          },
+          "evidence": "使用♣7南蛮入侵"
+        },
+        {
+          "op": "wait",
+          "value": "等右侧司马懿出杀、曹叡受伤并发动恢拓",
+          "evidence": "等右侧司马懿出杀、曹叡受伤并发动恢拓"
+        },
+        {
+          "op": "wait",
+          "value": "等击杀奖励摸到♠J铁索连环、♦9酒、♦3闪",
+          "evidence": "等击杀奖励摸到♠J铁索连环、♦9酒、♦3闪"
+        }
+      ],
+      "postcondition": "等右侧司马懿出杀、曹叡受伤并发动恢拓。等击杀奖励摸到♠J铁索连环、♦9酒、♦3闪",
+      "unresolved": [
+        {
+          "source_text": "左侧孙权濒死时放弃救援",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "use_card",
+      "source_text": "喝♦9酒，用♠J铁索连环串联正上曹叡与右侧司马懿。装备♠A古锭刀。",
+      "source_seconds": [
+        32,
+        38
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "喝",
+            "instruction": "喝♦9酒"
+          },
+          "evidence": "喝♦9酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环串联正上曹叡与右侧司马懿"
+          },
+          "evidence": "用♠J铁索连环串联正上曹叡与右侧司马懿"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "装备",
+            "instruction": "装备♠A古锭刀"
+          },
+          "evidence": "装备♠A古锭刀"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "用♥4火杀打空手的曹叡。利用酒、古锭刀和连环一次击杀曹叡与司马懿，取消所有出现的濒死救援，等待通关。",
+      "source_seconds": [
+        37,
+        58
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥4火杀",
+            "intent": "用",
+            "instruction": "用♥4火杀打空手的曹叡",
+            "target": "空手的曹叡"
+          },
+          "evidence": "用♥4火杀打空手的曹叡"
+        },
+        {
+          "op": "cancel",
+          "value": "取消所有出现的濒死救援",
+          "evidence": "取消所有出现的濒死救援"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关",
+      "unresolved": [
+        {
+          "source_text": "利用酒、古锭刀和连环一次击杀曹叡与司马懿",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

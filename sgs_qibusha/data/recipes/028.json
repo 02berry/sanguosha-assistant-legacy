@@ -1,0 +1,694 @@
+{
+  "stage": 28,
+  "title": "总角之好",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fuQUBwESd/?p=8",
+  "locators": {
+    "s28_objective": {
+      "region": [
+        0.033854166666666664,
+        0.06851851851851852,
+        0.16458333333333333,
+        0.14351851851851852
+      ],
+      "template": "ui/stage28/s28_objective.png",
+      "max_distance": 0.08
+    },
+    "s28_yingzi": {
+      "region": [
+        0.3776041666666667,
+        0.7138888888888889,
+        0.6223958333333334,
+        0.7490740740740741
+      ],
+      "template": "ui/stage28/s28_yingzi.png",
+      "max_distance": 0.095
+    },
+    "s28_fanjian_prompt": {
+      "region": [
+        0.3411458333333333,
+        0.7138888888888889,
+        0.6588541666666666,
+        0.7490740740740741
+      ],
+      "template": "ui/stage28/s28_fanjian_prompt.png",
+      "max_distance": 0.095
+    },
+    "s28_daqiao_dying": {
+      "region": [
+        0.3411458333333333,
+        0.7138888888888889,
+        0.6588541666666666,
+        0.7490740740740741
+      ],
+      "template": "ui/stage28/s28_daqiao_dying.png",
+      "max_distance": 0.095
+    },
+    "s28_xiaoqiao_dying": {
+      "region": [
+        0.3411458333333333,
+        0.7138888888888889,
+        0.6588541666666666,
+        0.7490740740740741
+      ],
+      "template": "ui/stage28/s28_xiaoqiao_dying.png",
+      "max_distance": 0.095
+    },
+    "s28_fanjian_button": {
+      "region": [
+        0.7760416666666666,
+        0.8666666666666667,
+        0.840625,
+        0.9138888888888889
+      ],
+      "template": "ui/stage28/s28_fanjian_button.png",
+      "max_distance": 0.093
+    },
+    "s28_daqiao_portrait": {
+      "region": [
+        0.8661458333333333,
+        0.24722222222222223,
+        0.8864583333333333,
+        0.31296296296296294
+      ],
+      "template": "ui/stage28/s28_daqiao_portrait.png",
+      "max_distance": 0.093
+    },
+    "s28_xiaoqiao_portrait": {
+      "region": [
+        0.43697916666666664,
+        0.06296296296296296,
+        0.45729166666666665,
+        0.14629629629629629
+      ],
+      "template": "ui/stage28/s28_xiaoqiao_portrait.png",
+      "max_distance": 0.093
+    },
+    "s28_daqiao_dead": {
+      "region": [
+        0.878125,
+        0.25277777777777777,
+        0.9713541666666666,
+        0.4898148148148148
+      ],
+      "template": "ui/stage28/s28_daqiao_dead.png",
+      "max_distance": 0.095
+    },
+    "s28_rescue_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage28/s28_rescue_cancel.png",
+      "max_distance": 0.09
+    },
+    "s28_dismantle_panel": {
+      "region": [
+        0.421875,
+        0.1574074074074074,
+        0.578125,
+        0.21296296296296297
+      ],
+      "template": "ui/stage28/s28_dismantle_panel.png",
+      "max_distance": 0.085
+    },
+    "s28_blade_in_hand": {
+      "region": [
+        0.13072916666666667,
+        0.25833333333333336,
+        0.21770833333333334,
+        0.3398148148148148
+      ],
+      "template": "ui/stage28/s28_blade_in_hand.png",
+      "max_distance": 0.08
+    },
+    "s28_jink_second": {
+      "region": [
+        0.21875,
+        0.25833333333333336,
+        0.296875,
+        0.3398148148148148
+      ],
+      "template": "ui/stage28/s28_jink_second.png",
+      "max_distance": 0.08
+    },
+    "s28_jink_first": {
+      "region": [
+        0.13072916666666667,
+        0.25833333333333336,
+        0.21770833333333334,
+        0.3398148148148148
+      ],
+      "template": "ui/stage28/s28_jink_first.png",
+      "max_distance": 0.08
+    },
+    "s28_xiaoqiao_hand_1": {
+      "region": [
+        0.4348958333333333,
+        0.2935185185185185,
+        0.46041666666666664,
+        0.33796296296296297
+      ],
+      "template": "ui/stage28/s28_xiaoqiao_hand_1.png",
+      "max_distance": 0.058
+    },
+    "s28_xiaoqiao_hand_0": {
+      "region": [
+        0.4348958333333333,
+        0.2935185185185185,
+        0.46041666666666664,
+        0.33796296296296297
+      ],
+      "template": "ui/stage28/s28_xiaoqiao_hand_0.png",
+      "max_distance": 0.058
+    },
+    "s28_hand_1": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage28/s28_hand_1.png",
+      "max_distance": 0.053
+    },
+    "s28_hand_3": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage28/s28_hand_3.png",
+      "max_distance": 0.053
+    },
+    "s28_hand_4": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage28/s28_hand_4.png",
+      "max_distance": 0.053
+    },
+    "s28_hand_5": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage28/s28_hand_5.png",
+      "max_distance": 0.053
+    },
+    "s28_hand_6": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage28/s28_hand_6.png",
+      "max_distance": 0.053
+    },
+    "s28_daqiao_opening": {
+      "region": [
+        0.90625,
+        0.25277777777777777,
+        0.9635416666666666,
+        0.33796296296296297
+      ],
+      "template": "ui/stage28/s28_daqiao_opening.png",
+      "max_distance": 0.1
+    },
+    "s28_daqiao_miss_hand_2": {
+      "region": [
+        0.8651041666666667,
+        0.48518518518518516,
+        0.8953125,
+        0.5222222222222223
+      ],
+      "template": "ui/stage28/s28_daqiao_miss_hand_2.png",
+      "max_distance": 0.08
+    },
+    "s28_fanjian_used": {
+      "region": [
+        0.7729166666666667,
+        0.8481481481481481,
+        0.8385416666666666,
+        0.8824074074074074
+      ],
+      "template": "ui/stage28/s28_fanjian_used.png",
+      "max_distance": 0.08
+    },
+    "s28_club_dismantle_ready": {
+      "hand_template": "ui/stage28/s28_club_dismantle_label.png",
+      "hand_state": "ready"
+    },
+    "s28_club_dismantle_raised": {
+      "hand_template": "ui/stage28/s28_club_dismantle_label.png",
+      "hand_state": "raised"
+    },
+    "s28_heart_dismantle_ready": {
+      "hand_template": "ui/stage28/s28_heart_dismantle_label.png",
+      "hand_state": "ready"
+    },
+    "s28_heart_dismantle_raised": {
+      "hand_template": "ui/stage28/s28_heart_dismantle_label.png",
+      "hand_state": "raised"
+    },
+    "s28_daqiao_selected": {
+      "region": [
+        0.8536458333333333,
+        0.3175925925925926,
+        0.8682291666666667,
+        0.4046296296296296
+      ],
+      "selected_glow": 0.08
+    },
+    "s28_xiaoqiao_selected": {
+      "region": [
+        0.421875,
+        0.1287037037037037,
+        0.43802083333333336,
+        0.20555555555555555
+      ],
+      "selected_glow": 0.08
+    },
+    "s28_daqiao_native_rescue": {
+      "dying_response": {
+        "seat_roi": [
+          0.9052083333333333,
+          0.29814814814814816,
+          0.9494791666666667,
+          0.42314814814814816
+        ]
+      }
+    },
+    "s28_xiaoqiao_native_rescue": {
+      "dying_response": {
+        "seat_roi": [
+          0.47708333333333336,
+          0.10185185185185185,
+          0.5229166666666667,
+          0.22962962962962963
+        ]
+      }
+    },
+    "s28_daqiao_last_red_hp": {
+      "region": [
+        0.86875,
+        0.462037037037037,
+        0.8822916666666667,
+        0.4842592592592593
+      ],
+      "selected_glow": 0.29
+    },
+    "s28_natural_retry_discard": {
+      "region": [
+        0.0036458333333333334,
+        0.5814814814814815,
+        0.08177083333333333,
+        0.637962962962963
+      ],
+      "text": [
+        "弃牌阶段"
+      ],
+      "scale": 1.7
+    },
+    "s28_natural_retry_end": {
+      "region": [
+        0.0036458333333333334,
+        0.5814814814814815,
+        0.08177083333333333,
+        0.637962962962963
+      ],
+      "text": [
+        "结束阶段"
+      ],
+      "scale": 1.7
+    },
+    "s28_retry_1_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "s28_retry_1_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "s28_retry_2_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "s28_retry_2_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "第28关 · 确认开局发动英姿",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s28_objective",
+        "battle_active_confirm",
+        "s28_yingzi",
+        "s28_hand_1"
+      ],
+      "settle": 1.1,
+      "timeout": 20,
+      "skip_if": [
+        "s28_objective",
+        "battle_idle",
+        "s28_fanjian_button",
+        "s28_hand_4",
+        "card_slash_thunder_spade_4_ready",
+        "s28_daqiao_opening"
+      ]
+    },
+    {
+      "label": "第28关 · 发动出牌阶段的反间",
+      "tap": [
+        0.809375,
+        0.8898148148148148
+      ],
+      "expect": [
+        "s28_objective",
+        "battle_idle",
+        "s28_fanjian_button",
+        "s28_hand_4",
+        "card_slash_thunder_spade_4_ready",
+        "s28_daqiao_opening"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第28关 · 反间指定右侧大乔",
+      "expect": [
+        "s28_objective",
+        "battle_disabled_confirm",
+        "s28_fanjian_prompt",
+        "s28_daqiao_portrait"
+      ],
+      "settle": 0.08,
+      "timeout": 12,
+      "seat": "right"
+    },
+    {
+      "label": "第28关 · 确认反间用于大乔",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s28_objective",
+        "battle_active_confirm",
+        "s28_fanjian_prompt",
+        "s28_daqiao_selected"
+      ],
+      "settle": 1.45,
+      "timeout": 12
+    },
+    {
+      "label": "第28关 · 大乔需要一个桃时取消救援",
+      "tap": "battle_cancel_button",
+      "expect": [
+        "battle_cancel_button",
+        "s28_daqiao_native_rescue"
+      ],
+      "settle": 0,
+      "timeout": 24,
+      "skip_if": [
+        "s28_objective",
+        "battle_idle",
+        "s28_club_dismantle_ready",
+        "s28_daqiao_dead",
+        "s28_hand_6"
+      ],
+      "retry_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "s28_daqiao_last_red_hp"
+        ]
+      ]
+    },
+    {
+      "label": "第28关 · 选择梅花3过河拆桥",
+      "tap": "s28_club_dismantle_ready",
+      "expect": [
+        "s28_objective",
+        "battle_idle",
+        "s28_club_dismantle_ready",
+        "s28_daqiao_dead",
+        "s28_hand_6"
+      ],
+      "settle": 0.08,
+      "timeout": 30
+    },
+    {
+      "label": "第28关 · 确认梅花3过拆用于小乔",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s28_objective",
+        "battle_active_confirm",
+        "s28_club_dismantle_raised",
+        "s28_xiaoqiao_selected",
+        "s28_daqiao_dead"
+      ],
+      "settle": 1.1,
+      "timeout": 12
+    },
+    {
+      "label": "第28关 · 拆除小乔手牌区第一张黑桃A古锭刀",
+      "tap": [
+        0.17447916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "s28_objective",
+        "s28_dismantle_panel",
+        "s28_blade_in_hand",
+        "s28_jink_second"
+      ],
+      "settle": 0.9,
+      "timeout": 12
+    },
+    {
+      "label": "第28关 · 选择红桃Q过河拆桥",
+      "tap": "s28_heart_dismantle_ready",
+      "expect": [
+        "s28_objective",
+        "battle_idle",
+        "s28_heart_dismantle_ready",
+        "s28_xiaoqiao_hand_1",
+        "s28_hand_5"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第28关 · 确认红桃Q过拆用于小乔",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s28_objective",
+        "battle_active_confirm",
+        "s28_heart_dismantle_raised",
+        "s28_xiaoqiao_selected",
+        "s28_daqiao_dead"
+      ],
+      "settle": 1.1,
+      "timeout": 12
+    },
+    {
+      "label": "第28关 · 拆除小乔手牌区第一张红桃2闪",
+      "tap": [
+        0.17447916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "s28_objective",
+        "s28_dismantle_panel",
+        "s28_jink_first"
+      ],
+      "settle": 0.85,
+      "timeout": 12
+    },
+    {
+      "label": "第28关 · 小乔空手后选择方块9酒",
+      "tap": "card_wine_diamond_9_ready",
+      "expect": [
+        "s28_objective",
+        "battle_idle",
+        "card_wine_diamond_9_ready",
+        "s28_xiaoqiao_hand_0",
+        "s28_hand_4"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第28关 · 确认饮用方块9酒",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s28_objective",
+        "battle_active_confirm",
+        "card_wine_diamond_9_raised"
+      ],
+      "settle": 0.9,
+      "timeout": 12
+    },
+    {
+      "label": "第28关 · 选择黑桃4雷杀",
+      "tap": "card_slash_thunder_spade_4_ready",
+      "expect": [
+        "s28_objective",
+        "battle_idle",
+        "card_slash_thunder_spade_4_ready",
+        "s28_xiaoqiao_hand_0",
+        "s28_hand_3"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第28关 · 雷杀指定正上方小乔",
+      "expect": [
+        "s28_objective",
+        "battle_disabled_confirm",
+        "card_slash_thunder_spade_4_raised",
+        "s28_xiaoqiao_portrait"
+      ],
+      "settle": 0.08,
+      "timeout": 12,
+      "seat": "north"
+    },
+    {
+      "label": "第28关 · 确认用雷杀对小乔出牌",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s28_objective",
+        "battle_active_confirm",
+        "card_slash_thunder_spade_4_raised",
+        "s28_xiaoqiao_selected"
+      ],
+      "settle": 1.2,
+      "timeout": 12
+    },
+    {
+      "label": "第28关 · 小乔需要两个桃时取消救援",
+      "tap": "battle_cancel_button",
+      "expect": [
+        "battle_cancel_button",
+        "s28_xiaoqiao_native_rescue"
+      ],
+      "settle": 0,
+      "timeout": 24,
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "result_back",
+          "victory"
+        ]
+      ]
+    }
+  ],
+  "max_attempts": 8,
+  "table_size": 4,
+  "retry_actions": [
+    {
+      "label": "第28关 · 反间未造成伤害，结束出牌等待正常结算",
+      "control": "battle_idle",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "s28_daqiao_last_red_hp"
+      ],
+      "settle": 0,
+      "timeout": 5
+    },
+    {
+      "label": "第28关 · 结算前选择1/3弃牌",
+      "hand_slot": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "s28_natural_retry_discard",
+        "s28_retry_1_ready"
+      ],
+      "skip_if": [
+        [
+          "s28_natural_retry_discard",
+          "s28_retry_1_raised"
+        ],
+        [
+          "s28_natural_retry_end"
+        ]
+      ],
+      "prefer_skip": true,
+      "settle": 0,
+      "timeout": 6
+    },
+    {
+      "label": "第28关 · 结算前选择2/3弃牌",
+      "hand_slot": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "s28_natural_retry_discard",
+        "s28_retry_2_ready",
+        "s28_retry_1_raised"
+      ],
+      "skip_if": [
+        [
+          "s28_natural_retry_discard",
+          "s28_retry_2_raised",
+          "s28_retry_1_raised"
+        ],
+        [
+          "s28_natural_retry_end"
+        ]
+      ],
+      "prefer_skip": true,
+      "settle": 0,
+      "timeout": 6
+    },
+    {
+      "label": "第28关 · 确认弃牌，等待本局结算",
+      "control": "battle_active_confirm",
+      "expect": [
+        "s28_natural_retry_discard",
+        "battle_active_confirm",
+        "s28_retry_1_raised",
+        "s28_retry_2_raised"
+      ],
+      "skip_if": [
+        [
+          "s28_natural_retry_end"
+        ]
+      ],
+      "prefer_skip": true,
+      "settle": 0,
+      "timeout": 6
+    }
+  ]
+}

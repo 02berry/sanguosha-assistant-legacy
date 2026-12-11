@@ -1,0 +1,247 @@
+{
+  "stage": 168,
+  "source": "https://www.bilibili.com/video/BV193XTBkEmb/?p=8",
+  "stage_name": "象重几何",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "曹冲",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "observe",
+      "source_text": "先重铸手中的♠J铁索连环，得到♣K铁索连环。用新铁索横置正上星·周不疑和曹冲自己。",
+      "source_seconds": [
+        1,
+        7
+      ],
+      "inputs": [],
+      "postcondition": "得到♣K铁索连环",
+      "unresolved": [
+        {
+          "source_text": "先重铸手中的♠J铁索连环",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "用新铁索横置正上星·周不疑和曹冲自己",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♥3火攻指定自己，展示手里仅剩的♠6青釭剑，再选同一张牌作为火攻弃牌并确认。",
+      "source_seconds": [
+        7,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥3火攻",
+            "intent": "用",
+            "instruction": "用♥3火攻指定自己",
+            "target": "自己"
+          },
+          "evidence": "用♥3火攻指定自己"
+        },
+        {
+          "op": "choose_option",
+          "value": "选同一张牌作为火攻弃牌",
+          "evidence": "选同一张牌作为火攻弃牌"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "再选同一张牌作为火攻弃牌并确认"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "展示手里仅剩的♠6青釭剑",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "confirm",
+      "source_text": "受到火伤时确认称象。牌堆顶四张按♥7无中生有、♥2火攻、♥2闪、♣2杀移入获得区，点确定。等火伤传导星·周不疑。",
+      "source_seconds": [
+        10,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认称象",
+          "evidence": "受到火伤时确认称象",
+          "when": "受到火伤"
+        },
+        {
+          "op": "confirm",
+          "value": "点确定",
+          "evidence": "点确定"
+        },
+        {
+          "op": "wait",
+          "value": "等火伤传导星·周不疑",
+          "evidence": "等火伤传导星·周不疑"
+        }
+      ],
+      "postcondition": "等火伤传导星·周不疑",
+      "unresolved": [
+        {
+          "source_text": "牌堆顶四张按♥7无中生有、♥2火攻、♥2闪、♣2杀移入获得区",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♥2火攻打星·周不疑；对方展示♥K闪时，弃♥2闪并确认。等其剩1点体力。用♥7无中生有，拿到♦5贯石斧和♠2寒冰剑。",
+      "source_seconds": [
+        15,
+        21
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻打星·周不疑",
+            "target": "星·周不疑"
+          },
+          "evidence": "用♥2火攻打星·周不疑"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♥2闪",
+            "cards": [
+              "♥2闪"
+            ]
+          },
+          "evidence": "弃♥2闪",
+          "when": "对方展示♥K闪时"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "弃♥2闪并确认"
+        },
+        {
+          "op": "wait",
+          "value": "等其剩1点体力",
+          "evidence": "等其剩1点体力"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7无中生有",
+            "intent": "用",
+            "instruction": "用♥7无中生有"
+          },
+          "evidence": "用♥7无中生有"
+        }
+      ],
+      "postcondition": "等其剩1点体力。拿到♦5贯石斧和♠2寒冰剑"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "装备♦5贯石斧，用♣2杀打星·周不疑。对方用闪时，发动贯石斧，弃手里♠2寒冰剑及装备区♠5绝影并确认。",
+      "source_seconds": [
+        21,
+        25
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦5贯石斧",
+            "intent": "装备",
+            "instruction": "装备♦5贯石斧"
+          },
+          "evidence": "装备♦5贯石斧"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣2杀",
+            "intent": "用",
+            "instruction": "用♣2杀打星·周不疑",
+            "target": "星·周不疑"
+          },
+          "evidence": "用♣2杀打星·周不疑"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "闪",
+            "target": "方",
+            "instruction": "对方用闪时"
+          },
+          "evidence": "对方用闪时"
+        },
+        {
+          "op": "activate_skill",
+          "value": "贯石斧",
+          "evidence": "发动贯石斧"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃手里♠2寒冰剑及装备区♠5绝影",
+            "cards": [
+              "♠2寒冰剑",
+              "♠5绝影"
+            ],
+            "zone": "装备区"
+          },
+          "evidence": "弃手里♠2寒冰剑及装备区♠5绝影"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "弃手里♠2寒冰剑及装备区♠5绝影并确认"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 6,
+      "pattern": "cancel",
+      "source_text": "取消为星·周不疑防止伤害的仁心提示。星·周不疑濒死时取消求桃，等待通关。",
+      "source_seconds": [
+        24,
+        33
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消为星·周不疑防止伤害的仁心提示",
+          "evidence": "取消为星·周不疑防止伤害的仁心提示"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "星·周不疑濒死时取消求桃",
+          "when": "星·周不疑濒死"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

@@ -1,0 +1,593 @@
+{
+  "stage": 40,
+  "title": "勇猛刚毅",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV14tXEBhEsS/?p=10",
+  "locators": {
+    "g40_recast": {
+      "region": [
+        0.24166666666666667,
+        0.6305555555555555,
+        0.3177083333333333,
+        0.6888888888888889
+      ],
+      "template": "ui/stage17/s17_recast_button.png",
+      "max_distance": 0.081
+    },
+    "g40_lion_ready": {
+      "hand_template": "ui/stage20/s20_lion_club_a_label.png",
+      "hand_state": "ready"
+    },
+    "g40_lion_raised": {
+      "hand_template": "ui/stage20/s20_lion_club_a_label.png",
+      "hand_state": "raised"
+    },
+    "g40_vine_ready": {
+      "hand_template": "ui/stage32/s32_vine_s2_label.png",
+      "hand_state": "ready"
+    },
+    "g40_vine_raised": {
+      "hand_template": "ui/stage32/s32_vine_s2_label.png",
+      "hand_state": "raised"
+    },
+    "g40_peach_ready": {
+      "hand_template": "ui/stage18/s18_peach_heart_3_label.png",
+      "hand_state": "ready"
+    },
+    "g40_peach_raised": {
+      "hand_template": "ui/stage18/s18_peach_heart_3_label.png",
+      "hand_state": "raised"
+    },
+    "g40_q_chain_ready": {
+      "hand_template": "ui/stage23/s23_chain_spade_q_label.png",
+      "hand_state": "ready"
+    },
+    "g40_q_chain_raised": {
+      "hand_template": "ui/stage23/s23_chain_spade_q_label.png",
+      "hand_state": "raised"
+    },
+    "g40_fire_ready": {
+      "hand_template": "ui/stage35/s35_fire_h2_label.png",
+      "hand_state": "ready"
+    },
+    "g40_fire_raised": {
+      "hand_template": "ui/stage35/s35_fire_h2_label.png",
+      "hand_state": "raised"
+    },
+    "g40_jink_h2_ready": {
+      "hand_template": "ui/g40_jink_h2_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.043,
+      "face_distance": 0.05
+    },
+    "g40_jink_h2_raised": {
+      "hand_template": "ui/g40_jink_h2_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.043,
+      "face_distance": 0.05
+    },
+    "g40_jink_hk_ready": {
+      "hand_template": "ui/g40_jink_hk_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.043,
+      "face_distance": 0.05
+    },
+    "g40_jink_hk_raised": {
+      "hand_template": "ui/g40_jink_hk_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.043,
+      "face_distance": 0.05
+    },
+    "g40_fire_show": {
+      "template": "ui/g40_fire_show.png",
+      "region": [
+        0.35,
+        0.7175925925925926,
+        0.6708333333333333,
+        0.7472222222222222
+      ],
+      "max_distance": 0.09
+    },
+    "g40_fire_discard": {
+      "template": "ui/g40_fire_discard.png",
+      "region": [
+        0.35,
+        0.7175925925925926,
+        0.6708333333333333,
+        0.7472222222222222
+      ],
+      "max_distance": 0.088
+    },
+    "g40_ganglie_prompt": {
+      "template": "ui/g40_ganglie_prompt.png",
+      "region": [
+        0.3375,
+        0.7175925925925926,
+        0.6453125,
+        0.7481481481481481
+      ],
+      "max_distance": 0.088
+    },
+    "g40_ganglie_menu_left": {
+      "template": "ui/g40_ganglie_menu_left.png",
+      "region": [
+        0.39166666666666666,
+        0.6333333333333333,
+        0.45729166666666665,
+        0.6768518518518518
+      ],
+      "max_distance": 0.08
+    },
+    "g40_ganglie_menu_right": {
+      "template": "ui/g40_ganglie_menu_right.png",
+      "region": [
+        0.53125,
+        0.6333333333333333,
+        0.60625,
+        0.6768518518518518
+      ],
+      "max_distance": 0.08
+    },
+    "g40_ganglie_pay_prompt": {
+      "template": "ui/g40_ganglie_pay_prompt.png",
+      "region": [
+        0.340625,
+        0.7166666666666667,
+        0.6645833333333333,
+        0.7462962962962963
+      ],
+      "max_distance": 0.092
+    },
+    "g40_qu_selected": {
+      "region": [
+        0.4640625,
+        0.33611111111111114,
+        0.54375,
+        0.3490740740740741
+      ],
+      "selected_glow": 0.24
+    },
+    "g40_self_selected": {
+      "region": [
+        0.8875,
+        0.9814814814814815,
+        0.9630208333333333,
+        0.9962962962962963
+      ],
+      "selected_glow": 0.131
+    },
+    "g40_fire_show_native": {
+      "template": "ui/g40_fire_show_native.png",
+      "region": [
+        0.3734375,
+        0.7111111111111111,
+        0.5005208333333333,
+        0.7268518518518519
+      ],
+      "max_distance": 0.105
+    },
+    "g40_fire_discard_native": {
+      "template": "ui/g40_fire_discard_native.png",
+      "region": [
+        0.5953125,
+        0.7111111111111111,
+        0.7020833333333333,
+        0.7268518518518519
+      ],
+      "max_distance": 0.105
+    },
+    "g40_ganglie_prompt_native": {
+      "template": "ui/g40_ganglie_prompt_native.png",
+      "region": [
+        0.3697916666666667,
+        0.712037037037037,
+        0.515625,
+        0.7268518518518519
+      ],
+      "max_distance": 0.101
+    },
+    "g40_ganglie_left_native": {
+      "template": "ui/g40_ganglie_left_native.png",
+      "region": [
+        0.39739583333333334,
+        0.6638888888888889,
+        0.4109375,
+        0.6787037037037037
+      ],
+      "max_distance": 0.123
+    },
+    "g40_ganglie_right_native": {
+      "template": "ui/g40_ganglie_right_native.png",
+      "region": [
+        0.5458333333333333,
+        0.6574074074074074,
+        0.5572916666666666,
+        0.6731481481481482
+      ],
+      "max_distance": 0.123
+    }
+  },
+  "actions": [
+    {
+      "label": "选择♣A白银狮子",
+      "expect": [
+        "battle_idle",
+        "g40_lion_ready"
+      ],
+      "settle": 0.32,
+      "timeout": 24,
+      "tap": "g40_lion_ready"
+    },
+    {
+      "label": "装备白银狮子",
+      "expect": [
+        "battle_active_confirm",
+        "g40_lion_raised"
+      ],
+      "settle": 0.7,
+      "timeout": 15,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择♠2藤甲",
+      "expect": [
+        "battle_idle",
+        "g40_vine_ready"
+      ],
+      "settle": 0.32,
+      "timeout": 15,
+      "tap": "g40_vine_ready"
+    },
+    {
+      "label": "确认用♠2藤甲替换白银狮子，回复1血",
+      "expect": [
+        "battle_active_confirm",
+        "g40_vine_raised"
+      ],
+      "settle": 0.78,
+      "timeout": 15,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择♠J铁索",
+      "expect": [
+        "battle_idle",
+        "card_chain_spade_j_ready"
+      ],
+      "settle": 0.32,
+      "timeout": 15,
+      "tap": "card_chain_spade_j_ready"
+    },
+    {
+      "label": "按左侧重铸而非指定目标",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_chain_spade_j_raised",
+        "g40_recast"
+      ],
+      "settle": 0.75,
+      "timeout": 15,
+      "tap": [
+        0.28541666666666665,
+        0.6564814814814814
+      ]
+    },
+    {
+      "label": "选新摸到的♥3桃",
+      "expect": [
+        "battle_idle",
+        "g40_peach_ready"
+      ],
+      "settle": 0.32,
+      "timeout": 15,
+      "tap": "g40_peach_ready"
+    },
+    {
+      "label": "食用♥3桃回复到3血",
+      "expect": [
+        "battle_active_confirm",
+        "g40_peach_raised"
+      ],
+      "settle": 0.65,
+      "timeout": 15,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选♠Q铁索",
+      "expect": [
+        "battle_idle",
+        "g40_q_chain_ready"
+      ],
+      "settle": 0.32,
+      "timeout": 15,
+      "tap": "g40_q_chain_ready"
+    },
+    {
+      "label": "先选正上麴义",
+      "expect": [
+        "battle_disabled_confirm",
+        "g40_q_chain_raised"
+      ],
+      "settle": 0.32,
+      "timeout": 15,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g40_recast"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g40_q_chain_raised",
+          "g40_qu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "保留麴义，第二目标选夏侯惇本人",
+      "expect": [
+        "battle_active_confirm",
+        "g40_q_chain_raised",
+        "g40_qu_selected"
+      ],
+      "settle": 0.32,
+      "timeout": 15,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g40_q_chain_raised",
+          "g40_qu_selected",
+          "g40_self_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认麴义和夏侯惇均为铁索目标",
+      "expect": [
+        "battle_active_confirm",
+        "g40_q_chain_raised",
+        "g40_qu_selected",
+        "g40_self_selected"
+      ],
+      "settle": 0.77,
+      "timeout": 15,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选♥2火攻",
+      "expect": [
+        "battle_idle",
+        "g40_fire_ready"
+      ],
+      "settle": 0.32,
+      "timeout": 15,
+      "tap": "g40_fire_ready"
+    },
+    {
+      "label": "把火攻改选到右下自己",
+      "expect": [
+        "battle_active_confirm",
+        "g40_fire_raised",
+        "g40_qu_selected"
+      ],
+      "settle": 0.32,
+      "timeout": 15,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g40_fire_raised"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g40_fire_raised",
+          "g40_self_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认只对右下夏侯惇自己火攻",
+      "expect": [
+        "battle_active_confirm",
+        "g40_fire_raised",
+        "g40_self_selected"
+      ],
+      "settle": 0.73,
+      "timeout": 15,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "展示提示选♥4火杀",
+      "expect": [
+        "battle_disabled_confirm",
+        "g40_fire_show",
+        "card_slash_fire_heart_4_ready"
+      ],
+      "settle": 0.32,
+      "timeout": 15,
+      "tap": "card_slash_fire_heart_4_ready",
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g40_fire_show_native",
+          "card_slash_fire_heart_4_ready"
+        ]
+      ]
+    },
+    {
+      "label": "确定展示♥4火杀",
+      "expect": [
+        "battle_active_confirm",
+        "g40_fire_show",
+        "card_slash_fire_heart_4_raised"
+      ],
+      "settle": 0.67,
+      "timeout": 15,
+      "tap": "battle_active_confirm",
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g40_fire_show_native",
+          "card_slash_fire_heart_4_raised"
+        ]
+      ]
+    },
+    {
+      "label": "同花色弃牌提示再选♥4火杀",
+      "expect": [
+        "battle_disabled_confirm",
+        "g40_fire_discard",
+        "card_slash_fire_heart_4_ready"
+      ],
+      "settle": 0.32,
+      "timeout": 15,
+      "tap": "card_slash_fire_heart_4_ready",
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g40_fire_discard_native",
+          "card_slash_fire_heart_4_ready"
+        ]
+      ]
+    },
+    {
+      "label": "确定弃同花色♥4火杀",
+      "expect": [
+        "battle_active_confirm",
+        "g40_fire_discard",
+        "card_slash_fire_heart_4_raised"
+      ],
+      "settle": 0.79,
+      "timeout": 15,
+      "tap": "battle_active_confirm",
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g40_fire_discard_native",
+          "card_slash_fire_heart_4_raised"
+        ]
+      ]
+    },
+    {
+      "label": "火伤后确认夏侯惇自己的刚烈",
+      "expect": [
+        "battle_active_confirm",
+        "g40_ganglie_prompt"
+      ],
+      "settle": 0.71,
+      "timeout": 23,
+      "tap": "battle_active_confirm",
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g40_ganglie_prompt_native"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g40_ganglie_menu_left",
+          "g40_ganglie_menu_right"
+        ],
+        [
+          "g40_ganglie_left_native",
+          "g40_ganglie_right_native"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "刚烈两选项选左侧「弃2张手牌」",
+      "expect": [
+        "g40_ganglie_menu_left",
+        "g40_ganglie_menu_right"
+      ],
+      "settle": 0.4,
+      "timeout": 22,
+      "tap": [
+        0.425,
+        0.6537037037037037
+      ],
+      "expect_any": [
+        [
+          "g40_ganglie_left_native",
+          "g40_ganglie_right_native"
+        ]
+      ]
+    },
+    {
+      "label": "选第二槽♥K闪",
+      "expect": [
+        "battle_disabled_confirm",
+        "g40_ganglie_pay_prompt",
+        "g40_jink_hk_ready"
+      ],
+      "settle": 0.32,
+      "timeout": 15,
+      "tap": [
+        0.21666666666666667,
+        0.8731481481481481
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g40_jink_hk_ready"
+        ]
+      ]
+    },
+    {
+      "label": "再选第一槽♥2闪",
+      "expect": [
+        "battle_disabled_confirm",
+        "g40_ganglie_pay_prompt",
+        "g40_jink_hk_raised",
+        "g40_jink_h2_ready"
+      ],
+      "settle": 0.32,
+      "timeout": 15,
+      "tap": "g40_jink_h2_ready",
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g40_jink_hk_raised",
+          "g40_jink_h2_ready"
+        ]
+      ]
+    },
+    {
+      "label": "确认弃两张闪，传递火伤击杀麴义",
+      "expect": [
+        "battle_active_confirm",
+        "g40_ganglie_pay_prompt",
+        "g40_jink_hk_raised",
+        "g40_jink_h2_raised"
+      ],
+      "settle": 0,
+      "timeout": 15,
+      "tap": "battle_active_confirm",
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g40_jink_hk_raised",
+          "g40_jink_h2_raised"
+        ]
+      ]
+    }
+  ]
+}

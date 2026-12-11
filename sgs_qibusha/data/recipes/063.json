@@ -1,0 +1,643 @@
+{
+  "stage": 63,
+  "title": "万夫莫当",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1fvD3BREvN/?p=63",
+  "locators": {
+    "g63_barbarian_spade_7_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.24427083333333333,
+        0.8074074074074075
+      ],
+      "template": "ui/stage63/g63_barbarian_spade_7_raised.png",
+      "max_distance": 0.098
+    },
+    "g63_barbarian_spade_7_ready": {
+      "hand_template": "ui/stage63/g63_barbarian_spade_7.png",
+      "hand_state": "ready",
+      "rank_distance": 0.058,
+      "face_distance": 0.079
+    },
+    "g63_borrow_club_q_raised": {
+      "hand_template": "ui/stage63/g63_borrow_club_q_raised_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.06,
+      "face_distance": 0.085
+    },
+    "g63_borrow_club_q_ready": {
+      "hand_template": "ui/stage63/g63_borrow_club_q_ready_native_0026.png",
+      "hand_state": "ready",
+      "rank_distance": 0.036,
+      "face_distance": 0.065
+    },
+    "g63_chain_spade_j_raised": {
+      "hand_template": "ui/stage63/g63_chain_spade_j_raised_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.06,
+      "face_distance": 0.085
+    },
+    "g63_chain_spade_j_ready": {
+      "hand_template": "ui/stage63/g63_chain_spade_j.png",
+      "hand_state": "ready",
+      "rank_distance": 0.058,
+      "face_distance": 0.079
+    },
+    "g63_fire_slash_heart_4_raised": {
+      "hand_template": "ui/stage63/g63_fire_slash_heart_4_raised_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.06,
+      "face_distance": 0.085
+    },
+    "g63_fire_slash_heart_4_ready": {
+      "hand_template": "ui/stage63/g63_fire_slash_heart_4.png",
+      "hand_state": "ready",
+      "rank_distance": 0.058,
+      "face_distance": 0.079
+    },
+    "g63_fire_slash_raised_manual": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.14479166666666668,
+        0.812962962962963
+      ],
+      "template": "ui/stage63/g63_fire_slash_raised_manual.png",
+      "max_distance": 0.098
+    },
+    "g63_guojia_defeated_live": {
+      "template": "ui/stage63/g63_guojia_defeated.png",
+      "region": [
+        0.5817708333333333,
+        0.023148148148148147,
+        0.6994791666666667,
+        0.2972222222222222
+      ],
+      "max_distance": 0.09
+    },
+    "g63_guojia_dying": {
+      "template": "ui/stage63/g63_guojia_dying.png",
+      "region": [
+        0.36666666666666664,
+        0.7101851851851851,
+        0.5489583333333333,
+        0.7314814814814815
+      ],
+      "max_distance": 0.088
+    },
+    "g63_guojia_selected": {
+      "region": [
+        0.5708333333333333,
+        0.125,
+        0.5838541666666667,
+        0.21574074074074073
+      ],
+      "selected_glow": 0.052
+    },
+    "g63_guojia_unselected": {
+      "region": [
+        0.5708333333333333,
+        0.125,
+        0.5838541666666667,
+        0.21574074074074073
+      ],
+      "unselected_glow": 0.052
+    },
+    "g63_huaxiong_selected": {
+      "region": [
+        0.8921875,
+        0.9768518518518519,
+        0.9713541666666666,
+        0.9981481481481481
+      ],
+      "selected_glow": 0.12
+    },
+    "g63_jink_prompt": {
+      "template": "ui/stage63/g63_jink_prompt.png",
+      "region": [
+        0.3697916666666667,
+        0.7092592592592593,
+        0.5859375,
+        0.7305555555555555
+      ],
+      "max_distance": 0.083
+    },
+    "g63_response_bar": {
+      "countdown_layout": "battle"
+    },
+    "g63_slash2_confirm_bright": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g63_slash_club_3_raised": {
+      "region": [
+        0.075,
+        0.7490740740740741,
+        0.146875,
+        0.8092592592592592
+      ],
+      "template": "ui/stage63/g63_slash_club_3_raised.png",
+      "max_distance": 0.098
+    },
+    "g63_slash_club_3_ready": {
+      "hand_template": "ui/stage63/g63_slash_club_3.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.079
+    },
+    "g63_slash_diamond_7_raised": {
+      "hand_template": "ui/stage63/g63_slash_diamond_7_raised_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.06,
+      "face_distance": 0.085
+    },
+    "g63_slash_diamond_7_ready": {
+      "hand_template": "ui/stage63/g63_slash_diamond_7_ready_native_0026.png",
+      "hand_state": "ready",
+      "rank_distance": 0.036,
+      "face_distance": 0.065
+    },
+    "g63_slash_spade_2_raised": {
+      "hand_template": "ui/stage63/g63_slash_spade_2_raised_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.06,
+      "face_distance": 0.085
+    },
+    "g63_slash_spade_2_ready": {
+      "hand_template": "ui/stage63/g63_slash_spade_2.png",
+      "hand_state": "ready",
+      "rank_distance": 0.052,
+      "face_distance": 0.079
+    },
+    "g63_sunce_dying": {
+      "template": "ui/stage63/g63_sunce_dying.png",
+      "region": [
+        0.365625,
+        0.7101851851851851,
+        0.5453125,
+        0.7314814814814815
+      ],
+      "max_distance": 0.088
+    },
+    "g63_sunce_selected": {
+      "region": [
+        0.2838541666666667,
+        0.11666666666666667,
+        0.2921875,
+        0.2222222222222222
+      ],
+      "selected_glow": 0.09
+    },
+    "g63_sunce_unselected": {
+      "region": [
+        0.2838541666666667,
+        0.11666666666666667,
+        0.2921875,
+        0.2222222222222222
+      ],
+      "unselected_glow": 0.09
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "选择梅花Q借刀杀人",
+      "timeout": 12,
+      "settle": 0.23,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g63_slash_diamond_7_ready"
+      ],
+      "auxiliary": [
+        "g63_borrow_club_q_ready"
+      ]
+    },
+    {
+      "label": "借刀先指定右上持贯石斧的郭嘉",
+      "timeout": 12,
+      "settle": 0.23,
+      "tap": [
+        0.6572916666666667,
+        0.14907407407407408
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g63_guojia_unselected"
+      ],
+      "skip_if": [
+        [
+          "g63_guojia_selected",
+          "battle_disabled_confirm",
+          "guide_cancel"
+        ],
+        [
+          "battle_active_confirm",
+          "g63_guojia_selected",
+          "g63_huaxiong_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g63_borrow_club_q_raised"
+      ]
+    },
+    {
+      "label": "再指定右下华雄作为郭嘉出杀的目标",
+      "timeout": 12,
+      "settle": 0.23,
+      "tap": [
+        0.9661458333333334,
+        0.812962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g63_guojia_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g63_guojia_selected",
+          "g63_huaxiong_selected"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g63_borrow_club_q_raised"
+      ]
+    },
+    {
+      "label": "郭嘉和华雄均选中时确认借刀",
+      "timeout": 12,
+      "settle": 0.23,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g63_guojia_selected",
+        "g63_huaxiong_selected"
+      ],
+      "auxiliary": [
+        "g63_borrow_club_q_raised"
+      ]
+    },
+    {
+      "label": "借刀响应取消出闪，让华雄承伤",
+      "timeout": 12,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g63_response_bar"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g63_slash_diamond_7_ready"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g63_jink_prompt"
+      ]
+    },
+    {
+      "label": "选择方块7杀",
+      "timeout": 12,
+      "settle": 0.23,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g63_slash_diamond_7_ready"
+      ]
+    },
+    {
+      "label": "选右上郭嘉为方块7杀目标",
+      "timeout": 12,
+      "settle": 0.23,
+      "tap": [
+        0.6572916666666667,
+        0.14907407407407408
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g63_slash_diamond_7_raised",
+        "g63_guojia_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g63_slash_diamond_7_raised",
+        "g63_guojia_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块7杀攻击郭嘉",
+      "timeout": 12,
+      "settle": 0.23,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g63_slash_diamond_7_raised",
+        "g63_guojia_selected"
+      ]
+    },
+    {
+      "label": "选择黑桃J铁索连环",
+      "timeout": 12,
+      "settle": 0.23,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g63_fire_slash_heart_4_ready"
+      ],
+      "auxiliary": [
+        "g63_chain_spade_j_ready"
+      ]
+    },
+    {
+      "label": "铁索先指定右上郭嘉",
+      "timeout": 12,
+      "settle": 0.23,
+      "tap": [
+        0.6572916666666667,
+        0.14907407407407408
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g63_chain_spade_j_raised",
+        "g63_guojia_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g63_chain_spade_j_raised",
+        "g63_guojia_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索再指定左上孙策",
+      "timeout": 12,
+      "settle": 0.23,
+      "tap": [
+        0.33125,
+        0.1527777777777778
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g63_chain_spade_j_raised",
+        "g63_guojia_selected",
+        "g63_sunce_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g63_chain_spade_j_raised",
+        "g63_guojia_selected",
+        "g63_sunce_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对郭嘉、孙策均选中后确认铁索",
+      "timeout": 12,
+      "settle": 0.23,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g63_chain_spade_j_raised",
+        "g63_guojia_selected",
+        "g63_sunce_selected"
+      ]
+    },
+    {
+      "label": "选择红桃4火杀",
+      "timeout": 12,
+      "settle": 0.23,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_idle"
+      ],
+      "auxiliary": [
+        "g63_fire_slash_heart_4_ready"
+      ]
+    },
+    {
+      "label": "选择右上郭嘉为火杀目标",
+      "timeout": 12,
+      "settle": 0.23,
+      "tap": [
+        0.6572916666666667,
+        0.14907407407407408
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g63_fire_slash_raised_manual",
+        "g63_guojia_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g63_fire_slash_heart_4_raised",
+        "g63_guojia_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认用火杀攻击郭嘉，经铁索伤孙策",
+      "timeout": 12,
+      "settle": 0.23,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g63_fire_slash_heart_4_raised",
+        "g63_guojia_selected"
+      ]
+    },
+    {
+      "label": "郭嘉求桃时取消，自动处理则等待击杀摸牌",
+      "timeout": 20,
+      "settle": 0.23,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g63_guojia_dying"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g63_slash_spade_2_ready",
+        "g63_slash_club_3_ready",
+        "g63_guojia_defeated_live"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择黑桃2杀，唯一可攻击的孙策会被选中",
+      "timeout": 12,
+      "settle": 0.23,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g63_slash_club_3_ready",
+        "g63_guojia_defeated_live"
+      ],
+      "auxiliary": [
+        "g63_slash_spade_2_ready"
+      ]
+    },
+    {
+      "label": "杀已抬起，手动点左上孙策",
+      "timeout": 12,
+      "settle": 0.14,
+      "tap": [
+        0.33125,
+        0.1527777777777778
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g63_sunce_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g63_sunce_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认黑桃2杀攻击孙策",
+      "timeout": 12,
+      "settle": 0.23,
+      "tap": "g63_slash2_confirm_bright",
+      "expect": [
+        "g63_slash2_confirm_bright",
+        "g63_slash_spade_2_raised",
+        "g63_sunce_selected"
+      ]
+    },
+    {
+      "label": "选择黑桃7南蛮入侵",
+      "timeout": 12,
+      "settle": 0.23,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g63_slash_club_3_ready"
+      ],
+      "auxiliary": [
+        "g63_barbarian_spade_7_ready"
+      ]
+    },
+    {
+      "label": "确认黑桃7南蛮入侵",
+      "timeout": 12,
+      "settle": 0.23,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g63_barbarian_spade_7_raised"
+      ]
+    },
+    {
+      "label": "选择梅花3杀，唯一存活的目标是孙策",
+      "timeout": 12,
+      "settle": 0.23,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_idle",
+        "g63_guojia_defeated_live"
+      ],
+      "auxiliary": [
+        "g63_slash_club_3_ready"
+      ]
+    },
+    {
+      "label": "杀已抬起，手动点左上孙策",
+      "timeout": 12,
+      "settle": 0.14,
+      "tap": [
+        0.33125,
+        0.1527777777777778
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g63_sunce_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g63_sunce_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认梅花3杀攻击左上孙策",
+      "timeout": 12,
+      "settle": 0.23,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g63_slash_club_3_raised",
+        "g63_sunce_selected"
+      ]
+    },
+    {
+      "label": "仅在孙策求桃时取消",
+      "timeout": 12,
+      "settle": 0.23,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g63_sunce_dying",
+        "g63_guojia_defeated_live"
+      ]
+    }
+  ],
+  "status": "replay_ready"
+}

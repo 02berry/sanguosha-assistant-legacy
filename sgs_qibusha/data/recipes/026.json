@@ -1,0 +1,595 @@
+{
+  "stage": 26,
+  "title": "赤壁诈降",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fuQUBwESd/?p=6",
+  "locators": {
+    "s26_objective": {
+      "region": [
+        0.033854166666666664,
+        0.06851851851851852,
+        0.16458333333333333,
+        0.14351851851851852
+      ],
+      "template": "ui/stage26/s26_objective.png",
+      "max_distance": 0.08
+    },
+    "s26_vine_equipped": {
+      "region": [
+        0.890625,
+        0.9175925925925926,
+        0.9848958333333333,
+        0.950925925925926
+      ],
+      "template": "ui/stage26/s26_vine_equipped.png",
+      "max_distance": 0.1
+    },
+    "s26_reveal_fire": {
+      "region": [
+        0.3151041666666667,
+        0.7138888888888889,
+        0.7010416666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage26/s26_reveal_fire.png",
+      "max_distance": 0.1
+    },
+    "s26_discard_fire": {
+      "region": [
+        0.3067708333333333,
+        0.7138888888888889,
+        0.7036458333333333,
+        0.7490740740740741
+      ],
+      "template": "ui/stage26/s26_discard_fire.png",
+      "max_distance": 0.1
+    },
+    "s26_jia_dying": {
+      "region": [
+        0.35520833333333335,
+        0.7138888888888889,
+        0.6369791666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage26/s26_jia_dying.png",
+      "max_distance": 0.105
+    },
+    "s26_xu_dying": {
+      "region": [
+        0.35520833333333335,
+        0.7138888888888889,
+        0.6369791666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage26/s26_xu_dying.png",
+      "max_distance": 0.105
+    },
+    "s26_cao_dying": {
+      "region": [
+        0.35520833333333335,
+        0.7138888888888889,
+        0.6369791666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage26/s26_cao_dying.png",
+      "max_distance": 0.105
+    },
+    "s26_cao_help": {
+      "region": [
+        0.4859375,
+        0.1037037037037037,
+        0.5161458333333333,
+        0.2074074074074074
+      ],
+      "template": "ui/stage26/s26_cao_help.png",
+      "max_distance": 0.1
+    },
+    "s26_cancel": {
+      "region": [
+        0.6333333333333333,
+        0.6324074074074074,
+        0.7197916666666667,
+        0.6907407407407408
+      ],
+      "template": "ui/stage26/s26_cancel.png",
+      "max_distance": 0.1
+    },
+    "s26_kurou": {
+      "region": [
+        0.7765625,
+        0.8685185185185185,
+        0.840625,
+        0.9157407407407407
+      ],
+      "template": "ui/stage26/s26_kurou.png",
+      "max_distance": 0.093
+    },
+    "s26_skill_prompt": {
+      "region": [
+        0.3765625,
+        0.7138888888888889,
+        0.621875,
+        0.7490740740740741
+      ],
+      "template": "ui/stage26/s26_skill_prompt.png",
+      "max_distance": 0.1
+    },
+    "s26_self_dying": {
+      "region": [
+        0.32708333333333334,
+        0.7138888888888889,
+        0.6708333333333333,
+        0.7490740740740741
+      ],
+      "template": "ui/stage26/s26_self_dying.png",
+      "max_distance": 0.1
+    },
+    "s26_xu_face": {
+      "region": [
+        0.04739583333333333,
+        0.24722222222222223,
+        0.065625,
+        0.35462962962962963
+      ],
+      "template": "ui/stage26/s26_xu_face.png",
+      "max_distance": 0.095
+    },
+    "s26_jia_dead": {
+      "region": [
+        0.8869791666666667,
+        0.29907407407407405,
+        0.9776041666666667,
+        0.4444444444444444
+      ],
+      "template": "ui/stage26/s26_jia_dead.png",
+      "max_distance": 0.115
+    },
+    "s26_xu_dead": {
+      "region": [
+        0.065625,
+        0.29814814814814816,
+        0.15572916666666667,
+        0.4444444444444444
+      ],
+      "template": "ui/stage26/s26_xu_dead.png",
+      "max_distance": 0.115
+    },
+    "s26_hand_1": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage26/s26_hand_1.png",
+      "max_distance": 0.055
+    },
+    "s26_hand_2": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage26/s26_hand_2.png",
+      "max_distance": 0.055
+    },
+    "s26_hand_3": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage26/s26_hand_3.png",
+      "max_distance": 0.055
+    },
+    "s26_hand_4": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage26/s26_hand_4.png",
+      "max_distance": 0.055
+    },
+    "s26_jia_help": {
+      "region": [
+        0.9088541666666666,
+        0.2777777777777778,
+        0.9432291666666667,
+        0.3972222222222222
+      ],
+      "template": "ui/stage26/s26_jia_help.png",
+      "max_distance": 0.11
+    },
+    "s26_vine_c2_ready": {
+      "hand_template": "ui/stage26/s26_vine_c2_label.png",
+      "hand_state": "ready"
+    },
+    "s26_vine_c2_raised": {
+      "hand_template": "ui/stage26/s26_vine_c2_label.png",
+      "hand_state": "raised"
+    },
+    "s26_fire_h2_ready": {
+      "hand_template": "ui/stage26/s26_fire_h2_label.png",
+      "hand_state": "ready"
+    },
+    "s26_fire_h2_raised": {
+      "hand_template": "ui/stage26/s26_fire_h2_label.png",
+      "hand_state": "raised"
+    },
+    "s26_bagua_s2_ready": {
+      "hand_template": "ui/stage26/s26_bagua_s2_label.png",
+      "hand_state": "ready"
+    },
+    "s26_bagua_s2_raised": {
+      "hand_template": "ui/stage26/s26_bagua_s2_label.png",
+      "hand_state": "raised"
+    },
+    "s26_peach_h3_ready": {
+      "hand_template": "ui/stage26/s26_peach_h3_label.png",
+      "hand_state": "ready"
+    },
+    "s26_peach_h3_raised": {
+      "hand_template": "ui/stage26/s26_peach_h3_label.png",
+      "hand_state": "raised"
+    },
+    "s26_self_selected": {
+      "region": [
+        0.8505208333333333,
+        0.7685185185185185,
+        0.8661458333333333,
+        0.850925925925926
+      ],
+      "selected_glow": 0.08
+    },
+    "s26_xu_selected": {
+      "region": [
+        0.03125,
+        0.30648148148148147,
+        0.04791666666666667,
+        0.39166666666666666
+      ],
+      "selected_glow": 0.08
+    },
+    "s26_cao_selected": {
+      "region": [
+        0.421875,
+        0.12777777777777777,
+        0.4375,
+        0.20555555555555555
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "第26关 · 选择梅花2藤甲",
+      "tap": "s26_vine_c2_ready",
+      "settle": 0.35,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_idle",
+        "card_archers_heart_a_ready",
+        "s26_vine_c2_ready",
+        "s26_fire_h2_ready"
+      ]
+    },
+    {
+      "label": "第26关 · 装备梅花2藤甲",
+      "tap": "battle_active_confirm",
+      "settle": 0.75,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_active_confirm",
+        "s26_vine_c2_raised"
+      ]
+    },
+    {
+      "label": "第26关 · 选择红桃2火攻",
+      "tap": "s26_fire_h2_ready",
+      "settle": 0.35,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_idle",
+        "card_archers_heart_a_ready",
+        "s26_fire_h2_ready",
+        "s26_vine_equipped"
+      ]
+    },
+    {
+      "label": "第26关 · 确认火攻自动指定自己",
+      "tap": "battle_active_confirm",
+      "settle": 0.76,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_active_confirm",
+        "s26_fire_h2_raised",
+        "s26_self_selected"
+      ]
+    },
+    {
+      "label": "第26关 · 选择黑桃2八卦阵来展示",
+      "tap": "s26_bagua_s2_ready",
+      "settle": 0.35,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_disabled_confirm",
+        "s26_reveal_fire",
+        "s26_bagua_s2_ready"
+      ]
+    },
+    {
+      "label": "第26关 · 确认展示黑桃2八卦阵",
+      "tap": "battle_active_confirm",
+      "settle": 0.86,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_active_confirm",
+        "s26_reveal_fire",
+        "s26_bagua_s2_raised"
+      ]
+    },
+    {
+      "label": "第26关 · 选择同一张黑桃2八卦阵弃置",
+      "tap": "s26_bagua_s2_ready",
+      "settle": 0.35,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_disabled_confirm",
+        "s26_discard_fire",
+        "s26_bagua_s2_ready"
+      ]
+    },
+    {
+      "label": "第26关 · 确认弃置黑桃2八卦阵并触发连环",
+      "tap": "battle_active_confirm",
+      "settle": 4.7,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_active_confirm",
+        "s26_discard_fire",
+        "s26_bagua_s2_raised"
+      ]
+    },
+    {
+      "label": "第26关 · 选择红桃A万箭齐发",
+      "tap": "card_archers_heart_a_ready",
+      "settle": 0.35,
+      "timeout": 18,
+      "expect": [
+        "s26_objective",
+        "battle_idle",
+        "card_archers_heart_a_ready",
+        "s26_hand_2",
+        "s26_vine_equipped"
+      ]
+    },
+    {
+      "label": "第26关 · 确认红桃A万箭齐发",
+      "tap": "battle_active_confirm",
+      "settle": 1.12,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_active_confirm",
+        "card_archers_heart_a_raised"
+      ]
+    },
+    {
+      "label": "第26关 · 贾诩求1个桃时取消",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "settle": 1.45,
+      "timeout": 19,
+      "expect": [
+        "s26_objective",
+        "battle_disabled_confirm",
+        "s26_jia_dying",
+        "s26_cancel",
+        "s26_jia_help"
+      ]
+    },
+    {
+      "label": "第26关 · 第一次发动苦肉",
+      "tap": [
+        0.809375,
+        0.8907407407407407
+      ],
+      "settle": 0.35,
+      "timeout": 25,
+      "expect": [
+        "s26_objective",
+        "battle_idle",
+        "s26_kurou",
+        "s26_hand_1",
+        "s26_jia_dead"
+      ]
+    },
+    {
+      "label": "第26关 · 确认第一次苦肉",
+      "tap": "battle_active_confirm",
+      "settle": 0.85,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_active_confirm",
+        "s26_skill_prompt",
+        "s26_hand_1"
+      ]
+    },
+    {
+      "label": "第26关 · 第二次发动苦肉",
+      "tap": [
+        0.809375,
+        0.8907407407407407
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_idle",
+        "card_wine_diamond_9_ready",
+        "s26_kurou",
+        "s26_hand_3",
+        "s26_jia_dead"
+      ]
+    },
+    {
+      "label": "第26关 · 确认第二次苦肉",
+      "tap": "battle_active_confirm",
+      "settle": 0.93,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_active_confirm",
+        "s26_skill_prompt",
+        "s26_hand_3"
+      ]
+    },
+    {
+      "label": "第26关 · 确认已抬起的红桃3桃自救",
+      "tap": "battle_active_confirm",
+      "settle": 1.05,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_active_confirm",
+        "s26_self_dying",
+        "s26_peach_h3_raised",
+        "card_wine_diamond_9_ready"
+      ]
+    },
+    {
+      "label": "第26关 · 选择方块9酒",
+      "tap": "card_wine_diamond_9_ready",
+      "settle": 0.35,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_idle",
+        "card_wine_diamond_9_ready",
+        "card_duel_diamond_a_ready",
+        "s26_hand_4"
+      ]
+    },
+    {
+      "label": "第26关 · 确认饮用方块9酒",
+      "tap": "battle_active_confirm",
+      "settle": 0.85,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_active_confirm",
+        "card_wine_diamond_9_raised"
+      ]
+    },
+    {
+      "label": "第26关 · 选择方块6杀",
+      "tap": "card_slash_diamond_6_ready",
+      "settle": 0,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_idle",
+        "card_slash_diamond_6_ready",
+        "s26_hand_3",
+        "s26_jia_dead"
+      ]
+    },
+    {
+      "label": "第26关 · 指定左侧许褚",
+      "settle": 0,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_disabled_confirm",
+        "card_slash_diamond_6_raised",
+        "s26_xu_face"
+      ],
+      "seat": "left"
+    },
+    {
+      "label": "第26关 · 确认方块6杀用于许褚",
+      "tap": "battle_active_confirm",
+      "settle": 1.1,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "s26_xu_selected"
+      ]
+    },
+    {
+      "label": "第26关 · 许褚求2个桃时取消",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "settle": 1.55,
+      "timeout": 20,
+      "expect": [
+        "s26_objective",
+        "battle_disabled_confirm",
+        "s26_xu_dying",
+        "s26_cancel"
+      ]
+    },
+    {
+      "label": "第26关 · 选择方块A决斗",
+      "tap": "card_duel_diamond_a_ready",
+      "settle": 0.35,
+      "timeout": 25,
+      "expect": [
+        "s26_objective",
+        "battle_idle",
+        "card_duel_diamond_a_ready",
+        "s26_jia_dead",
+        "s26_xu_dead",
+        "s26_hand_2"
+      ]
+    },
+    {
+      "label": "第26关 · 确认决斗用于自动选中的曹操",
+      "tap": "battle_active_confirm",
+      "settle": 1.14,
+      "timeout": 12,
+      "expect": [
+        "s26_objective",
+        "battle_active_confirm",
+        "card_duel_diamond_a_raised",
+        "s26_cao_selected"
+      ]
+    },
+    {
+      "label": "第26关 · 曹操求1个桃时取消",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "settle": 0.85,
+      "timeout": 24,
+      "expect": [
+        "s26_objective",
+        "battle_disabled_confirm",
+        "s26_cao_dying",
+        "s26_cao_help",
+        "s26_cancel"
+      ]
+    }
+  ],
+  "table_size": 4
+}

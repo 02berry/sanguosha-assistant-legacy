@@ -1,0 +1,701 @@
+{
+  "stage": 75,
+  "title": "苍天已死",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1qJXsBcEgE/?p=5",
+  "locators": {
+    "g75_cancel_judgment": {
+      "region": [
+        0.6078125,
+        0.4601851851851852,
+        0.6921875,
+        0.5092592592592593
+      ],
+      "template": "ui/stage75/g75_cancel_judgment.png",
+      "max_distance": 0.085
+    },
+    "g75_chain_j_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7462962962962963,
+        0.15052083333333333,
+        0.8796296296296297
+      ],
+      "template": "ui/stage75/g75_chain_j_raised.png",
+      "max_distance": 0.104
+    },
+    "g75_chain_j_ready": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15052083333333333,
+        0.8953703703703704
+      ],
+      "template": "ui/stage75/g75_chain_j_ready.png",
+      "max_distance": 0.065
+    },
+    "g75_discard_active": {
+      "region": [
+        0.3958333333333333,
+        0.6324074074074074,
+        0.5395833333333333,
+        0.7194444444444444
+      ],
+      "template": "ui/stage75/g75_discard_active.png",
+      "max_distance": 0.075
+    },
+    "g75_discard_inactive": {
+      "region": [
+        0.3958333333333333,
+        0.6324074074074074,
+        0.5395833333333333,
+        0.7194444444444444
+      ],
+      "template": "ui/stage75/g75_discard_inactive.png",
+      "max_distance": 0.073
+    },
+    "g75_discussion_active": {
+      "region": [
+        0.4432291666666667,
+        0.5787037037037037,
+        0.5572916666666666,
+        0.6481481481481481
+      ],
+      "template": "ui/stage75/g75_discussion_active.png",
+      "max_distance": 0.025
+    },
+    "g75_discussion_disabled": {
+      "region": [
+        0.4432291666666667,
+        0.5787037037037037,
+        0.5572916666666666,
+        0.6481481481481481
+      ],
+      "template": "ui/stage75/g75_discussion_disabled.png",
+      "max_distance": 0.025
+    },
+    "g75_discussion_title": {
+      "region": [
+        0.4515625,
+        0.33611111111111114,
+        0.5583333333333333,
+        0.4009259259259259
+      ],
+      "template": "ui/stage75/g75_discussion_title.png",
+      "max_distance": 0.08
+    },
+    "g75_indulgence_title": {
+      "region": [
+        0.4265625,
+        0.08888888888888889,
+        0.5703125,
+        0.13055555555555556
+      ],
+      "template": "ui/stage75/g75_indulgence_title.png",
+      "max_distance": 0.08
+    },
+    "g75_lightning_title": {
+      "region": [
+        0.46458333333333335,
+        0.08888888888888889,
+        0.5526041666666667,
+        0.13425925925925927
+      ],
+      "template": "ui/stage75/g75_lightning_title.png",
+      "max_distance": 0.085
+    },
+    "g75_liu_defeated": {
+      "region": [
+        0.4557291666666667,
+        0.05,
+        0.5364583333333334,
+        0.31574074074074077
+      ],
+      "template": "ui/stage75/g75_liu_defeated.png",
+      "max_distance": 0.115
+    },
+    "g75_liu_dying": {
+      "region": [
+        0.4796875,
+        0.11944444444444445,
+        0.5130208333333334,
+        0.225
+      ],
+      "template": "ui/stage75/official_4151a7f71c8a32613d5afd7e.png",
+      "max_distance": 0.11,
+      "reference_capture": {
+        "run": "20261202_220941_d57f60",
+        "frame": "11_decline_liu_rescue.png"
+      }
+    },
+    "g75_native_club2_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7462962962962963,
+        0.15,
+        0.8796296296296297
+      ],
+      "template": "ui/stage75/g75_native_club2_slash_raised.png",
+      "max_distance": 0.065
+    },
+    "g75_native_original_club6": {
+      "region": [
+        0.5494791666666666,
+        0.18425925925925926,
+        0.6432291666666666,
+        0.28703703703703703
+      ],
+      "template": "ui/stage75/g75_native_original_club6.png",
+      "max_distance": 0.09
+    },
+    "g75_native_rescue_badge": {
+      "region": [
+        0.4765625,
+        0.1111111111111111,
+        0.5166666666666667,
+        0.19722222222222222
+      ],
+      "template": "ui/stage75/official_ad643279448127dbd0cefae6.png",
+      "max_distance": 0.079,
+      "reference_capture": {
+        "run": "20261202_220941_d57f60",
+        "frame": "11_decline_liu_rescue.png"
+      }
+    },
+    "g75_native_rescue_cancel": {
+      "region": [
+        0.6265625,
+        0.6296296296296297,
+        0.7276041666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage75/official_1a147b59d883dbd5c57293b9.png",
+      "max_distance": 0.079,
+      "reference_capture": {
+        "run": "20261202_220941_d57f60",
+        "frame": "11_decline_liu_rescue.png"
+      }
+    },
+    "g75_native_rescue_grey": {
+      "region": [
+        0.41458333333333336,
+        0.6240740740740741,
+        0.5223958333333333,
+        0.6851851851851852
+      ],
+      "template": "ui/stage75/official_fb51c74e515bc02ba92d221f.png",
+      "max_distance": 0.079,
+      "reference_capture": {
+        "run": "20261202_220941_d57f60",
+        "frame": "11_decline_liu_rescue.png"
+      }
+    },
+    "g75_native_second_lightning_title": {
+      "region": [
+        0.46458333333333335,
+        0.08888888888888889,
+        0.5427083333333333,
+        0.14814814814814814
+      ],
+      "template": "ui/stage75/g75_native_second_lightning_title.png",
+      "max_distance": 0.09
+    },
+    "g75_native_spade5_auto_raised": {
+      "hand_template": "ui/stage75/g75_native_spade5_auto_raised.png",
+      "hand_state": "auto_raised",
+      "slot_hint": 139,
+      "rank_distance": 0.064,
+      "face_distance": 0.068
+    },
+    "g75_native_spade5_ready": {
+      "hand_template": "ui/stage75/g75_native_spade5_ready.png",
+      "hand_state": "ready",
+      "slot_hint": 139,
+      "rank_distance": 0.064,
+      "face_distance": 0.068
+    },
+    "g75_original_slash_six": {
+      "region": [
+        0.546875,
+        0.18055555555555555,
+        0.615625,
+        0.2601851851851852
+      ],
+      "template": "ui/stage75/g75_original_slash_six.png",
+      "max_distance": 0.065
+    },
+    "g75_original_wine_three": {
+      "region": [
+        0.546875,
+        0.18055555555555555,
+        0.615625,
+        0.2601851851851852
+      ],
+      "template": "ui/stage75/g75_original_wine_three.png",
+      "max_distance": 0.065
+    },
+    "g75_raised_slot_1_of_1": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g75_raised_slot_1_of_2": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g75_raised_slot_1_of_4": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 4
+      }
+    },
+    "g75_raised_slot_2_of_4": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g75_raised_slot_4_of_4": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g75_rescue_cancel": {
+      "region": [
+        0.6125,
+        0.6296296296296297,
+        0.7432291666666667,
+        0.7083333333333334
+      ],
+      "template": "ui/stage75/g75_rescue_cancel.png",
+      "max_distance": 0.085
+    },
+    "g75_rescue_disabled_confirm": {
+      "region": [
+        0.3953125,
+        0.6296296296296297,
+        0.5390625,
+        0.7129629629629629
+      ],
+      "template": "ui/stage75/official_68f7e83499eeb47295c5919d.png",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261202_220941_d57f60",
+        "frame": "11_decline_liu_rescue.png"
+      }
+    },
+    "g75_retrial_green": {
+      "region": [
+        0.4432291666666667,
+        0.45092592592592595,
+        0.5557291666666667,
+        0.5166666666666667
+      ],
+      "template": "ui/stage75/g75_retrial_green.png",
+      "max_distance": 0.029
+    },
+    "g75_retrial_inactive": {
+      "region": [
+        0.4432291666666667,
+        0.45092592592592595,
+        0.5557291666666667,
+        0.5166666666666667
+      ],
+      "template": "ui/stage75/g75_retrial_inactive.png",
+      "max_distance": 0.029
+    },
+    "g75_retrial_liu_active": {
+      "region": [
+        0.4432291666666667,
+        0.45092592592592595,
+        0.5557291666666667,
+        0.5166666666666667
+      ],
+      "template": "ui/stage75/g75_retrial_liu_active.png",
+      "max_distance": 0.106
+    },
+    "g75_slash_two_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7453703703703703,
+        0.15,
+        0.8787037037037037
+      ],
+      "template": "ui/stage75/g75_slash_two_raised.png",
+      "max_distance": 0.027
+    },
+    "g75_slash_two_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7620370370370371,
+        0.15,
+        0.8953703703703704
+      ],
+      "template": "ui/stage75/g75_slash_two_ready.png",
+      "max_distance": 0.065
+    },
+    "g75_thunder_five_raised": {
+      "region": [
+        0.36875,
+        0.7453703703703703,
+        0.44479166666666664,
+        0.8787037037037037
+      ],
+      "template": "ui/stage75/g75_thunder_five_raised.png",
+      "max_distance": 0.065
+    },
+    "g75_thunder_five_ready": {
+      "region": [
+        0.36875,
+        0.762962962962963,
+        0.44479166666666664,
+        0.8962962962962963
+      ],
+      "template": "ui/stage75/g75_thunder_five_ready.png",
+      "max_distance": 0.065
+    },
+    "g75_wine_nine_discussion_raised": {
+      "region": [
+        0.07447916666666667,
+        0.737037037037037,
+        0.15052083333333333,
+        0.8685185185185185
+      ],
+      "template": "ui/stage75/g75_wine_nine_discussion_raised.png",
+      "max_distance": 0.08
+    },
+    "g75_wine_nine_preserved": {
+      "region": [
+        0.2708333333333333,
+        0.762962962962963,
+        0.3458333333333333,
+        0.8962962962962963
+      ],
+      "template": "ui/stage75/g75_wine_nine_preserved.png",
+      "max_distance": 0.065
+    },
+    "g75_wine_nine_ready": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15052083333333333,
+        0.9055555555555556
+      ],
+      "template": "ui/stage75/g75_wine_nine_ready.png",
+      "max_distance": 0.09
+    },
+    "g75_wine_nine_retrial_raised": {
+      "region": [
+        0.07447916666666667,
+        0.737037037037037,
+        0.15052083333333333,
+        0.8685185185185185
+      ],
+      "template": "ui/stage75/g75_wine_nine_retrial_raised.png",
+      "max_distance": 0.083
+    },
+    "g75_wine_three_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7453703703703703,
+        0.24895833333333334,
+        0.8777777777777778
+      ],
+      "template": "ui/stage75/g75_wine_three_raised.png",
+      "max_distance": 0.065
+    },
+    "g75_wine_three_ready": {
+      "region": [
+        0.17291666666666666,
+        0.762962962962963,
+        0.24895833333333334,
+        0.8972222222222223
+      ],
+      "template": "ui/stage75/g75_wine_three_ready.png",
+      "max_distance": 0.065
+    }
+  },
+  "actions": [
+    {
+      "label": "张角闪电判定为黑桃3酒时，选择第一槽梅花2杀",
+      "timeout": 18,
+      "settle": 0.14,
+      "hand_slot": {
+        "count": 2,
+        "slot": 1
+      },
+      "expect": [
+        "g75_lightning_title",
+        "g75_original_wine_three",
+        "g75_retrial_inactive",
+        "g75_slash_two_ready"
+      ],
+      "skip_if": [
+        [
+          "judgment_countdown",
+          "g75_original_wine_three",
+          "g75_native_club2_slash_raised",
+          "judgment_upper_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "梅花2杀抬起后确认张角的鬼道改判",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.49947916666666664,
+        0.48333333333333334
+      ],
+      "expect": [
+        "judgment_countdown",
+        "g75_original_wine_three",
+        "judgment_upper_confirm",
+        "g75_raised_slot_1_of_2"
+      ],
+      "expect_any": [
+        [
+          "g75_lightning_title",
+          "g75_original_wine_three",
+          "g75_slash_two_raised",
+          "g75_retrial_green"
+        ],
+        [
+          "judgment_countdown",
+          "g75_original_wine_three",
+          "g75_native_club2_slash_raised",
+          "judgment_upper_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "仅在自己的乐不思蜀判定取消鬼道，跳过出牌",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": "g75_cancel_judgment",
+      "expect": [
+        "g75_indulgence_title",
+        "g75_retrial_inactive",
+        "g75_cancel_judgment"
+      ]
+    },
+    {
+      "label": "弃牌阶段抬起第二槽黑桃3酒，保留第三槽黑桃9酒",
+      "timeout": 18,
+      "settle": 0.14,
+      "hand_slot": {
+        "count": 4,
+        "slot": 2
+      },
+      "expect": [
+        "g75_discard_inactive",
+        "g75_wine_three_ready",
+        "g75_wine_nine_preserved"
+      ]
+    },
+    {
+      "label": "先核对黑桃3酒已抬起，再抬起第一槽黑桃J铁索连环",
+      "timeout": 18,
+      "settle": 0.14,
+      "hand_slot": {
+        "count": 4,
+        "slot": 1
+      },
+      "expect": [
+        "g75_wine_three_raised",
+        "g75_chain_j_ready",
+        "g75_wine_nine_preserved"
+      ]
+    },
+    {
+      "label": "核对前两牌后抬起第四槽黑桃5雷杀",
+      "timeout": 18,
+      "settle": 0.14,
+      "hand_slot": {
+        "count": 4,
+        "slot": 4
+      },
+      "expect": [
+        "battle_countdown",
+        "g75_discard_inactive",
+        "g75_raised_slot_1_of_4",
+        "g75_raised_slot_2_of_4"
+      ],
+      "expect_any": [
+        [
+          "g75_chain_j_raised",
+          "g75_wine_three_raised",
+          "g75_thunder_five_ready",
+          "g75_wine_nine_preserved"
+        ]
+      ]
+    },
+    {
+      "label": "三张指定牌抬起且黑桃9酒仍放平时点击弃牌",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": "g75_discard_active",
+      "expect": [
+        "battle_countdown",
+        "g75_discard_active",
+        "g75_raised_slot_1_of_4",
+        "g75_raised_slot_2_of_4",
+        "g75_raised_slot_4_of_4"
+      ],
+      "expect_any": [
+        [
+          "g75_discard_active",
+          "g75_chain_j_raised",
+          "g75_wine_three_raised",
+          "g75_thunder_five_raised",
+          "g75_wine_nine_preserved"
+        ]
+      ]
+    },
+    {
+      "label": "议事面板选择唯一手牌黑桃9酒",
+      "timeout": 18,
+      "settle": 0.14,
+      "hand_slot": {
+        "count": 1,
+        "slot": 1
+      },
+      "expect": [
+        "g75_discussion_title",
+        "g75_discussion_disabled",
+        "g75_wine_nine_ready"
+      ],
+      "skip_if": [
+        [
+          "g75_discussion_title",
+          "g75_wine_nine_discussion_raised",
+          "g75_discussion_active"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "仅在议事黑桃9酒已抬起时确认",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": "g75_discussion_active",
+      "expect": [
+        "g75_discussion_title",
+        "g75_discussion_active",
+        "g75_raised_slot_1_of_1"
+      ],
+      "expect_any": [
+        [
+          "g75_discussion_title",
+          "g75_wine_nine_discussion_raised",
+          "g75_discussion_active"
+        ]
+      ]
+    },
+    {
+      "label": "只在刘宏的闪电判定为梅花6雷杀时选黑桃9酒",
+      "timeout": 18,
+      "settle": 0.14,
+      "hand_slot": {
+        "count": 1,
+        "slot": 1
+      },
+      "expect": [
+        "g75_lightning_title",
+        "g75_original_slash_six",
+        "g75_retrial_inactive",
+        "g75_wine_nine_ready"
+      ],
+      "expect_any": [
+        [
+          "g75_native_second_lightning_title",
+          "g75_native_original_club6",
+          "g75_native_spade5_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g75_lightning_title",
+          "g75_original_slash_six",
+          "g75_wine_nine_retrial_raised",
+          "g75_retrial_liu_active"
+        ],
+        [
+          "judgment_countdown",
+          "g75_native_second_lightning_title",
+          "g75_native_original_club6",
+          "g75_native_spade5_auto_raised",
+          "judgment_upper_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "刘宏判定中仅确认已抬起的黑桃9酒，拒绝误选的青釭剑",
+      "timeout": 18,
+      "settle": 0.14,
+      "tap": [
+        0.49947916666666664,
+        0.48333333333333334
+      ],
+      "expect": [
+        "judgment_countdown",
+        "g75_original_slash_six",
+        "judgment_upper_confirm",
+        "g75_raised_slot_1_of_1"
+      ],
+      "expect_any": [
+        [
+          "g75_lightning_title",
+          "g75_original_slash_six",
+          "g75_wine_nine_retrial_raised",
+          "g75_retrial_liu_active"
+        ],
+        [
+          "judgment_countdown",
+          "g75_native_second_lightning_title",
+          "g75_native_original_club6",
+          "g75_native_spade5_auto_raised",
+          "judgment_upper_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "仅在刘宏濒死且没有可用桃酒时取消求桃",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6770833333333334,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g75_liu_dying",
+        "g75_rescue_disabled_confirm",
+        "g75_rescue_cancel"
+      ],
+      "expect_any": [
+        [
+          "g75_native_rescue_badge",
+          "g75_native_rescue_grey",
+          "g75_native_rescue_cancel"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g75_liu_defeated"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g75_native_spade5_auto_raised",
+    "g75_native_spade5_ready"
+  ]
+}

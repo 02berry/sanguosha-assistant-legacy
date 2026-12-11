@@ -1,0 +1,236 @@
+{
+  "stage": 219,
+  "source": "https://www.bilibili.com/video/BV1bQXYB3ENX/?p=9",
+  "stage_name": "对峙关中",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀所有反贼",
+  "player": "钟繇",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "observe",
+      "source_text": "等左侧曹操装备古锭刀、使用酒。两次出现可让曹操摸1张的佐定提示都确认，让曹操继续出牌。",
+      "source_seconds": [
+        0,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等左侧曹操装备古锭刀、使用酒",
+          "evidence": "等左侧曹操装备古锭刀、使用酒"
+        }
+      ],
+      "postcondition": "等左侧曹操装备古锭刀、使用酒",
+      "unresolved": [
+        {
+          "source_text": "两次出现可让曹操摸1张的佐定提示都确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "让曹操继续出牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "等曹操使用南蛮入侵。第三次佐定出现时选自己并确认，摸♦2闪。藤甲挡住南蛮。曹操对自己出杀时使用♦2闪。",
+      "source_seconds": [
+        6,
+        16
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等曹操使用南蛮入侵",
+          "evidence": "等曹操使用南蛮入侵"
+        },
+        {
+          "op": "select_target",
+          "value": "自己",
+          "evidence": "第三次佐定出现时选自己并确认",
+          "when": "第三次佐定"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "第三次佐定出现时选自己并确认",
+          "when": "第三次佐定"
+        }
+      ],
+      "postcondition": "等曹操使用南蛮入侵。摸♦2闪",
+      "unresolved": [
+        {
+          "source_text": "藤甲挡住南蛮",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "曹操对自己出杀时使用♦2闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "己方回合，用♦3顺手牵羊指定左侧曹操，拿走他装备区的♠A古锭刀。",
+      "source_seconds": [
+        15,
+        21
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♦3顺手牵羊指定左侧曹操",
+            "target": "左侧曹操"
+          },
+          "evidence": "用♦3顺手牵羊指定左侧曹操"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "拿走他装备区的♠A古锭刀",
+            "cards": [
+              "♠A古锭刀"
+            ],
+            "zone": "装备区"
+          },
+          "evidence": "拿走他装备区的♠A古锭刀"
+        }
+      ],
+      "postcondition": "己方回合"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "发动活墨，将自己装备区的♠2雌雄双股剑当酒用，保留♠2藤甲。随后装备♠A古锭刀。",
+      "source_seconds": [
+        19,
+        24
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "活墨",
+          "evidence": "发动活墨"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "instruction": "将自己装备区的♠2雌雄双股剑当酒用",
+            "candidate": "自己装备区的♠2雌雄双股剑",
+            "as": "酒用",
+            "cards": [
+              "♠2雌雄双股剑"
+            ]
+          },
+          "evidence": "将自己装备区的♠2雌雄双股剑当酒用"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "装备",
+            "instruction": "装备♠A古锭刀"
+          },
+          "evidence": "随后装备♠A古锭刀"
+        }
+      ],
+      "postcondition": "保留♠2藤甲"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用♠J铁索连环选正上韩遂和右侧SP马超，确认他们都进入连环。",
+      "source_seconds": [
+        23,
+        27
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环选正上韩遂和右侧SP马超",
+            "target": "正上韩遂和右侧SP马超"
+          },
+          "evidence": "用♠J铁索连环选正上韩遂和右侧SP马超"
+        },
+        {
+          "op": "confirm",
+          "value": "确认他们都进入连环",
+          "evidence": "确认他们都进入连环"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "再发动活墨，用自己装备区的♠2藤甲转火杀，指定正上韩遂。等火焰传导打死SP马超、韩遂剩1点，放弃SP马超的求桃。",
+      "source_seconds": [
+        26,
+        41
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "活墨",
+          "evidence": "再发动活墨"
+        },
+        {
+          "op": "select_target",
+          "value": "正上韩遂",
+          "evidence": "指定正上韩遂"
+        },
+        {
+          "op": "wait",
+          "value": "等火焰传导打死SP马超、韩遂剩1点",
+          "evidence": "等火焰传导打死SP马超、韩遂剩1点"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃SP马超的求桃",
+          "evidence": "放弃SP马超的求桃"
+        }
+      ],
+      "postcondition": "等火焰传导打死SP马超、韩遂剩1点",
+      "unresolved": [
+        {
+          "source_text": "用自己装备区的♠2藤甲转火杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 7,
+      "pattern": "cancel",
+      "source_text": "等击杀奖励入手，使用其中的♦A决斗指定正上韩遂，取消他的求桃直到胜利。",
+      "source_seconds": [
+        40,
+        53
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等击杀奖励入手",
+          "evidence": "等击杀奖励入手"
+        },
+        {
+          "op": "cancel",
+          "value": "取消他的求桃直到胜利",
+          "evidence": "取消他的求桃直到胜利"
+        }
+      ],
+      "postcondition": "等击杀奖励入手。使用其中的♦A决斗指定正上韩遂"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "stage": 275,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=75",
+  "stage_name": "荡尽敌寇",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀主公",
+  "player": "神太史慈",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "主公乐进回合开始弹出【破围】选择，按左侧「弃1张手牌对其造成1点伤害」，选择 ♦2【闪】确认。",
+      "source_seconds": [
+        6.6,
+        9.8
+      ],
+      "phase": "prepare",
+      "inputs": [
+        {
+          "op": "choose_option",
+          "value": {
+            "label": "弃1张手牌对其造成1点伤害",
+            "instruction": "按左侧「弃1张手牌对其造成1点伤害」"
+          },
+          "evidence": "按左侧「弃1张手牌对其造成1点伤害」",
+          "when": "主公乐进回合开始弹出【破围】选择"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦2【闪】"
+            ],
+            "instruction": "选择 ♦2【闪】"
+          },
+          "evidence": "选择 ♦2【闪】"
+        },
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "选择 ♦2【闪】确认"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 2,
+      "pattern": "cancel",
+      "source_text": "乐进向自己出杀时取消出闪。留住 ♦6【杀】，等待自己摸到 ♠5【青龙偃月刀】和 ♦8【杀】。",
+      "source_seconds": [
+        9.8,
+        13
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消出闪",
+          "evidence": "乐进向自己出杀时取消出闪",
+          "when": "乐进向自己出杀"
+        },
+        {
+          "op": "wait",
+          "value": "等待自己摸到 ♠5【青龙偃月刀】和 ♦8【杀】",
+          "evidence": "等待自己摸到 ♠5【青龙偃月刀】和 ♦8【杀】"
+        }
+      ],
+      "postcondition": "留住 ♦6【杀】。等待自己摸到 ♠5【青龙偃月刀】和 ♦8【杀】"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "装备 ♠5【青龙偃月刀】，先对上方乐进用 ♦8【杀】。被闪后在青龙偃月刀追杀提示中选 ♦6【杀】，确认向同一人出杀。",
+      "source_seconds": [
+        13.5,
+        19
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠5【青龙偃月刀】",
+            "intent": "装备",
+            "instruction": "装备 ♠5【青龙偃月刀】"
+          },
+          "evidence": "装备 ♠5【青龙偃月刀】"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦8【杀】",
+            "target": "上方乐进",
+            "instruction": "对上方乐进用 ♦8【杀】"
+          },
+          "evidence": "先对上方乐进用 ♦8【杀】"
+        },
+        {
+          "op": "confirm",
+          "value": "确认向同一人出杀",
+          "evidence": "确认向同一人出杀"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "被闪后在青龙偃月刀追杀提示中选 ♦6【杀】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "observe",
+      "source_text": "接连出现两次【神著】选择，每次都按右侧「摸3张牌，本回合不能出杀」。第一批摸到三张闪，第二批再摸一张闪和两张A决斗。",
+      "source_seconds": [
+        19,
+        23.6
+      ],
+      "inputs": [],
+      "postcondition": "第一批摸到三张闪。第二批再摸一张闪和两张A决斗",
+      "unresolved": [
+        {
+          "source_text": "接连出现两次【神著】选择",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "每次都按右侧「摸3张牌，本回合不能出杀」",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "先出 ♠A【决斗】，再出 ♦A【决斗】，连续指定上方空手的乐进。取消求桃，等待胜利。",
+      "source_seconds": [
+        23.6,
+        31
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A【决斗】",
+            "intent": "出",
+            "instruction": "出 ♠A【决斗】"
+          },
+          "evidence": "先出 ♠A【决斗】"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A【决斗】",
+            "intent": "出",
+            "instruction": "出 ♦A【决斗】"
+          },
+          "evidence": "再出 ♦A【决斗】"
+        },
+        {
+          "op": "select_target",
+          "value": "上方空手的乐进",
+          "evidence": "连续指定上方空手的乐进"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利"
+    }
+  ]
+}

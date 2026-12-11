@@ -1,0 +1,123 @@
+{
+  "stage": 227,
+  "source": "https://www.bilibili.com/video/BV1oqXvBbEys/?p=7",
+  "stage_name": "规训幼主",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "朱治",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "先装备手里的♥K爪黄飞电，再发动安国指定正上反贼孙权。",
+      "source_seconds": [
+        2,
+        5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥K爪黄飞电",
+            "intent": "装备",
+            "instruction": "装备手里的♥K爪黄飞电"
+          },
+          "evidence": "先装备手里的♥K爪黄飞电"
+        },
+        {
+          "op": "activate_skill",
+          "value": "安国",
+          "evidence": "再发动安国指定正上反贼孙权"
+        },
+        {
+          "op": "select_target",
+          "value": "正上反贼孙权",
+          "evidence": "指定正上反贼孙权"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 2,
+      "pattern": "observe",
+      "source_text": "安国装备选择窗点击右侧♥5赤兔，让孙权收回赤兔并保留♦A诸葛连弩。自己摸到♦6杀。",
+      "source_seconds": [
+        4,
+        8
+      ],
+      "inputs": [],
+      "postcondition": "自己摸到♦6杀",
+      "unresolved": [
+        {
+          "source_text": "安国装备选择窗点击右侧♥5赤兔",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "让孙权收回赤兔并保留♦A诸葛连弩",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "用新摸到的♦6杀指定孙权。接着用♦A决斗再次指定孙权。",
+      "source_seconds": [
+        7,
+        12
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用新摸到的♦6杀指定孙权",
+            "target": "孙权"
+          },
+          "evidence": "用新摸到的♦6杀指定孙权"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗再次指定孙权",
+            "target": "孙权"
+          },
+          "evidence": "接着用♦A决斗再次指定孙权"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 4,
+      "pattern": "cancel",
+      "source_text": "等决斗结束，放弃孙权的濒死救援，等待通关。",
+      "source_seconds": [
+        11,
+        19
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等决斗结束",
+          "evidence": "等决斗结束"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃孙权的濒死救援",
+          "evidence": "放弃孙权的濒死救援"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等决斗结束。等待通关"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "stage": 251,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=51",
+  "stage_name": "攻心为上",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "神吕蒙",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "摸牌阶段确认发动【涉猎】，取♦5贯石斧、♠3顺手牵羊和♣2杀。令♣3过河拆桥和♦A决斗按实录顺序留在牌堆顶。",
+      "source_seconds": [
+        4.8,
+        8.4
+      ],
+      "phase": "draw",
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认发动【涉猎】",
+          "evidence": "摸牌阶段确认发动【涉猎】",
+          "when": "摸牌阶段"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "取♦5贯石斧、♠3顺手牵羊和♣2杀",
+            "cards": [
+              "♦5贯石斧",
+              "♠3顺手牵羊",
+              "♣2杀"
+            ]
+          },
+          "evidence": "取♦5贯石斧、♠3顺手牵羊和♣2杀"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "令♣3过河拆桥和♦A决斗按实录顺序留在牌堆顶",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "drag",
+      "source_text": "对上方关羽发动【攻心】，把♥A无懈可击拖到牌堆顶栏后确认。",
+      "source_seconds": [
+        8.8,
+        11.6
+      ],
+      "inputs": [
+        {
+          "op": "drag",
+          "value": "把♥A无懈可击拖到牌堆顶栏后确认",
+          "evidence": "把♥A无懈可击拖到牌堆顶栏后确认"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "对上方关羽发动【攻心】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "对关羽用♠3顺手牵羊。在手牌、装备选择中取其♦9酒。",
+      "source_seconds": [
+        12,
+        14.5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠3顺手牵羊",
+            "target": "关羽",
+            "instruction": "对关羽用♠3顺手牵羊"
+          },
+          "evidence": "对关羽用♠3顺手牵羊"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "在手牌、装备选择中取其♦9酒",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "装备♦5贯石斧，喝♦9酒，再向关羽使用♣2杀。",
+      "source_seconds": [
+        14.5,
+        16.5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦5贯石斧",
+            "intent": "装备",
+            "instruction": "装备♦5贯石斧"
+          },
+          "evidence": "装备♦5贯石斧"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "喝",
+            "instruction": "喝♦9酒"
+          },
+          "evidence": "喝♦9酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣2杀",
+            "target": "关羽",
+            "instruction": "向关羽使用♣2杀"
+          },
+          "evidence": "再向关羽使用♣2杀"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "等关羽出♥2闪，确认发动贯石斧并弃自己的♦3闪、♦2闪。等酒杀补中并出现通关。",
+      "source_seconds": [
+        16.6,
+        20.4
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等关羽出♥2闪",
+          "evidence": "等关羽出♥2闪"
+        },
+        {
+          "op": "confirm",
+          "value": "确认发动贯石斧",
+          "evidence": "确认发动贯石斧并弃自己的♦3闪、♦2闪"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃自己的♦3闪、♦2闪",
+            "cards": [
+              "♦3闪",
+              "♦2闪"
+            ]
+          },
+          "evidence": "确认发动贯石斧并弃自己的♦3闪、♦2闪"
+        },
+        {
+          "op": "wait",
+          "value": "等酒杀补中并出现通关",
+          "evidence": "等酒杀补中并出现通关"
+        }
+      ],
+      "postcondition": "等关羽出♥2闪。等酒杀补中并出现通关"
+    }
+  ]
+}

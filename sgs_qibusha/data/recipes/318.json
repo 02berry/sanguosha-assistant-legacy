@@ -1,0 +1,519 @@
+{
+  "stage": 318,
+  "title": "先登首功",
+  "source": "https://www.bilibili.com/video/BV1voKc6yE7V/?p=1",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g318_bow_h5": {
+      "region": [
+        0.2703125,
+        0.7638888888888888,
+        0.3640625,
+        0.8324074074074074
+      ],
+      "template": "ui/stage318/g318_bow_h5_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g318_bow_h5_up": {
+      "region": [
+        0.27291666666666664,
+        0.7481481481481481,
+        0.35260416666666666,
+        0.8203703703703704
+      ],
+      "template": "ui/stage318/bow_h5_up.png",
+      "max_distance": 0.055
+    },
+    "g318_bow_use_prompt": {
+      "region": [
+        0.321875,
+        0.7185185185185186,
+        0.509375,
+        0.7435185185185185
+      ],
+      "template": "ui/stage318/bow_use_prompt.png",
+      "max_distance": 0.078
+    },
+    "g318_dead_lord": {
+      "region": [
+        0.4661458333333333,
+        0.041666666666666664,
+        0.5625,
+        0.30833333333333335
+      ],
+      "template": "ui/stage318/dead_lord.png",
+      "max_distance": 0.08
+    },
+    "g318_jink_d2": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage318/official_2a79ab1b4bb38ff1362b74a0.png",
+      "max_distance": 0.083,
+      "reference_capture": {
+        "run": "20261204_014631_3781bf",
+        "frame": "stage_318_before_step_11.png"
+      }
+    },
+    "g318_jink_d2_dark": {
+      "region": [
+        0.07708333333333334,
+        0.7666666666666667,
+        0.14375,
+        0.8435185185185186
+      ],
+      "template": "ui/stage318/official_f425f3ee06ceb0a670f46a00.png",
+      "max_distance": 0.048,
+      "reference_capture": {
+        "run": "20261204_014631_3781bf",
+        "frame": "stage_318_before_step_10.png"
+      }
+    },
+    "g318_jink_d2_second_dark": {
+      "region": [
+        0.178125,
+        0.7648148148148148,
+        0.22708333333333333,
+        0.8416666666666667
+      ],
+      "template": "ui/stage318/jink_d2_second_dark.png",
+      "max_distance": 0.05
+    },
+    "g318_jink_d2_up": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage17/s17_dodge_diamond_2_label.png",
+      "max_distance": 0.083
+    },
+    "g318_kirin_offer": {
+      "region": [
+        0.29739583333333336,
+        0.7166666666666667,
+        0.48489583333333336,
+        0.7481481481481481
+      ],
+      "template": "ui/stage318/kirin_offer.png",
+      "max_distance": 0.08
+    },
+    "g318_kirin_panel": {
+      "region": [
+        0.44635416666666666,
+        0.2564814814814815,
+        0.553125,
+        0.30648148148148147
+      ],
+      "template": "ui/stage318/official_ff0aaada752a05bedcbfb84d.png",
+      "max_distance": 0.097,
+      "reference_capture": {
+        "run": "20261204_014631_3781bf",
+        "frame": "stage_318_before_step_09.png"
+      }
+    },
+    "g318_quyi_dying_prompt": {
+      "region": [
+        0.365625,
+        0.7101851851851851,
+        0.621875,
+        0.7481481481481481
+      ],
+      "template": "ui/stage318/official_82ea7d6a09fe4c934525122b.png",
+      "max_distance": 0.086,
+      "reference_capture": {
+        "run": "20261204_014631_3781bf",
+        "frame": "stage_318_before_step_13.png"
+      }
+    },
+    "g318_quyi_selected": {
+      "region": [
+        0.43125,
+        0.2851851851851852,
+        0.565625,
+        0.3351851851851852
+      ],
+      "template": "ui/stage318/quyi_selected.png",
+      "max_distance": 0.095
+    },
+    "g318_red_hare_on_panel": {
+      "region": [
+        0.5317708333333333,
+        0.3537037037037037,
+        0.6067708333333334,
+        0.475
+      ],
+      "template": "ui/stage318/official_99ae2e9e305d633c5ab32bc4.png",
+      "max_distance": 0.077,
+      "reference_capture": {
+        "run": "20261204_014631_3781bf",
+        "frame": "stage_318_before_step_09.png"
+      }
+    },
+    "g318_native_wine_ready": {
+      "hand_template": "ui/hand/card_wine_diamond_9.png",
+      "hand_state": "ready"
+    },
+    "g318_native_wine_selected": {
+      "hand_template": "ui/hand/card_wine_diamond_9.png",
+      "hand_state": "auto_raised"
+    },
+    "g318_native_1_2_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g318_native_1_2_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g318_slash_d6": {
+      "region": [
+        0.07395833333333333,
+        0.7648148148148148,
+        0.15260416666666668,
+        0.8407407407407408
+      ],
+      "template": "ui/stage318/official_a17c7167a4e7e3cede8b6e12.png",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261204_014631_3781bf",
+        "frame": "stage_318_before_step_05.png"
+      }
+    },
+    "g318_slash_d6_up": {
+      "region": [
+        0.07395833333333333,
+        0.7490740740740741,
+        0.15260416666666668,
+        0.825
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.088
+    },
+    "g318_wine_d9": {
+      "region": [
+        0.17239583333333333,
+        0.762962962962963,
+        0.25104166666666666,
+        0.8388888888888889
+      ],
+      "template": "ui/stage318/official_344d81e76d7b4885debbd07c.png",
+      "max_distance": 0.087,
+      "reference_capture": {
+        "run": "20261204_014631_3781bf",
+        "frame": "stage_318_before_step_03.png"
+      }
+    },
+    "g318_wine_d9_up": {
+      "region": [
+        0.17239583333333333,
+        0.7490740740740741,
+        0.25104166666666666,
+        0.825
+      ],
+      "template": "ui/stage318/official_de1bc9c46c4e8c3338554505.png",
+      "max_distance": 0.087,
+      "reference_capture": {
+        "run": "20261204_014631_3781bf",
+        "frame": "stage_318_before_step_04.png"
+      }
+    },
+    "g318_wine_use_prompt": {
+      "region": [
+        0.25416666666666665,
+        0.7166666666666667,
+        0.42083333333333334,
+        0.7435185185185185
+      ],
+      "template": "ui/stage318/wine_use_prompt.png",
+      "max_distance": 0.085
+    },
+    "g318_xiaoguo_prompt": {
+      "region": [
+        0.4239583333333333,
+        0.7148148148148148,
+        0.5739583333333333,
+        0.7481481481481481
+      ],
+      "template": "ui/stage318/xiaoguo_prompt.png",
+      "max_distance": 0.085
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready",
+    "g318_native_wine_ready",
+    "g318_native_wine_selected"
+  ],
+  "actions": [
+    {
+      "label": "选择第三槽红桃5麒麟弓",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g318_bow_h5",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g318_bow_h5"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g318_bow_h5"
+        ]
+      ]
+    },
+    {
+      "label": "确定装备麒麟弓",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g318_bow_h5_up",
+        "g318_bow_use_prompt"
+      ]
+    },
+    {
+      "label": "核对方块9与牌名后选择酒",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g318_native_wine_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g318_native_wine_ready",
+        "g318_wine_d9"
+      ]
+    },
+    {
+      "label": "确定饮用方块9酒",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g318_native_wine_selected",
+        "g318_wine_d9_up",
+        "g318_wine_use_prompt"
+      ]
+    },
+    {
+      "label": "1/2选择方块6杀",
+      "timeout": 16,
+      "settle": 0.08,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g318_native_1_2_ready",
+        "g318_slash_d6",
+        "g318_jink_d2_second_dark"
+      ]
+    },
+    {
+      "label": "灰键时指定唯一目标麹义",
+      "timeout": 16,
+      "settle": 0,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_cancel_button",
+        "g318_native_1_2_selected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g318_native_1_2_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对已选麹义并确定出杀",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g318_native_1_2_selected",
+        "g318_slash_d6_up",
+        "g318_quyi_selected"
+      ]
+    },
+    {
+      "label": "麒麟弓询问时确定发动",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g318_kirin_offer"
+      ],
+      "skip_if": [
+        [
+          "g318_kirin_panel",
+          "g318_red_hare_on_panel"
+        ],
+        [
+          "battle_idle",
+          "g318_jink_d2_dark"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "skill": "麒麟弓",
+      "take": [
+        {
+          "label": "点击装备马面板红桃5赤兔并弃置",
+          "target": "麹义",
+          "card": "红桃5赤兔",
+          "picker_slot": {
+            "area": "kirin_mount",
+            "slot": "minus_one"
+          },
+          "timeout": 16,
+          "auxiliary": [
+            "g318_kirin_panel",
+            "g318_red_hare_on_panel"
+          ],
+          "skip_if": [
+            "battle_idle",
+            "g318_jink_d2_dark"
+          ],
+          "prefer_skip": true
+        }
+      ]
+    },
+    {
+      "label": "核对仅余一张方块2闪，结束出牌",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g318_jink_d2_dark"
+      ]
+    },
+    {
+      "label": "在骁果询问中选择首槽方块2闪",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": "g318_jink_d2",
+      "expect": [
+        "battle_disabled_confirm",
+        "g318_xiaoguo_prompt",
+        "g318_jink_d2"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g318_xiaoguo_prompt",
+          "g318_jink_d2_up"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对骁果与方块2闪后确定弃牌",
+      "timeout": 16,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g318_xiaoguo_prompt",
+        "g318_jink_d2_up"
+      ]
+    },
+    {
+      "label": "取消麹义的濒死求桃",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g318_quyi_dying_prompt",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g318_dead_lord"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "stage": 303,
+  "title": "战守长沙",
+  "source": "https://www.bilibili.com/video/BV1fZKt6ZETd/?p=1",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g303_choose_fire_target": {
+      "region": [
+        0.3411458333333333,
+        0.7175925925925926,
+        0.6614583333333334,
+        0.7388888888888889
+      ],
+      "template": "ui/stage303/g303_choose_fire_target.png",
+      "max_distance": 0.11
+    },
+    "g303_discard_diamond_prompt": {
+      "region": [
+        0.3484375,
+        0.7194444444444444,
+        0.634375,
+        0.7398148148148148
+      ],
+      "template": "ui/stage303/g303_discard_diamond_prompt.png",
+      "max_distance": 0.095
+    },
+    "g303_dying_cancel": {
+      "region": [
+        0.6291666666666667,
+        0.6370370370370371,
+        0.7239583333333334,
+        0.6814814814814815
+      ],
+      "template": "ui/stage303/g303_dying_cancel.png",
+      "max_distance": 0.13
+    },
+    "g303_fire_raised": {
+      "region": [
+        0.17604166666666668,
+        0.7425925925925926,
+        0.26197916666666665,
+        0.8055555555555556
+      ],
+      "template": "ui/stage303/g303_fire_raised.png",
+      "max_distance": 0.075
+    },
+    "g303_fire_ready": {
+      "region": [
+        0.17604166666666668,
+        0.7601851851851852,
+        0.26197916666666665,
+        0.8379629629629629
+      ],
+      "template": "ui/stage303/g303_fire_ready.png",
+      "max_distance": 0.082
+    },
+    "g303_guan_yu_dying": {
+      "region": [
+        0.3421875,
+        0.7175925925925926,
+        0.55625,
+        0.7407407407407407
+      ],
+      "template": "ui/stage303/g303_guan_yu_dying.png",
+      "max_distance": 0.1
+    },
+    "g303_guan_yu_selected": {
+      "region": [
+        0.4630208333333333,
+        0.33425925925925926,
+        0.5442708333333334,
+        0.35185185185185186
+      ],
+      "template": "ui/stage303/g303_guan_yu_selected.png",
+      "max_distance": 0.09
+    },
+    "g303_liegong_prompt": {
+      "region": [
+        0.43802083333333336,
+        0.7166666666666667,
+        0.525,
+        0.7351851851851852
+      ],
+      "template": "ui/stage303/g303_liegong_prompt.png",
+      "max_distance": 0.105
+    },
+    "g303_own_not_selected": {
+      "region": [
+        0.8645833333333334,
+        0.6916666666666667,
+        0.8890625,
+        0.8379629629629629
+      ],
+      "template": "ui/stage303/g303_own_not_selected_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g303_own_selected": {
+      "region": [
+        0.884375,
+        0.975925925925926,
+        0.9828125,
+        0.9907407407407407
+      ],
+      "template": "ui/stage303/g303_own_selected.png",
+      "max_distance": 0.06
+    },
+    "g303_peach_raised": {
+      "region": [
+        0.075,
+        0.737037037037037,
+        0.15989583333333332,
+        0.7833333333333333
+      ],
+      "template": "ui/stage303/g303_peach_raised.png",
+      "max_distance": 0.078
+    },
+    "g303_peach_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7592592592592593,
+        0.16302083333333334,
+        0.8398148148148148
+      ],
+      "template": "ui/stage303/g303_peach_ready.png",
+      "max_distance": 0.075
+    },
+    "g303_show_hand_prompt": {
+      "region": [
+        0.3723958333333333,
+        0.7175925925925926,
+        0.6875,
+        0.7416666666666667
+      ],
+      "template": "ui/stage303/g303_show_hand_prompt.png",
+      "max_distance": 0.095
+    },
+    "g303_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7361111111111112,
+        0.159375,
+        0.7861111111111111
+      ],
+      "template": "ui/stage303/g303_slash_raised.png",
+      "max_distance": 0.08
+    },
+    "g303_slash_ready": {
+      "region": [
+        0.075,
+        0.7583333333333333,
+        0.16145833333333334,
+        0.8379629629629629
+      ],
+      "template": "ui/stage303/g303_slash_ready.png",
+      "max_distance": 0.08
+    },
+    "g303_victory": {
+      "region": [
+        0.40208333333333335,
+        0.15648148148148147,
+        0.5984375,
+        0.32685185185185184
+      ],
+      "template": "ui/stage303/g303_victory.png",
+      "max_distance": 0.1
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择第二槽红桃2火攻",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g303_fire_ready",
+      "expect": [
+        "g303_fire_ready",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "点右下界黄忠自己",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.9375,
+        0.8138888888888889
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g303_fire_raised",
+        "g303_choose_fire_target",
+        "g303_own_not_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g303_fire_raised",
+          "g303_choose_fire_target",
+          "g303_own_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "自身橙框出现后确认火攻",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g303_fire_raised",
+        "g303_choose_fire_target",
+        "g303_own_selected"
+      ]
+    },
+    {
+      "label": "火攻展示提示下选第一槽方块Q桃",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g303_peach_ready",
+      "expect": [
+        "g303_peach_ready",
+        "battle_disabled_confirm",
+        "g303_show_hand_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g303_show_hand_prompt",
+          "g303_peach_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认展示方块Q桃",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g303_show_hand_prompt",
+        "g303_peach_raised"
+      ]
+    },
+    {
+      "label": "同花色弃牌提示下选方块Q桃",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g303_peach_ready",
+      "expect": [
+        "g303_peach_ready",
+        "battle_disabled_confirm",
+        "g303_discard_diamond_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g303_discard_diamond_prompt",
+          "g303_peach_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃置方块Q桃造成火伤",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g303_discard_diamond_prompt",
+        "g303_peach_raised"
+      ]
+    },
+    {
+      "label": "选择第一槽方块6杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g303_slash_ready",
+      "expect": [
+        "g303_slash_ready",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "核对唯一目标正上界关羽已选中后出杀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g303_slash_raised",
+        "g303_guan_yu_selected"
+      ]
+    },
+    {
+      "label": "烈弓询问保留时确认",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g303_liegong_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g303_guan_yu_dying"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "界关羽濒死时取消救援",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": "g303_dying_cancel",
+      "expect": [
+        "g303_dying_cancel",
+        "battle_disabled_confirm",
+        "g303_guan_yu_dying"
+      ],
+      "skip_if": [
+        [
+          "g303_victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

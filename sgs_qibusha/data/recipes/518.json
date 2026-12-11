@@ -1,0 +1,310 @@
+{
+  "stage": 518,
+  "title": "英魂佑吴",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=118",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g518_d6_slash_auto_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7342592592592593,
+        0.16510416666666666,
+        0.799074074074074
+      ],
+      "template": "ui/stage518/g518_d6_slash_auto_raised.png",
+      "max_distance": 0.061
+    },
+    "g518_d6_slash_held": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16510416666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage518/g518_d6_slash_held.png",
+      "max_distance": 0.061
+    },
+    "g518_d6_slash_response_prompt": {
+      "region": [
+        0.3578125,
+        0.7138888888888889,
+        0.6447916666666667,
+        0.75
+      ],
+      "template": "ui/stage518/g518_d6_slash_response_prompt.png",
+      "max_distance": 0.074
+    },
+    "g518_dA_duel_on_table_against_zhugeliang": {
+      "region": [
+        0.4192708333333333,
+        0.39351851851851855,
+        0.503125,
+        0.4685185185185185
+      ],
+      "template": "ui/stage518/g518_dA_duel_on_table_against_zhugeliang.png",
+      "max_distance": 0.077
+    },
+    "g518_dA_duel_raised": {
+      "region": [
+        0.17864583333333334,
+        0.737037037037037,
+        0.26927083333333335,
+        0.8018518518518518
+      ],
+      "template": "ui/stage518/g518_dA_duel_raised.png",
+      "max_distance": 0.061
+    },
+    "g518_dA_duel_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.26927083333333335,
+        0.8231481481481482
+      ],
+      "template": "ui/stage518/g518_dA_duel_ready.png",
+      "max_distance": 0.061
+    },
+    "g518_duel_target_prompt": {
+      "region": [
+        0.21875,
+        0.7138888888888889,
+        0.38125,
+        0.7472222222222222
+      ],
+      "template": "ui/stage518/g518_duel_target_prompt.png",
+      "max_distance": 0.075
+    },
+    "g518_duel_zhugeliang_selected": {
+      "region": [
+        0.4296875,
+        0.2759259259259259,
+        0.571875,
+        0.35648148148148145
+      ],
+      "template": "ui/stage518/g518_duel_zhugeliang_selected.png",
+      "max_distance": 0.08
+    },
+    "g518_yinghun_draw_one_discard_two": {
+      "region": [
+        0.5265625,
+        0.6175925925925926,
+        0.6510416666666666,
+        0.6796296296296296
+      ],
+      "template": "ui/stage518/g518_yinghun_draw_one_discard_two.png",
+      "max_distance": 0.073
+    },
+    "g518_yinghun_draw_two_discard_one": {
+      "region": [
+        0.35208333333333336,
+        0.6175925925925926,
+        0.4708333333333333,
+        0.6796296296296296
+      ],
+      "template": "ui/stage518/g518_yinghun_draw_two_discard_one.png",
+      "max_distance": 0.073
+    },
+    "g518_yinghun_prompt": {
+      "region": [
+        0.17916666666666667,
+        0.7138888888888889,
+        0.64375,
+        0.7472222222222222
+      ],
+      "template": "ui/stage518/g518_yinghun_prompt.png",
+      "max_distance": 0.08
+    },
+    "g518_yinghun_prompt_step2_0231": {
+      "region": [
+        0.18072916666666666,
+        0.7175925925925926,
+        0.7942708333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage518/g518_yinghun_prompt_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g518_yinghun_zhugeliang_selected": {
+      "region": [
+        0.43125,
+        0.2657407407407407,
+        0.5734375,
+        0.3592592592592593
+      ],
+      "template": "ui/stage518/g518_yinghun_zhugeliang_selected.png",
+      "max_distance": 0.079
+    },
+    "g518_zhugeliang_dead": {
+      "region": [
+        0.46458333333333335,
+        0.06481481481481481,
+        0.5557291666666667,
+        0.3074074074074074
+      ],
+      "template": "ui/stage518/g518_zhugeliang_dead.png",
+      "max_distance": 0.11
+    },
+    "g518_zhugeliang_dying_prompt": {
+      "region": [
+        0.3546875,
+        0.7138888888888889,
+        0.6463541666666667,
+        0.75
+      ],
+      "template": "ui/stage518/g518_zhugeliang_dying_prompt.png",
+      "max_distance": 0.077
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "英魂已自动指定唯一反贼诸葛亮，点确定",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g518_yinghun_prompt",
+        "g518_yinghun_zhugeliang_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g518_yinghun_prompt_step2_0231",
+          "g518_yinghun_zhugeliang_selected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g518_yinghun_draw_two_discard_one",
+          "g518_yinghun_draw_one_discard_two"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选左侧「摸2弃1」，保留诸葛亮手里的黑桃4杀",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.41041666666666665,
+        0.6509259259259259
+      ],
+      "expect": [
+        "g518_yinghun_draw_two_discard_one",
+        "g518_yinghun_draw_one_discard_two"
+      ]
+    },
+    {
+      "label": "选择第二槽方块A决斗",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.21770833333333334,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g518_dA_duel_ready",
+        "g518_d6_slash_held"
+      ]
+    },
+    {
+      "label": "确认决斗目标为自动选中的诸葛亮",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g518_duel_zhugeliang_selected",
+        "g518_duel_target_prompt",
+        "g518_dA_duel_raised"
+      ]
+    },
+    {
+      "label": "确认决斗响应已自动抬起的方块6杀",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g518_d6_slash_response_prompt",
+        "g518_d6_slash_auto_raised"
+      ]
+    },
+    {
+      "label": "取消诸葛亮濒死求桃",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g518_zhugeliang_dying_prompt",
+        "g518_dA_duel_on_table_against_zhugeliang"
+      ],
+      "skip_if": [
+        [
+          "g518_zhugeliang_dead"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

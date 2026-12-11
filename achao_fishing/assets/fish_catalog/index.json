@@ -1,0 +1,986 @@
+{
+  "version": 1,
+  "source_sha256": {
+    "fish_fish.lua": "e13e8bddddf98bbb8993beb5593a1bd3fde23cf9ff55bbd0e2b4906d6b468618",
+    "fish_book.lua": "2ab3cec4993fefd20ef6972ea67877dd81f2d2e499ee4f992f581fbf1ea82b2a",
+    "fish_place.lua": "b6a11b9dedae22bb7a48b30698caad37872ef8359df83e307b4dc7387f2506e6",
+    "fish_proficiency.lua": "2bda8dfc0d9f7fa6071da66023846bc1a47956b697adb6cfe0b724ffc93fbc80"
+  },
+  "ponds": {
+    "山间小湖": {
+      "place_id": 1,
+      "fish_ids": [
+        1,
+        2,
+        4,
+        8,
+        9
+      ]
+    },
+    "富春江畔": {
+      "place_id": 2,
+      "fish_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12
+      ]
+    },
+    "云梦泽": {
+      "place_id": 3,
+      "fish_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    "巨野泽": {
+      "place_id": 4,
+      "fish_ids": [
+        28,
+        29,
+        30,
+        4,
+        5,
+        6,
+        7,
+        26,
+        27,
+        31,
+        32,
+        10,
+        11,
+        25,
+        13,
+        14,
+        33,
+        24,
+        36,
+        35,
+        34,
+        23,
+        38,
+        39,
+        40,
+        22
+      ]
+    },
+    "大陆泽": {
+      "place_id": 5,
+      "fish_ids": [
+        57,
+        59,
+        28,
+        29,
+        30,
+        6,
+        7,
+        26,
+        27,
+        54,
+        56,
+        31,
+        32,
+        25,
+        50,
+        52,
+        33,
+        24,
+        37,
+        49,
+        35,
+        34,
+        44,
+        42,
+        38,
+        39
+      ]
+    },
+    "雷夏泽": {
+      "place_id": 6,
+      "fish_ids": [
+        60,
+        58,
+        57,
+        59,
+        28,
+        29,
+        30,
+        6,
+        7,
+        55,
+        53,
+        54,
+        56,
+        31,
+        51,
+        50,
+        52,
+        33,
+        47,
+        48,
+        37,
+        49,
+        41,
+        43,
+        45,
+        46
+      ]
+    },
+    "屯田钓台": {
+      "place_id": 201,
+      "fish_ids": [
+        28,
+        59,
+        60,
+        30,
+        5,
+        6,
+        7,
+        79,
+        27,
+        31,
+        32,
+        76,
+        11,
+        25,
+        14,
+        13,
+        73,
+        33,
+        70,
+        36,
+        17,
+        23,
+        44,
+        22,
+        20,
+        61
+      ]
+    }
+  },
+  "species": {
+    "1": {
+      "fish_id": 1,
+      "name": "草鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "山间小湖",
+        "云梦泽"
+      ],
+      "aliases": [
+        {
+          "fish_id": 21,
+          "name": "新手教学鱼",
+          "quality_id": 1,
+          "quality": "普通",
+          "ponds": []
+        }
+      ]
+    },
+    "2": {
+      "fish_id": 2,
+      "name": "鲫鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "山间小湖",
+        "云梦泽"
+      ]
+    },
+    "3": {
+      "fish_id": 3,
+      "name": "大黄花鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "富春江畔",
+        "云梦泽"
+      ]
+    },
+    "4": {
+      "fish_id": 4,
+      "name": "鲢鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "山间小湖",
+        "云梦泽",
+        "巨野泽"
+      ]
+    },
+    "5": {
+      "fish_id": 5,
+      "name": "鲤鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "富春江畔",
+        "云梦泽",
+        "巨野泽",
+        "屯田钓台"
+      ]
+    },
+    "6": {
+      "fish_id": 6,
+      "name": "鲈鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "富春江畔",
+        "云梦泽",
+        "巨野泽",
+        "大陆泽",
+        "雷夏泽",
+        "屯田钓台"
+      ]
+    },
+    "7": {
+      "fish_id": 7,
+      "name": "鲻鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "云梦泽",
+        "巨野泽",
+        "大陆泽",
+        "雷夏泽",
+        "屯田钓台"
+      ]
+    },
+    "8": {
+      "fish_id": 8,
+      "name": "螃蟹",
+      "quality_id": 2,
+      "quality": "稀有",
+      "ponds": [
+        "山间小湖",
+        "富春江畔",
+        "云梦泽"
+      ]
+    },
+    "9": {
+      "fish_id": 9,
+      "name": "乌龟",
+      "quality_id": 2,
+      "quality": "稀有",
+      "ponds": [
+        "山间小湖",
+        "富春江畔",
+        "云梦泽"
+      ]
+    },
+    "10": {
+      "fish_id": 10,
+      "name": "章鱼",
+      "quality_id": 2,
+      "quality": "稀有",
+      "ponds": [
+        "富春江畔",
+        "云梦泽",
+        "巨野泽"
+      ]
+    },
+    "11": {
+      "fish_id": 11,
+      "name": "翻车鱼",
+      "quality_id": 2,
+      "quality": "稀有",
+      "ponds": [
+        "云梦泽",
+        "巨野泽",
+        "屯田钓台"
+      ]
+    },
+    "12": {
+      "fish_id": 12,
+      "name": "大宝鱼",
+      "quality_id": 3,
+      "quality": "史诗",
+      "ponds": [
+        "富春江畔",
+        "云梦泽"
+      ]
+    },
+    "13": {
+      "fish_id": 13,
+      "name": "小丑鱼",
+      "quality_id": 3,
+      "quality": "史诗",
+      "ponds": [
+        "云梦泽",
+        "巨野泽",
+        "屯田钓台"
+      ]
+    },
+    "14": {
+      "fish_id": 14,
+      "name": "占卜鱼",
+      "quality_id": 3,
+      "quality": "史诗",
+      "ponds": [
+        "云梦泽",
+        "巨野泽",
+        "屯田钓台"
+      ]
+    },
+    "15": {
+      "fish_id": 15,
+      "name": "熊掌鱼",
+      "quality_id": 4,
+      "quality": "传奇",
+      "ponds": [
+        "云梦泽"
+      ]
+    },
+    "16": {
+      "fish_id": 16,
+      "name": "飞鸟和鱼",
+      "quality_id": 4,
+      "quality": "传奇",
+      "ponds": [
+        "云梦泽"
+      ]
+    },
+    "17": {
+      "fish_id": 17,
+      "name": "小小鲲",
+      "quality_id": 4,
+      "quality": "传奇",
+      "ponds": [
+        "云梦泽",
+        "屯田钓台"
+      ]
+    },
+    "18": {
+      "fish_id": 18,
+      "name": "鮯鮯鱼",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": [
+        "云梦泽"
+      ]
+    },
+    "19": {
+      "fish_id": 19,
+      "name": "鯥",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": [
+        "云梦泽"
+      ]
+    },
+    "20": {
+      "fish_id": 20,
+      "name": "何罗鱼",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": [
+        "云梦泽",
+        "屯田钓台"
+      ]
+    },
+    "22": {
+      "fish_id": 22,
+      "name": "孙鲈鱼",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": [
+        "云梦泽",
+        "巨野泽",
+        "屯田钓台"
+      ]
+    },
+    "23": {
+      "fish_id": 23,
+      "name": "熏鱼",
+      "quality_id": 4,
+      "quality": "传奇",
+      "ponds": [
+        "云梦泽",
+        "巨野泽",
+        "屯田钓台"
+      ]
+    },
+    "24": {
+      "fish_id": 24,
+      "name": "贾鱼",
+      "quality_id": 3,
+      "quality": "史诗",
+      "ponds": [
+        "云梦泽",
+        "巨野泽",
+        "大陆泽"
+      ]
+    },
+    "25": {
+      "fish_id": 25,
+      "name": "剑鱼",
+      "quality_id": 2,
+      "quality": "稀有",
+      "ponds": [
+        "云梦泽",
+        "巨野泽",
+        "大陆泽",
+        "屯田钓台"
+      ]
+    },
+    "26": {
+      "fish_id": 26,
+      "name": "鲶鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "云梦泽",
+        "巨野泽",
+        "大陆泽"
+      ]
+    },
+    "27": {
+      "fish_id": 27,
+      "name": "鳙鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "云梦泽",
+        "巨野泽",
+        "大陆泽",
+        "屯田钓台"
+      ]
+    },
+    "28": {
+      "fish_id": 28,
+      "name": "红斑马鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "巨野泽",
+        "大陆泽",
+        "雷夏泽",
+        "屯田钓台"
+      ]
+    },
+    "29": {
+      "fish_id": 29,
+      "name": "黑鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "巨野泽",
+        "大陆泽",
+        "雷夏泽"
+      ]
+    },
+    "30": {
+      "fish_id": 30,
+      "name": "鲮鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "巨野泽",
+        "大陆泽",
+        "雷夏泽",
+        "屯田钓台"
+      ]
+    },
+    "31": {
+      "fish_id": 31,
+      "name": "猫头鱼",
+      "quality_id": 2,
+      "quality": "稀有",
+      "ponds": [
+        "巨野泽",
+        "大陆泽",
+        "雷夏泽",
+        "屯田钓台"
+      ]
+    },
+    "32": {
+      "fish_id": 32,
+      "name": "狗头鱼",
+      "quality_id": 2,
+      "quality": "稀有",
+      "ponds": [
+        "巨野泽",
+        "大陆泽",
+        "屯田钓台"
+      ]
+    },
+    "33": {
+      "fish_id": 33,
+      "name": "摸鱼",
+      "quality_id": 3,
+      "quality": "史诗",
+      "ponds": [
+        "巨野泽",
+        "大陆泽",
+        "雷夏泽",
+        "屯田钓台"
+      ]
+    },
+    "34": {
+      "fish_id": 34,
+      "name": "白马鱼",
+      "quality_id": 4,
+      "quality": "传奇",
+      "ponds": [
+        "巨野泽",
+        "大陆泽"
+      ]
+    },
+    "35": {
+      "fish_id": 35,
+      "name": "咸鱼",
+      "quality_id": 4,
+      "quality": "传奇",
+      "ponds": [
+        "巨野泽",
+        "大陆泽"
+      ]
+    },
+    "36": {
+      "fish_id": 36,
+      "name": "盒子鱼",
+      "quality_id": 4,
+      "quality": "传奇",
+      "ponds": [
+        "巨野泽",
+        "屯田钓台"
+      ]
+    },
+    "37": {
+      "fish_id": 37,
+      "name": "罐子鱼",
+      "quality_id": 4,
+      "quality": "传奇",
+      "ponds": [
+        "大陆泽",
+        "雷夏泽"
+      ]
+    },
+    "38": {
+      "fish_id": 38,
+      "name": "美人鱼",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": [
+        "巨野泽",
+        "大陆泽"
+      ]
+    },
+    "39": {
+      "fish_id": 39,
+      "name": "摩羯鱼",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": [
+        "巨野泽",
+        "大陆泽"
+      ]
+    },
+    "40": {
+      "fish_id": 40,
+      "name": "宝箱",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": [
+        "巨野泽"
+      ]
+    },
+    "41": {
+      "fish_id": 41,
+      "name": "羊徽鱼",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": [
+        "雷夏泽"
+      ]
+    },
+    "42": {
+      "fish_id": 42,
+      "name": "陵鱼",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": [
+        "大陆泽"
+      ]
+    },
+    "43": {
+      "fish_id": 43,
+      "name": "横公鱼",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": [
+        "雷夏泽"
+      ]
+    },
+    "44": {
+      "fish_id": 44,
+      "name": "蠃鱼",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": [
+        "大陆泽",
+        "屯田钓台"
+      ]
+    },
+    "45": {
+      "fish_id": 45,
+      "name": "雷神连鼓",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": [
+        "雷夏泽"
+      ]
+    },
+    "46": {
+      "fish_id": 46,
+      "name": "雷神槌",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": [
+        "雷夏泽"
+      ]
+    },
+    "47": {
+      "fish_id": 47,
+      "name": "关鱼",
+      "quality_id": 4,
+      "quality": "传奇",
+      "ponds": [
+        "雷夏泽"
+      ]
+    },
+    "48": {
+      "fish_id": 48,
+      "name": "神农鼎",
+      "quality_id": 4,
+      "quality": "传奇",
+      "ponds": [
+        "雷夏泽"
+      ]
+    },
+    "49": {
+      "fish_id": 49,
+      "name": "东皇钟",
+      "quality_id": 4,
+      "quality": "传奇",
+      "ponds": [
+        "大陆泽",
+        "雷夏泽"
+      ]
+    },
+    "50": {
+      "fish_id": 50,
+      "name": "肚鱼",
+      "quality_id": 3,
+      "quality": "史诗",
+      "ponds": [
+        "大陆泽",
+        "雷夏泽"
+      ]
+    },
+    "51": {
+      "fish_id": 51,
+      "name": "舟鱼",
+      "quality_id": 3,
+      "quality": "史诗",
+      "ponds": [
+        "雷夏泽"
+      ]
+    },
+    "52": {
+      "fish_id": 52,
+      "name": "鳄鱼",
+      "quality_id": 3,
+      "quality": "史诗",
+      "ponds": [
+        "大陆泽",
+        "雷夏泽"
+      ]
+    },
+    "53": {
+      "fish_id": 53,
+      "name": "胭脂鱼",
+      "quality_id": 2,
+      "quality": "稀有",
+      "ponds": [
+        "雷夏泽"
+      ]
+    },
+    "54": {
+      "fish_id": 54,
+      "name": "水虎鱼",
+      "quality_id": 2,
+      "quality": "稀有",
+      "ponds": [
+        "大陆泽",
+        "雷夏泽"
+      ]
+    },
+    "55": {
+      "fish_id": 55,
+      "name": "鮟鱇鱼",
+      "quality_id": 2,
+      "quality": "稀有",
+      "ponds": [
+        "雷夏泽"
+      ]
+    },
+    "56": {
+      "fish_id": 56,
+      "name": "海马",
+      "quality_id": 2,
+      "quality": "稀有",
+      "ponds": [
+        "大陆泽",
+        "雷夏泽"
+      ]
+    },
+    "57": {
+      "fish_id": 57,
+      "name": "鳜鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "大陆泽",
+        "雷夏泽"
+      ]
+    },
+    "58": {
+      "fish_id": 58,
+      "name": "鲥鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "雷夏泽"
+      ]
+    },
+    "59": {
+      "fish_id": 59,
+      "name": "刀鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "大陆泽",
+        "雷夏泽",
+        "屯田钓台"
+      ]
+    },
+    "60": {
+      "fish_id": 60,
+      "name": "比目鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "雷夏泽",
+        "屯田钓台"
+      ]
+    },
+    "61": {
+      "fish_id": 61,
+      "name": "莲华鱼",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": [
+        "屯田钓台"
+      ]
+    },
+    "62": {
+      "fish_id": 62,
+      "name": "龙鱼",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": []
+    },
+    "63": {
+      "fish_id": 63,
+      "name": "月亮鱼",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": []
+    },
+    "64": {
+      "fish_id": 64,
+      "name": "定海神针",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": []
+    },
+    "65": {
+      "fish_id": 65,
+      "name": "儵鱼",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": []
+    },
+    "66": {
+      "fish_id": 66,
+      "name": "赤鱬",
+      "quality_id": 5,
+      "quality": "神话",
+      "ponds": []
+    },
+    "67": {
+      "fish_id": 67,
+      "name": "轩辕剑",
+      "quality_id": 4,
+      "quality": "传奇",
+      "ponds": []
+    },
+    "68": {
+      "fish_id": 68,
+      "name": "昊天塔",
+      "quality_id": 4,
+      "quality": "传奇",
+      "ponds": []
+    },
+    "69": {
+      "fish_id": 69,
+      "name": "丞相鱼",
+      "quality_id": 4,
+      "quality": "传奇",
+      "ponds": []
+    },
+    "70": {
+      "fish_id": 70,
+      "name": "网中鱼",
+      "quality_id": 4,
+      "quality": "传奇",
+      "ponds": [
+        "屯田钓台"
+      ]
+    },
+    "71": {
+      "fish_id": 71,
+      "name": "大禹的耒耜",
+      "quality_id": 3,
+      "quality": "史诗",
+      "ponds": []
+    },
+    "72": {
+      "fish_id": 72,
+      "name": "阿斗鱼",
+      "quality_id": 3,
+      "quality": "史诗",
+      "ponds": []
+    },
+    "73": {
+      "fish_id": 73,
+      "name": "木鱼",
+      "quality_id": 3,
+      "quality": "史诗",
+      "ponds": [
+        "屯田钓台"
+      ]
+    },
+    "74": {
+      "fish_id": 74,
+      "name": "刘备的草鞋",
+      "quality_id": 3,
+      "quality": "史诗",
+      "ponds": []
+    },
+    "75": {
+      "fish_id": 75,
+      "name": "吉他鱼",
+      "quality_id": 2,
+      "quality": "稀有",
+      "ponds": []
+    },
+    "76": {
+      "fish_id": 76,
+      "name": "鱿鱼",
+      "quality_id": 2,
+      "quality": "稀有",
+      "ponds": [
+        "屯田钓台"
+      ]
+    },
+    "77": {
+      "fish_id": 77,
+      "name": "水母",
+      "quality_id": 2,
+      "quality": "稀有",
+      "ponds": []
+    },
+    "78": {
+      "fish_id": 78,
+      "name": "海螺",
+      "quality_id": 2,
+      "quality": "稀有",
+      "ponds": []
+    },
+    "79": {
+      "fish_id": 79,
+      "name": "鲳鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": [
+        "屯田钓台"
+      ]
+    },
+    "80": {
+      "fish_id": 80,
+      "name": "三文鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": []
+    },
+    "81": {
+      "fish_id": 81,
+      "name": "鳕鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": []
+    },
+    "82": {
+      "fish_id": 82,
+      "name": "龙利鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": []
+    },
+    "83": {
+      "fish_id": 83,
+      "name": "黄颡鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": []
+    },
+    "84": {
+      "fish_id": 84,
+      "name": "银鱼",
+      "quality_id": 1,
+      "quality": "普通",
+      "ponds": []
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "stage": 263,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=63",
+  "stage_name": "箭无虚发",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "神甘宁",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "使用♥3五谷丰登。自己取♠A闪电，给上方凌操留下♣A诸葛连弩。",
+      "source_seconds": [
+        8.3,
+        15.7
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥3五谷丰登",
+            "intent": "使用",
+            "instruction": "使用♥3五谷丰登"
+          },
+          "evidence": "使用♥3五谷丰登"
+        }
+      ],
+      "postcondition": "自己取♠A闪电",
+      "unresolved": [
+        {
+          "source_text": "给上方凌操留下♣A诸葛连弩",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "对凌操发动【魄袭】，选四张都来自他手中的不同花色牌。依次可选择♣A诸葛连弩、♥2闪、♦J闪、♠3酒后确认，使其空手。",
+      "source_seconds": [
+        16.1,
+        19.3
+      ],
+      "inputs": [
+        {
+          "op": "choose_option",
+          "value": "选四张都来自他手中的不同花色牌",
+          "evidence": "选四张都来自他手中的不同花色牌"
+        },
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "依次可选择♣A诸葛连弩、♥2闪、♦J闪、♠3酒后确认",
+          "when": "依次可选择♣A诸葛连弩、♥2闪、♦J闪、♠3酒"
+        }
+      ],
+      "postcondition": "使其空手",
+      "unresolved": [
+        {
+          "source_text": "对凌操发动【魄袭】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "装备♠A古锭刀。",
+      "source_seconds": [
+        19.9,
+        21
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "装备",
+            "instruction": "装备♠A古锭刀"
+          },
+          "evidence": "装备♠A古锭刀"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "先对凌操用♣3杀，等古锭刀追加伤害。再对仍空手的凌操使用♣4杀，求桃提示取消，等待胜利。",
+      "source_seconds": [
+        20.4,
+        24.6
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣3杀",
+            "target": "凌操",
+            "instruction": "对凌操用♣3杀"
+          },
+          "evidence": "先对凌操用♣3杀"
+        },
+        {
+          "op": "wait",
+          "value": "等古锭刀追加伤害",
+          "evidence": "等古锭刀追加伤害"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣4杀",
+            "target": "仍空手的凌操",
+            "instruction": "对仍空手的凌操使用♣4杀"
+          },
+          "evidence": "再对仍空手的凌操使用♣4杀"
+        },
+        {
+          "op": "cancel",
+          "value": "求桃提示取消",
+          "evidence": "求桃提示取消"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等古锭刀追加伤害。等待胜利"
+    }
+  ]
+}

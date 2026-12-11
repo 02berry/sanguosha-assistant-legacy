@@ -1,0 +1,490 @@
+{
+  "stage": 430,
+  "title": "阵前推演",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=30",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g430_cheng_pu_orange_target": {
+      "region": [
+        0.265625,
+        0.27037037037037037,
+        0.4119791666666667,
+        0.3537037037037037
+      ],
+      "template": "ui/stage430/g430_cheng_pu_orange_target.png",
+      "max_distance": 0.081
+    },
+    "g430_chengpu_dead": {
+      "region": [
+        0.2713541666666667,
+        0.05462962962962963,
+        0.4078125,
+        0.2814814814814815
+      ],
+      "template": "ui/stage430/g430_chengpu_dead.png",
+      "max_distance": 0.105
+    },
+    "g430_chengpu_dying_prompt": {
+      "region": [
+        0.33177083333333335,
+        0.7027777777777777,
+        0.665625,
+        0.7398148148148148
+      ],
+      "template": "ui/stage430/g430_chengpu_dying_prompt.png",
+      "max_distance": 0.071
+    },
+    "g430_d2_jink_disabled": {
+      "region": [
+        0.28229166666666666,
+        0.7574074074074074,
+        0.37447916666666664,
+        0.8361111111111111
+      ],
+      "template": "ui/stage430/g430_d2_jink_disabled.png",
+      "max_distance": 0.054
+    },
+    "g430_draw_two_after_ally_death": {
+      "region": [
+        0.43125,
+        0.6148148148148148,
+        0.5703125,
+        0.6898148148148148
+      ],
+      "template": "ui/stage430/g430_draw_two_after_ally_death.png",
+      "max_distance": 0.08
+    },
+    "g430_fenwei_prompt": {
+      "region": [
+        0.4046875,
+        0.7055555555555556,
+        0.5953125,
+        0.7398148148148148
+      ],
+      "template": "ui/stage430/g430_fenwei_prompt.png",
+      "max_distance": 0.071
+    },
+    "g430_fenwei_prompt_step2_0231": {
+      "region": [
+        0.43072916666666666,
+        0.7175925925925926,
+        0.5697916666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage430/g430_fenwei_prompt_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g430_gan_ning_becomes_chained": {
+      "region": [
+        0.8598958333333333,
+        0.7787037037037037,
+        0.98125,
+        0.8462962962962963
+      ],
+      "template": "ui/stage430/g430_gan_ning_becomes_chained.png",
+      "max_distance": 0.077
+    },
+    "g430_gan_ning_orange_target": {
+      "region": [
+        0.8479166666666667,
+        0.9166666666666666,
+        0.9885416666666667,
+        0.9944444444444445
+      ],
+      "template": "ui/stage430/g430_gan_ning_orange_target.png",
+      "max_distance": 0.086
+    },
+    "g430_gan_ning_unselected": {
+      "region": [
+        0.8479166666666667,
+        0.9222222222222223,
+        0.9875,
+        0.9944444444444445
+      ],
+      "template": "ui/stage430/g430_gan_ning_unselected.png",
+      "max_distance": 0.088
+    },
+    "g430_h_a_archery_on_table": {
+      "region": [
+        0.45625,
+        0.3907407407407407,
+        0.5453125,
+        0.5731481481481482
+      ],
+      "template": "ui/stage430/g430_h_a_archery_on_table.png",
+      "max_distance": 0.082
+    },
+    "g430_recover_one_after_ally_death": {
+      "region": [
+        0.2526041666666667,
+        0.6148148148148148,
+        0.409375,
+        0.687037037037037
+      ],
+      "template": "ui/stage430/g430_recover_one_after_ally_death.png",
+      "max_distance": 0.08
+    },
+    "g430_s4_thunder_slash_judged_lightning": {
+      "region": [
+        0.4588541666666667,
+        0.39351851851851855,
+        0.5380208333333333,
+        0.5601851851851852
+      ],
+      "template": "ui/stage430/g430_s4_thunder_slash_judged_lightning.png",
+      "max_distance": 0.081
+    },
+    "g430_s5_slash_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage430/g430_s5_slash_ready.png",
+      "max_distance": 0.051
+    },
+    "g430_s6_slash_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage430/g430_s6_slash_raised.png",
+      "max_distance": 0.049
+    },
+    "g430_s6_slash_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage430/g430_s6_slash_ready.png",
+      "max_distance": 0.051
+    },
+    "g430_s_j_chain_on_table": {
+      "region": [
+        0.45729166666666665,
+        0.3962962962962963,
+        0.5421875,
+        0.5935185185185186
+      ],
+      "template": "ui/stage430/g430_s_j_chain_on_table.png",
+      "max_distance": 0.083
+    },
+    "g430_zhouyu_becomes_chained": {
+      "region": [
+        0.8567708333333334,
+        0.3648148148148148,
+        0.9828125,
+        0.42685185185185187
+      ],
+      "template": "ui/stage430/g430_zhouyu_becomes_chained.png",
+      "max_distance": 0.079
+    },
+    "g430_zhouyu_dead": {
+      "region": [
+        0.86875,
+        0.2657407407407407,
+        0.9802083333333333,
+        0.5342592592592592
+      ],
+      "template": "ui/stage430/g430_zhouyu_dead.png",
+      "max_distance": 0.102
+    },
+    "g430_zhouyu_dying_prompt": {
+      "region": [
+        0.32395833333333335,
+        0.7027777777777777,
+        0.6583333333333333,
+        0.7398148148148148
+      ],
+      "template": "ui/stage430/g430_zhouyu_dying_prompt.png",
+      "max_distance": 0.069
+    },
+    "g430_zhouyu_orange_target": {
+      "region": [
+        0.8479166666666667,
+        0.5101851851851852,
+        0.9885416666666667,
+        0.6018518518518519
+      ],
+      "template": "ui/stage430/g430_zhouyu_orange_target.png",
+      "max_distance": 0.089
+    },
+    "g430_zhouyu_unselected": {
+      "region": [
+        0.8494791666666667,
+        0.5101851851851852,
+        0.9875,
+        0.6018518518518519
+      ],
+      "template": "ui/stage430/g430_zhouyu_unselected.png",
+      "max_distance": 0.088
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "farmer_reward_615_upper": {
+      "region": [
+        0.2598958333333333,
+        0.6231481481481481,
+        0.3807291666666667,
+        0.6787037037037037
+      ],
+      "green_button": 0.23
+    },
+    "farmer_reward_958_upper": {
+      "region": [
+        0.43854166666666666,
+        0.6231481481481481,
+        0.559375,
+        0.6787037037037037
+      ],
+      "green_button": 0.23
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "黑桃J铁索连环时取消奋威，留到万箭齐发",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_nirvana_confirm",
+        "g430_fenwei_prompt",
+        "g430_s_j_chain_on_table",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g430_fenwei_prompt",
+          "g430_s_j_chain_on_table",
+          "guide_cancel"
+        ],
+        [
+          "battle_nirvana_confirm",
+          "g430_fenwei_prompt_step2_0231",
+          "g430_s_j_chain_on_table",
+          "guide_cancel"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g430_zhouyu_becomes_chained",
+          "g430_gan_ning_becomes_chained"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "红桃A万箭齐发时确认发动奋威",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "battle_nirvana_confirm",
+      "expect": [
+        "battle_nirvana_confirm",
+        "g430_fenwei_prompt",
+        "g430_h_a_archery_on_table"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g430_fenwei_prompt",
+          "g430_h_a_archery_on_table",
+          "g430_zhouyu_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "先选择右上队友界周瑜",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9171875,
+        0.37777777777777777
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g430_fenwei_prompt",
+        "g430_h_a_archery_on_table",
+        "g430_zhouyu_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_nirvana_confirm",
+          "g430_fenwei_prompt",
+          "g430_h_a_archery_on_table",
+          "g430_zhouyu_orange_target"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选择右下本人界甘宁",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9213541666666667,
+        0.7944444444444444
+      ],
+      "expect": [
+        "battle_nirvana_confirm",
+        "g430_fenwei_prompt",
+        "g430_h_a_archery_on_table",
+        "g430_zhouyu_orange_target",
+        "g430_gan_ning_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_nirvana_confirm",
+          "g430_fenwei_prompt",
+          "g430_h_a_archery_on_table",
+          "g430_zhouyu_orange_target",
+          "g430_gan_ning_orange_target"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对周瑜和自己均为橙框，提交奋威",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "battle_nirvana_confirm",
+      "expect": [
+        "battle_nirvana_confirm",
+        "g430_fenwei_prompt",
+        "g430_h_a_archery_on_table",
+        "g430_zhouyu_orange_target",
+        "g430_gan_ning_orange_target"
+      ]
+    },
+    {
+      "label": "闪电连环传伤后取消救援界周瑜",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g430_zhouyu_dying_prompt",
+        "g430_s4_thunder_slash_judged_lightning",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g430_draw_two_after_ally_death",
+          "g430_zhouyu_dead"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "skill": "农民队友阵亡奖励",
+      "option": "摸2张牌",
+      "layout": "upper",
+      "auxiliary": [
+        "g430_recover_one_after_ally_death",
+        "g430_zhouyu_dead",
+        "g430_draw_two_after_ally_death"
+      ]
+    },
+    {
+      "label": "选择第二槽黑桃6雷杀，保留黑桃5雷杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.21666666666666667,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g430_s6_slash_ready",
+        "g430_s5_slash_ready",
+        "g430_d2_jink_disabled"
+      ]
+    },
+    {
+      "label": "核对黑桃6雷杀已抬起且左上界程普橙框亮起后确定",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g430_s6_slash_raised",
+        "g430_cheng_pu_orange_target"
+      ]
+    },
+    {
+      "label": "界程普濒死时取消求桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g430_chengpu_dying_prompt",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g430_chengpu_dead"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "stage": 496,
+  "title": "蛮王再起",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=96",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g496_diamond6_slash": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage496/g496_diamond6_slash.png",
+      "max_distance": 0.075
+    },
+    "g496_diamond_q_peach": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage496/g496_diamond_q_peach.png",
+      "max_distance": 0.075
+    },
+    "g496_diamond_q_peach_at_zhaoyun_rescue": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage496/g496_diamond_q_peach_at_zhaoyun_rescue.png",
+      "max_distance": 0.075
+    },
+    "g496_ice_sword_is_equipped": {
+      "region": [
+        0.8729166666666667,
+        0.9064814814814814,
+        0.9567708333333333,
+        0.9685185185185186
+      ],
+      "template": "ui/stage496/g496_ice_sword_is_equipped.png",
+      "max_distance": 0.11
+    },
+    "g496_landlord_zhaoyun_dead": {
+      "region": [
+        0.28489583333333335,
+        0.05185185185185185,
+        0.3885416666666667,
+        0.2972222222222222
+      ],
+      "template": "ui/stage496/g496_landlord_zhaoyun_dead.png",
+      "max_distance": 0.115
+    },
+    "g496_menghuo_orange": {
+      "region": [
+        0.8802083333333334,
+        0.9657407407407408,
+        0.9723958333333333,
+        0.9972222222222222
+      ],
+      "selected_glow": 0.035
+    },
+    "g496_spade2_ice_sword": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage496/g496_spade2_ice_sword.png",
+      "max_distance": 0.075
+    },
+    "g496_spade2_ice_sword_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage496/g496_spade2_ice_sword_selected.png",
+      "max_distance": 0.075
+    },
+    "g496_spade_a_ancient_blade": {
+      "region": [
+        0.17135416666666667,
+        0.7638888888888888,
+        0.2640625,
+        0.8324074074074074
+      ],
+      "template": "ui/stage496/g496_spade_a_ancient_blade_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g496_spade_a_ancient_blade_selected": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage496/g496_spade_a_ancient_blade_selected.png",
+      "max_distance": 0.075
+    },
+    "g496_zaiqi_draw_one": {
+      "region": [
+        0.31666666666666665,
+        0.6194444444444445,
+        0.4588541666666667,
+        0.6824074074074075
+      ],
+      "template": "ui/stage496/g496_zaiqi_draw_one.png",
+      "max_distance": 0.085
+    },
+    "g496_zaiqi_offer": {
+      "region": [
+        0.24791666666666667,
+        0.7111111111111111,
+        0.7505208333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage496/g496_zaiqi_offer.png",
+      "max_distance": 0.086
+    },
+    "g496_zaiqi_option_prompt": {
+      "region": [
+        0.35208333333333336,
+        0.7055555555555556,
+        0.6598958333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage496/g496_zaiqi_option_prompt.png",
+      "max_distance": 0.087
+    },
+    "g496_zaiqi_other_heals": {
+      "region": [
+        0.4895833333333333,
+        0.6194444444444445,
+        0.6802083333333333,
+        0.6851851851851852
+      ],
+      "template": "ui/stage496/g496_zaiqi_other_heals.png",
+      "max_distance": 0.082
+    },
+    "g496_zhaoyun_available_before_drag": {
+      "region": [
+        0.28489583333333335,
+        0.09907407407407408,
+        0.3885416666666667,
+        0.3101851851851852
+      ],
+      "template": "ui/stage496/g496_zhaoyun_available_before_drag.png",
+      "max_distance": 0.11
+    },
+    "g496_zhaoyun_is_dying": {
+      "region": [
+        0.309375,
+        0.11481481481481481,
+        0.3536458333333333,
+        0.22685185185185186
+      ],
+      "template": "ui/stage496/g496_zhaoyun_is_dying.png",
+      "max_distance": 0.103
+    },
+    "g496_zhaoyun_needs_a_peach": {
+      "region": [
+        0.3359375,
+        0.7111111111111111,
+        0.6625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage496/g496_zhaoyun_needs_a_peach.png",
+      "max_distance": 0.085
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g496_hand_slot_ready_2_4": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g496_raised_slot_2_of_4": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g496_hand_slot_ready_1_3": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g496_raised_slot_1_of_3": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g496_hand_slot_ready_2_2": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "fixed_hand_ready_standard_2_4": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "fixed_hand_ready_standard_1_3": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "fixed_hand_ready_standard_2_2": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择第2槽黑桃A古锭刀",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g496_spade_a_ancient_blade",
+        "g496_hand_slot_ready_2_4"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g496_spade_a_ancient_blade",
+          "g496_hand_slot_ready_2_4"
+        ]
+      ],
+      "hand_slot": {
+        "slot": 2,
+        "count": 4
+      },
+      "skip_if": [
+        [
+          "g496_raised_slot_2_of_4",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认装备古锭刀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g496_raised_slot_2_of_4",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g496_spade_a_ancient_blade_selected"
+      ]
+    },
+    {
+      "label": "选第1槽黑桃2寒冰剑替换武器",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g496_spade2_ice_sword",
+        "g496_hand_slot_ready_1_3"
+      ],
+      "hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "skip_if": [
+        [
+          "g496_raised_slot_1_of_3",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认装备寒冰剑",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g496_raised_slot_1_of_3",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g496_spade2_ice_sword_selected"
+      ]
+    },
+    {
+      "label": "从方块6杀直接拖到上方偏左地主神赵云",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.33177083333333335,
+          0.1824074074074074
+        ],
+        "milliseconds": 280,
+        "hand_slot": {
+          "slot": 2,
+          "count": 2
+        }
+      },
+      "expect": [
+        "g496_diamond6_slash",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g496_zhaoyun_available_before_drag",
+        "g496_hand_slot_ready_2_2"
+      ]
+    },
+    {
+      "label": "保留方块Q桃并点击结束出牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g496_diamond_q_peach",
+        "g496_ice_sword_is_equipped",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "再起选右下自己",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9270833333333334,
+        0.8435185185185186
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g496_zaiqi_offer"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g496_zaiqi_offer",
+          "g496_menghuo_orange"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对界孟获橙框后确认再起",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g496_zaiqi_offer",
+        "g496_menghuo_orange",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "点左侧摸1张牌，保留桃和新摸闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g496_zaiqi_draw_one",
+      "expect": [
+        "g496_zaiqi_other_heals",
+        "g496_zaiqi_option_prompt",
+        "g496_zaiqi_draw_one"
+      ]
+    },
+    {
+      "label": "神赵云濒死时取消救援，保留方块Q桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g496_zhaoyun_needs_a_peach",
+        "g496_zhaoyun_is_dying",
+        "g496_diamond_q_peach_at_zhaoyun_rescue",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g496_landlord_zhaoyun_dead"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

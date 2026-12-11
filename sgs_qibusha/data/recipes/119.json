@@ -1,0 +1,1861 @@
+{
+  "stage": 119,
+  "title": "直捣黄龙",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1iuX8BVEHd/?p=9",
+  "locators": {
+    "g117_field_second_card_prompt": {
+      "region": [
+        0.1796875,
+        0.7981481481481482,
+        0.20416666666666666,
+        0.825925925925926
+      ],
+      "min_brightness": 0.55
+    },
+    "g117_field_third_card_prompt": {
+      "region": [
+        0.28541666666666665,
+        0.7981481481481482,
+        0.30885416666666665,
+        0.8240740740740741
+      ],
+      "min_brightness": 0.67
+    },
+    "g117_field_third_empty_prompt": {
+      "region": [
+        0.28541666666666665,
+        0.7981481481481482,
+        0.30885416666666665,
+        0.8240740740740741
+      ],
+      "max_brightness": 0.64
+    },
+    "g117_native_field_one_count": {
+      "region": [
+        0.884375,
+        0.8435185185185186,
+        0.9333333333333333,
+        0.8722222222222222
+      ],
+      "template": "ui/stage119/g117_native_field_one_count.png",
+      "max_distance": 0.085
+    },
+    "g117_native_jixi_active_button": {
+      "region": [
+        0.7703125,
+        0.8398148148148148,
+        0.8442708333333333,
+        0.8907407407407407
+      ],
+      "template": "ui/stage119/g117_native_jixi_active_button.png",
+      "max_distance": 0.075
+    },
+    "g117_native_jixi_field_prompt": {
+      "region": [
+        0.1625,
+        0.712037037037037,
+        0.33958333333333335,
+        0.725925925925926
+      ],
+      "template": "ui/stage119/g117_native_jixi_field_prompt.png",
+      "max_distance": 0.09
+    },
+    "g117_native_tuntian_skill_prompt": {
+      "region": [
+        0.22864583333333333,
+        0.7111111111111111,
+        0.47239583333333335,
+        0.725925925925926
+      ],
+      "template": "ui/stage119/g117_native_tuntian_skill_prompt.png",
+      "max_distance": 0.09
+    },
+    "g117_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "g117_picker_slot_1_full": {
+      "region": [
+        0.13177083333333334,
+        0.25462962962962965,
+        0.21770833333333334,
+        0.30185185185185187
+      ],
+      "min_brightness": 0.59
+    },
+    "g117_picker_slot_2_empty": {
+      "region": [
+        0.23385416666666667,
+        0.25462962962962965,
+        0.31979166666666664,
+        0.30185185185185187
+      ],
+      "max_brightness": 0.46
+    },
+    "g117_picker_slot_2_full": {
+      "region": [
+        0.23385416666666667,
+        0.25462962962962965,
+        0.31979166666666664,
+        0.30185185185185187
+      ],
+      "min_brightness": 0.59
+    },
+    "g117_picker_slot_3_empty": {
+      "region": [
+        0.3359375,
+        0.25462962962962965,
+        0.421875,
+        0.30185185185185187
+      ],
+      "max_brightness": 0.46
+    },
+    "g117_picker_slot_3_full": {
+      "region": [
+        0.3359375,
+        0.25462962962962965,
+        0.421875,
+        0.30185185185185187
+      ],
+      "min_brightness": 0.59
+    },
+    "g117_picker_slot_4_empty": {
+      "region": [
+        0.43802083333333336,
+        0.25462962962962965,
+        0.5239583333333333,
+        0.30185185185185187
+      ],
+      "max_brightness": 0.46
+    },
+    "g119_02_pick_diamond6_selected": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g119_05_pick_snatch_197_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g119_09_pick_snatch_233_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g119_13_pick_snatch_255_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g119_27_pick_chain_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 7,
+        "layout": "standard"
+      }
+    },
+    "g119_31_pick_fire_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 6,
+        "layout": "standard"
+      }
+    },
+    "g119_34_pick_duel_467_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g119_37_pick_duel_496_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g119_chain_first_slot": {
+      "region": [
+        0.07395833333333333,
+        0.7638888888888888,
+        0.0921875,
+        0.8175925925925925
+      ],
+      "template": "ui/stage119/chain_first_slot.png",
+      "max_distance": 0.055
+    },
+    "g119_club3_snatch_raised": {
+      "hand_template": "ui/stage119/club3_snatch_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_club3_snatch_ready": {
+      "hand_template": "ui/stage119/club3_snatch_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_cluba_duel_ready": {
+      "hand_template": "ui/stage119/cluba_duel_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_compressed_last_diamondq": {
+      "region": [
+        0.6635416666666667,
+        0.7638888888888888,
+        0.6833333333333333,
+        0.812962962962963
+      ],
+      "template": "ui/stage119/compressed_last_diamondq.png",
+      "max_distance": 0.049
+    },
+    "g119_diamond3_snatch_raised": {
+      "hand_template": "ui/stage119/diamond3_snatch_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_diamond3_snatch_ready": {
+      "hand_template": "ui/stage119/diamond3_snatch_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_diamond4_snatch_raised": {
+      "hand_template": "ui/stage119/diamond4_snatch_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_diamond4_snatch_ready": {
+      "hand_template": "ui/stage119/diamond4_snatch_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_diamond6_response_slot": {
+      "region": [
+        0.36875,
+        0.7638888888888888,
+        0.38645833333333335,
+        0.8166666666666667
+      ],
+      "template": "ui/stage119/diamond6_response_slot.png",
+      "max_distance": 0.062
+    },
+    "g119_diamond6_slash_raised": {
+      "hand_template": "ui/hand/card_slash_diamond_6.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_diamond6_slash_ready": {
+      "hand_template": "ui/hand/card_slash_diamond_6.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_diamondq_peach_ready": {
+      "hand_template": "ui/stage25/s25_peach_diamond_q_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_duel_raised_rank_35": {
+      "region": [
+        0.2708333333333333,
+        0.7472222222222222,
+        0.28958333333333336,
+        0.8018518518518518
+      ],
+      "template": "ui/stage119/duel_raised_rank_35.png",
+      "max_distance": 0.05
+    },
+    "g119_duel_raised_rank_38": {
+      "region": [
+        0.17239583333333333,
+        0.7472222222222222,
+        0.19114583333333332,
+        0.8018518518518518
+      ],
+      "template": "ui/stage119/duel_raised_rank_38.png",
+      "max_distance": 0.05
+    },
+    "g119_east_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.9078125,
+          0.2962962962962963,
+          0.95,
+          0.4185185185185185
+        ]
+      }
+    },
+    "g119_field_2_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g119_field_2_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g119_field_3_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g119_field_3_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g119_field_black3_slash_raised": {
+      "hand_template": "ui/stage119/field_black3_slash_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_field_black3_slash_ready": {
+      "hand_template": "ui/stage119/field_black3_slash_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_field_black4_slash_raised": {
+      "hand_template": "ui/stage119/field_black4_slash_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_field_black4_slash_ready": {
+      "hand_template": "ui/stage119/field_black4_slash_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_four_rank_slot": {
+      "region": [
+        0.2713541666666667,
+        0.762962962962963,
+        0.2875,
+        0.8185185185185185
+      ],
+      "template": "ui/stage119/four_rank_slot.png",
+      "max_distance": 0.057
+    },
+    "g119_hand_slot_before_13": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.2890625,
+        0.8175925925925925
+      ],
+      "template": "ui/stage119/hand_slot_before_13.png",
+      "max_distance": 0.05
+    },
+    "g119_hand_slot_before_34": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.2890625,
+        0.8175925925925925
+      ],
+      "template": "ui/stage119/hand_slot_before_34.png",
+      "max_distance": 0.05
+    },
+    "g119_hand_slot_before_37": {
+      "region": [
+        0.17239583333333333,
+        0.7638888888888888,
+        0.190625,
+        0.8175925925925925
+      ],
+      "template": "ui/stage119/official_f0dd4eac6d42e21e7ff31802.png",
+      "max_distance": 0.05,
+      "reference_capture": {
+        "run": "20261203_030420_046421",
+        "frame": "37_pick_duel_496.png"
+      }
+    },
+    "g119_hand_slot_before_5": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.2890625,
+        0.8175925925925925
+      ],
+      "template": "ui/stage119/hand_slot_before_5.png",
+      "max_distance": 0.05
+    },
+    "g119_hand_slot_before_9": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.2890625,
+        0.8175925925925925
+      ],
+      "template": "ui/stage119/hand_slot_before_9.png",
+      "max_distance": 0.05
+    },
+    "g119_heart4_fire_slash_raised": {
+      "hand_template": "ui/stage119/heart4_fire_slash_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_heart4_fire_slash_ready": {
+      "hand_template": "ui/stage119/heart4_fire_slash_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_invasion_response": {
+      "region": [
+        0.35,
+        0.7166666666666667,
+        0.5973958333333333,
+        0.7453703703703703
+      ],
+      "template": "ui/stage119/g119_invasion_response_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g119_invasion_response_prompt": {
+      "region": [
+        0.35,
+        0.7166666666666667,
+        0.5973958333333333,
+        0.7453703703703703
+      ],
+      "template": "ui/stage119/g119_invasion_response_prompt.png",
+      "max_distance": 0.084
+    },
+    "g119_jiangwei_clear": {
+      "region": [
+        0.8916666666666667,
+        0.5222222222222223,
+        0.9802083333333333,
+        0.5425925925925926
+      ],
+      "unselected_glow": 0.065
+    },
+    "g119_jiangwei_dying_phase_prompt": {
+      "region": [
+        0.3385416666666667,
+        0.7101851851851851,
+        0.6052083333333333,
+        0.7351851851851852
+      ],
+      "template": "ui/stage119/g119_jiangwei_dying_phase_prompt.png",
+      "max_distance": 0.066
+    },
+    "g119_jiangwei_recovered": {
+      "region": [
+        0.921875,
+        0.38425925925925924,
+        0.9791666666666666,
+        0.47962962962962963
+      ],
+      "template": "ui/stage119/jiangwei_recovered.png",
+      "max_distance": 0.076
+    },
+    "g119_jiangwei_selected": {
+      "region": [
+        0.8916666666666667,
+        0.5222222222222223,
+        0.9802083333333333,
+        0.5425925925925926
+      ],
+      "selected_glow": 0.065
+    },
+    "g119_jiangwei_target": {
+      "region": [
+        0.9296875,
+        0.26666666666666666,
+        0.9979166666666667,
+        0.48333333333333334
+      ],
+      "template": "ui/stage119/jiangwei_target.png",
+      "max_distance": 0.125
+    },
+    "g119_jixi_field_prompt": {
+      "region": [
+        0.290625,
+        0.7129629629629629,
+        0.53125,
+        0.7351851851851852
+      ],
+      "template": "ui/stage119/jixi_field_prompt.png",
+      "max_distance": 0.074
+    },
+    "g119_jixi_skill": {
+      "region": [
+        0.8307291666666666,
+        0.8777777777777778,
+        0.8802083333333334,
+        0.9305555555555556
+      ],
+      "template": "ui/stage119/jixi_skill.png",
+      "max_distance": 0.086
+    },
+    "g119_lion_equipment_slot_full": {
+      "region": [
+        0.23489583333333333,
+        0.5101851851851852,
+        0.32447916666666665,
+        0.549074074074074
+      ],
+      "min_brightness": 0.59
+    },
+    "g119_liushan_clear": {
+      "region": [
+        0.428125,
+        0.09814814814814815,
+        0.43854166666666666,
+        0.2361111111111111
+      ],
+      "unselected_glow": 0.075
+    },
+    "g119_liushan_dead": {
+      "region": [
+        0.45,
+        0.046296296296296294,
+        0.5401041666666667,
+        0.2962962962962963
+      ],
+      "template": "ui/stage119/liushan_dead.png",
+      "max_distance": 0.077
+    },
+    "g119_liushan_final_rescue_phase_prompt": {
+      "region": [
+        0.3333333333333333,
+        0.7129629629629629,
+        0.6010416666666667,
+        0.7351851851851852
+      ],
+      "template": "ui/stage119/g119_liushan_final_rescue_phase_prompt.png",
+      "max_distance": 0.062
+    },
+    "g119_liushan_selected": {
+      "region": [
+        0.428125,
+        0.09814814814814815,
+        0.43854166666666666,
+        0.2361111111111111
+      ],
+      "selected_glow": 0.075
+    },
+    "g119_liushan_target": {
+      "region": [
+        0.4505208333333333,
+        0.044444444444444446,
+        0.546875,
+        0.29074074074074074
+      ],
+      "template": "ui/stage119/liushan_target.png",
+      "max_distance": 0.125
+    },
+    "g119_liushan_unselected": {
+      "region": [
+        0.428125,
+        0.09814814814814815,
+        0.43854166666666666,
+        0.2361111111111111
+      ],
+      "unselected_glow": 0.075
+    },
+    "g119_native_bagua_still_equipped_prompt": {
+      "region": [
+        0.9078125,
+        0.9212962962962963,
+        0.9645833333333333,
+        0.9462962962962963
+      ],
+      "template": "ui/stage119/g119_native_bagua_still_equipped_prompt.png",
+      "max_distance": 0.07
+    },
+    "g119_native_fire_target_prompt": {
+      "region": [
+        0.36666666666666664,
+        0.7101851851851851,
+        0.6270833333333333,
+        0.7268518518518519
+      ],
+      "template": "ui/stage119/g119_native_fire_target_prompt.png",
+      "max_distance": 0.09
+    },
+    "g119_native_five_card_count_prompt": {
+      "region": [
+        0.8114583333333333,
+        0.9537037037037037,
+        0.8442708333333333,
+        0.9972222222222222
+      ],
+      "template": "ui/stage119/g119_native_five_card_count_prompt.png",
+      "max_distance": 0.072
+    },
+    "g119_native_jiangwei_dying_prompt": {
+      "region": [
+        0.3640625,
+        0.712037037037037,
+        0.49583333333333335,
+        0.7268518518518519
+      ],
+      "template": "ui/stage119/official_1b337d9c5341f431aad36990.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261203_030420_046421",
+        "frame": "33_decline_jiangwei_rescue.png"
+      }
+    },
+    "g119_native_jixi_button_prompt": {
+      "region": [
+        0.7572916666666667,
+        0.8296296296296296,
+        0.8463541666666666,
+        0.8981481481481481
+      ],
+      "template": "ui/stage119/g119_native_jixi_button_prompt.png",
+      "max_distance": 0.072
+    },
+    "g119_native_three_farms_prompt": {
+      "region": [
+        0.8880208333333334,
+        0.8425925925925926,
+        0.9338541666666667,
+        0.8796296296296297
+      ],
+      "template": "ui/stage119/g119_native_three_farms_prompt.png",
+      "max_distance": 0.072
+    },
+    "g119_native_two_fields_ready_prompt": {
+      "region": [
+        0.8864583333333333,
+        0.8435185185185186,
+        0.9338541666666667,
+        0.8731481481481481
+      ],
+      "template": "ui/stage119/g119_native_two_fields_ready_prompt.png",
+      "max_distance": 0.063
+    },
+    "g119_north_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.48125,
+          0.10277777777777777,
+          0.5203125,
+          0.22407407407407406
+        ]
+      }
+    },
+    "g119_panel_occupancy_12_phase_prompt": {
+      "region": [
+        0.23072916666666668,
+        0.26851851851851855,
+        0.25364583333333335,
+        0.38055555555555554
+      ],
+      "template": "ui/stage119/g119_panel_occupancy_12_phase_prompt.png",
+      "max_distance": 0.057
+    },
+    "g119_panel_occupancy_16_phase_prompt": {
+      "region": [
+        0.23072916666666668,
+        0.26851851851851855,
+        0.25364583333333335,
+        0.38055555555555554
+      ],
+      "template": "ui/stage119/g119_panel_occupancy_16_phase_prompt.png",
+      "max_distance": 0.057
+    },
+    "g119_panel_occupancy_8_phase_prompt": {
+      "region": [
+        0.3328125,
+        0.2675925925925926,
+        0.3567708333333333,
+        0.3712962962962963
+      ],
+      "template": "ui/stage119/g119_panel_occupancy_8_phase_prompt.png",
+      "max_distance": 0.057
+    },
+    "g119_snatch_title": {
+      "region": [
+        0.421875,
+        0.15462962962962962,
+        0.5734375,
+        0.17777777777777778
+      ],
+      "template": "ui/stage119/snatch_title.png",
+      "max_distance": 0.071
+    },
+    "g119_spadea_duel_ready": {
+      "hand_template": "ui/stage119/spadea_duel_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_spadej_chain_raised": {
+      "hand_template": "ui/stage119/spadej_chain_label.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_spadej_chain_ready": {
+      "hand_template": "ui/stage119/spadej_chain_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.078
+    },
+    "g119_take_club_duel": {
+      "region": [
+        0.12239583333333333,
+        0.262037037037037,
+        0.2046875,
+        0.37592592592592594
+      ],
+      "template": "ui/stage119/take_club_duel.png",
+      "max_distance": 0.069
+    },
+    "g119_take_diamond_duel": {
+      "region": [
+        0.12239583333333333,
+        0.262037037037037,
+        0.2046875,
+        0.37592592592592594
+      ],
+      "template": "ui/stage119/take_diamond_duel.png",
+      "max_distance": 0.071
+    },
+    "g119_take_diamond_peach": {
+      "region": [
+        0.12239583333333333,
+        0.262037037037037,
+        0.2046875,
+        0.37592592592592594
+      ],
+      "template": "ui/stage119/take_diamond_peach.png",
+      "max_distance": 0.069
+    },
+    "g119_take_lion": {
+      "region": [
+        0.22447916666666667,
+        0.48703703703703705,
+        0.3140625,
+        0.6305555555555555
+      ],
+      "template": "ui/stage119/take_lion.png",
+      "max_distance": 0.069
+    },
+    "g119_take_spade_duel": {
+      "region": [
+        0.12239583333333333,
+        0.262037037037037,
+        0.2046875,
+        0.37592592592592594
+      ],
+      "template": "ui/stage119/take_spade_duel.png",
+      "max_distance": 0.067
+    },
+    "g119_three_rank_slot": {
+      "region": [
+        0.17239583333333333,
+        0.762962962962963,
+        0.18854166666666666,
+        0.8185185185185185
+      ],
+      "template": "ui/stage119/three_rank_slot.png",
+      "max_distance": 0.057
+    },
+    "g119_tuntian_bagua_public_phase_prompt": {
+      "region": [
+        0.5244791666666667,
+        0.4166666666666667,
+        0.5838541666666667,
+        0.46574074074074073
+      ],
+      "template": "ui/stage119/g119_tuntian_bagua_public_phase_prompt.png",
+      "max_distance": 0.077
+    },
+    "g119_tuntian_horse_public_phase_prompt": {
+      "region": [
+        0.5208333333333334,
+        0.4166666666666667,
+        0.5729166666666666,
+        0.4648148148148148
+      ],
+      "template": "ui/stage119/g119_tuntian_horse_public_phase_prompt.png",
+      "max_distance": 0.08
+    },
+    "g119_tuntian_prompt": {
+      "region": [
+        0.4161458333333333,
+        0.7111111111111111,
+        0.5489583333333333,
+        0.7361111111111112
+      ],
+      "template": "ui/stage119/tuntian_prompt.png",
+      "max_distance": 0.066
+    },
+    "g119_tuntian_slash_public_phase_prompt": {
+      "region": [
+        0.5203125,
+        0.4203703703703704,
+        0.5708333333333333,
+        0.47129629629629627
+      ],
+      "template": "ui/stage119/g119_tuntian_slash_public_phase_prompt.png",
+      "max_distance": 0.079
+    },
+    "g119_two_farms_already": {
+      "region": [
+        0.884375,
+        0.837037037037037,
+        0.95,
+        0.8759259259259259
+      ],
+      "template": "ui/stage119/g119_two_farms_already_native_0026.png",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage119/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_030420_046421",
+        "frame": "39_decline_liushan_rescue.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "爪黄飞电被拆后首次确认屯田",
+      "timeout": 15,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g117_native_tuntian_skill_prompt",
+        "g119_native_bagua_still_equipped_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g119_tuntian_prompt",
+          "g119_tuntian_horse_public_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g119_invasion_response",
+        "g119_two_farms_already",
+        "g119_diamond6_response_slot"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "八卦阵被拆后第二次确认屯田",
+      "timeout": 15,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g117_native_tuntian_skill_prompt",
+        "g117_native_field_one_count"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g119_tuntian_prompt",
+          "g119_tuntian_bagua_public_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g119_invasion_response",
+        "g119_two_farms_already",
+        "g119_diamond6_response_slot"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "南蛮入侵时点♦6杀，保留自动抬起的♥4火杀",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g119_invasion_response",
+        "g119_diamond6_slash_ready",
+        "g119_diamond6_response_slot"
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g119_invasion_response_prompt",
+        "g119_02_pick_diamond6_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♦6杀响应南蛮",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g119_invasion_response_prompt",
+        "g119_02_pick_diamond6_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g119_invasion_response_prompt",
+          "g119_diamond6_slash_raised"
+        ]
+      ]
+    },
+    {
+      "label": "出杀以后第三次确认屯田",
+      "timeout": 15,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g117_native_tuntian_skill_prompt",
+        "g119_native_two_fields_ready_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g119_tuntian_prompt",
+          "g119_tuntian_slash_public_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_idle",
+        "g119_native_three_farms_prompt",
+        "g119_native_jixi_button_prompt",
+        "g119_native_five_card_count_prompt"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♦3顺手牵羊",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 3,
+        "count": 5,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g119_diamond3_snatch_ready",
+        "g119_hand_slot_before_5"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "g119_native_three_farms_prompt",
+          "g119_native_jixi_button_prompt",
+          "g119_native_five_card_count_prompt"
+        ]
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g119_05_pick_snatch_197_selected",
+        "g119_liushan_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "指定正上刘禅",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4973958333333333,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g119_05_pick_snatch_197_selected",
+        "g119_liushan_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g119_05_pick_snatch_197_selected",
+          "g119_liushan_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g119_diamond3_snatch_raised",
+          "g119_liushan_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认顺手牵羊指定刘禅",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g119_05_pick_snatch_197_selected",
+        "g119_liushan_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g119_diamond3_snatch_raised",
+          "g119_liushan_selected"
+        ]
+      ]
+    },
+    {
+      "label": "取刘禅最左的一张决斗",
+      "timeout": 15,
+      "settle": 0.18,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 3
+      },
+      "expect": [
+        "g117_picker_countdown",
+        "guide_snatch_title",
+        "g117_picker_slot_3_full",
+        "g117_picker_slot_4_empty"
+      ],
+      "expect_any": [
+        [
+          "g119_snatch_title",
+          "g119_take_diamond_duel",
+          "g119_panel_occupancy_8_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选♦4顺手牵羊",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 3,
+        "count": 5,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g119_diamond4_snatch_ready",
+        "g119_hand_slot_before_9"
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g119_09_pick_snatch_233_selected",
+        "g119_liushan_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "指定正上刘禅",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4973958333333333,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g119_09_pick_snatch_233_selected",
+        "g119_liushan_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g119_09_pick_snatch_233_selected",
+          "g119_liushan_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g119_diamond4_snatch_raised",
+          "g119_liushan_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认顺手牵羊指定刘禅",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g119_09_pick_snatch_233_selected",
+        "g119_liushan_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g119_diamond4_snatch_raised",
+          "g119_liushan_selected"
+        ]
+      ]
+    },
+    {
+      "label": "取刘禅最左的一张决斗",
+      "timeout": 15,
+      "settle": 0.18,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 2
+      },
+      "expect": [
+        "g117_picker_countdown",
+        "guide_snatch_title",
+        "g117_picker_slot_2_full",
+        "g117_picker_slot_3_empty"
+      ],
+      "expect_any": [
+        [
+          "g119_snatch_title",
+          "g119_take_club_duel",
+          "g119_panel_occupancy_12_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选♣3顺手牵羊",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 3,
+        "count": 5,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g119_club3_snatch_ready",
+        "g119_hand_slot_before_13"
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g119_13_pick_snatch_255_selected",
+        "g119_liushan_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "指定正上刘禅",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4973958333333333,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g119_13_pick_snatch_255_selected",
+        "g119_liushan_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g119_13_pick_snatch_255_selected",
+          "g119_liushan_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g119_club3_snatch_raised",
+          "g119_liushan_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认顺手牵羊指定刘禅",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g119_13_pick_snatch_255_selected",
+        "g119_liushan_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g119_club3_snatch_raised",
+          "g119_liushan_selected"
+        ]
+      ]
+    },
+    {
+      "label": "取刘禅最左的一张决斗",
+      "timeout": 15,
+      "settle": 0.18,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "g117_picker_countdown",
+        "guide_snatch_title",
+        "g117_picker_slot_1_full",
+        "g117_picker_slot_2_empty"
+      ],
+      "expect_any": [
+        [
+          "g119_snatch_title",
+          "g119_take_spade_duel",
+          "g119_panel_occupancy_16_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "点击急袭进入田牌选择",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.8083333333333333,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g117_native_jixi_active_button"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g119_jixi_skill"
+        ]
+      ]
+    },
+    {
+      "label": "选择对应点数的田变为顺手牵羊",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g117_native_jixi_field_prompt",
+        "g119_field_3_ready",
+        "g117_field_third_card_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g119_jixi_field_prompt",
+          "g119_field_black4_slash_ready",
+          "g119_four_rank_slot"
+        ]
+      ]
+    },
+    {
+      "label": "指定急袭这一轮的目标",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g117_native_jixi_field_prompt",
+        "g119_field_3_selected",
+        "g119_liushan_clear",
+        "g117_field_third_card_prompt"
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g117_native_jixi_field_prompt",
+        "g119_field_3_selected",
+        "g119_liushan_selected",
+        "g117_field_third_card_prompt"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "按确认发动顺手牵羊",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g117_native_jixi_field_prompt",
+        "g119_field_3_selected",
+        "g119_liushan_selected",
+        "g117_field_third_card_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g119_jixi_field_prompt",
+          "g119_field_black4_slash_raised",
+          "g119_liushan_selected"
+        ]
+      ]
+    },
+    {
+      "label": "在对应目标的正确槽取牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "picker_slot": {
+        "area": "equipment",
+        "slot": "armor"
+      },
+      "expect": [
+        "g117_picker_countdown",
+        "guide_snatch_title",
+        "g117_picker_slot_2_empty",
+        "g119_lion_equipment_slot_full"
+      ],
+      "expect_any": [
+        [
+          "g119_snatch_title",
+          "g119_take_lion"
+        ]
+      ]
+    },
+    {
+      "label": "点击急袭进入田牌选择",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.8083333333333333,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g117_native_jixi_active_button"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g119_jixi_skill"
+        ]
+      ]
+    },
+    {
+      "label": "选择对应点数的田变为顺手牵羊",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g117_native_jixi_field_prompt",
+        "g119_field_2_ready",
+        "g117_field_third_empty_prompt",
+        "g117_field_second_card_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g119_jixi_field_prompt",
+          "g119_field_black3_slash_ready",
+          "g119_three_rank_slot"
+        ]
+      ]
+    },
+    {
+      "label": "急袭选田后补点右侧姜维",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g117_native_jixi_field_prompt",
+        "g119_field_2_selected",
+        "g119_jiangwei_clear",
+        "g117_field_third_empty_prompt",
+        "g117_field_second_card_prompt"
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g117_native_jixi_field_prompt",
+        "g119_field_2_selected",
+        "g119_jiangwei_selected",
+        "g117_field_third_empty_prompt",
+        "g117_field_second_card_prompt"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "按确认发动顺手牵羊",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g117_native_jixi_field_prompt",
+        "g119_field_2_selected",
+        "g119_jiangwei_selected",
+        "g117_field_third_empty_prompt",
+        "g117_field_second_card_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g119_jixi_field_prompt",
+          "g119_field_black3_slash_raised",
+          "g119_jiangwei_selected"
+        ]
+      ]
+    },
+    {
+      "label": "在对应目标的正确槽取牌",
+      "timeout": 15,
+      "settle": 0.18,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 3
+      },
+      "expect": [
+        "g117_picker_countdown",
+        "guide_snatch_title",
+        "g117_picker_slot_3_full",
+        "g117_picker_slot_4_empty"
+      ],
+      "expect_any": [
+        [
+          "g119_snatch_title",
+          "g119_take_diamond_peach"
+        ]
+      ]
+    },
+    {
+      "label": "选择♠J铁索连环",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 1,
+        "count": 7,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g119_spadej_chain_ready",
+        "g119_compressed_last_diamondq",
+        "g119_chain_first_slot"
+      ]
+    },
+    {
+      "label": "先选最右姜维横置",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": "g119_jiangwei_target",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g119_27_pick_chain_selected",
+        "g119_jiangwei_target"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g119_spadej_chain_raised",
+        "g119_jiangwei_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选正上刘禅横置",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": "g119_liushan_target",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g119_27_pick_chain_selected",
+        "g119_jiangwei_selected",
+        "g119_liushan_target"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g119_spadej_chain_raised",
+        "g119_liushan_selected",
+        "g119_jiangwei_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认横置刘禅和姜维",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g119_27_pick_chain_selected",
+        "g119_jiangwei_selected",
+        "g119_liushan_selected"
+      ]
+    },
+    {
+      "label": "选♥4火杀，保留手中的桃",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 1,
+        "count": 6,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g119_heart4_fire_slash_ready"
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g119_31_pick_fire_selected",
+        "g119_jiangwei_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "火杀未自动选中时点右侧姜维",
+      "timeout": 15,
+      "settle": 0,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g119_native_fire_target_prompt",
+        "g119_31_pick_fire_selected",
+        "g119_jiangwei_clear"
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g119_31_pick_fire_selected",
+        "g119_jiangwei_selected",
+        "g119_native_fire_target_prompt"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认火杀攻击穿藤甲的姜维",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g119_31_pick_fire_selected",
+        "g119_jiangwei_selected",
+        "g119_native_fire_target_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g119_heart4_fire_slash_raised",
+          "g119_jiangwei_selected"
+        ]
+      ]
+    },
+    {
+      "label": "姜维求桃时取消，等他自己用桃并保留♦Q桃",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g119_east_dying_response"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g119_native_jiangwei_dying_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g119_jiangwei_dying_phase_prompt",
+          "g119_diamondq_peach_ready"
+        ]
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g119_spadea_duel_ready",
+        "g119_diamondq_peach_ready",
+        "g119_jiangwei_recovered"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♠A决斗",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 3,
+        "count": 5,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g119_spadea_duel_ready",
+        "g119_hand_slot_before_34"
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g119_34_pick_duel_467_selected",
+        "g119_liushan_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "指定正上刘禅作为决斗目标",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4973958333333333,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g119_34_pick_duel_467_selected",
+        "g119_liushan_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g119_34_pick_duel_467_selected",
+          "g119_liushan_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g119_duel_raised_rank_35",
+          "g119_liushan_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♠A决斗，等结算",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g119_34_pick_duel_467_selected",
+        "g119_liushan_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g119_duel_raised_rank_35",
+          "g119_liushan_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选♣A决斗",
+      "timeout": 15,
+      "settle": 0.18,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g119_cluba_duel_ready",
+        "g119_hand_slot_before_37"
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g119_37_pick_duel_496_selected",
+        "g119_liushan_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "指定正上刘禅作为决斗目标",
+      "timeout": 15,
+      "settle": 0.18,
+      "tap": [
+        0.4973958333333333,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g119_37_pick_duel_496_selected",
+        "g119_liushan_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g119_37_pick_duel_496_selected",
+          "g119_liushan_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g119_duel_raised_rank_38",
+          "g119_liushan_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♣A决斗，等结算",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g119_37_pick_duel_496_selected",
+        "g119_liushan_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g119_duel_raised_rank_38",
+          "g119_liushan_selected"
+        ]
+      ]
+    },
+    {
+      "label": "刘禅求桃时取消，已自动结算则跳过",
+      "timeout": 15,
+      "settle": 0.18,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g119_north_dying_response"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g119_liushan_final_rescue_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "g119_liushan_dead"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g119_club3_snatch_raised",
+    "g119_club3_snatch_ready",
+    "g119_cluba_duel_ready",
+    "g119_diamond3_snatch_raised",
+    "g119_diamond3_snatch_ready",
+    "g119_diamond4_snatch_raised",
+    "g119_diamond4_snatch_ready",
+    "g119_diamond6_slash_raised",
+    "g119_diamond6_slash_ready",
+    "g119_diamondq_peach_ready",
+    "g119_field_black3_slash_raised",
+    "g119_field_black3_slash_ready",
+    "g119_field_black4_slash_raised",
+    "g119_field_black4_slash_ready",
+    "g119_heart4_fire_slash_raised",
+    "g119_heart4_fire_slash_ready",
+    "g119_spadea_duel_ready",
+    "g119_spadej_chain_raised",
+    "g119_spadej_chain_ready"
+  ]
+}

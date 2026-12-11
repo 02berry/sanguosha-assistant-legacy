@@ -1,0 +1,170 @@
+{
+  "stage": 177,
+  "source": "https://www.bilibili.com/video/BV1YUX5BhEDs/?p=7",
+  "stage_name": "为主脱困",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "简雍",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "发动巧说指定左上袁绍，选♥7无中生有赢过他的♦2闪。确认纵适，拿到♦2闪。",
+      "source_seconds": [
+        1,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "巧说",
+          "evidence": "发动巧说指定左上袁绍"
+        },
+        {
+          "op": "select_target",
+          "value": "左上袁绍",
+          "evidence": "指定左上袁绍"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♥7无中生有"
+            ],
+            "instruction": "选♥7无中生有赢过他的♦2闪"
+          },
+          "evidence": "选♥7无中生有赢过他的♦2闪"
+        },
+        {
+          "op": "confirm",
+          "value": "确认纵适",
+          "evidence": "确认纵适"
+        }
+      ],
+      "postcondition": "赢过他的♦2闪。拿到♦2闪"
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "用♥3桃给自己回血。再用♦6杀打左上袁绍，留下♦7杀。",
+      "source_seconds": [
+        10,
+        17
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥3桃",
+            "intent": "用",
+            "instruction": "用♥3桃给自己回血",
+            "target": "自己"
+          },
+          "evidence": "用♥3桃给自己回血"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打左上袁绍",
+            "target": "左上袁绍"
+          },
+          "evidence": "再用♦6杀打左上袁绍"
+        }
+      ],
+      "postcondition": "留下♦7杀"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♣Q借刀杀人，依次指定右上持诸葛连弩的主公刘备、左上袁绍。刘备激将询问时，用♦7杀替他响应，伤害袁绍。",
+      "source_seconds": [
+        17,
+        21
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣Q借刀杀人",
+            "intent": "用",
+            "instruction": "用♣Q借刀杀人"
+          },
+          "evidence": "用♣Q借刀杀人"
+        },
+        {
+          "op": "select_target",
+          "value": "右上持诸葛连弩的主公刘备、左上袁绍",
+          "evidence": "依次指定右上持诸葛连弩的主公刘备、左上袁绍"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀替他响应"
+          },
+          "evidence": "用♦7杀替他响应",
+          "when": "刘备激将询问时"
+        }
+      ],
+      "postcondition": "伤害袁绍"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♥2火攻指定自己。展示仅剩的♦2闪，并用同一张闪作同花色弃牌确认。等铁索传导，取消袁绍濒死求桃，等袁绍阵亡和刘备存活。",
+      "source_seconds": [
+        21,
+        34
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻指定自己",
+            "target": "自己"
+          },
+          "evidence": "用♥2火攻指定自己"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦2闪"
+            ],
+            "instruction": "展示仅剩的♦2闪",
+            "intent": "展示"
+          },
+          "evidence": "展示仅剩的♦2闪"
+        },
+        {
+          "op": "wait",
+          "value": "等铁索传导",
+          "evidence": "等铁索传导"
+        },
+        {
+          "op": "cancel",
+          "value": "取消袁绍濒死求桃",
+          "evidence": "取消袁绍濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等袁绍阵亡和刘备存活",
+          "evidence": "等袁绍阵亡和刘备存活"
+        }
+      ],
+      "postcondition": "等铁索传导。等袁绍阵亡和刘备存活",
+      "unresolved": [
+        {
+          "source_text": "并用同一张闪作同花色弃牌确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

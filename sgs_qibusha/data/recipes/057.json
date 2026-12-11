@@ -1,0 +1,579 @@
+{
+  "stage": 57,
+  "title": "离心离德",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1TjXWB5Esp/?p=7",
+  "locators": {
+    "g57_feast_heart_3_ready": {
+      "hand_template": "ui/stage57/g57_feast_heart_3.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.077
+    },
+    "g57_feast_heart_3_raised": {
+      "hand_template": "ui/stage57/g57_feast_heart_3.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.077
+    },
+    "g57_kirin_heart_5_ready": {
+      "hand_template": "ui/stage57/g57_kirin_heart_5.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.077
+    },
+    "g57_kirin_heart_5_raised": {
+      "hand_template": "ui/stage57/g57_kirin_heart_5.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.077
+    },
+    "g57_borrow_club_k_discard_ready": {
+      "hand_template": "ui/stage57/g57_borrow_club_k_discard.png",
+      "hand_state": "ready",
+      "rank_distance": 0.059,
+      "face_distance": 0.08
+    },
+    "g57_borrow_club_k_discard_raised": {
+      "hand_template": "ui/stage57/g57_borrow_club_k_discard.png",
+      "hand_state": "raised",
+      "rank_distance": 0.059,
+      "face_distance": 0.08
+    },
+    "g57_slash_spade_7_raised": {
+      "hand_template": "ui/stage57/g57_slash_spade_7.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.058,
+      "face_distance": 0.08
+    },
+    "g57_chengong_selected": {
+      "region": [
+        0.284375,
+        0.11851851851851852,
+        0.296875,
+        0.22037037037037038
+      ],
+      "selected_glow": 0.069
+    },
+    "g57_chengong_unselected": {
+      "region": [
+        0.284375,
+        0.11851851851851852,
+        0.296875,
+        0.22037037037037038
+      ],
+      "unselected_glow": 0.069
+    },
+    "g57_lvbu_selected": {
+      "region": [
+        0.5703125,
+        0.11851851851851852,
+        0.5817708333333333,
+        0.21388888888888888
+      ],
+      "selected_glow": 0.047
+    },
+    "g57_lvbu_unselected": {
+      "region": [
+        0.5703125,
+        0.11851851851851852,
+        0.5817708333333333,
+        0.21388888888888888
+      ],
+      "unselected_glow": 0.047
+    },
+    "g57_feast_title": {
+      "template": "ui/stage57/g57_feast_title.png",
+      "region": [
+        0.42291666666666666,
+        0.14537037037037037,
+        0.6041666666666666,
+        0.20925925925925926
+      ],
+      "max_distance": 0.085
+    },
+    "g57_feast_select_turn": {
+      "template": "ui/stage57/g57_feast_select_turn.png",
+      "region": [
+        0.4510416666666667,
+        0.5111111111111111,
+        0.553125,
+        0.5462962962962963
+      ],
+      "max_distance": 0.09
+    },
+    "g57_feast_pick_heart5_bow": {
+      "template": "ui/stage57/g57_feast_pick_heart5_bow.png",
+      "region": [
+        0.3541666666666667,
+        0.21944444444444444,
+        0.4484375,
+        0.4083333333333333
+      ],
+      "max_distance": 0.092
+    },
+    "g57_borrow_response_chengong": {
+      "region": [
+        0.24010416666666667,
+        0.7157407407407408,
+        0.4942708333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage57/g57_borrow_response_chengong_native_0012.png",
+      "max_distance": 0.092
+    },
+    "g57_kirin_spade5_horse": {
+      "template": "ui/stage57/g57_kirin_spade5_horse.png",
+      "region": [
+        0.42552083333333335,
+        0.34814814814814815,
+        0.50625,
+        0.48333333333333334
+      ],
+      "max_distance": 0.073
+    },
+    "g57_chengong_zhichi": {
+      "region": [
+        0.31302083333333336,
+        0.19166666666666668,
+        0.353125,
+        0.22777777777777777
+      ],
+      "template": "ui/stage57/g57_chengong_zhichi_native_2353.png",
+      "max_distance": 0.081
+    },
+    "g57_chengong_one_hp_empty": {
+      "template": "ui/stage57/g57_chengong_one_hp_empty.png",
+      "region": [
+        0.26927083333333335,
+        0.21481481481481482,
+        0.296875,
+        0.33425925925925926
+      ],
+      "max_distance": 0.093
+    },
+    "g57_biyue_prompt": {
+      "template": "ui/stage57/g57_biyue_prompt.png",
+      "region": [
+        0.42604166666666665,
+        0.7101851851851851,
+        0.578125,
+        0.7314814814814815
+      ],
+      "max_distance": 0.084
+    },
+    "g57_supply_shortage": {
+      "template": "ui/stage57/g57_supply_shortage.png",
+      "region": [
+        0.4166666666666667,
+        0.05,
+        0.5776041666666667,
+        0.1175925925925926
+      ],
+      "max_distance": 0.069
+    },
+    "g57_chengong_dying": {
+      "template": "ui/stage57/g57_chengong_dying.png",
+      "region": [
+        0.36666666666666664,
+        0.7101851851851851,
+        0.5526041666666667,
+        0.7314814814814815
+      ],
+      "max_distance": 0.085
+    },
+    "g57_lijian_button": {
+      "template": "ui/stage57/g57_lijian_button.png",
+      "region": [
+        0.765625,
+        0.8361111111111111,
+        0.8453125,
+        0.8935185185185185
+      ],
+      "max_distance": 0.074
+    },
+    "g57_lijian_prompt": {
+      "template": "ui/stage57/g57_lijian_prompt.png",
+      "region": [
+        0.3854166666666667,
+        0.7083333333333334,
+        0.7135416666666666,
+        0.7398148148148148
+      ],
+      "max_distance": 0.09
+    },
+    "g57_kirin_offer": {
+      "region": [
+        0.378125,
+        0.7101851851851851,
+        0.43802083333333336,
+        0.7416666666666667
+      ],
+      "template": "ui/guide/g68_kirin_ask.png",
+      "max_distance": 0.08
+    },
+    "g57_kirin_title_native": {
+      "region": [
+        0.44635416666666666,
+        0.2564814814814815,
+        0.553125,
+        0.30648148148148147
+      ],
+      "template": "ui/guide/g68_kirin_native_title.png",
+      "max_distance": 0.068
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "选择红桃3五谷丰登",
+      "expect": [
+        "battle_idle",
+        "g57_feast_heart_3_ready",
+        "card_slash_diamond_6_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g57_feast_heart_3_ready"
+    },
+    {
+      "label": "确认红桃3五谷丰登",
+      "expect": [
+        "battle_active_confirm",
+        "g57_feast_heart_3_raised"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "在五谷选牌第一格领取红桃5麒麟弓",
+      "expect": [
+        "g57_feast_title",
+        "g57_feast_select_turn",
+        "g57_feast_pick_heart5_bow"
+      ],
+      "settle": 0.23,
+      "timeout": 18,
+      "tap": [
+        0.39895833333333336,
+        0.3425925925925926
+      ]
+    },
+    {
+      "label": "选择手里的红桃5麒麟弓",
+      "expect": [
+        "battle_idle",
+        "g57_kirin_heart_5_ready",
+        "card_slash_diamond_6_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g57_kirin_heart_5_ready"
+    },
+    {
+      "label": "确认装备红桃5麒麟弓",
+      "expect": [
+        "battle_active_confirm",
+        "g57_kirin_heart_5_raised"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择方块6杀",
+      "expect": [
+        "battle_idle",
+        "card_slash_diamond_6_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "card_slash_diamond_6_ready"
+    },
+    {
+      "label": "选择左上陈宫为方块6杀目标",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "card_slash_diamond_6_raised",
+        "g57_chengong_unselected"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_slash_diamond_6_raised",
+          "g57_chengong_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块6杀攻击陈宫",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "g57_chengong_selected"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "出现麒麟弓发动提示时确认",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g57_kirin_offer"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "skip_if": [
+        [
+          "g57_kirin_title_native",
+          "g57_kirin_spade5_horse"
+        ],
+        [
+          "battle_idle",
+          "g57_chengong_zhichi",
+          "g57_borrow_club_k_discard_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点装备选择面板唯一的黑桃5绝影",
+      "expect": [
+        "g57_kirin_title_native",
+        "g57_kirin_spade5_horse"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.46296296296296297
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g57_chengong_zhichi",
+          "g57_borrow_club_k_discard_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "右下确认可用时点离间",
+      "expect": [
+        "battle_idle",
+        "g57_chengong_zhichi",
+        "g57_borrow_club_k_discard_ready",
+        "g57_lijian_button"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g57_lijian_button"
+    },
+    {
+      "label": "选手中梅花K借刀杀人作弃牌",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g57_lijian_prompt",
+        "g57_borrow_club_k_discard_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g57_borrow_club_k_discard_ready"
+    },
+    {
+      "label": "离间第一目标为右上吕布，吕布先杀",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g57_lijian_prompt",
+        "g57_borrow_club_k_discard_raised",
+        "g57_lvbu_unselected"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g57_lijian_prompt",
+          "g57_borrow_club_k_discard_raised",
+          "g57_lvbu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "离间第二目标为左上陈宫，陈宫后杀",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g57_lijian_prompt",
+        "g57_borrow_club_k_discard_raised",
+        "g57_lvbu_selected",
+        "g57_chengong_unselected"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g57_lijian_prompt",
+          "g57_borrow_club_k_discard_raised",
+          "g57_lvbu_selected",
+          "g57_chengong_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对离间两个目标后确认",
+      "expect": [
+        "battle_active_confirm",
+        "g57_borrow_club_k_discard_raised",
+        "g57_lvbu_selected",
+        "g57_chengong_selected"
+      ],
+      "settle": 0.23,
+      "timeout": 16,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "auxiliary": [
+        "g57_lijian_prompt"
+      ]
+    },
+    {
+      "label": "陈宫一血零手牌后结束出牌",
+      "expect": [
+        "battle_idle",
+        "g57_chengong_one_hp_empty"
+      ],
+      "settle": 0.23,
+      "timeout": 27,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g57_borrow_response_chengong",
+          "g57_slash_spade_7_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "在闭月询问中确定摸一张",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g57_biyue_prompt"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "skip_if": [
+        [
+          "g57_supply_shortage"
+        ],
+        [
+          "battle_active_confirm",
+          "g57_borrow_response_chengong",
+          "g57_slash_spade_7_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "吕布借刀指向陈宫，确认已自动抬起的黑桃7杀",
+      "expect": [
+        "battle_active_confirm",
+        "g57_borrow_response_chengong",
+        "g57_slash_spade_7_raised",
+        "g57_chengong_selected"
+      ],
+      "settle": 0.23,
+      "timeout": 28,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "陈宫濒死时取消救援",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g57_chengong_dying"
+      ],
+      "settle": 0.23,
+      "timeout": 18,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [
+    "g57_feast_heart_3_raised",
+    "g57_feast_heart_3_ready",
+    "g57_kirin_heart_5_raised",
+    "g57_kirin_heart_5_ready"
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "stage": 325,
+  "title": "胡笳悲怆",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=125",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g325_beige_landlord": {
+      "region": [
+        0.27708333333333335,
+        0.7166666666666667,
+        0.7223958333333333,
+        0.7416666666666667
+      ],
+      "template": "ui/stage325/g325_beige_landlord.png",
+      "max_distance": 0.085
+    },
+    "g325_beige_luji": {
+      "region": [
+        0.2755208333333333,
+        0.7166666666666667,
+        0.7291666666666666,
+        0.7416666666666667
+      ],
+      "template": "ui/stage325/g325_beige_luji.png",
+      "max_distance": 0.082
+    },
+    "g325_beige_self": {
+      "region": [
+        0.27760416666666665,
+        0.7166666666666667,
+        0.7244791666666667,
+        0.7416666666666667
+      ],
+      "template": "ui/stage325/g325_beige_self.png",
+      "max_distance": 0.085
+    },
+    "g325_chain_prompt": {
+      "region": [
+        0.34010416666666665,
+        0.7166666666666667,
+        0.625,
+        0.7416666666666667
+      ],
+      "template": "ui/stage325/g325_chain_prompt.png",
+      "max_distance": 0.087
+    },
+    "g325_club_2_shield": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage325/g325_club_2_shield.png",
+      "max_distance": 0.087
+    },
+    "g325_club_2_shield_up": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage325/g325_club_2_shield_up.png",
+      "max_distance": 0.11
+    },
+    "g325_diamond_2_jink": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage325/g325_diamond_2_jink.png",
+      "max_distance": 0.087
+    },
+    "g325_diamond_2_jink_up": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage325/g325_diamond_2_jink_up.png",
+      "max_distance": 0.11
+    },
+    "g325_diamond_9_slash": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage325/g325_diamond_9_slash.png",
+      "max_distance": 0.081
+    },
+    "g325_heart_3_peach_up": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage325/g325_heart_3_peach_up.png",
+      "max_distance": 0.11
+    },
+    "g325_heart_4_fire_slash": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage325/g325_heart_4_fire_slash.png",
+      "max_distance": 0.079
+    },
+    "g325_heart_4_fire_slash_step2_0231": {
+      "region": [
+        0.3697916666666667,
+        0.7620370370370371,
+        0.4630208333333333,
+        0.8296296296296296
+      ],
+      "template": "ui/stage325/g325_heart_4_fire_slash_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g325_heart_6_indulgence": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage325/g325_heart_6_indulgence.png",
+      "max_distance": 0.085
+    },
+    "g325_heart_6_indulgence_up": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage325/g325_heart_6_indulgence_up.png",
+      "max_distance": 0.11
+    },
+    "g325_heart_7_draw": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage325/g325_heart_7_draw.png",
+      "max_distance": 0.078
+    },
+    "g325_heart_7_draw_up": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage325/g325_heart_7_draw_up.png",
+      "max_distance": 0.11
+    },
+    "g325_heart_a_arrows": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage325/g325_heart_a_arrows.png",
+      "max_distance": 0.082
+    },
+    "g325_heart_a_arrows_up": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage325/g325_heart_a_arrows_up.png",
+      "max_distance": 0.11
+    },
+    "g325_landlord_dying": {
+      "region": [
+        0.353125,
+        0.7166666666666667,
+        0.4979166666666667,
+        0.7416666666666667
+      ],
+      "template": "ui/stage325/g325_landlord_dying.png",
+      "max_distance": 0.078
+    },
+    "g325_landlord_not_selected": {
+      "region": [
+        0.27239583333333334,
+        0.32592592592592595,
+        0.40729166666666666,
+        0.35462962962962963
+      ],
+      "unselected_glow": 0.082
+    },
+    "g325_landlord_selected": {
+      "region": [
+        0.27239583333333334,
+        0.32592592592592595,
+        0.40729166666666666,
+        0.35462962962962963
+      ],
+      "selected_glow": 0.082
+    },
+    "g325_luji_dying": {
+      "region": [
+        0.3541666666666667,
+        0.7166666666666667,
+        0.4942708333333333,
+        0.7416666666666667
+      ],
+      "template": "ui/stage325/g325_luji_dying.png",
+      "max_distance": 0.077
+    },
+    "g325_new_heart_7_draw": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage325/g325_new_heart_7_draw.png",
+      "max_distance": 0.077
+    },
+    "g325_self_not_selected": {
+      "region": [
+        0.865625,
+        0.9685185185185186,
+        0.9859375,
+        0.9990740740740741
+      ],
+      "unselected_glow": 0.08
+    },
+    "g325_self_selected": {
+      "region": [
+        0.865625,
+        0.9685185185185186,
+        0.9859375,
+        0.9990740740740741
+      ],
+      "selected_glow": 0.08
+    },
+    "g325_spade_4_thunder": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage325/g325_spade_4_thunder.png",
+      "max_distance": 0.077
+    },
+    "g325_spade_4_thunder_on_table": {
+      "region": [
+        0.45989583333333334,
+        0.37777777777777777,
+        0.5505208333333333,
+        0.5685185185185185
+      ],
+      "template": "ui/stage325/g325_spade_4_thunder_on_table.png",
+      "max_distance": 0.105
+    },
+    "g325_spade_j_chain": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage325/g325_spade_j_chain.png",
+      "max_distance": 0.074
+    },
+    "g325_spade_j_chain_raised": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage325/g325_spade_j_chain_raised.png",
+      "max_distance": 0.11
+    },
+    "g325_spade_k_horse": {
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.5463541666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage325/g325_spade_k_horse.png",
+      "max_distance": 0.075
+    },
+    "g325_spade_k_horse_up": {
+      "region": [
+        0.46770833333333334,
+        0.7481481481481481,
+        0.5463541666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage325/g325_spade_k_horse_up.png",
+      "max_distance": 0.11
+    },
+    "g325_thunder_slot2_before_arrows": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage325/g325_thunder_slot2_before_arrows.png",
+      "max_distance": 0.11
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g325_spade_j_chain_raised__raised_slot_standard_4_4": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage325/g325_spade_j_chain_raised.png",
+      "max_distance": 0.11,
+      "recorded_slot_geometry": {
+        "count": 4,
+        "slot": 4
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 705
+    },
+    "native_hand_ready_standard_3_1": {
+      "hand_slot_ready": {
+        "count": 3,
+        "slot": 1
+      }
+    },
+    "g325_spade_j_chain_raised__raised_slot_standard_4_4__native_pose": {
+      "hand_slot_selected": {
+        "count": 4,
+        "slot": 4
+      }
+    },
+    "native_hand_ready_standard_1_1": {
+      "hand_slot_ready": {
+        "count": 1,
+        "slot": 1
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "第四槽红桃4火杀拖向右侧友军陆绩",
+      "timeout": 15,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.40260416666666665,
+          0.8685185185185185
+        ],
+        "end": [
+          0.925,
+          0.3574074074074074
+        ],
+        "milliseconds": 350
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g325_heart_4_fire_slash"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g325_heart_4_fire_slash_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "在陆绩濒死提示下确认自动抬起的红桃3桃",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g325_luji_dying",
+        "g325_heart_3_peach_up"
+      ]
+    },
+    {
+      "label": "第一次悲歌选择第一槽红桃6乐不思蜀",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.1078125,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g325_beige_luji",
+        "g325_heart_6_indulgence"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g325_beige_luji",
+          "g325_heart_6_indulgence_up"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃乐不思蜀，让陆绩的悲歌判定结算",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g325_beige_luji",
+        "g325_heart_6_indulgence_up"
+      ]
+    },
+    {
+      "label": "陆绩分牌结束后选第四槽红桃7无中生有",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.40260416666666665,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g325_heart_7_draw"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g325_heart_7_draw_up"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认红桃7无中生有",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g325_heart_7_draw_up"
+      ]
+    },
+    {
+      "label": "选第五槽黑桃K大宛扩大攻击距离",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.5010416666666667,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g325_spade_k_horse",
+        "g325_spade_j_chain"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g325_spade_k_horse_up"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认装备大宛",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g325_spade_k_horse_up"
+      ]
+    },
+    {
+      "label": "大宛已装备，选第四槽黑桃J铁索连环",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.40260416666666665,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g325_spade_j_chain"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g325_chain_prompt",
+          "g325_spade_j_chain_raised",
+          "g325_landlord_not_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索先选左上地主麹义",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.3421875,
+        0.14351851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g325_chain_prompt",
+        "g325_spade_j_chain_raised",
+        "g325_landlord_not_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g325_chain_prompt",
+          "g325_spade_j_chain_raised",
+          "g325_landlord_selected",
+          "g325_self_not_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "地主已有橙框，再选右下自己",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.925,
+        0.8416666666666667
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g325_chain_prompt",
+        "g325_spade_j_chain_raised",
+        "g325_landlord_selected",
+        "g325_self_not_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g325_chain_prompt",
+          "g325_spade_j_chain_raised",
+          "g325_landlord_selected",
+          "g325_self_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "地主和自己均显示橙框后确认铁索连环",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g325_chain_prompt",
+        "g325_spade_j_chain_raised",
+        "g325_landlord_selected",
+        "g325_self_selected"
+      ]
+    },
+    {
+      "label": "两人横置后选择第一槽红桃A万箭齐发",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.1078125,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g325_heart_a_arrows",
+        "g325_thunder_slot2_before_arrows"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g325_heart_a_arrows_up"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用红桃A万箭齐发",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g325_heart_a_arrows_up"
+      ]
+    },
+    {
+      "label": "结算完万箭后从第一槽拖黑桃4雷杀到已横置的麹义",
+      "timeout": 15,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.1078125,
+          0.8685185185185185
+        ],
+        "end": [
+          0.3421875,
+          0.14351851851851852
+        ],
+        "milliseconds": 350
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g325_spade_4_thunder"
+      ]
+    },
+    {
+      "label": "地主受雷杀后选择第一槽方块2闪发动悲歌",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.1078125,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g325_beige_landlord",
+        "g325_spade_4_thunder_on_table",
+        "g325_diamond_2_jink"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g325_beige_landlord",
+          "g325_spade_4_thunder_on_table",
+          "g325_diamond_2_jink_up"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃方块2闪发动地主受伤后的悲歌",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g325_beige_landlord",
+        "g325_spade_4_thunder_on_table",
+        "g325_diamond_2_jink_up"
+      ]
+    },
+    {
+      "label": "连环雷伤传到自己后选择装备区梅花2仁王盾",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.20625,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g325_beige_self",
+        "g325_club_2_shield"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g325_beige_self",
+          "g325_club_2_shield_up"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃仁王盾发动悲歌",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g325_beige_self",
+        "g325_club_2_shield_up"
+      ]
+    },
+    {
+      "label": "取得方块9杀后从第二槽拖向麹义",
+      "timeout": 15,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.20625,
+          0.8685185185185185
+        ],
+        "end": [
+          0.3421875,
+          0.14351851851851852
+        ],
+        "milliseconds": 350
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g325_diamond_9_slash",
+        "g325_new_heart_7_draw"
+      ]
+    },
+    {
+      "label": "地主麹义濒死时取消求桃",
+      "timeout": 15,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g325_landlord_dying"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

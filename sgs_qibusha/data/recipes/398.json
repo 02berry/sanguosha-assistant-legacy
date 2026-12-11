@@ -1,0 +1,491 @@
+{
+  "stage": 398,
+  "title": "江东二乔",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=198",
+  "locators": {
+    "g398_borrow_weapon_and_victim_prompt": {
+      "region": [
+        0.18072916666666666,
+        0.7111111111111111,
+        0.8192708333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage398/g398_borrow_weapon_and_victim_prompt.png",
+      "max_distance": 0.074
+    },
+    "g398_cq_borrow_raised": {
+      "region": [
+        0.28229166666666666,
+        0.7444444444444445,
+        0.37447916666666664,
+        0.8231481481481482
+      ],
+      "template": "ui/stage398/g398_cq_borrow_raised.png",
+      "max_distance": 0.058
+    },
+    "g398_cq_borrow_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7574074074074074,
+        0.37447916666666664,
+        0.8361111111111111
+      ],
+      "template": "ui/stage398/g398_cq_borrow_ready.png",
+      "max_distance": 0.058
+    },
+    "g398_cq_borrow_ready_step2_0231": {
+      "region": [
+        0.2703125,
+        0.7638888888888888,
+        0.36354166666666665,
+        0.8333333333333334
+      ],
+      "template": "ui/stage398/g398_cq_borrow_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g398_d7_slash_on_table": {
+      "region": [
+        0.5411458333333333,
+        0.3962962962962963,
+        0.6229166666666667,
+        0.4898148148148148
+      ],
+      "template": "ui/stage398/g398_d7_slash_on_table.png",
+      "max_distance": 0.092
+    },
+    "g398_d7_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage398/g398_d7_slash_raised.png",
+      "max_distance": 0.058
+    },
+    "g398_d7_slash_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage398/g398_d7_slash_ready.png",
+      "max_distance": 0.058
+    },
+    "g398_dajiao_asks_for_jink": {
+      "region": [
+        0.3489583333333333,
+        0.7111111111111111,
+        0.6536458333333334,
+        0.7425925925925926
+      ],
+      "template": "ui/stage398/g398_dajiao_asks_for_jink.png",
+      "max_distance": 0.067
+    },
+    "g398_dajiao_d6_slash_on_table": {
+      "region": [
+        0.503125,
+        0.39351851851851855,
+        0.5848958333333333,
+        0.5157407407407407
+      ],
+      "template": "ui/stage398/g398_dajiao_d6_slash_on_table.png",
+      "max_distance": 0.09
+    },
+    "g398_daqiao_automatic_slash_target": {
+      "region": [
+        0.42083333333333334,
+        0.2861111111111111,
+        0.5776041666666667,
+        0.35648148148148145
+      ],
+      "template": "ui/stage398/g398_daqiao_automatic_slash_target.png",
+      "max_distance": 0.082
+    },
+    "g398_daqiao_dying_prompt": {
+      "region": [
+        0.3609375,
+        0.7111111111111111,
+        0.64375,
+        0.7425925925925926
+      ],
+      "template": "ui/stage398/g398_daqiao_dying_prompt.png",
+      "max_distance": 0.074
+    },
+    "g398_daqiao_selected_borrow": {
+      "region": [
+        0.42083333333333334,
+        0.2861111111111111,
+        0.5776041666666667,
+        0.3592592592592593
+      ],
+      "template": "ui/stage398/g398_daqiao_selected_borrow.png",
+      "max_distance": 0.086
+    },
+    "g398_daqiao_selected_for_tianxiang": {
+      "region": [
+        0.42083333333333334,
+        0.28425925925925927,
+        0.5791666666666667,
+        0.3592592592592593
+      ],
+      "template": "ui/stage398/g398_daqiao_selected_for_tianxiang.png",
+      "max_distance": 0.086
+    },
+    "g398_h10_slash_tianxiang_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage398/g398_h10_slash_tianxiang_raised.png",
+      "max_distance": 0.058
+    },
+    "g398_h10_slash_tianxiang_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage398/g398_h10_slash_tianxiang_ready.png",
+      "max_distance": 0.058
+    },
+    "g398_lose_health_and_take_card": {
+      "region": [
+        0.4869791666666667,
+        0.612037037037037,
+        0.7036458333333333,
+        0.6925925925925925
+      ],
+      "template": "ui/stage398/g398_lose_health_and_take_card.png",
+      "max_distance": 0.069
+    },
+    "g398_official_d6_borrow_response": {
+      "region": [
+        0.5020833333333333,
+        0.4009259259259259,
+        0.5786458333333333,
+        0.48055555555555557
+      ],
+      "template": "ui/stage398/g398_official_d6_borrow_response.png",
+      "max_distance": 0.105
+    },
+    "g398_official_d7_to_first": {
+      "region": [
+        0.07395833333333333,
+        0.7638888888888888,
+        0.15625,
+        0.8342592592592593
+      ],
+      "template": "ui/stage398/g398_official_d7_to_first.png",
+      "max_distance": 0.12
+    },
+    "g398_official_daqiao_dying": {
+      "region": [
+        0.4828125,
+        0.11574074074074074,
+        0.5125,
+        0.21666666666666667
+      ],
+      "template": "ui/stage398/g398_official_daqiao_dying.png",
+      "max_distance": 0.095
+    },
+    "g398_official_daqiao_glow": {
+      "region": [
+        0.43072916666666666,
+        0.33425925925925926,
+        0.5625,
+        0.3574074074074074
+      ],
+      "selected_glow": 0.15
+    },
+    "g398_official_daqiao_unselected": {
+      "region": [
+        0.43072916666666666,
+        0.33425925925925926,
+        0.5625,
+        0.3574074074074074
+      ],
+      "unselected_glow": 0.15
+    },
+    "g398_official_h10_first": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.15885416666666666,
+        0.8342592592592593
+      ],
+      "template": "ui/stage398/g398_official_h10_first.png",
+      "max_distance": 0.105
+    },
+    "g398_official_right_lose_health": {
+      "region": [
+        0.490625,
+        0.5972222222222222,
+        0.7171875,
+        0.6833333333333333
+      ],
+      "text": [
+        "失去1体力并获得牌",
+        "失去体力并获得牌"
+      ],
+      "exact": false,
+      "scale": 1.55
+    },
+    "g398_take_damage_and_draw": {
+      "region": [
+        0.2921875,
+        0.612037037037037,
+        0.4635416666666667,
+        0.6925925925925925
+      ],
+      "template": "ui/stage398/g398_take_damage_and_draw.png",
+      "max_distance": 0.068
+    },
+    "g398_target_slash_prompt": {
+      "region": [
+        0.359375,
+        0.7111111111111111,
+        0.6421875,
+        0.7425925925925926
+      ],
+      "template": "ui/stage398/g398_target_slash_prompt.png",
+      "max_distance": 0.073
+    },
+    "g398_tianxiang_prompt": {
+      "region": [
+        0.4239583333333333,
+        0.7111111111111111,
+        0.5791666666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage398/g398_tianxiang_prompt.png",
+      "max_distance": 0.075
+    },
+    "g398_xiaoqiao_selected_as_victim": {
+      "region": [
+        0.8541666666666666,
+        0.9425925925925925,
+        0.9947916666666666,
+        0.9972222222222222
+      ],
+      "template": "ui/stage398/g398_xiaoqiao_selected_as_victim.png",
+      "max_distance": 0.088
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "选择第三槽梅花Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.3265625,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g398_cq_borrow_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g398_cq_borrow_ready_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "确认借刀已自动选择大乔持刀，界小乔为挨杀人",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g398_borrow_weapon_and_victim_prompt",
+        "g398_cq_borrow_raised",
+        "g398_daqiao_selected_borrow",
+        "g398_xiaoqiao_selected_as_victim"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g398_official_daqiao_glow"
+        ]
+      ]
+    },
+    {
+      "label": "大乔出方块6杀后取消出闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g398_dajiao_asks_for_jink",
+        "g398_dajiao_d6_slash_on_table"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "g398_official_d6_borrow_response",
+          "g398_official_daqiao_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g398_tianxiang_prompt",
+          "g398_daqiao_selected_for_tianxiang",
+          "g398_h10_slash_tianxiang_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "天香选择首槽红桃10杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.11822916666666666,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g398_tianxiang_prompt",
+        "g398_daqiao_selected_for_tianxiang",
+        "g398_h10_slash_tianxiang_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g398_official_daqiao_glow",
+          "g398_official_h10_first"
+        ]
+      ]
+    },
+    {
+      "label": "确认红桃10杀发动天香，目标已自动为上方大乔",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g398_tianxiang_prompt",
+        "g398_daqiao_selected_for_tianxiang",
+        "g398_h10_slash_tianxiang_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g398_official_daqiao_glow"
+        ]
+      ]
+    },
+    {
+      "label": "选择右项失去1体力并获得牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6,
+        0.6509259259259259
+      ],
+      "expect": [
+        "g398_take_damage_and_draw",
+        "g398_lose_health_and_take_card"
+      ],
+      "expect_any": [
+        [
+          "g398_official_right_lose_health"
+        ]
+      ]
+    },
+    {
+      "label": "选择仅余的方块7杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.11822916666666666,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g398_d7_slash_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g398_official_d7_to_first"
+        ]
+      ]
+    },
+    {
+      "label": "确认方块7杀已自动指定上方大乔",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "取消救援濒死的大乔",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g398_daqiao_dying_prompt",
+        "g398_d7_slash_on_table"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "g398_official_daqiao_dying"
+        ]
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

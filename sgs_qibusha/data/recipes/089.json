@@ -1,0 +1,1287 @@
+{
+  "stage": 89,
+  "title": "仗剑三尺",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1beXsBDEtr/?p=9",
+  "locators": {
+    "g89_00_snatch_pick_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g89_00_snatch_pick_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g89_04_nanman_pick_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g89_04_nanman_pick_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g89_06_archers_pick_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g89_06_archers_pick_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g89_08_draw_pick_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g89_08_draw_pick_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g89_15_wine_pick_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g89_15_wine_pick_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g89_17_slash_pair_pick_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g89_17_slash_pair_pick_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g89_23_slash_li_pick_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 5,
+        "count": 6
+      }
+    },
+    "g89_23_slash_li_pick_hand_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 5,
+        "count": 6
+      }
+    },
+    "g89_club2_is_second_slot_state_prompt": {
+      "region": [
+        0.17395833333333333,
+        0.7694444444444445,
+        0.24583333333333332,
+        0.825925925925926
+      ],
+      "template": "ui/stage89/g89_club2_is_second_slot_state_prompt.png",
+      "max_distance": 0.078
+    },
+    "g89_club2_slash_lifting_state_prompt": {
+      "region": [
+        0.075,
+        0.75,
+        0.1484375,
+        0.8212962962962963
+      ],
+      "template": "ui/stage89/g89_club2_slash_lifting_state_prompt.png",
+      "max_distance": 0.083
+    },
+    "g89_club2_slash_raised_visible_state_prompt": {
+      "region": [
+        0.075,
+        0.7490740740740741,
+        0.1484375,
+        0.8203703703703704
+      ],
+      "template": "ui/stage89/g89_club2_slash_raised_visible_state_prompt.png",
+      "max_distance": 0.114
+    },
+    "g89_club2_slash_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage89/g89_club2_slash_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g89_club7_nanman_raised_visible_state_prompt": {
+      "region": [
+        0.07447916666666667,
+        0.7518518518518519,
+        0.14791666666666667,
+        0.8157407407407408
+      ],
+      "template": "ui/stage89/g89_club7_nanman_raised_visible_state_prompt.png",
+      "max_distance": 0.084
+    },
+    "g89_club7_nanman_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage89/g89_club7_nanman_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g89_diamond3_snatch_raised_selected_state_prompt": {
+      "region": [
+        0.1734375,
+        0.7509259259259259,
+        0.246875,
+        0.8157407407407408
+      ],
+      "template": "ui/stage89/g89_diamond3_snatch_raised_selected_state_prompt.png",
+      "max_distance": 0.085
+    },
+    "g89_diamond3_snatch_raised_visible_state_prompt": {
+      "region": [
+        0.1734375,
+        0.7509259259259259,
+        0.246875,
+        0.8157407407407408
+      ],
+      "template": "ui/stage89/g89_diamond3_snatch_raised_visible_state_prompt.png",
+      "max_distance": 0.085
+    },
+    "g89_diamond3_snatch_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage89/g89_diamond3_snatch_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.035,
+      "face_distance": 0.061
+    },
+    "g89_diamond6_slash_raised_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage89/g89_diamond6_slash_raised_state_prompt.png",
+      "hand_state": "raised",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g89_diamond6_slash_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage89/g89_diamond6_slash_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g89_diamond9_now_second_slot_state_prompt": {
+      "region": [
+        0.1734375,
+        0.7675925925925926,
+        0.24322916666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage89/g89_diamond9_now_second_slot_state_prompt.png",
+      "max_distance": 0.081
+    },
+    "g89_diamond9_wine_raised_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage89/g89_diamond9_wine_raised_state_prompt.png",
+      "hand_state": "raised",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g89_diamond9_wine_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage89/g89_diamond9_wine_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g89_diamondk_in_tianyi_panel_state_prompt": {
+      "region": [
+        0.4005208333333333,
+        0.3138888888888889,
+        0.4734375,
+        0.48055555555555557
+      ],
+      "template": "ui/stage89/g89_diamondk_in_tianyi_panel_state_prompt.png",
+      "max_distance": 0.078
+    },
+    "g89_diamondk_slash_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage89/g89_diamondk_slash_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g89_heart7_draw_raised_visible_state_prompt": {
+      "region": [
+        0.17395833333333333,
+        0.7518518518518519,
+        0.246875,
+        0.8185185185185185
+      ],
+      "template": "ui/stage89/g89_heart7_draw_raised_visible_state_prompt.png",
+      "max_distance": 0.083
+    },
+    "g89_heart7_draw_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage89/g89_heart7_draw_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g89_hearta_archers_raised_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage89/g89_hearta_archers_raised_state_prompt.png",
+      "hand_state": "raised",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g89_hearta_archers_ready_state_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage89/g89_hearta_archers_ready_state_prompt.png",
+      "hand_state": "ready",
+      "rank_distance": 0.065,
+      "face_distance": 0.076
+    },
+    "g89_lejin_fallen_state_prompt": {
+      "region": [
+        0.6130208333333333,
+        0.06574074074074074,
+        0.6755208333333333,
+        0.27685185185185185
+      ],
+      "template": "ui/stage89/g89_lejin_fallen_state_prompt.png",
+      "max_distance": 0.089
+    },
+    "g89_lejin_rescue_state_prompt": {
+      "region": [
+        0.35885416666666664,
+        0.712037037037037,
+        0.4270833333333333,
+        0.7351851851851852
+      ],
+      "template": "ui/stage89/g89_lejin_rescue_state_prompt.png",
+      "max_distance": 0.066
+    },
+    "g89_lejin_seat_state_prompt": {
+      "region": [
+        0.590625,
+        0.04814814814814815,
+        0.6125,
+        0.13240740740740742
+      ],
+      "template": "ui/stage89/g89_lejin_seat_state_prompt.png",
+      "max_distance": 0.146
+    },
+    "g89_lejin_selected_edge": {
+      "region": [
+        0.5989583333333334,
+        0.32314814814814813,
+        0.6927083333333334,
+        0.34814814814814815
+      ],
+      "selected_glow": 0.065
+    },
+    "g89_lejin_selected_pair_slash_state_prompt": {
+      "region": [
+        0.6041666666666666,
+        0.31203703703703706,
+        0.6911458333333333,
+        0.34629629629629627
+      ],
+      "template": "ui/stage89/g89_lejin_selected_pair_slash_state_prompt.png",
+      "max_distance": 0.095
+    },
+    "g89_lejin_selected_state_prompt": {
+      "region": [
+        0.5979166666666667,
+        0.31851851851851853,
+        0.6979166666666666,
+        0.3509259259259259
+      ],
+      "template": "ui/stage89/g89_lejin_selected_state_prompt.png",
+      "max_distance": 0.087
+    },
+    "g89_lejin_unselected_edge": {
+      "region": [
+        0.5989583333333334,
+        0.32314814814814813,
+        0.6927083333333334,
+        0.34814814814814815
+      ],
+      "unselected_glow": 0.065
+    },
+    "g89_lidian_fallen_state_prompt": {
+      "region": [
+        0.3229166666666667,
+        0.06296296296296296,
+        0.4010416666666667,
+        0.2796296296296296
+      ],
+      "template": "ui/stage89/g89_lidian_fallen_state_prompt.png",
+      "max_distance": 0.088
+    },
+    "g89_lidian_seat_state_prompt": {
+      "region": [
+        0.2989583333333333,
+        0.07037037037037037,
+        0.31875,
+        0.14814814814814814
+      ],
+      "template": "ui/stage89/g89_lidian_seat_state_prompt.png",
+      "max_distance": 0.14
+    },
+    "g89_lidian_selected_edge": {
+      "region": [
+        0.3020833333333333,
+        0.32314814814814813,
+        0.409375,
+        0.34814814814814815
+      ],
+      "selected_glow": 0.065
+    },
+    "g89_lidian_selected_state_prompt": {
+      "region": [
+        0.303125,
+        0.32037037037037036,
+        0.4125,
+        0.3472222222222222
+      ],
+      "template": "ui/stage89/g89_lidian_selected_state_prompt.png",
+      "max_distance": 0.086
+    },
+    "g89_lidian_unselected_edge": {
+      "region": [
+        0.3020833333333333,
+        0.32314814814814813,
+        0.409375,
+        0.34814814814814815
+      ],
+      "unselected_glow": 0.065
+    },
+    "g89_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "g89_picker_first_full": {
+      "region": [
+        0.12864583333333332,
+        0.25,
+        0.21458333333333332,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.6
+    },
+    "g89_picker_second_empty": {
+      "region": [
+        0.23020833333333332,
+        0.25,
+        0.31614583333333335,
+        0.2916666666666667
+      ],
+      "max_brightness": 0.48
+    },
+    "g89_snatch_native_target_prompt_short": {
+      "region": [
+        0.3229166666666667,
+        0.7138888888888889,
+        0.446875,
+        0.7453703703703703
+      ],
+      "template": "ui/stage89/g89_snatch_native_target_prompt_short.png",
+      "max_distance": 0.09
+    },
+    "g89_snatch_native_unselected": {
+      "region": [
+        0.17447916666666666,
+        0.7648148148148148,
+        0.25416666666666665,
+        0.8231481481481482
+      ],
+      "template": "ui/stage89/g89_snatch_native_unselected.png",
+      "max_distance": 0.07
+    },
+    "g89_snatch_panel_title_state_prompt": {
+      "region": [
+        0.4244791666666667,
+        0.15555555555555556,
+        0.5739583333333333,
+        0.20833333333333334
+      ],
+      "template": "ui/stage89/g89_snatch_panel_title_state_prompt.png",
+      "max_distance": 0.09
+    },
+    "g89_snatch_top_club2_slash_state_prompt": {
+      "region": [
+        0.1296875,
+        0.2564814814814815,
+        0.20989583333333334,
+        0.4703703703703704
+      ],
+      "template": "ui/stage89/g89_snatch_top_club2_slash_state_prompt.png",
+      "max_distance": 0.084
+    },
+    "g89_tianyi_active_control": {
+      "region": [
+        0.7770833333333333,
+        0.8490740740740741,
+        0.8333333333333334,
+        0.9074074074074074
+      ],
+      "template": "ui/stage89/g89_tianyi_active_control.png",
+      "max_distance": 0.085
+    },
+    "g89_tianyi_button_state_prompt": {
+      "region": [
+        0.771875,
+        0.8703703703703703,
+        0.8390625,
+        0.9175925925925926
+      ],
+      "template": "ui/stage89/g89_tianyi_button_state_prompt.png",
+      "max_distance": 0.091
+    },
+    "g89_tianyi_double_slash_prompt_state_prompt": {
+      "region": [
+        0.32864583333333336,
+        0.7111111111111111,
+        0.71875,
+        0.737037037037037
+      ],
+      "template": "ui/stage89/g89_tianyi_double_slash_prompt_state_prompt.png",
+      "max_distance": 0.092
+    },
+    "g89_tianyi_panel_confirm_state_prompt": {
+      "region": [
+        0.4432291666666667,
+        0.5675925925925925,
+        0.5546875,
+        0.6444444444444445
+      ],
+      "template": "ui/stage89/g89_tianyi_panel_confirm_state_prompt.png",
+      "max_distance": 0.075
+    },
+    "g89_tianyi_panel_title_selected_state_prompt": {
+      "region": [
+        0.45989583333333334,
+        0.22962962962962963,
+        0.5505208333333333,
+        0.29259259259259257
+      ],
+      "template": "ui/stage89/g89_tianyi_panel_title_selected_state_prompt.png",
+      "max_distance": 0.085
+    },
+    "g89_tianyi_panel_title_state_prompt": {
+      "region": [
+        0.45989583333333334,
+        0.21851851851851853,
+        0.5505208333333333,
+        0.2777777777777778
+      ],
+      "template": "ui/stage89/g89_tianyi_panel_title_state_prompt.png",
+      "max_distance": 0.085
+    },
+    "g89_tianyi_select_target_state_prompt": {
+      "region": [
+        0.36614583333333334,
+        0.7111111111111111,
+        0.578125,
+        0.7361111111111112
+      ],
+      "template": "ui/stage89/g89_tianyi_select_target_state_prompt.png",
+      "max_distance": 0.087
+    },
+    "g89_two_cards_remaining_after_tianyi_state_prompt": {
+      "region": [
+        0.8114583333333333,
+        0.9546296296296296,
+        0.8505208333333333,
+        0.9962962962962963
+      ],
+      "template": "ui/stage89/g89_two_cards_remaining_after_tianyi_state_prompt.png",
+      "max_distance": 0.076
+    },
+    "g89_wine_resolved_and_sole_card_state_prompt": {
+      "region": [
+        0.8114583333333333,
+        0.9592592592592593,
+        0.8505208333333333,
+        0.9962962962962963
+      ],
+      "template": "ui/stage89/g89_wine_resolved_and_sole_card_state_prompt.png",
+      "max_distance": 0.075
+    },
+    "g89_zhangliao_fallen_state_prompt": {
+      "region": [
+        0.9005208333333333,
+        0.23425925925925925,
+        0.9354166666666667,
+        0.49074074074074076
+      ],
+      "template": "ui/stage89/g89_zhangliao_fallen_state_prompt.png",
+      "max_distance": 0.079
+    },
+    "g89_zhangliao_seat_state_prompt": {
+      "region": [
+        0.86875,
+        0.22685185185185186,
+        0.8942708333333333,
+        0.3175925925925926
+      ],
+      "template": "ui/stage89/g89_zhangliao_seat_state_prompt.png",
+      "max_distance": 0.155
+    },
+    "g89_zhangliao_selected_edge": {
+      "region": [
+        0.8791666666666667,
+        0.524074074074074,
+        0.9791666666666666,
+        0.5462962962962963
+      ],
+      "selected_glow": 0.065
+    },
+    "g89_zhangliao_selected_pair_slash_state_prompt": {
+      "region": [
+        0.86875,
+        0.5194444444444445,
+        0.9114583333333334,
+        0.5462962962962963
+      ],
+      "template": "ui/stage89/g89_zhangliao_selected_pair_slash_state_prompt.png",
+      "max_distance": 0.095
+    },
+    "g89_zhangliao_selected_state_prompt": {
+      "region": [
+        0.8692708333333333,
+        0.5111111111111111,
+        0.9166666666666666,
+        0.5509259259259259
+      ],
+      "template": "ui/stage89/g89_zhangliao_selected_state_prompt.png",
+      "max_distance": 0.09
+    },
+    "g89_zhangliao_unselected_edge": {
+      "region": [
+        0.8791666666666667,
+        0.524074074074074,
+        0.9791666666666666,
+        0.5462962962962963
+      ],
+      "unselected_glow": 0.065
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage89/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_000047_e8e665",
+        "frame": "26_lidian_dying.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选♦3顺手牵羊",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g89_00_snatch_pick_hand_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g89_snatch_native_unselected"
+        ],
+        [
+          "battle_idle",
+          "g89_diamond3_snatch_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g89_00_snatch_pick_hand_slot_selected",
+          "g89_zhangliao_selected_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "指定最右张辽",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "g89_00_snatch_pick_hand_slot_selected",
+        "g89_snatch_native_target_prompt_short",
+        "g89_zhangliao_unselected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g89_diamond3_snatch_raised_visible_state_prompt",
+          "g89_zhangliao_seat_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g89_00_snatch_pick_hand_slot_selected",
+          "g89_zhangliao_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g89_diamond3_snatch_raised_selected_state_prompt",
+          "g89_zhangliao_selected_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对已选张辽，确认♦3顺手牵羊",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g89_00_snatch_pick_hand_slot_selected",
+        "g89_zhangliao_selected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g89_diamond3_snatch_raised_selected_state_prompt",
+          "g89_zhangliao_selected_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "取张辽上排唯一♣2杀",
+      "timeout": 18,
+      "settle": 0.48,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "g89_picker_countdown",
+        "g89_picker_first_full",
+        "g89_picker_second_empty"
+      ],
+      "expect_any": [
+        [
+          "g89_snatch_panel_title_state_prompt",
+          "g89_snatch_top_club2_slash_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g89_club2_is_second_slot_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♣7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g89_04_nanman_pick_hand_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g89_club2_is_second_slot_state_prompt",
+          "g89_club7_nanman_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g89_04_nanman_pick_hand_slot_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♣7南蛮入侵，等忘隙补牌",
+      "timeout": 24,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g89_04_nanman_pick_hand_slot_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g89_club7_nanman_raised_visible_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选忘隙补来的♥A万箭齐发",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g89_06_archers_pick_hand_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g89_hearta_archers_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g89_06_archers_pick_hand_slot_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♥A万箭齐发，等忘隙再补牌",
+      "timeout": 24,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g89_06_archers_pick_hand_slot_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g89_hearta_archers_raised_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选忘隙补来的♥7无中生有",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g89_08_draw_pick_hand_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g89_heart7_draw_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g89_08_draw_pick_hand_slot_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♥7无中生有，获得♦K杀和♦9酒",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g89_08_draw_pick_hand_slot_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g89_heart7_draw_raised_visible_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "摸到♦9酒后发动天义",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.8046875,
+        0.8925925925925926
+      ],
+      "expect": [
+        "battle_idle",
+        "g89_tianyi_button_state_prompt",
+        "g89_diamond9_wine_ready_state_prompt"
+      ]
+    },
+    {
+      "label": "天义指定右上乐进",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g89_tianyi_active_control",
+        "g89_lejin_unselected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g89_tianyi_select_target_state_prompt",
+          "g89_lejin_seat_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g89_tianyi_active_control",
+          "g89_lejin_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g89_tianyi_select_target_state_prompt",
+          "g89_lejin_selected_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认与右上乐进拼点",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g89_tianyi_active_control",
+        "g89_lejin_selected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g89_tianyi_select_target_state_prompt",
+          "g89_lejin_selected_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "天义拼点选择第二槽♦K杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      },
+      "expect": [
+        "g89_tianyi_panel_title_state_prompt",
+        "g89_diamondk_slash_ready_state_prompt"
+      ]
+    },
+    {
+      "label": "核对天义面板放入♦K杀，点击面板内确定",
+      "timeout": 18,
+      "settle": 0.55,
+      "tap": [
+        0.5,
+        0.600925925925926
+      ],
+      "expect": [
+        "g89_tianyi_panel_title_selected_state_prompt",
+        "g89_tianyi_panel_confirm_state_prompt",
+        "g89_diamondk_in_tianyi_panel_state_prompt"
+      ]
+    },
+    {
+      "label": "天义拼点结算后选择♦9酒",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g89_15_wine_pick_hand_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g89_two_cards_remaining_after_tianyi_state_prompt",
+          "g89_diamond9_now_second_slot_state_prompt",
+          "g89_diamond9_wine_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g89_15_wine_pick_hand_slot_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用♦9酒",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g89_15_wine_pick_hand_slot_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g89_diamond9_wine_raised_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选♣2酒杀，准备两个指定目标",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_idle",
+        "g89_17_slash_pair_pick_hand_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g89_wine_resolved_and_sole_card_state_prompt",
+          "g89_club2_slash_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g89_17_slash_pair_pick_hand_slot_selected",
+          "g89_lejin_selected_edge",
+          "g89_zhangliao_selected_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "酒杀第一目标选右上乐进",
+      "timeout": 18,
+      "settle": 0.1,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g89_17_slash_pair_pick_hand_slot_selected",
+        "g89_lejin_unselected_edge",
+        "g89_zhangliao_unselected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g89_club2_slash_lifting_state_prompt",
+          "g89_tianyi_double_slash_prompt_state_prompt",
+          "g89_lejin_seat_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g89_17_slash_pair_pick_hand_slot_selected",
+          "g89_lejin_selected_edge",
+          "g89_zhangliao_selected_edge"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g89_17_slash_pair_pick_hand_slot_selected",
+          "g89_lejin_selected_edge",
+          "g89_zhangliao_unselected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g89_club2_slash_raised_visible_state_prompt",
+          "g89_lejin_selected_pair_slash_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "乐进已选中，酒杀第二目标选最右张辽",
+      "timeout": 18,
+      "settle": 0.1,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g89_17_slash_pair_pick_hand_slot_selected",
+        "g89_lejin_selected_edge",
+        "g89_zhangliao_unselected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g89_club2_slash_raised_visible_state_prompt",
+          "g89_tianyi_double_slash_prompt_state_prompt",
+          "g89_lejin_selected_pair_slash_state_prompt",
+          "g89_zhangliao_seat_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g89_17_slash_pair_pick_hand_slot_selected",
+          "g89_lejin_selected_edge",
+          "g89_zhangliao_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g89_club2_slash_raised_visible_state_prompt",
+          "g89_lejin_selected_pair_slash_state_prompt",
+          "g89_zhangliao_selected_pair_slash_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "两人均描边后确认♣2酒杀",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g89_17_slash_pair_pick_hand_slot_selected",
+        "g89_lejin_selected_edge",
+        "g89_zhangliao_selected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g89_club2_slash_raised_visible_state_prompt",
+          "g89_tianyi_double_slash_prompt_state_prompt",
+          "g89_lejin_selected_pair_slash_state_prompt",
+          "g89_zhangliao_selected_pair_slash_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "张辽濒死时取消求桃",
+      "timeout": 25,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g89_lejin_rescue_state_prompt",
+          "g89_zhangliao_fallen_state_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    },
+    {
+      "label": "张辽已阵亡，再取消乐进的求桃",
+      "timeout": 29,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g89_lejin_fallen_state_prompt",
+          "g89_diamond6_slash_ready_state_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "next"
+    },
+    {
+      "label": "两名反贼阵亡后选奖牌♦6杀",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 5,
+        "count": 6
+      },
+      "expect": [
+        "battle_idle",
+        "g89_23_slash_li_pick_hand_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g89_lejin_fallen_state_prompt",
+          "g89_diamond6_slash_ready_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g89_23_slash_li_pick_hand_slot_selected",
+          "g89_lidian_selected_edge"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "奖牌♦6杀指定左上李典",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g89_23_slash_li_pick_hand_slot_selected",
+        "g89_lidian_unselected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g89_diamond6_slash_raised_state_prompt",
+          "g89_lidian_seat_state_prompt",
+          "g89_lejin_fallen_state_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g89_23_slash_li_pick_hand_slot_selected",
+          "g89_lidian_selected_edge"
+        ],
+        [
+          "battle_active_confirm",
+          "g89_diamond6_slash_raised_state_prompt",
+          "g89_lidian_selected_state_prompt",
+          "g89_lejin_fallen_state_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认以奖牌♦6杀指定李典",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g89_23_slash_li_pick_hand_slot_selected",
+        "g89_lidian_selected_edge"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g89_diamond6_slash_raised_state_prompt",
+          "g89_lidian_selected_state_prompt",
+          "g89_lejin_fallen_state_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "取消内奸李典的求桃，等待结算",
+      "timeout": 30,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g89_lidian_fallen_state_prompt",
+          "g89_lejin_fallen_state_prompt",
+          "g89_zhangliao_fallen_state_prompt"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "g89_club2_slash_ready_state_prompt",
+    "g89_club7_nanman_ready_state_prompt",
+    "g89_diamond3_snatch_ready_state_prompt",
+    "g89_diamond6_slash_raised_state_prompt",
+    "g89_diamond6_slash_ready_state_prompt",
+    "g89_diamond9_wine_raised_state_prompt",
+    "g89_diamond9_wine_ready_state_prompt",
+    "g89_diamondk_slash_ready_state_prompt",
+    "g89_heart7_draw_ready_state_prompt",
+    "g89_hearta_archers_raised_state_prompt",
+    "g89_hearta_archers_ready_state_prompt"
+  ]
+}

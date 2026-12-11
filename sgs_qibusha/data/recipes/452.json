@@ -1,0 +1,277 @@
+{
+  "stage": 452,
+  "title": "阵前嬉戏",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=52",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g452_diamond2_jink_and_fire_slash_on_table": {
+      "region": [
+        0.4244791666666667,
+        0.3435185185185185,
+        0.5776041666666667,
+        0.5277777777777778
+      ],
+      "template": "ui/stage452/diamond2_jink_and_fire_slash_on_table.png",
+      "max_distance": 0.12
+    },
+    "g452_diamond2_jink_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage452/diamond2_jink_raised.png",
+      "max_distance": 0.1
+    },
+    "g452_diamond2_jink_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage452/diamond2_jink_ready.png",
+      "max_distance": 0.1
+    },
+    "g452_guan_suo_dying_prompt": {
+      "region": [
+        0.353125,
+        0.7111111111111111,
+        0.6307291666666667,
+        0.7361111111111112
+      ],
+      "template": "ui/stage452/guan_suo_dying_prompt.png",
+      "max_distance": 0.093
+    },
+    "g452_heart2_fire_attack_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage452/heart2_fire_attack_ready.png",
+      "max_distance": 0.098
+    },
+    "g452_heart2_fire_attack_ready_step2_0231": {
+      "region": [
+        0.07239583333333334,
+        0.7638888888888888,
+        0.16614583333333333,
+        0.8324074074074074
+      ],
+      "template": "ui/stage452/g452_heart2_fire_attack_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g452_heart3_peach_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage18/s18_peach_heart_3_label.png",
+      "max_distance": 0.105
+    },
+    "g452_heart3_peach_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage18/s18_peach_heart_3_label.png",
+      "max_distance": 0.105
+    },
+    "g452_xizhan_discard_one": {
+      "region": [
+        0.15885416666666666,
+        0.7092592592592593,
+        0.37135416666666665,
+        0.7333333333333333
+      ],
+      "template": "ui/stage452/xizhan_discard_one.png",
+      "max_distance": 0.09
+    },
+    "g452_xizhan_left_discard_option": {
+      "region": [
+        0.24947916666666667,
+        0.6166666666666667,
+        0.5338541666666666,
+        0.6907407407407408
+      ],
+      "template": "ui/stage452/xizhan_left_discard_option.png",
+      "max_distance": 0.11
+    },
+    "g452_xizhan_right_lose_hp_option": {
+      "region": [
+        0.5666666666666667,
+        0.6166666666666667,
+        0.7526041666666666,
+        0.6916666666666667
+      ],
+      "template": "ui/stage452/xizhan_right_lose_hp_option.png",
+      "max_distance": 0.115
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择第二槽红桃3桃",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.21875,
+        0.8787037037037037
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g452_heart3_peach_ready"
+      ]
+    },
+    {
+      "label": "确定使用红桃3桃",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g452_heart3_peach_raised"
+      ]
+    },
+    {
+      "label": "结束当前出牌",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g452_heart2_fire_attack_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g452_heart2_fire_attack_ready_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "嬉战选择左侧弃牌并令芳踪失效",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.39010416666666664,
+        0.6546296296296297
+      ],
+      "expect": [
+        "g452_xizhan_left_discard_option",
+        "g452_xizhan_right_lose_hp_option"
+      ]
+    },
+    {
+      "label": "选第二槽方块2闪",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.21875,
+        0.8787037037037037
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g452_xizhan_discard_one",
+        "g452_diamond2_jink_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g452_diamond2_jink_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定弃置方块2闪并视为火杀",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g452_diamond2_jink_raised"
+      ]
+    },
+    {
+      "label": "取消关索求桃并等待胜利",
+      "timeout": 22,
+      "settle": 0.1,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g452_guan_suo_dying_prompt",
+        "g452_diamond2_jink_and_fire_slash_on_table"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

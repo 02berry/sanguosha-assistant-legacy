@@ -1,0 +1,883 @@
+{
+  "stage": 363,
+  "title": "破敌锋锐",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=163",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g363_chongjian_choose_material_prompt": {
+      "region": [
+        0.27708333333333335,
+        0.7138888888888889,
+        0.7223958333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage363/g363_chongjian_choose_material_prompt.png",
+      "max_distance": 0.113
+    },
+    "g363_chongjian_conversion_title": {
+      "region": [
+        0.453125,
+        0.22685185185185186,
+        0.5572916666666666,
+        0.2861111111111111
+      ],
+      "template": "ui/stage363/g363_chongjian_conversion_title.png",
+      "max_distance": 0.12
+    },
+    "g363_chongjian_final_ready": {
+      "region": [
+        0.76875,
+        0.8388888888888889,
+        0.8505208333333333,
+        0.8962962962962963
+      ],
+      "template": "ui/stage363/g363_chongjian_final_ready.png",
+      "max_distance": 0.117
+    },
+    "g363_chongjian_fire_option": {
+      "region": [
+        0.3958333333333333,
+        0.42962962962962964,
+        0.49114583333333334,
+        0.5055555555555555
+      ],
+      "template": "ui/stage363/g363_chongjian_fire_option.png",
+      "max_distance": 0.105
+    },
+    "g363_chongjian_first_available": {
+      "region": [
+        0.7671875,
+        0.8388888888888889,
+        0.8505208333333333,
+        0.8962962962962963
+      ],
+      "template": "ui/stage363/official_39c3cabe93af36ca5cb1e21a.png",
+      "max_distance": 0.105,
+      "reference_capture": {
+        "run": "20261204_075336_8928d5",
+        "frame": "stage_363_before_step_01.png"
+      }
+    },
+    "g363_chongjian_gain_equipment_modal": {
+      "region": [
+        0.4515625,
+        0.21388888888888888,
+        0.5572916666666666,
+        0.27037037037037037
+      ],
+      "template": "ui/stage363/official_a5d69bcfaa055d6937bce881.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261204_075336_8928d5",
+        "frame": "stage_363_before_step_11.png"
+      }
+    },
+    "g363_chongjian_gain_equips_confirm": {
+      "region": [
+        0.4473958333333333,
+        0.575925925925926,
+        0.55,
+        0.6351851851851852
+      ],
+      "template": "ui/stage363/official_51064424861cdc38744e9fdd.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261204_075336_8928d5",
+        "frame": "stage_363_before_step_11.png"
+      }
+    },
+    "g363_chongjian_second_conversion_title": {
+      "region": [
+        0.453125,
+        0.22407407407407406,
+        0.5572916666666666,
+        0.2861111111111111
+      ],
+      "template": "ui/stage363/g363_chongjian_second_conversion_title.png",
+      "max_distance": 0.12
+    },
+    "g363_chongjian_second_fire_choice": {
+      "region": [
+        0.39427083333333335,
+        0.42962962962962964,
+        0.4895833333333333,
+        0.5074074074074074
+      ],
+      "template": "ui/stage363/g363_chongjian_second_fire_choice.png",
+      "max_distance": 0.105
+    },
+    "g363_diamond2_jink_for_quedi_selected": {
+      "region": [
+        0.1828125,
+        0.7472222222222222,
+        0.26458333333333334,
+        0.8074074074074075
+      ],
+      "template": "ui/stage363/g363_diamond2_jink_for_quedi_selected.png",
+      "max_distance": 0.087
+    },
+    "g363_diamond6_slash_auto_selected": {
+      "region": [
+        0.07864583333333333,
+        0.7472222222222222,
+        0.1609375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage363/g363_diamond6_slash_auto_selected.png",
+      "max_distance": 0.087
+    },
+    "g363_diamond_a_crossbow_equipped": {
+      "region": [
+        0.8916666666666667,
+        0.8935185185185185,
+        0.9885416666666667,
+        0.9398148148148148
+      ],
+      "template": "ui/stage363/g363_diamond_a_crossbow_equipped.png",
+      "max_distance": 0.145
+    },
+    "g363_diamond_a_crossbow_to_equip": {
+      "region": [
+        0.1828125,
+        0.7472222222222222,
+        0.26458333333333334,
+        0.8074074074074075
+      ],
+      "template": "ui/stage363/g363_diamond_a_crossbow_to_equip.png",
+      "max_distance": 0.087
+    },
+    "g363_enemy_crossbow_selected": {
+      "region": [
+        0.3140625,
+        0.29907407407407405,
+        0.41354166666666664,
+        0.3101851851851852
+      ],
+      "template": "ui/stage363/official_b1a37c3b25c1a690c333edf7.png",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261204_075336_8928d5",
+        "frame": "stage_363_before_step_11.png"
+      }
+    },
+    "g363_enemy_crossbow_selected_both": {
+      "region": [
+        0.3140625,
+        0.29907407407407405,
+        0.41354166666666664,
+        0.3101851851851852
+      ],
+      "template": "ui/stage363/official_b1a37c3b25c1a690c333edf7.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261204_075336_8928d5",
+        "frame": "stage_363_before_step_11.png"
+      }
+    },
+    "g363_enemy_diamond_a_crossbow": {
+      "region": [
+        0.32395833333333335,
+        0.3074074074074074,
+        0.41354166666666664,
+        0.512962962962963
+      ],
+      "template": "ui/stage363/official_ea0043fb979dfc314c89b29c.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261204_075336_8928d5",
+        "frame": "stage_363_before_step_11.png"
+      }
+    },
+    "g363_enemy_heartk_mount": {
+      "region": [
+        0.5322916666666667,
+        0.3074074074074074,
+        0.6229166666666667,
+        0.512962962962963
+      ],
+      "template": "ui/stage363/official_31a5c1d6d6eb4d30868b1f07.png",
+      "max_distance": 0.102,
+      "reference_capture": {
+        "run": "20261204_075336_8928d5",
+        "frame": "stage_363_before_step_11.png"
+      }
+    },
+    "g363_enemy_horse_selected": {
+      "region": [
+        0.5203125,
+        0.29907407407407405,
+        0.6213541666666667,
+        0.31296296296296294
+      ],
+      "template": "ui/stage363/official_6848c9bdd65435696bf53243.png",
+      "max_distance": 0.07,
+      "reference_capture": {
+        "run": "20261204_075336_8928d5",
+        "frame": "stage_363_before_step_11.png"
+      }
+    },
+    "g363_enemy_sole_hand_card": {
+      "region": [
+        0.125,
+        0.3435185185185185,
+        0.20833333333333334,
+        0.5675925925925925
+      ],
+      "template": "ui/stage363/official_5dcca1340a0f5e3b0da0d5c2.png",
+      "max_distance": 0.097,
+      "reference_capture": {
+        "run": "20261204_075336_8928d5",
+        "frame": "stage_363_before_step_06.png"
+      }
+    },
+    "g363_heartk_fire_slash_auto_selected": {
+      "region": [
+        0.07864583333333333,
+        0.7472222222222222,
+        0.1609375,
+        0.8805555555555555
+      ],
+      "template": "ui/stage363/g363_heartk_fire_slash_auto_selected.png",
+      "max_distance": 0.087
+    },
+    "g363_heartk_mount_after_slash": {
+      "region": [
+        0.07864583333333333,
+        0.7657407407407407,
+        0.1609375,
+        0.825925925925926
+      ],
+      "template": "ui/stage363/g363_heartk_mount_after_slash.png",
+      "max_distance": 0.087
+    },
+    "g363_heartk_mount_convertible": {
+      "region": [
+        0.07864583333333333,
+        0.7657407407407407,
+        0.1609375,
+        0.825925925925926
+      ],
+      "template": "ui/stage363/g363_heartk_mount_convertible.png",
+      "max_distance": 0.087
+    },
+    "g363_heartk_mount_selected_in_chongjian_modal": {
+      "region": [
+        0.07864583333333333,
+        0.7472222222222222,
+        0.1609375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage363/g363_heartk_mount_selected_in_chongjian_modal.png",
+      "max_distance": 0.087
+    },
+    "g363_new_diamond2_jink_for_quedi": {
+      "region": [
+        0.1828125,
+        0.7657407407407407,
+        0.26458333333333334,
+        0.825925925925926
+      ],
+      "template": "ui/stage363/g363_new_diamond2_jink_for_quedi.png",
+      "max_distance": 0.087
+    },
+    "g363_new_diamond_a_crossbow": {
+      "region": [
+        0.1828125,
+        0.7657407407407407,
+        0.26458333333333334,
+        0.825925925925926
+      ],
+      "template": "ui/stage363/g363_new_diamond_a_crossbow.png",
+      "max_distance": 0.087
+    },
+    "g363_original_diamond6_slash": {
+      "region": [
+        0.07864583333333333,
+        0.7657407407407407,
+        0.1609375,
+        0.825925925925926
+      ],
+      "template": "ui/stage363/g363_original_diamond6_slash.png",
+      "max_distance": 0.087
+    },
+    "g363_quedi_beishui_choice": {
+      "region": [
+        0.10885416666666667,
+        0.625,
+        0.23177083333333334,
+        0.6768518518518518
+      ],
+      "template": "ui/stage363/official_7070170510039f4a01610b1b.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261204_075336_8928d5",
+        "frame": "stage_363_before_step_05.png"
+      }
+    },
+    "g363_quedi_choice_prompt": {
+      "region": [
+        0.3536458333333333,
+        0.7138888888888889,
+        0.6359375,
+        0.7425925925925926
+      ],
+      "template": "ui/stage363/g363_quedi_choice_prompt.png",
+      "max_distance": 0.113
+    },
+    "g363_quedi_discard_basic_card_prompt": {
+      "region": [
+        0.2598958333333333,
+        0.7138888888888889,
+        0.7447916666666666,
+        0.7425925925925926
+      ],
+      "template": "ui/stage363/g363_quedi_discard_basic_card_prompt.png",
+      "max_distance": 0.113
+    },
+    "g363_quedi_spade2_fire_on_table": {
+      "region": [
+        0.46197916666666666,
+        0.3962962962962963,
+        0.5338541666666666,
+        0.4638888888888889
+      ],
+      "template": "ui/stage363/g363_quedi_spade2_fire_on_table.png",
+      "max_distance": 0.1
+    },
+    "g363_quedi_take_title": {
+      "region": [
+        0.45625,
+        0.25277777777777777,
+        0.5583333333333333,
+        0.32037037037037036
+      ],
+      "template": "ui/stage363/official_451dd860d7de7c5ff6d36bf4.png",
+      "max_distance": 0.12,
+      "reference_capture": {
+        "run": "20261204_075336_8928d5",
+        "frame": "stage_363_before_step_06.png"
+      }
+    },
+    "g363_spade2_ice_sword_before_chongjian": {
+      "region": [
+        0.1828125,
+        0.7657407407407407,
+        0.26458333333333334,
+        0.825925925925926
+      ],
+      "template": "ui/stage363/g363_spade2_ice_sword_before_chongjian.png",
+      "max_distance": 0.087
+    },
+    "g363_spade2_ice_sword_before_chongjian_step2_0231": {
+      "region": [
+        0.171875,
+        0.7638888888888888,
+        0.2635416666666667,
+        0.8324074074074074
+      ],
+      "template": "ui/stage363/g363_spade2_ice_sword_before_chongjian_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g363_spade2_ice_sword_convertible": {
+      "region": [
+        0.1828125,
+        0.7657407407407407,
+        0.26458333333333334,
+        0.825925925925926
+      ],
+      "template": "ui/stage363/g363_spade2_ice_sword_convertible.png",
+      "max_distance": 0.087
+    },
+    "g363_spade2_ice_sword_fire_slash_auto_selected": {
+      "region": [
+        0.1828125,
+        0.7472222222222222,
+        0.26458333333333334,
+        0.8824074074074074
+      ],
+      "template": "ui/stage363/g363_spade2_ice_sword_fire_slash_auto_selected.png",
+      "max_distance": 0.087
+    },
+    "g363_spade2_selected_in_chongjian_modal": {
+      "region": [
+        0.1828125,
+        0.7472222222222222,
+        0.26458333333333334,
+        0.8074074074074075
+      ],
+      "template": "ui/stage363/g363_spade2_selected_in_chongjian_modal.png",
+      "max_distance": 0.087
+    },
+    "g363_stage363_success_mvp": {
+      "region": [
+        0.55,
+        0.19814814814814816,
+        0.8588541666666667,
+        0.42962962962962964
+      ],
+      "template": "ui/stage363/g363_stage363_success_mvp.png",
+      "max_distance": 0.115
+    },
+    "g363_zhugedan_defeated": {
+      "region": [
+        0.4328125,
+        0.041666666666666664,
+        0.5671875,
+        0.32314814814814813
+      ],
+      "template": "ui/stage363/g363_zhugedan_defeated.png",
+      "max_distance": 0.12
+    },
+    "g363_zhugedan_diamond6_selected": {
+      "region": [
+        0.4265625,
+        0.31296296296296294,
+        0.5661458333333333,
+        0.33611111111111114
+      ],
+      "template": "ui/stage363/g363_zhugedan_diamond6_selected.png",
+      "max_distance": 0.12
+    },
+    "g363_zhugedan_dying_prompt": {
+      "region": [
+        0.34322916666666664,
+        0.7138888888888889,
+        0.6729166666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage363/g363_zhugedan_dying_prompt.png",
+      "max_distance": 0.113
+    },
+    "g363_zhugedan_final_fire_selected": {
+      "region": [
+        0.4265625,
+        0.31296296296296294,
+        0.5661458333333333,
+        0.33611111111111114
+      ],
+      "template": "ui/stage363/official_1642751949e30453a4fad1c8.png",
+      "max_distance": 0.12,
+      "reference_capture": {
+        "run": "20261204_075336_8928d5",
+        "frame": "stage_363_before_step_19.png"
+      }
+    },
+    "g363_zhugedan_first_fire_selected": {
+      "region": [
+        0.4265625,
+        0.31296296296296294,
+        0.5661458333333333,
+        0.33611111111111114
+      ],
+      "template": "ui/stage363/official_f2722338307ca1d8d1cd4689.png",
+      "max_distance": 0.12,
+      "reference_capture": {
+        "run": "20261204_075336_8928d5",
+        "frame": "stage_363_before_step_04.png"
+      }
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "chongjian_2_2_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "chongjian_countdown": {
+      "countdown_layout": "single_row_picker"
+    },
+    "chongjian_option_854_509": {
+      "region": [
+        0.415625,
+        0.4546296296296296,
+        0.4739583333333333,
+        0.487962962962963
+      ],
+      "min_brightness": 0.46
+    },
+    "g363_table_picker_single_row_lower_progress": {
+      "countdown_layout": "judgment",
+      "countdown_control_row": "lower"
+    },
+    "g363_table_picker_335_496_72_present": {
+      "region": [
+        0.13697916666666668,
+        0.3648148148148148,
+        0.21197916666666666,
+        0.42777777777777776
+      ],
+      "min_brightness": 0.52
+    },
+    "chongjian_equipment_countdown": {
+      "countdown_layout": "single_row_picker_confirm"
+    },
+    "chongjian_equipment_confirm": {
+      "region": [
+        0.44895833333333335,
+        0.5787037037037037,
+        0.5510416666666667,
+        0.6324074074074074
+      ],
+      "green_button": 0.23
+    },
+    "chongjian_equipment_708_present": {
+      "region": [
+        0.33958333333333335,
+        0.3277777777777778,
+        0.39791666666666664,
+        0.38055555555555554
+      ],
+      "min_brightness": 0.5
+    },
+    "chongjian_equipment_708_selected": {
+      "region": [
+        0.33489583333333334,
+        0.3,
+        0.40260416666666665,
+        0.31666666666666665
+      ],
+      "selected_glow": 0.03
+    },
+    "chongjian_equipment_1103_present": {
+      "region": [
+        0.5453125,
+        0.3277777777777778,
+        0.6036458333333333,
+        0.38055555555555554
+      ],
+      "min_brightness": 0.5
+    },
+    "chongjian_equipment_1103_selected": {
+      "region": [
+        0.540625,
+        0.3,
+        0.6083333333333333,
+        0.31666666666666665
+      ],
+      "selected_glow": 0.03
+    },
+    "chongjian_1_1_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "启用冲坚，准备使用手中的寒冰剑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g363_chongjian_first_available",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g363_spade2_ice_sword_before_chongjian",
+        "g363_chongjian_first_available"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g363_spade2_ice_sword_before_chongjian_step2_0231",
+          "g363_chongjian_first_available"
+        ]
+      ]
+    },
+    {
+      "label": "冲坚先选黑桃2寒冰剑作为转换材料",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g363_spade2_ice_sword_convertible",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g363_chongjian_choose_material_prompt",
+        "g363_spade2_ice_sword_convertible"
+      ],
+      "skip_if": [
+        [
+          "g363_chongjian_conversion_title",
+          "g363_chongjian_fire_option",
+          "g363_spade2_selected_in_chongjian_modal"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "skill": "冲坚",
+      "option": "火杀",
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "auxiliary": [
+        "g363_chongjian_conversion_title",
+        "g363_spade2_selected_in_chongjian_modal",
+        "g363_chongjian_fire_option"
+      ]
+    },
+    {
+      "label": "确认寒冰剑转火杀，目标已自动选中诸葛诞",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g363_spade2_ice_sword_fire_slash_auto_selected",
+        "g363_zhugedan_first_fire_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "却敌先选最左背水，准备夺取其手牌并弃牌增伤",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g363_quedi_beishui_choice",
+      "expect": [
+        "g363_quedi_choice_prompt",
+        "g363_quedi_spade2_fire_on_table",
+        "g363_quedi_beishui_choice"
+      ]
+    },
+    {
+      "skill": "却敌",
+      "take": [
+        {
+          "label": "却敌取诸葛诞手牌区1/1盖牌",
+          "target": "诸葛诞",
+          "card": "方块2闪",
+          "picker_slot": {
+            "area": "hand",
+            "slot": 1,
+            "count": 1,
+            "layout": "single_row_lower"
+          },
+          "auxiliary": [
+            "g363_quedi_take_title",
+            "g363_enemy_sole_hand_card"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "选刚拿到的方块2闪作为却敌基本牌代价",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g363_new_diamond2_jink_for_quedi",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g363_quedi_discard_basic_card_prompt",
+        "g363_new_diamond2_jink_for_quedi"
+      ]
+    },
+    {
+      "label": "确认弃刚取得的闪，触发加伤和冲坚夺取装备",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g363_quedi_discard_basic_card_prompt",
+        "g363_diamond2_jink_for_quedi_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "skill": "冲坚",
+      "mode": "equipment",
+      "target": "诸葛诞",
+      "take": [
+        {
+          "slot": "weapon",
+          "card": "方块A诸葛连弩"
+        },
+        {
+          "slot": "plus_one",
+          "card": "红桃K爪黄飞电"
+        }
+      ],
+      "auxiliary": [
+        "g363_chongjian_gain_equipment_modal",
+        "g363_enemy_diamond_a_crossbow",
+        "g363_enemy_crossbow_selected",
+        "g363_enemy_heartk_mount",
+        "g363_enemy_crossbow_selected_both",
+        "g363_enemy_horse_selected",
+        "g363_chongjian_gain_equips_confirm"
+      ]
+    },
+    {
+      "label": "选择刚收到的方块A诸葛连弩",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g363_new_diamond_a_crossbow",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g363_new_diamond_a_crossbow"
+      ]
+    },
+    {
+      "label": "确认装备诸葛连弩，红桃K马留在手牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g363_diamond_a_crossbow_to_equip",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "连弩已装备，选择原有方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g363_original_diamond6_slash",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g363_diamond_a_crossbow_equipped",
+        "g363_original_diamond6_slash"
+      ]
+    },
+    {
+      "label": "确认方块6杀指向自动选中的诸葛诞",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g363_diamond6_slash_auto_selected",
+        "g363_zhugedan_diamond6_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "方块6杀打出后再发动冲坚",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g363_chongjian_final_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g363_heartk_mount_after_slash",
+        "g363_chongjian_final_ready"
+      ]
+    },
+    {
+      "label": "选择第一槽红桃K爪黄飞电，保留已装备的连弩",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g363_heartk_mount_convertible",
+      "expect": [
+        "g363_chongjian_choose_material_prompt",
+        "g363_heartk_mount_convertible"
+      ],
+      "skip_if": [
+        [
+          "g363_chongjian_second_conversion_title",
+          "g363_chongjian_second_fire_choice",
+          "g363_heartk_mount_selected_in_chongjian_modal"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "skill": "冲坚",
+      "option": "火杀",
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "auxiliary": [
+        "g363_chongjian_second_conversion_title",
+        "g363_heartk_mount_selected_in_chongjian_modal",
+        "g363_chongjian_second_fire_choice"
+      ]
+    },
+    {
+      "label": "确认爪黄飞电转火杀，诸葛诞已自动选中",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g363_heartk_fire_slash_auto_selected",
+        "g363_zhugedan_final_fire_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "诸葛诞濒死时取消求桃",
+      "timeout": 28,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g363_zhugedan_dying_prompt",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g363_zhugedan_defeated"
+        ],
+        [
+          "g363_stage363_success_mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

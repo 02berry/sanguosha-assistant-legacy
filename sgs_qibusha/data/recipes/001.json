@@ -1,0 +1,254 @@
+{
+  "stage": 1,
+  "title": "刘备起兵",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fvD3BREvN/?p=1",
+  "locators": {
+    "s1_ready": {
+      "region": [
+        0.7677083333333333,
+        0.862037037037037,
+        0.846875,
+        0.9212962962962963
+      ],
+      "template": "ui/stage1/s1_ready.png",
+      "max_distance": 0.04
+    },
+    "s1_sword": {
+      "region": [
+        0.09583333333333334,
+        0.7768518518518519,
+        0.1578125,
+        0.8185185185185185
+      ],
+      "template": "ui/stage1/s1_sword.png",
+      "max_distance": 0.05
+    },
+    "s1_rende_cancel": {
+      "region": [
+        0.6369791666666667,
+        0.6388888888888888,
+        0.709375,
+        0.6842592592592592
+      ],
+      "template": "ui/stage1/s1_rende_cancel.png",
+      "max_distance": 0.045
+    },
+    "s1_rende_target": {
+      "region": [
+        0.446875,
+        0.062037037037037036,
+        0.5489583333333333,
+        0.20185185185185187
+      ],
+      "template": "ui/stage1/s1_rende_target.png",
+      "max_distance": 0.07
+    },
+    "s1_rende_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/stage1/s1_rende_confirm.png",
+      "max_distance": 0.045
+    },
+    "s1_fire": {
+      "region": [
+        0.18854166666666666,
+        0.7796296296296297,
+        0.2578125,
+        0.8166666666666667
+      ],
+      "template": "ui/stage1/s1_fire.png",
+      "max_distance": 0.042
+    },
+    "s1_fire_target": {
+      "region": [
+        0.446875,
+        0.062037037037037036,
+        0.5489583333333333,
+        0.20185185185185187
+      ],
+      "template": "ui/stage1/s1_fire_target.png",
+      "max_distance": 0.07
+    },
+    "s1_fire_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/stage1/s1_fire_confirm.png",
+      "max_distance": 0.045
+    },
+    "s1_show": {
+      "region": [
+        0.5036458333333333,
+        0.4083333333333333,
+        0.5791666666666667,
+        0.46944444444444444
+      ],
+      "template": "ui/stage1/s1_show.png",
+      "max_distance": 0.055
+    },
+    "s1_slash": {
+      "region": [
+        0.07760416666666667,
+        0.7685185185185185,
+        0.15625,
+        0.9722222222222222
+      ],
+      "template": "ui/stage1/s1_slash.png",
+      "max_distance": 0.04
+    },
+    "s1_cancel": {
+      "region": [
+        0.6328125,
+        0.6314814814814815,
+        0.7166666666666667,
+        0.6888888888888889
+      ],
+      "template": "ui/stage1/s1_cancel.png",
+      "max_distance": 0.085
+    },
+    "s1_dying": {
+      "region": [
+        0.3734375,
+        0.7101851851851851,
+        0.6223958333333334,
+        0.7537037037037037
+      ],
+      "template": "ui/stage1/s1_dying.png",
+      "max_distance": 0.085
+    }
+  },
+  "actions": [
+    {
+      "label": "第1关 · 发动仁德",
+      "expect": [
+        "battle_plus",
+        "s1_ready"
+      ],
+      "tap": [
+        0.809375,
+        0.8916666666666667
+      ],
+      "settle": 0.55
+    },
+    {
+      "label": "第1关 · 选择黑桃6青釭剑",
+      "expect": [
+        "battle_plus",
+        "s1_sword",
+        "s1_rende_cancel"
+      ],
+      "tap": [
+        0.121875,
+        0.8722222222222222
+      ],
+      "settle": 0.55
+    },
+    {
+      "label": "第1关 · 选中张角",
+      "expect": [
+        "battle_plus",
+        "battle_disabled_confirm"
+      ],
+      "tap": [
+        0.5,
+        0.16574074074074074
+      ],
+      "settle": 0.55
+    },
+    {
+      "label": "第1关 · 确认赠给张角",
+      "expect": [
+        "battle_plus",
+        "s1_rende_confirm"
+      ],
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "settle": 0.8
+    },
+    {
+      "label": "第1关 · 选火攻",
+      "expect": [
+        "battle_plus",
+        "s1_fire"
+      ],
+      "tap": [
+        0.21875,
+        0.8712962962962963
+      ],
+      "settle": 0.55
+    },
+    {
+      "label": "第1关 · 火攻指定张角",
+      "expect": [
+        "battle_plus",
+        "battle_disabled_confirm"
+      ],
+      "tap": [
+        0.5,
+        0.16574074074074074
+      ],
+      "settle": 0.55
+    },
+    {
+      "label": "第1关 · 确认火攻",
+      "expect": [
+        "battle_plus",
+        "s1_fire_confirm"
+      ],
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "settle": 0.8
+    },
+    {
+      "label": "第1关 · 弃黑桃7杀",
+      "expect": [
+        "battle_plus",
+        "s1_show",
+        "s1_slash"
+      ],
+      "tap": [
+        0.121875,
+        0.8722222222222222
+      ],
+      "settle": 0.75
+    },
+    {
+      "label": "第1关 · 确认弃置黑桃7杀",
+      "expect": [
+        "battle_plus",
+        "s1_rende_confirm",
+        "s1_show"
+      ],
+      "tap": [
+        0.4661458333333333,
+        0.6648148148148149
+      ],
+      "settle": 1.0
+    },
+    {
+      "label": "第1关 · 拒绝救援",
+      "expect": [
+        "battle_plus",
+        "s1_cancel",
+        "s1_dying"
+      ],
+      "tap": [
+        0.6770833333333334,
+        0.6601851851851852
+      ],
+      "settle": 0.55
+    }
+  ]
+}

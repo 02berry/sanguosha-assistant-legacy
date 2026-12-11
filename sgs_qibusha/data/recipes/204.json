@@ -1,0 +1,322 @@
+{
+  "stage": 204,
+  "title": "宫中大虎",
+  "source": "https://www.bilibili.com/video/BV1P5XhBfEm7/?p=4",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g204_discarded_vine_table": {
+      "region": [
+        0.4182292,
+        0.4046296,
+        0.4796875,
+        0.4907407
+      ],
+      "template": "ui/stage204/discarded_vine_table.png",
+      "max_distance": 0.12
+    },
+    "g204_equipped_vine_initial": {
+      "region": [
+        0.8927083333333333,
+        0.9194444444444444,
+        0.9572916666666667,
+        0.9527777777777777
+      ],
+      "template": "ui/stage204/g204_equipped_vine_initial_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g204_first_fire_table": {
+      "region": [
+        0.4604167,
+        0.4018519,
+        0.5364583,
+        0.4740741
+      ],
+      "template": "ui/stage204/first_fire_table.png",
+      "max_distance": 0.084
+    },
+    "g204_jiaojin_discard_equipment": {
+      "region": [
+        0.3552083,
+        0.712963,
+        0.6192708,
+        0.7472222
+      ],
+      "template": "ui/stage204/jiaojin_discard_equipment.png",
+      "max_distance": 0.11
+    },
+    "g204_jiaojin_discard_equipment_live0614d": {
+      "region": [
+        0.2708333333333333,
+        0.7148148148148148,
+        0.7234375,
+        0.7453703703703703
+      ],
+      "template": "ui/stage204/g204_jiaojin_discard_equipment_live0614d.png",
+      "max_distance": 0.084
+    },
+    "g204_jiaojin_discard_equipment_step2_0231": {
+      "region": [
+        0.26875,
+        0.7185185185185186,
+        0.746875,
+        0.7435185185185185
+      ],
+      "template": "ui/stage204/g204_jiaojin_discard_equipment_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g204_jink_d2_preselected": {
+      "region": [
+        0.075,
+        0.7481481,
+        0.1536458,
+        0.8240741
+      ],
+      "template": "ui/stage17/s17_dodge_diamond_2_label.png",
+      "max_distance": 0.073
+    },
+    "g204_rescue_prompt": {
+      "region": [
+        0.36875,
+        0.712963,
+        0.6348958,
+        0.7472222
+      ],
+      "template": "ui/stage204/rescue_prompt.png",
+      "max_distance": 0.11
+    },
+    "g204_response_to_sunliang": {
+      "region": [
+        0.33645833333333336,
+        0.7157407407407408,
+        0.6223958333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage204/g204_response_to_sunliang_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g204_slash_d6_raised": {
+      "region": [
+        0.075,
+        0.7481481,
+        0.1536458,
+        0.8240741
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.073
+    },
+    "g204_slash_d6_ready": {
+      "region": [
+        0.075,
+        0.7638889,
+        0.1536458,
+        0.8398148
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.073
+    },
+    "g204_top_selected": {
+      "region": [
+        0.42083333333333334,
+        0.12222222222222222,
+        0.4375,
+        0.24074074074074073
+      ],
+      "selected_glow": 0.09
+    },
+    "g204_vine_spade2_raised": {
+      "region": [
+        0.1734375,
+        0.7509259,
+        0.2520833,
+        0.8268519
+      ],
+      "template": "ui/stage204/vine_spade2_raised.png",
+      "max_distance": 0.073
+    },
+    "g204_vine_spade2_ready": {
+      "region": [
+        0.1734375,
+        0.762963,
+        0.2520833,
+        0.8388889
+      ],
+      "template": "ui/stage204/vine_spade2_ready.png",
+      "max_distance": 0.073
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "保留方块2闪，取消第一次红桃4火杀的出闪",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g204_response_to_sunliang",
+        "g204_first_fire_table",
+        "g204_equipped_vine_initial"
+      ]
+    },
+    {
+      "label": "骄矜面板选自己已装备的黑桃2藤甲",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.21276040000000002,
+        0.80092595
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g204_jiaojin_discard_equipment",
+        "g204_jiaojin_discard_equipment_step2_0231",
+        "g204_vine_spade2_ready",
+        "g204_vine_spade2_raised"
+      ]
+    },
+    {
+      "label": "确认弃已装备藤甲以减伤",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g204_jiaojin_discard_equipment",
+        "g204_jiaojin_discard_equipment_live0614d",
+        "g204_vine_spade2_raised"
+      ]
+    },
+    {
+      "label": "第二次遭杀时，确认自动抬起的方块2闪",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel"
+      ],
+      "auxiliary": [
+        "g204_response_to_sunliang",
+        "g204_discarded_vine_table",
+        "g204_jink_d2_preselected"
+      ]
+    },
+    {
+      "label": "选择方块6杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.1143229,
+        0.80185185
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm"
+      ],
+      "recorded_hand_slot": {
+        "step": 5,
+        "label": "选择方块6杀",
+        "count": 2,
+        "slot": 1,
+        "card": "♦6杀",
+        "note": "补录槽位，与当前预置动作名已核对",
+        "players": 2
+      },
+      "auxiliary": [
+        "g204_slash_d6_ready"
+      ]
+    },
+    {
+      "label": "确认使用方块6杀指定正上孙亮",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g204_top_selected"
+      ],
+      "auxiliary": [
+        "g204_slash_d6_raised"
+      ]
+    },
+    {
+      "label": "取消孙亮求桃",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "prefer_skip": true,
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "auxiliary": [
+        "g204_rescue_prompt"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "stage": 222,
+  "source": "https://www.bilibili.com/video/BV1oqXvBbEys/?p=2",
+  "stage_name": "言轻意重",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "夏侯氏",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "用♦3顺手牵羊拿走正上张星彩唯一手牌♥2闪，保留她的八卦阵。",
+      "source_seconds": [
+        1,
+        4
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♦3顺手牵羊拿走正上张星彩唯一手牌♥2闪"
+          },
+          "evidence": "用♦3顺手牵羊拿走正上张星彩唯一手牌♥2闪"
+        }
+      ],
+      "postcondition": "保留她的八卦阵"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♦8杀打张星彩。八卦阵红判定闪后，确认贯石斧，选手中的♥2闪和自己装备区的♠2八卦阵作为两张弃牌。",
+      "source_seconds": [
+        3,
+        8
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦8杀",
+            "intent": "用",
+            "instruction": "用♦8杀打张星彩",
+            "target": "张星彩"
+          },
+          "evidence": "用♦8杀打张星彩"
+        },
+        {
+          "op": "confirm",
+          "value": "确认贯石斧",
+          "evidence": "确认贯石斧"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♥2闪",
+              "♠2八卦阵"
+            ],
+            "instruction": "选手中的♥2闪和自己装备区的♠2八卦阵作为两张弃牌"
+          },
+          "evidence": "选手中的♥2闪和自己装备区的♠2八卦阵作为两张弃牌"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "八卦阵红判定闪后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "发动燕语，先重铸♦7杀得到♦3闪，再重铸♦6杀得到♦A决斗。",
+      "source_seconds": [
+        8,
+        14
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "燕语",
+          "evidence": "发动燕语"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "重铸",
+            "instruction": "重铸♦7杀得到♦3闪"
+          },
+          "evidence": "先重铸♦7杀得到♦3闪"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "重铸",
+            "instruction": "重铸♦6杀得到♦A决斗"
+          },
+          "evidence": "再重铸♦6杀得到♦A决斗"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♦A决斗打正上张星彩并确认。放弃求桃，等待通关。",
+      "source_seconds": [
+        13,
+        22
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗打正上张星彩",
+            "target": "正上张星彩"
+          },
+          "evidence": "用♦A决斗打正上张星彩"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "用♦A决斗打正上张星彩并确认"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃求桃",
+          "evidence": "放弃求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

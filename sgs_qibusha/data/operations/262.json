@@ -1,0 +1,252 @@
+{
+  "stage": 262,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=62",
+  "stage_name": "医者仁心",
+  "difficulty": "噩梦",
+  "objective": "曹丕回合结束前击杀所有反贼",
+  "player": "神华佗",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "等华歆开局自动行动结束。到神华佗出牌阶段，发动【游医】，确认清空原有「仁」区并令全体存活角色回复体力。",
+      "source_seconds": [
+        5.6,
+        7.3
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等华歆开局自动行动结束",
+          "evidence": "等华歆开局自动行动结束"
+        },
+        {
+          "op": "activate_skill",
+          "value": "游医",
+          "evidence": "发动【游医】"
+        },
+        {
+          "op": "confirm",
+          "value": "确认清空原有「仁」区并",
+          "evidence": "确认清空原有「仁」区并令全体存活角色回复体力"
+        }
+      ],
+      "postcondition": "等华歆开局自动行动结束。令全体存活角色回复体力",
+      "unresolved": [
+        {
+          "source_text": "到神华佗出牌阶段",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "发动【五灵】选自己，沿用「鹤、虎、熊、猿、鹿」顺序，确认使鹤灵摸三张牌。",
+      "source_seconds": [
+        7.3,
+        13.4
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "五灵",
+          "evidence": "发动【五灵】选自己"
+        },
+        {
+          "op": "select_target",
+          "value": "自己",
+          "evidence": "选自己"
+        },
+        {
+          "op": "confirm",
+          "value": "确认使鹤灵摸三张牌",
+          "evidence": "确认使鹤灵摸三张牌"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "沿用「鹤、虎、熊、猿、鹿」顺序",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "对正上方曹操用♥Q过河拆桥，弃置他的藤甲。",
+      "source_seconds": [
+        17.6,
+        20.4
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥Q过河拆桥",
+            "target": "正上方曹操",
+            "instruction": "对正上方曹操用♥Q过河拆桥"
+          },
+          "evidence": "对正上方曹操用♥Q过河拆桥"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃置他的藤甲"
+          },
+          "evidence": "弃置他的藤甲"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "用♣7南蛮入侵，等曹操、右侧忠臣曹丕、左侧忠臣华歆和曹操奸雄的后续效果结算。",
+      "source_seconds": [
+        21.7,
+        30.3
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "用",
+            "instruction": "用♣7南蛮入侵"
+          },
+          "evidence": "用♣7南蛮入侵"
+        },
+        {
+          "op": "wait",
+          "value": "等曹操、右侧忠臣曹丕、左侧忠臣华歆和曹操奸雄的后续效果结算",
+          "evidence": "等曹操、右侧忠臣曹丕、左侧忠臣华歆和曹操奸雄的后续效果结算"
+        }
+      ],
+      "postcondition": "等曹操、右侧忠臣曹丕、左侧忠臣华歆和曹操奸雄的后续效果结算"
+    },
+    {
+      "source_step": 5,
+      "pattern": "use_card",
+      "source_text": "对上方已翻面的曹操使用♦6杀，并保留♦7杀直到弃牌阶段。",
+      "source_seconds": [
+        30.5,
+        33.4
+      ],
+      "phase": "discard",
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "target": "上方已翻面的曹操",
+            "instruction": "对上方已翻面的曹操使用♦6杀"
+          },
+          "evidence": "对上方已翻面的曹操使用♦6杀"
+        }
+      ],
+      "postcondition": "并保留♦7杀直到弃牌阶段"
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "再发动【五灵】，选右侧忠臣曹丕，把顺序调整为「鹿、虎、熊、猿、鹤」。鹿灵立即回复体力并移除其判定区的乐不思蜀和兵粮寸断。",
+      "source_seconds": [
+        33.4,
+        44.7
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "五灵",
+          "evidence": "再发动【五灵】"
+        },
+        {
+          "op": "select_target",
+          "value": "右侧忠臣曹丕",
+          "evidence": "选右侧忠臣曹丕"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "把顺序调整为「鹿、虎、熊、猿、鹤」",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "鹿灵立即回复体力并移除其判定区的乐不思蜀和兵粮寸断",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "结束出牌后，弃掉8张手牌中从左到右第3至第8张，即后一个♦2闪、♦3闪、♦4闪、♦7杀、♦8闪、♦9闪。保留最左边的♦2闪与♦J闪，随后确认【游医】将弃牌置入仁区。",
+      "source_seconds": [
+        44.8,
+        48.6
+      ],
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "结束出牌后",
+          "evidence": "结束出牌后"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃掉8张手牌中从左到右第3至第8张",
+            "zone": "手牌"
+          },
+          "evidence": "弃掉8张手牌中从左到右第3至第8张"
+        },
+        {
+          "op": "confirm",
+          "value": "确认【游医】将弃牌置入仁区",
+          "evidence": "随后确认【游医】将弃牌置入仁区"
+        }
+      ],
+      "postcondition": "保留最左边的♦2闪与♦J闪",
+      "unresolved": [
+        {
+          "source_text": "即后一个♦2闪、♦3闪、♦4闪、♦7杀、♦8闪、♦9闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 8,
+      "pattern": "observe",
+      "source_text": "曹丕进回合后五灵切到虎，并自动摸牌、使用♦8杀将曹操击杀。出现求桃提示时取消，直到胜利。",
+      "source_seconds": [
+        48.6,
+        58.8
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "直到胜利",
+          "evidence": "直到胜利"
+        }
+      ],
+      "postcondition": "直到胜利",
+      "unresolved": [
+        {
+          "source_text": "曹丕进回合后五灵切到虎",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "并自动摸牌、使用♦8杀将曹操击杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "出现求桃提示时取消",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

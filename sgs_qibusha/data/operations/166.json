@@ -1,0 +1,201 @@
+{
+  "stage": 166,
+  "source": "https://www.bilibili.com/video/BV193XTBkEmb/?p=6",
+  "stage_name": "弃暗投明",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "马岱",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "confirm",
+      "source_text": "等最左主公界刘备的仁德及回合结束。进入马岱出牌阶段，确认持有♦A诸葛连弩、♦6杀、♦7杀、♦A决斗。",
+      "source_seconds": [
+        0,
+        5
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等最左主公界刘备的仁德及回合结束",
+          "evidence": "等最左主公界刘备的仁德及回合结束"
+        },
+        {
+          "op": "confirm",
+          "value": "确认持有♦A诸葛连弩、♦6杀、♦7杀、♦A决斗",
+          "evidence": "确认持有♦A诸葛连弩、♦6杀、♦7杀、♦A决斗"
+        }
+      ],
+      "postcondition": "等最左主公界刘备的仁德及回合结束。进入马岱出牌阶段"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♦6杀打最右司马懿，确认潜袭，判♣2杀并降低1点体力上限。装备♦A诸葛连弩。用♦7杀再打司马懿，再确认潜袭，等♣4兵粮寸断判定。",
+      "source_seconds": [
+        5,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打最右司马懿",
+            "target": "最右司马懿"
+          },
+          "evidence": "用♦6杀打最右司马懿"
+        },
+        {
+          "op": "confirm",
+          "value": "确认潜袭",
+          "evidence": "确认潜袭"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♦A诸葛连弩"
+          },
+          "evidence": "装备♦A诸葛连弩"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀再打司马懿",
+            "target": "司马懿"
+          },
+          "evidence": "用♦7杀再打司马懿"
+        },
+        {
+          "op": "confirm",
+          "value": "确认潜袭",
+          "evidence": "再确认潜袭"
+        },
+        {
+          "op": "wait",
+          "value": "等♣4兵粮寸断判定",
+          "evidence": "等♣4兵粮寸断判定"
+        }
+      ],
+      "postcondition": "等♣4兵粮寸断判定",
+      "unresolved": [
+        {
+          "source_text": "判♣2杀并降低1点体力上限",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♦A决斗打司马懿，取消其濒死求桃。等司马懿阵亡并得到♣7南蛮入侵、♦8杀、♦9杀。",
+      "source_seconds": [
+        15,
+        25
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗打司马懿",
+            "target": "司马懿"
+          },
+          "evidence": "用♦A决斗打司马懿"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其濒死求桃",
+          "evidence": "取消其濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等司马懿阵亡并得到♣7南蛮入侵、♦8杀、♦9杀",
+          "evidence": "等司马懿阵亡并得到♣7南蛮入侵、♦8杀、♦9杀"
+        }
+      ],
+      "postcondition": "等司马懿阵亡并得到♣7南蛮入侵、♦8杀、♦9杀"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "依次用♦8杀和♦9杀打正上夏侯渊，两次潜袭均取消以造成普通伤害。再用♣7南蛮入侵，等刘备和夏侯渊结算。夏侯渊求桃时取消，等待通关。",
+      "source_seconds": [
+        25,
+        38
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦8杀",
+            "intent": "用",
+            "instruction": "依次用♦8杀和♦9杀打正上夏侯渊",
+            "cards": [
+              "♦8杀",
+              "♦9杀"
+            ],
+            "literal_order": true,
+            "target": "正上夏侯渊"
+          },
+          "evidence": "依次用♦8杀和♦9杀打正上夏侯渊"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9杀",
+            "intent": "用",
+            "instruction": "依次用♦8杀和♦9杀打正上夏侯渊",
+            "cards": [
+              "♦8杀",
+              "♦9杀"
+            ],
+            "literal_order": true,
+            "target": "正上夏侯渊"
+          },
+          "evidence": "依次用♦8杀和♦9杀打正上夏侯渊"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "用",
+            "instruction": "用♣7南蛮入侵"
+          },
+          "evidence": "再用♣7南蛮入侵"
+        },
+        {
+          "op": "wait",
+          "value": "等刘备和夏侯渊结算",
+          "evidence": "等刘备和夏侯渊结算"
+        },
+        {
+          "op": "cancel",
+          "value": "取消",
+          "evidence": "夏侯渊求桃时取消",
+          "when": "夏侯渊求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等刘备和夏侯渊结算。等待通关",
+      "unresolved": [
+        {
+          "source_text": "两次潜袭均取消以造成普通伤害",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

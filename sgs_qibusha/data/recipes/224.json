@@ -1,0 +1,272 @@
+{
+  "stage": 224,
+  "title": "无当飞军",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1oqXvBbEys/?p=4",
+  "locators": {
+    "g224_d7": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage27/s27_slash_d7_label.png",
+      "max_distance": 0.081
+    },
+    "g224_d7_up": {
+      "region": [
+        0.2708333333333333,
+        0.7490740740740741,
+        0.3494791666666667,
+        0.825
+      ],
+      "template": "ui/stage27/s27_slash_d7_label.png",
+      "max_distance": 0.081
+    },
+    "g224_duel": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.081
+    },
+    "g224_duel_up": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.081
+    },
+    "g224_s7_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/stage27/s27_slash_s7_label.png",
+      "max_distance": 0.081
+    },
+    "g224_s7_up_high": {
+      "region": [
+        0.07447916666666667,
+        0.7342592592592593,
+        0.153125,
+        0.8101851851851852
+      ],
+      "template": "ui/stage27/s27_slash_s7_label.png",
+      "max_distance": 0.081
+    },
+    "g224_nanman": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage27/s27_barbarian_c7_label.png",
+      "max_distance": 0.081
+    },
+    "g224_nanman_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/stage27/s27_barbarian_c7_label.png",
+      "max_distance": 0.081
+    },
+    "g224_zhuge_selected": {
+      "region": [
+        0.446875,
+        0.33055555555555555,
+        0.55625,
+        0.35
+      ],
+      "selected_glow": 0.12
+    },
+    "g224_duel_response": {
+      "region": [
+        0.4270833333333333,
+        0.7148148148148148,
+        0.6197916666666666,
+        0.737037037037037
+      ],
+      "template": "ui/stage224/duel_response.png",
+      "max_distance": 0.115
+    },
+    "g224_zhuge_dying": {
+      "region": [
+        0.478125,
+        0.11851851851851852,
+        0.5151041666666667,
+        0.20925925925925926
+      ],
+      "template": "ui/stage224/zhuge_dying.png",
+      "max_distance": 0.13
+    },
+    "g224_zhuge_rescue": {
+      "region": [
+        0.3411458333333333,
+        0.7083333333333334,
+        0.6041666666666666,
+        0.737037037037037
+      ],
+      "template": "ui/stage224/zhuge_rescue.png",
+      "max_distance": 0.12
+    },
+    "g224_opening_other": {
+      "region": [
+        0.07604166666666666,
+        0.7638888888888888,
+        0.1484375,
+        0.8296296296296296
+      ],
+      "template": "ui/stage224/opening_other.png",
+      "max_distance": 0.1
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "选择方片7杀",
+      "expect": [
+        "battle_idle",
+        "g224_d7",
+        "g224_opening_other"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g224_d7"
+    },
+    {
+      "label": "确认对诸葛亮出方片7杀",
+      "expect": [
+        "battle_active_confirm",
+        "g224_d7_up",
+        "g224_zhuge_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择方片A决斗",
+      "expect": [
+        "battle_idle",
+        "g224_duel"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g224_duel"
+    },
+    {
+      "label": "确认对诸葛亮使用决斗",
+      "expect": [
+        "battle_active_confirm",
+        "g224_duel_up",
+        "g224_zhuge_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "确认自动抬起的黑桃7杀",
+      "expect": [
+        "battle_active_confirm",
+        "g224_duel_response",
+        "g224_s7_up"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g224_duel_response",
+          "g224_s7_up_high"
+        ]
+      ]
+    },
+    {
+      "label": "选择梅花7南蛮入侵",
+      "expect": [
+        "battle_idle",
+        "g224_nanman"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g224_nanman"
+    },
+    {
+      "label": "确认使用南蛮入侵",
+      "expect": [
+        "battle_active_confirm",
+        "g224_nanman_up"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "诸葛亮濒死时取消求桃",
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g224_zhuge_rescue",
+        "g224_zhuge_dying"
+      ],
+      "settle": 0.12,
+      "timeout": 23,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

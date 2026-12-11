@@ -1,0 +1,249 @@
+{
+  "stage": 240,
+  "source": "https://www.bilibili.com/video/BV1rtXvBvE4u/?p=10",
+  "stage_name": "韬光养晦",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "神司马懿",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "吕岱在自己回合连续打出四张杀时全部取消出闪，保留手里♦2闪。在第四次伤害后濒死时用♦Q桃自救，积满觉醒需要的忍。",
+      "source_seconds": [
+        0,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦Q桃",
+            "intent": "用",
+            "instruction": "用♦Q桃自救"
+          },
+          "evidence": "在第四次伤害后濒死时用♦Q桃自救",
+          "when": "在第四次伤害后濒死"
+        }
+      ],
+      "postcondition": "吕岱在自己回合连续打出四张杀时全部取消出闪。保留手里♦2闪",
+      "unresolved": [
+        {
+          "source_text": "积满觉醒需要的忍",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "observe",
+      "source_text": "进入己方回合，等拜印觉醒。乐不思蜀判出方片杀时，用鬼才选自己剩下的♥3桃改判为红桃，让出牌阶段保留。",
+      "source_seconds": [
+        14,
+        21
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等拜印觉醒",
+          "evidence": "等拜印觉醒"
+        }
+      ],
+      "postcondition": "进入己方回合。等拜印觉醒",
+      "unresolved": [
+        {
+          "source_text": "用鬼才选自己剩下的♥3桃改判为红桃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "让出牌阶段保留",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "乐不思蜀判出方片杀时",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "choose_option",
+      "source_text": "正常摸牌进入出牌阶段后点极略，选「摸牌」，点击加号将计数调成2并确认，取得两张闪。",
+      "source_seconds": [
+        20,
+        28
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "choose_option",
+          "value": {
+            "label": "摸牌",
+            "instruction": "选「摸牌」"
+          },
+          "evidence": "选「摸牌」"
+        }
+      ],
+      "postcondition": "取得两张闪",
+      "unresolved": [
+        {
+          "source_text": "正常摸牌进入出牌阶段后点极略",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "点击加号将计数调成2并确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♠Q借刀杀人，先指定正上吕岱，再指定自己。吕岱空手，交来♠A古锭刀。装备古锭刀。",
+      "source_seconds": [
+        27,
+        32
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠Q借刀杀人",
+            "intent": "用",
+            "instruction": "用♠Q借刀杀人"
+          },
+          "evidence": "用♠Q借刀杀人"
+        },
+        {
+          "op": "select_target",
+          "value": "正上吕岱",
+          "evidence": "先指定正上吕岱"
+        },
+        {
+          "op": "select_target",
+          "value": "自己",
+          "evidence": "再指定自己"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "古锭刀",
+            "intent": "装备",
+            "instruction": "装备古锭刀"
+          },
+          "evidence": "装备古锭刀"
+        }
+      ],
+      "postcondition": "吕岱空手",
+      "unresolved": [
+        {
+          "source_text": "交来♠A古锭刀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "使用制衡，选手里全部三张闪并确认，保留♦7杀与♦9酒。等制衡摸到♦A决斗和两张新闪。",
+      "source_seconds": [
+        32,
+        38
+      ],
+      "inputs": [
+        {
+          "op": "choose_option",
+          "value": "选手里全部三张闪",
+          "evidence": "选手里全部三张闪"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "选手里全部三张闪并确认"
+        },
+        {
+          "op": "wait",
+          "value": "等制衡摸到♦A决斗和两张新闪",
+          "evidence": "等制衡摸到♦A决斗和两张新闪"
+        }
+      ],
+      "postcondition": "使用制衡。保留♦7杀与♦9酒。等制衡摸到♦A决斗和两张新闪"
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "喝♦9酒，再用♦7杀指定空手吕岱。八卦阵判出黑色无懈可击时拒绝为吕岱改判，让八卦阵失败并结算酒与古锭刀伤害。",
+      "source_seconds": [
+        37,
+        47
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "喝",
+            "instruction": "喝♦9酒"
+          },
+          "evidence": "喝♦9酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀指定空手吕岱",
+            "target": "空手吕岱"
+          },
+          "evidence": "再用♦7杀指定空手吕岱"
+        },
+        {
+          "op": "cancel",
+          "value": "拒绝为吕岱改判",
+          "evidence": "八卦阵判出黑色无懈可击时拒绝为吕岱改判",
+          "when": "八卦阵判出黑色无懈可击"
+        },
+        {
+          "op": "wait",
+          "value": "让八卦阵失败并结算酒与古锭刀伤害",
+          "evidence": "让八卦阵失败并结算酒与古锭刀伤害"
+        }
+      ],
+      "postcondition": "让八卦阵失败并结算酒与古锭刀伤害"
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "用♦A决斗指定吕岱。放弃他的濒死救援，等待胜利。",
+      "source_seconds": [
+        46,
+        56
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗指定吕岱",
+            "target": "吕岱"
+          },
+          "evidence": "用♦A决斗指定吕岱"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃他的濒死救援",
+          "evidence": "放弃他的濒死救援"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利"
+    }
+  ]
+}

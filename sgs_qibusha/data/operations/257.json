@@ -1,0 +1,166 @@
+{
+  "stage": 257,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=57",
+  "stage_name": "大战潼关",
+  "difficulty": "困难",
+  "objective": "一回合内击杀主公",
+  "player": "神马超",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "使用♥7无中生有，摸♠J铁索连环和♠3酒。",
+      "source_seconds": [
+        7.2,
+        9.6
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7无中生有",
+            "intent": "使用",
+            "instruction": "使用♥7无中生有"
+          },
+          "evidence": "使用♥7无中生有"
+        }
+      ],
+      "postcondition": "摸♠J铁索连环和♠3酒"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "使用♠J铁索连环，同时选左侧李通与上方主公许褚，确认两人都处于连环。",
+      "source_seconds": [
+        17.3,
+        21
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "使用",
+            "instruction": "使用♠J铁索连环"
+          },
+          "evidence": "使用♠J铁索连环"
+        },
+        {
+          "op": "select_target",
+          "value": "左侧李通与上方主公许褚",
+          "evidence": "同时选左侧李通与上方主公许褚"
+        }
+      ],
+      "postcondition": "确认两人都处于连环"
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "喝♠3酒，对穿藤甲的李通打♠4雷杀。出现【霆威】时仍选李通并确认。",
+      "source_seconds": [
+        24,
+        26.5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠3酒",
+            "intent": "喝",
+            "instruction": "喝♠3酒"
+          },
+          "evidence": "喝♠3酒"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "对穿藤甲的李通打♠4雷杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "出现【霆威】时仍选李通并确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "observe",
+      "source_text": "等待雷伤从李通传导到许褚，许褚受伤后解除连环并保留1点体力。",
+      "source_seconds": [
+        26.5,
+        37.5
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待雷伤从李通传导到许褚",
+          "evidence": "等待雷伤从李通传导到许褚"
+        }
+      ],
+      "postcondition": "等待雷伤从李通传导到许褚",
+      "unresolved": [
+        {
+          "source_text": "许褚受伤后解除连环并保留1点体力",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "use_card",
+      "source_text": "对许褚用♦A决斗。许褚先出杀，响应提示中选择手上♥4火杀作答。",
+      "source_seconds": [
+        38,
+        42.3
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "target": "许褚",
+            "instruction": "对许褚用♦A决斗"
+          },
+          "evidence": "对许褚用♦A决斗"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "许褚先出杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "响应提示中选择手上♥4火杀作答",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "cancel",
+      "source_text": "弹出许褚求桃时取消，等待主公阵亡。",
+      "source_seconds": [
+        42.3,
+        48.2
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消",
+          "evidence": "弹出许褚求桃时取消",
+          "when": "弹出许褚求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待主公阵亡",
+          "evidence": "等待主公阵亡"
+        }
+      ],
+      "postcondition": "等待主公阵亡"
+    }
+  ]
+}

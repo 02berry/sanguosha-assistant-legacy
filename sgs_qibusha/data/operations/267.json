@@ -1,0 +1,253 @@
+{
+  "stage": 267,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=67",
+  "stage_name": "永远之魂",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀所有虎方角色",
+  "player": "吴国太",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "对右侧队友神赵云用 ♦3【顺手牵羊】，拿 ♥4【火杀】，留下其 ♦K【骅骝】。",
+      "source_seconds": [
+        13,
+        17.5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3【顺手牵羊】",
+            "target": "右侧队友神赵云",
+            "instruction": "对右侧队友神赵云用 ♦3【顺手牵羊】"
+          },
+          "evidence": "对右侧队友神赵云用 ♦3【顺手牵羊】"
+        }
+      ],
+      "postcondition": "留下其 ♦K【骅骝】",
+      "unresolved": [
+        {
+          "source_text": "拿 ♥4【火杀】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "使用黑色J【铁索连环】，选神赵云和自己吴国太两人，确认两人横置。",
+      "source_seconds": [
+        22,
+        26.5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "黑色J【铁索连环】",
+            "intent": "使用",
+            "instruction": "使用黑色J【铁索连环】"
+          },
+          "evidence": "使用黑色J【铁索连环】"
+        },
+        {
+          "op": "select_target",
+          "value": "神赵云和自己吴国太两人",
+          "evidence": "选神赵云和自己吴国太两人"
+        }
+      ],
+      "postcondition": "确认两人横置"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "对神赵云使用 ♥4【火杀】，确认【雌雄双股剑】；由对方选择让我方摸到黑色7【南蛮入侵】。",
+      "source_seconds": [
+        31.6,
+        39
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥4【火杀】",
+            "target": "神赵云",
+            "instruction": "对神赵云使用 ♥4【火杀】"
+          },
+          "evidence": "对神赵云使用 ♥4【火杀】"
+        },
+        {
+          "op": "confirm",
+          "value": "确认【雌雄双股剑】",
+          "evidence": "确认【雌雄双股剑】"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "由对方选择让我方摸到黑色7【南蛮入侵】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "cancel",
+      "source_text": "神赵云第一次濒死时取消【补益】，自己的求桃提示也取消。等神赵云从【绝境】摸到红桃牌并以【龙魂】自行救回。",
+      "source_seconds": [
+        39,
+        46.7
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消【补益】",
+          "evidence": "神赵云第一次濒死时取消【补益】",
+          "when": "神赵云第一次濒死"
+        },
+        {
+          "op": "wait",
+          "value": "等神赵云从【绝境】摸到红桃牌并以【龙魂】自行救回",
+          "evidence": "等神赵云从【绝境】摸到红桃牌并以【龙魂】自行救回"
+        }
+      ],
+      "postcondition": "自己的求桃提示也取消。等神赵云从【绝境】摸到红桃牌并以【龙魂】自行救回"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "朱儁【拒降】导致神赵云再次濒死时改为确认【补益】，翻其一张 ♦K【骅骝】作为非基本牌救回。他因【绝境】再补到方片牌，回合恢复后应留有两张方片可供【龙魂】。两张背面牌的准确点击槽位待在当前客户端复核。",
+      "source_seconds": [
+        46.7,
+        62
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "补益",
+          "evidence": "朱儁【拒降】导致神赵云再次濒死时改为确认【补益】"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "owner": "神赵云",
+            "card": "♦K【骅骝】",
+            "intent": "翻开非基本牌"
+          },
+          "evidence": "翻其一张 ♦K【骅骝】作为非基本牌救回"
+        }
+      ],
+      "postcondition": "神赵云因绝境补到方片牌，回合恢复后应留有两张方片可供龙魂",
+      "unresolved": [
+        {
+          "source_text": "两张背面牌的准确点击槽位待在当前客户端复核",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "点【甘露】，选择上方界华佗和右侧神赵云交换装备，使神赵云装备方片Q【方天画戟】，获得交换后的攻击范围。",
+      "source_seconds": [
+        65,
+        78
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "甘露",
+          "evidence": "点【甘露】"
+        },
+        {
+          "op": "select_target",
+          "value": "上方界华佗和右侧神赵云交换装备",
+          "evidence": "选择上方界华佗和右侧神赵云交换装备"
+        }
+      ],
+      "postcondition": "使神赵云装备方片Q【方天画戟】。获得交换后的攻击范围"
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "使用黑色Q【借刀杀人】，先选持戟的神赵云，再选上方界华佗。等神赵云以两张方片发动【龙魂】转火杀，【方天画戟】同时打中左侧朱儁。",
+      "source_seconds": [
+        79,
+        90
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "黑色Q【借刀杀人】",
+            "intent": "使用",
+            "instruction": "使用黑色Q【借刀杀人】"
+          },
+          "evidence": "使用黑色Q【借刀杀人】"
+        },
+        {
+          "op": "choose_option",
+          "value": "选持戟的神赵云",
+          "evidence": "先选持戟的神赵云"
+        },
+        {
+          "op": "select_target",
+          "value": "上方界华佗",
+          "evidence": "再选上方界华佗"
+        },
+        {
+          "op": "wait",
+          "value": "等神赵云以两张方片发动【龙魂】转火杀",
+          "evidence": "等神赵云以两张方片发动【龙魂】转火杀"
+        }
+      ],
+      "postcondition": "等神赵云以两张方片发动【龙魂】转火杀",
+      "unresolved": [
+        {
+          "source_text": "【方天画戟】同时打中左侧朱儁",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 8,
+      "pattern": "use_card",
+      "source_text": "使用黑色7【南蛮入侵】。等队友用【龙魂】自行响应、界华佗和朱儁依次濒死；对敌方取消【补益】及能跳过的求桃，等胜利。",
+      "source_seconds": [
+        90,
+        116
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "黑色7【南蛮入侵】",
+            "intent": "使用",
+            "instruction": "使用黑色7【南蛮入侵】"
+          },
+          "evidence": "使用黑色7【南蛮入侵】"
+        },
+        {
+          "op": "wait",
+          "value": "等队友用【龙魂】自行响应、界华佗和朱儁依次濒死",
+          "evidence": "等队友用【龙魂】自行响应、界华佗和朱儁依次濒死"
+        },
+        {
+          "op": "wait",
+          "value": "等胜利",
+          "evidence": "等胜利"
+        }
+      ],
+      "postcondition": "等队友用【龙魂】自行响应、界华佗和朱儁依次濒死。等胜利",
+      "unresolved": [
+        {
+          "source_text": "对敌方取消【补益】及能跳过的求桃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

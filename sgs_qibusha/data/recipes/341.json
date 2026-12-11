@@ -1,0 +1,818 @@
+{
+  "stage": 341,
+  "title": "隆中对",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=141",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g341_cao_chained": {
+      "region": [
+        0.6098958333333333,
+        0.12777777777777777,
+        0.7296875,
+        0.16111111111111112
+      ],
+      "template": "ui/stage341/cao_chained.png",
+      "max_distance": 0.09
+    },
+    "g341_cao_dead": {
+      "region": [
+        0.6302083333333334,
+        0.06759259259259259,
+        0.6932291666666667,
+        0.2574074074074074
+      ],
+      "template": "ui/stage341/cao_dead.png",
+      "max_distance": 0.09
+    },
+    "g341_cao_dying": {
+      "region": [
+        0.3651041666666667,
+        0.7138888888888889,
+        0.6302083333333334,
+        0.7342592592592593
+      ],
+      "template": "ui/stage341/cao_dying.png",
+      "max_distance": 0.085
+    },
+    "g341_cao_fire_target": {
+      "region": [
+        0.5885416666666666,
+        0.06481481481481481,
+        0.6890625,
+        0.24074074074074073
+      ],
+      "template": "ui/stage341/cao_fire_target.png",
+      "max_distance": 0.14
+    },
+    "g341_cao_selected": {
+      "region": [
+        0.5979166666666667,
+        0.32592592592592595,
+        0.7416666666666667,
+        0.3490740740740741
+      ],
+      "selected_glow": 0.1
+    },
+    "g341_cao_target": {
+      "region": [
+        0.5885416666666666,
+        0.06481481481481481,
+        0.6890625,
+        0.24074074074074073
+      ],
+      "template": "ui/stage341/cao_target.png",
+      "max_distance": 0.14
+    },
+    "g341_chain_cao_nullify": {
+      "region": [
+        0.38697916666666665,
+        0.7138888888888889,
+        0.6359375,
+        0.7342592592592593
+      ],
+      "template": "ui/stage341/chain_cao_nullify.png",
+      "max_distance": 0.085
+    },
+    "g341_chain_played": {
+      "region": [
+        0.45729166666666665,
+        0.39351851851851855,
+        0.5364583333333334,
+        0.44814814814814813
+      ],
+      "template": "ui/stage341/chain_played.png",
+      "max_distance": 0.09
+    },
+    "g341_chain_sun_nullify": {
+      "region": [
+        0.38697916666666665,
+        0.7138888888888889,
+        0.6359375,
+        0.7342592592592593
+      ],
+      "template": "ui/stage341/chain_sun_nullify.png",
+      "max_distance": 0.085
+    },
+    "g341_draw_first_nullify": {
+      "region": [
+        0.2760416666666667,
+        0.7138888888888889,
+        0.6729166666666667,
+        0.737037037037037
+      ],
+      "template": "ui/stage341/draw_first_nullify.png",
+      "max_distance": 0.085
+    },
+    "g341_draw_last_nullify": {
+      "region": [
+        0.2598958333333333,
+        0.7138888888888889,
+        0.7489583333333333,
+        0.7342592592592593
+      ],
+      "template": "ui/stage341/draw_last_nullify.png",
+      "max_distance": 0.085
+    },
+    "g341_draw_table": {
+      "region": [
+        0.45729166666666665,
+        0.39351851851851855,
+        0.5348958333333333,
+        0.44814814814814813
+      ],
+      "template": "ui/stage341/draw_table.png",
+      "max_distance": 0.09
+    },
+    "g341_fire_slash_raised": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1546875,
+        0.8083333333333333
+      ],
+      "template": "ui/stage341/fire_slash_raised.png",
+      "max_distance": 0.106
+    },
+    "g341_fire_slash_ready": {
+      "region": [
+        0.0765625,
+        0.7675925925925926,
+        0.1546875,
+        0.8268518518518518
+      ],
+      "template": "ui/stage341/fire_slash_ready.png",
+      "max_distance": 0.106
+    },
+    "g341_guding_equipped": {
+      "region": [
+        0.8994791666666667,
+        0.9092592592592592,
+        0.9916666666666667,
+        0.937037037037037
+      ],
+      "template": "ui/stage341/guding_equipped.png",
+      "max_distance": 0.12
+    },
+    "g341_guding_raised": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1546875,
+        0.8083333333333333
+      ],
+      "template": "ui/stage341/guding_raised.png",
+      "max_distance": 0.106
+    },
+    "g341_guding_raised_pilot0555": {
+      "region": [
+        0.071875,
+        0.7425925925925926,
+        0.165625,
+        0.8268518518518518
+      ],
+      "template": "ui/stage341/g341_guding_raised_pilot0555.png",
+      "max_distance": 0.084
+    },
+    "g341_guding_ready": {
+      "region": [
+        0.07239583333333334,
+        0.7638888888888888,
+        0.16614583333333333,
+        0.8333333333333334
+      ],
+      "template": "ui/stage341/g341_guding_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g341_halberd_on": {
+      "region": [
+        0.8994791666666667,
+        0.9092592592592592,
+        0.9916666666666667,
+        0.937037037037037
+      ],
+      "template": "ui/stage341/halberd_on.png",
+      "max_distance": 0.09
+    },
+    "g341_halberd_raised": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1546875,
+        0.8083333333333333
+      ],
+      "template": "ui/stage341/halberd_raised.png",
+      "max_distance": 0.106
+    },
+    "g341_halberd_ready": {
+      "region": [
+        0.0765625,
+        0.7675925925925926,
+        0.1546875,
+        0.8268518518518518
+      ],
+      "template": "ui/stage341/halberd_ready.png",
+      "max_distance": 0.106
+    },
+    "g341_heart_7_draw_raised": {
+      "region": [
+        0.175,
+        0.7490740740740741,
+        0.253125,
+        0.8083333333333333
+      ],
+      "template": "ui/stage341/heart_7_draw_raised.png",
+      "max_distance": 0.106
+    },
+    "g341_heart_7_draw_ready": {
+      "region": [
+        0.175,
+        0.7675925925925926,
+        0.253125,
+        0.8268518518518518
+      ],
+      "template": "ui/stage341/heart_7_draw_ready.png",
+      "max_distance": 0.106
+    },
+    "g341_kanpo_button": {
+      "region": [
+        0.7734375,
+        0.7055555555555556,
+        0.8510416666666667,
+        0.7574074074074074
+      ],
+      "template": "ui/stage341/kanpo_button.png",
+      "max_distance": 0.09
+    },
+    "g341_kanpo_guding_raised": {
+      "region": [
+        0.175,
+        0.7490740740740741,
+        0.253125,
+        0.8083333333333333
+      ],
+      "template": "ui/stage341/kanpo_guding_raised.png",
+      "max_distance": 0.106
+    },
+    "g341_kanpo_guding_ready": {
+      "region": [
+        0.175,
+        0.7675925925925926,
+        0.253125,
+        0.8268518518518518
+      ],
+      "template": "ui/stage341/kanpo_guding_ready.png",
+      "max_distance": 0.106
+    },
+    "g341_kanpo_prompt": {
+      "region": [
+        0.3067708333333333,
+        0.7138888888888889,
+        0.665625,
+        0.7342592592592593
+      ],
+      "template": "ui/stage341/kanpo_prompt.png",
+      "max_distance": 0.085
+    },
+    "g341_my_spade_a_nullify": {
+      "region": [
+        0.5453125,
+        0.39814814814814814,
+        0.6244791666666667,
+        0.44814814814814813
+      ],
+      "template": "ui/stage341/my_spade_a_nullify.png",
+      "max_distance": 0.09
+    },
+    "g341_spade_2_slash_ready": {
+      "region": [
+        0.0765625,
+        0.7675925925925926,
+        0.1546875,
+        0.8268518518518518
+      ],
+      "template": "ui/stage341/spade_2_slash_ready.png",
+      "max_distance": 0.106
+    },
+    "g341_spade_j_chain_raised": {
+      "region": [
+        0.2734375,
+        0.7490740740740741,
+        0.3515625,
+        0.8083333333333333
+      ],
+      "template": "ui/stage341/spade_j_chain_raised.png",
+      "max_distance": 0.125
+    },
+    "g341_spade_j_chain_ready": {
+      "region": [
+        0.2734375,
+        0.7675925925925926,
+        0.3515625,
+        0.8268518518518518
+      ],
+      "template": "ui/stage341/spade_j_chain_ready.png",
+      "max_distance": 0.106
+    },
+    "g341_sun_chained": {
+      "region": [
+        0.2786458333333333,
+        0.12777777777777777,
+        0.39010416666666664,
+        0.16111111111111112
+      ],
+      "template": "ui/stage341/sun_chained.png",
+      "max_distance": 0.09
+    },
+    "g341_sun_dying": {
+      "region": [
+        0.3651041666666667,
+        0.7138888888888889,
+        0.6302083333333334,
+        0.7342592592592593
+      ],
+      "template": "ui/stage341/sun_dying.png",
+      "max_distance": 0.085
+    },
+    "g341_sun_fire_target": {
+      "region": [
+        0.3098958333333333,
+        0.05555555555555555,
+        0.4125,
+        0.2638888888888889
+      ],
+      "template": "ui/stage341/sun_fire_target.png",
+      "max_distance": 0.14
+    },
+    "g341_sun_selected": {
+      "region": [
+        0.2552083333333333,
+        0.32592592592592595,
+        0.39895833333333336,
+        0.3490740740740741
+      ],
+      "selected_glow": 0.1
+    },
+    "g341_sun_spade_j_nullify": {
+      "region": [
+        0.503125,
+        0.39814814814814814,
+        0.5776041666666667,
+        0.44537037037037036
+      ],
+      "template": "ui/stage341/sun_spade_j_nullify.png",
+      "max_distance": 0.09
+    },
+    "g341_sun_target": {
+      "region": [
+        0.3098958333333333,
+        0.05555555555555555,
+        0.4125,
+        0.2638888888888889
+      ],
+      "template": "ui/stage341/sun_target.png",
+      "max_distance": 0.14
+    },
+    "g341_victory": {
+      "region": [
+        0.3463541666666667,
+        0.16944444444444445,
+        0.6463541666666667,
+        0.42407407407407405
+      ],
+      "template": "ui/stage341/victory.png",
+      "max_distance": 0.09
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择第一槽黑桃A古锭刀",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g341_guding_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g341_guding_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g341_guding_ready"
+        ]
+      ]
+    },
+    {
+      "label": "确认装备黑桃A古锭刀",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g341_guding_raised",
+        "battle_active_confirm"
+      ],
+      "expect_any": [
+        [
+          "g341_guding_raised_pilot0555",
+          "battle_active_confirm"
+        ]
+      ]
+    },
+    {
+      "label": "古锭刀已装备，将第一槽梅花2杀拖至右上曹操",
+      "timeout": 24,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.1171875,
+          0.8675925925925926
+        ],
+        "end": [
+          0.6458333333333334,
+          0.1574074074074074
+        ],
+        "milliseconds": 300
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g341_guding_equipped",
+        "g341_spade_2_slash_ready"
+      ]
+    },
+    {
+      "label": "古锭刀伤害与奸雄已经结算，选择第二槽红桃7无中生有",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g341_heart_7_draw_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g341_heart_7_draw_ready"
+      ]
+    },
+    {
+      "label": "确认使用已抬起的红桃7无中生有",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g341_heart_7_draw_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "无中生有第一次询问无懈，取消",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g341_draw_first_nullify",
+        "g341_draw_table",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "孙权翻出黑桃J无懈可击后启用看破",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g341_kanpo_button",
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g341_sun_spade_j_nullify",
+        "g341_kanpo_button"
+      ]
+    },
+    {
+      "label": "看破选牌态，选择第二槽标作已装备的黑桃A古锭刀",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g341_kanpo_guding_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g341_kanpo_prompt",
+        "g341_sun_spade_j_nullify",
+        "g341_kanpo_guding_ready"
+      ]
+    },
+    {
+      "label": "确认将古锭刀用作无懈可击",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g341_kanpo_prompt",
+        "g341_kanpo_guding_raised",
+        "g341_sun_spade_j_nullify",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "自己的黑桃A无懈上桌后取消第三次询问",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g341_draw_last_nullify",
+        "g341_my_spade_a_nullify",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "无中生有取得红桃4火杀和黑桃J铁索，选择第三槽铁索连环",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g341_spade_j_chain_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g341_spade_j_chain_ready"
+      ]
+    },
+    {
+      "label": "铁索已抬起，首先点左上孙权",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g341_sun_target",
+      "expect": [
+        "battle_disabled_confirm",
+        "g341_spade_j_chain_raised",
+        "g341_sun_target"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g341_spade_j_chain_raised",
+        "g341_sun_selected",
+        "g341_cao_target"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "孙权已有描边，第二个点右上曹操",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g341_cao_target",
+      "expect": [
+        "battle_active_confirm",
+        "g341_spade_j_chain_raised",
+        "g341_sun_selected",
+        "g341_cao_target"
+      ],
+      "skip_if": [
+        "g341_spade_j_chain_raised",
+        "g341_sun_selected",
+        "g341_cao_selected",
+        "battle_active_confirm"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "孙权和曹操都出现选中边框，确认铁索",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g341_spade_j_chain_raised",
+        "g341_sun_selected",
+        "g341_cao_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "铁索对曹操生效前取消无懈询问",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g341_chain_played",
+        "g341_chain_cao_nullify",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g341_chain_played",
+        "g341_chain_sun_nullify",
+        "g341_cao_chained",
+        "guide_cancel"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索对孙权生效前取消第二个无懈询问",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g341_chain_played",
+        "g341_chain_sun_nullify",
+        "g341_cao_chained",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g341_sun_chained",
+        "g341_cao_chained",
+        "g341_halberd_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "两人均已横置，选择方块Q方天画戟",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g341_halberd_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g341_sun_chained",
+        "g341_cao_chained",
+        "g341_halberd_ready"
+      ]
+    },
+    {
+      "label": "确认装备已抬起的方天画戟",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g341_halberd_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "方天画戟已装备，选择最后一张红桃4火杀",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g341_fire_slash_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g341_halberd_on",
+        "g341_fire_slash_ready"
+      ]
+    },
+    {
+      "label": "红桃4火杀已抬起，首先点右上曹操",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g341_cao_fire_target",
+      "expect": [
+        "battle_disabled_confirm",
+        "g341_fire_slash_raised",
+        "g341_cao_fire_target"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g341_fire_slash_raised",
+        "g341_cao_selected",
+        "g341_sun_fire_target"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹操已有描边，第二个点左上孙权",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g341_sun_fire_target",
+      "expect": [
+        "battle_active_confirm",
+        "g341_fire_slash_raised",
+        "g341_cao_selected",
+        "g341_sun_fire_target"
+      ],
+      "skip_if": [
+        "g341_fire_slash_raised",
+        "g341_cao_selected",
+        "g341_sun_selected",
+        "battle_active_confirm"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹操和孙权都出现选中边框，提交火杀",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g341_fire_slash_raised",
+        "g341_cao_selected",
+        "g341_sun_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "曹操先进入濒死求桃，取消救援",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g341_cao_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "g341_sun_dying",
+        "g341_cao_dead",
+        "guide_cancel"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹操已经阵亡，孙权进入濒死求桃，取消救援",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g341_sun_dying",
+        "g341_cao_dead",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "g341_victory"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

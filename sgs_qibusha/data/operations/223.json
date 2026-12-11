@@ -1,0 +1,226 @@
+{
+  "stage": 223,
+  "source": "https://www.bilibili.com/video/BV1oqXvBbEys/?p=3",
+  "stage_name": "樵苏良缘",
+  "difficulty": "噩梦",
+  "objective": "一轮内击杀主公",
+  "player": "夏侯氏",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "confirm",
+      "source_text": "等左上赵云的第一段行动。赵云结束回合时确认樵拾，与赵云各摸1张，自己得到♣K无懈可击。",
+      "source_seconds": [
+        0,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等左上赵云的第一段行动",
+          "evidence": "等左上赵云的第一段行动"
+        },
+        {
+          "op": "confirm",
+          "value": "确认樵拾",
+          "evidence": "赵云结束回合时确认樵拾",
+          "when": "赵云结束回合"
+        }
+      ],
+      "postcondition": "等左上赵云的第一段行动。自己得到♣K无懈可击",
+      "unresolved": [
+        {
+          "source_text": "与赵云各摸1张",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "等左侧关平装备坐骑并打出♥Q过河拆桥。用♣K无懈可击保护右上主公董卓的装备免遭拆除。",
+      "source_seconds": [
+        10,
+        19
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等左侧关平装备坐骑并打出♥Q过河拆桥",
+          "evidence": "等左侧关平装备坐骑并打出♥Q过河拆桥"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣K无懈可击",
+            "intent": "用",
+            "instruction": "用♣K无懈可击保护右上主公董卓的装备免遭拆除"
+          },
+          "evidence": "用♣K无懈可击保护右上主公董卓的装备免遭拆除"
+        }
+      ],
+      "postcondition": "等左侧关平装备坐骑并打出♥Q过河拆桥"
+    },
+    {
+      "source_step": 3,
+      "pattern": "confirm",
+      "source_text": "关平结束回合时再次确认樵拾，自己进入出牌阶段后使用♥7无中生有。",
+      "source_seconds": [
+        18,
+        25
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认樵拾",
+          "evidence": "关平结束回合时再次确认樵拾",
+          "when": "关平结束回合"
+        }
+      ],
+      "postcondition": "自己进入出牌阶段后使用♥7无中生有"
+    },
+    {
+      "source_step": 4,
+      "pattern": "activate_skill",
+      "source_text": "发动燕语连续重铸手中黑色4和黑色3两张杀。两次各选一张并确认，保留黑色5、6、2、8。",
+      "source_seconds": [
+        24,
+        28
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "燕语连续重铸手中黑色4和黑色3两张杀",
+          "evidence": "发动燕语连续重铸手中黑色4和黑色3两张杀"
+        }
+      ],
+      "postcondition": "保留黑色5、6、2、8",
+      "unresolved": [
+        {
+          "source_text": "两次各选一张并确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "对右上主公董卓先用黑色5杀，关平发动龙吟。麒麟弓提示时点击确定，弃掉董卓装备区的♦K骅骝。",
+      "source_seconds": [
+        27,
+        32
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "黑色5杀",
+            "target": "右上主公董卓先",
+            "instruction": "对右上主公董卓先用黑色5杀"
+          },
+          "evidence": "对右上主公董卓先用黑色5杀"
+        },
+        {
+          "op": "confirm",
+          "value": "点击确定",
+          "evidence": "麒麟弓提示时点击确定",
+          "when": "麒麟弓提示"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃掉董卓装备区的♦K骅骝",
+            "cards": [
+              "♦K骅骝"
+            ],
+            "zone": "装备区"
+          },
+          "evidence": "弃掉董卓装备区的♦K骅骝"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "关平发动龙吟",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "observe",
+      "source_text": "继续按黑色6杀、黑色2杀、黑色8杀的顺序打右上董卓，逐次等关平龙吟和董卓肉林结算，清空关平用于龙吟的牌并削减董卓体力。",
+      "source_seconds": [
+        31,
+        43
+      ],
+      "inputs": [],
+      "postcondition": "逐次等关平龙吟和董卓肉林结算。清空关平用于龙吟的牌并削减董卓体力",
+      "unresolved": [
+        {
+          "source_text": "继续按黑色6杀、黑色2杀、黑色8杀的顺序打右上董卓",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "结束出牌，选最右的界张飞并确认燕语，让他额外摸2张。",
+      "source_seconds": [
+        42,
+        47
+      ],
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "结束出牌",
+          "evidence": "结束出牌"
+        },
+        {
+          "op": "select_target",
+          "value": "最右的界张飞并确认燕语",
+          "evidence": "选最右的界张飞并确认燕语"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "让他额外摸2张",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 8,
+      "pattern": "observe",
+      "source_text": "等界张飞开始出牌并连续对董卓用杀。董卓濒死时放弃求桃，等待胜利。",
+      "source_seconds": [
+        46,
+        61
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等界张飞开始出牌并连续对董卓用杀",
+          "evidence": "等界张飞开始出牌并连续对董卓用杀"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等界张飞开始出牌并连续对董卓用杀。等待胜利",
+      "unresolved": [
+        {
+          "source_text": "董卓濒死时放弃求桃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

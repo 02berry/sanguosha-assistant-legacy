@@ -1,0 +1,118 @@
+{
+  "stage": 233,
+  "source": "https://www.bilibili.com/video/BV1rtXvBvE4u/?p=3",
+  "stage_name": "河北辅翼",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "郭图逢纪",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "observe",
+      "source_text": "出牌阶段开始时确认发动急攻，补到♦A决斗和♣7南蛮入侵。",
+      "source_seconds": [
+        0,
+        3
+      ],
+      "phase": "play",
+      "inputs": [],
+      "postcondition": "补到♦A决斗和♣7南蛮入侵",
+      "unresolved": [
+        {
+          "source_text": "出牌阶段开始时确认发动急攻",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "喝♦9酒，再用♦6杀打右上公孙瓒。等待伤害及他的义从状态更新。",
+      "source_seconds": [
+        2,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9酒",
+            "intent": "喝",
+            "instruction": "喝♦9酒"
+          },
+          "evidence": "喝♦9酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打右上公孙瓒",
+            "target": "右上公孙瓒"
+          },
+          "evidence": "再用♦6杀打右上公孙瓒"
+        },
+        {
+          "op": "wait",
+          "value": "等待伤害及他的义从状态更新",
+          "evidence": "等待伤害及他的义从状态更新"
+        }
+      ],
+      "postcondition": "等待伤害及他的义从状态更新"
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "对右上公孙瓒使用♦A决斗，然后用♣7南蛮入侵。",
+      "source_seconds": [
+        5,
+        9
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "target": "右上公孙瓒",
+            "instruction": "对右上公孙瓒使用♦A决斗"
+          },
+          "evidence": "对右上公孙瓒使用♦A决斗"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "用",
+            "instruction": "用♣7南蛮入侵"
+          },
+          "evidence": "然后用♣7南蛮入侵"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 4,
+      "pattern": "observe",
+      "source_text": "右上公孙瓒濒死时放弃救援，等待通关。",
+      "source_seconds": [
+        8,
+        16
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关",
+      "unresolved": [
+        {
+          "source_text": "右上公孙瓒濒死时放弃救援",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

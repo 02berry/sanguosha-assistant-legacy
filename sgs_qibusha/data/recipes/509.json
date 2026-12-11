@@ -1,0 +1,976 @@
+{
+  "stage": 509,
+  "title": "荣归故里",
+  "source": "https://www.bilibili.com/video/BV1xbxe6rEGs/?p=1",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g509_blade_raised": {
+      "region": [
+        0.18229166666666666,
+        0.7444444444444445,
+        0.271875,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/blade_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_blade_ready": {
+      "region": [
+        0.18229166666666666,
+        0.762962962962963,
+        0.271875,
+        0.8435185185185186
+      ],
+      "template": "ui/stage509/blade_ready.png",
+      "max_distance": 0.092
+    },
+    "g509_c3_slash_no_target_raised": {
+      "region": [
+        0.07864583333333333,
+        0.7444444444444445,
+        0.16770833333333332,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/c3_slash_no_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_c3_slash_with_target_raised": {
+      "region": [
+        0.07864583333333333,
+        0.7444444444444445,
+        0.16770833333333332,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/c3_slash_with_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_caomao_gold_selected": {
+      "region": [
+        0.26875,
+        0.32037037037037036,
+        0.3932291666666667,
+        0.34629629629629627
+      ],
+      "selected_glow": 0.04
+    },
+    "g509_chain_one_target_raised": {
+      "region": [
+        0.5984375,
+        0.7444444444444445,
+        0.6880208333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/chain_one_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_chain_ready": {
+      "region": [
+        0.5203125,
+        0.7638888888888888,
+        0.6072916666666667,
+        0.8342592592592593
+      ],
+      "template": "ui/stage509/g509_chain_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g509_chain_two_targets_raised": {
+      "region": [
+        0.5984375,
+        0.7444444444444445,
+        0.6880208333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/chain_two_targets_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_chain_unselected_raised": {
+      "region": [
+        0.5984375,
+        0.7444444444444445,
+        0.6880208333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/chain_unselected_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_club2_available_to_discard": {
+      "region": [
+        0.07864583333333333,
+        0.762962962962963,
+        0.16770833333333332,
+        0.8435185185185186
+      ],
+      "template": "ui/stage509/club2_available_to_discard.png",
+      "max_distance": 0.092
+    },
+    "g509_club2_available_to_show": {
+      "region": [
+        0.07864583333333333,
+        0.762962962962963,
+        0.16770833333333332,
+        0.8435185185185186
+      ],
+      "template": "ui/stage509/club2_available_to_show.png",
+      "max_distance": 0.092
+    },
+    "g509_club2_raised_to_discard_raised": {
+      "region": [
+        0.07864583333333333,
+        0.7444444444444445,
+        0.16770833333333332,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/club2_raised_to_discard_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_club2_raised_to_show_raised": {
+      "region": [
+        0.07864583333333333,
+        0.7444444444444445,
+        0.16770833333333332,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/club2_raised_to_show_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_club3_slash_ready": {
+      "region": [
+        0.07864583333333333,
+        0.762962962962963,
+        0.16770833333333332,
+        0.8435185185185186
+      ],
+      "template": "ui/stage509/club3_slash_ready.png",
+      "max_distance": 0.092
+    },
+    "g509_club_k_borrow_sword_no_target_raised": {
+      "region": [
+        0.18229166666666666,
+        0.7444444444444445,
+        0.271875,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/club_k_borrow_sword_no_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_club_k_borrow_sword_one_target_raised": {
+      "region": [
+        0.18229166666666666,
+        0.7444444444444445,
+        0.271875,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/club_k_borrow_sword_one_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_club_k_borrow_sword_ready": {
+      "region": [
+        0.18229166666666666,
+        0.762962962962963,
+        0.271875,
+        0.8435185185185186
+      ],
+      "template": "ui/stage509/club_k_borrow_sword_ready.png",
+      "max_distance": 0.092
+    },
+    "g509_club_k_borrow_sword_two_targets_raised": {
+      "region": [
+        0.18229166666666666,
+        0.7444444444444445,
+        0.271875,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/club_k_borrow_sword_two_targets_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_club_q_borrow_sword_no_target_raised": {
+      "region": [
+        0.2864583333333333,
+        0.7444444444444445,
+        0.37552083333333336,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/club_q_borrow_sword_no_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_club_q_borrow_sword_one_target_raised": {
+      "region": [
+        0.2864583333333333,
+        0.7444444444444445,
+        0.37552083333333336,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/club_q_borrow_sword_one_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_club_q_borrow_sword_ready": {
+      "region": [
+        0.2864583333333333,
+        0.762962962962963,
+        0.37552083333333336,
+        0.8435185185185186
+      ],
+      "template": "ui/stage509/club_q_borrow_sword_ready.png",
+      "max_distance": 0.092
+    },
+    "g509_club_q_borrow_sword_two_targets_raised": {
+      "region": [
+        0.2864583333333333,
+        0.7444444444444445,
+        0.37552083333333336,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/club_q_borrow_sword_two_targets_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_fire_attack_discard_same_suit": {
+      "region": [
+        0.30520833333333336,
+        0.7157407407407408,
+        0.7166666666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage509/fire_attack_discard_same_suit.png",
+      "max_distance": 0.078
+    },
+    "g509_fire_attack_no_target_raised": {
+      "region": [
+        0.390625,
+        0.7444444444444445,
+        0.4796875,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/fire_attack_no_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_fire_attack_ready": {
+      "region": [
+        0.390625,
+        0.762962962962963,
+        0.4796875,
+        0.8435185185185186
+      ],
+      "template": "ui/stage509/fire_attack_ready.png",
+      "max_distance": 0.092
+    },
+    "g509_fire_attack_show_card": {
+      "region": [
+        0.30520833333333336,
+        0.7157407407407408,
+        0.7166666666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage509/fire_attack_show_card.png",
+      "max_distance": 0.078
+    },
+    "g509_fire_attack_with_self_target_raised": {
+      "region": [
+        0.390625,
+        0.7444444444444445,
+        0.4796875,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/fire_attack_with_self_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_first_borrow_sword_on_table": {
+      "region": [
+        0.46041666666666664,
+        0.39351851851851855,
+        0.5395833333333333,
+        0.5472222222222223
+      ],
+      "template": "ui/stage509/first_borrow_sword_on_table.png",
+      "max_distance": 0.12
+    },
+    "g509_indulgence_no_target_raised": {
+      "region": [
+        0.18229166666666666,
+        0.7444444444444445,
+        0.271875,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/indulgence_no_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_indulgence_on_table": {
+      "region": [
+        0.46041666666666664,
+        0.39351851851851855,
+        0.5395833333333333,
+        0.5416666666666666
+      ],
+      "template": "ui/stage509/indulgence_on_table.png",
+      "max_distance": 0.125
+    },
+    "g509_indulgence_ready": {
+      "region": [
+        0.18229166666666666,
+        0.762962962962963,
+        0.271875,
+        0.8435185185185186
+      ],
+      "template": "ui/stage509/indulgence_ready.png",
+      "max_distance": 0.092
+    },
+    "g509_indulgence_with_target_raised": {
+      "region": [
+        0.18229166666666666,
+        0.7444444444444445,
+        0.271875,
+        0.825925925925926
+      ],
+      "template": "ui/stage509/indulgence_with_target_raised.png",
+      "max_distance": 0.092
+    },
+    "g509_self_selected_for_fire_attack": {
+      "region": [
+        0.8635416666666667,
+        0.9268518518518518,
+        0.9953125,
+        0.9898148148148148
+      ],
+      "template": "ui/stage509/self_selected_for_fire_attack.png",
+      "max_distance": 0.063
+    },
+    "g509_simashi_dying": {
+      "region": [
+        0.6510416666666666,
+        0.10185185185185185,
+        0.6890625,
+        0.23703703703703705
+      ],
+      "template": "ui/stage509/simashi_dying.png",
+      "max_distance": 0.115
+    },
+    "g509_simashi_dying_request": {
+      "region": [
+        0.3390625,
+        0.7157407407407408,
+        0.665625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage509/simashi_dying_request.png",
+      "max_distance": 0.078
+    },
+    "g509_simashi_gold_selected": {
+      "region": [
+        0.5994791666666667,
+        0.3175925925925926,
+        0.73125,
+        0.3435185185185185
+      ],
+      "selected_glow": 0.045
+    },
+    "g509_zhengrong_first_prompt": {
+      "region": [
+        0.32395833333333335,
+        0.7157407407407408,
+        0.6802083333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage509/zhengrong_first_prompt.png",
+      "max_distance": 0.078
+    },
+    "g509_zhengrong_second_prompt": {
+      "region": [
+        0.32395833333333335,
+        0.7157407407407408,
+        0.6802083333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage509/zhengrong_second_prompt.png",
+      "max_distance": 0.078
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择黑桃J铁索连环",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g509_chain_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g509_chain_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g509_chain_ready"
+        ]
+      ]
+    },
+    {
+      "label": "铁索先选右上司马师",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.665625,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g509_chain_unselected_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g509_simashi_gold_selected",
+          "g509_chain_one_target_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索再选左上曹髦",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.334375,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g509_chain_one_target_raised",
+        "g509_simashi_gold_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g509_caomao_gold_selected",
+          "g509_simashi_gold_selected",
+          "g509_chain_two_targets_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认曹髦解除横置、司马师横置的铁索目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g509_chain_two_targets_raised",
+        "g509_simashi_gold_selected",
+        "g509_caomao_gold_selected"
+      ]
+    },
+    {
+      "label": "选择梅花Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.3302083333333333,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g509_club_q_borrow_sword_ready"
+      ]
+    },
+    {
+      "label": "先指定持古锭刀的司马师",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.665625,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g509_club_q_borrow_sword_no_target_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g509_simashi_gold_selected",
+          "g509_club_q_borrow_sword_one_target_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再指定曹髦为挨杀目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.334375,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g509_club_q_borrow_sword_one_target_raised",
+        "g509_simashi_gold_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g509_caomao_gold_selected",
+          "g509_club_q_borrow_sword_two_targets_raised",
+          "g509_simashi_gold_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认该张借刀的两个目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g509_club_q_borrow_sword_two_targets_raised",
+        "g509_simashi_gold_selected",
+        "g509_caomao_gold_selected"
+      ]
+    },
+    {
+      "label": "第一次征荣选曹髦",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.334375,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g509_zhengrong_first_prompt",
+        "g509_first_borrow_sword_on_table"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g509_caomao_gold_selected",
+          "g509_zhengrong_first_prompt",
+          "g509_first_borrow_sword_on_table"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定向曹髦征荣",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g509_zhengrong_first_prompt",
+        "g509_first_borrow_sword_on_table",
+        "g509_caomao_gold_selected"
+      ]
+    },
+    {
+      "label": "选择红桃2火攻",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.434375,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g509_fire_attack_ready"
+      ]
+    },
+    {
+      "label": "火攻指定自己",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.93125,
+        0.8046296296296296
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g509_fire_attack_no_target_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g509_self_selected_for_fire_attack",
+          "g509_fire_attack_with_self_target_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定对自己使用火攻",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g509_fire_attack_with_self_target_raised",
+        "g509_self_selected_for_fire_attack"
+      ]
+    },
+    {
+      "label": "点梅花2杀准备展示",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.12239583333333333,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g509_club2_available_to_show",
+        "g509_fire_attack_show_card"
+      ]
+    },
+    {
+      "label": "确认展示梅花2杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g509_club2_raised_to_show_raised",
+        "g509_fire_attack_show_card"
+      ]
+    },
+    {
+      "label": "选梅花2杀作火攻的同花色弃牌，保留梅花3杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.12239583333333333,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g509_club2_available_to_discard",
+        "g509_fire_attack_discard_same_suit"
+      ]
+    },
+    {
+      "label": "确定弃掉用于自焚传伤的梅花2杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g509_club2_raised_to_discard_raised",
+        "g509_fire_attack_discard_same_suit"
+      ]
+    },
+    {
+      "label": "选择梅花K借刀杀人",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.2265625,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g509_club_k_borrow_sword_ready"
+      ]
+    },
+    {
+      "label": "先指定持古锭刀的司马师",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.665625,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g509_club_k_borrow_sword_no_target_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g509_simashi_gold_selected",
+          "g509_club_k_borrow_sword_one_target_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再指定曹髦为挨杀目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.334375,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g509_club_k_borrow_sword_one_target_raised",
+        "g509_simashi_gold_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g509_caomao_gold_selected",
+          "g509_club_k_borrow_sword_two_targets_raised",
+          "g509_simashi_gold_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认该张借刀的两个目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g509_club_k_borrow_sword_two_targets_raised",
+        "g509_simashi_gold_selected",
+        "g509_caomao_gold_selected"
+      ]
+    },
+    {
+      "label": "选择红桃6乐不思蜀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.2265625,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g509_indulgence_ready"
+      ]
+    },
+    {
+      "label": "将乐不思蜀用在司马师",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.665625,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g509_indulgence_no_target_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g509_simashi_gold_selected",
+          "g509_indulgence_with_target_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定司马师为乐不思蜀目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g509_indulgence_with_target_raised",
+        "g509_simashi_gold_selected"
+      ]
+    },
+    {
+      "label": "第二次征荣点司马师并获取藤甲",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.665625,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g509_zhengrong_second_prompt",
+        "g509_indulgence_on_table"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g509_simashi_gold_selected",
+          "g509_zhengrong_second_prompt",
+          "g509_indulgence_on_table"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认征荣司马师，移除其藤甲",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g509_simashi_gold_selected",
+        "g509_zhengrong_second_prompt",
+        "g509_indulgence_on_table"
+      ]
+    },
+    {
+      "label": "选择黑桃A古锭刀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.2265625,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g509_blade_ready"
+      ]
+    },
+    {
+      "label": "确认装备古锭刀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g509_blade_raised"
+      ]
+    },
+    {
+      "label": "选择梅花3杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.12239583333333333,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g509_club3_slash_ready"
+      ]
+    },
+    {
+      "label": "梅花3杀指定空手且失去藤甲的司马师",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.665625,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g509_c3_slash_no_target_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g509_simashi_gold_selected",
+          "g509_c3_slash_with_target_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用梅花3杀并结算古锭刀加伤",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g509_c3_slash_with_target_raised",
+        "g509_simashi_gold_selected"
+      ]
+    },
+    {
+      "label": "司马师濒死时点击取消",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g509_simashi_dying_request",
+        "g509_simashi_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

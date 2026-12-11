@@ -1,0 +1,737 @@
+{
+  "stage": 197,
+  "title": "截粮破袁",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=8",
+  "locators": {
+    "g197_discard_active": {
+      "region": [
+        0.4046875,
+        0.6305556,
+        0.5359375,
+        0.687963
+      ],
+      "template": "ui/stage197/discard_active.png",
+      "max_distance": 0.095
+    },
+    "g197_discard_active_phase_prompt": {
+      "region": [
+        0.4046875,
+        0.6305556,
+        0.5359375,
+        0.687963
+      ],
+      "template": "ui/stage197/g197_discard_active_phase_prompt.png",
+      "max_distance": 0.095
+    },
+    "g197_discard_disabled_phase_prompt": {
+      "region": [
+        0.4046875,
+        0.6305556,
+        0.5359375,
+        0.687963
+      ],
+      "template": "ui/stage197/g197_discard_disabled_phase_prompt.png",
+      "max_distance": 0.095
+    },
+    "g197_discard_slot2_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g197_discard_slot3_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g197_discard_slot4_selected": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g197_discard_three": {
+      "region": [
+        0.3489583,
+        0.712963,
+        0.6682292,
+        0.7472222
+      ],
+      "template": "ui/stage197/discard_three.png",
+      "max_distance": 0.11
+    },
+    "g197_discard_three_live0614c_phase_prompt": {
+      "region": [
+        0.28802083333333334,
+        0.7157407407407408,
+        0.7052083333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage197/g197_discard_three_live0614c_phase_prompt.png",
+      "max_distance": 0.084
+    },
+    "g197_discard_three_phase_prompt": {
+      "region": [
+        0.3489583,
+        0.712963,
+        0.6682292,
+        0.7472222
+      ],
+      "template": "ui/stage197/g197_discard_three_phase_prompt.png",
+      "max_distance": 0.11
+    },
+    "g197_jink_d3_raised": {
+      "region": [
+        0.271875,
+        0.7509259,
+        0.3505208,
+        0.8268519
+      ],
+      "template": "ui/stage197/jink_d3_raised.png",
+      "max_distance": 0.073
+    },
+    "g197_jink_d3_raised_stable": {
+      "region": [
+        0.271875,
+        0.7509259,
+        0.3505208,
+        0.8268519
+      ],
+      "template": "ui/stage197/jink_d3_raised_stable.png",
+      "max_distance": 0.073
+    },
+    "g197_jink_d3_ready": {
+      "region": [
+        0.271875,
+        0.762963,
+        0.3505208,
+        0.8388889
+      ],
+      "template": "ui/stage197/g197_jink_d3_ready.png",
+      "max_distance": 0.073,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ]
+    },
+    "g197_jink_d3_ready_phase_prompt": {
+      "region": [
+        0.271875,
+        0.762963,
+        0.3505208,
+        0.8388889
+      ],
+      "template": "ui/stage197/g197_jink_d3_ready_phase_prompt.png",
+      "max_distance": 0.073,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ]
+    },
+    "g197_jink_d4_raised": {
+      "region": [
+        0.3703125,
+        0.7509259,
+        0.4489583,
+        0.8268519
+      ],
+      "template": "ui/stage197/jink_d4_raised.png",
+      "max_distance": 0.073
+    },
+    "g197_jink_d4_ready": {
+      "region": [
+        0.3703125,
+        0.762963,
+        0.4489583,
+        0.8388889
+      ],
+      "template": "ui/stage197/g197_jink_d4_ready.png",
+      "max_distance": 0.073,
+      "tap_point": [
+        0.4036458333333333,
+        0.875
+      ]
+    },
+    "g197_jink_d4_ready_phase_prompt": {
+      "region": [
+        0.3703125,
+        0.762963,
+        0.4489583,
+        0.8388889
+      ],
+      "template": "ui/stage197/g197_jink_d4_ready_phase_prompt.png",
+      "max_distance": 0.073,
+      "tap_point": [
+        0.4036458333333333,
+        0.875
+      ]
+    },
+    "g197_lightning_sA": {
+      "region": [
+        0.4036458,
+        0.3518519,
+        0.490625,
+        0.4268519
+      ],
+      "template": "ui/stage197/lightning_sA.png",
+      "max_distance": 0.092
+    },
+    "g197_native_shenduan_short_prompt": {
+      "region": [
+        0.3255208333333333,
+        0.7138888888888889,
+        0.36666666666666664,
+        0.7453703703703703
+      ],
+      "template": "ui/stage197/g197_native_shenduan_short_prompt.png",
+      "max_distance": 0.4,
+      "cyan_text": true
+    },
+    "g197_native_yonglue_countdown": {
+      "countdown_layout": "judgment"
+    },
+    "g197_native_yonglue_left_card": {
+      "region": [
+        0.40729166666666666,
+        0.3592592592592593,
+        0.48489583333333336,
+        0.40370370370370373
+      ],
+      "min_brightness": 0.57
+    },
+    "g197_native_yonglue_right_card": {
+      "region": [
+        0.5354166666666667,
+        0.3592592592592593,
+        0.609375,
+        0.40370370370370373
+      ],
+      "min_brightness": 0.57
+    },
+    "g197_rescue_prompt": {
+      "region": [
+        0.3395833,
+        0.712963,
+        0.621875,
+        0.7472222
+      ],
+      "template": "ui/stage197/rescue_prompt.png",
+      "max_distance": 0.11
+    },
+    "g197_shenduan_c2_raised": {
+      "region": [
+        0.1734375,
+        0.7509259,
+        0.2520833,
+        0.8268519
+      ],
+      "template": "ui/stage197/shenduan_c2_raised.png",
+      "max_distance": 0.073
+    },
+    "g197_shenduan_c2_raised_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7509259,
+        0.2520833,
+        0.8268519
+      ],
+      "template": "ui/stage197/g197_shenduan_c2_raised_phase_prompt.png",
+      "max_distance": 0.073
+    },
+    "g197_shenduan_c2_ready": {
+      "region": [
+        0.1734375,
+        0.762963,
+        0.2520833,
+        0.8388889
+      ],
+      "template": "ui/stage197/shenduan_c2_ready.png",
+      "max_distance": 0.073
+    },
+    "g197_shenduan_offer": {
+      "region": [
+        0.2713542,
+        0.712963,
+        0.6276042,
+        0.7472222
+      ],
+      "template": "ui/stage197/shenduan_offer.png",
+      "max_distance": 0.11
+    },
+    "g197_shenduan_offer_phase_prompt": {
+      "region": [
+        0.2713542,
+        0.712963,
+        0.6276042,
+        0.7472222
+      ],
+      "template": "ui/stage197/g197_shenduan_offer_phase_prompt.png",
+      "max_distance": 0.11
+    },
+    "g197_slash_c2_raised": {
+      "region": [
+        0.1734375,
+        0.7509259,
+        0.2520833,
+        0.8268519
+      ],
+      "template": "ui/stage197/slash_c2_raised.png",
+      "max_distance": 0.073
+    },
+    "g197_slash_c2_ready": {
+      "region": [
+        0.1734375,
+        0.762963,
+        0.2520833,
+        0.8388889
+      ],
+      "template": "ui/stage197/g197_slash_c2_ready.png",
+      "max_distance": 0.073,
+      "tap_point": [
+        0.20729166666666668,
+        0.875
+      ]
+    },
+    "g197_supply_shortage_phase_prompt": {
+      "region": [
+        0.5286458,
+        0.3509259,
+        0.6192708,
+        0.4296296
+      ],
+      "template": "ui/stage197/g197_supply_shortage_phase_prompt.png",
+      "max_distance": 0.095
+    },
+    "g197_supply_zhuhuan_judgment": {
+      "region": [
+        0.371875,
+        0.4046296,
+        0.4552083,
+        0.4907407
+      ],
+      "template": "ui/stage197/supply_zhuhuan_judgment.png",
+      "max_distance": 0.11
+    },
+    "g197_yonglue_panel_text_step2_0231_phase_prompt": {
+      "region": [
+        0.40625,
+        0.6509259259259259,
+        0.59375,
+        0.687962962962963
+      ],
+      "template": "ui/stage197/g197_yonglue_panel_text_step2_0231_phase_prompt.png",
+      "max_distance": 0.084
+    },
+    "g197_yonglue_title_phase_prompt": {
+      "region": [
+        0.4635417,
+        0.2564815,
+        0.5510417,
+        0.312037
+      ],
+      "template": "ui/stage197/g197_yonglue_title_phase_prompt.png",
+      "max_distance": 0.11
+    },
+    "g197_yonglue_yanliang_before_0026_phase_prompt": {
+      "region": [
+        0.3552083,
+        0.712963,
+        0.6354167,
+        0.7472222
+      ],
+      "template": "ui/stage197/g197_yonglue_yanliang_before_0026_phase_prompt.png",
+      "max_distance": 0.11
+    },
+    "g197_yonglue_yanliang_phase_prompt": {
+      "region": [
+        0.25104166666666666,
+        0.7148148148148148,
+        0.5317708333333333,
+        0.7453703703703703
+      ],
+      "template": "ui/stage197/g197_yonglue_yanliang_phase_prompt.png",
+      "max_distance": 0.084
+    },
+    "g197_yonglue_zhuhuan_cancel_phase_prompt": {
+      "region": [
+        0.3479167,
+        0.712963,
+        0.6286458,
+        0.7472222
+      ],
+      "template": "ui/stage197/g197_yonglue_zhuhuan_cancel_phase_prompt.png",
+      "max_distance": 0.11
+    },
+    "g197_yuanshao_dying_phase_prompt": {
+      "region": [
+        0.3630208,
+        0.712963,
+        0.603125,
+        0.7472222
+      ],
+      "template": "ui/stage197/g197_yuanshao_dying_phase_prompt.png",
+      "max_distance": 0.11
+    },
+    "g197_zhuhuan_name": {
+      "region": [
+        0.828125,
+        0.2398148,
+        0.8447917,
+        0.3092593
+      ],
+      "template": "ui/stage197/zhuhuan_name.png",
+      "max_distance": 0.12
+    },
+    "g197_zhuhuan_name_phase_prompt": {
+      "region": [
+        0.828125,
+        0.2398148,
+        0.8447917,
+        0.3092593
+      ],
+      "template": "ui/stage197/g197_zhuhuan_name_phase_prompt.png",
+      "max_distance": 0.12
+    },
+    "g197_zhuhuan_selected": {
+      "region": [
+        0.8442708333333333,
+        0.5166666666666667,
+        0.9442708333333333,
+        0.55
+      ],
+      "selected_glow": 0.11
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage197/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_131151_b807a4",
+        "frame": "decline_yuan_rescue.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "确认对颜良文丑发动勇略",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g197_yonglue_yanliang_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g197_yonglue_yanliang_before_0026_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g197_native_yonglue_countdown",
+          "g197_native_yonglue_left_card",
+          "g197_native_yonglue_right_card"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "从勇略判定区面板中点左侧黑桃A闪电",
+      "timeout": 12,
+      "settle": 0,
+      "tap": [
+        0.446875,
+        0.462037037037037
+      ],
+      "expect": [
+        "g197_native_yonglue_countdown",
+        "g197_native_yonglue_left_card",
+        "g197_native_yonglue_right_card"
+      ],
+      "expect_any": [
+        [
+          "g197_yonglue_title_phase_prompt",
+          "g197_yonglue_panel_text_step2_0231_phase_prompt",
+          "g197_lightning_sA",
+          "g197_supply_shortage_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g197_native_shenduan_short_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "弃牌阶段先选第二槽梅花2杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "g197_discard_disabled_phase_prompt",
+        "g197_discard_three_phase_prompt",
+        "g197_slash_c2_ready",
+        "g197_jink_d3_ready_phase_prompt",
+        "g197_jink_d4_ready_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "g197_discard_disabled_phase_prompt",
+          "g197_discard_three_live0614c_phase_prompt",
+          "g197_slash_c2_ready",
+          "g197_jink_d3_ready_phase_prompt",
+          "g197_jink_d4_ready_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g197_native_shenduan_short_prompt"
+        ],
+        [
+          "g197_discard_active",
+          "g197_discard_three",
+          "g197_slash_c2_raised",
+          "g197_jink_d3_ready",
+          "g197_jink_d4_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选第三槽方块3闪",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "g197_discard_active_phase_prompt",
+        "g197_discard_three_phase_prompt",
+        "g197_jink_d3_ready",
+        "g197_discard_slot2_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g197_native_shenduan_short_prompt"
+        ],
+        [
+          "g197_discard_active",
+          "g197_discard_three",
+          "g197_slash_c2_raised",
+          "g197_jink_d3_raised",
+          "g197_jink_d4_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "再选第四槽方块4闪",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "g197_discard_active_phase_prompt",
+        "g197_discard_three_phase_prompt",
+        "g197_jink_d4_ready",
+        "g197_discard_slot2_selected",
+        "g197_discard_slot3_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g197_native_shenduan_short_prompt"
+        ],
+        [
+          "g197_discard_active",
+          "g197_discard_three",
+          "g197_slash_c2_raised",
+          "g197_jink_d3_raised_stable",
+          "g197_jink_d4_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "三张指定牌抬起后按弃牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g197_discard_active",
+      "expect": [
+        "g197_discard_active",
+        "g197_discard_three_phase_prompt",
+        "g197_discard_slot2_selected",
+        "g197_discard_slot3_selected",
+        "g197_discard_slot4_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g197_native_shenduan_short_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认发动慎断",
+      "timeout": 12,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g197_native_shenduan_short_prompt"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g197_shenduan_offer",
+        "g197_shenduan_c2_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点慎断转化的梅花2杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "g197_shenduan_c2_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g197_shenduan_offer_phase_prompt",
+        "g197_shenduan_c2_ready"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g197_shenduan_offer",
+        "g197_shenduan_c2_raised",
+        "g197_zhuhuan_name"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点最右虎方队友朱桓",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.890625,
+        0.38055555555555554
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g197_shenduan_offer_phase_prompt",
+        "g197_shenduan_c2_raised_phase_prompt",
+        "g197_zhuhuan_name_phase_prompt"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g197_shenduan_offer",
+        "g197_shenduan_c2_raised",
+        "g197_zhuhuan_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认把转化的兵粮寸断置入朱桓判定区",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g197_shenduan_offer_phase_prompt",
+        "g197_shenduan_c2_raised_phase_prompt",
+        "g197_zhuhuan_selected"
+      ]
+    },
+    {
+      "label": "朱桓进入判定时取消勇略，保留其兵粮寸断",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g197_yonglue_zhuhuan_cancel_phase_prompt"
+      ],
+      "skip_if": [
+        "g197_supply_zhuhuan_judgment"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取消袁绍求桃，等待朱桓平寇结算到颜良文丑",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g197_yuanshao_dying_phase_prompt"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g197_rescue_prompt"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取消颜良文丑求桃",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g197_rescue_prompt"
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [],
+  "status": "replay_ready"
+}

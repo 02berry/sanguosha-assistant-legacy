@@ -1,0 +1,149 @@
+{
+  "stage": 148,
+  "source": "https://www.bilibili.com/video/BV1JHXMBREqH/?p=8",
+  "stage_name": "旁敲侧击",
+  "difficulty": "普通",
+  "objective": "界徐盛回合结束前击杀所有反贼",
+  "player": "徐庶",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "选♠J铁索连环，先选最左许褚，再选正上曹操，确认两人横置。",
+      "source_seconds": [
+        2,
+        5
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "select_card",
+          "value": "♠J铁索连环",
+          "evidence": "选♠J铁索连环"
+        },
+        {
+          "op": "select_target",
+          "value": "最左许褚",
+          "evidence": "先选最左许褚"
+        },
+        {
+          "op": "select_target",
+          "value": "正上曹操",
+          "evidence": "再选正上曹操"
+        },
+        {
+          "op": "confirm",
+          "value": "铁索两名目标",
+          "evidence": "确认两人横置"
+        }
+      ],
+      "postcondition": "最左许褚与正上曹操都被横置"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "结束出牌，弃牌阶段先选♣Q借刀杀人，再选♦3闪，提交弃牌并保留♥2火攻。进入结束阶段的举荐，选♥2火攻并指定最右界徐盛，再点击确定。",
+      "source_seconds": [
+        5,
+        9
+      ],
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "结束出牌",
+          "evidence": "结束出牌"
+        },
+        {
+          "op": "select_card",
+          "value": "♣Q借刀杀人",
+          "evidence": "弃牌阶段先选♣Q借刀杀人"
+        },
+        {
+          "op": "select_card",
+          "value": "♦3闪",
+          "evidence": "再选♦3闪"
+        },
+        {
+          "op": "confirm",
+          "value": "提交弃牌",
+          "evidence": "提交弃牌并保留♥2火攻"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "举荐弃牌"
+          },
+          "evidence": "选♥2火攻并指定最右界徐盛"
+        },
+        {
+          "op": "select_target",
+          "value": "最右界徐盛",
+          "evidence": "指定最右界徐盛"
+        },
+        {
+          "op": "confirm",
+          "value": "举荐",
+          "evidence": "再点击确定"
+        }
+      ],
+      "postcondition": "弃牌阶段留火攻，随后用作举荐弃牌"
+    },
+    {
+      "source_step": 3,
+      "pattern": "cancel",
+      "source_text": "等待界徐盛装备古锭刀并用雷杀攻击曹操。界徐盛用万箭齐发后，曹操濒死时取消求桃。",
+      "source_seconds": [
+        9,
+        31
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "界徐盛装备古锭刀并使用雷杀",
+          "evidence": "等待界徐盛装备古锭刀并用雷杀攻击曹操"
+        },
+        {
+          "op": "cancel",
+          "value": "曹操求桃",
+          "evidence": "曹操濒死时取消求桃"
+        }
+      ],
+      "postcondition": "曹操在万箭齐发结算中进入濒死并阵亡"
+    },
+    {
+      "source_step": 4,
+      "pattern": "cancel",
+      "source_text": "曹操阵亡后，万箭齐发结算到自己时取消出闪。等右侧界徐盛使用南蛮入侵，无言免掉自己所受的锦囊伤害。许褚濒死求桃时取消，等界徐盛回合内通关。",
+      "source_seconds": [
+        31,
+        44
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消响应万箭齐发",
+          "evidence": "万箭齐发结算到自己时取消出闪"
+        },
+        {
+          "op": "wait",
+          "value": "等界徐盛使用南蛮入侵",
+          "evidence": "等右侧界徐盛使用南蛮入侵"
+        },
+        {
+          "op": "cancel",
+          "value": "许褚求桃",
+          "evidence": "许褚濒死求桃时取消"
+        },
+        {
+          "op": "wait",
+          "value": "界徐盛回合内通关",
+          "evidence": "等界徐盛回合内通关"
+        }
+      ],
+      "postcondition": "无言免除锦囊伤害，许褚阵亡后胜利"
+    }
+  ]
+}

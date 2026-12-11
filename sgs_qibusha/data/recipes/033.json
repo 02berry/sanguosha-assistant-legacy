@@ -1,0 +1,314 @@
+{
+  "stage": 33,
+  "title": "魏将护驾",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV14tXEBhEsS/?p=3",
+  "locators": {
+    "s33_objective": {
+      "region": [
+        0.033854166666666664,
+        0.06851851851851852,
+        0.16458333333333333,
+        0.14351851851851852
+      ],
+      "template": "ui/stage33/s33_objective.png",
+      "max_distance": 0.08
+    },
+    "s33_harvest_title": {
+      "region": [
+        0.45,
+        0.1398148148148148,
+        0.58125,
+        0.22592592592592592
+      ],
+      "template": "ui/stage33/s33_harvest_title.png",
+      "max_distance": 0.077
+    },
+    "s33_harvest_self_choose": {
+      "region": [
+        0.3984375,
+        0.4842592592592593,
+        0.603125,
+        0.5555555555555556
+      ],
+      "template": "ui/stage33/s33_harvest_self_choose.png",
+      "max_distance": 0.09
+    },
+    "s33_harvest_horse": {
+      "region": [
+        0.4505208333333333,
+        0.2074074074074074,
+        0.5401041666666667,
+        0.2962962962962963
+      ],
+      "template": "ui/stage33/s33_harvest_horse.png",
+      "max_distance": 0.075
+    },
+    "s33_harvest_jueying": {
+      "region": [
+        0.5411458333333333,
+        0.2074074074074074,
+        0.6348958333333333,
+        0.2962962962962963
+      ],
+      "template": "ui/stage33/s33_harvest_jueying.png",
+      "max_distance": 0.075
+    },
+    "s33_incoming_volley": {
+      "region": [
+        0.44635416666666666,
+        0.38425925925925924,
+        0.5614583333333333,
+        0.5768518518518518
+      ],
+      "template": "ui/stage33/s33_incoming_volley.png",
+      "max_distance": 0.074
+    },
+    "s33_incoming_slash": {
+      "region": [
+        0.44635416666666666,
+        0.38425925925925924,
+        0.5614583333333333,
+        0.5768518518518518
+      ],
+      "template": "ui/stage33/s33_incoming_slash.png",
+      "max_distance": 0.074
+    },
+    "s33_rescue_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage33/s33_rescue_cancel.png",
+      "max_distance": 0.098
+    },
+    "s33_zhen_dead": {
+      "region": [
+        0.590625,
+        0.06018518518518518,
+        0.6942708333333333,
+        0.3074074074074074
+      ],
+      "template": "ui/stage33/s33_zhen_dead.png",
+      "max_distance": 0.09
+    },
+    "s33_hujia_prompt": {
+      "region": [
+        0.3802083333333333,
+        0.7138888888888889,
+        0.6197916666666666,
+        0.7490740740740741
+      ],
+      "template": "ui/stage33/s33_hujia_prompt.png",
+      "max_distance": 0.095
+    },
+    "s33_archers_dodge_prompt": {
+      "region": [
+        0.26979166666666665,
+        0.7138888888888889,
+        0.728125,
+        0.7490740740740741
+      ],
+      "template": "ui/stage33/s33_archers_dodge_prompt.png",
+      "max_distance": 0.095
+    },
+    "s33_self_dying_prompt": {
+      "region": [
+        0.31354166666666666,
+        0.7138888888888889,
+        0.6807291666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage33/s33_self_dying_prompt.png",
+      "max_distance": 0.095
+    },
+    "s33_jianxiong_archers_prompt": {
+      "region": [
+        0.2791666666666667,
+        0.7138888888888889,
+        0.7322916666666667,
+        0.7490740740740741
+      ],
+      "template": "ui/stage33/s33_jianxiong_archers_prompt.png",
+      "max_distance": 0.095
+    },
+    "s33_zhen_dying_prompt": {
+      "region": [
+        0.3307291666666667,
+        0.7138888888888889,
+        0.671875,
+        0.7490740740740741
+      ],
+      "template": "ui/stage33/s33_zhen_dying_prompt.png",
+      "max_distance": 0.095
+    },
+    "s33_huang_dying_prompt": {
+      "region": [
+        0.3307291666666667,
+        0.7138888888888889,
+        0.671875,
+        0.7490740740740741
+      ],
+      "template": "ui/stage33/s33_huang_dying_prompt.png",
+      "max_distance": 0.095
+    },
+    "s33_hand_4": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage33/s33_hand_4.png",
+      "max_distance": 0.053
+    },
+    "s33_peach_dq_ready": {
+      "hand_template": "ui/stage33/s33_peach_dq_label.png",
+      "hand_state": "ready"
+    },
+    "s33_peach_dq_raised": {
+      "hand_template": "ui/stage33/s33_peach_dq_label.png",
+      "hand_state": "raised"
+    }
+  },
+  "actions": [
+    {
+      "label": "第33关 · 在五谷丰登面板选择中间的红桃K爪黄飞电",
+      "tap": [
+        0.5,
+        0.33240740740740743
+      ],
+      "expect": [
+        "s33_objective",
+        "s33_harvest_title",
+        "s33_harvest_self_choose",
+        "s33_harvest_horse",
+        "s33_harvest_jueying"
+      ],
+      "settle": 1.35,
+      "timeout": 35
+    },
+    {
+      "label": "第33关 · 在黄月英万箭齐发触发的第一次护驾中点取消",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s33_objective",
+        "battle_active_confirm",
+        "s33_hujia_prompt",
+        "s33_incoming_volley",
+        "s33_rescue_cancel"
+      ],
+      "settle": 0.62,
+      "timeout": 25
+    },
+    {
+      "label": "第33关 · 万箭要求出闪时点取消，主动吃伤害",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s33_objective",
+        "battle_disabled_confirm",
+        "s33_archers_dodge_prompt",
+        "s33_rescue_cancel"
+      ],
+      "settle": 0.95,
+      "timeout": 16
+    },
+    {
+      "label": "第33关 · 曹操濒死，确认使用已抬起的方块Q桃",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s33_objective",
+        "battle_active_confirm",
+        "s33_self_dying_prompt",
+        "s33_peach_dq_raised"
+      ],
+      "settle": 1,
+      "timeout": 16
+    },
+    {
+      "label": "第33关 · 自救后确认奸雄，取得红桃A万箭齐发",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s33_objective",
+        "battle_active_confirm",
+        "s33_jianxiong_archers_prompt"
+      ],
+      "settle": 1.15,
+      "timeout": 17
+    },
+    {
+      "label": "第33关 · 黄月英对曹操出方块6杀时确认第二次护驾",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s33_objective",
+        "battle_active_confirm",
+        "s33_hujia_prompt",
+        "s33_incoming_slash"
+      ],
+      "settle": 1.35,
+      "timeout": 25
+    },
+    {
+      "label": "第33关 · 甄姬倾国出闪后进入己方回合，选择红桃A万箭齐发",
+      "tap": "card_archers_heart_a_ready",
+      "expect": [
+        "s33_objective",
+        "battle_idle",
+        "card_archers_heart_a_ready",
+        "s33_hand_4"
+      ],
+      "settle": 0.38,
+      "timeout": 30
+    },
+    {
+      "label": "第33关 · 确认使用红桃A万箭齐发",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s33_objective",
+        "battle_active_confirm",
+        "card_archers_heart_a_raised"
+      ],
+      "settle": 1.15,
+      "timeout": 12
+    },
+    {
+      "label": "第33关 · 甄姬求一个桃时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s33_objective",
+        "battle_disabled_confirm",
+        "s33_zhen_dying_prompt",
+        "s33_rescue_cancel"
+      ],
+      "settle": 2,
+      "timeout": 25
+    },
+    {
+      "label": "第33关 · 黄月英求一个桃时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s33_objective",
+        "battle_disabled_confirm",
+        "s33_huang_dying_prompt",
+        "s33_rescue_cancel",
+        "s33_zhen_dead"
+      ],
+      "settle": 0.85,
+      "timeout": 35
+    }
+  ]
+}

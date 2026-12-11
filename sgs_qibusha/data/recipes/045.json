@@ -1,0 +1,409 @@
+{
+  "stage": 45,
+  "title": "慧眼识主",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1wpXHBaE1m/?p=5",
+  "locators": {
+    "g45_heart2_dodge_ready": {
+      "hand_template": "ui/hand/g45_heart2_dodge.png",
+      "hand_state": "ready",
+      "rank_distance": 0.07,
+      "face_distance": 0.085
+    },
+    "g45_heart2_dodge_raised": {
+      "hand_template": "ui/hand/g45_heart2_dodge.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.07,
+      "face_distance": 0.085
+    },
+    "g45_heartk_dodge_ready": {
+      "hand_template": "ui/hand/g45_heartk_dodge.png",
+      "hand_state": "ready",
+      "rank_distance": 0.07,
+      "face_distance": 0.085
+    },
+    "g45_heartk_dodge_raised": {
+      "hand_template": "ui/hand/g45_heartk_dodge.png",
+      "hand_state": "auto_raised",
+      "rank_distance": 0.07,
+      "face_distance": 0.085
+    },
+    "g45_heart3_peach_raised": {
+      "hand_template": "ui/stage18/s18_peach_heart_3_label.png",
+      "hand_state": "auto_raised"
+    },
+    "g45_heart2_fire_attack_ready": {
+      "hand_template": "ui/stage35/s35_fire_h2_label.png",
+      "hand_state": "ready"
+    },
+    "g45_heart2_fire_attack_raised": {
+      "hand_template": "ui/stage35/s35_fire_h2_label.png",
+      "hand_state": "raised"
+    },
+    "g45_yuan_selected": {
+      "region": [
+        0.4234375,
+        0.12222222222222222,
+        0.4432291666666667,
+        0.2361111111111111
+      ],
+      "selected_glow": 0.045
+    },
+    "g45_yuanshao_dying": {
+      "region": [
+        0.36770833333333336,
+        0.7157407407407408,
+        0.5057291666666667,
+        0.75
+      ],
+      "template": "ui/g45_yuanshao_dying.png",
+      "max_distance": 0.105
+    },
+    "g45_duel_response": {
+      "region": [
+        0.36666666666666664,
+        0.7157407407407408,
+        0.5192708333333333,
+        0.75
+      ],
+      "template": "ui/g45_duel_response.png",
+      "max_distance": 0.105
+    },
+    "g45_yiji_prompt": {
+      "region": [
+        0.31302083333333336,
+        0.7157407407407408,
+        0.4583333333333333,
+        0.75
+      ],
+      "template": "ui/g45_yiji_prompt.png",
+      "max_distance": 0.106
+    },
+    "g45_guojia_dying_native": {
+      "region": [
+        0.35885416666666664,
+        0.7148148148148148,
+        0.478125,
+        0.7527777777777778
+      ],
+      "template": "ui/g45_guojia_dying_native.png",
+      "max_distance": 0.09
+    },
+    "g45_yiji_native_give_button": {
+      "template": "ui/g45_yiji_native_give_button.png",
+      "max_distance": 0.075,
+      "region": [
+        0.375,
+        0.6287037037037037,
+        0.4739583333333333,
+        0.6685185185185185
+      ]
+    },
+    "g45_yiji_native_keep_button": {
+      "template": "ui/g45_yiji_native_keep_button.png",
+      "max_distance": 0.075,
+      "region": [
+        0.540625,
+        0.6259259259259259,
+        0.6458333333333334,
+        0.6731481481481482
+      ]
+    },
+    "g45_yiji_native_give_prompt": {
+      "template": "ui/g45_yiji_native_give_prompt.png",
+      "max_distance": 0.09,
+      "region": [
+        0.3984375,
+        0.7157407407407408,
+        0.5520833333333334,
+        0.7509259259259259
+      ]
+    },
+    "g45_yiji_native_heartk_first_slot": {
+      "template": "ui/g45_yiji_native_heartk_first_slot.png",
+      "max_distance": 0.065,
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.090625,
+        0.8175925925925925
+      ]
+    },
+    "g45_matching_heart_native": {
+      "region": [
+        0.321875,
+        0.7138888888888889,
+        0.471875,
+        0.7518518518518519
+      ],
+      "template": "ui/g45_matching_heart_native.png",
+      "max_distance": 0.09
+    },
+    "g45_yiji_native_give_one_button": {
+      "template": "ui/g45_yiji_native_give_one_button.png",
+      "max_distance": 0.076,
+      "region": [
+        0.36822916666666666,
+        0.6222222222222222,
+        0.47604166666666664,
+        0.6731481481481482
+      ]
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "用梅花2杀压袁绍到濒死",
+      "expect": [
+        "battle_idle",
+        "card_slash_club_2_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "card_slash_club_2_ready"
+    },
+    {
+      "label": "只有袁绍已选中时确认杀",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_club_2_raised",
+        "g45_yuan_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "保留自己的红桃3桃，袁绍自己吃方块Q桃",
+      "expect": [
+        "guide_cancel",
+        "g45_yuanshao_dying"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "guide_cancel",
+      "skip_if": [
+        [
+          "battle_idle",
+          "card_duel_club_a_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "用梅花A决斗指定袁绍",
+      "expect": [
+        "battle_idle",
+        "card_duel_club_a_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "card_duel_club_a_ready"
+    },
+    {
+      "label": "确认与袁绍决斗",
+      "expect": [
+        "battle_active_confirm",
+        "card_duel_club_a_raised",
+        "g45_yuan_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "让袁绍出最后一张杀，郭嘉承受伤害",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g45_duel_response"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "guide_cancel",
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g45_guojia_dying_native",
+          "g45_heart3_peach_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认郭嘉用红桃3桃自救",
+      "expect": [
+        "battle_active_confirm",
+        "g45_guojia_dying_native",
+        "g45_heart3_peach_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "发动遗计抽两张闪",
+      "expect": [
+        "battle_active_confirm",
+        "g45_yiji_prompt"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm",
+      "skip_if": [
+        [
+          "g45_yiji_native_give_button",
+          "g45_heart2_dodge_ready",
+          "g45_heartk_dodge_ready"
+        ],
+        [
+          "g45_yiji_native_give_one_button",
+          "g45_yiji_native_keep_button",
+          "g45_heart2_dodge_ready",
+          "g45_heartk_dodge_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "首次遗计选交给他人，只交红桃2闪",
+      "expect": [
+        "g45_yiji_native_give_button",
+        "g45_heart2_dodge_ready",
+        "g45_heartk_dodge_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.42552083333333335,
+        0.6537037037037037
+      ],
+      "expect_any": [
+        [
+          "g45_yiji_native_give_one_button",
+          "g45_yiji_native_keep_button",
+          "g45_heart2_dodge_ready",
+          "g45_heartk_dodge_ready"
+        ]
+      ]
+    },
+    {
+      "label": "选择红桃2闪，保留红桃K闪",
+      "expect": [
+        "battle_disabled_confirm",
+        "g45_yiji_native_give_prompt",
+        "g45_heart2_dodge_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g45_heart2_dodge_ready"
+    },
+    {
+      "label": "校验只有袁绍被选中且抬起的确为红桃2闪",
+      "expect": [
+        "battle_active_confirm",
+        "g45_yiji_native_give_prompt",
+        "g45_heart2_dodge_raised",
+        "g45_yuan_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "只剩首槽红桃K闪时，点击右侧留给自己",
+      "expect": [
+        "g45_yiji_native_keep_button",
+        "g45_heartk_dodge_ready",
+        "g45_yiji_native_heartk_first_slot"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.5755208333333334,
+        0.6537037037037037
+      ]
+    },
+    {
+      "label": "用红桃2火攻实现红桃配对",
+      "expect": [
+        "battle_idle",
+        "g45_heart2_fire_attack_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g45_heart2_fire_attack_ready"
+    },
+    {
+      "label": "校验袁绍的橙边后确认火攻",
+      "expect": [
+        "battle_active_confirm",
+        "g45_heart2_fire_attack_raised",
+        "g45_yuan_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "袁绍展示刚给他的红桃2闪，选红桃K闪弃置",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g45_matching_heart_native",
+        "g45_heartk_dodge_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g45_heartk_dodge_ready",
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g45_matching_heart_native",
+          "g45_heartk_dodge_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃红桃K闪造成伤害",
+      "expect": [
+        "battle_active_confirm",
+        "g45_matching_heart_native",
+        "g45_heartk_dodge_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "结束袁绍濒死响应；自动跳过时等待胜利。",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g45_yuanshao_dying"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "guide_cancel",
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

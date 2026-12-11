@@ -1,0 +1,225 @@
+{
+  "stage": 237,
+  "source": "https://www.bilibili.com/video/BV1rtXvBvE4u/?p=7",
+  "stage_name": "天下归心",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼和内奸",
+  "player": "神曹操",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "先用♦Q桃回到2体力。用♦A决斗指定最右关羽，等他出第一张杀，放弃回应并接受1点伤害。",
+      "source_seconds": [
+        1,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦Q桃",
+            "intent": "用",
+            "instruction": "用♦Q桃回到2体力"
+          },
+          "evidence": "先用♦Q桃回到2体力"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗指定最右关羽",
+            "target": "最右关羽"
+          },
+          "evidence": "用♦A决斗指定最右关羽"
+        },
+        {
+          "op": "wait",
+          "value": "等他出第一张杀",
+          "evidence": "等他出第一张杀"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃回应并接受1点伤害",
+          "evidence": "放弃回应并接受1点伤害"
+        }
+      ],
+      "postcondition": "等他出第一张杀"
+    },
+    {
+      "source_step": 2,
+      "pattern": "confirm",
+      "source_text": "确认归心。在关羽的3张手牌中点最右背面牌，拿到♦9杀。孙坚牌窗拿♠A古锭刀，再分别从孟获与袁绍拿唯一手牌，归心结算后持有♣7南蛮入侵、♥A万箭齐发。",
+      "source_seconds": [
+        5,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认归心",
+          "evidence": "确认归心"
+        }
+      ],
+      "postcondition": "拿到♦9杀",
+      "unresolved": [
+        {
+          "source_text": "在关羽的3张手牌中点最右背面牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "孙坚牌窗拿♠A古锭刀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "再分别从孟获与袁绍拿唯一手牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "归心结算后持有♣7南蛮入侵、♥A万箭齐发",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "先用♣7南蛮入侵，保留装备牌古锭刀和♦9杀。等孟获祸首和各人结算，右侧关羽掉至1体力。",
+      "source_seconds": [
+        9,
+        16
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "用",
+            "instruction": "用♣7南蛮入侵"
+          },
+          "evidence": "先用♣7南蛮入侵"
+        },
+        {
+          "op": "wait",
+          "value": "等孟获祸首和各人结算",
+          "evidence": "等孟获祸首和各人结算"
+        }
+      ],
+      "postcondition": "保留装备牌古锭刀和♦9杀。等孟获祸首和各人结算",
+      "unresolved": [
+        {
+          "source_text": "右侧关羽掉至1体力",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "再用♥A万箭齐发。等关羽、左上孟获依次濒死，出现求桃都放弃，等牌继续结算至右上孙坚和左袁绍。",
+      "source_seconds": [
+        15,
+        35
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥A万箭齐发",
+            "intent": "用",
+            "instruction": "用♥A万箭齐发"
+          },
+          "evidence": "再用♥A万箭齐发"
+        },
+        {
+          "op": "wait",
+          "value": "等关羽、左上孟获依次濒死",
+          "evidence": "等关羽、左上孟获依次濒死"
+        },
+        {
+          "op": "wait",
+          "value": "等牌继续结算至右上孙坚和左袁绍",
+          "evidence": "等牌继续结算至右上孙坚和左袁绍"
+        }
+      ],
+      "postcondition": "等关羽、左上孟获依次濒死。等牌继续结算至右上孙坚和左袁绍",
+      "unresolved": [
+        {
+          "source_text": "出现求桃都放弃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "装备♠A古锭刀，再用♦9杀指定右上空手孙坚，放弃救援。等击杀奖励入手，获得两张♠A决斗。",
+      "source_seconds": [
+        34,
+        45
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "装备",
+            "instruction": "装备♠A古锭刀"
+          },
+          "evidence": "装备♠A古锭刀"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9杀",
+            "intent": "用",
+            "instruction": "用♦9杀指定右上空手孙坚",
+            "target": "右上空手孙坚"
+          },
+          "evidence": "再用♦9杀指定右上空手孙坚"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃救援",
+          "evidence": "放弃救援"
+        },
+        {
+          "op": "wait",
+          "value": "等击杀奖励入手",
+          "evidence": "等击杀奖励入手"
+        }
+      ],
+      "postcondition": "等击杀奖励入手。获得两张♠A决斗"
+    },
+    {
+      "source_step": 6,
+      "pattern": "cancel",
+      "source_text": "对左侧空手袁绍连续用两张♠A决斗。放弃袁绍的求桃，等待所有反贼和内奸阵亡。",
+      "source_seconds": [
+        43,
+        56
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "放弃袁绍的求桃",
+          "evidence": "放弃袁绍的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待所有反贼和内奸阵亡",
+          "evidence": "等待所有反贼和内奸阵亡"
+        }
+      ],
+      "postcondition": "等待所有反贼和内奸阵亡",
+      "unresolved": [
+        {
+          "source_text": "对左侧空手袁绍连续用两张♠A决斗",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

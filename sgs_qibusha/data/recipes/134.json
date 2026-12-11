@@ -1,0 +1,498 @@
+{
+  "stage": 134,
+  "title": "勇破儒将",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1xmXKBFEC4/?p=4",
+  "locators": {
+    "g134_club4_ready": {
+      "hand_template": "ui/hand/guide134_dismantle_club_4.png",
+      "hand_state": "ready",
+      "rank_distance": 0.075,
+      "face_distance": 0.085
+    },
+    "g134_club4_raised": {
+      "hand_template": "ui/hand/guide134_dismantle_club_4.png",
+      "hand_state": "raised",
+      "rank_distance": 0.075,
+      "face_distance": 0.085
+    },
+    "g134_spade3_ready": {
+      "hand_template": "ui/stage19/s19_wine_spade_3_label.png",
+      "hand_state": "ready"
+    },
+    "g134_hq_ready": {
+      "hand_template": "ui/stage17/s17_dismantle_heart_q_label.png",
+      "hand_state": "ready"
+    },
+    "g134_hq_disabled": {
+      "hand_template": "ui/stage17/s17_dismantle_heart_q_label.png",
+      "hand_state": "disabled"
+    },
+    "g134_seen_card_slash_club_2_ready_dim": {
+      "hand_template": "ui/hand/card_slash_club_2.png",
+      "hand_state": "disabled"
+    },
+    "g134_seen_g134_spade3_ready_dim": {
+      "hand_template": "ui/stage19/s19_wine_spade_3_label.png",
+      "hand_state": "disabled"
+    },
+    "g134_dismantle_title": {
+      "region": [
+        0.42604166666666665,
+        0.16574074074074074,
+        0.5765625,
+        0.2074074074074074
+      ],
+      "template": "ui/stage134/dismantle_title.png",
+      "max_distance": 0.095
+    },
+    "g134_heartq_jink": {
+      "region": [
+        0.12916666666666668,
+        0.25277777777777777,
+        0.20520833333333333,
+        0.3277777777777778
+      ],
+      "template": "ui/stage134/heartq_jink.png",
+      "max_distance": 0.08
+    },
+    "g134_xianzhen_available": {
+      "region": [
+        0.7822916666666667,
+        0.8472222222222222,
+        0.8307291666666666,
+        0.8833333333333333
+      ],
+      "template": "ui/stage134/xianzhen_available.png",
+      "max_distance": 0.09
+    },
+    "g134_xianzhen_panel": {
+      "region": [
+        0.4635416666666667,
+        0.21944444444444444,
+        0.49270833333333336,
+        0.2537037037037037
+      ],
+      "template": "ui/stage134/xianzhen_panel.png",
+      "max_distance": 0.115
+    },
+    "g134_heartq_first_slot": {
+      "region": [
+        0.07447916666666667,
+        0.7666666666666667,
+        0.10104166666666667,
+        0.8157407407407408
+      ],
+      "template": "ui/stage134/heartq_first_slot.png",
+      "max_distance": 0.085
+    },
+    "g134_xianzhen_panel_selected": {
+      "region": [
+        0.4635416666666667,
+        0.21944444444444444,
+        0.49270833333333336,
+        0.2537037037037037
+      ],
+      "template": "ui/stage134/xianzhen_panel_selected.png",
+      "max_distance": 0.1
+    },
+    "g134_pindian_heartq_card": {
+      "region": [
+        0.39739583333333334,
+        0.30833333333333335,
+        0.4505208333333333,
+        0.3787037037037037
+      ],
+      "template": "ui/stage134/pindian_heartq_card.png",
+      "max_distance": 0.105
+    },
+    "g134_pindian_green_confirm": {
+      "region": [
+        0.45625,
+        0.5731481481481482,
+        0.534375,
+        0.6296296296296297
+      ],
+      "template": "ui/stage134/pindian_green_confirm.png",
+      "max_distance": 0.09
+    },
+    "g134_pindian_win_stamp": {
+      "region": [
+        0.4322916666666667,
+        0.42592592592592593,
+        0.48854166666666665,
+        0.5166666666666667
+      ],
+      "template": "ui/stage134/pindian_win_stamp.png",
+      "max_distance": 0.1
+    },
+    "g134_luxun_dying_prompt": {
+      "region": [
+        0.36822916666666666,
+        0.7138888888888889,
+        0.646875,
+        0.7509259259259259
+      ],
+      "template": "ui/stage134/luxun_dying_prompt.png",
+      "max_distance": 0.1
+    },
+    "g134_diamond9_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g134_club4_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g134_club2_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g134_diamond6_play_phase": {
+      "region": [
+        0.6213541666666667,
+        0.6287037037037037,
+        0.7328125,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_idle.png",
+      "max_distance": 0.06
+    },
+    "g134_diamond6_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g134_spade3_play_phase": {
+      "region": [
+        0.6213541666666667,
+        0.6287037037037037,
+        0.7328125,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_idle.png",
+      "max_distance": 0.06
+    },
+    "g134_spade3_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g134_luxun_selected_diamond6": {
+      "region": [
+        0.42552083333333335,
+        0.1287037037037037,
+        0.4375,
+        0.20555555555555555
+      ],
+      "template": "ui/stage134/luxun_selected_native.png",
+      "max_distance": 0.095
+    },
+    "g134_luxun_selected_spade3": {
+      "region": [
+        0.42552083333333335,
+        0.1287037037037037,
+        0.4375,
+        0.20555555555555555
+      ],
+      "template": "ui/stage134/luxun_selected_native.png",
+      "max_distance": 0.095
+    },
+    "g134_club2_selected": {
+      "template": "ui/hand/card_slash_club_2.png",
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g134_diamond6_selected": {
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g134_diamond6_flat": {
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "max_distance": 0.082
+    },
+    "g134_spade3_selected": {
+      "template": "ui/stage19/s19_wine_spade_3_label.png",
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g134_luxun_rescue_disabled": {
+      "region": [
+        0.4125,
+        0.6333333333333333,
+        0.5265625,
+        0.687962962962963
+      ],
+      "template": "ui/battle_disabled_confirm.png",
+      "max_distance": 0.06
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "选择禁酒视为杀的方块9酒",
+      "expect": [
+        "battle_idle",
+        "card_wine_diamond_9_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "card_wine_diamond_9_ready"
+    },
+    {
+      "label": "陆逊自动选中后确认方块9酒",
+      "expect": [
+        "g134_diamond9_confirm",
+        "card_wine_diamond_9_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g134_diamond9_confirm"
+    },
+    {
+      "label": "选梅花4过河拆桥",
+      "expect": [
+        "battle_idle",
+        "g134_club4_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g134_club4_ready"
+    },
+    {
+      "label": "陆逊自动选中后确认梅花4过河拆桥",
+      "expect": [
+        "g134_club4_confirm",
+        "g134_club4_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g134_club4_confirm"
+    },
+    {
+      "label": "拆陆逊红桃Q闪，保留仁王盾",
+      "expect": [
+        "g134_dismantle_title",
+        "g134_heartq_jink"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.16614583333333333,
+        0.36203703703703705
+      ]
+    },
+    {
+      "label": "等陆逊连营后发动陷阵",
+      "expect": [
+        "battle_idle",
+        "g134_hq_ready",
+        "g134_heartq_first_slot",
+        "g134_seen_card_slash_club_2_ready_dim",
+        "g134_seen_g134_spade3_ready_dim",
+        "g134_xianzhen_available"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ]
+    },
+    {
+      "label": "陆逊自动选中后确认开始拼点",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "guide_north_selected",
+        "g134_hq_disabled"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "在陷阵面板选择红桃Q过河拆桥",
+      "expect": [
+        "g134_xianzhen_panel",
+        "g134_heartq_first_slot"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.10885416666666667,
+        0.8740740740740741
+      ]
+    },
+    {
+      "label": "确认面板中已经选定的红桃Q过河拆桥",
+      "expect": [
+        "g134_xianzhen_panel_selected",
+        "g134_pindian_heartq_card",
+        "g134_pindian_green_confirm"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g134_pindian_green_confirm",
+      "skip_if": [
+        [
+          "g134_pindian_win_stamp"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "拼点获胜后选梅花2杀",
+      "expect": [
+        "battle_idle",
+        "card_slash_club_2_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "card_slash_club_2_ready"
+    },
+    {
+      "label": "校验陆逊自动选中并确认梅花2杀",
+      "expect": [
+        "g134_club2_confirm",
+        "g134_club2_selected",
+        "guide_north_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g134_club2_confirm"
+    },
+    {
+      "label": "再选方块6杀",
+      "expect": [
+        "g134_diamond6_play_phase",
+        "g134_diamond6_flat"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.20729166666666668,
+        0.8740740740740741
+      ]
+    },
+    {
+      "label": "校验陆逊自动选中后确认方块6杀",
+      "expect": [
+        "g134_diamond6_confirm",
+        "g134_diamond6_selected",
+        "g134_luxun_selected_diamond6"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g134_diamond6_confirm"
+    },
+    {
+      "label": "最后选禁酒转换的黑桃3酒",
+      "expect": [
+        "g134_spade3_play_phase",
+        "g134_spade3_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g134_spade3_ready"
+    },
+    {
+      "label": "校验陆逊自动选中后确认黑桃3酒转杀",
+      "expect": [
+        "g134_spade3_confirm",
+        "g134_spade3_selected",
+        "g134_luxun_selected_spade3"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g134_spade3_confirm"
+    },
+    {
+      "label": "陆逊濒死提示仍在时取消，直接结算时由批跑接管",
+      "expect": [
+        "g134_luxun_rescue_disabled",
+        "guide_cancel",
+        "g134_luxun_dying_prompt"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

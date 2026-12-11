@@ -1,0 +1,66 @@
+{
+  "stage": 50,
+  "title": "刮骨疗毒",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fvD3BREvN/?p=50",
+  "locators": {
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "00_guan_dying",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "settle": 0.4,
+      "timeout": 35,
+      "tap": [
+        0.8057291666666667,
+        0.8981481481481481
+      ]
+    },
+    {
+      "label": "01_jijiu_card_ready",
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "settle": 0.37,
+      "timeout": 12,
+      "tap": [
+        0.11979166666666667,
+        0.8740740740740741
+      ]
+    },
+    {
+      "label": "02_jijiu_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 1.2,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "03_pang_dying",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "settle": 0,
+      "timeout": 28,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ]
+    }
+  ]
+}

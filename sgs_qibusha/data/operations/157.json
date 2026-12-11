@@ -1,0 +1,181 @@
+{
+  "stage": 157,
+  "source": "https://www.bilibili.com/video/BV1wqXTBdEpW/?p=7",
+  "stage_name": "为父报仇",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "关兴张苞",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "confirm",
+      "source_text": "等待左侧主公界刘备发动仁德并用杀打正上界陆逊。轮到关兴张苞时确认父魂，等摸到♠J铁索连环和♥4火杀。",
+      "source_seconds": [
+        0,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待左侧主公界刘备发动仁德并用杀打正上界陆逊",
+          "evidence": "等待左侧主公界刘备发动仁德并用杀打正上界陆逊"
+        },
+        {
+          "op": "confirm",
+          "value": "确认父魂",
+          "evidence": "轮到关兴张苞时确认父魂",
+          "when": "轮到关兴张苞"
+        },
+        {
+          "op": "wait",
+          "value": "等摸到♠J铁索连环和♥4火杀",
+          "evidence": "等摸到♠J铁索连环和♥4火杀"
+        }
+      ],
+      "postcondition": "等待左侧主公界刘备发动仁德并用杀打正上界陆逊。等摸到♠J铁索连环和♥4火杀"
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "用♠J铁索连环横置正上界陆逊、最右潘璋马忠，装备♠A古锭刀。",
+      "source_seconds": [
+        5,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环横置正上界陆逊、最右潘璋马忠"
+          },
+          "evidence": "用♠J铁索连环横置正上界陆逊、最右潘璋马忠"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "装备",
+            "instruction": "装备♠A古锭刀"
+          },
+          "evidence": "装备♠A古锭刀"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♥4火杀打空手的潘璋马忠。等古锭刀加伤、夺刀抢走我方古锭刀和铁索传导。界陆逊首次濒死时取消求桃，等其用♦9酒自救，两个反贼各剩1点体力。",
+      "source_seconds": [
+        10,
+        17
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥4火杀",
+            "intent": "用",
+            "instruction": "用♥4火杀打空手的潘璋马忠",
+            "target": "空手的潘璋马忠"
+          },
+          "evidence": "用♥4火杀打空手的潘璋马忠"
+        },
+        {
+          "op": "wait",
+          "value": "等古锭刀加伤、夺刀抢走我方古锭刀和铁索传导",
+          "evidence": "等古锭刀加伤、夺刀抢走我方古锭刀和铁索传导"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "界陆逊首次濒死时取消求桃",
+          "when": "界陆逊首次濒死"
+        },
+        {
+          "op": "wait",
+          "value": "等其用♦9酒自救",
+          "evidence": "等其用♦9酒自救"
+        }
+      ],
+      "postcondition": "等古锭刀加伤、夺刀抢走我方古锭刀和铁索传导。等其用♦9酒自救",
+      "unresolved": [
+        {
+          "source_text": "两个反贼各剩1点体力",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♦7杀打潘璋马忠，取消求桃。等其阵亡并摸到♥7火杀、♦2闪、♣3酒。",
+      "source_seconds": [
+        17,
+        26
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀打潘璋马忠",
+            "target": "潘璋马忠"
+          },
+          "evidence": "用♦7杀打潘璋马忠"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等其阵亡并摸到♥7火杀、♦2闪、♣3酒",
+          "evidence": "等其阵亡并摸到♥7火杀、♦2闪、♣3酒"
+        }
+      ],
+      "postcondition": "等其阵亡并摸到♥7火杀、♦2闪、♣3酒"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "饮♣3酒，用♥7火杀打界陆逊，取消其濒死求桃并等通关。",
+      "source_seconds": [
+        25,
+        35
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣3酒",
+            "intent": "饮",
+            "instruction": "饮♣3酒"
+          },
+          "evidence": "饮♣3酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7火杀",
+            "intent": "用",
+            "instruction": "用♥7火杀打界陆逊",
+            "target": "界陆逊"
+          },
+          "evidence": "用♥7火杀打界陆逊"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其濒死求桃并等通关",
+          "evidence": "取消其濒死求桃并等通关"
+        }
+      ],
+      "postcondition": null
+    }
+  ]
+}

@@ -1,0 +1,1230 @@
+{
+  "stage": 144,
+  "title": "小宝！",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1JHXMBREqH/?p=4",
+  "locators": {
+    "g144_00_choose_diamond6_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 5,
+        "layout": "standard"
+      }
+    },
+    "g144_08_choose_wine_selected": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g144_10_choose_chain_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g144_14_choose_ancient_blade_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g144_16_choose_fire_slash_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g144_caochong_back_1": {
+      "region": [
+        0.13020833333333334,
+        0.25,
+        0.18697916666666667,
+        0.32222222222222224
+      ],
+      "template": "ui/stage144/g144_caochong_back_1.png",
+      "max_distance": 0.16
+    },
+    "g144_caochong_back_2": {
+      "region": [
+        0.2328125,
+        0.25,
+        0.28958333333333336,
+        0.32222222222222224
+      ],
+      "template": "ui/stage144/g144_caochong_back_2.png",
+      "max_distance": 0.16
+    },
+    "g144_caochong_back_3": {
+      "region": [
+        0.33541666666666664,
+        0.25,
+        0.3921875,
+        0.32222222222222224
+      ],
+      "template": "ui/stage144/g144_caochong_back_3.png",
+      "max_distance": 0.16
+    },
+    "g144_caochong_chain": {
+      "region": [
+        0.6041666666666666,
+        0.13518518518518519,
+        0.7208333333333333,
+        0.17777777777777778
+      ],
+      "template": "ui/stage144/g144_caochong_chain.png",
+      "max_distance": 0.135
+    },
+    "g144_caochong_dead_phase_prompt": {
+      "region": [
+        0.6302083333333334,
+        0.05555555555555555,
+        0.703125,
+        0.2962962962962963
+      ],
+      "template": "ui/stage144/g144_caochong_dead_phase_prompt.png",
+      "max_distance": 0.12
+    },
+    "g144_caochong_help_phase_prompt": {
+      "region": [
+        0.6338541666666667,
+        0.125,
+        0.6635416666666667,
+        0.2037037037037037
+      ],
+      "template": "ui/stage144/g144_caochong_help_phase_prompt.png",
+      "max_distance": 0.1
+    },
+    "g144_caochong_panel_countdown": {
+      "countdown_layout": "card_picker_confirm"
+    },
+    "g144_caochong_panel_slot_1_selected_glow": {
+      "region": [
+        0.1234375,
+        0.20092592592592592,
+        0.13385416666666666,
+        0.4
+      ],
+      "selected_glow": 0.06
+    },
+    "g144_caochong_panel_slot_1_unselected_glow": {
+      "region": [
+        0.1234375,
+        0.20092592592592592,
+        0.13385416666666666,
+        0.4
+      ],
+      "unselected_glow": 0.06
+    },
+    "g144_caochong_panel_slot_2_selected_glow": {
+      "region": [
+        0.225,
+        0.20092592592592592,
+        0.23541666666666666,
+        0.4
+      ],
+      "selected_glow": 0.06
+    },
+    "g144_caochong_panel_slot_2_unselected_glow": {
+      "region": [
+        0.225,
+        0.20092592592592592,
+        0.23541666666666666,
+        0.4
+      ],
+      "unselected_glow": 0.06
+    },
+    "g144_caochong_panel_slot_3_selected_glow": {
+      "region": [
+        0.328125,
+        0.20092592592592592,
+        0.3385416666666667,
+        0.4
+      ],
+      "selected_glow": 0.06
+    },
+    "g144_caochong_panel_slot_3_unselected_glow": {
+      "region": [
+        0.328125,
+        0.20092592592592592,
+        0.3385416666666667,
+        0.4
+      ],
+      "unselected_glow": 0.06
+    },
+    "g144_caochong_picked_1": {
+      "region": [
+        0.11770833333333333,
+        0.225,
+        0.12083333333333333,
+        0.24722222222222223
+      ],
+      "selected_glow": 0.36
+    },
+    "g144_caochong_picked_2": {
+      "region": [
+        0.21614583333333334,
+        0.19722222222222222,
+        0.22083333333333333,
+        0.2064814814814815
+      ],
+      "selected_glow": 0.46
+    },
+    "g144_caochong_picked_3": {
+      "region": [
+        0.32916666666666666,
+        0.3314814814814815,
+        0.3338541666666667,
+        0.34074074074074073
+      ],
+      "selected_glow": 0.34
+    },
+    "g144_caochong_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.6255208333333333,
+          0.1037037037037037,
+          0.6697916666666667,
+          0.2361111111111111
+        ]
+      }
+    },
+    "g144_caochong_selected": {
+      "region": [
+        0.5958333333333333,
+        0.11666666666666667,
+        0.60625,
+        0.24814814814814815
+      ],
+      "selected_glow": 0.072
+    },
+    "g144_caochong_unpicked_1": {
+      "region": [
+        0.11770833333333333,
+        0.225,
+        0.12083333333333333,
+        0.24722222222222223
+      ],
+      "unselected_glow": 0.36
+    },
+    "g144_caochong_unpicked_2": {
+      "region": [
+        0.21614583333333334,
+        0.19722222222222222,
+        0.22083333333333333,
+        0.2064814814814815
+      ],
+      "unselected_glow": 0.46
+    },
+    "g144_caochong_unpicked_3": {
+      "region": [
+        0.32916666666666666,
+        0.3314814814814815,
+        0.3338541666666667,
+        0.34074074074074073
+      ],
+      "unselected_glow": 0.34
+    },
+    "g144_caochong_unselected": {
+      "region": [
+        0.5958333333333333,
+        0.11666666666666667,
+        0.60625,
+        0.24814814814814815
+      ],
+      "unselected_glow": 0.072
+    },
+    "g144_first_panel_slot_1_selected_glow": {
+      "region": [
+        0.1234375,
+        0.32222222222222224,
+        0.13385416666666666,
+        0.5148148148148148
+      ],
+      "selected_glow": 0.06
+    },
+    "g144_first_panel_slot_1_unselected_glow": {
+      "region": [
+        0.1234375,
+        0.32222222222222224,
+        0.13385416666666666,
+        0.5148148148148148
+      ],
+      "unselected_glow": 0.06
+    },
+    "g144_first_panel_slot_2_selected_glow": {
+      "region": [
+        0.225,
+        0.32222222222222224,
+        0.23541666666666666,
+        0.5148148148148148
+      ],
+      "selected_glow": 0.06
+    },
+    "g144_first_panel_slot_2_unselected_glow": {
+      "region": [
+        0.225,
+        0.32222222222222224,
+        0.23541666666666666,
+        0.5148148148148148
+      ],
+      "unselected_glow": 0.06
+    },
+    "g144_first_panel_slot_3_selected_glow": {
+      "region": [
+        0.328125,
+        0.32222222222222224,
+        0.3385416666666667,
+        0.5148148148148148
+      ],
+      "selected_glow": 0.06
+    },
+    "g144_first_panel_slot_3_unselected_glow": {
+      "region": [
+        0.328125,
+        0.32222222222222224,
+        0.3385416666666667,
+        0.5148148148148148
+      ],
+      "unselected_glow": 0.06
+    },
+    "g144_manchong_back_1": {
+      "region": [
+        0.13020833333333334,
+        0.37222222222222223,
+        0.18697916666666667,
+        0.4444444444444444
+      ],
+      "template": "ui/stage144/official_d5268effd45b84d1d08f5d67.png",
+      "max_distance": 0.16,
+      "reference_capture": {
+        "run": "20261203_044453_486215",
+        "frame": "04_pick_manchong_card_1.png"
+      }
+    },
+    "g144_manchong_back_2": {
+      "region": [
+        0.2328125,
+        0.37222222222222223,
+        0.28958333333333336,
+        0.4444444444444444
+      ],
+      "template": "ui/stage144/official_6686f727c8f42a7e6b869acf.png",
+      "max_distance": 0.16,
+      "reference_capture": {
+        "run": "20261203_044453_486215",
+        "frame": "05_pick_manchong_card_2.png"
+      }
+    },
+    "g144_manchong_chain": {
+      "region": [
+        0.27708333333333335,
+        0.1361111111111111,
+        0.39375,
+        0.17962962962962964
+      ],
+      "template": "ui/stage144/g144_manchong_chain.png",
+      "max_distance": 0.135
+    },
+    "g144_manchong_help_phase_prompt": {
+      "region": [
+        0.31666666666666665,
+        0.12222222222222222,
+        0.34479166666666666,
+        0.20833333333333334
+      ],
+      "template": "ui/stage144/g144_manchong_help_phase_prompt.png",
+      "max_distance": 0.1
+    },
+    "g144_manchong_picked_1": {
+      "region": [
+        0.11770833333333333,
+        0.4212962962962963,
+        0.12083333333333333,
+        0.44351851851851853
+      ],
+      "selected_glow": 0.21
+    },
+    "g144_manchong_picked_2": {
+      "region": [
+        0.3125,
+        0.39351851851851855,
+        0.315625,
+        0.41574074074074074
+      ],
+      "selected_glow": 0.4
+    },
+    "g144_manchong_picked_3": {
+      "region": [
+        0.32083333333333336,
+        0.3333333333333333,
+        0.32395833333333335,
+        0.35555555555555557
+      ],
+      "selected_glow": 0.31
+    },
+    "g144_manchong_pojun_zero": {
+      "region": [
+        0.2708333333333333,
+        0.2916666666666667,
+        0.2916666666666667,
+        0.33240740740740743
+      ],
+      "template": "ui/stage144/g144_manchong_pojun_zero.png",
+      "max_distance": 0.115
+    },
+    "g144_manchong_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.3338541666666667,
+          0.1037037037037037,
+          0.378125,
+          0.2361111111111111
+        ]
+      }
+    },
+    "g144_manchong_selected": {
+      "region": [
+        0.2864583333333333,
+        0.20185185185185187,
+        0.29739583333333336,
+        0.3138888888888889
+      ],
+      "selected_glow": 0.14
+    },
+    "g144_manchong_unpicked_1": {
+      "region": [
+        0.11770833333333333,
+        0.4212962962962963,
+        0.12083333333333333,
+        0.44351851851851853
+      ],
+      "unselected_glow": 0.21
+    },
+    "g144_manchong_unpicked_2": {
+      "region": [
+        0.3125,
+        0.39351851851851855,
+        0.315625,
+        0.41574074074074074
+      ],
+      "unselected_glow": 0.4
+    },
+    "g144_manchong_unselected": {
+      "region": [
+        0.26666666666666666,
+        0.11666666666666667,
+        0.27708333333333335,
+        0.24814814814814815
+      ],
+      "unselected_glow": 0.072
+    },
+    "g144_native_caochong_dying_prompt": {
+      "region": [
+        0.36875,
+        0.7148148148148148,
+        0.49895833333333334,
+        0.7453703703703703
+      ],
+      "template": "ui/stage144/g144_native_caochong_dying_prompt.png",
+      "max_distance": 0.094
+    },
+    "g144_native_first_card_selected_prompt": {
+      "region": [
+        0.12239583333333333,
+        0.3101851851851852,
+        0.13333333333333333,
+        0.44166666666666665
+      ],
+      "template": "ui/stage144/official_09a9a1fe9cd1523caca1e93a.png",
+      "max_distance": 0.077,
+      "reference_capture": {
+        "run": "20261203_044453_486215",
+        "frame": "05_pick_manchong_card_2.png"
+      }
+    },
+    "g144_native_manchong_dying_prompt": {
+      "region": [
+        0.3546875,
+        0.7157407407407408,
+        0.5015625,
+        0.7453703703703703
+      ],
+      "template": "ui/stage144/official_a4c5e6bc2eab8d0820b4d914.png",
+      "max_distance": 0.094,
+      "reference_capture": {
+        "run": "20261203_044453_486215",
+        "frame": "25_decline_manchong_dying_end.png"
+      }
+    },
+    "g144_native_pojun_panel_countdown": {
+      "countdown_layout": "single_row_picker_confirm"
+    },
+    "g144_native_pojun_two_remaining_prompt": {
+      "region": [
+        0.4895833333333333,
+        0.7046296296296296,
+        0.628125,
+        0.7324074074074074
+      ],
+      "template": "ui/stage144/official_1e7c9ac5449626ea31af02c8.png",
+      "max_distance": 0.077,
+      "reference_capture": {
+        "run": "20261203_044453_486215",
+        "frame": "05_pick_manchong_card_2.png"
+      }
+    },
+    "g144_pojun_offer": {
+      "region": [
+        0.359375,
+        0.7111111111111111,
+        0.5026041666666666,
+        0.7407407407407407
+      ],
+      "template": "ui/stage144/g144_pojun_offer.png",
+      "max_distance": 0.145
+    },
+    "g144_pojun_offer_native_0231": {
+      "region": [
+        0.1734375,
+        0.7166666666666667,
+        0.46145833333333336,
+        0.7444444444444445
+      ],
+      "template": "ui/stage144/official_1a85263b5aa225c1a1acd100.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261203_044453_486215",
+        "frame": "03_accept_first_pojun.png"
+      }
+    },
+    "g144_pojun_one_row": {
+      "region": [
+        0.08229166666666667,
+        0.325,
+        0.11145833333333334,
+        0.5055555555555555
+      ],
+      "template": "ui/stage144/g144_pojun_one_row.png",
+      "max_distance": 0.15
+    },
+    "g144_pojun_second_offer": {
+      "region": [
+        0.359375,
+        0.7111111111111111,
+        0.5026041666666666,
+        0.7407407407407407
+      ],
+      "template": "ui/stage144/g144_pojun_second_offer.png",
+      "max_distance": 0.13
+    },
+    "g144_pojun_two_rows": {
+      "region": [
+        0.08229166666666667,
+        0.2,
+        0.11354166666666667,
+        0.38055555555555554
+      ],
+      "template": "ui/stage144/g144_pojun_two_rows.png",
+      "max_distance": 0.15
+    },
+    "g144_pojun_two_rows_title": {
+      "region": [
+        0.08229166666666667,
+        0.2,
+        0.11354166666666667,
+        0.38055555555555554
+      ],
+      "template": "ui/stage144/g144_pojun_two_rows_title.png",
+      "max_distance": 0.15
+    },
+    "g144_pojun_vine_on_confirm": {
+      "region": [
+        0.22447916666666667,
+        0.44166666666666665,
+        0.29635416666666664,
+        0.4925925925925926
+      ],
+      "template": "ui/stage144/g144_pojun_vine_on_confirm.png",
+      "max_distance": 0.13
+    },
+    "g144_pojun_vine_slot": {
+      "region": [
+        0.22447916666666667,
+        0.4388888888888889,
+        0.31666666666666665,
+        0.5037037037037037
+      ],
+      "template": "ui/stage144/g144_pojun_vine_slot.png",
+      "max_distance": 0.153
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage144/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_044453_486215",
+        "frame": "25_decline_manchong_dying_end.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选择第二槽方块6杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 5,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "card_slash_diamond_6_ready"
+      ]
+    },
+    {
+      "label": "选择左上界满宠",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.33958333333333335,
+        0.15092592592592594
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "card_slash_diamond_6_raised",
+        "g144_manchong_unselected",
+        "g144_caochong_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "g144_manchong_selected",
+        "g144_caochong_unselected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对界满宠已选、曹冲未选后确认杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g144_00_choose_diamond6_selected",
+        "g144_manchong_selected",
+        "g144_caochong_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "card_slash_diamond_6_raised",
+          "g144_manchong_selected",
+          "g144_caochong_unselected"
+        ]
+      ]
+    },
+    {
+      "label": "确认针对界满宠的破军询问",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g144_pojun_offer"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g144_pojun_offer_native_0231"
+        ]
+      ],
+      "skip_if": [
+        "g144_pojun_one_row",
+        "g144_manchong_back_1"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "在第一轮破军点击界满宠第1张背面手牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.16614583333333333,
+        0.4212962962962963
+      ],
+      "expect": [
+        "g144_native_pojun_panel_countdown",
+        "g144_pojun_one_row",
+        "g144_manchong_back_1",
+        "g144_manchong_unpicked_1",
+        "g144_first_panel_slot_1_unselected_glow",
+        "g144_first_panel_slot_2_unselected_glow",
+        "g144_first_panel_slot_3_unselected_glow"
+      ],
+      "skip_if": [
+        [
+          "g144_pojun_one_row",
+          "g144_manchong_back_2",
+          "g144_manchong_unpicked_2",
+          "g144_native_first_card_selected_prompt",
+          "g144_native_pojun_panel_countdown",
+          "g144_native_pojun_two_remaining_prompt",
+          "g144_first_panel_slot_2_unselected_glow"
+        ],
+        [
+          "g144_pojun_one_row",
+          "g144_native_pojun_panel_countdown",
+          "g144_first_panel_slot_1_selected_glow",
+          "g144_first_panel_slot_2_selected_glow",
+          "g144_first_panel_slot_3_unselected_glow"
+        ],
+        [
+          "g144_pojun_one_row",
+          "g144_native_pojun_panel_countdown",
+          "g144_first_panel_slot_1_selected_glow",
+          "g144_first_panel_slot_2_selected_glow",
+          "g144_first_panel_slot_3_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "在第一轮破军点击界满宠第2张背面手牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.26875,
+        0.4212962962962963
+      ],
+      "expect": [
+        "g144_pojun_one_row",
+        "g144_manchong_back_2",
+        "g144_manchong_unpicked_2",
+        "g144_native_first_card_selected_prompt",
+        "g144_native_pojun_panel_countdown",
+        "g144_native_pojun_two_remaining_prompt",
+        "g144_first_panel_slot_2_unselected_glow"
+      ],
+      "skip_if": [
+        [
+          "g144_pojun_one_row",
+          "g144_native_pojun_panel_countdown",
+          "g144_first_panel_slot_1_selected_glow",
+          "g144_first_panel_slot_2_selected_glow",
+          "g144_first_panel_slot_3_unselected_glow"
+        ],
+        [
+          "g144_pojun_one_row",
+          "g144_native_pojun_panel_countdown",
+          "g144_first_panel_slot_1_selected_glow",
+          "g144_first_panel_slot_2_selected_glow",
+          "g144_first_panel_slot_3_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "在第一轮破军点击界满宠第3张背面手牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.37135416666666665,
+        0.4212962962962963
+      ],
+      "expect": [
+        "g144_pojun_one_row",
+        "g144_native_pojun_panel_countdown",
+        "g144_first_panel_slot_1_selected_glow",
+        "g144_first_panel_slot_2_selected_glow",
+        "g144_first_panel_slot_3_unselected_glow"
+      ],
+      "skip_if": [
+        "g144_pojun_one_row",
+        "g144_native_pojun_panel_countdown",
+        "g144_first_panel_slot_1_selected_glow",
+        "g144_first_panel_slot_2_selected_glow",
+        "g144_first_panel_slot_3_selected_glow"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g144_manchong_picked_1",
+        "g144_manchong_picked_2"
+      ]
+    },
+    {
+      "label": "仅在界满宠三张背面手牌均被选后提交",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.49895833333333334,
+        0.6074074074074074
+      ],
+      "expect": [
+        "g144_pojun_one_row",
+        "g144_native_pojun_panel_countdown",
+        "g144_first_panel_slot_1_selected_glow",
+        "g144_first_panel_slot_2_selected_glow",
+        "g144_first_panel_slot_3_selected_glow"
+      ],
+      "auxiliary": [
+        "g144_manchong_picked_1",
+        "g144_manchong_picked_2",
+        "g144_manchong_picked_3"
+      ]
+    },
+    {
+      "label": "界满宠已空手，选择方块9酒",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "card_wine_diamond_9_ready",
+        "g144_manchong_pojun_zero"
+      ]
+    },
+    {
+      "label": "确认方块9酒",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g144_08_choose_wine_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "card_wine_diamond_9_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选择黑桃J铁索",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "card_chain_spade_j_ready"
+      ]
+    },
+    {
+      "label": "选择左上界满宠作为第一个铁索目标",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.33958333333333335,
+        0.15092592592592594
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "card_chain_spade_j_raised",
+        "g144_manchong_unselected",
+        "g144_caochong_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g144_manchong_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "在界满宠已选的情况下再选右上曹冲",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.659375,
+        0.15092592592592594
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g144_manchong_selected",
+        "g144_caochong_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g144_manchong_selected",
+        "g144_caochong_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "双橙框齐全时确认铁索",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g144_10_choose_chain_selected",
+        "g144_manchong_selected",
+        "g144_caochong_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "card_chain_spade_j_raised",
+          "g144_manchong_selected",
+          "g144_caochong_selected"
+        ]
+      ]
+    },
+    {
+      "label": "两人已横置，选择黑桃A古锭刀",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "card_ancient_blade_spade_a_ready",
+        "g144_manchong_chain",
+        "g144_caochong_chain"
+      ]
+    },
+    {
+      "label": "确认装备古锭刀",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g144_14_choose_ancient_blade_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "card_ancient_blade_spade_a_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选择第一槽红桃4火杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "card_slash_fire_heart_4_ready",
+        "g144_manchong_chain",
+        "g144_caochong_chain"
+      ]
+    },
+    {
+      "label": "只点击右上带藤甲的曹冲",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.659375,
+        0.15092592592592594
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "card_slash_fire_heart_4_raised",
+        "g144_caochong_unselected",
+        "g144_manchong_unselected"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "card_slash_fire_heart_4_raised",
+        "g144_caochong_selected",
+        "g144_manchong_unselected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对只选曹冲后确认火杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g144_16_choose_fire_slash_selected",
+        "g144_caochong_selected",
+        "g144_manchong_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "card_slash_fire_heart_4_raised",
+          "g144_caochong_selected",
+          "g144_manchong_unselected"
+        ]
+      ]
+    },
+    {
+      "label": "确认针对曹冲的破军询问",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g144_pojun_second_offer",
+        "g144_caochong_chain"
+      ],
+      "skip_if": [
+        "g144_pojun_two_rows",
+        "g144_pojun_vine_slot"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "在曹冲手牌行点击第1张背面牌，保留第二行藤甲",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.16614583333333333,
+        0.29907407407407405
+      ],
+      "expect": [
+        "g144_pojun_two_rows_title",
+        "g144_caochong_panel_countdown",
+        "g144_caochong_panel_slot_1_unselected_glow",
+        "g144_caochong_panel_slot_2_unselected_glow",
+        "g144_caochong_panel_slot_3_unselected_glow"
+      ],
+      "skip_if": [
+        [
+          "g144_pojun_two_rows_title",
+          "g144_caochong_panel_countdown",
+          "g144_caochong_panel_slot_1_selected_glow",
+          "g144_caochong_panel_slot_2_unselected_glow",
+          "g144_caochong_panel_slot_3_unselected_glow"
+        ],
+        [
+          "g144_pojun_two_rows_title",
+          "g144_caochong_panel_countdown",
+          "g144_caochong_panel_slot_1_selected_glow",
+          "g144_caochong_panel_slot_2_selected_glow",
+          "g144_caochong_panel_slot_3_unselected_glow"
+        ],
+        [
+          "g144_pojun_two_rows_title",
+          "g144_caochong_panel_countdown",
+          "g144_caochong_panel_slot_1_selected_glow",
+          "g144_caochong_panel_slot_2_selected_glow",
+          "g144_caochong_panel_slot_3_selected_glow"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g144_pojun_two_rows",
+        "g144_caochong_back_1",
+        "g144_caochong_unpicked_1"
+      ]
+    },
+    {
+      "label": "在曹冲手牌行点击第2张背面牌，保留第二行藤甲",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.26875,
+        0.29907407407407405
+      ],
+      "expect": [
+        "g144_pojun_two_rows_title",
+        "g144_caochong_panel_countdown",
+        "g144_caochong_panel_slot_1_selected_glow",
+        "g144_caochong_panel_slot_2_unselected_glow",
+        "g144_caochong_panel_slot_3_unselected_glow"
+      ],
+      "skip_if": [
+        [
+          "g144_pojun_two_rows_title",
+          "g144_caochong_panel_countdown",
+          "g144_caochong_panel_slot_1_selected_glow",
+          "g144_caochong_panel_slot_2_selected_glow",
+          "g144_caochong_panel_slot_3_unselected_glow"
+        ],
+        [
+          "g144_pojun_two_rows_title",
+          "g144_caochong_panel_countdown",
+          "g144_caochong_panel_slot_1_selected_glow",
+          "g144_caochong_panel_slot_2_selected_glow",
+          "g144_caochong_panel_slot_3_selected_glow"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g144_pojun_two_rows",
+        "g144_caochong_back_2",
+        "g144_caochong_unpicked_2",
+        "g144_caochong_picked_1"
+      ]
+    },
+    {
+      "label": "在曹冲手牌行点击第3张背面牌，保留第二行藤甲",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.37135416666666665,
+        0.29907407407407405
+      ],
+      "expect": [
+        "g144_pojun_two_rows_title",
+        "g144_caochong_panel_countdown",
+        "g144_caochong_panel_slot_1_selected_glow",
+        "g144_caochong_panel_slot_2_selected_glow",
+        "g144_caochong_panel_slot_3_unselected_glow"
+      ],
+      "skip_if": [
+        [
+          "g144_pojun_two_rows_title",
+          "g144_caochong_panel_countdown",
+          "g144_caochong_panel_slot_1_selected_glow",
+          "g144_caochong_panel_slot_2_selected_glow",
+          "g144_caochong_panel_slot_3_selected_glow"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g144_pojun_two_rows",
+        "g144_caochong_back_3",
+        "g144_caochong_unpicked_3",
+        "g144_caochong_picked_1",
+        "g144_caochong_picked_2"
+      ]
+    },
+    {
+      "label": "曹冲三张背面手牌已选，藤甲仍在第二行，点破军确定",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.49895833333333334,
+        0.725
+      ],
+      "expect": [
+        "g144_pojun_two_rows_title",
+        "g144_caochong_panel_countdown",
+        "g144_caochong_panel_slot_1_selected_glow",
+        "g144_caochong_panel_slot_2_selected_glow",
+        "g144_caochong_panel_slot_3_selected_glow"
+      ],
+      "auxiliary": [
+        "g144_pojun_two_rows",
+        "g144_pojun_vine_on_confirm",
+        "g144_caochong_picked_1",
+        "g144_caochong_picked_2",
+        "g144_caochong_picked_3"
+      ]
+    },
+    {
+      "label": "曹冲濒死出现取消，跳过救援",
+      "timeout": 19,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g144_caochong_help_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g144_caochong_seat_dying"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g144_native_caochong_dying_prompt"
+        ],
+        [
+          "guide_cancel",
+          "g144_native_caochong_dying_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g144_manchong_seat_dying"
+        ],
+        [
+          "guide_cancel",
+          "g144_native_manchong_dying_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹冲已阵亡且界满宠求桃时取消",
+      "timeout": 19,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g144_manchong_help_phase_prompt",
+        "g144_caochong_dead_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g144_manchong_seat_dying"
+        ],
+        [
+          "guide_cancel",
+          "g144_native_manchong_dying_prompt"
+        ]
+      ]
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "stage": 246,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=46",
+  "stage_name": "三军夺锐",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "神张辽",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "用♦6杀指定正上主公关羽。伤害结算触发夺锐时，选「防具区」并确认。",
+      "source_seconds": [
+        6,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀指定正上主公关羽",
+            "target": "正上主公关羽"
+          },
+          "evidence": "用♦6杀指定正上主公关羽"
+        },
+        {
+          "op": "choose_option",
+          "value": {
+            "label": "防具区",
+            "instruction": "选「防具区」"
+          },
+          "evidence": "选「防具区」"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "选「防具区」并确认"
+        }
+      ],
+      "postcondition": "伤害结算触发夺锐时"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "夺锐技能菜单选关羽的武圣，点击确定。装备♣A诸葛连弩。",
+      "source_seconds": [
+        9,
+        13
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "点击确定",
+          "evidence": "点击确定"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♣A诸葛连弩"
+          },
+          "evidence": "装备♣A诸葛连弩"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "夺锐技能菜单选关羽的武圣",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "通过武圣依次将♦2闪、♦Q桃当杀，连续指定关羽。",
+      "source_seconds": [
+        12,
+        16
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "instruction": "通过武圣依次将♦2闪、♦Q桃当杀",
+            "candidate": "♦2闪、♦Q桃",
+            "as": "杀",
+            "skill": "武圣",
+            "cards": [
+              "♦2闪",
+              "♦Q桃"
+            ]
+          },
+          "evidence": "通过武圣依次将♦2闪、♦Q桃当杀"
+        },
+        {
+          "op": "select_target",
+          "value": "关羽",
+          "evidence": "连续指定关羽"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 4,
+      "pattern": "cancel",
+      "source_text": "放弃关羽的濒死救援，等待胜利。",
+      "source_seconds": [
+        15,
+        21
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "放弃关羽的濒死救援",
+          "evidence": "放弃关羽的濒死救援"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利"
+    }
+  ]
+}

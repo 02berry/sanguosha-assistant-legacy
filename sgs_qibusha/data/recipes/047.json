@@ -1,0 +1,769 @@
+{
+  "stage": 47,
+  "title": "困龙于渊",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1fvD3BREvN/?p=47",
+  "locators": {
+    "g47_barbarian": {
+      "region": [
+        0.3484375,
+        0.7129629629629629,
+        0.6494791666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage47/g47_barbarian_official.png",
+      "max_distance": 0.089
+    },
+    "g47_borrow_q_raised": {
+      "region": [
+        0.34270833333333334,
+        0.7481481481481481,
+        0.42135416666666664,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_borrow_club_q.png",
+      "max_distance": 0.084
+    },
+    "g47_borrow_q_ready": {
+      "region": [
+        0.34270833333333334,
+        0.7638888888888888,
+        0.42135416666666664,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_borrow_club_q.png",
+      "max_distance": 0.084
+    },
+    "g47_cancel_duel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.08
+    },
+    "g47_diamond6_auto": {
+      "region": [
+        0.075,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.084
+    },
+    "g47_duel_da_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.084
+    },
+    "g47_duel_response": {
+      "region": [
+        0.3625,
+        0.7138888888888889,
+        0.6364583333333333,
+        0.7490740740740741
+      ],
+      "template": "ui/stage47/g47_duel_response.png",
+      "max_distance": 0.08
+    },
+    "g47_duel_response_live0614": {
+      "region": [
+        0.33697916666666666,
+        0.7175925925925926,
+        0.6458333333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage47/g47_duel_response_live0614.png",
+      "max_distance": 0.084
+    },
+    "g47_ice_first_back": {
+      "region": [
+        0.14010416666666667,
+        0.23055555555555557,
+        0.20729166666666668,
+        0.4009259259259259
+      ],
+      "template": "ui/stage47/g47_ice_first_back.png",
+      "max_distance": 0.08
+    },
+    "g47_ice_right_back": {
+      "region": [
+        0.23854166666666668,
+        0.23055555555555557,
+        0.3067708333333333,
+        0.4009259259259259
+      ],
+      "template": "ui/stage47/g47_ice_right_back.png",
+      "max_distance": 0.08
+    },
+    "g47_ice_title": {
+      "region": [
+        0.4328125,
+        0.1287037037037037,
+        0.5723958333333333,
+        0.18611111111111112
+      ],
+      "template": "ui/stage47/g47_ice_title.png",
+      "max_distance": 0.08
+    },
+    "g47_liu_idle_target": {
+      "region": [
+        0.22395833333333334,
+        0.12129629629629629,
+        0.2625,
+        0.20833333333333334
+      ],
+      "template": "ui/stage47/g47_liu_idle_target_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g47_liu_late_selected": {
+      "region": [
+        0.22864583333333333,
+        0.28425925925925927,
+        0.240625,
+        0.34444444444444444
+      ],
+      "template": "ui/stage47/g47_liu_late_selected.png",
+      "max_distance": 0.08
+    },
+    "g47_liu_selected": {
+      "region": [
+        0.225,
+        0.3731481481481482,
+        0.29010416666666666,
+        0.41574074074074074
+      ],
+      "template": "ui/stage47/g47_liu_selected_native_2359.png",
+      "max_distance": 0.095
+    },
+    "g47_liu_shield": {
+      "region": [
+        0.22760416666666666,
+        0.475,
+        0.31197916666666664,
+        0.5796296296296296
+      ],
+      "template": "ui/stage47/g47_liu_shield.png",
+      "max_distance": 0.08
+    },
+    "g47_liu_target": {
+      "region": [
+        0.22604166666666667,
+        0.12222222222222222,
+        0.2421875,
+        0.18703703703703703
+      ],
+      "template": "ui/stage47/g47_liu_target_native_2353.png",
+      "max_distance": 0.09
+    },
+    "g47_sword_equipped": {
+      "region": [
+        0.8927083333333333,
+        0.8916666666666667,
+        0.9880208333333333,
+        0.937037037037037
+      ],
+      "template": "ui/stage47/g47_sword_equipped_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g47_sword_s2_raised": {
+      "region": [
+        0.6114583333333333,
+        0.7416666666666667,
+        0.696875,
+        0.8185185185185185
+      ],
+      "template": "ui/stage47/g47_sword_s2_raised_native_0026.png",
+      "max_distance": 0.085
+    },
+    "g47_sword_s2_ready": {
+      "region": [
+        0.6114583333333333,
+        0.7611111111111111,
+        0.696875,
+        0.8342592592592593
+      ],
+      "template": "ui/stage47/g47_sword_s2_ready_native_0012.png",
+      "max_distance": 0.09
+    },
+    "g47_take_archers": {
+      "region": [
+        0.13333333333333333,
+        0.2638888888888889,
+        0.21875,
+        0.4185185185185185
+      ],
+      "template": "ui/stage47/g47_take_archers.png",
+      "max_distance": 0.08
+    },
+    "g47_zhao_selected": {
+      "region": [
+        0.5572916666666666,
+        0.28055555555555556,
+        0.5786458333333333,
+        0.3398148148148148
+      ],
+      "template": "ui/stage47/g47_zhao_selected_native_2353.png",
+      "max_distance": 0.09
+    },
+    "g47_zhao_target": {
+      "region": [
+        0.472395833,
+        0.108333333,
+        0.5234375,
+        0.176851852
+      ],
+      "template": "ui/stage47/g47_zhao_target_official_2340.png",
+      "max_distance": 0.09
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "s47_archers_returned_native": {
+      "region": [
+        0.46979166666666666,
+        0.7611111111111111,
+        0.55625,
+        0.8379629629629629
+      ],
+      "template": "ui/stage47/s47_archers_returned_native.png",
+      "max_distance": 0.086
+    },
+    "s47_caoxiu_glow": {
+      "region": [
+        0.8619791666666666,
+        0.5231481481481481,
+        0.99375,
+        0.5444444444444444
+      ],
+      "selected_glow": 0.09
+    },
+    "s47_ice_picker_progress": {
+      "countdown_layout": "skill_card_picker"
+    },
+    "s47_ice_right_slot_empty": {
+      "region": [
+        0.24114583333333334,
+        0.2675925925925926,
+        0.31145833333333334,
+        0.4111111111111111
+      ],
+      "max_brightness": 0.42
+    },
+    "s47_liu_empty_hand_native": {
+      "region": [
+        0.234375,
+        0.3638888888888889,
+        0.24791666666666667,
+        0.4009259259259259
+      ],
+      "template": "ui/stage47/liu_empty_hand_badge_official.png",
+      "max_distance": 0.077
+    },
+    "s47_snatch_picker_progress": {
+      "countdown_layout": "card_picker"
+    },
+    "s47_yiji_cyan": {
+      "region": [
+        0.37604166666666666,
+        0.7129629629629629,
+        0.4197916666666667,
+        0.7472222222222222
+      ],
+      "cyan_text": 0.075
+    },
+    "s47_yiji_give_native": {
+      "region": [
+        0.36822916666666666,
+        0.6222222222222222,
+        0.47552083333333334,
+        0.6694444444444444
+      ],
+      "template": "ui/stage47/s47_yiji_give_native.png",
+      "max_distance": 0.085
+    },
+    "s47_yiji_keep_native": {
+      "region": [
+        0.540625,
+        0.6240740740740741,
+        0.6458333333333334,
+        0.6694444444444444
+      ],
+      "template": "ui/stage47/s47_yiji_keep_native.png",
+      "max_distance": 0.079
+    }
+  },
+  "actions": [
+    {
+      "label": "曹操南蛮入侵，保留自动抬起的方块6杀并取消",
+      "timeout": 28,
+      "settle": 0.08,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "g47_barbarian",
+        "g47_diamond6_auto"
+      ]
+    },
+    {
+      "label": "首次受伤时确认发动遗计",
+      "timeout": 24,
+      "settle": 0.08,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s47_yiji_cyan"
+      ],
+      "skip_if": [
+        [
+          "s47_yiji_give_native",
+          "s47_yiji_keep_native"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "首次遗计保留梅花Q和梅花K借刀杀人",
+      "timeout": 28,
+      "settle": 0.08,
+      "tap": "s47_yiji_keep_native",
+      "expect": [
+        "s47_yiji_keep_native"
+      ]
+    },
+    {
+      "label": "进入出牌阶段只选择梅花Q借刀",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": "g47_borrow_q_ready",
+      "expect": [
+        "battle_idle",
+        "g47_borrow_q_ready"
+      ]
+    },
+    {
+      "label": "先指定正上方佩戴寒冰剑的赵云",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": [
+        0.4942708333333333,
+        0.07777777777777778
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g47_borrow_q_raised",
+        "g47_zhao_target"
+      ],
+      "skip_if": [
+        "g47_borrow_q_raised",
+        "g47_zhao_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "赵云已选后，再指定左上刘备为挨杀角色",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": [
+        0.24739583333333334,
+        0.1388888888888889
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g47_borrow_q_raised",
+        "g47_zhao_selected",
+        "g47_liu_target"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g47_borrow_q_raised",
+        "g47_zhao_selected",
+        "g47_liu_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认梅花Q借刀的顺序为赵云、刘备",
+      "timeout": 24,
+      "settle": 0.08,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g47_borrow_q_raised",
+        "g47_zhao_selected",
+        "g47_liu_selected"
+      ]
+    },
+    {
+      "label": "从最右槽选中赵云交出的黑桃2寒冰剑",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": "g47_sword_s2_ready",
+      "expect": [
+        "battle_idle",
+        "g47_sword_s2_ready"
+      ]
+    },
+    {
+      "label": "确认装备已抬起的黑桃2寒冰剑",
+      "timeout": 24,
+      "settle": 0.08,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g47_sword_s2_raised"
+      ]
+    },
+    {
+      "label": "方块A决斗从手牌第3槽拖到左上刘备",
+      "timeout": 24,
+      "settle": 0.08,
+      "swipe": {
+        "start": [
+          0.30572916666666666,
+          0.8731481481481481
+        ],
+        "end": [
+          0.29583333333333334,
+          0.1814814814814815
+        ],
+        "milliseconds": 440
+      },
+      "expect": [
+        "battle_idle",
+        "g47_sword_equipped",
+        "g47_duel_da_ready",
+        "g47_liu_idle_target"
+      ]
+    },
+    {
+      "label": "刘备激将、关羽武圣替他出杀后，取消用方块6杀响应",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": "g47_cancel_duel",
+      "expect": [
+        "g47_cancel_duel",
+        "g47_duel_response_live0614"
+      ],
+      "expect_any": [
+        [
+          "g47_cancel_duel",
+          "g47_duel_response"
+        ]
+      ]
+    },
+    {
+      "label": "第二次受伤且已装备寒冰剑，确认遗计",
+      "timeout": 24,
+      "settle": 0.08,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s47_yiji_cyan"
+      ],
+      "skip_if": [
+        [
+          "s47_yiji_give_native",
+          "s47_yiji_keep_native"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第二次遗计只有方块K杀要送人，点交出1张牌",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": "s47_yiji_give_native",
+      "expect": [
+        "s47_yiji_give_native"
+      ]
+    },
+    {
+      "label": "遗计选方块K杀",
+      "timeout": 24,
+      "settle": 0.08,
+      "unless": [
+        "battle_idle"
+      ],
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "expect": [
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "把抬起的方块K杀指给最右曹休",
+      "timeout": 24,
+      "settle": 0.08,
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": [
+        0.9302083333333333,
+        0.36574074074074076
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "s47_caoxiu_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对方块K杀和曹休橙框后确认发牌",
+      "timeout": 24,
+      "settle": 0.08,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s47_caoxiu_glow"
+      ]
+    },
+    {
+      "label": "第二次遗计余牌提示，单独保留红桃A万箭",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": "s47_yiji_keep_native",
+      "expect": [
+        "s47_yiji_keep_native"
+      ]
+    },
+    {
+      "label": "选择红桃A万箭齐发",
+      "timeout": 24,
+      "settle": 0.08,
+      "hand_slot": {
+        "slot": 6,
+        "count": 6
+      },
+      "expect": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "确认第一轮万箭齐发",
+      "timeout": 24,
+      "settle": 0.08,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "把方块3顺手牵羊拖给左边曹操",
+      "timeout": 32,
+      "settle": 0.08,
+      "swipe": {
+        "end": [
+          0.10677083333333333,
+          0.35833333333333334
+        ],
+        "milliseconds": 240,
+        "hand_slot": {
+          "slot": 4,
+          "count": 5
+        }
+      },
+      "expect": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "顺手从曹操手牌区第1格拿万箭",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": [
+        0.17447916666666666,
+        0.3611111111111111
+      ],
+      "expect": [
+        "s47_snatch_picker_progress"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "s47_archers_returned_native"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "guide_snatch_title",
+        "g47_take_archers"
+      ]
+    },
+    {
+      "label": "选择拿回的红桃A万箭齐发",
+      "timeout": 24,
+      "settle": 0.08,
+      "hand_slot": {
+        "slot": 5,
+        "count": 5
+      },
+      "expect": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "确认再次使用红桃A万箭",
+      "timeout": 24,
+      "settle": 0.08,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "把方块6杀拖给左上刘备",
+      "timeout": 28,
+      "settle": 0.08,
+      "swipe": {
+        "end": [
+          0.2838541666666667,
+          0.20277777777777778
+        ],
+        "milliseconds": 240,
+        "hand_slot": {
+          "slot": 1,
+          "count": 4
+        }
+      },
+      "expect": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "只在寒冰剑弃两牌的效果询问确认发动",
+      "timeout": 24,
+      "settle": 0.08,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "skill": "寒冰剑",
+      "take": [
+        {
+          "label": "寒冰剑先弃手牌区右边一张", "target": "刘备", "card": "右侧背牌",
+          "picker_slot": {"area": "hand", "slot": 2, "count": 2}, "timeout": 24, "settle": 0.08,
+          "expect": ["s47_ice_picker_progress"],
+          "skip_if": [["s47_ice_picker_progress", "s47_ice_right_slot_empty"], ["battle_idle", "s47_liu_empty_hand_native"]],
+          "prefer_skip": true, "auxiliary": ["g47_ice_title", "g47_ice_right_back"]
+        },
+        {
+          "label": "寒冰剑再弃手牌区剩余的一张", "target": "刘备", "card": "剩余的背牌",
+          "picker_slot": {"area": "hand", "slot": 1, "count": 1}, "timeout": 24, "settle": 0.08,
+          "expect": ["s47_ice_picker_progress", "s47_ice_right_slot_empty"],
+          "skip_if": [["battle_idle", "s47_liu_empty_hand_native"]],
+          "prefer_skip": true, "auxiliary": ["g47_ice_title", "g47_ice_first_back", "g47_liu_shield"]
+        }
+      ]
+    },
+    {
+      "label": "选择梅花K借刀杀人",
+      "timeout": 24,
+      "settle": 0.08,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "借刀先点最右曹休持连弩",
+      "timeout": 24,
+      "settle": 0.08,
+      "unless": [
+        "battle_idle"
+      ],
+      "tap": [
+        0.9302083333333333,
+        0.36203703703703705
+      ],
+      "expect": [
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "s47_caoxiu_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹休选中后再选左上刘备挨杀",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": [
+        0.2838541666666667,
+        0.2037037037037037
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s47_caoxiu_glow"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "s47_caoxiu_glow",
+          "g47_liu_late_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认梅花K借刀顺序为曹休、刘备",
+      "timeout": 24,
+      "settle": 0.08,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s47_caoxiu_glow"
+      ]
+    },
+    {
+      "label": "曹休用获赠方块K杀发动倾袭，刘备求两个桃时取消救援",
+      "timeout": 32,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    }
+  ],
+  "status": "replay_ready"
+}

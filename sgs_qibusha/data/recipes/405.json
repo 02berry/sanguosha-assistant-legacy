@@ -1,0 +1,834 @@
+{
+  "stage": 405,
+  "title": "驴鸣之谊",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=5",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "s405_caopi_off": {
+      "region": [
+        0.09895833333333333,
+        0.5222222222222223,
+        0.1578125,
+        0.537962962962963
+      ],
+      "unselected_glow": 0.085
+    },
+    "s405_caopi_selected": {
+      "region": [
+        0.09895833333333333,
+        0.5222222222222223,
+        0.1578125,
+        0.537962962962963
+      ],
+      "selected_glow": 0.085
+    },
+    "s405_caorui_chained": {
+      "region": [
+        0.86875,
+        0.32407407407407407,
+        0.9708333333333333,
+        0.36018518518518516
+      ],
+      "template": "ui/stage405/caorui_chained.png",
+      "max_distance": 0.12
+    },
+    "s405_caorui_dying": {
+      "region": [
+        0.90625,
+        0.30277777777777776,
+        0.9442708333333333,
+        0.4083333333333333
+      ],
+      "template": "ui/stage405/caorui_dying.png",
+      "max_distance": 0.146
+    },
+    "s405_caorui_off": {
+      "region": [
+        0.9046875,
+        0.5222222222222223,
+        0.9625,
+        0.537962962962963
+      ],
+      "unselected_glow": 0.085
+    },
+    "s405_caorui_selected": {
+      "region": [
+        0.9046875,
+        0.5222222222222223,
+        0.9625,
+        0.537962962962963
+      ],
+      "selected_glow": 0.085
+    },
+    "s405_caozhi_chained": {
+      "region": [
+        0.4390625,
+        0.15,
+        0.5572916666666666,
+        0.17962962962962964
+      ],
+      "template": "ui/stage405/caozhi_chained.png",
+      "max_distance": 0.136
+    },
+    "s405_caozhi_dying": {
+      "region": [
+        0.4796875,
+        0.11018518518518519,
+        0.515625,
+        0.21851851851851853
+      ],
+      "template": "ui/stage405/official_650662f1d981908c3a3d9178.png",
+      "max_distance": 0.15,
+      "reference_capture": {
+        "run": "20261204_085702_2fded7",
+        "frame": "stage_405_before_step_21.png"
+      }
+    },
+    "s405_caozhi_dying_after_wine": {
+      "region": [
+        0.4796875,
+        0.11018518518518519,
+        0.515625,
+        0.21851851851851853
+      ],
+      "template": "ui/stage405/official_650662f1d981908c3a3d9178.png",
+      "max_distance": 0.143,
+      "reference_capture": {
+        "run": "20261204_085702_2fded7",
+        "frame": "stage_405_before_step_21.png"
+      }
+    },
+    "s405_caozhi_marked": {
+      "region": [
+        0.4401041666666667,
+        0.18055555555555555,
+        0.503125,
+        0.21481481481481482
+      ],
+      "template": "ui/stage405/official_22b98e5e7f21a95982fafa2d.png",
+      "max_distance": 0.142,
+      "reference_capture": {
+        "run": "20261204_085702_2fded7",
+        "frame": "stage_405_before_step_03.png"
+      }
+    },
+    "s405_caozhi_off": {
+      "region": [
+        0.4375,
+        0.32592592592592595,
+        0.5260416666666666,
+        0.34444444444444444
+      ],
+      "unselected_glow": 0.085
+    },
+    "s405_caozhi_selected": {
+      "region": [
+        0.4375,
+        0.32592592592592595,
+        0.5260416666666666,
+        0.34444444444444444
+      ],
+      "selected_glow": 0.085
+    },
+    "s405_caozhi_virtual_wine_on_table": {
+      "region": [
+        0.5005208333333333,
+        0.4,
+        0.5786458333333333,
+        0.512962962962963
+      ],
+      "template": "ui/stage405/caozhi_virtual_wine_on_table.png",
+      "max_distance": 0.13
+    },
+    "s405_diamond9_wine_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_wine_diamond_9.png",
+      "max_distance": 0.112
+    },
+    "s405_diamond9_wine_slot2": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_wine_diamond_9.png",
+      "max_distance": 0.112
+    },
+    "s405_qiai_activated": {
+      "region": [
+        0.7661458333333333,
+        0.8555555555555555,
+        0.8520833333333333,
+        0.9287037037037037
+      ],
+      "template": "ui/stage405/qiai_activated.png",
+      "max_distance": 0.078
+    },
+    "s405_qiai_ready": {
+      "region": [
+        0.7661458333333333,
+        0.8555555555555555,
+        0.8520833333333333,
+        0.9287037037037037
+      ],
+      "template": "ui/stage405/qiai_ready.png",
+      "max_distance": 0.112
+    },
+    "s405_shanxi_turn_start": {
+      "region": [
+        0.38177083333333334,
+        0.7092592592592593,
+        0.6317708333333333,
+        0.7481481481481481
+      ],
+      "template": "ui/stage405/shanxi_turn_start.png",
+      "max_distance": 0.132
+    },
+    "s405_spade4_thunder_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_slash_thunder_spade_4.png",
+      "max_distance": 0.117
+    },
+    "s405_spade4_thunder_slash": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_slash_thunder_spade_4.png",
+      "max_distance": 0.1
+    },
+    "s405_spade7_savage": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage405/spade7_savage.png",
+      "max_distance": 0.103
+    },
+    "s405_spade7_savage_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage405/spade7_savage_raised.png",
+      "max_distance": 0.103
+    },
+    "s405_spade_a_blade_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage405/spade_a_blade_raised.png",
+      "max_distance": 0.108
+    },
+    "s405_spade_a_blade_slot3": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage405/spade_a_blade_slot3.png",
+      "max_distance": 0.112
+    },
+    "s405_spade_a_blade_slot5": {
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.5463541666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage405/spade_a_blade_slot5.png",
+      "max_distance": 0.125
+    },
+    "s405_spade_a_lightning_gray": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage405/spade_a_lightning_gray.png",
+      "max_distance": 0.099
+    },
+    "s405_spade_a_lightning_gray_step2_0231": {
+      "region": [
+        0.36875,
+        0.7638888888888888,
+        0.4625,
+        0.8333333333333334
+      ],
+      "template": "ui/stage405/s405_spade_a_lightning_gray_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "s405_spade_a_lightning_raised": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage405/spade_a_lightning_raised.png",
+      "max_distance": 0.111
+    },
+    "s405_spade_a_lightning_ready": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage405/spade_a_lightning_ready.png",
+      "max_distance": 0.105
+    },
+    "s405_spade_j_chain_raised": {
+      "region": [
+        0.46770833333333334,
+        0.7481481481481481,
+        0.5463541666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_chain_spade_j.png",
+      "max_distance": 0.115
+    },
+    "s405_spade_j_chain_slot5": {
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.5463541666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_chain_spade_j.png",
+      "max_distance": 0.12
+    },
+    "s405_thunder_on_table_right": {
+      "region": [
+        0.459375,
+        0.39537037037037037,
+        0.5375,
+        0.5074074074074074
+      ],
+      "template": "ui/stage405/official_5bb8606539faadf3384b83d1.png",
+      "max_distance": 0.131,
+      "reference_capture": {
+        "run": "20261204_085702_2fded7",
+        "frame": "stage_405_before_step_21.png"
+      }
+    },
+    "s405_wine_native_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 5
+      }
+    },
+    "s405_wine_native_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 5
+      }
+    },
+    "s405_spade_a_lightning_raised__raised_slot_standard_4_4": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage405/spade_a_lightning_raised.png",
+      "max_distance": 0.111,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 4
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 705
+    },
+    "s405_spade_j_chain_raised__raised_slot_standard_5_6": {
+      "region": [
+        0.46770833333333334,
+        0.7481481481481481,
+        0.5463541666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage405/official_58163de8e857d47be5db0bf9.png",
+      "max_distance": 0.115,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 6
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 894,
+      "reference_capture": {
+        "run": "20261204_085702_2fded7",
+        "frame": "stage_405_before_step_12.png"
+      }
+    },
+    "s405_spade_a_blade_raised__raised_slot_standard_3_4": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage405/spade_a_blade_raised.png",
+      "max_distance": 0.108,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 4
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 516
+    },
+    "s405_spade4_thunder_raised__raised_slot_standard_3_3": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage405/official_7d50a26d0c6f6b71e0b33cee.png",
+      "max_distance": 0.117,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 516,
+      "reference_capture": {
+        "run": "20261204_085702_2fded7",
+        "frame": "stage_405_before_step_19.png"
+      }
+    },
+    "s405_spade_a_lightning_raised__raised_slot_standard_4_4__native_pose": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "s405_spade_j_chain_raised__raised_slot_standard_5_6__native_pose": {
+      "hand_slot_selected": {
+        "slot": 5,
+        "count": 6
+      }
+    },
+    "s405_spade_a_blade_raised__raised_slot_standard_3_4__native_pose": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 4
+      }
+    },
+    "s405_spade4_thunder_raised__raised_slot_standard_3_3__native_pose": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "善檄点正上方曹植",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s405_shanxi_turn_start",
+        "s405_caozhi_off",
+        "s405_spade_a_lightning_gray"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "s405_shanxi_turn_start",
+          "s405_caozhi_off",
+          "s405_spade_a_lightning_gray_step2_0231"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s405_caozhi_selected",
+        "s405_spade_a_lightning_gray"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定将檄标记给正上曹植",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s405_caozhi_selected",
+        "s405_spade_a_lightning_gray"
+      ]
+    },
+    {
+      "label": "点七哀技能",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.8072916666666666,
+        0.8907407407407407
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s405_qiai_ready",
+        "s405_caozhi_marked",
+        "s405_spade_a_lightning_ready"
+      ]
+    },
+    {
+      "label": "七哀选择第四槽黑桃A闪电",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s405_qiai_activated",
+        "s405_spade_a_lightning_ready"
+      ]
+    },
+    {
+      "label": "七哀点最左主公曹丕",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s405_spade_a_lightning_raised",
+        "s405_caopi_off",
+        "s405_qiai_activated"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s405_caopi_selected",
+        "s405_spade_a_lightning_raised",
+        "s405_qiai_activated"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定把黑桃A闪电交给曹丕",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s405_caopi_selected",
+        "s405_spade_a_lightning_raised",
+        "s405_qiai_activated"
+      ]
+    },
+    {
+      "label": "选择第三槽黑桃7南蛮入侵",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s405_spade7_savage",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s405_spade7_savage",
+        "s405_spade_a_blade_slot5"
+      ]
+    },
+    {
+      "label": "确定使用南蛮入侵并等待恢拓自然结算",
+      "timeout": 20,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s405_spade7_savage_raised"
+      ]
+    },
+    {
+      "label": "选择第五槽铁索连环",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 5,
+        "count": 6
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s405_spade_j_chain_slot5"
+      ]
+    },
+    {
+      "label": "铁索连环先点最右曹叡",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s405_spade_j_chain_raised",
+        "s405_caorui_off",
+        "s405_caozhi_off"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s405_caorui_selected",
+        "s405_caozhi_off",
+        "s405_spade_j_chain_raised"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索连环再点正上方曹植",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s405_caorui_selected",
+        "s405_caozhi_off",
+        "s405_spade_j_chain_raised"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s405_caorui_selected",
+        "s405_caozhi_selected",
+        "s405_spade_j_chain_raised"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认铁索连环横置曹植与曹叡",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s405_caorui_selected",
+        "s405_caozhi_selected",
+        "s405_spade_j_chain_raised"
+      ]
+    },
+    {
+      "label": "选1/5方块9酒",
+      "hand_slot": {
+        "slot": 1,
+        "count": 5
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "s405_wine_native_ready"
+      ],
+      "timeout": 12,
+      "settle": 0
+    },
+    {
+      "label": "确认喝下1/5方块9酒",
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s405_wine_native_raised"
+      ],
+      "timeout": 12,
+      "settle": 0
+    },
+    {
+      "label": "选择第三槽黑桃A古锭刀",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 4
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s405_spade_a_blade_slot3"
+      ]
+    },
+    {
+      "label": "确定装备古锭刀",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s405_spade_a_blade_raised"
+      ]
+    },
+    {
+      "label": "选择第三槽黑桃4雷杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "s405_spade4_thunder_slash"
+      ]
+    },
+    {
+      "label": "雷杀点最右的曹叡",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s405_spade4_thunder_raised",
+        "s405_caorui_off"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s405_spade4_thunder_raised",
+        "s405_caorui_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认雷杀最右曹叡并等待连环结算",
+      "timeout": 22,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s405_spade4_thunder_raised",
+        "s405_caorui_selected"
+      ]
+    },
+    {
+      "label": "曹叡濒死时拒绝用桃",
+      "timeout": 20,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s405_caorui_dying",
+        "s405_thunder_on_table_right"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s405_caozhi_dying",
+        "s405_thunder_on_table_right"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "传导后曹植首次濒死时取消求桃",
+      "timeout": 24,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s405_caozhi_dying",
+        "s405_thunder_on_table_right"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s405_caozhi_dying_after_wine",
+        "s405_caozhi_virtual_wine_on_table"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹植酒诗后再次濒死时取消求桃",
+      "timeout": 24,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s405_caozhi_dying_after_wine",
+        "s405_caozhi_virtual_wine_on_table"
+      ],
+      "skip_if": [
+        "victory"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

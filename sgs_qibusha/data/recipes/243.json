@@ -1,0 +1,692 @@
+{
+  "stage": 243,
+  "title": "识微见远",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=43",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g243_caopi_dead": {
+      "region": [
+        0.46927083333333336,
+        0.06759259259259259,
+        0.5291666666666667,
+        0.29444444444444445
+      ],
+      "template": "ui/stage243/caopi_dead.png",
+      "max_distance": 0.1
+    },
+    "g243_caopi_dying": {
+      "region": [
+        0.3625,
+        0.7027777777777777,
+        0.6375,
+        0.75
+      ],
+      "template": "ui/stage243/caopi_dying.png",
+      "max_distance": 0.07
+    },
+    "g243_caopi_selected": {
+      "region": [
+        0.42552083333333335,
+        0.23981481481481481,
+        0.4401041666666667,
+        0.32592592592592595
+      ],
+      "template": "ui/stage243/caopi_selected.png",
+      "max_distance": 0.1
+    },
+    "g243_caopi_slash_aimed": {
+      "region": [
+        0.42552083333333335,
+        0.23981481481481481,
+        0.4401041666666667,
+        0.32592592592592595
+      ],
+      "template": "ui/stage243/caopi_slash_aimed.png",
+      "max_distance": 0.1
+    },
+    "g243_fire": {
+      "region": [
+        0.3697916666666667,
+        0.7638888888888888,
+        0.46197916666666666,
+        0.9842592592592593
+      ],
+      "template": "ui/stage243/g243_fire_live0614e.png",
+      "max_distance": 0.084
+    },
+    "g243_fire_discard_prompt": {
+      "region": [
+        0.29791666666666666,
+        0.7083333333333334,
+        0.6989583333333333,
+        0.7444444444444445
+      ],
+      "template": "ui/stage243/fire_discard_prompt.png",
+      "max_distance": 0.075
+    },
+    "g243_fire_up": {
+      "region": [
+        0.48333333333333334,
+        0.737037037037037,
+        0.5578125,
+        0.799074074074074
+      ],
+      "template": "ui/stage243/fire_up.png",
+      "max_distance": 0.095
+    },
+    "g243_give_cards": {
+      "region": [
+        0.35208333333333336,
+        0.625,
+        0.4635416666666667,
+        0.674074074074074
+      ],
+      "template": "ui/stage243/give_cards.png",
+      "max_distance": 0.085
+    },
+    "g243_huishi_button": {
+      "region": [
+        0.7614583333333333,
+        0.8296296296296296,
+        0.8515625,
+        0.8972222222222223
+      ],
+      "template": "ui/stage243/g243_huishi_button_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g243_huishi_prompt": {
+      "region": [
+        0.2140625,
+        0.7111111111111111,
+        0.7916666666666666,
+        0.7444444444444445
+      ],
+      "template": "ui/stage243/huishi_prompt.png",
+      "max_distance": 0.07
+    },
+    "g243_huishi_prompt_step2_0231": {
+      "region": [
+        0.16354166666666667,
+        0.7157407407407408,
+        0.6458333333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage243/g243_huishi_prompt_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g243_judge_fire": {
+      "region": [
+        0.478125,
+        0.26851851851851855,
+        0.5671875,
+        0.35648148148148145
+      ],
+      "template": "ui/stage243/judge_fire.png",
+      "max_distance": 0.07
+    },
+    "g243_judge_lightning": {
+      "region": [
+        0.478125,
+        0.26851851851851855,
+        0.5671875,
+        0.41388888888888886
+      ],
+      "template": "ui/stage243/judge_lightning.png",
+      "max_distance": 0.07
+    },
+    "g243_judge_slash": {
+      "region": [
+        0.478125,
+        0.26851851851851855,
+        0.5671875,
+        0.35648148148148145
+      ],
+      "template": "ui/stage243/judge_slash.png",
+      "max_distance": 0.07
+    },
+    "g243_judge_sword": {
+      "region": [
+        0.478125,
+        0.26851851851851855,
+        0.5671875,
+        0.35648148148148145
+      ],
+      "template": "ui/stage243/judge_sword.png",
+      "max_distance": 0.07
+    },
+    "g243_judge_sword_repeat": {
+      "region": [
+        0.4765625,
+        0.26851851851851855,
+        0.5630208333333333,
+        0.3907407407407407
+      ],
+      "template": "ui/stage243/judge_sword_repeat.png",
+      "max_distance": 0.085
+    },
+    "g243_judgment_cancel": {
+      "region": [
+        0.6130208333333333,
+        0.5444444444444444,
+        0.6875,
+        0.5777777777777777
+      ],
+      "template": "ui/stage243/judgment_cancel.png",
+      "max_distance": 0.08
+    },
+    "g243_judgment_confirm": {
+      "region": [
+        0.4484375,
+        0.5342592592592592,
+        0.5484375,
+        0.5861111111111111
+      ],
+      "template": "ui/stage243/judgment_confirm.png",
+      "max_distance": 0.09
+    },
+    "g243_judgment_panel": {
+      "region": [
+        0.4546875,
+        0.1638888888888889,
+        0.5557291666666667,
+        0.22962962962962963
+      ],
+      "template": "ui/stage243/judgment_panel.png",
+      "max_distance": 0.075
+    },
+    "g243_keep_self": {
+      "region": [
+        0.5322916666666667,
+        0.625,
+        0.6494791666666667,
+        0.674074074074074
+      ],
+      "template": "ui/stage243/keep_self.png",
+      "max_distance": 0.085
+    },
+    "g243_lightning": {
+      "region": [
+        0.37604166666666666,
+        0.7574074074074074,
+        0.4510416666666667,
+        0.8203703703703704
+      ],
+      "template": "ui/stage243/lightning.png",
+      "max_distance": 0.095
+    },
+    "g243_lightning_up": {
+      "region": [
+        0.37604166666666666,
+        0.7398148148148148,
+        0.4510416666666667,
+        0.8018518518518518
+      ],
+      "template": "ui/stage243/lightning_up.png",
+      "max_distance": 0.095
+    },
+    "g243_repeat_prompt": {
+      "region": [
+        0.4166666666666667,
+        0.6462962962962963,
+        0.5776041666666667,
+        0.6953703703703704
+      ],
+      "template": "ui/stage243/repeat_prompt.png",
+      "max_distance": 0.07
+    },
+    "g243_slash": {
+      "region": [
+        0.065625,
+        0.7601851851851852,
+        0.140625,
+        0.8231481481481482
+      ],
+      "template": "ui/stage243/slash.png",
+      "max_distance": 0.095
+    },
+    "g243_slash_up": {
+      "region": [
+        0.065625,
+        0.7425925925925926,
+        0.140625,
+        0.8046296296296296
+      ],
+      "template": "ui/stage243/slash_up.png",
+      "max_distance": 0.095
+    },
+    "g243_songwei_prompt": {
+      "region": [
+        0.3020833333333333,
+        0.6018518518518519,
+        0.6890625,
+        0.6564814814814814
+      ],
+      "template": "ui/stage243/songwei_prompt.png",
+      "max_distance": 0.076
+    },
+    "g243_sword": {
+      "region": [
+        0.37604166666666666,
+        0.7601851851851852,
+        0.4510416666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage243/sword.png",
+      "max_distance": 0.095
+    },
+    "g243_sword_equipped": {
+      "region": [
+        0.9067708333333333,
+        0.8805555555555555,
+        0.9859375,
+        0.924074074074074
+      ],
+      "template": "ui/stage243/sword_equipped.png",
+      "max_distance": 0.085
+    },
+    "g243_sword_up": {
+      "region": [
+        0.37604166666666666,
+        0.737037037037037,
+        0.4510416666666667,
+        0.799074074074074
+      ],
+      "template": "ui/stage243/sword_up.png",
+      "max_distance": 0.095
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g243_huishi_repeat_live": {
+      "region": [
+        0.42291666666666666,
+        0.6509259259259259,
+        0.5755208333333334,
+        0.6907407407407408
+      ],
+      "template": "ui/stage243/official_huishi_repeat.png",
+      "max_distance": 0.08,
+      "reference_capture": {
+        "run": "20261203_175741_5abddd",
+        "frame": "stage_243_last.png"
+      }
+    },
+    "g243_songwei_native": {
+      "region": [
+        0.4947916666666667,
+        0.6203703703703703,
+        0.5416666666666666,
+        0.6527777777777778
+      ],
+      "cyan_text": 0.032
+    },
+    "g243_songwei_live_reference": {
+      "region": [
+        0.4947916666666667,
+        0.6203703703703703,
+        0.5416666666666666,
+        0.6527777777777778
+      ],
+      "template": "ui/stage243/official_songwei_prompt.png",
+      "max_distance": 0.08,
+      "reference_capture": {
+        "run": "20261203_180322_4dc46b",
+        "frame": "stage_243_last.png"
+      }
+    },
+    "g243_lightning_live_flat": {
+      "hand_slot_ready": {
+        "count": 5,
+        "slot": 5
+      }
+    },
+    "g243_lightning_live_up": {
+      "hand_slot_selected": {
+        "count": 5,
+        "slot": 5
+      }
+    },
+    "g243_sword_live_flat": {
+      "hand_slot_ready": {
+        "count": 4,
+        "slot": 3
+      }
+    },
+    "g243_sword_live_up": {
+      "hand_slot_selected": {
+        "count": 4,
+        "slot": 3
+      }
+    },
+    "g243_slash_live_flat": {
+      "hand_slot_ready": {
+        "count": 3,
+        "slot": 3
+      }
+    },
+    "g243_slash_live_up": {
+      "hand_slot_selected": {
+        "count": 3,
+        "slot": 3
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "点击神郭嘉的慧识",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g243_huishi_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g243_huishi_button"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g243_huishi_prompt"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认发动慧识判定",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g243_huishi_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g243_huishi_prompt_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "青釭剑判黑桃后同意曹丕颂威，给他一张牌",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "judgment_lower_confirm",
+      "expect": [
+        "battle_countdown",
+        "g243_songwei_native",
+        "judgment_lower_confirm"
+      ],
+      "skip_if": [
+        "judgment_lower_countdown",
+        "judgment_lower_confirm"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g243_songwei_live_reference"
+      ]
+    },
+    {
+      "label": "青釭剑后确认继续慧识",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "judgment_lower_confirm",
+      "expect": [
+        "judgment_lower_countdown",
+        "judgment_lower_confirm"
+      ],
+      "judgment_countdown": "first",
+      "auxiliary": [
+        "g243_huishi_repeat_live"
+      ]
+    },
+    {
+      "label": "方片Q火攻后确认继续慧识",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "judgment_lower_confirm",
+      "expect": [
+        "judgment_lower_countdown",
+        "judgment_lower_confirm"
+      ],
+      "judgment_countdown": "next",
+      "auxiliary": [
+        "g243_huishi_repeat_live"
+      ]
+    },
+    {
+      "label": "红桃10杀后确认继续慧识",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "judgment_lower_confirm",
+      "expect": [
+        "judgment_lower_countdown",
+        "judgment_lower_confirm"
+      ],
+      "judgment_countdown": "next",
+      "auxiliary": [
+        "g243_huishi_repeat_live"
+      ]
+    },
+    {
+      "label": "重复黑桃闪电已停止慧识，取消第二次颂威",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "judgment_lower_cancel",
+      "expect": [
+        "battle_countdown",
+        "g243_songwei_native",
+        "judgment_lower_cancel"
+      ],
+      "auxiliary": [
+        "g243_songwei_live_reference"
+      ]
+    },
+    {
+      "label": "慧识四张判定牌留给自己",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g243_keep_self",
+      "expect": [
+        "g243_keep_self",
+        "g243_give_cards"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g243_fire"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择方片Q火攻",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g243_fire",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g243_fire"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g243_fire"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g243_fire_up",
+        "g243_caopi_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹丕已选中时确认火攻",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g243_fire_up",
+        "g243_caopi_selected"
+      ]
+    },
+    {
+      "label": "曹丕展示黑桃7杀时，选择同花色黑桃A闪电",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "g243_lightning_live_flat",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g243_fire_discard_prompt",
+        "g243_lightning_live_flat"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g243_lightning_live_up"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g243_lightning"
+      ]
+    },
+    {
+      "label": "确认弃黑桃A闪电",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g243_fire_discard_prompt",
+        "g243_lightning_live_up"
+      ]
+    },
+    {
+      "label": "选择黑桃6青釭剑",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "g243_sword_live_flat",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g243_sword_live_flat"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g243_sword_live_up"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g243_sword"
+      ]
+    },
+    {
+      "label": "确认装备青釭剑",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g243_sword_live_up"
+      ]
+    },
+    {
+      "label": "选择红桃10杀",
+      "timeout": 20,
+      "settle": 0,
+      "tap": "g243_slash_live_flat",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g243_sword_equipped",
+        "g243_slash_live_flat"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g243_slash_live_up"
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g243_slash"
+      ]
+    },
+    {
+      "label": "锁定曹丕后出杀，青釭剑忽略八卦阵",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g243_caopi_slash_aimed",
+        "g243_slash_live_up"
+      ]
+    },
+    {
+      "label": "取消曹丕求桃",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g243_caopi_dying"
+      ],
+      "skip_if": [
+        "g243_caopi_dead"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

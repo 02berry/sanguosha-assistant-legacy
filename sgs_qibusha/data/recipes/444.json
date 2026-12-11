@@ -1,0 +1,719 @@
+{
+  "stage": 444,
+  "title": "位极人臣",
+  "source": "https://www.bilibili.com/video/BV18MtB6bEaR/?p=1",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g444_chain_select_targets_prompt": {
+      "region": [
+        0.24479166666666666,
+        0.7037037037037037,
+        0.7265625,
+        0.7435185185185185
+      ],
+      "template": "ui/stage444/g444_chain_select_targets_prompt.png",
+      "max_distance": 0.105
+    },
+    "g444_diamond10_slash": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage444/g444_diamond10_slash_source.png",
+      "max_distance": 0.098
+    },
+    "g444_diamond3_snatch": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage444/g444_diamond3_snatch_source.png",
+      "max_distance": 0.098
+    },
+    "g444_diamond3_snatch_step2_0231": {
+      "region": [
+        0.26979166666666665,
+        0.7638888888888888,
+        0.36354166666666665,
+        0.8324074074074074
+      ],
+      "template": "ui/stage444/g444_diamond3_snatch_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g444_diamond6_slash": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.098
+    },
+    "g444_diamond_j_cost_jink": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage444/g444_diamond_j_cost_jink_source.png",
+      "max_distance": 0.098
+    },
+    "g444_diamond_j_raised_cost": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage444/g444_diamond_j_raised_cost_source.png",
+      "max_distance": 0.098
+    },
+    "g444_dismantle_discarded_by_quanchong": {
+      "region": [
+        0.4171875,
+        0.43333333333333335,
+        0.4947916666666667,
+        0.5981481481481481
+      ],
+      "template": "ui/stage444/g444_dismantle_discarded_by_quanchong.png",
+      "max_distance": 0.11
+    },
+    "g444_fire_slash_during_xiangle": {
+      "region": [
+        0.4583333333333333,
+        0.4648148148148148,
+        0.5380208333333333,
+        0.5916666666666667
+      ],
+      "template": "ui/stage444/g444_fire_slash_during_xiangle.png",
+      "max_distance": 0.12
+    },
+    "g444_heart4_fire_slash": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_fire_heart_4.png",
+      "max_distance": 0.098
+    },
+    "g444_heart_q_dismantle_keep": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage444/g444_heart_q_dismantle_keep_source.png",
+      "max_distance": 0.098
+    },
+    "g444_jink_discarded_after_xiangle": {
+      "region": [
+        0.5005208333333333,
+        0.4666666666666667,
+        0.5802083333333333,
+        0.6083333333333333
+      ],
+      "template": "ui/stage444/g444_jink_discarded_after_xiangle.png",
+      "max_distance": 0.105
+    },
+    "g444_liushan_chain_selected": {
+      "region": [
+        0.3,
+        0.32685185185185184,
+        0.4114583333333333,
+        0.35833333333333334
+      ],
+      "template": "ui/stage444/g444_liushan_chain_selected.png",
+      "max_distance": 0.135
+    },
+    "g444_liushan_defeated": {
+      "region": [
+        0.3,
+        0.05185185185185185,
+        0.41354166666666664,
+        0.32314814814814813
+      ],
+      "template": "ui/stage444/g444_liushan_defeated.png",
+      "max_distance": 0.12
+    },
+    "g444_liushan_dying_need_one": {
+      "region": [
+        0.3458333333333333,
+        0.7083333333333334,
+        0.6677083333333333,
+        0.7518518518518519
+      ],
+      "template": "ui/stage444/g444_liushan_dying_need_one.png",
+      "max_distance": 0.11
+    },
+    "g444_liushan_save_me": {
+      "region": [
+        0.3458333333333333,
+        0.09814814814814815,
+        0.3854166666666667,
+        0.2462962962962963
+      ],
+      "template": "ui/stage444/g444_liushan_save_me.png",
+      "max_distance": 0.14
+    },
+    "g444_qinmi_chain_selected": {
+      "region": [
+        0.5833333333333334,
+        0.32685185185185184,
+        0.6927083333333334,
+        0.35833333333333334
+      ],
+      "template": "ui/stage444/g444_qinmi_chain_selected.png",
+      "max_distance": 0.135
+    },
+    "g444_qinmi_dying_need_one": {
+      "region": [
+        0.3458333333333333,
+        0.7083333333333334,
+        0.6677083333333333,
+        0.7518518518518519
+      ],
+      "template": "ui/stage444/g444_qinmi_dying_need_one.png",
+      "max_distance": 0.11
+    },
+    "g444_qinmi_save_me": {
+      "region": [
+        0.6291666666666667,
+        0.06481481481481481,
+        0.6796875,
+        0.20185185185185187
+      ],
+      "template": "ui/stage444/g444_qinmi_save_me.png",
+      "max_distance": 0.14
+    },
+    "g444_renxing_choose_prompt": {
+      "region": [
+        0.3421875,
+        0.7064814814814815,
+        0.6598958333333333,
+        0.75
+      ],
+      "template": "ui/stage444/g444_renxing_choose_prompt.png",
+      "max_distance": 0.1
+    },
+    "g444_renxing_draw_left": {
+      "region": [
+        0.07135416666666666,
+        0.6166666666666667,
+        0.3223958333333333,
+        0.6981481481481482
+      ],
+      "template": "ui/stage444/g444_renxing_draw_left.png",
+      "max_distance": 0.11
+    },
+    "g444_renxing_second_prompt": {
+      "region": [
+        0.3421875,
+        0.7064814814814815,
+        0.6598958333333333,
+        0.75
+      ],
+      "template": "ui/stage444/g444_renxing_second_prompt.png",
+      "max_distance": 0.11
+    },
+    "g444_snatch_only_spade_j_chain": {
+      "region": [
+        0.1265625,
+        0.2064814814814815,
+        0.21458333333333332,
+        0.47962962962962963
+      ],
+      "template": "ui/stage444/g444_snatch_only_spade_j_chain.png",
+      "max_distance": 0.105
+    },
+    "g444_snatch_panel_title": {
+      "region": [
+        0.42291666666666666,
+        0.11851851851851852,
+        0.5848958333333333,
+        0.19166666666666668
+      ],
+      "template": "ui/stage444/g444_snatch_panel_title.png",
+      "max_distance": 0.105
+    },
+    "g444_spade7_savage": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage444/g444_spade7_savage_source.png",
+      "max_distance": 0.098
+    },
+    "g444_spade7_savage_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage444/g444_spade7_savage_raised_source.png",
+      "max_distance": 0.098
+    },
+    "g444_spade_a_ancient_blade": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_ancient_blade_spade_a.png",
+      "max_distance": 0.098
+    },
+    "g444_spade_a_ancient_blade_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_ancient_blade_spade_a.png",
+      "max_distance": 0.098
+    },
+    "g444_spade_j_chain": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_chain_spade_j.png",
+      "max_distance": 0.098
+    },
+    "g444_spade_j_chain_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_chain_spade_j.png",
+      "max_distance": 0.098
+    },
+    "g444_xiangle_cost_prompt": {
+      "region": [
+        0.24583333333333332,
+        0.7129629629629629,
+        0.7463541666666667,
+        0.75
+      ],
+      "template": "ui/stage444/g444_xiangle_cost_prompt.png",
+      "max_distance": 0.108
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g444_diamond_j_raised_cost__raised_slot_standard_1_1": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage444/g444_diamond_j_raised_cost_source.png",
+      "max_distance": 0.098,
+      "recorded_slot_geometry": {
+        "count": 1,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g444_diamond_j_raised_cost__raised_slot_standard_1_1__native_pose": {
+      "hand_slot_selected": {
+        "count": 1,
+        "slot": 1
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "从第3槽拖方块3顺手牵羊到左上刘禅",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.3177083333333333,
+          0.8629629629629629
+        ],
+        "end": [
+          0.35625,
+          0.1935185185185185
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g444_diamond3_snatch",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ],
+      "expect_any": [
+        [
+          "g444_diamond3_snatch_step2_0231",
+          "battle_disabled_confirm",
+          "battle_idle"
+        ]
+      ]
+    },
+    {
+      "label": "点刘禅面板唯一的黑桃J铁索连环",
+      "timeout": 18,
+      "settle": 0,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "table_picker_timer",
+        "table_picker_first_hand_full"
+      ],
+      "auxiliary": [
+        "g444_snatch_panel_title",
+        "g444_snatch_only_spade_j_chain"
+      ]
+    },
+    {
+      "label": "拖首槽方块6杀到右上秦宓",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.121875,
+          0.8629629629629629
+        ],
+        "end": [
+          0.6385416666666667,
+          0.18703703703703703
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g444_diamond6_slash",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "选第2槽黑桃J铁索连环",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g444_spade_j_chain",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g444_spade_j_chain"
+      ]
+    },
+    {
+      "label": "铁索先点左上刘禅",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.35520833333333335,
+        0.18981481481481483
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g444_spade_j_chain_raised",
+        "g444_chain_select_targets_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g444_spade_j_chain_raised",
+          "g444_liushan_chain_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "保留已选刘禅，再点右上秦宓",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6421875,
+        0.18518518518518517
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g444_spade_j_chain_raised",
+        "g444_liushan_chain_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g444_spade_j_chain_raised",
+          "g444_liushan_chain_selected",
+          "g444_qinmi_chain_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对刘禅和秦宓双橙框后确认横置",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g444_spade_j_chain_raised",
+        "g444_liushan_chain_selected",
+        "g444_qinmi_chain_selected"
+      ]
+    },
+    {
+      "label": "保留红桃Q过河拆桥并结束出牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g444_heart_q_dismantle_keep"
+      ]
+    },
+    {
+      "label": "第一次任行点左项，自己与当前角色摸牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g444_renxing_draw_left",
+      "expect": [
+        "g444_renxing_draw_left",
+        "g444_renxing_choose_prompt",
+        "g444_dismantle_discarded_by_quanchong"
+      ]
+    },
+    {
+      "label": "额外回合选第3槽黑桃7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g444_spade7_savage",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g444_spade7_savage"
+      ]
+    },
+    {
+      "label": "确认南蛮入侵，等待两名农民响应",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g444_spade7_savage_raised"
+      ]
+    },
+    {
+      "label": "拖第3槽方块10杀到右上秦宓",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.3177083333333333,
+          0.8629629629629629
+        ],
+        "end": [
+          0.6385416666666667,
+          0.18703703703703703
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g444_diamond10_slash",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "选首槽黑桃A古锭刀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g444_spade_a_ancient_blade",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g444_spade_a_ancient_blade"
+      ]
+    },
+    {
+      "label": "确认装备古锭刀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g444_spade_a_ancient_blade_raised"
+      ]
+    },
+    {
+      "label": "把红桃4火杀拖向左上刘禅",
+      "timeout": 18,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.121875,
+          0.8629629629629629
+        ],
+        "end": [
+          0.3541666666666667,
+          0.1814814814814815
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g444_heart4_fire_slash",
+        "battle_disabled_confirm",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "享乐要求弃基本牌，选方块J闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g444_diamond_j_cost_jink",
+      "expect": [
+        "battle_disabled_confirm",
+        "g444_xiangle_cost_prompt",
+        "g444_fire_slash_during_xiangle",
+        "g444_diamond_j_cost_jink"
+      ]
+    },
+    {
+      "label": "核对方块J闪抬起后确认享乐弃牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g444_xiangle_cost_prompt",
+        "g444_diamond_j_raised_cost"
+      ]
+    },
+    {
+      "label": "第二次任行仍点左项摸牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g444_renxing_draw_left",
+      "expect": [
+        "g444_renxing_draw_left",
+        "g444_renxing_second_prompt",
+        "g444_jink_discarded_after_xiangle"
+      ]
+    },
+    {
+      "label": "左上刘禅求桃时取消，等待传导至秦宓",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g444_liushan_dying_need_one",
+        "g444_liushan_save_me"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g444_qinmi_dying_need_one",
+          "g444_liushan_defeated"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "右上秦宓求桃时取消，等待同名胜利",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g444_qinmi_dying_need_one",
+        "g444_qinmi_save_me",
+        "g444_liushan_defeated"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

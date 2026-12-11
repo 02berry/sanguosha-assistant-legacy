@@ -1,0 +1,784 @@
+{
+  "stage": 74,
+  "title": "琴瑟和鸣",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1qJXsBcEgE/?p=4",
+  "locators": {
+    "g74_armor_heart2_raised": {
+      "region": [
+        0.1734375,
+        0.7407407407407407,
+        0.24895833333333334,
+        0.8722222222222222
+      ],
+      "template": "ui/stage74/g74_armor_heart2_raised.png",
+      "max_distance": 0.07
+    },
+    "g74_armor_heart2_ready": {
+      "region": [
+        0.1734375,
+        0.7620370370370371,
+        0.24895833333333334,
+        0.899074074074074
+      ],
+      "template": "ui/stage74/g74_armor_heart2_ready.png",
+      "max_distance": 0.06
+    },
+    "g74_arrows_cancel_plain": {
+      "region": [
+        0.634375,
+        0.6296296296296297,
+        0.7192708333333333,
+        0.675
+      ],
+      "template": "ui/stage74/g74_arrows_cancel_plain.png",
+      "max_distance": 0.15
+    },
+    "g74_arrows_response_incoming": {
+      "region": [
+        0.409375,
+        0.36944444444444446,
+        0.4890625,
+        0.462037037037037
+      ],
+      "template": "ui/stage74/g74_arrows_response_incoming.png",
+      "max_distance": 0.092
+    },
+    "g74_arrows_tianxiang_center": {
+      "region": [
+        0.4625,
+        0.37037037037037035,
+        0.54375,
+        0.462037037037037
+      ],
+      "template": "ui/stage74/g74_arrows_tianxiang_center.png",
+      "max_distance": 0.095
+    },
+    "g74_battle_end_play": {
+      "region": [
+        0.6213541666666667,
+        0.6287037037037037,
+        0.7328125,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_idle.png",
+      "max_distance": 0.06
+    },
+    "g74_battle_green": {
+      "region": [
+        0.4114583333333333,
+        0.6259259259259259,
+        0.5234375,
+        0.6805555555555556
+      ],
+      "template": "ui/stage74/official_4ca8105e4f8dacce44f9e00e.png",
+      "max_distance": 0.058,
+      "reference_capture": {
+        "run": "20261202_220014_8daed8",
+        "frame": "14_xiang_two_confirm.png"
+      }
+    },
+    "g74_battle_grey": {
+      "region": [
+        0.4114583333333333,
+        0.6259259259259259,
+        0.5234375,
+        0.6805555555555556
+      ],
+      "template": "ui/stage74/official_369844a15b81c8f5279b950d.png",
+      "max_distance": 0.051,
+      "reference_capture": {
+        "run": "20261202_220014_8daed8",
+        "frame": "09_decline_xushu.png"
+      }
+    },
+    "g74_chain_recast_button": {
+      "region": [
+        0.21614583333333334,
+        0.6296296296296297,
+        0.3104166666666667,
+        0.675
+      ],
+      "template": "ui/stage74/g74_chain_recast_button.png",
+      "max_distance": 0.064
+    },
+    "g74_chain_ten_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7407407407407407,
+        0.1484375,
+        0.8796296296296297
+      ],
+      "template": "ui/stage74/g74_chain_ten_raised.png",
+      "max_distance": 0.062
+    },
+    "g74_chain_ten_raised_official": {
+      "region": [
+        0.07395833333333333,
+        0.7490740740740741,
+        0.16302083333333334,
+        0.8212962962962963
+      ],
+      "template": "ui/stage74/g74_chain_ten_raised_official.png",
+      "max_distance": 0.085
+    },
+    "g74_chain_ten_ready": {
+      "region": [
+        0.075,
+        0.762962962962963,
+        0.15520833333333334,
+        0.837037037037037
+      ],
+      "template": "ui/stage74/g74_chain_ten_ready_native_0026.png",
+      "max_distance": 0.087
+    },
+    "g74_diamond_jack_jink_in_hand": {
+      "region": [
+        0.2708333333333333,
+        0.7611111111111111,
+        0.3463541666666667,
+        0.8833333333333333
+      ],
+      "template": "ui/stage74/g74_diamond_jack_jink_in_hand.png",
+      "max_distance": 0.078
+    },
+    "g74_fanjian_card_present": {
+      "region": [
+        0.1390625,
+        0.4,
+        0.20989583333333334,
+        0.5259259259259259
+      ],
+      "min_brightness": 0.51
+    },
+    "g74_fanjian_closed": {
+      "region": [
+        0.25,
+        0.412962962962963,
+        0.3463541666666667,
+        0.5314814814814814
+      ],
+      "min_brightness": 0.4
+    },
+    "g74_fanjian_empty_second_slot": {
+      "region": [
+        0.228125,
+        0.4046296296296296,
+        0.2942708333333333,
+        0.5814814814814815
+      ],
+      "template": "ui/stage74/g74_fanjian_empty_second_slot.png",
+      "max_distance": 0.095
+    },
+    "g74_fanjian_heart": {
+      "region": [
+        0.2635416666666667,
+        0.44166666666666665,
+        0.33177083333333335,
+        0.5601851851851852
+      ],
+      "template": "ui/stage74/official_cf23734cad454e15fecaa2fa.png",
+      "max_distance": 0.11,
+      "reference_capture": {
+        "run": "20261202_220014_8daed8",
+        "frame": "10_fanjian_suit.png"
+      }
+    },
+    "g74_fanjian_hidden": {
+      "region": [
+        0.12760416666666666,
+        0.39166666666666666,
+        0.21041666666666667,
+        0.5925925925925926
+      ],
+      "template": "ui/stage74/g74_fanjian_hidden.png",
+      "max_distance": 0.09
+    },
+    "g74_fanjian_native_title": {
+      "region": [
+        0.4635416666666667,
+        0.2574074074074074,
+        0.5354166666666667,
+        0.30833333333333335
+      ],
+      "template": "ui/stage74/official_fb658d6216e35087d97d9b0d.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261202_220014_8daed8",
+        "frame": "11_fanjian_get_jink.png"
+      }
+    },
+    "g74_fanjian_title": {
+      "region": [
+        0.46197916666666666,
+        0.2851851851851852,
+        0.5557291666666667,
+        0.3398148148148148
+      ],
+      "template": "ui/stage74/official_db77325b3bf7a146b005107f.png",
+      "max_distance": 0.08,
+      "reference_capture": {
+        "run": "20261202_220014_8daed8",
+        "frame": "10_fanjian_suit.png"
+      }
+    },
+    "g74_peach_disabled": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.15,
+        0.8898148148148148
+      ],
+      "template": "ui/stage74/g74_peach_disabled.png",
+      "max_distance": 0.08
+    },
+    "g74_peach_ready": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15,
+        0.9009259259259259
+      ],
+      "template": "ui/stage74/g74_peach_ready.png",
+      "max_distance": 0.07
+    },
+    "g74_rescue_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.625,
+        0.7203125,
+        0.6787037037037037
+      ],
+      "template": "ui/stage74/g74_rescue_cancel.png",
+      "max_distance": 0.117
+    },
+    "g74_slash_heart7_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7361111111111112,
+        0.24791666666666667,
+        0.8731481481481481
+      ],
+      "template": "ui/stage74/official_ea51021ee1bd30f09eca6f06.png",
+      "max_distance": 0.066,
+      "reference_capture": {
+        "run": "20261202_220014_8daed8",
+        "frame": "14_xiang_two_confirm.png"
+      }
+    },
+    "g74_slash_heart7_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7675925925925926,
+        0.2484375,
+        0.8935185185185185
+      ],
+      "template": "ui/stage74/official_2ab484bbb50e7e22466d87d6.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261202_220014_8daed8",
+        "frame": "12_xiang_two_slash.png"
+      }
+    },
+    "g74_tianxiang_native_cyan": {
+      "region": [
+        0.29583333333333334,
+        0.7148148148148148,
+        0.33958333333333335,
+        0.7462962962962963
+      ],
+      "cyan_text": 0.08
+    },
+    "g74_xu_dead": {
+      "region": [
+        0.31614583333333335,
+        0.05,
+        0.4046875,
+        0.3138888888888889
+      ],
+      "template": "ui/stage74/official_e7d17a282b9680ab999b6009.png",
+      "max_distance": 0.106,
+      "reference_capture": {
+        "run": "20261202_220014_8daed8",
+        "frame": "14_xiang_two_confirm.png"
+      }
+    },
+    "g74_xu_dying": {
+      "region": [
+        0.33958333333333335,
+        0.1259259259259259,
+        0.3645833333333333,
+        0.2518518518518518
+      ],
+      "template": "ui/stage74/official_af69359fe421acd970fd2342.png",
+      "max_distance": 0.092,
+      "reference_capture": {
+        "run": "20261202_220014_8daed8",
+        "frame": "09_decline_xushu.png"
+      }
+    },
+    "g74_xu_linked": {
+      "region": [
+        0.3104166666666667,
+        0.13425925925925927,
+        0.4114583333333333,
+        0.1824074074074074
+      ],
+      "template": "ui/stage74/g74_xu_linked.png",
+      "max_distance": 0.067
+    },
+    "g74_xu_name": {
+      "region": [
+        0.2942708333333333,
+        0.03148148148148148,
+        0.3151041666666667,
+        0.1537037037037037
+      ],
+      "template": "ui/stage74/g74_xu_name.png",
+      "max_distance": 0.11
+    },
+    "g74_xu_selected": {
+      "region": [
+        0.29635416666666664,
+        0.32037037037037036,
+        0.41354166666666664,
+        0.3472222222222222
+      ],
+      "selected_glow": 0.105
+    },
+    "g74_xu_unselected": {
+      "region": [
+        0.29635416666666664,
+        0.32037037037037036,
+        0.41354166666666664,
+        0.3472222222222222
+      ],
+      "unselected_glow": 0.105
+    },
+    "g74_zhuge_dying": {
+      "region": [
+        0.17864583333333334,
+        0.18425925925925926,
+        0.20416666666666666,
+        0.3194444444444444
+      ],
+      "template": "ui/stage74/official_7b14af0b61cb5bb0d3339513.png",
+      "max_distance": 0.114,
+      "reference_capture": {
+        "run": "20261202_220014_8daed8",
+        "frame": "15_decline_zhuge.png"
+      }
+    },
+    "g74_zhuge_linked": {
+      "region": [
+        0.140625,
+        0.20277777777777778,
+        0.24739583333333334,
+        0.24537037037037038
+      ],
+      "template": "ui/stage74/g74_zhuge_linked.png",
+      "max_distance": 0.067
+    },
+    "g74_zhuge_name": {
+      "region": [
+        0.1296875,
+        0.11574074074074074,
+        0.14895833333333333,
+        0.2490740740740741
+      ],
+      "template": "ui/stage74/g74_zhuge_name.png",
+      "max_distance": 0.105
+    },
+    "g74_zhuge_selected": {
+      "region": [
+        0.24739583333333334,
+        0.23333333333333334,
+        0.25885416666666666,
+        0.39351851851851855
+      ],
+      "selected_glow": 0.105
+    },
+    "g74_zhuge_unselected": {
+      "region": [
+        0.24739583333333334,
+        0.23333333333333334,
+        0.25885416666666666,
+        0.39351851851851855
+      ],
+      "unselected_glow": 0.105
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage74/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261202_220014_8daed8",
+        "frame": "09_decline_xushu.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "出牌阶段选第1张梅花10铁索连环",
+      "timeout": 17,
+      "settle": 0.13,
+      "hand_slot": {
+        "count": 4,
+        "slot": 1
+      },
+      "expect": [
+        "g74_battle_end_play",
+        "g74_chain_ten_ready",
+        "g74_zhuge_name",
+        "g74_xu_name"
+      ]
+    },
+    {
+      "label": "铁索第一个目标选左上更外侧诸葛恪",
+      "timeout": 17,
+      "settle": 0.13,
+      "tap": [
+        0.17864583333333334,
+        0.25462962962962965
+      ],
+      "expect": [
+        "g74_chain_ten_raised",
+        "g74_chain_recast_button",
+        "g74_battle_grey",
+        "g74_zhuge_name",
+        "g74_zhuge_unselected"
+      ],
+      "expect_any": [
+        [
+          "g74_chain_ten_raised_official",
+          "g74_battle_grey",
+          "g74_zhuge_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g74_chain_ten_raised_official",
+          "g74_battle_green",
+          "g74_zhuge_selected",
+          "g74_xu_unselected"
+        ],
+        [
+          "g74_battle_green",
+          "g74_zhuge_selected",
+          "g74_xu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索第二个目标选靠上方的徐庶",
+      "timeout": 17,
+      "settle": 0.13,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "g74_chain_ten_raised",
+        "g74_chain_recast_button",
+        "g74_battle_green",
+        "g74_zhuge_selected",
+        "g74_xu_name",
+        "g74_xu_unselected"
+      ],
+      "expect_any": [
+        [
+          "g74_chain_ten_raised_official",
+          "g74_battle_green",
+          "g74_zhuge_selected",
+          "g74_xu_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g74_battle_green",
+          "g74_zhuge_selected",
+          "g74_xu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对诸葛恪和徐庶均有橙边后确认铁索",
+      "timeout": 17,
+      "settle": 0.13,
+      "tap": "g74_battle_green",
+      "expect": [
+        "g74_chain_ten_raised",
+        "g74_chain_recast_button",
+        "g74_battle_green",
+        "g74_zhuge_selected",
+        "g74_xu_selected"
+      ],
+      "expect_any": [
+        [
+          "g74_battle_green",
+          "g74_zhuge_selected",
+          "g74_xu_selected"
+        ]
+      ]
+    },
+    {
+      "label": "核对两名龙方都已横置后结束出牌",
+      "timeout": 17,
+      "settle": 0.13,
+      "tap": "g74_battle_end_play",
+      "expect": [
+        "g74_battle_end_play",
+        "g74_zhuge_linked",
+        "g74_xu_linked"
+      ]
+    },
+    {
+      "label": "仅在响应万箭的画面取消出闪",
+      "timeout": 17,
+      "settle": 0.13,
+      "tap": "g74_arrows_cancel_plain",
+      "expect": [
+        "g74_arrows_cancel_plain",
+        "g74_battle_grey",
+        "g74_arrows_response_incoming",
+        "g74_peach_disabled"
+      ],
+      "skip_if": [
+        [
+          "g74_tianxiang_native_cyan",
+          "g74_arrows_tianxiang_center",
+          "g74_armor_heart2_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第一次天香选第二槽红颜转成红桃2的藤甲",
+      "timeout": 17,
+      "settle": 0.13,
+      "hand_slot": {
+        "count": 3,
+        "slot": 2
+      },
+      "expect": [
+        "g74_battle_grey",
+        "g74_tianxiang_native_cyan",
+        "g74_arrows_tianxiang_center",
+        "g74_armor_heart2_ready"
+      ]
+    },
+    {
+      "label": "第一次天香指定更左上的诸葛恪，避开徐庶",
+      "timeout": 17,
+      "settle": 0.13,
+      "tap": [
+        0.17864583333333334,
+        0.25462962962962965
+      ],
+      "expect": [
+        "g74_battle_grey",
+        "g74_tianxiang_native_cyan",
+        "g74_arrows_tianxiang_center",
+        "g74_armor_heart2_raised",
+        "g74_zhuge_name",
+        "g74_zhuge_unselected"
+      ],
+      "skip_if": [
+        [
+          "g74_battle_green",
+          "g74_tianxiang_native_cyan",
+          "g74_arrows_tianxiang_center",
+          "g74_armor_heart2_raised",
+          "g74_zhuge_selected",
+          "g74_xu_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第一次天香只在诸葛恪选中时提交藤甲",
+      "timeout": 17,
+      "settle": 0.13,
+      "tap": "g74_battle_green",
+      "expect": [
+        "g74_battle_green",
+        "g74_tianxiang_native_cyan",
+        "g74_arrows_tianxiang_center",
+        "g74_armor_heart2_raised",
+        "g74_zhuge_selected",
+        "g74_xu_unselected"
+      ]
+    },
+    {
+      "label": "徐庶濒死且小乔手中有桃时点取消，保留红桃3桃",
+      "timeout": 58,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "g74_battle_grey",
+        "guide_cancel",
+        "g74_xu_dying"
+      ],
+      "skip_if": [
+        [
+          "g74_fanjian_title",
+          "g74_fanjian_heart"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g74_rescue_cancel",
+        "g74_peach_ready"
+      ]
+    },
+    {
+      "label": "周瑜反间猜花色时点击第一枚红桃图标",
+      "timeout": 17,
+      "settle": 0.13,
+      "tap": "g74_fanjian_heart",
+      "expect": [
+        "g74_fanjian_title",
+        "g74_fanjian_heart"
+      ]
+    },
+    {
+      "label": "反间取唯一一张扣牌，得到方块J闪并触发天香",
+      "timeout": 17,
+      "settle": 0.13,
+      "tap": [
+        0.17447916666666666,
+        0.4564814814814815
+      ],
+      "expect": [
+        "g74_fanjian_native_title",
+        "g74_fanjian_card_present"
+      ],
+      "skip_if": [
+        [
+          "g74_diamond_jack_jink_in_hand",
+          "g74_tianxiang_native_cyan",
+          "g74_slash_heart7_ready",
+          "g74_fanjian_closed"
+        ],
+        [
+          "g74_tianxiang_native_cyan",
+          "g74_slash_heart7_ready",
+          "g74_diamond_jack_jink_in_hand",
+          "g74_xu_dead",
+          "g74_battle_grey",
+          "g74_fanjian_closed"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g74_fanjian_title",
+        "g74_fanjian_hidden",
+        "g74_fanjian_empty_second_slot"
+      ]
+    },
+    {
+      "label": "第二次天香选择第二槽红颜转出的红桃7杀",
+      "timeout": 17,
+      "settle": 0.13,
+      "hand_slot": {
+        "count": 3,
+        "slot": 2
+      },
+      "expect": [
+        "g74_tianxiang_native_cyan",
+        "g74_slash_heart7_ready",
+        "g74_diamond_jack_jink_in_hand",
+        "g74_xu_dead",
+        "g74_battle_grey",
+        "g74_fanjian_closed"
+      ]
+    },
+    {
+      "label": "第二次天香指定诸葛恪",
+      "timeout": 17,
+      "settle": 0.13,
+      "tap": [
+        0.17864583333333334,
+        0.25462962962962965
+      ],
+      "expect": [
+        "g74_battle_grey",
+        "g74_tianxiang_native_cyan",
+        "g74_slash_heart7_raised",
+        "g74_zhuge_unselected",
+        "g74_zhuge_name",
+        "g74_xu_dead",
+        "g74_fanjian_closed"
+      ],
+      "skip_if": [
+        [
+          "g74_battle_green",
+          "g74_tianxiang_native_cyan",
+          "g74_slash_heart7_raised",
+          "g74_zhuge_selected",
+          "g74_xu_dead"
+        ],
+        [
+          "g74_battle_green",
+          "g74_tianxiang_native_cyan",
+          "g74_slash_heart7_raised",
+          "g74_zhuge_selected",
+          "g74_xu_dead",
+          "g74_fanjian_closed"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "仅当诸葛恪选中且红桃7杀抬起时提交第二次天香",
+      "timeout": 17,
+      "settle": 0.13,
+      "tap": "g74_battle_green",
+      "expect": [
+        "g74_battle_green",
+        "g74_tianxiang_native_cyan",
+        "g74_slash_heart7_raised",
+        "g74_zhuge_selected",
+        "g74_xu_dead",
+        "g74_fanjian_closed"
+      ]
+    },
+    {
+      "label": "诸葛恪濒死、徐庶已阵亡时取消救援",
+      "timeout": 58,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "g74_battle_grey",
+        "guide_cancel",
+        "g74_zhuge_dying"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true,
+      "auxiliary": [
+        "g74_rescue_cancel",
+        "g74_xu_dead",
+        "g74_peach_ready"
+      ]
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

@@ -1,0 +1,667 @@
+{
+  "stage": 543,
+  "title": "鲠言溃敌",
+  "source": "https://www.bilibili.com/video/BV1HU1TzXEgT/?p=1",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g543_barbarian_on_table": {
+      "region": [
+        0.4661458333333333,
+        0.40370370370370373,
+        0.5385416666666667,
+        0.47685185185185186
+      ],
+      "template": "ui/stage543/g543_barbarian_on_table.png",
+      "max_distance": 0.085
+    },
+    "g543_beishui_target_prompt": {
+      "region": [
+        0.23072916666666668,
+        0.7138888888888889,
+        0.775,
+        0.75
+      ],
+      "template": "ui/stage543/g543_beishui_target_prompt.png",
+      "max_distance": 0.11
+    },
+    "g543_club7_barbarian_raised": {
+      "region": [
+        0.271875,
+        0.7416666666666667,
+        0.359375,
+        0.8203703703703704
+      ],
+      "template": "ui/stage543/g543_club7_barbarian_raised.png",
+      "max_distance": 0.07
+    },
+    "g543_club7_barbarian_ready": {
+      "region": [
+        0.26979166666666665,
+        0.7638888888888888,
+        0.3640625,
+        0.8324074074074074
+      ],
+      "template": "ui/stage543/g543_club7_barbarian_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g543_clubq_wuxie_ganggeng_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7416666666666667,
+        0.1625,
+        0.8203703703703704
+      ],
+      "template": "ui/stage543/g543_clubq_wuxie_ganggeng_raised.png",
+      "max_distance": 0.058
+    },
+    "g543_clubq_wuxie_ganggeng_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7583333333333333,
+        0.1625,
+        0.8379629629629629
+      ],
+      "template": "ui/stage543/g543_clubq_wuxie_ganggeng_ready.png",
+      "max_distance": 0.058
+    },
+    "g543_diamond2_jink_ganggeng_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7416666666666667,
+        0.2609375,
+        0.8203703703703704
+      ],
+      "template": "ui/stage543/g543_diamond2_jink_ganggeng_raised.png",
+      "max_distance": 0.058
+    },
+    "g543_diamond2_jink_ganggeng_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7583333333333333,
+        0.2609375,
+        0.8379629629629629
+      ],
+      "template": "ui/stage543/g543_diamond2_jink_ganggeng_ready.png",
+      "max_distance": 0.058
+    },
+    "g543_diamond6_slash_on_table": {
+      "region": [
+        0.4661458333333333,
+        0.40370370370370373,
+        0.5385416666666667,
+        0.47685185185185186
+      ],
+      "template": "ui/stage543/g543_diamond6_slash_on_table.png",
+      "max_distance": 0.085
+    },
+    "g543_diamond6_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7416666666666667,
+        0.1625,
+        0.8203703703703704
+      ],
+      "template": "ui/stage543/g543_diamond6_slash_raised.png",
+      "max_distance": 0.058
+    },
+    "g543_diamond6_slash_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7583333333333333,
+        0.1625,
+        0.8379629629629629
+      ],
+      "template": "ui/stage543/g543_diamond6_slash_ready.png",
+      "max_distance": 0.058
+    },
+    "g543_diamond9_wine_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7416666666666667,
+        0.1625,
+        0.8203703703703704
+      ],
+      "template": "ui/stage543/g543_diamond9_wine_raised.png",
+      "max_distance": 0.058
+    },
+    "g543_diamond9_wine_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7583333333333333,
+        0.1625,
+        0.8379629629629629
+      ],
+      "template": "ui/stage543/g543_diamond9_wine_ready.png",
+      "max_distance": 0.058
+    },
+    "g543_diamond_a_duel_on_table": {
+      "region": [
+        0.4661458333333333,
+        0.40370370370370373,
+        0.5385416666666667,
+        0.47685185185185186
+      ],
+      "template": "ui/stage543/g543_diamond_a_duel_on_table.png",
+      "max_distance": 0.085
+    },
+    "g543_diamond_a_duel_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7416666666666667,
+        0.1625,
+        0.8203703703703704
+      ],
+      "template": "ui/stage543/g543_diamond_a_duel_raised.png",
+      "max_distance": 0.058
+    },
+    "g543_diamond_a_duel_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7583333333333333,
+        0.1625,
+        0.8379629629629629
+      ],
+      "template": "ui/stage543/g543_diamond_a_duel_ready.png",
+      "max_distance": 0.058
+    },
+    "g543_duel_kept_in_third_slot": {
+      "region": [
+        0.271875,
+        0.7583333333333333,
+        0.359375,
+        0.8379629629629629
+      ],
+      "template": "ui/stage543/g543_duel_kept_in_third_slot.png",
+      "max_distance": 0.058
+    },
+    "g543_first_sijian_beishui_option": {
+      "region": [
+        0.6333333333333333,
+        0.6157407407407407,
+        0.771875,
+        0.687962962962963
+      ],
+      "template": "ui/stage543/g543_first_sijian_beishui_option.png",
+      "max_distance": 0.1
+    },
+    "g543_ganggeng_asks_two_cards": {
+      "region": [
+        0.26458333333333334,
+        0.7138888888888889,
+        0.7296875,
+        0.75
+      ],
+      "template": "ui/stage543/g543_ganggeng_asks_two_cards.png",
+      "max_distance": 0.11
+    },
+    "g543_ganggeng_skill_available": {
+      "region": [
+        0.7729166666666667,
+        0.8444444444444444,
+        0.8473958333333333,
+        0.9018518518518519
+      ],
+      "template": "ui/stage543/g543_ganggeng_skill_available.png",
+      "max_distance": 0.11
+    },
+    "g543_gangyan_kuidi_victory": {
+      "region": [
+        0.41354166666666664,
+        0.21388888888888888,
+        0.59375,
+        0.4101851851851852
+      ],
+      "template": "ui/stage543/g543_gangyan_kuidi_victory.png",
+      "max_distance": 0.115
+    },
+    "g543_second_sijian_draw_current_player": {
+      "region": [
+        0.36770833333333336,
+        0.6175925925925926,
+        0.59375,
+        0.6861111111111111
+      ],
+      "template": "ui/stage543/g543_second_sijian_draw_current_player.png",
+      "max_distance": 0.1
+    },
+    "g543_sijian_four_choices_prompt": {
+      "region": [
+        0.27760416666666665,
+        0.7138888888888889,
+        0.7114583333333333,
+        0.75
+      ],
+      "template": "ui/stage543/g543_sijian_four_choices_prompt.png",
+      "max_distance": 0.11
+    },
+    "g543_wuxie_ignore_visible": {
+      "region": [
+        0.209375,
+        0.6259259259259259,
+        0.303125,
+        0.6898148148148148
+      ],
+      "template": "ui/stage543/g543_wuxie_ignore_visible.png",
+      "max_distance": 0.1
+    },
+    "g543_wuxie_request_for_barb": {
+      "region": [
+        0.23333333333333334,
+        0.7138888888888889,
+        0.7609375,
+        0.75
+      ],
+      "template": "ui/stage543/g543_wuxie_request_for_barb.png",
+      "max_distance": 0.11
+    },
+    "g543_zhugezhan_barbarian_selected": {
+      "region": [
+        0.5442708333333334,
+        0.25833333333333336,
+        0.5744791666666667,
+        0.34629629629629627
+      ],
+      "template": "ui/stage543/g543_zhugezhan_barbarian_selected.png",
+      "max_distance": 0.088
+    },
+    "g543_zhugezhan_defeated": {
+      "region": [
+        0.47239583333333335,
+        0.06666666666666667,
+        0.5385416666666667,
+        0.2972222222222222
+      ],
+      "template": "ui/stage543/g543_zhugezhan_defeated.png",
+      "max_distance": 0.11
+    },
+    "g543_zhugezhan_duel_selected": {
+      "region": [
+        0.5442708333333334,
+        0.25833333333333336,
+        0.5744791666666667,
+        0.34629629629629627
+      ],
+      "template": "ui/stage543/g543_zhugezhan_duel_selected.png",
+      "max_distance": 0.088
+    },
+    "g543_zhugezhan_ganggeng_selected": {
+      "region": [
+        0.5442708333333334,
+        0.25833333333333336,
+        0.5744791666666667,
+        0.34629629629629627
+      ],
+      "template": "ui/stage543/g543_zhugezhan_ganggeng_selected.png",
+      "max_distance": 0.088
+    },
+    "g543_zhugezhan_needs_two_peaches": {
+      "region": [
+        0.353125,
+        0.7138888888888889,
+        0.6609375,
+        0.75
+      ],
+      "template": "ui/stage543/g543_zhugezhan_needs_two_peaches.png",
+      "max_distance": 0.11
+    },
+    "g543_zhugezhan_rescue_mark": {
+      "region": [
+        0.484375,
+        0.10925925925925926,
+        0.5192708333333333,
+        0.18333333333333332
+      ],
+      "template": "ui/stage543/g543_zhugezhan_rescue_mark.png",
+      "max_distance": 0.13
+    },
+    "g543_zhugezhan_sijian_selected": {
+      "region": [
+        0.5442708333333334,
+        0.25833333333333336,
+        0.5744791666666667,
+        0.34629629629629627
+      ],
+      "template": "ui/stage543/g543_zhugezhan_sijian_selected.png",
+      "max_distance": 0.088
+    },
+    "g543_zhugezhan_wine_slash_selected": {
+      "region": [
+        0.5442708333333334,
+        0.25833333333333336,
+        0.5744791666666667,
+        0.34629629629629627
+      ],
+      "template": "ui/stage543/g543_zhugezhan_wine_slash_selected.png",
+      "max_distance": 0.088
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "sijian_choice_368": {
+      "region": [
+        0.15833333333333333,
+        0.6203703703703703,
+        0.225,
+        0.6768518518518518
+      ],
+      "green_button": 0.23
+    },
+    "sijian_choice_911": {
+      "region": [
+        0.44114583333333335,
+        0.6203703703703703,
+        0.5078125,
+        0.6768518518518518
+      ],
+      "green_button": 0.23
+    },
+    "sijian_choice_1342": {
+      "region": [
+        0.665625,
+        0.6203703703703703,
+        0.7322916666666667,
+        0.6768518518518518
+      ],
+      "green_button": 0.23
+    },
+    "sijian_choice_1682": {
+      "region": [
+        0.8427083333333333,
+        0.6203703703703703,
+        0.909375,
+        0.6768518518518518
+      ],
+      "green_button": 0.23
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选第三槽梅花7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g543_club7_barbarian_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g543_club7_barbarian_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g543_club7_barbarian_ready"
+        ]
+      ]
+    },
+    {
+      "label": "核对诸葛瞻为结算目标，确定南蛮",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g543_club7_barbarian_raised",
+        "g543_zhugezhan_barbarian_selected"
+      ]
+    },
+    {
+      "label": "询问无懈南蛮时点取消，保留无懈作刚鲠",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g543_wuxie_request_for_barb",
+        "g543_wuxie_ignore_visible",
+        "g543_barbarian_on_table"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g543_ganggeng_skill_available",
+          "g543_barbarian_on_table"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g543_ganggeng_asks_two_cards",
+          "g543_diamond2_jink_ganggeng_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "南蛮结算后点右下刚鲠",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g543_ganggeng_skill_available",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g543_ganggeng_skill_available",
+        "g543_barbarian_on_table"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g543_ganggeng_asks_two_cards",
+          "g543_diamond2_jink_ganggeng_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "刚鲠先选第二槽方块2闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g543_diamond2_jink_ganggeng_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g543_ganggeng_asks_two_cards",
+        "g543_diamond2_jink_ganggeng_ready"
+      ]
+    },
+    {
+      "label": "刚鲠再选第一槽梅花Q无懈可击",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g543_clubq_wuxie_ganggeng_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g543_ganggeng_asks_two_cards",
+        "g543_diamond2_jink_ganggeng_raised",
+        "g543_clubq_wuxie_ganggeng_ready"
+      ]
+    },
+    {
+      "label": "核对两张牌、保留决斗以及正上诸葛瞻亮框后确认刚鲠",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g543_ganggeng_asks_two_cards",
+        "g543_diamond2_jink_ganggeng_raised",
+        "g543_clubq_wuxie_ganggeng_raised",
+        "g543_zhugezhan_ganggeng_selected",
+        "g543_duel_kept_in_third_slot"
+      ]
+    },
+    {
+      "label": "选择剩余的方块A决斗",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g543_diamond_a_duel_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g543_diamond_a_duel_ready"
+      ]
+    },
+    {
+      "label": "确定对诸葛瞻使用决斗",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g543_diamond_a_duel_raised",
+        "g543_zhugezhan_duel_selected"
+      ]
+    },
+    {
+      "skill": "死谏",
+      "option": "背水",
+      "auxiliary": [
+        "g543_sijian_four_choices_prompt",
+        "g543_diamond_a_duel_on_table",
+        "g543_first_sijian_beishui_option"
+      ]
+    },
+    {
+      "label": "核对诸葛瞻已被自动选中，确定死谏",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g543_beishui_target_prompt",
+        "g543_zhugezhan_sijian_selected",
+        "g543_diamond_a_duel_on_table"
+      ]
+    },
+    {
+      "label": "等对方无懈及弃闪后，选首槽方块9酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g543_diamond9_wine_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g543_diamond9_wine_ready"
+      ]
+    },
+    {
+      "label": "确定饮方块9酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g543_diamond9_wine_raised"
+      ]
+    },
+    {
+      "label": "选饮酒后手中唯一的方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g543_diamond6_slash_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g543_diamond6_slash_ready"
+      ]
+    },
+    {
+      "label": "核对诸葛瞻亮框后确定酒杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g543_diamond6_slash_raised",
+        "g543_zhugezhan_wine_slash_selected"
+      ]
+    },
+    {
+      "skill": "死谏",
+      "option": "当前回合角色摸牌",
+      "auxiliary": [
+        "g543_sijian_four_choices_prompt",
+        "g543_diamond6_slash_on_table",
+        "g543_second_sijian_draw_current_player"
+      ]
+    },
+    {
+      "label": "取消诸葛瞻需要2个桃的终局救援",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g543_zhugezhan_rescue_mark",
+        "g543_zhugezhan_needs_two_peaches"
+      ],
+      "skip_if": [
+        [
+          "g543_zhugezhan_defeated"
+        ],
+        [
+          "g543_gangyan_kuidi_victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

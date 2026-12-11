@@ -1,0 +1,808 @@
+{
+  "stage": 264,
+  "title": "百骑劫营",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=64",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g264_ancient_blade_equipped": {
+      "region": [
+        0.8911458333333333,
+        0.8824074074074074,
+        0.9817708333333334,
+        0.9194444444444444
+      ],
+      "template": "ui/stage264/g264_ancient_blade_equipped.png",
+      "max_distance": 0.09
+    },
+    "g264_caopi_defeat_stamp": {
+      "region": [
+        0.6375,
+        0.06018518518518518,
+        0.7151041666666667,
+        0.2972222222222222
+      ],
+      "template": "ui/stage264/g264_caopi_defeat_stamp.png",
+      "max_distance": 0.079
+    },
+    "g264_caopi_no_cards": {
+      "region": [
+        0.6083333333333333,
+        0.28888888888888886,
+        0.6286458333333333,
+        0.3333333333333333
+      ],
+      "template": "ui/stage264/g264_caopi_no_cards.png",
+      "max_distance": 0.077
+    },
+    "g264_caopi_rescue": {
+      "region": [
+        0.3609375,
+        0.7138888888888889,
+        0.5510416666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage264/g264_caopi_rescue.png",
+      "max_distance": 0.071
+    },
+    "g264_caopi_tengjia": {
+      "region": [
+        0.6333333333333333,
+        0.2657407407407407,
+        0.7213541666666666,
+        0.2972222222222222
+      ],
+      "template": "ui/stage264/g264_caopi_tengjia.png",
+      "max_distance": 0.088
+    },
+    "g264_club5_thunder_next_to_blade": {
+      "region": [
+        0.18125,
+        0.7574074074074074,
+        0.27239583333333334,
+        0.8361111111111111
+      ],
+      "template": "ui/stage264/g264_club5_thunder_next_to_blade.png",
+      "max_distance": 0.07
+    },
+    "g264_diamond4_fire_slash": {
+      "region": [
+        0.1796875,
+        0.7555555555555555,
+        0.27239583333333334,
+        0.8462962962962963
+      ],
+      "template": "ui/stage264/g264_diamond4_fire_slash.png",
+      "max_distance": 0.066
+    },
+    "g264_incoming_club3_slash": {
+      "region": [
+        0.46041666666666664,
+        0.4009259259259259,
+        0.48541666666666666,
+        0.4527777777777778
+      ],
+      "template": "ui/stage264/g264_incoming_club3_slash.png",
+      "max_distance": 0.027
+    },
+    "g264_incoming_spade2_slash": {
+      "region": [
+        0.46041666666666664,
+        0.4009259259259259,
+        0.48541666666666666,
+        0.4527777777777778
+      ],
+      "template": "ui/stage264/g264_incoming_spade2_slash.png",
+      "max_distance": 0.027
+    },
+    "g264_jieying_camp_target": {
+      "region": [
+        0.2890625,
+        0.7111111111111111,
+        0.5421875,
+        0.75
+      ],
+      "template": "ui/stage264/g264_jieying_camp_target.png",
+      "max_distance": 0.067
+    },
+    "g264_poxi_blade_card": {
+      "region": [
+        0.5088541666666667,
+        0.1925925925925926,
+        0.590625,
+        0.39351851851851855
+      ],
+      "template": "ui/stage264/g264_poxi_blade_card.png",
+      "max_distance": 0.075
+    },
+    "g264_poxi_blade_marked": {
+      "region": [
+        0.4953125,
+        0.16666666666666666,
+        0.590625,
+        0.1824074074074074
+      ],
+      "template": "ui/stage264/g264_poxi_blade_marked.png",
+      "max_distance": 0.076
+    },
+    "g264_poxi_blade_unmarked": {
+      "region": [
+        0.4953125,
+        0.16666666666666666,
+        0.590625,
+        0.1824074074074074
+      ],
+      "template": "ui/stage264/g264_poxi_blade_unmarked.png",
+      "max_distance": 0.068
+    },
+    "g264_poxi_card_panel": {
+      "region": [
+        0.4588541666666667,
+        0.09074074074074075,
+        0.55,
+        0.14814814814814814
+      ],
+      "template": "ui/stage264/g264_poxi_card_panel.png",
+      "max_distance": 0.07
+    },
+    "g264_poxi_choose_target": {
+      "region": [
+        0.196875,
+        0.7111111111111111,
+        0.43697916666666664,
+        0.7444444444444445
+      ],
+      "template": "ui/stage264/g264_poxi_choose_target.png",
+      "max_distance": 0.076
+    },
+    "g264_poxi_choose_target_live0614f": {
+      "region": [
+        0.16979166666666667,
+        0.7157407407407408,
+        0.8328125,
+        0.7462962962962963
+      ],
+      "template": "ui/stage264/g264_poxi_choose_target_live0614f.png",
+      "max_distance": 0.084
+    },
+    "g264_poxi_dilu_card": {
+      "region": [
+        0.403125,
+        0.43703703703703706,
+        0.48541666666666666,
+        0.637962962962963
+      ],
+      "template": "ui/stage264/g264_poxi_dilu_card.png",
+      "max_distance": 0.075
+    },
+    "g264_poxi_dilu_marked": {
+      "region": [
+        0.39010416666666664,
+        0.4111111111111111,
+        0.48541666666666666,
+        0.42685185185185187
+      ],
+      "template": "ui/stage264/g264_poxi_dilu_marked.png",
+      "max_distance": 0.126
+    },
+    "g264_poxi_dilu_unmarked": {
+      "region": [
+        0.39010416666666664,
+        0.4111111111111111,
+        0.48541666666666666,
+        0.42685185185185187
+      ],
+      "template": "ui/stage264/g264_poxi_dilu_unmarked.png",
+      "max_distance": 0.068
+    },
+    "g264_poxi_fan_card": {
+      "region": [
+        0.30052083333333335,
+        0.43703703703703706,
+        0.3828125,
+        0.637962962962963
+      ],
+      "template": "ui/stage264/g264_poxi_fan_card.png",
+      "max_distance": 0.075
+    },
+    "g264_poxi_fan_marked": {
+      "region": [
+        0.2875,
+        0.4111111111111111,
+        0.3828125,
+        0.42685185185185187
+      ],
+      "template": "ui/stage264/g264_poxi_fan_marked.png",
+      "max_distance": 0.076
+    },
+    "g264_poxi_fan_unmarked": {
+      "region": [
+        0.2875,
+        0.4111111111111111,
+        0.3828125,
+        0.42685185185185187
+      ],
+      "template": "ui/stage264/g264_poxi_fan_unmarked.png",
+      "max_distance": 0.068
+    },
+    "g264_poxi_panel_confirm": {
+      "region": [
+        0.32395833333333335,
+        0.7111111111111111,
+        0.4354166666666667,
+        0.7314814814814815
+      ],
+      "template": "ui/stage264/g264_poxi_panel_confirm.png",
+      "max_distance": 0.043
+    },
+    "g264_poxi_peach_card": {
+      "region": [
+        0.4046875,
+        0.1925925925925926,
+        0.4869791666666667,
+        0.39351851851851855
+      ],
+      "template": "ui/stage264/g264_poxi_peach_card.png",
+      "max_distance": 0.075
+    },
+    "g264_poxi_peach_marked": {
+      "region": [
+        0.39166666666666666,
+        0.16666666666666666,
+        0.4869791666666667,
+        0.1824074074074074
+      ],
+      "template": "ui/stage264/g264_poxi_peach_marked.png",
+      "max_distance": 0.076
+    },
+    "g264_poxi_peach_unmarked": {
+      "region": [
+        0.39166666666666666,
+        0.16666666666666666,
+        0.4869791666666667,
+        0.1824074074074074
+      ],
+      "template": "ui/stage264/g264_poxi_peach_unmarked.png",
+      "max_distance": 0.068
+    },
+    "g264_poxi_skill": {
+      "region": [
+        0.7630208333333334,
+        0.8296296296296296,
+        0.8494791666666667,
+        0.8972222222222223
+      ],
+      "template": "ui/stage264/g264_poxi_skill_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g264_quancong_no_cards": {
+      "region": [
+        0.049479166666666664,
+        0.48703703703703705,
+        0.08020833333333334,
+        0.5231481481481481
+      ],
+      "template": "ui/stage264/g264_quancong_no_cards.png",
+      "max_distance": 0.079
+    },
+    "g264_spade7_slash": {
+      "region": [
+        0.1796875,
+        0.7555555555555555,
+        0.27239583333333334,
+        0.8462962962962963
+      ],
+      "template": "ui/stage264/g264_spade7_slash.png",
+      "max_distance": 0.063
+    },
+    "g264_spade_a_ancient_blade": {
+      "region": [
+        0.07708333333333334,
+        0.7555555555555555,
+        0.17239583333333333,
+        0.8462962962962963
+      ],
+      "template": "ui/stage264/g264_spade_a_ancient_blade.png",
+      "max_distance": 0.065
+    },
+    "g264_victory": {
+      "region": [
+        0.34322916666666664,
+        0.16111111111111112,
+        0.6536458333333334,
+        0.4324074074074074
+      ],
+      "template": "ui/stage264/g264_victory.png",
+      "max_distance": 0.092
+    },
+    "g264_zhugedan_defeated": {
+      "region": [
+        0.43697916666666664,
+        0.07592592592592592,
+        0.5203125,
+        0.30462962962962964
+      ],
+      "template": "ui/stage264/g264_zhugedan_defeated.png",
+      "max_distance": 0.085
+    },
+    "g264_zhugedan_left_upper_live0614f": {
+      "region": [
+        0.409375,
+        0.028703703703703703,
+        0.5453125,
+        0.33055555555555555
+      ],
+      "template": "ui/stage264/g264_zhugedan_left_upper_live0614f.png",
+      "max_distance": 0.084
+    },
+    "g264_zhugedan_rescue": {
+      "region": [
+        0.3489583333333333,
+        0.7138888888888889,
+        0.5557291666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage264/g264_zhugedan_rescue.png",
+      "max_distance": 0.069
+    },
+    "g264_zhugedan_selected": {
+      "region": [
+        0.4192708333333333,
+        0.32314814814814813,
+        0.5348958333333333,
+        0.3537037037037037
+      ],
+      "selected_glow": 0.084
+    },
+    "g264_zhugedan_uses_slash": {
+      "region": [
+        0.334375,
+        0.7138888888888889,
+        0.5510416666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage264/g264_zhugedan_uses_slash.png",
+      "max_distance": 0.072
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g264_native_poxi_reference": {
+      "region": [
+        0.465625,
+        0.09814814814814815,
+        0.5359375,
+        0.1425925925925926
+      ],
+      "template": "ui/stage264/official_poxi_title.png",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "20261203_210936_5707dc",
+        "frame": "stage_264_last.png"
+      }
+    },
+    "g264_native_1_4_ready": {
+      "hand_slot_ready": {
+        "count": 4,
+        "slot": 1
+      }
+    },
+    "g264_native_2_3_ready": {
+      "hand_slot_ready": {
+        "count": 3,
+        "slot": 2
+      }
+    },
+    "g264_native_2_2_ready": {
+      "hand_slot_ready": {
+        "count": 2,
+        "slot": 2
+      }
+    },
+    "g264_native_poxi_countdown": {
+      "countdown_layout": "card_picker_confirm"
+    },
+    "g264_native_poxi_green": {
+      "region": [
+        0.328125,
+        0.7194444444444444,
+        0.4322916666666667,
+        0.7657407407407407
+      ],
+      "green_button": 0.25
+    },
+    "g264_native_poxi_self_3_selected": {
+      "region": [
+        0.41041666666666665,
+        0.4148148148148148,
+        0.475,
+        0.42592592592592593
+      ],
+      "selected_glow": 0.1
+    },
+    "g264_native_poxi_self_3_available": {
+      "region": [
+        0.41041666666666665,
+        0.4148148148148148,
+        0.475,
+        0.42592592592592593
+      ],
+      "unselected_glow": 0.1
+    },
+    "g264_native_poxi_self_2_selected": {
+      "region": [
+        0.30833333333333335,
+        0.4148148148148148,
+        0.3729166666666667,
+        0.42592592592592593
+      ],
+      "selected_glow": 0.1
+    },
+    "g264_native_poxi_self_2_available": {
+      "region": [
+        0.30833333333333335,
+        0.4148148148148148,
+        0.3729166666666667,
+        0.42592592592592593
+      ],
+      "unselected_glow": 0.1
+    },
+    "g264_native_poxi_opponent_4_selected": {
+      "region": [
+        0.5125,
+        0.17222222222222222,
+        0.5770833333333333,
+        0.18333333333333332
+      ],
+      "selected_glow": 0.1
+    },
+    "g264_native_poxi_opponent_4_available": {
+      "region": [
+        0.5125,
+        0.17222222222222222,
+        0.5770833333333333,
+        0.18333333333333332
+      ],
+      "unselected_glow": 0.1
+    },
+    "g264_native_poxi_opponent_3_selected": {
+      "region": [
+        0.41041666666666665,
+        0.17222222222222222,
+        0.475,
+        0.18333333333333332
+      ],
+      "selected_glow": 0.1
+    },
+    "g264_native_poxi_opponent_3_available": {
+      "region": [
+        0.41041666666666665,
+        0.17222222222222222,
+        0.475,
+        0.18333333333333332
+      ],
+      "unselected_glow": 0.1
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "发动右下魄袭",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g264_poxi_skill",
+      "expect": [
+        "g264_poxi_skill",
+        "battle_idle",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "魄袭指向左上的诸葛诞",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.475,
+        0.17222222222222222
+      ],
+      "expect": [
+        "g264_poxi_choose_target",
+        "battle_disabled_confirm"
+      ],
+      "expect_any": [
+        [
+          "g264_poxi_choose_target_live0614f",
+          "battle_disabled_confirm",
+          "g264_zhugedan_left_upper_live0614f"
+        ]
+      ],
+      "skip_if": [
+        "g264_poxi_choose_target",
+        "g264_zhugedan_selected",
+        "battle_active_confirm"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对诸葛诞发动魄袭",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g264_poxi_choose_target",
+        "g264_zhugedan_selected"
+      ]
+    },
+    {
+      "skill": "魄袭",
+      "picks": [
+        {
+          "row": "self",
+          "slot": 3,
+          "card": "梅花5的卢"
+        },
+        {
+          "row": "self",
+          "slot": 2,
+          "card": "方块A朱雀羽扇"
+        },
+        {
+          "row": "opponent",
+          "slot": 4,
+          "card": "黑桃5青龙偃月刀"
+        },
+        {
+          "row": "opponent",
+          "slot": 3,
+          "card": "红桃3桃"
+        }
+      ],
+      "auxiliary": [
+        "g264_native_poxi_reference"
+      ]
+    },
+    {
+      "label": "1/4 黑桃A古锭刀向上拖装备",
+      "timeout": 20,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.19010416666666666,
+          0.5601851851851852
+        ],
+        "milliseconds": 300,
+        "hand_slot": {
+          "count": 4,
+          "slot": 1
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g264_native_1_4_ready"
+      ],
+      "auxiliary": [
+        "g264_spade_a_ancient_blade",
+        "g264_club5_thunder_next_to_blade"
+      ]
+    },
+    {
+      "label": "2/3 黑桃7杀拖向全琮，触发邀名",
+      "timeout": 20,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.1140625,
+          0.3592592592592593
+        ],
+        "milliseconds": 300,
+        "hand_slot": {
+          "count": 3,
+          "slot": 2
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g264_native_2_3_ready"
+      ],
+      "auxiliary": [
+        "g264_spade7_slash",
+        "g264_quancong_no_cards",
+        "g264_ancient_blade_equipped"
+      ]
+    },
+    {
+      "label": "2/2 方块4火杀拖向右上空手曹丕",
+      "timeout": 20,
+      "settle": 0,
+      "swipe": {
+        "end": [
+          0.6682291666666667,
+          0.16666666666666666
+        ],
+        "milliseconds": 300,
+        "hand_slot": {
+          "count": 2,
+          "slot": 2
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g264_native_2_2_ready"
+      ],
+      "auxiliary": [
+        "g264_diamond4_fire_slash",
+        "g264_caopi_no_cards",
+        "g264_caopi_tengjia",
+        "g264_ancient_blade_equipped"
+      ]
+    },
+    {
+      "label": "取消曹丕求桃，等待功獒结束",
+      "timeout": 32,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g264_caopi_rescue",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        "g264_caopi_defeat_stamp"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对曹丕阵亡后结束出牌",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_idle",
+        "g264_caopi_defeat_stamp",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "将营指定左上诸葛诞",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.475,
+        0.17222222222222222
+      ],
+      "expect": [
+        "g264_jieying_camp_target",
+        "battle_disabled_confirm",
+        "g264_caopi_defeat_stamp"
+      ],
+      "skip_if": [
+        "g264_jieying_camp_target",
+        "g264_zhugedan_selected",
+        "battle_active_confirm"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认给诸葛诞营，等待他用杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g264_jieying_camp_target",
+        "g264_zhugedan_selected",
+        "g264_caopi_defeat_stamp"
+      ]
+    },
+    {
+      "label": "第一刀梅花3杀，取消出闪",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g264_zhugedan_uses_slash",
+        "g264_incoming_club3_slash",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "第二刀黑桃2杀，取消出闪，等劫营交回手牌",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g264_zhugedan_uses_slash",
+        "g264_incoming_spade2_slash",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "等全琮击倒诸葛诞后取消求桃",
+      "timeout": 52,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g264_zhugedan_rescue",
+        "battle_disabled_confirm",
+        "g264_caopi_defeat_stamp"
+      ],
+      "skip_if": [
+        [
+          "g264_zhugedan_defeated",
+          "g264_caopi_defeat_stamp"
+        ],
+        [
+          "g264_victory"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

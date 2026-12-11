@@ -1,0 +1,1831 @@
+{
+  "stage": 93,
+  "title": "威震河北",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1FVXsBKEPs/?p=3",
+  "locators": {
+    "g93_05_red_slash_duel_pick_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g93_11_red_5jink_duel_pick_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g93_20_red6_duel_pick_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 6,
+        "count": 6
+      }
+    },
+    "g93_24_red7jink_duel_pick_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 5,
+        "count": 5
+      }
+    },
+    "g93_28_red6jink_duel_pick_hand_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g93_black_duel_lifting": {
+      "region": [
+        0.2713541666666667,
+        0.7481481481481481,
+        0.3416666666666667,
+        0.8055555555555556
+      ],
+      "template": "ui/stage93/g93_black_duel_lifting.png",
+      "max_distance": 0.072
+    },
+    "g93_black_duel_lifting_rank": {
+      "region": [
+        0.2708333333333333,
+        0.7518518518518519,
+        0.28802083333333334,
+        0.8009259259259259
+      ],
+      "template": "ui/stage93/g93_black_duel_lifting_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_black_duel_raised": {
+      "region": [
+        0.2713541666666667,
+        0.7481481481481481,
+        0.3416666666666667,
+        0.8055555555555556
+      ],
+      "template": "ui/stage93/g93_black_duel_raised.png",
+      "max_distance": 0.072
+    },
+    "g93_black_duel_raised_rank": {
+      "region": [
+        0.2708333333333333,
+        0.7518518518518519,
+        0.28802083333333334,
+        0.8009259259259259
+      ],
+      "template": "ui/stage93/g93_black_duel_raised_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_black_duel_ready": {
+      "region": [
+        0.2713541666666667,
+        0.7657407407407407,
+        0.3416666666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_black_duel_ready.png",
+      "max_distance": 0.072
+    },
+    "g93_black_duel_ready_rank": {
+      "region": [
+        0.2708333333333333,
+        0.7694444444444445,
+        0.28802083333333334,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_black_duel_ready_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_black_duel_target_selected": {
+      "region": [
+        0.6036458333333333,
+        0.31666666666666665,
+        0.6838541666666667,
+        0.3472222222222222
+      ],
+      "template": "ui/stage93/g93_black_duel_target_selected.png",
+      "max_distance": 0.08
+    },
+    "g93_four_after_prior_duel": {
+      "region": [
+        0.8098958333333334,
+        0.9537037037037037,
+        0.8479166666666667,
+        0.9916666666666667
+      ],
+      "template": "ui/stage93/g93_four_after_prior_duel.png",
+      "max_distance": 0.079
+    },
+    "g93_gongsun_fallen": {
+      "region": [
+        0.6151041666666667,
+        0.06296296296296296,
+        0.6802083333333333,
+        0.26666666666666666
+      ],
+      "template": "ui/stage93/g93_gongsun_fallen.png",
+      "max_distance": 0.09
+    },
+    "g93_gongsun_orange": {
+      "region": [
+        0.6067708333333334,
+        0.32407407407407407,
+        0.6901041666666666,
+        0.35185185185185186
+      ],
+      "selected_glow": 0.06
+    },
+    "g93_gongsun_seat": {
+      "region": [
+        0.5901041666666667,
+        0.04537037037037037,
+        0.6114583333333333,
+        0.125
+      ],
+      "template": "ui/stage93/g93_gongsun_seat.png",
+      "max_distance": 0.142
+    },
+    "g93_judgment_card_in_hand": {
+      "region": [
+        0.2713541666666667,
+        0.7657407407407407,
+        0.3416666666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_judgment_card_in_hand.png",
+      "max_distance": 0.072
+    },
+    "g93_judgment_card_in_hand_rank": {
+      "region": [
+        0.2708333333333333,
+        0.7694444444444445,
+        0.28802083333333334,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_judgment_card_in_hand_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_nanman_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.14479166666666668,
+        0.8055555555555556
+      ],
+      "template": "ui/stage93/g93_nanman_raised.png",
+      "max_distance": 0.072
+    },
+    "g93_nanman_raised_rank": {
+      "region": [
+        0.07395833333333333,
+        0.7518518518518519,
+        0.09114583333333333,
+        0.8009259259259259
+      ],
+      "template": "ui/stage93/g93_nanman_raised_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_nanman_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7657407407407407,
+        0.14479166666666668,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_nanman_ready.png",
+      "max_distance": 0.072
+    },
+    "g93_nanman_ready_rank": {
+      "region": [
+        0.07395833333333333,
+        0.7694444444444445,
+        0.09114583333333333,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_nanman_ready_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_official_black_duel_ready": {
+      "region": [
+        0.26979166666666665,
+        0.7685185185185185,
+        0.3515625,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_official_black_duel_ready.png",
+      "max_distance": 0.065
+    },
+    "g93_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "g93_picker_first_full": {
+      "region": [
+        0.12864583333333332,
+        0.25,
+        0.21458333333333332,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.6
+    },
+    "g93_picker_second_empty": {
+      "region": [
+        0.23020833333333332,
+        0.25,
+        0.31614583333333335,
+        0.2916666666666667
+      ],
+      "max_brightness": 0.48
+    },
+    "g93_red6_duel_input_before_toggle": {
+      "region": [
+        0.5661458333333333,
+        0.7657407407407407,
+        0.6364583333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_red6_duel_input_before_toggle.png",
+      "max_distance": 0.072
+    },
+    "g93_red6_duel_input_before_toggle_rank": {
+      "region": [
+        0.565625,
+        0.7694444444444445,
+        0.5828125,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_red6_duel_input_before_toggle_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red6_duel_lifting": {
+      "region": [
+        0.5661458333333333,
+        0.7481481481481481,
+        0.6364583333333333,
+        0.8055555555555556
+      ],
+      "template": "ui/stage93/g93_red6_duel_lifting.png",
+      "max_distance": 0.072
+    },
+    "g93_red6_duel_lifting_rank": {
+      "region": [
+        0.565625,
+        0.7518518518518519,
+        0.5828125,
+        0.8009259259259259
+      ],
+      "template": "ui/stage93/g93_red6_duel_lifting_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red6_duel_raised": {
+      "region": [
+        0.5661458333333333,
+        0.7481481481481481,
+        0.6364583333333333,
+        0.8055555555555556
+      ],
+      "template": "ui/stage93/g93_red6_duel_raised.png",
+      "max_distance": 0.072
+    },
+    "g93_red6_duel_raised_rank": {
+      "region": [
+        0.565625,
+        0.7518518518518519,
+        0.5828125,
+        0.8009259259259259
+      ],
+      "template": "ui/stage93/g93_red6_duel_raised_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red6_duel_ready": {
+      "region": [
+        0.5661458333333333,
+        0.7657407407407407,
+        0.6364583333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_red6_duel_ready.png",
+      "max_distance": 0.072
+    },
+    "g93_red6_duel_ready_rank": {
+      "region": [
+        0.565625,
+        0.7694444444444445,
+        0.5828125,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_red6_duel_ready_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red6_duel_target_selected": {
+      "region": [
+        0.8708333333333333,
+        0.5148148148148148,
+        0.9208333333333333,
+        0.5435185185185185
+      ],
+      "template": "ui/stage93/g93_red6_duel_target_selected.png",
+      "max_distance": 0.08
+    },
+    "g93_red6jink_duel_input_before_toggle": {
+      "region": [
+        0.3697916666666667,
+        0.7657407407407407,
+        0.4401041666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_red6jink_duel_input_before_toggle.png",
+      "max_distance": 0.072
+    },
+    "g93_red6jink_duel_input_before_toggle_rank": {
+      "region": [
+        0.3692708333333333,
+        0.7694444444444445,
+        0.38645833333333335,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_red6jink_duel_input_before_toggle_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red6jink_duel_lifting": {
+      "region": [
+        0.3697916666666667,
+        0.7481481481481481,
+        0.4401041666666667,
+        0.8055555555555556
+      ],
+      "template": "ui/stage93/g93_red6jink_duel_lifting.png",
+      "max_distance": 0.072
+    },
+    "g93_red6jink_duel_lifting_rank": {
+      "region": [
+        0.3692708333333333,
+        0.7518518518518519,
+        0.38645833333333335,
+        0.8009259259259259
+      ],
+      "template": "ui/stage93/g93_red6jink_duel_lifting_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red6jink_duel_raised": {
+      "region": [
+        0.3697916666666667,
+        0.7481481481481481,
+        0.4401041666666667,
+        0.8055555555555556
+      ],
+      "template": "ui/stage93/g93_red6jink_duel_raised.png",
+      "max_distance": 0.072
+    },
+    "g93_red6jink_duel_raised_rank": {
+      "region": [
+        0.3692708333333333,
+        0.7518518518518519,
+        0.38645833333333335,
+        0.8009259259259259
+      ],
+      "template": "ui/stage93/g93_red6jink_duel_raised_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red6jink_duel_ready": {
+      "region": [
+        0.3697916666666667,
+        0.7657407407407407,
+        0.4401041666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_red6jink_duel_ready.png",
+      "max_distance": 0.072
+    },
+    "g93_red6jink_duel_ready_rank": {
+      "region": [
+        0.3692708333333333,
+        0.7694444444444445,
+        0.38645833333333335,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_red6jink_duel_ready_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red6jink_duel_target_selected": {
+      "region": [
+        0.8708333333333333,
+        0.5148148148148148,
+        0.9208333333333333,
+        0.5435185185185185
+      ],
+      "template": "ui/stage93/g93_red6jink_duel_target_selected.png",
+      "max_distance": 0.08
+    },
+    "g93_red7jink_duel_input_before_toggle": {
+      "region": [
+        0.46822916666666664,
+        0.7657407407407407,
+        0.5385416666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_red7jink_duel_input_before_toggle.png",
+      "max_distance": 0.072
+    },
+    "g93_red7jink_duel_input_before_toggle_rank": {
+      "region": [
+        0.46770833333333334,
+        0.7694444444444445,
+        0.48489583333333336,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_red7jink_duel_input_before_toggle_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red7jink_duel_lifting": {
+      "region": [
+        0.46822916666666664,
+        0.7481481481481481,
+        0.5385416666666667,
+        0.8055555555555556
+      ],
+      "template": "ui/stage93/g93_red7jink_duel_lifting.png",
+      "max_distance": 0.072
+    },
+    "g93_red7jink_duel_lifting_rank": {
+      "region": [
+        0.46770833333333334,
+        0.7518518518518519,
+        0.48489583333333336,
+        0.8009259259259259
+      ],
+      "template": "ui/stage93/g93_red7jink_duel_lifting_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red7jink_duel_raised": {
+      "region": [
+        0.46822916666666664,
+        0.7481481481481481,
+        0.5385416666666667,
+        0.8055555555555556
+      ],
+      "template": "ui/stage93/g93_red7jink_duel_raised.png",
+      "max_distance": 0.072
+    },
+    "g93_red7jink_duel_raised_rank": {
+      "region": [
+        0.46770833333333334,
+        0.7518518518518519,
+        0.48489583333333336,
+        0.8009259259259259
+      ],
+      "template": "ui/stage93/g93_red7jink_duel_raised_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red7jink_duel_ready": {
+      "region": [
+        0.46822916666666664,
+        0.7657407407407407,
+        0.5385416666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_red7jink_duel_ready.png",
+      "max_distance": 0.072
+    },
+    "g93_red7jink_duel_ready_rank": {
+      "region": [
+        0.46770833333333334,
+        0.7694444444444445,
+        0.48489583333333336,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_red7jink_duel_ready_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red7jink_duel_target_selected": {
+      "region": [
+        0.8708333333333333,
+        0.5148148148148148,
+        0.9208333333333333,
+        0.5435185185185185
+      ],
+      "template": "ui/stage93/g93_red7jink_duel_target_selected.png",
+      "max_distance": 0.08
+    },
+    "g93_red_5jink_duel_input_before_toggle": {
+      "region": [
+        0.3697916666666667,
+        0.7657407407407407,
+        0.4401041666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_red_5jink_duel_input_before_toggle.png",
+      "max_distance": 0.072
+    },
+    "g93_red_5jink_duel_input_before_toggle_rank": {
+      "region": [
+        0.3692708333333333,
+        0.7694444444444445,
+        0.38645833333333335,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_red_5jink_duel_input_before_toggle_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red_5jink_duel_lifting": {
+      "region": [
+        0.3697916666666667,
+        0.7481481481481481,
+        0.4401041666666667,
+        0.8055555555555556
+      ],
+      "template": "ui/stage93/g93_red_5jink_duel_lifting.png",
+      "max_distance": 0.072
+    },
+    "g93_red_5jink_duel_lifting_rank": {
+      "region": [
+        0.3692708333333333,
+        0.7518518518518519,
+        0.38645833333333335,
+        0.8009259259259259
+      ],
+      "template": "ui/stage93/g93_red_5jink_duel_lifting_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red_5jink_duel_raised": {
+      "region": [
+        0.3697916666666667,
+        0.7481481481481481,
+        0.4401041666666667,
+        0.8055555555555556
+      ],
+      "template": "ui/stage93/g93_red_5jink_duel_raised.png",
+      "max_distance": 0.072
+    },
+    "g93_red_5jink_duel_raised_rank": {
+      "region": [
+        0.3692708333333333,
+        0.7518518518518519,
+        0.38645833333333335,
+        0.8009259259259259
+      ],
+      "template": "ui/stage93/g93_red_5jink_duel_raised_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red_5jink_duel_ready": {
+      "region": [
+        0.3697916666666667,
+        0.7657407407407407,
+        0.4401041666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_red_5jink_duel_ready.png",
+      "max_distance": 0.072
+    },
+    "g93_red_5jink_duel_ready_rank": {
+      "region": [
+        0.3692708333333333,
+        0.7694444444444445,
+        0.38645833333333335,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_red_5jink_duel_ready_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red_5jink_duel_target_selected": {
+      "region": [
+        0.6036458333333333,
+        0.31666666666666665,
+        0.6838541666666667,
+        0.3472222222222222
+      ],
+      "template": "ui/stage93/g93_red_5jink_duel_target_selected.png",
+      "max_distance": 0.08
+    },
+    "g93_red_slash_duel_input_before_toggle": {
+      "region": [
+        0.07447916666666667,
+        0.7657407407407407,
+        0.14479166666666668,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_red_slash_duel_input_before_toggle.png",
+      "max_distance": 0.072
+    },
+    "g93_red_slash_duel_input_before_toggle_rank": {
+      "region": [
+        0.07395833333333333,
+        0.7694444444444445,
+        0.09114583333333333,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_red_slash_duel_input_before_toggle_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red_slash_duel_lifting": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.14479166666666668,
+        0.8055555555555556
+      ],
+      "template": "ui/stage93/g93_red_slash_duel_lifting.png",
+      "max_distance": 0.072
+    },
+    "g93_red_slash_duel_lifting_rank": {
+      "region": [
+        0.07395833333333333,
+        0.7518518518518519,
+        0.09114583333333333,
+        0.8009259259259259
+      ],
+      "template": "ui/stage93/g93_red_slash_duel_lifting_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red_slash_duel_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.14479166666666668,
+        0.8055555555555556
+      ],
+      "template": "ui/stage93/g93_red_slash_duel_raised.png",
+      "max_distance": 0.072
+    },
+    "g93_red_slash_duel_raised_rank": {
+      "region": [
+        0.07395833333333333,
+        0.7518518518518519,
+        0.09114583333333333,
+        0.8009259259259259
+      ],
+      "template": "ui/stage93/g93_red_slash_duel_raised_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red_slash_duel_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7657407407407407,
+        0.14479166666666668,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_red_slash_duel_ready.png",
+      "max_distance": 0.072
+    },
+    "g93_red_slash_duel_ready_rank": {
+      "region": [
+        0.07395833333333333,
+        0.7694444444444445,
+        0.09114583333333333,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_red_slash_duel_ready_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_red_slash_duel_target_selected": {
+      "region": [
+        0.6036458333333333,
+        0.31666666666666665,
+        0.6838541666666667,
+        0.3472222222222222
+      ],
+      "template": "ui/stage93/g93_red_slash_duel_target_selected.png",
+      "max_distance": 0.08
+    },
+    "g93_shuangxiong_active_prompt": {
+      "region": [
+        0.7755208333333333,
+        0.85,
+        0.8453125,
+        0.9055555555555556
+      ],
+      "template": "ui/stage93/official_5c421c71041e4be530755dd1.png",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261203_001546_463d38",
+        "frame": "20_red6_duel_pick.png"
+      }
+    },
+    "g93_shuangxiong_button": {
+      "region": [
+        0.7708333333333334,
+        0.8796296296296297,
+        0.8395833333333333,
+        0.9157407407407407
+      ],
+      "template": "ui/stage93/g93_shuangxiong_button.png",
+      "max_distance": 0.09
+    },
+    "g93_shuangxiong_pay_red_prompt": {
+      "region": [
+        0.2942708333333333,
+        0.7111111111111111,
+        0.6947916666666667,
+        0.737037037037037
+      ],
+      "template": "ui/stage93/g93_shuangxiong_pay_red_prompt.png",
+      "max_distance": 0.085
+    },
+    "g93_slot_1_of_1_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g93_slot_1_of_2_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g93_slot_3_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g93_slot_4_of_4_raised": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g93_slot_5_of_5_raised": {
+      "hand_slot_selected": {
+        "slot": 5,
+        "count": 5
+      }
+    },
+    "g93_slot_5_of_6_raised": {
+      "hand_slot_selected": {
+        "slot": 5,
+        "count": 6
+      }
+    },
+    "g93_slot_6_of_6_raised": {
+      "hand_slot_selected": {
+        "slot": 6,
+        "count": 6
+      }
+    },
+    "g93_snatch_lifting": {
+      "region": [
+        0.46822916666666664,
+        0.7481481481481481,
+        0.5385416666666667,
+        0.8055555555555556
+      ],
+      "template": "ui/stage93/g93_snatch_lifting.png",
+      "max_distance": 0.072
+    },
+    "g93_snatch_lifting_rank": {
+      "region": [
+        0.46770833333333334,
+        0.7518518518518519,
+        0.48489583333333336,
+        0.8009259259259259
+      ],
+      "template": "ui/stage93/g93_snatch_lifting_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_snatch_panel_title": {
+      "region": [
+        0.4239583333333333,
+        0.1527777777777778,
+        0.5755208333333334,
+        0.20925925925925926
+      ],
+      "template": "ui/stage93/official_e765a00c0f9a6c143cf8c95d.png",
+      "max_distance": 0.092,
+      "reference_capture": {
+        "run": "20261203_001546_463d38",
+        "frame": "18_take_zhao_slash.png"
+      }
+    },
+    "g93_snatch_raised": {
+      "region": [
+        0.46822916666666664,
+        0.7481481481481481,
+        0.5385416666666667,
+        0.8055555555555556
+      ],
+      "template": "ui/stage93/g93_snatch_raised.png",
+      "max_distance": 0.072
+    },
+    "g93_snatch_raised_rank": {
+      "region": [
+        0.46770833333333334,
+        0.7518518518518519,
+        0.48489583333333336,
+        0.8009259259259259
+      ],
+      "template": "ui/stage93/g93_snatch_raised_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_snatch_ready": {
+      "region": [
+        0.46822916666666664,
+        0.7657407407407407,
+        0.5385416666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_snatch_ready.png",
+      "max_distance": 0.072
+    },
+    "g93_snatch_ready_rank": {
+      "region": [
+        0.46770833333333334,
+        0.7694444444444445,
+        0.48489583333333336,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_snatch_ready_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_snatch_target_selected": {
+      "region": [
+        0.8708333333333333,
+        0.5148148148148148,
+        0.9208333333333333,
+        0.5435185185185185
+      ],
+      "template": "ui/stage93/g93_snatch_target_selected.png",
+      "max_distance": 0.08
+    },
+    "g93_spade3_snatch_reward": {
+      "region": [
+        0.46822916666666664,
+        0.7657407407407407,
+        0.5385416666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_spade3_snatch_reward.png",
+      "max_distance": 0.072
+    },
+    "g93_spade3_snatch_reward_rank": {
+      "region": [
+        0.46770833333333334,
+        0.7694444444444445,
+        0.48489583333333336,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_spade3_snatch_reward_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_starting_shuangxiong_prompt": {
+      "region": [
+        0.21770833333333334,
+        0.7166666666666667,
+        0.43385416666666665,
+        0.7435185185185185
+      ],
+      "template": "ui/stage93/g93_starting_shuangxiong_prompt_native_0026.png",
+      "max_distance": 0.087
+    },
+    "g93_take_zhao_slash_obtained": {
+      "region": [
+        0.5661458333333333,
+        0.7657407407407407,
+        0.6364583333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage93/g93_take_zhao_slash_obtained.png",
+      "max_distance": 0.072
+    },
+    "g93_take_zhao_slash_obtained_rank": {
+      "region": [
+        0.565625,
+        0.7694444444444445,
+        0.5828125,
+        0.8185185185185185
+      ],
+      "template": "ui/stage93/g93_take_zhao_slash_obtained_rank.png",
+      "max_distance": 0.072
+    },
+    "g93_take_zhao_slash_picker_card": {
+      "region": [
+        0.1296875,
+        0.2564814814814815,
+        0.21458333333333332,
+        0.4740740740740741
+      ],
+      "template": "ui/stage93/g93_take_zhao_slash_picker_card.png",
+      "max_distance": 0.09
+    },
+    "g93_victory_mvp": {
+      "region": [
+        0.540625,
+        0.22962962962962963,
+        0.8552083333333333,
+        0.387037037037037
+      ],
+      "template": "ui/stage93/g93_victory_mvp.png",
+      "max_distance": 0.089
+    },
+    "g93_zhao_orange": {
+      "region": [
+        0.8671875,
+        0.5175925925925926,
+        0.9765625,
+        0.5462962962962963
+      ],
+      "selected_glow": 0.06
+    },
+    "g93_zhao_seat": {
+      "region": [
+        0.86875,
+        0.22777777777777777,
+        0.8890625,
+        0.3111111111111111
+      ],
+      "template": "ui/stage93/g93_zhao_seat.png",
+      "max_distance": 0.142
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage93/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_001546_463d38",
+        "frame": "31_zhao_dying.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "摸牌阶段确认双雄，判得♠A决斗",
+      "timeout": 22,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g93_starting_shuangxiong_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g93_judgment_card_in_hand",
+          "g93_judgment_card_in_hand_rank"
+        ],
+        [
+          "battle_idle",
+          "g93_official_black_duel_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选♠A决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "g93_official_black_duel_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g93_black_duel_ready",
+          "g93_black_duel_ready_rank"
+        ]
+      ]
+    },
+    {
+      "label": "指定右上公孙瓒",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g93_slot_3_of_3_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g93_black_duel_lifting",
+          "g93_black_duel_lifting_rank",
+          "g93_gongsun_seat"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g93_black_duel_target_selected",
+          "g93_black_duel_raised",
+          "g93_black_duel_raised_rank"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_slot_3_of_3_raised",
+          "g93_gongsun_orange"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_black_duel_raised",
+          "g93_black_duel_raised_rank",
+          "g93_black_duel_target_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_black_duel_raised",
+          "g93_gongsun_orange"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♠A决斗，目标右上公孙瓒",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g93_slot_3_of_3_raised",
+        "g93_gongsun_orange"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g93_black_duel_raised",
+          "g93_black_duel_raised_rank",
+          "g93_black_duel_target_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_black_duel_raised",
+          "g93_gongsun_orange"
+        ]
+      ]
+    },
+    {
+      "label": "点双雄准备以♥10杀转化的决斗当决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.8046875,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_idle",
+        "g93_shuangxiong_button",
+        "g93_red_slash_duel_input_before_toggle",
+        "g93_red_slash_duel_input_before_toggle_rank"
+      ]
+    },
+    {
+      "label": "选♥10杀转化的决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g93_05_red_slash_duel_pick_hand_slot_ready",
+        "g93_shuangxiong_active_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g93_shuangxiong_pay_red_prompt",
+          "g93_red_slash_duel_ready",
+          "g93_red_slash_duel_ready_rank"
+        ]
+      ]
+    },
+    {
+      "label": "指定右上公孙瓒",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g93_slot_1_of_2_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g93_red_slash_duel_lifting",
+          "g93_red_slash_duel_lifting_rank",
+          "g93_gongsun_seat"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g93_red_slash_duel_target_selected",
+          "g93_red_slash_duel_raised",
+          "g93_red_slash_duel_raised_rank"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_slot_1_of_2_raised",
+          "g93_gongsun_orange"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_red_slash_duel_raised",
+          "g93_red_slash_duel_raised_rank",
+          "g93_shuangxiong_pay_red_prompt",
+          "g93_red_slash_duel_target_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_red_slash_duel_raised",
+          "g93_gongsun_orange"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♥10杀转化的决斗，目标右上公孙瓒",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g93_slot_1_of_2_raised",
+        "g93_gongsun_orange"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g93_red_slash_duel_raised",
+          "g93_red_slash_duel_raised_rank",
+          "g93_shuangxiong_pay_red_prompt",
+          "g93_red_slash_duel_target_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_red_slash_duel_raised",
+          "g93_gongsun_orange"
+        ]
+      ]
+    },
+    {
+      "label": "选♣7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_idle",
+        "g93_nanman_ready",
+        "g93_nanman_ready_rank"
+      ]
+    },
+    {
+      "label": "确认♣7南蛮入侵",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g93_slot_1_of_1_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g93_nanman_raised",
+          "g93_nanman_raised_rank"
+        ]
+      ]
+    },
+    {
+      "label": "点双雄准备以♦5闪转化的决斗当决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.8046875,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_idle",
+        "g93_shuangxiong_button",
+        "g93_red_5jink_duel_input_before_toggle",
+        "g93_red_5jink_duel_input_before_toggle_rank"
+      ]
+    },
+    {
+      "label": "选♦5闪转化的决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g93_11_red_5jink_duel_pick_hand_slot_ready",
+        "g93_shuangxiong_active_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g93_shuangxiong_pay_red_prompt",
+          "g93_red_5jink_duel_ready",
+          "g93_red_5jink_duel_ready_rank"
+        ]
+      ]
+    },
+    {
+      "label": "指定右上公孙瓒",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g93_slot_4_of_4_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g93_red_5jink_duel_lifting",
+          "g93_red_5jink_duel_lifting_rank",
+          "g93_gongsun_seat"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g93_red_5jink_duel_target_selected",
+          "g93_red_5jink_duel_raised",
+          "g93_red_5jink_duel_raised_rank"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_slot_4_of_4_raised",
+          "g93_gongsun_orange"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_red_5jink_duel_raised",
+          "g93_red_5jink_duel_raised_rank",
+          "g93_shuangxiong_pay_red_prompt",
+          "g93_red_5jink_duel_target_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_red_5jink_duel_raised",
+          "g93_gongsun_orange"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♦5闪转化的决斗，目标右上公孙瓒",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g93_slot_4_of_4_raised",
+        "g93_gongsun_orange"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g93_red_5jink_duel_raised",
+          "g93_red_5jink_duel_raised_rank",
+          "g93_shuangxiong_pay_red_prompt",
+          "g93_red_5jink_duel_target_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_red_5jink_duel_raised",
+          "g93_gongsun_orange"
+        ]
+      ]
+    },
+    {
+      "label": "公孙瓒求桃时取消",
+      "timeout": 28,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g93_gongsun_fallen",
+          "g93_spade3_snatch_reward",
+          "g93_spade3_snatch_reward_rank"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    },
+    {
+      "label": "选♠3顺手牵羊",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 5,
+        "count": 6
+      },
+      "expect": [
+        "battle_idle",
+        "g93_snatch_ready",
+        "g93_snatch_ready_rank",
+        "g93_gongsun_fallen"
+      ]
+    },
+    {
+      "label": "指定最右SP赵云",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g93_slot_5_of_6_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g93_snatch_lifting",
+          "g93_snatch_lifting_rank",
+          "g93_zhao_seat",
+          "g93_gongsun_fallen"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g93_snatch_target_selected",
+          "g93_snatch_raised",
+          "g93_snatch_raised_rank",
+          "g93_gongsun_fallen"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_slot_5_of_6_raised",
+          "g93_zhao_orange"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_snatch_raised",
+          "g93_snatch_raised_rank",
+          "g93_gongsun_fallen",
+          "g93_snatch_target_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_snatch_raised",
+          "g93_zhao_orange"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♠3顺手牵羊，目标最右SP赵云",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g93_slot_5_of_6_raised",
+        "g93_zhao_orange"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g93_snatch_raised",
+          "g93_snatch_raised_rank",
+          "g93_gongsun_fallen",
+          "g93_snatch_target_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_snatch_raised",
+          "g93_zhao_orange"
+        ]
+      ]
+    },
+    {
+      "label": "取赵云上排唯一的♦6杀",
+      "timeout": 18,
+      "settle": 0.53,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "guide_snatch_title",
+        "g93_picker_countdown",
+        "g93_picker_first_full",
+        "g93_picker_second_empty"
+      ],
+      "expect_any": [
+        [
+          "g93_snatch_panel_title",
+          "g93_take_zhao_slash_picker_card"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g93_take_zhao_slash_obtained",
+          "g93_take_zhao_slash_obtained_rank"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点双雄准备以♦6杀转化的决斗当决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.8046875,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_idle",
+        "g93_shuangxiong_button",
+        "g93_red6_duel_input_before_toggle",
+        "g93_red6_duel_input_before_toggle_rank",
+        "g93_gongsun_fallen"
+      ]
+    },
+    {
+      "label": "选♦6杀转化的决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 6,
+        "count": 6
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g93_20_red6_duel_pick_hand_slot_ready",
+        "g93_shuangxiong_active_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g93_shuangxiong_pay_red_prompt",
+          "g93_red6_duel_ready",
+          "g93_red6_duel_ready_rank",
+          "g93_gongsun_fallen"
+        ]
+      ]
+    },
+    {
+      "label": "指定最右SP赵云",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g93_slot_6_of_6_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g93_red6_duel_lifting",
+          "g93_red6_duel_lifting_rank",
+          "g93_zhao_seat",
+          "g93_gongsun_fallen"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g93_red6_duel_target_selected",
+          "g93_red6_duel_raised",
+          "g93_red6_duel_raised_rank",
+          "g93_gongsun_fallen"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_slot_6_of_6_raised",
+          "g93_zhao_orange"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_red6_duel_raised",
+          "g93_red6_duel_raised_rank",
+          "g93_gongsun_fallen",
+          "g93_shuangxiong_pay_red_prompt",
+          "g93_red6_duel_target_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_red6_duel_raised",
+          "g93_zhao_orange"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♦6杀转化的决斗，目标最右SP赵云",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g93_slot_6_of_6_raised",
+        "g93_zhao_orange"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g93_red6_duel_raised",
+          "g93_red6_duel_raised_rank",
+          "g93_gongsun_fallen",
+          "g93_shuangxiong_pay_red_prompt",
+          "g93_red6_duel_target_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_red6_duel_raised",
+          "g93_zhao_orange"
+        ]
+      ]
+    },
+    {
+      "label": "点双雄准备以♦7闪转化的决斗当决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.8046875,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_idle",
+        "g93_shuangxiong_button",
+        "g93_red7jink_duel_input_before_toggle",
+        "g93_red7jink_duel_input_before_toggle_rank",
+        "g93_gongsun_fallen"
+      ]
+    },
+    {
+      "label": "选♦7闪转化的决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 5,
+        "count": 5
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g93_24_red7jink_duel_pick_hand_slot_ready",
+        "g93_shuangxiong_active_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g93_shuangxiong_pay_red_prompt",
+          "g93_red7jink_duel_ready",
+          "g93_red7jink_duel_ready_rank",
+          "g93_gongsun_fallen"
+        ]
+      ]
+    },
+    {
+      "label": "指定最右SP赵云",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g93_slot_5_of_5_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g93_red7jink_duel_lifting",
+          "g93_red7jink_duel_lifting_rank",
+          "g93_zhao_seat",
+          "g93_gongsun_fallen"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g93_red7jink_duel_target_selected",
+          "g93_red7jink_duel_raised",
+          "g93_red7jink_duel_raised_rank",
+          "g93_gongsun_fallen"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_slot_5_of_5_raised",
+          "g93_zhao_orange"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_red7jink_duel_raised",
+          "g93_red7jink_duel_raised_rank",
+          "g93_gongsun_fallen",
+          "g93_shuangxiong_pay_red_prompt",
+          "g93_red7jink_duel_target_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_red7jink_duel_raised",
+          "g93_zhao_orange"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♦7闪转化的决斗，目标最右SP赵云",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g93_slot_5_of_5_raised",
+        "g93_zhao_orange"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g93_red7jink_duel_raised",
+          "g93_red7jink_duel_raised_rank",
+          "g93_gongsun_fallen",
+          "g93_shuangxiong_pay_red_prompt",
+          "g93_red7jink_duel_target_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_red7jink_duel_raised",
+          "g93_zhao_orange"
+        ]
+      ]
+    },
+    {
+      "label": "点双雄准备以♦6闪转化的决斗当决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.8046875,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_idle",
+        "g93_shuangxiong_button",
+        "g93_red6jink_duel_input_before_toggle",
+        "g93_red6jink_duel_input_before_toggle_rank",
+        "g93_gongsun_fallen",
+        "g93_four_after_prior_duel"
+      ]
+    },
+    {
+      "label": "选♦6闪转化的决斗",
+      "timeout": 18,
+      "settle": 0.3,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g93_28_red6jink_duel_pick_hand_slot_ready",
+        "g93_shuangxiong_active_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g93_shuangxiong_pay_red_prompt",
+          "g93_red6jink_duel_ready",
+          "g93_red6jink_duel_ready_rank",
+          "g93_gongsun_fallen",
+          "g93_four_after_prior_duel"
+        ]
+      ]
+    },
+    {
+      "label": "指定最右SP赵云",
+      "timeout": 18,
+      "settle": 0.3,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g93_slot_4_of_4_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g93_red6jink_duel_lifting",
+          "g93_red6jink_duel_lifting_rank",
+          "g93_zhao_seat",
+          "g93_gongsun_fallen",
+          "g93_four_after_prior_duel"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g93_red6jink_duel_target_selected",
+          "g93_red6jink_duel_raised",
+          "g93_red6jink_duel_raised_rank",
+          "g93_gongsun_fallen",
+          "g93_four_after_prior_duel"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_slot_4_of_4_raised",
+          "g93_zhao_orange"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_red6jink_duel_raised",
+          "g93_red6jink_duel_raised_rank",
+          "g93_gongsun_fallen",
+          "g93_four_after_prior_duel",
+          "g93_shuangxiong_pay_red_prompt",
+          "g93_red6jink_duel_target_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_red6jink_duel_raised",
+          "g93_zhao_orange"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认♦6闪转化的决斗，目标最右SP赵云",
+      "timeout": 18,
+      "settle": 0.54,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g93_slot_4_of_4_raised",
+        "g93_zhao_orange"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g93_red6jink_duel_raised",
+          "g93_red6jink_duel_raised_rank",
+          "g93_gongsun_fallen",
+          "g93_four_after_prior_duel",
+          "g93_shuangxiong_pay_red_prompt",
+          "g93_red6jink_duel_target_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g93_red6jink_duel_raised",
+          "g93_zhao_orange"
+        ]
+      ]
+    },
+    {
+      "label": "公孙瓒已阵亡，取消SP赵云的求桃",
+      "timeout": 28,
+      "settle": 0,
+      "tap": "guide_cancel",
+      "expect": [
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g93_victory_mvp"
+        ]
+      ],
+      "prefer_skip": true,
+      "rescue_countdown": "first"
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

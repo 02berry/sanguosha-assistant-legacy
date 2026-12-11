@@ -1,0 +1,1204 @@
+{
+  "stage": 397,
+  "title": "擒虎过江",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=197",
+  "locators": {
+    "g396_official_qiangxi_available": {
+      "region": [
+        0.7708333333333334,
+        0.8657407407407407,
+        0.8369791666666667,
+        0.9185185185185185
+      ],
+      "template": "ui/stage396/g396_official_qiangxi_available.png",
+      "max_distance": 0.08
+    },
+    "g396_qiangxi_discard_weapon_choice": {
+      "region": [
+        0.4192708333333333,
+        0.6092592592592593,
+        0.5848958333333333,
+        0.6925925925925925
+      ],
+      "template": "ui/stage396/g396_qiangxi_discard_weapon_choice.png",
+      "max_distance": 0.071
+    },
+    "g396_qiangxi_lose_health_choice": {
+      "region": [
+        0.23333333333333334,
+        0.6092592592592593,
+        0.38697916666666665,
+        0.6925925925925925
+      ],
+      "template": "ui/stage396/g396_qiangxi_lose_health_choice.png",
+      "max_distance": 0.069
+    },
+    "g397_c3_wine_newly_drawn": {
+      "region": [
+        0.28229166666666666,
+        0.7574074074074074,
+        0.37447916666666664,
+        0.8361111111111111
+      ],
+      "template": "ui/stage397/g397_c3_wine_newly_drawn.png",
+      "max_distance": 0.058
+    },
+    "g397_c3_wine_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage397/g397_c3_wine_ready.png",
+      "max_distance": 0.058
+    },
+    "g397_c3_wine_still_in_hand_during_qiangxi": {
+      "region": [
+        0.28229166666666666,
+        0.7574074074074074,
+        0.37447916666666664,
+        0.8361111111111111
+      ],
+      "template": "ui/stage397/g397_c3_wine_still_in_hand_during_qiangxi.png",
+      "max_distance": 0.058
+    },
+    "g397_d6_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage397/g397_d6_slash_raised.png",
+      "max_distance": 0.058
+    },
+    "g397_d6_slash_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage397/g397_d6_slash_ready.png",
+      "max_distance": 0.058
+    },
+    "g397_dq_halberd_equipped_auto_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage397/g397_dq_halberd_equipped_auto_raised.png",
+      "max_distance": 0.058
+    },
+    "g397_dq_halberd_equipped_label": {
+      "region": [
+        0.07864583333333333,
+        0.8203703703703704,
+        0.1609375,
+        0.8907407407407407
+      ],
+      "template": "ui/stage397/g397_dq_halberd_equipped_label.png",
+      "max_distance": 0.086
+    },
+    "g397_dq_halberd_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage397/g397_dq_halberd_ready.png",
+      "max_distance": 0.058
+    },
+    "g397_dual_sword_equipped": {
+      "region": [
+        0.8744791666666667,
+        0.8907407407407407,
+        0.9802083333333333,
+        0.9268518518518518
+      ],
+      "template": "ui/stage397/g397_dual_sword_equipped.png",
+      "max_distance": 0.104
+    },
+    "g397_dual_sword_use_prompt": {
+      "region": [
+        0.22291666666666668,
+        0.7138888888888889,
+        0.7755208333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage397/g397_dual_sword_use_prompt.png",
+      "max_distance": 0.074
+    },
+    "g397_first_qiangxi_button": {
+      "region": [
+        0.7541666666666667,
+        0.8490740740740741,
+        0.8479166666666667,
+        0.9268518518518518
+      ],
+      "template": "ui/stage397/g397_first_qiangxi_button.png",
+      "max_distance": 0.101
+    },
+    "g397_h5_chitu_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage397/g397_h5_chitu_ready.png",
+      "max_distance": 0.058
+    },
+    "g397_h5_chitu_ready_step2_0231": {
+      "region": [
+        0.071875,
+        0.7638888888888888,
+        0.16614583333333333,
+        0.8324074074074074
+      ],
+      "template": "ui/stage397/g397_h5_chitu_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g397_halberd_multi_target_prompt": {
+      "region": [
+        0.2994791666666667,
+        0.7138888888888889,
+        0.7036458333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage397/g397_halberd_multi_target_prompt.png",
+      "max_distance": 0.074
+    },
+    "g397_left_lose_hp": {
+      "region": [
+        0.23333333333333334,
+        0.6092592592592593,
+        0.3885416666666667,
+        0.6925925925925925
+      ],
+      "template": "ui/stage397/g397_left_lose_hp.png",
+      "max_distance": 0.073
+    },
+    "g397_middle_discard_weapon": {
+      "region": [
+        0.4192708333333333,
+        0.6092592592592593,
+        0.5848958333333333,
+        0.6925925925925925
+      ],
+      "template": "ui/stage397/g397_middle_discard_weapon.png",
+      "max_distance": 0.078
+    },
+    "g397_official_c3_wine_second": {
+      "region": [
+        0.17239583333333333,
+        0.7583333333333333,
+        0.25677083333333334,
+        0.8333333333333334
+      ],
+      "template": "ui/stage397/g397_official_c3_wine_second.png",
+      "max_distance": 0.1
+    },
+    "g397_official_d6_on_table_for_sword": {
+      "region": [
+        0.4578125,
+        0.387037037037037,
+        0.5390625,
+        0.49074074074074076
+      ],
+      "template": "ui/stage397/g397_official_d6_on_table_for_sword.png",
+      "max_distance": 0.1
+    },
+    "g397_official_d6_slash_first": {
+      "region": [
+        0.075,
+        0.7583333333333333,
+        0.15729166666666666,
+        0.8314814814814815
+      ],
+      "template": "ui/stage397/g397_official_d6_slash_first.png",
+      "max_distance": 0.095
+    },
+    "g397_official_dq_halberd_second": {
+      "region": [
+        0.17239583333333333,
+        0.7583333333333333,
+        0.25677083333333334,
+        0.8333333333333334
+      ],
+      "template": "ui/stage397/g397_official_dq_halberd_second.png",
+      "max_distance": 0.1
+    },
+    "g397_official_halberd_armed_first": {
+      "region": [
+        0.07135416666666666,
+        0.7361111111111112,
+        0.1703125,
+        0.9120370370370371
+      ],
+      "template": "ui/stage397/g397_official_halberd_armed_first.png",
+      "max_distance": 0.105
+    },
+    "g397_official_s2_equipped_in_fourth": {
+      "region": [
+        0.3697916666666667,
+        0.7592592592592593,
+        0.4625,
+        0.9092592592592592
+      ],
+      "template": "ui/stage397/g397_official_s2_equipped_in_fourth.png",
+      "max_distance": 0.12
+    },
+    "g397_official_s2_equipped_raised": {
+      "region": [
+        0.365625,
+        0.7407407407407407,
+        0.46510416666666665,
+        0.9037037037037037
+      ],
+      "template": "ui/stage397/g397_official_s2_equipped_raised.png",
+      "max_distance": 0.11
+    },
+    "g397_official_s2_sword_third": {
+      "region": [
+        0.271875,
+        0.7583333333333333,
+        0.35520833333333335,
+        0.8333333333333334
+      ],
+      "template": "ui/stage397/g397_official_s2_sword_third.png",
+      "max_distance": 0.1
+    },
+    "g397_official_s4_thunder_first": {
+      "region": [
+        0.075,
+        0.7611111111111111,
+        0.15833333333333333,
+        0.8333333333333334
+      ],
+      "template": "ui/stage397/g397_official_s4_thunder_first.png",
+      "max_distance": 0.1
+    },
+    "g397_official_second_qiangxi_idle": {
+      "region": [
+        0.765625,
+        0.8564814814814815,
+        0.8515625,
+        0.9175925925925926
+      ],
+      "template": "ui/stage397/g397_official_second_qiangxi_idle.png",
+      "max_distance": 0.095
+    },
+    "g397_official_yangbiao_dying": {
+      "region": [
+        0.6260416666666667,
+        0.11388888888888889,
+        0.6604166666666667,
+        0.2175925925925926
+      ],
+      "template": "ui/stage397/g397_official_yangbiao_dying.png",
+      "max_distance": 0.105
+    },
+    "g397_official_yangbiao_glow": {
+      "region": [
+        0.5755208333333334,
+        0.3333333333333333,
+        0.7130208333333333,
+        0.3472222222222222
+      ],
+      "selected_glow": 0.18
+    },
+    "g397_official_zhurong_dying": {
+      "region": [
+        0.4625,
+        0.10925925925925926,
+        0.48802083333333335,
+        0.15648148148148147
+      ],
+      "template": "ui/stage397/g397_official_zhurong_dying.png",
+      "max_distance": 0.105
+    },
+    "g397_official_zhurong_glow": {
+      "region": [
+        0.4088541666666667,
+        0.3333333333333333,
+        0.5489583333333333,
+        0.3472222222222222
+      ],
+      "selected_glow": 0.18
+    },
+    "g397_plain_slash_target_prompt": {
+      "region": [
+        0.3578125,
+        0.7138888888888889,
+        0.6421875,
+        0.7425925925925926
+      ],
+      "template": "ui/stage397/g397_plain_slash_target_prompt.png",
+      "max_distance": 0.074
+    },
+    "g397_qiangxi_after_discard_combat_log": {
+      "region": [
+        0.525,
+        0.33611111111111114,
+        0.6098958333333333,
+        0.38055555555555554
+      ],
+      "template": "ui/stage397/g397_qiangxi_after_discard_combat_log.png",
+      "max_distance": 0.084
+    },
+    "g397_qiangxi_choose_target_prompt": {
+      "region": [
+        0.28489583333333335,
+        0.7138888888888889,
+        0.7239583333333334,
+        0.7425925925925926
+      ],
+      "template": "ui/stage397/g397_qiangxi_choose_target_prompt.png",
+      "max_distance": 0.074
+    },
+    "g397_s2_dual_sword_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7574074074074074,
+        0.37447916666666664,
+        0.8361111111111111
+      ],
+      "template": "ui/stage397/g397_s2_dual_sword_ready.png",
+      "max_distance": 0.058
+    },
+    "g397_s2_equipped_dual_sword_raised": {
+      "region": [
+        0.38645833333333335,
+        0.7444444444444445,
+        0.4786458333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage397/g397_s2_equipped_dual_sword_raised.png",
+      "max_distance": 0.058
+    },
+    "g397_s2_equipped_dual_sword_ready": {
+      "region": [
+        0.38645833333333335,
+        0.7574074074074074,
+        0.4786458333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage397/g397_s2_equipped_dual_sword_ready.png",
+      "max_distance": 0.058
+    },
+    "g397_s4_thunder_on_table_first_rescue": {
+      "region": [
+        0.45625,
+        0.39351851851851855,
+        0.5395833333333333,
+        0.48703703703703705
+      ],
+      "template": "ui/stage397/g397_s4_thunder_on_table_first_rescue.png",
+      "max_distance": 0.087
+    },
+    "g397_s4_thunder_slash_on_table": {
+      "region": [
+        0.44583333333333336,
+        0.39351851851851855,
+        0.5364583333333334,
+        0.4898148148148148
+      ],
+      "template": "ui/stage397/g397_s4_thunder_slash_on_table.png",
+      "max_distance": 0.109
+    },
+    "g397_s4_thunder_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage397/g397_s4_thunder_slash_raised.png",
+      "max_distance": 0.058
+    },
+    "g397_s4_thunder_slash_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage397/g397_s4_thunder_slash_ready.png",
+      "max_distance": 0.058
+    },
+    "g397_second_qiangxi_button": {
+      "region": [
+        0.7557291666666667,
+        0.8518518518518519,
+        0.8453125,
+        0.9194444444444444
+      ],
+      "template": "ui/stage397/g397_second_qiangxi_button.png",
+      "max_distance": 0.1
+    },
+    "g397_yangbiao_available": {
+      "region": [
+        0.6067708333333334,
+        0.06481481481481481,
+        0.6375,
+        0.16111111111111112
+      ],
+      "template": "ui/stage397/g397_yangbiao_available.png",
+      "max_distance": 0.106
+    },
+    "g397_yangbiao_dead": {
+      "region": [
+        0.6140625,
+        0.041666666666666664,
+        0.7286458333333333,
+        0.32037037037037036
+      ],
+      "template": "ui/stage397/g397_yangbiao_dead.png",
+      "max_distance": 0.11
+    },
+    "g397_yangbiao_final_dying_prompt": {
+      "region": [
+        0.35208333333333336,
+        0.7138888888888889,
+        0.665625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage397/g397_yangbiao_final_dying_prompt.png",
+      "max_distance": 0.074
+    },
+    "g397_yangbiao_first_dying_prompt": {
+      "region": [
+        0.35208333333333336,
+        0.7138888888888889,
+        0.6583333333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage397/g397_yangbiao_first_dying_prompt.png",
+      "max_distance": 0.074
+    },
+    "g397_yangbiao_first_halberd_selected": {
+      "region": [
+        0.5953125,
+        0.2861111111111111,
+        0.7489583333333333,
+        0.3592592592592593
+      ],
+      "template": "ui/stage397/g397_yangbiao_first_halberd_selected.png",
+      "max_distance": 0.094
+    },
+    "g397_yangbiao_in_two_targets": {
+      "region": [
+        0.5953125,
+        0.2861111111111111,
+        0.7489583333333333,
+        0.3592592592592593
+      ],
+      "template": "ui/stage397/g397_yangbiao_in_two_targets.png",
+      "max_distance": 0.094
+    },
+    "g397_yangbiao_selected_second_qiangxi": {
+      "region": [
+        0.5953125,
+        0.2861111111111111,
+        0.7489583333333333,
+        0.3592592592592593
+      ],
+      "template": "ui/stage397/g397_yangbiao_selected_second_qiangxi.png",
+      "max_distance": 0.094
+    },
+    "g397_zhurong_dead": {
+      "region": [
+        0.41770833333333335,
+        0.03888888888888889,
+        0.5322916666666667,
+        0.3148148148148148
+      ],
+      "template": "ui/stage397/g397_zhurong_dead.png",
+      "max_distance": 0.11
+    },
+    "g397_zhurong_dying_prompt": {
+      "region": [
+        0.35052083333333334,
+        0.7138888888888889,
+        0.6625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage397/g397_zhurong_dying_prompt.png",
+      "max_distance": 0.074
+    },
+    "g397_zhurong_first_slash_target": {
+      "region": [
+        0.4005208333333333,
+        0.28888888888888886,
+        0.55,
+        0.3592592592592593
+      ],
+      "template": "ui/stage397/g397_zhurong_first_slash_target.png",
+      "max_distance": 0.094
+    },
+    "g397_zhurong_in_two_targets": {
+      "region": [
+        0.4005208333333333,
+        0.28888888888888886,
+        0.55,
+        0.3592592592592593
+      ],
+      "template": "ui/stage397/g397_zhurong_in_two_targets.png",
+      "max_distance": 0.094
+    },
+    "g397_zhurong_selected_first_qiangxi": {
+      "region": [
+        0.4005208333333333,
+        0.28888888888888886,
+        0.55,
+        0.3592592592592593
+      ],
+      "template": "ui/stage397/g397_zhurong_selected_first_qiangxi.png",
+      "max_distance": 0.094
+    },
+    "g397_zhurong_target_available": {
+      "region": [
+        0.4119791666666667,
+        0.07777777777777778,
+        0.4427083333333333,
+        0.17407407407407408
+      ],
+      "template": "ui/stage397/g397_zhurong_target_available.png",
+      "max_distance": 0.109
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "选择第一槽红桃5赤兔",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.11822916666666666,
+        0.862037037037037
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g397_h5_chitu_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g397_h5_chitu_ready_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "确定装备红桃5赤兔",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "选择第三槽黑桃2雌雄双股剑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.3265625,
+        0.862037037037037
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g397_s2_dual_sword_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g397_official_s2_sword_third"
+        ]
+      ]
+    },
+    {
+      "label": "确定装备黑桃2雌雄双股剑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "选择第一槽方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.11822916666666666,
+        0.862037037037037
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g397_d6_slash_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g397_official_d6_slash_first"
+        ]
+      ]
+    },
+    {
+      "label": "方块6杀手选上侧界祝融",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4734375,
+        0.17685185185185184
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g397_d6_slash_raised",
+        "g397_plain_slash_target_prompt",
+        "g397_zhurong_target_available"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g397_official_zhurong_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块6杀指向界祝融",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g397_d6_slash_raised",
+        "g397_plain_slash_target_prompt",
+        "g397_zhurong_first_slash_target"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g397_official_zhurong_glow"
+        ]
+      ]
+    },
+    {
+      "label": "确定发动雌雄双股剑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g397_dual_sword_use_prompt",
+        "g397_dual_sword_equipped"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g397_official_d6_on_table_for_sword"
+        ]
+      ]
+    },
+    {
+      "label": "摸入梅花3酒后发动第一次强袭",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.8057291666666667,
+        0.8907407407407407
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g397_first_qiangxi_button",
+        "g397_c3_wine_newly_drawn"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g396_official_qiangxi_available"
+        ]
+      ]
+    },
+    {
+      "label": "第一次强袭选中间弃置武器牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.5020833333333333,
+        0.6509259259259259
+      ],
+      "expect": [
+        "g397_left_lose_hp",
+        "g397_middle_discard_weapon",
+        "g397_c3_wine_still_in_hand_during_qiangxi"
+      ],
+      "expect_any": [
+        [
+          "g396_qiangxi_lose_health_choice",
+          "g396_qiangxi_discard_weapon_choice"
+        ]
+      ]
+    },
+    {
+      "label": "选择第四槽已装备的黑桃2雌雄双股剑",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.43020833333333336,
+        0.862037037037037
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g397_qiangxi_choose_target_prompt",
+        "g397_s2_equipped_dual_sword_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g397_official_s2_equipped_in_fourth"
+        ]
+      ]
+    },
+    {
+      "label": "强袭手选上侧界祝融",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4734375,
+        0.17685185185185184
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g397_qiangxi_choose_target_prompt",
+        "g397_s2_equipped_dual_sword_raised",
+        "g397_zhurong_target_available"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g397_official_s2_equipped_raised"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g397_official_zhurong_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃双股剑并对界祝融强袭",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g397_qiangxi_choose_target_prompt",
+        "g397_s2_equipped_dual_sword_raised",
+        "g397_zhurong_selected_first_qiangxi"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g397_official_zhurong_glow"
+        ]
+      ]
+    },
+    {
+      "label": "选择第二槽方块Q方天画戟",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.22239583333333332,
+        0.862037037037037
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g397_dq_halberd_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g397_official_dq_halberd_second"
+        ]
+      ]
+    },
+    {
+      "label": "确定装备方块Q方天画戟",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "选择第二槽梅花3酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.22239583333333332,
+        0.862037037037037
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g397_c3_wine_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g397_official_c3_wine_second"
+        ]
+      ]
+    },
+    {
+      "label": "确定饮用梅花3酒",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "选择仅余的第一槽黑桃4雷杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.11822916666666666,
+        0.862037037037037
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g397_s4_thunder_slash_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g397_official_s4_thunder_first"
+        ]
+      ]
+    },
+    {
+      "label": "方天雷杀先选右上杨彪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6697916666666667,
+        0.17685185185185184
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g397_s4_thunder_slash_raised",
+        "g397_halberd_multi_target_prompt",
+        "g397_yangbiao_available"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g397_official_yangbiao_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "方天雷杀再选上方界祝融",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4734375,
+        0.17685185185185184
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g397_s4_thunder_slash_raised",
+        "g397_halberd_multi_target_prompt",
+        "g397_yangbiao_first_halberd_selected",
+        "g397_zhurong_target_available"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g397_official_yangbiao_glow"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g397_official_zhurong_glow",
+          "g397_official_yangbiao_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对两名敌将的金框并确认雷杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g397_s4_thunder_slash_raised",
+        "g397_halberd_multi_target_prompt",
+        "g397_yangbiao_in_two_targets",
+        "g397_zhurong_in_two_targets"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g397_official_zhurong_glow",
+          "g397_official_yangbiao_glow"
+        ]
+      ]
+    },
+    {
+      "label": "取消第一轮杨彪濒死救援",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g397_yangbiao_first_dying_prompt",
+        "g397_s4_thunder_on_table_first_rescue"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "g397_official_yangbiao_dying"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g397_zhurong_dying_prompt",
+          "g397_s4_thunder_slash_on_table"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取消界祝融濒死救援",
+      "timeout": 32,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g397_zhurong_dying_prompt",
+        "g397_s4_thunder_slash_on_table"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "g397_official_zhurong_dying"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g397_zhurong_dead"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "界祝融阵亡后发动第二次强袭",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.8057291666666667,
+        0.8907407407407407
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g397_second_qiangxi_button",
+        "g397_zhurong_dead"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g396_official_qiangxi_available"
+        ],
+        [
+          "battle_idle",
+          "g397_official_second_qiangxi_idle"
+        ]
+      ]
+    },
+    {
+      "label": "第二次强袭选中间弃置武器牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.5020833333333333,
+        0.6509259259259259
+      ],
+      "expect": [
+        "g397_left_lose_hp",
+        "g397_middle_discard_weapon",
+        "g397_zhurong_dead"
+      ],
+      "expect_any": [
+        [
+          "g396_qiangxi_lose_health_choice",
+          "g396_qiangxi_discard_weapon_choice"
+        ]
+      ]
+    },
+    {
+      "label": "方天画戟已自动抬起，手选右上杨彪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6697916666666667,
+        0.17685185185185184
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g397_qiangxi_choose_target_prompt",
+        "g397_dq_halberd_equipped_auto_raised",
+        "g397_dq_halberd_equipped_label",
+        "g397_zhurong_dead"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "battle_disabled_confirm",
+          "g397_official_halberd_armed_first"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g397_official_yangbiao_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃方天画戟并对杨彪强袭",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g397_qiangxi_choose_target_prompt",
+        "g397_dq_halberd_equipped_auto_raised",
+        "g397_yangbiao_selected_second_qiangxi",
+        "g397_zhurong_dead"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g397_official_yangbiao_glow"
+        ]
+      ]
+    },
+    {
+      "label": "取消第二轮杨彪濒死救援",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g397_yangbiao_final_dying_prompt",
+        "g397_qiangxi_after_discard_combat_log"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "g397_official_yangbiao_dying"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g397_zhurong_dead",
+          "g397_yangbiao_dead"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

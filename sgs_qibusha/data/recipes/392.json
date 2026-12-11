@@ -1,0 +1,499 @@
+{
+  "stage": 392,
+  "title": "乐善好施",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=192",
+  "locators": {
+    "g392_choose_discards_prompt": {
+      "region": [
+        0.4265625,
+        0.7138888888888889,
+        0.5890625,
+        0.7425925925925926
+      ],
+      "template": "ui/stage392/g392_choose_discards_prompt.png",
+      "max_distance": 0.075
+    },
+    "g392_d9_wine_raised": {
+      "region": [
+        0.38645833333333335,
+        0.7444444444444445,
+        0.4786458333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage392/g392_d9_wine_raised.png",
+      "max_distance": 0.049
+    },
+    "g392_d9_wine_ready": {
+      "region": [
+        0.38645833333333335,
+        0.7574074074074074,
+        0.4786458333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage392/g392_d9_wine_ready.png",
+      "max_distance": 0.058
+    },
+    "g392_dimeng_button": {
+      "region": [
+        0.7630208333333334,
+        0.7981481481481482,
+        0.8484375,
+        0.8611111111111112
+      ],
+      "template": "ui/stage392/g392_dimeng_button_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g392_dimeng_select_prompt": {
+      "region": [
+        0.20833333333333334,
+        0.7138888888888889,
+        0.784375,
+        0.7444444444444445
+      ],
+      "template": "ui/stage392/g392_dimeng_select_prompt.png",
+      "max_distance": 0.079
+    },
+    "g392_h4_fire_slash_kept": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage392/g392_h4_fire_slash_kept.png",
+      "max_distance": 0.058
+    },
+    "g392_ha_garden_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage392/g392_ha_garden_ready.png",
+      "max_distance": 0.058
+    },
+    "g392_left_choose_discard_three": {
+      "region": [
+        0.2947916666666667,
+        0.6092592592592593,
+        0.44114583333333335,
+        0.6981481481481482
+      ],
+      "template": "ui/stage392/g392_left_choose_discard_three.png",
+      "max_distance": 0.072
+    },
+    "g392_no_second_card_after_discard": {
+      "region": [
+        0.1796875,
+        0.7944444444444444,
+        0.2708333333333333,
+        0.9611111111111111
+      ],
+      "template": "ui/stage392/g392_no_second_card_after_discard.png",
+      "max_distance": 0.095
+    },
+    "g392_official_club2_for_discard": {
+      "region": [
+        0.27291666666666664,
+        0.7601851851851852,
+        0.3625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage392/g392_official_club2_for_discard.png",
+      "max_distance": 0.08
+    },
+    "g392_official_diamond9_for_discard": {
+      "region": [
+        0.37135416666666665,
+        0.7601851851851852,
+        0.46041666666666664,
+        0.8398148148148148
+      ],
+      "template": "ui/stage392/g392_official_diamond9_for_discard.png",
+      "max_distance": 0.08
+    },
+    "g392_official_dimeng_active": {
+      "region": [
+        0.759375,
+        0.7509259259259259,
+        0.8552083333333333,
+        0.85
+      ],
+      "template": "ui/stage392/g392_official_dimeng_active.png",
+      "max_distance": 0.08
+    },
+    "g392_official_dimeng_open": {
+      "region": [
+        0.7640625,
+        0.7712962962962963,
+        0.8473958333333333,
+        0.8435185185185186
+      ],
+      "template": "ui/stage392/g392_official_dimeng_open.png",
+      "max_distance": 0.08
+    },
+    "g392_official_heart4_slash_first": {
+      "region": [
+        0.07552083333333333,
+        0.7601851851851852,
+        0.16510416666666666,
+        0.8398148148148148
+      ],
+      "template": "ui/stage392/g392_official_heart4_slash_first.png",
+      "max_distance": 0.08
+    },
+    "g392_official_heart_a_garden_for_discard": {
+      "region": [
+        0.17447916666666666,
+        0.7601851851851852,
+        0.2635416666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage392/g392_official_heart_a_garden_for_discard.png",
+      "max_distance": 0.08
+    },
+    "g392_official_yanbaihu_glow": {
+      "region": [
+        0.2828125,
+        0.3148148148148148,
+        0.428125,
+        0.35462962962962963
+      ],
+      "selected_glow": 0.11
+    },
+    "g392_official_yanbaihu_rescue": {
+      "region": [
+        0.34010416666666665,
+        0.11018518518518519,
+        0.3770833333333333,
+        0.25925925925925924
+      ],
+      "template": "ui/stage392/g392_official_yanbaihu_rescue.png",
+      "max_distance": 0.08
+    },
+    "g392_official_zhouyu_glow": {
+      "region": [
+        0.5697916666666667,
+        0.3148148148148148,
+        0.7161458333333334,
+        0.35462962962962963
+      ],
+      "selected_glow": 0.11
+    },
+    "g392_right_let_yanbaihu_draw": {
+      "region": [
+        0.4734375,
+        0.6092592592592593,
+        0.7020833333333333,
+        0.6981481481481482
+      ],
+      "template": "ui/stage392/g392_right_let_yanbaihu_draw.png",
+      "max_distance": 0.083
+    },
+    "g392_s2_slash_raised": {
+      "region": [
+        0.28229166666666666,
+        0.7444444444444445,
+        0.37447916666666664,
+        0.8231481481481482
+      ],
+      "template": "ui/stage392/g392_s2_slash_raised.png",
+      "max_distance": 0.051
+    },
+    "g392_s2_slash_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7574074074074074,
+        0.37447916666666664,
+        0.8361111111111111
+      ],
+      "template": "ui/stage392/g392_s2_slash_ready.png",
+      "max_distance": 0.058
+    },
+    "g392_yanbaihu_ready": {
+      "region": [
+        0.265625,
+        0.03611111111111111,
+        0.3109375,
+        0.13240740740740742
+      ],
+      "template": "ui/stage392/g392_yanbaihu_ready.png",
+      "max_distance": 0.097
+    },
+    "g392_yanbaihu_selected": {
+      "region": [
+        0.2598958333333333,
+        0.30185185185185187,
+        0.4015625,
+        0.35648148148148145
+      ],
+      "template": "ui/stage392/g392_yanbaihu_selected.png",
+      "max_distance": 0.087
+    },
+    "g392_zhouyu_ready": {
+      "region": [
+        0.6052083333333333,
+        0.03425925925925926,
+        0.6421875,
+        0.14074074074074075
+      ],
+      "template": "ui/stage392/g392_zhouyu_ready.png",
+      "max_distance": 0.093
+    },
+    "g392_zhouyu_selected": {
+      "region": [
+        0.5994791666666667,
+        0.29907407407407405,
+        0.7447916666666666,
+        0.3537037037037037
+      ],
+      "template": "ui/stage392/g392_zhouyu_selected.png",
+      "max_distance": 0.087
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "发动缔盟",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.8078125,
+        0.8092592592592592
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g392_dimeng_button"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g392_official_dimeng_open"
+        ]
+      ]
+    },
+    {
+      "label": "缔盟先选左上严白虎",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.3359375,
+        0.16944444444444445
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g392_dimeng_select_prompt",
+        "g392_yanbaihu_ready"
+      ],
+      "expect_any": [
+        [
+          "g392_official_dimeng_active"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g392_dimeng_select_prompt",
+          "g392_yanbaihu_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g392_dimeng_select_prompt",
+          "g392_yanbaihu_selected",
+          "g392_zhouyu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "缔盟再选右上界周瑜",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6682291666666667,
+        0.16944444444444445
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g392_dimeng_select_prompt",
+        "g392_yanbaihu_selected",
+        "g392_zhouyu_ready"
+      ],
+      "expect_any": [
+        [
+          "g392_official_yanbaihu_glow",
+          "battle_disabled_confirm"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g392_official_yanbaihu_glow",
+          "g392_official_zhouyu_glow",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认缔盟交换严白虎和界周瑜的手牌",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "缔盟差额选择左项弃置3张牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g392_left_choose_discard_three",
+      "expect": [
+        "g392_left_choose_discard_three",
+        "g392_right_let_yanbaihu_draw"
+      ]
+    },
+    {
+      "label": "先选第四槽方块9酒",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.415625,
+        0.8703703703703703
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g392_choose_discards_prompt",
+        "g392_d9_wine_ready"
+      ],
+      "expect_any": [
+        [
+          "g392_official_diamond9_for_discard"
+        ]
+      ]
+    },
+    {
+      "label": "再选第三槽梅花2杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.31666666666666665,
+        0.8703703703703703
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g392_choose_discards_prompt",
+        "g392_d9_wine_raised",
+        "g392_s2_slash_ready"
+      ],
+      "expect_any": [
+        [
+          "g392_official_club2_for_discard"
+        ]
+      ]
+    },
+    {
+      "label": "再选第二槽红桃A桃园结义",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.21875,
+        0.8703703703703703
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g392_choose_discards_prompt",
+        "g392_d9_wine_raised",
+        "g392_s2_slash_raised",
+        "g392_ha_garden_ready"
+      ],
+      "expect_any": [
+        [
+          "g392_official_heart_a_garden_for_discard"
+        ]
+      ]
+    },
+    {
+      "label": "确认弃置酒、杀、桃园结义，保留红桃4火杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "选择仅余的红桃4火杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.11614583333333334,
+        0.8703703703703703
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g392_h4_fire_slash_kept",
+        "g392_no_second_card_after_discard"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g392_official_heart4_slash_first"
+        ]
+      ]
+    },
+    {
+      "label": "确认火杀已自动指向右上界周瑜",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "取消救援被寄篱追加并濒死的严白虎",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g392_official_yanbaihu_rescue",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

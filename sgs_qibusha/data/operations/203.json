@@ -1,0 +1,129 @@
+{
+  "stage": 203,
+  "source": "https://www.bilibili.com/video/BV1P5XhBfEm7/?p=3",
+  "stage_name": "护主周全",
+  "difficulty": "困难",
+  "objective": "一回合内击杀地主",
+  "player": "周仓",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "用♥7无中生有，摸到♦7杀和♣Q借刀杀人。用♦6杀打右上地主庞德，等其打出♦2闪。",
+      "source_seconds": [
+        1,
+        5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7无中生有",
+            "intent": "用",
+            "instruction": "用♥7无中生有"
+          },
+          "evidence": "用♥7无中生有"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打右上地主庞德",
+            "target": "右上地主庞德"
+          },
+          "evidence": "用♦6杀打右上地主庞德"
+        },
+        {
+          "op": "wait",
+          "value": "等其打出♦2闪",
+          "evidence": "等其打出♦2闪"
+        }
+      ],
+      "postcondition": "摸到♦7杀和♣Q借刀杀人。等其打出♦2闪"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "第一个忠勇提示选择最左队友关羽，把庞德打出的♦2闪交给关羽。第二个忠勇提示选♦7杀，对右上庞德再出一杀并确认。",
+      "source_seconds": [
+        5,
+        8
+      ],
+      "inputs": [
+        {
+          "op": "select_target",
+          "value": "最左队友关羽",
+          "evidence": "第一个忠勇提示选择最左队友关羽"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦7杀"
+            ]
+          },
+          "evidence": "第二个忠勇提示选♦7杀"
+        },
+        {
+          "op": "select_target",
+          "value": "右上庞德",
+          "evidence": "对右上庞德再出一杀并确认"
+        },
+        {
+          "op": "confirm",
+          "value": "忠勇出杀",
+          "evidence": "对右上庞德再出一杀并确认"
+        }
+      ],
+      "postcondition": "庞德打出的♦2闪交给关羽"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♣Q借刀杀人，先选最左持青龙偃月刀的关羽，再选右上庞德。等关羽武圣把刚得到的♦2闪当杀，取消庞德求桃，等待胜利。",
+      "source_seconds": [
+        8,
+        19
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣Q借刀杀人",
+            "intent": "用",
+            "instruction": "用♣Q借刀杀人"
+          },
+          "evidence": "用♣Q借刀杀人"
+        },
+        {
+          "op": "select_target",
+          "value": "最左持青龙偃月刀的关羽",
+          "evidence": "先选最左持青龙偃月刀的关羽"
+        },
+        {
+          "op": "select_target",
+          "value": "右上庞德",
+          "evidence": "再选右上庞德"
+        },
+        {
+          "op": "wait",
+          "value": "等关羽武圣把刚得到的♦2闪当杀",
+          "evidence": "等关羽武圣把刚得到的♦2闪当杀"
+        },
+        {
+          "op": "cancel",
+          "value": "取消庞德求桃",
+          "evidence": "取消庞德求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等关羽武圣把刚得到的♦2闪当杀。等待胜利"
+    }
+  ]
+}

@@ -1,0 +1,619 @@
+{
+  "stage": 520,
+  "title": "猛虎破董",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=120",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g520_dK_slash_on_table": {
+      "region": [
+        0.45625,
+        0.39351851851851855,
+        0.5395833333333333,
+        0.4685185185185185
+      ],
+      "template": "ui/stage520/g520_dK_slash_on_table.png",
+      "max_distance": 0.07
+    },
+    "g520_dK_slash_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16510416666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage520/g520_dK_slash_ready.png",
+      "max_distance": 0.061
+    },
+    "g520_dongzhuo_dying_prompt": {
+      "region": [
+        0.35052083333333334,
+        0.7138888888888889,
+        0.6536458333333334,
+        0.7472222222222222
+      ],
+      "template": "ui/stage520/g520_dongzhuo_dying_prompt.png",
+      "max_distance": 0.078
+    },
+    "g520_dongzhuo_not_chosen_polu": {
+      "region": [
+        0.6052083333333333,
+        0.2601851851851852,
+        0.73125,
+        0.3490740740740741
+      ],
+      "template": "ui/stage520/g520_dongzhuo_not_chosen_polu.png",
+      "max_distance": 0.092
+    },
+    "g520_end_play_empty_hand_button": {
+      "region": [
+        0.61875,
+        0.6148148148148148,
+        0.7296875,
+        0.7027777777777777
+      ],
+      "template": "ui/stage520/g520_end_play_empty_hand_button.png",
+      "max_distance": 0.088
+    },
+    "g520_guding_equip_prompt": {
+      "region": [
+        0.3182291666666667,
+        0.7138888888888889,
+        0.6890625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage520/g520_guding_equip_prompt.png",
+      "max_distance": 0.078
+    },
+    "g520_guding_on_table": {
+      "region": [
+        0.45,
+        0.3962962962962963,
+        0.5338541666666666,
+        0.46574074074074073
+      ],
+      "template": "ui/stage520/g520_guding_on_table.png",
+      "max_distance": 0.081
+    },
+    "g520_huaxiong_dying_after_guding": {
+      "region": [
+        0.3609375,
+        0.7138888888888889,
+        0.640625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage520/g520_huaxiong_dying_after_guding.png",
+      "max_distance": 0.078
+    },
+    "g520_huaxiong_neutral_dead": {
+      "region": [
+        0.2890625,
+        0.05740740740740741,
+        0.3770833333333333,
+        0.32314814814814813
+      ],
+      "template": "ui/stage520/g520_huaxiong_neutral_dead.png",
+      "max_distance": 0.102
+    },
+    "g520_huaxiong_no_hand_before_slash": {
+      "region": [
+        0.2671875,
+        0.2759259259259259,
+        0.39010416666666664,
+        0.34074074074074073
+      ],
+      "template": "ui/stage520/g520_huaxiong_no_hand_before_slash.png",
+      "max_distance": 0.084
+    },
+    "g520_polu_choose_arbitrary_targets": {
+      "region": [
+        0.359375,
+        0.7138888888888889,
+        0.6463541666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage520/g520_polu_choose_arbitrary_targets.png",
+      "max_distance": 0.078
+    },
+    "g520_sA_guding_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7342592592592593,
+        0.26927083333333335,
+        0.799074074074074
+      ],
+      "template": "ui/stage520/g520_sA_guding_raised.png",
+      "max_distance": 0.061
+    },
+    "g520_sA_guding_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.26927083333333335,
+        0.8231481481481482
+      ],
+      "template": "ui/stage520/g520_sA_guding_ready.png",
+      "max_distance": 0.061
+    },
+    "g520_soul_left_draw_four_discard_one": {
+      "region": [
+        0.35052083333333334,
+        0.6194444444444445,
+        0.4734375,
+        0.6851851851851852
+      ],
+      "template": "ui/stage520/g520_soul_left_draw_four_discard_one.png",
+      "max_distance": 0.07
+    },
+    "g520_soul_right_draw_one_discard_four": {
+      "region": [
+        0.5276041666666667,
+        0.6194444444444445,
+        0.6520833333333333,
+        0.6851851851851852
+      ],
+      "template": "ui/stage520/g520_soul_right_draw_one_discard_four.png",
+      "max_distance": 0.07
+    },
+    "g520_sunjian_not_chosen_polu": {
+      "region": [
+        0.8598958333333333,
+        0.9092592592592592,
+        0.9901041666666667,
+        0.9944444444444445
+      ],
+      "template": "ui/stage520/g520_sunjian_not_chosen_polu.png",
+      "max_distance": 0.09
+    },
+    "g520_xiahou_available_for_polu": {
+      "region": [
+        0.049479166666666664,
+        0.23425925925925925,
+        0.07708333333333334,
+        0.34074074074074073
+      ],
+      "template": "ui/stage520/g520_xiahou_available_for_polu.png",
+      "max_distance": 0.089
+    },
+    "g520_xiahou_selected_for_polu": {
+      "region": [
+        0.036458333333333336,
+        0.47685185185185186,
+        0.19166666666666668,
+        0.5574074074074075
+      ],
+      "template": "ui/stage520/g520_xiahou_selected_for_polu.png",
+      "max_distance": 0.093
+    },
+    "g520_xiahou_yielded_two_slashes": {
+      "region": [
+        0.0625,
+        0.375,
+        0.14322916666666666,
+        0.44814814814814813
+      ],
+      "template": "ui/stage520/g520_xiahou_yielded_two_slashes.png",
+      "max_distance": 0.087
+    },
+    "g520_yaowu_left_recover_one": {
+      "region": [
+        0.35052083333333334,
+        0.6194444444444445,
+        0.46770833333333334,
+        0.6824074074074075
+      ],
+      "template": "ui/stage520/g520_yaowu_left_recover_one.png",
+      "max_distance": 0.07
+    },
+    "g520_yaowu_reward_choice": {
+      "region": [
+        0.29791666666666666,
+        0.7138888888888889,
+        0.6979166666666666,
+        0.7472222222222222
+      ],
+      "template": "ui/stage520/g520_yaowu_reward_choice.png",
+      "max_distance": 0.078
+    },
+    "g520_yaowu_right_draw_one": {
+      "region": [
+        0.5291666666666667,
+        0.6194444444444445,
+        0.6536458333333334,
+        0.6824074074074075
+      ],
+      "template": "ui/stage520/g520_yaowu_right_draw_one.png",
+      "max_distance": 0.07
+    },
+    "g520_yinghun_offer": {
+      "region": [
+        0.18333333333333332,
+        0.7138888888888889,
+        0.6447916666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage520/g520_yinghun_offer.png",
+      "max_distance": 0.078
+    },
+    "g520_yinghun_offer_step2_0231": {
+      "region": [
+        0.178125,
+        0.7175925925925926,
+        0.7640625,
+        0.7444444444444445
+      ],
+      "template": "ui/stage520/g520_yinghun_offer_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g520_zhangfei_available_for_polu": {
+      "region": [
+        0.8583333333333333,
+        0.22407407407407406,
+        0.8875,
+        0.31296296296296294
+      ],
+      "template": "ui/stage520/g520_zhangfei_available_for_polu.png",
+      "max_distance": 0.089
+    },
+    "g520_zhangfei_available_yinghun": {
+      "region": [
+        0.8583333333333333,
+        0.2212962962962963,
+        0.8921875,
+        0.33055555555555555
+      ],
+      "template": "ui/stage520/g520_zhangfei_available_yinghun.png",
+      "max_distance": 0.091
+    },
+    "g520_zhangfei_available_yinghun_step2_0231": {
+      "region": [
+        0.86875,
+        0.2175925925925926,
+        0.9916666666666667,
+        0.4925925925925926
+      ],
+      "template": "ui/stage520/g520_zhangfei_available_yinghun_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g520_zhangfei_final_hJ_slash": {
+      "region": [
+        0.46041666666666664,
+        0.39351851851851855,
+        0.5411458333333333,
+        0.4685185185185185
+      ],
+      "template": "ui/stage520/g520_zhangfei_final_hJ_slash.png",
+      "max_distance": 0.08
+    },
+    "g520_zhangfei_selected_early": {
+      "region": [
+        0.846875,
+        0.47962962962962963,
+        0.9963541666666667,
+        0.5601851851851852
+      ],
+      "template": "ui/stage520/g520_zhangfei_selected_early.png",
+      "max_distance": 0.092
+    },
+    "g520_zhangfei_selected_for_polu": {
+      "region": [
+        0.846875,
+        0.47962962962962963,
+        0.9963541666666667,
+        0.5601851851851852
+      ],
+      "template": "ui/stage520/g520_zhangfei_selected_for_polu.png",
+      "max_distance": 0.092
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "fixed_hand_ready_standard_1_1": {
+      "hand_slot_ready": {
+        "count": 1,
+        "slot": 1
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "英魂选择右侧忠臣张飞",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.9197916666666667,
+        0.3648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g520_yinghun_offer",
+        "g520_zhangfei_available_yinghun"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g520_yinghun_offer_step2_0231",
+          "g520_zhangfei_available_yinghun_step2_0231"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g520_yinghun_offer",
+          "g520_zhangfei_selected_early"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对张飞选中并确定英魂",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g520_yinghun_offer",
+        "g520_zhangfei_selected_early"
+      ],
+      "skip_if": [
+        [
+          "g520_soul_left_draw_four_discard_one",
+          "g520_soul_right_draw_one_discard_four"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "左项「摸4弃1」，让张飞留下四张牌",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.409375,
+        0.6537037037037037
+      ],
+      "expect": [
+        "g520_soul_left_draw_four_discard_one",
+        "g520_soul_right_draw_one_discard_four"
+      ]
+    },
+    {
+      "label": "选择第二槽黑桃A古锭刀",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.21770833333333334,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g520_sA_guding_ready"
+      ]
+    },
+    {
+      "label": "装备黑桃A古锭刀",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g520_sA_guding_raised",
+        "g520_guding_equip_prompt"
+      ]
+    },
+    {
+      "label": "把方块K杀拖给左上空手内奸华雄",
+      "timeout": 16,
+      "settle": 0.14,
+      "swipe": {
+        "start": [
+          0.11666666666666667,
+          0.8518518518518519
+        ],
+        "end": [
+          0.3578125,
+          0.16944444444444445
+        ],
+        "milliseconds": 270
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g520_guding_on_table",
+        "g520_huaxiong_no_hand_before_slash",
+        "g520_dK_slash_ready"
+      ]
+    },
+    {
+      "label": "耀武二选一，点左侧回复1点体力",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4078125,
+        0.6537037037037037
+      ],
+      "expect": [
+        "g520_yaowu_reward_choice",
+        "g520_yaowu_left_recover_one",
+        "g520_yaowu_right_draw_one",
+        "g520_dK_slash_on_table"
+      ]
+    },
+    {
+      "label": "取消华雄濒死求桃",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g520_huaxiong_dying_after_guding",
+        "g520_dK_slash_on_table"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g520_polu_choose_arbitrary_targets",
+          "g520_huaxiong_neutral_dead"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "破虏先选择右侧张飞",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.9197916666666667,
+        0.3648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g520_polu_choose_arbitrary_targets",
+        "g520_huaxiong_neutral_dead",
+        "g520_zhangfei_available_for_polu"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g520_polu_choose_arbitrary_targets",
+          "g520_zhangfei_selected_for_polu"
+        ],
+        [
+          "battle_active_confirm",
+          "g520_polu_choose_arbitrary_targets",
+          "g520_zhangfei_selected_for_polu",
+          "g520_xiahou_selected_for_polu"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "破虏再选择左侧界夏侯惇",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.109375,
+        0.3648148148148148
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g520_polu_choose_arbitrary_targets",
+        "g520_huaxiong_neutral_dead",
+        "g520_zhangfei_selected_for_polu",
+        "g520_xiahou_available_for_polu"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g520_polu_choose_arbitrary_targets",
+          "g520_zhangfei_selected_for_polu",
+          "g520_xiahou_selected_for_polu",
+          "g520_dongzhuo_not_chosen_polu",
+          "g520_sunjian_not_chosen_polu"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "仅左侧界夏侯惇和右侧张飞已选中，两人各摸一张红桃10杀",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g520_polu_choose_arbitrary_targets",
+        "g520_zhangfei_selected_for_polu",
+        "g520_xiahou_selected_for_polu",
+        "g520_dongzhuo_not_chosen_polu",
+        "g520_sunjian_not_chosen_polu"
+      ]
+    },
+    {
+      "label": "清俭已暂存两张牌，点结束出牌，由张飞接力",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.6744791666666666,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g520_end_play_empty_hand_button",
+        "g520_xiahou_yielded_two_slashes",
+        "g520_huaxiong_neutral_dead"
+      ]
+    },
+    {
+      "label": "取消张飞连续用杀之后界董卓的求桃",
+      "timeout": 28,
+      "settle": 0.14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g520_dongzhuo_dying_prompt",
+        "g520_zhangfei_final_hJ_slash",
+        "g520_huaxiong_neutral_dead"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

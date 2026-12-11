@@ -1,0 +1,245 @@
+{
+  "stage": 256,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=56",
+  "stage_name": "割须弃袍",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "神马超",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "对左上主公界曹操使用♥Q过河拆桥，弃掉他唯一的手牌♦9酒。",
+      "source_seconds": [
+        16.4,
+        20
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥Q过河拆桥",
+            "target": "左上主公界曹操",
+            "instruction": "对左上主公界曹操使用♥Q过河拆桥"
+          },
+          "evidence": "对左上主公界曹操使用♥Q过河拆桥"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃掉他唯一的手牌♦9酒",
+            "cards": [
+              "♦9酒"
+            ],
+            "zone": "手牌"
+          },
+          "evidence": "弃掉他唯一的手牌♦9酒"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♠J铁索连环，只选界曹操，确认他处于连环。",
+      "source_seconds": [
+        23.3,
+        27.3
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环"
+          },
+          "evidence": "用♠J铁索连环"
+        },
+        {
+          "op": "choose_option",
+          "value": "只选界曹操",
+          "evidence": "只选界曹操"
+        },
+        {
+          "op": "confirm",
+          "value": "确认他处于连环",
+          "evidence": "确认他处于连环"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "先装备♠A古锭刀，接着用♦Q方天画戟替换。保留♠4雷杀为唯一手牌。",
+      "source_seconds": [
+        28.4,
+        30.8
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "装备",
+            "instruction": "装备♠A古锭刀"
+          },
+          "evidence": "先装备♠A古锭刀"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦Q方天画戟",
+            "intent": "用",
+            "instruction": "用♦Q方天画戟替换"
+          },
+          "evidence": "接着用♦Q方天画戟替换"
+        }
+      ],
+      "postcondition": "保留♠4雷杀为唯一手牌"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "打♠4雷杀，用方天画戟同时选左上界曹操和右上忠臣曹洪后确认。",
+      "source_seconds": [
+        30.8,
+        33
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "打",
+            "instruction": "打♠4雷杀"
+          },
+          "evidence": "打♠4雷杀"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "方天画戟",
+            "intent": "用",
+            "instruction": "用方天画戟同时选左上界曹操和右上忠臣曹洪",
+            "target": "左上界曹操和右上忠臣曹洪"
+          },
+          "evidence": "用方天画戟同时选左上界曹操和右上忠臣曹洪"
+        },
+        {
+          "op": "confirm",
+          "value": "后确认",
+          "evidence": "用方天画戟同时选左上界曹操和右上忠臣曹洪后确认"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "出现【霆威】的二次目标提示时，选右上曹洪并确认，等技能和雷杀结算。中间反复点选可以省去。神马会从雷伤结算中摸到♦3顺手牵羊、♣7南蛮入侵和♠K南蛮入侵。",
+      "source_seconds": [
+        33.6,
+        51.4
+      ],
+      "inputs": [
+        {
+          "op": "select_target",
+          "value": "右上曹洪",
+          "evidence": "选右上曹洪",
+          "when": "出现【霆威】的二次目标提示时"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "选右上曹洪并确认"
+        },
+        {
+          "op": "wait",
+          "value": "等技能和雷杀结算",
+          "evidence": "等技能和雷杀结算"
+        }
+      ],
+      "postcondition": "等技能和雷杀结算",
+      "unresolved": [
+        {
+          "source_text": "中间反复点选可以省去",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "神马会从雷伤结算中摸到♦3顺手牵羊、♣7南蛮入侵和♠K南蛮入侵",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "对界曹操用♦3顺手牵羊，拿走其余下的唯一手牌，核对获得♠4雷杀。",
+      "source_seconds": [
+        58.5,
+        61.2
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "target": "界曹操",
+            "instruction": "对界曹操用♦3顺手牵羊"
+          },
+          "evidence": "对界曹操用♦3顺手牵羊"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "拿走其余下的唯一手牌",
+            "zone": "手牌"
+          },
+          "evidence": "拿走其余下的唯一手牌"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "核对获得♠4雷杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "用♠K南蛮入侵。问是否用桃救界曹操时取消，等主公阵亡。",
+      "source_seconds": [
+        62.8,
+        75.4
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠K南蛮入侵",
+            "intent": "用",
+            "instruction": "用♠K南蛮入侵"
+          },
+          "evidence": "用♠K南蛮入侵"
+        },
+        {
+          "op": "cancel",
+          "value": "取消",
+          "evidence": "问是否用桃救界曹操时取消",
+          "when": "问是否用桃救界曹操"
+        },
+        {
+          "op": "wait",
+          "value": "等主公阵亡",
+          "evidence": "等主公阵亡"
+        }
+      ],
+      "postcondition": "等主公阵亡"
+    }
+  ]
+}

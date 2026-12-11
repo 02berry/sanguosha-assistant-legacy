@@ -1,0 +1,214 @@
+{
+  "stage": 175,
+  "source": "https://www.bilibili.com/video/BV1YUX5BhEDs/?p=5",
+  "stage_name": "鼎力相助",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "关平",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "observe",
+      "source_text": "等最左吴懿以借刀杀人要求关平对正上陈宫出杀，此时取消，交出原装备♠5青龙偃月刀。等待吴懿装备青龙刀。",
+      "source_seconds": [
+        1,
+        5
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等最左吴懿以借刀杀人要求关平对正上陈宫出杀",
+          "evidence": "等最左吴懿以借刀杀人要求关平对正上陈宫出杀"
+        },
+        {
+          "op": "wait",
+          "value": "等待吴懿装备青龙刀",
+          "evidence": "等待吴懿装备青龙刀"
+        }
+      ],
+      "postcondition": "等最左吴懿以借刀杀人要求关平对正上陈宫出杀。等待吴懿装备青龙刀",
+      "unresolved": [
+        {
+          "source_text": "此时取消",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "交出原装备♠5青龙偃月刀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "cancel",
+      "source_text": "吴懿用第一张杀打陈宫时，龙吟弃手里♣2杀，让吴懿继续出杀。其第二张杀打最右公孙瓒时取消龙吟，保留三张牌。",
+      "source_seconds": [
+        5,
+        12
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消龙吟",
+          "evidence": "其第二张杀打最右公孙瓒时取消龙吟",
+          "when": "其第二张杀打最右公孙瓒"
+        }
+      ],
+      "postcondition": "保留三张牌",
+      "unresolved": [
+        {
+          "source_text": "龙吟弃手里♣2杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "让吴懿继续出杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "吴懿用第一张杀打陈宫时",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "轮到关平后，用♠J铁索连环横置正上陈宫与最右公孙瓒。用♦3顺手牵羊取吴懿装备区♠5青龙偃月刀并装备。",
+      "source_seconds": [
+        12,
+        19
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环横置正上陈宫与最右公孙瓒"
+          },
+          "evidence": "用♠J铁索连环横置正上陈宫与最右公孙瓒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♦3顺手牵羊取吴懿装备区♠5青龙偃月刀并装备"
+          },
+          "evidence": "用♦3顺手牵羊取吴懿装备区♠5青龙偃月刀并装备"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "轮到关平后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "用♥10杀打陈宫。龙吟选手里♣5杀弃置，摸到♦A诸葛连弩并保留在手里。让陈宫降至1点体力并触发智迟。",
+      "source_seconds": [
+        19,
+        25
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥10杀",
+            "intent": "用",
+            "instruction": "用♥10杀打陈宫",
+            "target": "陈宫"
+          },
+          "evidence": "用♥10杀打陈宫"
+        }
+      ],
+      "postcondition": "摸到♦A诸葛连弩并保留在手里",
+      "unresolved": [
+        {
+          "source_text": "龙吟选手里♣5杀弃置",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "让陈宫降至1点体力并触发智迟",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "使用♥3五谷丰登并选♥2火攻，让其他角色自行拿牌。用♥2火攻指定最右公孙瓒。他展示♦4闪后，弃♦A诸葛连弩确认伤害。",
+      "source_seconds": [
+        25,
+        34
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥3五谷丰登",
+            "intent": "使用",
+            "instruction": "使用♥3五谷丰登并选♥2火攻",
+            "target": "♥2火攻"
+          },
+          "evidence": "使用♥3五谷丰登并选♥2火攻"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻指定最右公孙瓒",
+            "target": "最右公孙瓒"
+          },
+          "evidence": "用♥2火攻指定最右公孙瓒"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♦A诸葛连弩确认伤害",
+            "cards": [
+              "♦A诸葛连弩"
+            ]
+          },
+          "evidence": "弃♦A诸葛连弩确认伤害"
+        }
+      ],
+      "postcondition": "他展示♦4闪后",
+      "unresolved": [
+        {
+          "source_text": "让其他角色自行拿牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "cancel",
+      "source_text": "取消公孙瓒和陈宫的濒死求桃，等待公孙瓒阵亡奖励与铁索对陈宫的传导及胜利。",
+      "source_seconds": [
+        33,
+        50
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消公孙瓒和陈宫的濒死求桃",
+          "evidence": "取消公孙瓒和陈宫的濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待公孙瓒阵亡奖励与铁索对陈宫的传导及胜利",
+          "evidence": "等待公孙瓒阵亡奖励与铁索对陈宫的传导及胜利"
+        }
+      ],
+      "postcondition": "等待公孙瓒阵亡奖励与铁索对陈宫的传导及胜利"
+    }
+  ]
+}

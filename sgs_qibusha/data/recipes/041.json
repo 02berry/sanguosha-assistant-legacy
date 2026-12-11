@@ -1,0 +1,351 @@
+{
+  "stage": 41,
+  "title": "教练军马",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1wpXHBaE1m/?p=1",
+  "locators": {
+    "g41_chain_disabled": {
+      "hand_template": "ui/hand/card_chain_spade_j.png",
+      "hand_state": "disabled"
+    },
+    "g41_fire_attack_ready": {
+      "hand_template": "ui/stage35/s35_fire_h2_label.png",
+      "hand_state": "ready"
+    },
+    "g41_fire_attack_raised": {
+      "hand_template": "ui/stage35/s35_fire_h2_label.png",
+      "hand_state": "raised"
+    },
+    "g41_spade3_wine_ready": {
+      "hand_template": "ui/stage19/s19_wine_spade_3_label.png",
+      "hand_state": "ready"
+    },
+    "g41_spade3_wine_raised": {
+      "hand_template": "ui/stage19/s19_wine_spade_3_label.png",
+      "hand_state": "auto_raised"
+    },
+    "g41_gaoshun_selected": {
+      "region": [
+        0.25364583333333335,
+        0.1111111111111111,
+        0.29739583333333336,
+        0.24166666666666667
+      ],
+      "selected_glow": 0.027
+    },
+    "g41_lvbu_selected": {
+      "region": [
+        0.5557291666666667,
+        0.12222222222222222,
+        0.6161458333333333,
+        0.22685185185185186
+      ],
+      "selected_glow": 0.023
+    },
+    "g41_lvbu_left_unselected": {
+      "region": [
+        0.5557291666666667,
+        0.12222222222222222,
+        0.6161458333333333,
+        0.22685185185185186
+      ],
+      "unselected_glow": 0.023
+    },
+    "g41_tuxi_native_title": {
+      "region": [
+        0.46197916666666666,
+        0.262037037037037,
+        0.5364583333333334,
+        0.30648148148148147
+      ],
+      "template": "ui/g41_tuxi_native_title.png",
+      "max_distance": 0.085
+    },
+    "g41_tuxi_native_gaoshun": {
+      "region": [
+        0.4401041666666667,
+        0.40185185185185185,
+        0.4630208333333333,
+        0.5166666666666667
+      ],
+      "template": "ui/g41_tuxi_native_gaoshun.png",
+      "max_distance": 0.085
+    },
+    "g41_tuxi_native_card": {
+      "region": [
+        0.490625,
+        0.4074074074074074,
+        0.5567708333333333,
+        0.5175925925925926
+      ],
+      "template": "ui/g41_tuxi_native_card.png",
+      "max_distance": 0.085
+    },
+    "g41_native_left_linked": {
+      "region": [
+        0.2859375,
+        0.1527777777777778,
+        0.29739583333333336,
+        0.1787037037037037
+      ],
+      "template": "ui/g41_native_left_linked.png",
+      "max_distance": 0.052
+    },
+    "g41_native_right_linked": {
+      "region": [
+        0.571875,
+        0.15185185185185185,
+        0.5817708333333333,
+        0.17777777777777778
+      ],
+      "template": "ui/g41_native_right_linked.png",
+      "max_distance": 0.056
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "突袭只选左上界高顺，保留吕布的黑桃5雷杀",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g41_chain_disabled"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g41_chain_disabled",
+        "g41_gaoshun_selected",
+        "g41_lvbu_left_unselected"
+      ]
+    },
+    {
+      "label": "橙边确认只针对界高顺",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g41_chain_disabled",
+        "g41_gaoshun_selected",
+        "g41_lvbu_left_unselected"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "拿高顺唯一背面牌红桃2火攻",
+      "expect": [
+        "g41_tuxi_native_title",
+        "g41_tuxi_native_card",
+        "g41_tuxi_native_gaoshun"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.5229166666666667,
+        0.4898148148148148
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g41_fire_attack_ready",
+        "card_chain_spade_j_ready"
+      ]
+    },
+    {
+      "label": "选择铁索连环",
+      "expect": [
+        "battle_idle",
+        "card_chain_spade_j_ready",
+        "g41_fire_attack_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "card_chain_spade_j_ready"
+    },
+    {
+      "label": "先横置界高顺",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_chain_spade_j_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_chain_spade_j_raised",
+          "g41_gaoshun_selected"
+        ],
+        [
+          "battle_disabled_confirm",
+          "card_chain_spade_j_raised",
+          "g41_gaoshun_selected"
+        ]
+      ]
+    },
+    {
+      "label": "再连上吕布",
+      "expect": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g41_gaoshun_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g41_gaoshun_selected",
+        "g41_lvbu_selected"
+      ]
+    },
+    {
+      "label": "确认双边框，两名对手均横置",
+      "expect": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g41_gaoshun_selected",
+        "g41_lvbu_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "两名对手均横置后选择红桃2火攻",
+      "expect": [
+        "battle_idle",
+        "g41_fire_attack_ready",
+        "g41_spade3_wine_ready",
+        "g41_native_left_linked",
+        "g41_native_right_linked"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g41_fire_attack_ready"
+    },
+    {
+      "label": "指定右上吕布",
+      "expect": [
+        "battle_disabled_confirm",
+        "g41_fire_attack_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g41_fire_attack_raised",
+        "g41_lvbu_selected"
+      ]
+    },
+    {
+      "label": "确认火攻吕布。自己虽有手牌，不能替换为自己。",
+      "expect": [
+        "battle_active_confirm",
+        "g41_fire_attack_raised",
+        "g41_lvbu_selected"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "吕布展示黑桃雷杀后选择同花色黑桃3酒",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g41_spade3_wine_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g41_spade3_wine_ready",
+      "skip_if": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g41_spade3_wine_raised"
+      ]
+    },
+    {
+      "label": "弃酒后火伤经铁索传给界高顺",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g41_spade3_wine_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "有求桃响应时取消，无牌跳过后等待红桃4火杀",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "guide_cancel",
+      "skip_if": [
+        "battle_idle",
+        "card_slash_fire_heart_4_ready"
+      ]
+    },
+    {
+      "label": "界高顺死亡且拿到红桃4火杀后选择该牌",
+      "expect": [
+        "battle_idle",
+        "card_slash_fire_heart_4_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "card_slash_fire_heart_4_ready"
+    },
+    {
+      "label": "确认火杀吕布",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_fire_heart_4_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "吕布仍提示求桃时取消，若无牌跳过已生效则直接结算。",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "guide_cancel"
+    }
+  ]
+}

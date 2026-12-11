@@ -1,0 +1,428 @@
+{
+  "stage": 37,
+  "title": "棋逢对手",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV14tXEBhEsS/?p=7",
+  "locators": {
+    "s37_objective": {
+      "region": [
+        0.033854166666666664,
+        0.06851851851851852,
+        0.16458333333333333,
+        0.14351851851851852
+      ],
+      "template": "ui/stage37/s37_objective.png",
+      "max_distance": 0.08
+    },
+    "s37_zhuge_bazhen": {
+      "region": [
+        0.4609375,
+        0.24259259259259258,
+        0.5359375,
+        0.2898148148148148
+      ],
+      "template": "ui/stage37/s37_zhuge_bazhen.png",
+      "max_distance": 0.085
+    },
+    "s37_self_portrait": {
+      "region": [
+        0.8671875,
+        0.7055555555555556,
+        0.8875,
+        0.7703703703703704
+      ],
+      "template": "ui/stage37/s37_self_portrait.png",
+      "max_distance": 0.095
+    },
+    "s37_show_prompt": {
+      "region": [
+        0.246875,
+        0.7138888888888889,
+        0.75,
+        0.7490740740740741
+      ],
+      "template": "ui/stage37/s37_show_prompt.png",
+      "max_distance": 0.095
+    },
+    "s37_discard_prompt": {
+      "region": [
+        0.26145833333333335,
+        0.7138888888888889,
+        0.7421875,
+        0.7490740740740741
+      ],
+      "template": "ui/stage37/s37_discard_prompt.png",
+      "max_distance": 0.095
+    },
+    "s37_fankui_prompt": {
+      "region": [
+        0.2765625,
+        0.7138888888888889,
+        0.7270833333333333,
+        0.7490740740740741
+      ],
+      "template": "ui/stage37/s37_fankui_prompt.png",
+      "max_distance": 0.095
+    },
+    "s37_fankui_title": {
+      "region": [
+        0.44583333333333336,
+        0.24537037037037038,
+        0.5651041666666666,
+        0.3111111111111111
+      ],
+      "template": "ui/stage37/s37_fankui_title.png",
+      "max_distance": 0.09
+    },
+    "s37_fankui_vine": {
+      "region": [
+        0.39947916666666666,
+        0.33425925925925926,
+        0.4864583333333333,
+        0.41388888888888886
+      ],
+      "template": "ui/stage37/s37_fankui_vine.png",
+      "max_distance": 0.079
+    },
+    "s37_judge_old_d8": {
+      "region": [
+        0.47604166666666664,
+        0.25092592592592594,
+        0.5723958333333333,
+        0.3537037037037037
+      ],
+      "template": "ui/stage37/s37_judge_old_d8.png",
+      "max_distance": 0.078
+    },
+    "s37_judge_prompt": {
+      "region": [
+        0.2708333333333333,
+        0.6416666666666667,
+        0.7276041666666667,
+        0.7027777777777777
+      ],
+      "template": "ui/stage37/s37_judge_prompt.png",
+      "max_distance": 0.097
+    },
+    "s37_zhuge_dying_prompt": {
+      "region": [
+        0.2911458333333333,
+        0.7138888888888889,
+        0.7067708333333333,
+        0.7490740740740741
+      ],
+      "template": "ui/stage37/s37_zhuge_dying_prompt.png",
+      "max_distance": 0.095
+    },
+    "s37_rescue_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage37/s37_rescue_cancel.png",
+      "max_distance": 0.094
+    },
+    "s37_hand_1": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage37/s37_hand_1.png",
+      "max_distance": 0.053
+    },
+    "s37_hand_2": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage37/s37_hand_2.png",
+      "max_distance": 0.053
+    },
+    "s37_hand_3": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage37/s37_hand_3.png",
+      "max_distance": 0.053
+    },
+    "s37_hand_4": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage37/s37_hand_4.png",
+      "max_distance": 0.053
+    },
+    "s37_draw_h7_ready": {
+      "hand_template": "ui/stage37/s37_draw_h7_label.png",
+      "hand_state": "ready"
+    },
+    "s37_draw_h7_raised": {
+      "hand_template": "ui/stage37/s37_draw_h7_label.png",
+      "hand_state": "raised"
+    },
+    "s37_fire_h2_ready": {
+      "hand_template": "ui/stage37/s37_fire_h2_label.png",
+      "hand_state": "ready"
+    },
+    "s37_fire_h2_raised": {
+      "hand_template": "ui/stage37/s37_fire_h2_label.png",
+      "hand_state": "raised"
+    },
+    "s37_slash_d7_ready": {
+      "hand_template": "ui/stage37/s37_slash_d7_label.png",
+      "hand_state": "ready"
+    },
+    "s37_slash_d7_raised": {
+      "hand_template": "ui/stage37/s37_slash_d7_label.png",
+      "hand_state": "raised"
+    },
+    "s37_vine_s2_ready": {
+      "hand_template": "ui/stage37/s37_vine_s2_label.png",
+      "hand_state": "ready"
+    },
+    "s37_vine_s2_raised": {
+      "hand_template": "ui/stage37/s37_vine_s2_label.png",
+      "hand_state": "raised"
+    },
+    "s37_self_selected": {
+      "region": [
+        0.8505208333333333,
+        0.7685185185185185,
+        0.8661458333333333,
+        0.850925925925926
+      ],
+      "selected_glow": 0.08
+    },
+    "s37_zhuge_selected": {
+      "region": [
+        0.421875,
+        0.1287037037037037,
+        0.43802083333333336,
+        0.20555555555555555
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "第37关 · 选择第三槽红桃7无中生有",
+      "tap": "s37_draw_h7_ready",
+      "expect": [
+        "s37_objective",
+        "battle_idle",
+        "s37_draw_h7_ready",
+        "s37_hand_4"
+      ],
+      "settle": 0.36,
+      "timeout": 26
+    },
+    {
+      "label": "第37关 · 确认用无中生有引出界卧龙诸葛的看破",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s37_objective",
+        "battle_active_confirm",
+        "s37_draw_h7_raised"
+      ],
+      "settle": 1.2,
+      "timeout": 12
+    },
+    {
+      "label": "第37关 · 对方看破结算后选择红桃2火攻",
+      "tap": "s37_fire_h2_ready",
+      "expect": [
+        "s37_objective",
+        "battle_idle",
+        "s37_fire_h2_ready",
+        "card_slash_diamond_6_ready",
+        "s37_hand_3",
+        "s37_zhuge_bazhen"
+      ],
+      "settle": 0.38,
+      "timeout": 23
+    },
+    {
+      "label": "第37关 · 火攻指定右下司马懿本人",
+      "tap": [
+        0.9270833333333334,
+        0.8712962962962963
+      ],
+      "expect": [
+        "s37_objective",
+        "battle_disabled_confirm",
+        "s37_fire_h2_raised",
+        "s37_self_portrait"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第37关 · 确认火攻用于自己",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s37_objective",
+        "battle_active_confirm",
+        "s37_fire_h2_raised",
+        "s37_self_selected"
+      ],
+      "settle": 1.04,
+      "timeout": 12
+    },
+    {
+      "label": "第37关 · 火攻展示提示中选择方块6杀",
+      "tap": "card_slash_diamond_6_ready",
+      "expect": [
+        "s37_objective",
+        "battle_disabled_confirm",
+        "card_slash_diamond_6_ready",
+        "s37_show_prompt"
+      ],
+      "settle": 0.36,
+      "timeout": 12
+    },
+    {
+      "label": "第37关 · 确认展示方块6杀",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s37_objective",
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "s37_show_prompt"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第37关 · 同花色弃牌提示中选择同一张方块6杀",
+      "tap": "card_slash_diamond_6_ready",
+      "expect": [
+        "s37_objective",
+        "battle_disabled_confirm",
+        "card_slash_diamond_6_ready",
+        "s37_discard_prompt"
+      ],
+      "settle": 0.35,
+      "timeout": 12
+    },
+    {
+      "label": "第37关 · 确认用方块6杀作为火攻弃牌",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s37_objective",
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "s37_discard_prompt"
+      ],
+      "settle": 1,
+      "timeout": 12
+    },
+    {
+      "label": "第37关 · 确认对自己发动反馈",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s37_objective",
+        "battle_active_confirm",
+        "s37_fankui_prompt",
+        "s37_hand_1"
+      ],
+      "settle": 0.93,
+      "timeout": 19
+    },
+    {
+      "label": "第37关 · 从自己的反馈装备面板取回黑桃2藤甲",
+      "tap": [
+        0.4427083333333333,
+        0.4601851851851852
+      ],
+      "expect": [
+        "s37_objective",
+        "s37_fankui_title",
+        "s37_fankui_vine"
+      ],
+      "settle": 1.06,
+      "timeout": 19
+    },
+    {
+      "label": "第37关 · 取下藤甲后选择方块7杀",
+      "tap": "s37_slash_d7_ready",
+      "expect": [
+        "s37_objective",
+        "battle_idle",
+        "s37_slash_d7_ready",
+        "s37_vine_s2_ready",
+        "s37_hand_2"
+      ],
+      "settle": 0.35,
+      "timeout": 18
+    },
+    {
+      "label": "第37关 · 确认方块7杀用于自动选中的界卧龙诸葛",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s37_objective",
+        "battle_active_confirm",
+        "s37_slash_d7_raised",
+        "s37_zhuge_selected"
+      ],
+      "settle": 1.1,
+      "timeout": 12
+    },
+    {
+      "label": "第37关 · 对方八阵翻方块8杀时选仅余黑桃2藤甲",
+      "tap": "s37_vine_s2_ready",
+      "expect": [
+        "s37_objective",
+        "judgment_bazhen_title",
+        "judgment_lower_result",
+        "s37_judge_old_d8",
+        "judgment_lower_select",
+        "s37_judge_prompt",
+        "s37_vine_s2_ready"
+      ],
+      "settle": 0.38,
+      "timeout": 23
+    },
+    {
+      "label": "第37关 · 点八阵判定窗口中央的绿色确定，以黑桃2藤甲改判",
+      "tap": "judgment_lower_confirm",
+      "expect": [
+        "s37_objective",
+        "judgment_bazhen_title",
+        "judgment_lower_result",
+        "s37_judge_old_d8",
+        "judgment_lower_confirm",
+        "s37_judge_prompt",
+        "s37_vine_s2_raised"
+      ],
+      "settle": 1.11,
+      "timeout": 23
+    },
+    {
+      "label": "第37关 · 界卧龙诸葛求桃时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s37_objective",
+        "battle_disabled_confirm",
+        "s37_zhuge_dying_prompt",
+        "s37_rescue_cancel"
+      ],
+      "settle": 0.85,
+      "timeout": 28
+    }
+  ]
+}

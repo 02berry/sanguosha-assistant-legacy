@@ -1,0 +1,2044 @@
+{
+  "stage": 159,
+  "title": "北伐建功",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1wqXTBdEpW/?p=9",
+  "locators": {
+    "g159_chain_slot_available": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 4
+      }
+    },
+    "g159_chain_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 4
+      }
+    },
+    "g159_d6_disabled_once_used_phase_prompt": {
+      "template": "ui/stage159/g159_d6_disabled_once_used_phase_prompt.png",
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_d6_raised_second_d6_phase_prompt": {
+      "template": "ui/stage159/g159_d6_raised_second_d6_phase_prompt.png",
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g159_d6_ready_second_d6_phase_prompt": {
+      "template": "ui/stage159/g159_d6_ready_second_d6_phase_prompt.png",
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_d7_raised_first_d7_phase_prompt": {
+      "template": "ui/stage159/g159_d7_raised_first_d7_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g159_d7_raised_first_d7_pre_phase_prompt": {
+      "template": "ui/stage159/g159_d7_raised_first_d7_pre_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g159_d7_ready_first_d7_phase_prompt": {
+      "template": "ui/stage159/g159_d7_ready_first_d7_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_d9wine_raised_drink_d9_phase_prompt": {
+      "template": "ui/stage159/g159_d9wine_raised_drink_d9_phase_prompt.png",
+      "region": [
+        0.46822916666666664,
+        0.7481481481481481,
+        0.546875,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g159_d9wine_ready_drink_d9_phase_prompt": {
+      "template": "ui/stage159/g159_d9wine_ready_drink_d9_phase_prompt.png",
+      "region": [
+        0.46822916666666664,
+        0.7638888888888888,
+        0.546875,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_da_raised_duel_deng_phase_prompt": {
+      "template": "ui/stage159/g159_da_raised_duel_deng_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g159_da_raised_duel_deng_pre_phase_prompt": {
+      "template": "ui/stage159/g159_da_raised_duel_deng_pre_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g159_da_ready_duel_deng_phase_prompt": {
+      "template": "ui/stage159/g159_da_ready_duel_deng_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_da_ready_first_end_remaining_phase_prompt": {
+      "template": "ui/stage159/g159_da_ready_first_end_remaining_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_deng_own_edge_selected_glow": {
+      "region": [
+        0.8802083333333334,
+        0.5231481481481481,
+        0.9817708333333334,
+        0.5398148148148149
+      ],
+      "selected_glow": 0.085
+    },
+    "g159_deng_own_edge_unselected_glow": {
+      "region": [
+        0.8802083333333334,
+        0.5231481481481481,
+        0.9817708333333334,
+        0.5398148148148149
+      ],
+      "unselected_glow": 0.085
+    },
+    "g159_deng_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.8984375,
+          0.28703703703703703,
+          0.9520833333333333,
+          0.41203703703703703
+        ]
+      }
+    },
+    "g159_drink_d9_slot_available": {
+      "hand_slot_ready": {
+        "slot": 5,
+        "count": 6
+      }
+    },
+    "g159_drink_d9_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 5,
+        "count": 6
+      }
+    },
+    "g159_duel_deng_slot_available": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g159_duel_deng_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g159_dying_deng_prompt": {
+      "region": [
+        0.3541666666666667,
+        0.7175925925925926,
+        0.42291666666666666,
+        0.7388888888888889
+      ],
+      "template": "ui/stage159/g159_dying_deng_prompt.png",
+      "max_distance": 0.068
+    },
+    "g159_dying_guo_prompt": {
+      "region": [
+        0.3541666666666667,
+        0.7175925925925926,
+        0.42291666666666666,
+        0.7388888888888889
+      ],
+      "template": "ui/stage159/g159_dying_guo_prompt.png",
+      "max_distance": 0.068
+    },
+    "g159_dying_sima_prompt": {
+      "region": [
+        0.3541666666666667,
+        0.7175925925925926,
+        0.42291666666666666,
+        0.7388888888888889
+      ],
+      "template": "ui/stage159/g159_dying_sima_prompt.png",
+      "max_distance": 0.068
+    },
+    "g159_equip_blade_slot_available": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 5
+      }
+    },
+    "g159_equip_blade_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 5
+      }
+    },
+    "g159_finish_mvp": {
+      "region": [
+        0.5927083333333333,
+        0.2324074074074074,
+        0.896875,
+        0.39351851851851855
+      ],
+      "template": "ui/stage159/g159_finish_mvp.png",
+      "max_distance": 0.14
+    },
+    "g159_fire_guo_slot_available": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g159_fire_guo_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g159_first_d7_slot_available": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g159_first_d7_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g159_guo_chained_phase_prompt": {
+      "region": [
+        0.28020833333333334,
+        0.14074074074074075,
+        0.3875,
+        0.1638888888888889
+      ],
+      "template": "ui/stage159/g159_guo_chained_phase_prompt.png",
+      "max_distance": 0.095
+    },
+    "g159_guo_native_chain_phase_prompt": {
+      "region": [
+        0.3463541666666667,
+        0.1361111111111111,
+        0.39375,
+        0.16018518518518518
+      ],
+      "template": "ui/stage159/official_406ab131c48ac29b97634e7f.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261203_072208_b80b1d",
+        "frame": "fire_guo_pick.png"
+      }
+    },
+    "g159_guo_own_edge_selected_glow": {
+      "region": [
+        0.2864583333333333,
+        0.33796296296296297,
+        0.4114583333333333,
+        0.35555555555555557
+      ],
+      "selected_glow": 0.11
+    },
+    "g159_guo_own_edge_unselected_glow": {
+      "region": [
+        0.2864583333333333,
+        0.33796296296296297,
+        0.4114583333333333,
+        0.35555555555555557
+      ],
+      "unselected_glow": 0.11
+    },
+    "g159_guo_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.3338541666666667,
+          0.10555555555555556,
+          0.3828125,
+          0.22777777777777777
+        ]
+      }
+    },
+    "g159_h7_raised_fire_guo_phase_prompt": {
+      "template": "ui/stage159/official_4d07831a94994d3c6fcbe773.png",
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082,
+      "reference_capture": {
+        "run": "20261203_072208_b80b1d",
+        "frame": "fire_guo_submit.png"
+      }
+    },
+    "g159_h7_raised_fire_guo_pre_phase_prompt": {
+      "template": "ui/stage159/official_4d07831a94994d3c6fcbe773.png",
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082,
+      "reference_capture": {
+        "run": "20261203_072208_b80b1d",
+        "frame": "fire_guo_target.png"
+      }
+    },
+    "g159_h7_ready_fire_guo_phase_prompt": {
+      "template": "ui/stage159/official_e417f26ee195dcedfb4bdb62.png",
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082,
+      "reference_capture": {
+        "run": "20261203_072208_b80b1d",
+        "frame": "fire_guo_pick.png"
+      }
+    },
+    "g159_h7_ready_weapon_equipped_phase_prompt": {
+      "template": "ui/stage159/g159_h7_ready_weapon_equipped_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_s4_disabled_twice_used_phase_prompt": {
+      "template": "ui/stage159/g159_s4_disabled_twice_used_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_s4_raised_thunder_deng_phase_prompt": {
+      "template": "ui/stage159/g159_s4_raised_thunder_deng_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g159_s4_raised_thunder_deng_pre_phase_prompt": {
+      "template": "ui/stage159/g159_s4_raised_thunder_deng_pre_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g159_s4_ready_thunder_deng_phase_prompt": {
+      "template": "ui/stage159/g159_s4_ready_thunder_deng_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_sa_blade_raised_equip_blade_phase_prompt": {
+      "template": "ui/stage159/g159_sa_blade_raised_equip_blade_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g159_sa_blade_ready_deng_reward": {
+      "template": "ui/hand/card_ancient_blade_spade_a.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_sa_blade_ready_deng_reward_phase_prompt": {
+      "template": "ui/stage159/g159_sa_blade_ready_deng_reward_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_sa_blade_ready_equip_blade_phase_prompt": {
+      "template": "ui/stage159/g159_sa_blade_ready_equip_blade_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_second_d6_slot_available": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g159_second_d6_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g159_sima_chained_phase_prompt": {
+      "region": [
+        0.6078125,
+        0.14074074074074075,
+        0.7203125,
+        0.1685185185185185
+      ],
+      "template": "ui/stage159/g159_sima_chained_phase_prompt.png",
+      "max_distance": 0.095
+    },
+    "g159_sima_native_chain_phase_prompt": {
+      "region": [
+        0.6239583333333333,
+        0.1425925925925926,
+        0.6822916666666666,
+        0.16111111111111112
+      ],
+      "template": "ui/stage159/official_79493bd4d55b3776a589472a.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261203_072208_b80b1d",
+        "frame": "fire_guo_pick.png"
+      }
+    },
+    "g159_sima_own_edge_selected_glow": {
+      "region": [
+        0.578125,
+        0.3333333333333333,
+        0.6979166666666666,
+        0.35648148148148145
+      ],
+      "selected_glow": 0.1
+    },
+    "g159_sima_own_edge_unselected_glow": {
+      "region": [
+        0.578125,
+        0.3333333333333333,
+        0.6979166666666666,
+        0.35648148148148145
+      ],
+      "unselected_glow": 0.1
+    },
+    "g159_sima_rescue": {
+      "region": [
+        0.3541666666666667,
+        0.7175925925925926,
+        0.42291666666666666,
+        0.7388888888888889
+      ],
+      "template": "ui/stage159/g159_sima_rescue.png",
+      "max_distance": 0.065
+    },
+    "g159_sima_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.6197916666666666,
+          0.10555555555555556,
+          0.6739583333333333,
+          0.23333333333333334
+        ]
+      }
+    },
+    "g159_sj_ready_after_duel_phase_prompt": {
+      "template": "ui/stage159/g159_sj_ready_after_duel_phase_prompt.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_sj_ready_after_second_end_phase_prompt": {
+      "template": "ui/stage159/g159_sj_ready_after_second_end_phase_prompt.png",
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_sj_ready_link_phase_prompt": {
+      "template": "ui/stage159/g159_sj_ready_link_phase_prompt.png",
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_sj_ready_normal_draw_phase_prompt": {
+      "template": "ui/stage159/g159_sj_ready_normal_draw_phase_prompt.png",
+      "region": [
+        0.2713541666666667,
+        0.7638888888888888,
+        0.35,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g159_third_draw_remaining_spade3_phase_prompt": {
+      "region": [
+        0.46875,
+        0.7638888888888888,
+        0.4869791666666667,
+        0.8185185185185185
+      ],
+      "template": "ui/stage159/g159_third_draw_remaining_spade3_phase_prompt.png",
+      "max_distance": 0.12
+    },
+    "g159_thunder_deng_slot_available": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g159_thunder_deng_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g159_vid_d6_disabled_once_used_phase_prompt": {
+      "region": [
+        0.075,
+        0.7638888888888888,
+        0.15260416666666668,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/g159_vid_d6_disabled_once_used_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_d6_raised_second_d6_phase_prompt": {
+      "region": [
+        0.075,
+        0.7509259259259259,
+        0.15260416666666668,
+        0.825925925925926
+      ],
+      "template": "ui/stage159/g159_vid_d6_raised_second_d6_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_d6_ready_second_d6_phase_prompt": {
+      "region": [
+        0.075,
+        0.7638888888888888,
+        0.15260416666666668,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/g159_vid_d6_ready_second_d6_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_d7_raised_first_d7_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7509259259259259,
+        0.25104166666666666,
+        0.825925925925926
+      ],
+      "template": "ui/stage159/g159_vid_d7_raised_first_d7_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_d7_raised_first_d7_pre_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7509259259259259,
+        0.25104166666666666,
+        0.825925925925926
+      ],
+      "template": "ui/stage159/g159_vid_d7_raised_first_d7_pre_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_d7_ready_first_d7_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7638888888888888,
+        0.25104166666666666,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/g159_vid_d7_ready_first_d7_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_d9wine_raised_drink_d9_phase_prompt": {
+      "region": [
+        0.46875,
+        0.7509259259259259,
+        0.5463541666666667,
+        0.825925925925926
+      ],
+      "template": "ui/stage159/g159_vid_d9wine_raised_drink_d9_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_d9wine_ready_drink_d9_phase_prompt": {
+      "region": [
+        0.46875,
+        0.7638888888888888,
+        0.5463541666666667,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/g159_vid_d9wine_ready_drink_d9_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_da_raised_duel_deng_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7509259259259259,
+        0.25104166666666666,
+        0.825925925925926
+      ],
+      "template": "ui/stage159/g159_vid_da_raised_duel_deng_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_da_raised_duel_deng_pre_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7509259259259259,
+        0.25104166666666666,
+        0.825925925925926
+      ],
+      "template": "ui/stage159/g159_vid_da_raised_duel_deng_pre_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_da_ready_duel_deng_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7638888888888888,
+        0.25104166666666666,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/g159_vid_da_ready_duel_deng_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_da_ready_first_end_remaining_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7638888888888888,
+        0.25104166666666666,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/g159_vid_da_ready_first_end_remaining_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_h7_raised_fire_guo_phase_prompt": {
+      "region": [
+        0.075,
+        0.7509259259259259,
+        0.15260416666666668,
+        0.825925925925926
+      ],
+      "template": "ui/stage159/official_cc4d9614195d11bed16f1209.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261203_072208_b80b1d",
+        "frame": "fire_guo_submit.png"
+      }
+    },
+    "g159_vid_h7_raised_fire_guo_pre_phase_prompt": {
+      "region": [
+        0.075,
+        0.7509259259259259,
+        0.15260416666666668,
+        0.825925925925926
+      ],
+      "template": "ui/stage159/official_cc4d9614195d11bed16f1209.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261203_072208_b80b1d",
+        "frame": "fire_guo_target.png"
+      }
+    },
+    "g159_vid_h7_ready_fire_guo_phase_prompt": {
+      "region": [
+        0.075,
+        0.7638888888888888,
+        0.15260416666666668,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/official_8f8bd9dc1aea2c1d0158b090.png",
+      "max_distance": 0.075,
+      "reference_capture": {
+        "run": "20261203_072208_b80b1d",
+        "frame": "fire_guo_pick.png"
+      }
+    },
+    "g159_vid_h7_ready_weapon_equipped_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7638888888888888,
+        0.25104166666666666,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/g159_vid_h7_ready_weapon_equipped_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_s4_disabled_twice_used_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7638888888888888,
+        0.25104166666666666,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/g159_vid_s4_disabled_twice_used_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_s4_raised_thunder_deng_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7509259259259259,
+        0.25104166666666666,
+        0.825925925925926
+      ],
+      "template": "ui/stage159/g159_vid_s4_raised_thunder_deng_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_s4_raised_thunder_deng_pre_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7509259259259259,
+        0.25104166666666666,
+        0.825925925925926
+      ],
+      "template": "ui/stage159/g159_vid_s4_raised_thunder_deng_pre_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_s4_ready_thunder_deng_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7638888888888888,
+        0.25104166666666666,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/g159_vid_s4_ready_thunder_deng_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_sa_blade_raised_equip_blade_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7509259259259259,
+        0.25104166666666666,
+        0.825925925925926
+      ],
+      "template": "ui/stage159/g159_vid_sa_blade_raised_equip_blade_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_sa_blade_ready_deng_reward_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7638888888888888,
+        0.25104166666666666,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/g159_vid_sa_blade_ready_deng_reward_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_sa_blade_ready_equip_blade_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7638888888888888,
+        0.25104166666666666,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/g159_vid_sa_blade_ready_equip_blade_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_sj_raised_link_phase_prompt": {
+      "region": [
+        0.075,
+        0.7509259259259259,
+        0.15260416666666668,
+        0.825925925925926
+      ],
+      "template": "ui/stage159/g159_vid_sj_raised_link_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_sj_ready_after_duel_phase_prompt": {
+      "region": [
+        0.1734375,
+        0.7638888888888888,
+        0.25104166666666666,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/g159_vid_sj_ready_after_duel_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_sj_ready_after_second_end_phase_prompt": {
+      "region": [
+        0.075,
+        0.7638888888888888,
+        0.15260416666666668,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/g159_vid_sj_ready_after_second_end_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_sj_ready_link_phase_prompt": {
+      "region": [
+        0.075,
+        0.7638888888888888,
+        0.15260416666666668,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/g159_vid_sj_ready_link_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g159_vid_sj_ready_normal_draw_phase_prompt": {
+      "region": [
+        0.271875,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8388888888888889
+      ],
+      "template": "ui/stage159/g159_vid_sj_ready_normal_draw_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage159/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_072208_b80b1d",
+        "frame": "fire_guo_target.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选择方块7杀",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g159_first_d7_slot_available",
+        "g159_d7_ready_first_d7_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_vid_d7_ready_first_d7_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_first_d7_slot_selected",
+          "g159_d7_raised_first_d7_pre_phase_prompt",
+          "g159_deng_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_vid_d7_raised_first_d7_pre_phase_prompt",
+          "g159_deng_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_first_d7_slot_selected",
+          "g159_d7_raised_first_d7_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_first_d7_slot_selected",
+          "g159_vid_d7_raised_first_d7_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "为方块7杀选择最右目标",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g159_first_d7_slot_selected",
+        "g159_d7_raised_first_d7_pre_phase_prompt",
+        "g159_deng_own_edge_unselected_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_vid_d7_raised_first_d7_pre_phase_prompt",
+          "g159_deng_own_edge_unselected_glow"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_first_d7_slot_selected",
+          "g159_d7_raised_first_d7_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_first_d7_slot_selected",
+          "g159_vid_d7_raised_first_d7_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块7杀",
+      "timeout": 20,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g159_first_d7_slot_selected",
+        "g159_d7_raised_first_d7_phase_prompt",
+        "g159_deng_own_edge_selected_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_first_d7_slot_selected",
+          "g159_vid_d7_raised_first_d7_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ]
+      ]
+    },
+    {
+      "label": "在当前当先或正常出牌阶段点击结束出牌",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_idle",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g159_d6_disabled_once_used_phase_prompt",
+        "g159_da_ready_first_end_remaining_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_vid_d6_disabled_once_used_phase_prompt",
+          "g159_vid_da_ready_first_end_remaining_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_duel_deng_slot_available",
+          "g159_da_ready_duel_deng_phase_prompt",
+          "g159_sj_ready_normal_draw_phase_prompt"
+        ],
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_vid_da_ready_duel_deng_phase_prompt",
+          "g159_vid_sj_ready_normal_draw_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择方块A决斗",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g159_duel_deng_slot_available",
+        "g159_da_ready_duel_deng_phase_prompt",
+        "g159_sj_ready_normal_draw_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_vid_da_ready_duel_deng_phase_prompt",
+          "g159_vid_sj_ready_normal_draw_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_duel_deng_slot_selected",
+          "g159_da_raised_duel_deng_pre_phase_prompt",
+          "g159_deng_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_vid_da_raised_duel_deng_pre_phase_prompt",
+          "g159_deng_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_duel_deng_slot_selected",
+          "g159_da_raised_duel_deng_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_duel_deng_slot_selected",
+          "g159_vid_da_raised_duel_deng_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "为方块A决斗选择最右目标",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g159_duel_deng_slot_selected",
+        "g159_da_raised_duel_deng_pre_phase_prompt",
+        "g159_deng_own_edge_unselected_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_vid_da_raised_duel_deng_pre_phase_prompt",
+          "g159_deng_own_edge_unselected_glow"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_duel_deng_slot_selected",
+          "g159_da_raised_duel_deng_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_duel_deng_slot_selected",
+          "g159_vid_da_raised_duel_deng_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块A决斗",
+      "timeout": 20,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g159_duel_deng_slot_selected",
+        "g159_da_raised_duel_deng_phase_prompt",
+        "g159_deng_own_edge_selected_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_duel_deng_slot_selected",
+          "g159_vid_da_raised_duel_deng_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ]
+      ]
+    },
+    {
+      "label": "选择方块6杀",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g159_second_d6_slot_available",
+        "g159_d6_ready_second_d6_phase_prompt",
+        "g159_sj_ready_after_duel_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_vid_d6_ready_second_d6_phase_prompt",
+          "g159_vid_sj_ready_after_duel_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_second_d6_slot_selected",
+          "g159_sj_ready_after_duel_phase_prompt",
+          "g159_deng_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_second_d6_slot_selected",
+          "g159_vid_sj_ready_after_duel_phase_prompt",
+          "g159_deng_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_second_d6_slot_selected",
+          "g159_d6_raised_second_d6_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_second_d6_slot_selected",
+          "g159_vid_d6_raised_second_d6_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "为方块6杀选择最右目标",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g159_second_d6_slot_selected",
+        "g159_sj_ready_after_duel_phase_prompt",
+        "g159_deng_own_edge_unselected_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_second_d6_slot_selected",
+          "g159_vid_sj_ready_after_duel_phase_prompt",
+          "g159_deng_own_edge_unselected_glow"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_second_d6_slot_selected",
+          "g159_d6_raised_second_d6_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_second_d6_slot_selected",
+          "g159_vid_d6_raised_second_d6_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块6杀",
+      "timeout": 20,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g159_second_d6_slot_selected",
+        "g159_d6_raised_second_d6_phase_prompt",
+        "g159_deng_own_edge_selected_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_second_d6_slot_selected",
+          "g159_vid_d6_raised_second_d6_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ]
+      ]
+    },
+    {
+      "label": "在当前当先或正常出牌阶段点击结束出牌",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_idle",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g159_sj_ready_after_second_end_phase_prompt",
+        "g159_s4_disabled_twice_used_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_vid_sj_ready_after_second_end_phase_prompt",
+          "g159_vid_s4_disabled_twice_used_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_thunder_deng_slot_available",
+          "g159_s4_ready_thunder_deng_phase_prompt",
+          "g159_sj_ready_after_second_end_phase_prompt"
+        ],
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_vid_s4_ready_thunder_deng_phase_prompt",
+          "g159_vid_sj_ready_after_second_end_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择黑桃4雷杀",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g159_thunder_deng_slot_available",
+        "g159_s4_ready_thunder_deng_phase_prompt",
+        "g159_sj_ready_after_second_end_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_vid_s4_ready_thunder_deng_phase_prompt",
+          "g159_vid_sj_ready_after_second_end_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_thunder_deng_slot_selected",
+          "g159_s4_raised_thunder_deng_pre_phase_prompt",
+          "g159_deng_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_vid_s4_raised_thunder_deng_pre_phase_prompt",
+          "g159_deng_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_thunder_deng_slot_selected",
+          "g159_s4_raised_thunder_deng_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_thunder_deng_slot_selected",
+          "g159_vid_s4_raised_thunder_deng_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "为黑桃4雷杀选择最右目标",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g159_thunder_deng_slot_selected",
+        "g159_s4_raised_thunder_deng_pre_phase_prompt",
+        "g159_deng_own_edge_unselected_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_vid_s4_raised_thunder_deng_pre_phase_prompt",
+          "g159_deng_own_edge_unselected_glow"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_thunder_deng_slot_selected",
+          "g159_s4_raised_thunder_deng_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_thunder_deng_slot_selected",
+          "g159_vid_s4_raised_thunder_deng_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认黑桃4雷杀",
+      "timeout": 20,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g159_thunder_deng_slot_selected",
+        "g159_s4_raised_thunder_deng_phase_prompt",
+        "g159_deng_own_edge_selected_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_thunder_deng_slot_selected",
+          "g159_vid_s4_raised_thunder_deng_phase_prompt",
+          "g159_deng_own_edge_selected_glow"
+        ]
+      ]
+    },
+    {
+      "label": "邓艾濒死求桃时取消",
+      "timeout": 32,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g159_deng_seat_dying"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_dying_deng_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g159_sa_blade_ready_deng_reward"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "在当前当先或正常出牌阶段点击结束出牌",
+      "timeout": 18,
+      "settle": 0,
+      "unless": [
+        "g159_d9wine_ready_drink_d9_phase_prompt",
+        "g159_vid_d9wine_ready_drink_d9_phase_prompt",
+        "g159_third_draw_remaining_spade3_phase_prompt"
+      ],
+      "control": "battle_idle",
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g159_sa_blade_ready_deng_reward_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_vid_sa_blade_ready_deng_reward_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_drink_d9_slot_available",
+          "g159_d9wine_ready_drink_d9_phase_prompt"
+        ],
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_vid_d9wine_ready_drink_d9_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择方块9酒",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.5020833333333333,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g159_drink_d9_slot_available",
+        "g159_d9wine_ready_drink_d9_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_vid_d9wine_ready_drink_d9_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_drink_d9_slot_selected",
+          "g159_d9wine_raised_drink_d9_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_drink_d9_slot_selected",
+          "g159_vid_d9wine_raised_drink_d9_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块9酒",
+      "timeout": 20,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g159_drink_d9_slot_selected",
+        "g159_d9wine_raised_drink_d9_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_drink_d9_slot_selected",
+          "g159_vid_d9wine_raised_drink_d9_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选择黑桃A古锭刀",
+      "timeout": 20,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g159_equip_blade_slot_available",
+        "g159_sa_blade_ready_equip_blade_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_vid_sa_blade_ready_equip_blade_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_equip_blade_slot_selected",
+          "g159_sa_blade_raised_equip_blade_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_equip_blade_slot_selected",
+          "g159_vid_sa_blade_raised_equip_blade_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认黑桃A古锭刀",
+      "timeout": 20,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g159_equip_blade_slot_selected",
+        "g159_sa_blade_raised_equip_blade_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_equip_blade_slot_selected",
+          "g159_vid_sa_blade_raised_equip_blade_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选择黑桃J铁索连环",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g159_chain_slot_available",
+        "g159_sj_ready_link_phase_prompt",
+        "g159_h7_ready_weapon_equipped_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_vid_sj_ready_link_phase_prompt",
+          "g159_vid_h7_ready_weapon_equipped_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_chain_slot_selected",
+          "battle_recast",
+          "g159_guo_own_edge_unselected_glow",
+          "g159_sima_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_chain_slot_selected",
+          "g159_vid_sj_raised_link_phase_prompt",
+          "g159_guo_own_edge_unselected_glow",
+          "g159_sima_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_chain_slot_selected",
+          "battle_recast",
+          "g159_guo_own_edge_selected_glow",
+          "g159_sima_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_chain_slot_selected",
+          "g159_vid_sj_raised_link_phase_prompt",
+          "g159_guo_own_edge_selected_glow",
+          "g159_sima_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_chain_slot_selected",
+          "battle_recast",
+          "g159_guo_own_edge_selected_glow",
+          "g159_sima_own_edge_selected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_chain_slot_selected",
+          "g159_vid_sj_raised_link_phase_prompt",
+          "g159_guo_own_edge_selected_glow",
+          "g159_sima_own_edge_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第一名连环目标",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.3609375,
+        0.15833333333333333
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g159_chain_slot_selected",
+        "battle_recast",
+        "g159_guo_own_edge_unselected_glow",
+        "g159_sima_own_edge_unselected_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_chain_slot_selected",
+          "g159_vid_sj_raised_link_phase_prompt",
+          "g159_guo_own_edge_unselected_glow",
+          "g159_sima_own_edge_unselected_glow"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_chain_slot_selected",
+          "battle_recast",
+          "g159_guo_own_edge_selected_glow",
+          "g159_sima_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_chain_slot_selected",
+          "g159_vid_sj_raised_link_phase_prompt",
+          "g159_guo_own_edge_selected_glow",
+          "g159_sima_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_chain_slot_selected",
+          "battle_recast",
+          "g159_guo_own_edge_selected_glow",
+          "g159_sima_own_edge_selected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_chain_slot_selected",
+          "g159_vid_sj_raised_link_phase_prompt",
+          "g159_guo_own_edge_selected_glow",
+          "g159_sima_own_edge_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第二名连环目标",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6432291666666666,
+        0.15833333333333333
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g159_chain_slot_selected",
+        "battle_recast",
+        "g159_guo_own_edge_selected_glow",
+        "g159_sima_own_edge_unselected_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_chain_slot_selected",
+          "g159_vid_sj_raised_link_phase_prompt",
+          "g159_guo_own_edge_selected_glow",
+          "g159_sima_own_edge_unselected_glow"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_chain_slot_selected",
+          "battle_recast",
+          "g159_guo_own_edge_selected_glow",
+          "g159_sima_own_edge_selected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_chain_slot_selected",
+          "g159_vid_sj_raised_link_phase_prompt",
+          "g159_guo_own_edge_selected_glow",
+          "g159_sima_own_edge_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "只在两名指定角色均有橙框时确认铁索连环",
+      "timeout": 18,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g159_chain_slot_selected",
+        "battle_recast",
+        "g159_guo_own_edge_selected_glow",
+        "g159_sima_own_edge_selected_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_chain_slot_selected",
+          "g159_vid_sj_raised_link_phase_prompt",
+          "g159_guo_own_edge_selected_glow",
+          "g159_sima_own_edge_selected_glow"
+        ]
+      ]
+    },
+    {
+      "label": "选择红桃7火杀",
+      "timeout": 24,
+      "settle": 0,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g159_fire_guo_slot_available",
+        "g159_guo_native_chain_phase_prompt",
+        "g159_sima_native_chain_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_fire_guo_slot_available",
+          "g159_h7_ready_fire_guo_phase_prompt",
+          "g159_guo_chained_phase_prompt",
+          "g159_sima_chained_phase_prompt"
+        ],
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g159_vid_h7_ready_fire_guo_phase_prompt",
+          "g159_guo_chained_phase_prompt",
+          "g159_sima_chained_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_fire_guo_slot_selected",
+          "g159_h7_raised_fire_guo_pre_phase_prompt",
+          "g159_guo_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_vid_h7_raised_fire_guo_pre_phase_prompt",
+          "g159_guo_own_edge_unselected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_fire_guo_slot_selected",
+          "g159_h7_raised_fire_guo_phase_prompt",
+          "g159_guo_own_edge_selected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_fire_guo_slot_selected",
+          "g159_vid_h7_raised_fire_guo_phase_prompt",
+          "g159_guo_own_edge_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "为红桃7火杀选择左上目标",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.3609375,
+        0.15833333333333333
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g159_fire_guo_slot_selected",
+        "g159_h7_raised_fire_guo_pre_phase_prompt",
+        "g159_guo_own_edge_unselected_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_vid_h7_raised_fire_guo_pre_phase_prompt",
+          "g159_guo_own_edge_unselected_glow"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_fire_guo_slot_selected",
+          "g159_h7_raised_fire_guo_phase_prompt",
+          "g159_guo_own_edge_selected_glow"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_fire_guo_slot_selected",
+          "g159_vid_h7_raised_fire_guo_phase_prompt",
+          "g159_guo_own_edge_selected_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认红桃7火杀",
+      "timeout": 24,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g159_fire_guo_slot_selected",
+        "g159_h7_raised_fire_guo_phase_prompt",
+        "g159_guo_own_edge_selected_glow"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g159_fire_guo_slot_selected",
+          "g159_vid_h7_raised_fire_guo_phase_prompt",
+          "g159_guo_own_edge_selected_glow"
+        ]
+      ]
+    },
+    {
+      "label": "郭淮濒死求桃时取消",
+      "timeout": 32,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g159_guo_seat_dying"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_dying_guo_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "guide_cancel",
+          "g159_sima_rescue"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "司马懿濒死求桃时取消",
+      "timeout": 32,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g159_sima_seat_dying"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g159_dying_sima_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g159_finish_mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

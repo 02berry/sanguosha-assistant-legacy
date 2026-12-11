@@ -1,0 +1,351 @@
+{
+  "stage": 455,
+  "title": "享受北伐",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=55",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g455_diamond6_slash_on_table": {
+      "region": [
+        0.45416666666666666,
+        0.3972222222222222,
+        0.5421875,
+        0.6092592592592593
+      ],
+      "template": "ui/stage455/diamond6_slash_on_table.png",
+      "max_distance": 0.112
+    },
+    "g455_diamond6_slash_slot4": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.099
+    },
+    "g455_diamond6_slash_slot5": {
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.5463541666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.099
+    },
+    "g455_diamond9_wine_raised": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_wine_diamond_9.png",
+      "max_distance": 0.099
+    },
+    "g455_diamond9_wine_ready": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_wine_diamond_9.png",
+      "max_distance": 0.099
+    },
+    "g455_diamondq_peach_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage22/s22_peach_diamond_q_label.png",
+      "max_distance": 0.099
+    },
+    "g455_diamondq_peach_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage22/s22_peach_diamond_q_label.png",
+      "max_distance": 0.099
+    },
+    "g455_initial_zhuangshi_discard": {
+      "region": [
+        0.1484375,
+        0.7166666666666667,
+        0.45729166666666665,
+        0.7472222222222222
+      ],
+      "template": "ui/stage455/initial_zhuangshi_discard.png",
+      "max_distance": 0.092
+    },
+    "g455_initial_zhuangshi_discard_step2_0231": {
+      "region": [
+        0.14947916666666666,
+        0.7175925925925926,
+        0.6458333333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage455/g455_initial_zhuangshi_discard_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g455_initial_zhuangshi_hp_prompt": {
+      "region": [
+        0.20729166666666668,
+        0.7157407407407408,
+        0.65625,
+        0.7435185185185185
+      ],
+      "template": "ui/stage455/initial_zhuangshi_hp_prompt.png",
+      "max_distance": 0.094
+    },
+    "g455_initial_zhuangshi_hp_zero": {
+      "region": [
+        0.2109375,
+        0.6277777777777778,
+        0.346875,
+        0.674074074074074
+      ],
+      "template": "ui/stage455/initial_zhuangshi_hp_zero.png",
+      "max_distance": 0.087
+    },
+    "g455_retained_diamond2_jink_dim": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage455/retained_diamond2_jink_dim.png",
+      "max_distance": 0.124
+    },
+    "g455_sima_yi_dying_prompt": {
+      "region": [
+        0.340625,
+        0.712037037037037,
+        0.6432291666666666,
+        0.7435185185185185
+      ],
+      "template": "ui/stage455/sima_yi_dying_prompt.png",
+      "max_distance": 0.09
+    },
+    "g455_sima_yi_left_upper_avatar": {
+      "region": [
+        0.2838541666666667,
+        0.05925925925925926,
+        0.38177083333333334,
+        0.2796296296296296
+      ],
+      "template": "ui/stage455/sima_yi_left_upper_avatar.png",
+      "max_distance": 0.142
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "取消壮誓弃牌，保留闪和桃",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g455_initial_zhuangshi_discard"
+      ],
+      "expect_any": [
+        [
+          "guide_cancel",
+          "battle_disabled_confirm",
+          "g455_initial_zhuangshi_discard_step2_0231"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g455_initial_zhuangshi_hp_zero",
+          "g455_initial_zhuangshi_hp_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "计数仍为0时取消壮誓失去体力",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g455_initial_zhuangshi_hp_zero",
+        "g455_initial_zhuangshi_hp_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g455_diamondq_peach_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第二槽方块Q桃",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.21666666666666667,
+        0.8768518518518519
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g455_diamondq_peach_ready"
+      ]
+    },
+    {
+      "label": "确认吃方块Q桃",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g455_diamondq_peach_raised"
+      ]
+    },
+    {
+      "label": "结束出牌并等待刘禅放权",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g455_retained_diamond2_jink_dim"
+      ]
+    },
+    {
+      "label": "放权额外回合选择第四槽方块9酒",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.41510416666666666,
+        0.8759259259259259
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g455_diamond9_wine_ready",
+        "g455_diamond6_slash_slot5"
+      ]
+    },
+    {
+      "label": "确定使用方块9酒",
+      "timeout": 12,
+      "settle": 0.1,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g455_diamond9_wine_raised"
+      ]
+    },
+    {
+      "label": "从第四槽方块6杀拖到左上界司马懿",
+      "timeout": 12,
+      "settle": 0.1,
+      "swipe": {
+        "start": [
+          0.415625,
+          0.8759259259259259
+        ],
+        "end": [
+          0.33489583333333334,
+          0.15833333333333333
+        ],
+        "milliseconds": 400
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g455_diamond6_slash_slot4",
+        "g455_sima_yi_left_upper_avatar"
+      ]
+    },
+    {
+      "label": "取消界司马懿求桃并等待胜利",
+      "timeout": 25,
+      "settle": 0.1,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g455_sima_yi_dying_prompt",
+        "g455_diamond6_slash_on_table"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

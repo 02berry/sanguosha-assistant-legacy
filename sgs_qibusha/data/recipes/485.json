@@ -1,0 +1,955 @@
+{
+  "stage": 485,
+  "title": "玉玺在手",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=85",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g485_chain_spadej": {
+      "template": "ui/hand/card_chain_spade_j.png",
+      "region": [
+        0.1640625,
+        0.7638888888888888,
+        0.24270833333333333,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g485_chain_spadej_raised": {
+      "template": "ui/hand/card_chain_spade_j.png",
+      "region": [
+        0.1640625,
+        0.7481481481481481,
+        0.24270833333333333,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g485_chain_spadej_raised_suit_rank": {
+      "template": "ui/stage485/g485_chain_spadej_raised_suit_rank.png",
+      "region": [
+        0.1640625,
+        0.7481481481481481,
+        0.18020833333333333,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076
+    },
+    "g485_chain_spadej_suit_rank": {
+      "template": "ui/stage485/g485_chain_spadej_suit_rank.png",
+      "region": [
+        0.1640625,
+        0.7638888888888888,
+        0.18020833333333333,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g485_chain_target_instruction": {
+      "template": "ui/stage485/g485_chain_target_instruction.png",
+      "region": [
+        0.3572916666666667,
+        0.7166666666666667,
+        0.6088541666666667,
+        0.737037037037037
+      ],
+      "max_distance": 0.12
+    },
+    "g485_diamond3_jink_discard_raised": {
+      "template": "ui/stage485/g485_diamond3_jink_discard_raised.png",
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g485_diamond3_jink_discard_raised_suit_rank": {
+      "template": "ui/stage485/g485_diamond3_jink_discard_raised_suit_rank.png",
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.3854166666666667,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076
+    },
+    "g485_diamond3_jink_flat_for_discard": {
+      "template": "ui/stage485/g485_diamond3_jink_flat_for_discard.png",
+      "region": [
+        0.3697916666666667,
+        0.7657407407407407,
+        0.4010416666666667,
+        0.825
+      ],
+      "max_distance": 0.08
+    },
+    "g485_diamond3_jink_for_fire": {
+      "template": "ui/stage485/g485_diamond3_jink_for_fire.png",
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g485_diamond3_jink_for_fire_suit_rank": {
+      "template": "ui/stage485/g485_diamond3_jink_for_fire_suit_rank.png",
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.3854166666666667,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g485_diamond3_jink_raised_for_fire": {
+      "template": "ui/stage485/g485_diamond3_jink_raised_for_fire.png",
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g485_diamond3_jink_raised_for_fire_suit_rank": {
+      "template": "ui/stage485/g485_diamond3_jink_raised_for_fire_suit_rank.png",
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.3854166666666667,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076
+    },
+    "g485_fire_attack_discard_prompt": {
+      "template": "ui/stage485/g485_fire_attack_discard_prompt.png",
+      "region": [
+        0.35520833333333335,
+        0.7148148148148148,
+        0.6208333333333333,
+        0.737037037037037
+      ],
+      "max_distance": 0.117
+    },
+    "g485_fire_attack_pick_self_prompt": {
+      "template": "ui/stage485/g485_fire_attack_pick_self_prompt.png",
+      "region": [
+        0.2604166666666667,
+        0.7157407407407408,
+        0.5520833333333334,
+        0.7361111111111112
+      ],
+      "max_distance": 0.121
+    },
+    "g485_fire_attack_show_prompt": {
+      "template": "ui/stage485/g485_fire_attack_show_prompt.png",
+      "region": [
+        0.38177083333333334,
+        0.7157407407407408,
+        0.625,
+        0.737037037037037
+      ],
+      "max_distance": 0.125
+    },
+    "g485_heart2_fire_attack": {
+      "template": "ui/stage485/g485_heart2_fire_attack.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g485_heart2_fire_attack_raised": {
+      "template": "ui/stage485/g485_heart2_fire_attack_raised.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g485_heart2_fire_attack_raised_suit_rank": {
+      "template": "ui/stage485/g485_heart2_fire_attack_raised_suit_rank.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.1890625,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076
+    },
+    "g485_heart2_fire_attack_suit_rank": {
+      "template": "ui/stage485/g485_heart2_fire_attack_suit_rank.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.1890625,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g485_liushan_available": {
+      "template": "ui/stage485/g485_liushan_available.png",
+      "region": [
+        0.06927083333333334,
+        0.26296296296296295,
+        0.1515625,
+        0.40370370370370373
+      ],
+      "max_distance": 0.155
+    },
+    "g485_liushan_chained": {
+      "template": "ui/stage485/g485_liushan_chained.png",
+      "region": [
+        0.06458333333333334,
+        0.31666666666666665,
+        0.16822916666666668,
+        0.35185185185185186
+      ],
+      "max_distance": 0.12
+    },
+    "g485_liushan_dying_portrait": {
+      "template": "ui/stage485/g485_liushan_dying_portrait.png",
+      "region": [
+        0.08697916666666666,
+        0.31296296296296294,
+        0.14010416666666667,
+        0.4425925925925926
+      ],
+      "max_distance": 0.13
+    },
+    "g485_liushan_needs_rescue": {
+      "template": "ui/stage485/g485_liushan_needs_rescue.png",
+      "region": [
+        0.384375,
+        0.7157407407407408,
+        0.5734375,
+        0.737037037037037
+      ],
+      "max_distance": 0.093
+    },
+    "g485_liushan_out": {
+      "template": "ui/stage485/g485_liushan_out.png",
+      "region": [
+        0.07135416666666666,
+        0.2537037037037037,
+        0.16197916666666667,
+        0.4685185185185185
+      ],
+      "max_distance": 0.15
+    },
+    "g485_liushan_selected": {
+      "template": "ui/stage485/g485_liushan_selected.png",
+      "region": [
+        0.05625,
+        0.5055555555555555,
+        0.15052083333333333,
+        0.5231481481481481
+      ],
+      "max_distance": 0.101
+    },
+    "g485_loyal_ganning_still_alive": {
+      "template": "ui/stage485/g485_loyal_ganning_still_alive.png",
+      "region": [
+        0.44114583333333335,
+        0.05092592592592592,
+        0.5479166666666667,
+        0.31296296296296294
+      ],
+      "max_distance": 0.13
+    },
+    "g485_panel_club2_renwang": {
+      "template": "ui/stage485/g485_panel_club2_renwang.png",
+      "region": [
+        0.23072916666666668,
+        0.5111111111111111,
+        0.3234375,
+        0.6333333333333333
+      ],
+      "max_distance": 0.105
+    },
+    "g485_renwang_taken": {
+      "template": "ui/hand/guide72_renwang_club2.png",
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.5463541666666667,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g485_renwang_taken_suit_rank": {
+      "template": "ui/stage485/g485_renwang_taken_suit_rank.png",
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.48385416666666664,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g485_slash_club2": {
+      "template": "ui/hand/card_slash_club_2.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g485_slash_club2_raised": {
+      "template": "ui/hand/card_slash_club_2.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g485_slash_club2_raised_suit_rank": {
+      "template": "ui/stage485/g485_slash_club2_raised_suit_rank.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.1890625,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076
+    },
+    "g485_slash_club2_suit_rank": {
+      "template": "ui/stage485/g485_slash_club2_suit_rank.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.1890625,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g485_snatch_d3": {
+      "template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.5463541666666667,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g485_snatch_d3_raised": {
+      "template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "region": [
+        0.46770833333333334,
+        0.7481481481481481,
+        0.5463541666666667,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g485_snatch_d3_raised_suit_rank": {
+      "template": "ui/stage485/g485_snatch_d3_raised_suit_rank.png",
+      "region": [
+        0.46770833333333334,
+        0.7481481481481481,
+        0.48385416666666664,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076
+    },
+    "g485_snatch_d3_suit_rank": {
+      "template": "ui/stage485/g485_snatch_d3_suit_rank.png",
+      "region": [
+        0.46770833333333334,
+        0.7638888888888888,
+        0.48385416666666664,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g485_snatch_d3_suit_rank_step2_0231": {
+      "region": [
+        0.46875,
+        0.7666666666666667,
+        0.4869791666666667,
+        0.8314814814814815
+      ],
+      "template": "ui/stage485/g485_snatch_d3_suit_rank_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g485_snatch_panel": {
+      "template": "ui/stage485/g485_snatch_panel.png",
+      "region": [
+        0.446875,
+        0.1574074074074074,
+        0.5442708333333334,
+        0.21203703703703702
+      ],
+      "max_distance": 0.12
+    },
+    "g485_yangxiu_dying_portrait": {
+      "template": "ui/stage485/g485_yangxiu_dying_portrait.png",
+      "region": [
+        0.8947916666666667,
+        0.3194444444444444,
+        0.9505208333333334,
+        0.4398148148148148
+      ],
+      "max_distance": 0.128
+    },
+    "g485_yangxiu_needs_rescue": {
+      "template": "ui/stage485/g485_yangxiu_needs_rescue.png",
+      "region": [
+        0.3802083333333333,
+        0.7157407407407408,
+        0.5744791666666667,
+        0.737037037037037
+      ],
+      "max_distance": 0.1
+    },
+    "g485_yangxiu_out": {
+      "template": "ui/stage485/g485_yangxiu_out.png",
+      "region": [
+        0.8885416666666667,
+        0.27037037037037037,
+        0.975,
+        0.4722222222222222
+      ],
+      "max_distance": 0.155
+    },
+    "g485_yangxiu_selectable": {
+      "template": "ui/stage485/g485_yangxiu_selectable.png",
+      "region": [
+        0.8817708333333333,
+        0.25462962962962965,
+        0.9651041666666667,
+        0.4287037037037037
+      ],
+      "max_distance": 0.16
+    },
+    "g485_yangxiu_selected_with_armor": {
+      "template": "ui/stage485/g485_yangxiu_selected_with_armor.png",
+      "region": [
+        0.8791666666666667,
+        0.49722222222222223,
+        0.978125,
+        0.5157407407407407
+      ],
+      "max_distance": 0.085
+    },
+    "g485_yangxiu_selected_without_armor": {
+      "template": "ui/stage485/g485_yangxiu_selected_without_armor.png",
+      "region": [
+        0.8791666666666667,
+        0.49722222222222223,
+        0.978125,
+        0.5148148148148148
+      ],
+      "max_distance": 0.085
+    },
+    "g485_yuanshu_chain_selectable": {
+      "template": "ui/stage485/g485_yuanshu_chain_selectable.png",
+      "region": [
+        0.884375,
+        0.7416666666666667,
+        0.971875,
+        0.9009259259259259
+      ],
+      "max_distance": 0.156
+    },
+    "g485_yuanshu_chained": {
+      "template": "ui/stage485/g485_yuanshu_chained.png",
+      "region": [
+        0.88125,
+        0.7796296296296297,
+        0.9817708333333334,
+        0.812962962962963
+      ],
+      "max_distance": 0.122
+    },
+    "g485_yuanshu_selected": {
+      "template": "ui/stage485/g485_yuanshu_selected.png",
+      "region": [
+        0.8817708333333333,
+        0.9740740740740741,
+        0.9869791666666666,
+        0.9981481481481481
+      ],
+      "max_distance": 0.108
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g485_diamond3_jink_raised_for_fire__raised_slot_standard_4_5": {
+      "template": "ui/stage485/g485_diamond3_jink_raised_for_fire.png",
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082,
+      "recorded_slot_geometry": {
+        "count": 5,
+        "slot": 4
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 705
+    },
+    "g485_diamond3_jink_raised_for_fire_suit_rank__raised_slot_standard_4_5": {
+      "template": "ui/stage485/g485_diamond3_jink_raised_for_fire_suit_rank.png",
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.3854166666666667,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076,
+      "recorded_slot_geometry": {
+        "count": 5,
+        "slot": 4
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 705
+    },
+    "g485_diamond3_jink_discard_raised__raised_slot_standard_4_5": {
+      "template": "ui/stage485/g485_diamond3_jink_discard_raised.png",
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082,
+      "recorded_slot_geometry": {
+        "count": 5,
+        "slot": 4
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 705
+    },
+    "g485_diamond3_jink_discard_raised_suit_rank__raised_slot_standard_4_5": {
+      "template": "ui/stage485/g485_diamond3_jink_discard_raised_suit_rank.png",
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.3854166666666667,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076,
+      "recorded_slot_geometry": {
+        "count": 5,
+        "slot": 4
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 705
+    },
+    "native_card_picker_timer": {
+      "countdown_layout": "card_picker"
+    },
+    "native_shared_pick_timer": {
+      "countdown_layout": "shared_pick"
+    },
+    "native_shared_pick_response_timer": {
+      "countdown_layout": "shared_pick_response"
+    },
+    "native_single_row_picker_timer": {
+      "countdown_layout": "single_row_picker"
+    },
+    "native_single_row_picker_confirm_timer": {
+      "countdown_layout": "single_row_picker_confirm"
+    },
+    "native_field_card_picker_timer": {
+      "countdown_layout": "field_card_picker"
+    },
+    "native_hand_ready_standard_5_4": {
+      "hand_slot_ready": {
+        "count": 5,
+        "slot": 4
+      }
+    },
+    "g485_diamond3_jink_raised_for_fire__raised_slot_standard_4_5__native_pose": {
+      "hand_slot_selected": {
+        "count": 5,
+        "slot": 4
+      }
+    },
+    "g485_diamond3_jink_raised_for_fire_suit_rank__raised_slot_standard_4_5__native_pose": {
+      "hand_slot_selected": {
+        "count": 5,
+        "slot": 4
+      }
+    },
+    "g485_diamond3_jink_discard_raised__raised_slot_standard_4_5__native_pose": {
+      "hand_slot_selected": {
+        "count": 5,
+        "slot": 4
+      }
+    },
+    "g485_diamond3_jink_discard_raised_suit_rank__raised_slot_standard_4_5__native_pose": {
+      "hand_slot_selected": {
+        "count": 5,
+        "slot": 4
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "抬起♦3顺手牵羊",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.50625,
+        0.8611111111111112
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g485_snatch_d3",
+        "g485_snatch_d3_suit_rank"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g485_snatch_d3",
+          "g485_snatch_d3_suit_rank_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "核对右侧杨修已选，确定顺手牵羊",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g485_snatch_d3_raised",
+        "g485_snatch_d3_raised_suit_rank",
+        "g485_yangxiu_selected_with_armor"
+      ]
+    },
+    {
+      "label": "从杨修防具栏取得♣2仁王盾",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g485_panel_club2_renwang",
+      "expect": [
+        "g485_snatch_panel",
+        "g485_panel_club2_renwang"
+      ]
+    },
+    {
+      "label": "抬起♣2杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.2109375,
+        0.8611111111111112
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g485_slash_club2",
+        "g485_slash_club2_suit_rank",
+        "g485_renwang_taken",
+        "g485_renwang_taken_suit_rank"
+      ]
+    },
+    {
+      "label": "点右侧杨修，把他选为♣2杀的目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g485_slash_club2_raised",
+        "g485_slash_club2_raised_suit_rank",
+        "g485_yangxiu_selectable"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g485_slash_club2_raised",
+        "g485_slash_club2_raised_suit_rank",
+        "g485_yangxiu_selected_without_armor"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对杨修橙框，确定出♣2杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g485_slash_club2_raised",
+        "g485_slash_club2_raised_suit_rank",
+        "g485_yangxiu_selected_without_armor"
+      ]
+    },
+    {
+      "label": "杨修濒死，取消救援",
+      "timeout": 18,
+      "settle": 0.08,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g485_yangxiu_needs_rescue",
+        "g485_yangxiu_dying_portrait"
+      ],
+      "skip_if": [
+        "g485_yangxiu_out",
+        "battle_idle",
+        "g485_chain_spadej",
+        "g485_chain_spadej_suit_rank"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "抬起♠J铁索连环",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.20208333333333334,
+        0.8611111111111112
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g485_yangxiu_out",
+        "g485_chain_spadej",
+        "g485_chain_spadej_suit_rank"
+      ]
+    },
+    {
+      "label": "点左侧刘禅作为铁索第一目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g485_chain_spadej_raised",
+        "g485_chain_spadej_raised_suit_rank",
+        "g485_chain_target_instruction",
+        "g485_liushan_available"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g485_chain_spadej_raised",
+        "g485_chain_spadej_raised_suit_rank",
+        "g485_liushan_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点右下袁术作为第二目标",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g485_chain_spadej_raised",
+        "g485_chain_spadej_raised_suit_rank",
+        "g485_liushan_selected",
+        "g485_yuanshu_chain_selectable"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g485_chain_spadej_raised",
+        "g485_chain_spadej_raised_suit_rank",
+        "g485_liushan_selected",
+        "g485_yuanshu_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对双橙框并确定铁索",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g485_chain_spadej_raised",
+        "g485_chain_spadej_raised_suit_rank",
+        "g485_liushan_selected",
+        "g485_yuanshu_selected"
+      ]
+    },
+    {
+      "label": "抬起♥2火攻",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.2109375,
+        0.8611111111111112
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g485_heart2_fire_attack",
+        "g485_heart2_fire_attack_suit_rank",
+        "g485_liushan_chained",
+        "g485_yuanshu_chained"
+      ]
+    },
+    {
+      "label": "核对火攻目标为自己袁术后确定",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g485_heart2_fire_attack_raised",
+        "g485_heart2_fire_attack_raised_suit_rank",
+        "g485_yuanshu_selected",
+        "g485_fire_attack_pick_self_prompt"
+      ]
+    },
+    {
+      "label": "火攻展示询问选择♦3闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4078125,
+        0.8611111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g485_fire_attack_show_prompt",
+        "g485_diamond3_jink_for_fire",
+        "g485_diamond3_jink_for_fire_suit_rank"
+      ]
+    },
+    {
+      "label": "确定展示♦3闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g485_fire_attack_show_prompt",
+        "g485_diamond3_jink_raised_for_fire",
+        "g485_diamond3_jink_raised_for_fire_suit_rank"
+      ]
+    },
+    {
+      "label": "同花色弃牌时再点♦3闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4078125,
+        0.8611111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g485_fire_attack_discard_prompt",
+        "g485_diamond3_jink_flat_for_discard"
+      ]
+    },
+    {
+      "label": "确定弃置♦3闪以触发铁索火伤",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g485_fire_attack_discard_prompt",
+        "g485_diamond3_jink_discard_raised",
+        "g485_diamond3_jink_discard_raised_suit_rank"
+      ]
+    },
+    {
+      "label": "刘禅濒死求桃，取消救援",
+      "timeout": 18,
+      "settle": 0.08,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g485_liushan_needs_rescue",
+        "g485_liushan_dying_portrait"
+      ],
+      "skip_if": [
+        "g485_liushan_out",
+        "g485_loyal_ganning_still_alive"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

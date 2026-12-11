@@ -1,0 +1,152 @@
+{
+  "stage": 215,
+  "source": "https://www.bilibili.com/video/BV1bQXYB3ENX/?p=5",
+  "stage_name": "荆州风云",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "蔡夫人",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "用♦3顺手牵羊指定右上忠臣邓艾，从装备区拿♣2八卦阵，保留他的♦A诸葛连弩与♦6杀。等屯田用♠3酒判定成功。",
+      "source_seconds": [
+        1,
+        7
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♦3顺手牵羊指定右上忠臣邓艾",
+            "target": "右上忠臣邓艾"
+          },
+          "evidence": "用♦3顺手牵羊指定右上忠臣邓艾"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "从装备区拿♣2八卦阵",
+            "cards": [
+              "♣2八卦阵"
+            ],
+            "zone": "装备区"
+          },
+          "evidence": "从装备区拿♣2八卦阵"
+        },
+        {
+          "op": "wait",
+          "value": "等屯田用♠3酒判定成功",
+          "evidence": "等屯田用♠3酒判定成功"
+        }
+      ],
+      "postcondition": "保留他的♦A诸葛连弩与♦6杀。等屯田用♠3酒判定成功"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♣Q借刀杀人先指定右上邓艾，再指定左上孙权。等邓艾使用♦6杀、再判屯田，并将孙权打到1体力。",
+      "source_seconds": [
+        6,
+        13
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣Q借刀杀人",
+            "intent": "用",
+            "instruction": "用♣Q借刀杀人先指定右上邓艾",
+            "target": "右上邓艾"
+          },
+          "evidence": "用♣Q借刀杀人先指定右上邓艾"
+        },
+        {
+          "op": "select_target",
+          "value": "左上孙权",
+          "evidence": "再指定左上孙权"
+        },
+        {
+          "op": "wait",
+          "value": "等邓艾使用♦6杀、再判屯田",
+          "evidence": "等邓艾使用♦6杀、再判屯田"
+        }
+      ],
+      "postcondition": "等邓艾使用♦6杀、再判屯田",
+      "unresolved": [
+        {
+          "source_text": "并将孙权打到1体力",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "装备♣2八卦阵，再点献州，指定右上邓艾并确认。等邓艾收到装备后选择对孙权造成伤害。",
+      "source_seconds": [
+        12,
+        17
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣2八卦阵",
+            "intent": "装备",
+            "instruction": "装备♣2八卦阵"
+          },
+          "evidence": "装备♣2八卦阵"
+        },
+        {
+          "op": "select_target",
+          "value": "右上邓艾",
+          "evidence": "指定右上邓艾"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "指定右上邓艾并确认"
+        },
+        {
+          "op": "wait",
+          "value": "等邓艾收到装备后选择对孙权造成伤害",
+          "evidence": "等邓艾收到装备后选择对孙权造成伤害"
+        }
+      ],
+      "postcondition": "等邓艾收到装备后选择对孙权造成伤害",
+      "unresolved": [
+        {
+          "source_text": "再点献州",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "cancel",
+      "source_text": "取消左上孙权的求桃，等待通关。",
+      "source_seconds": [
+        16,
+        25
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消左上孙权的求桃",
+          "evidence": "取消左上孙权的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

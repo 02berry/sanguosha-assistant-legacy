@@ -1,0 +1,97 @@
+{
+  "stage": 125,
+  "title": "白虎伏诛",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1exXPBiErT/?p=5",
+  "locators": {
+    "g125_duel_disabled": {
+      "hand_template": "ui/hand/card_duel_diamond_a.png",
+      "hand_state": "disabled"
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "出方块6杀",
+      "expect": [
+        "battle_idle",
+        "card_slash_diamond_6_ready",
+        "card_slash_club_2_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "card_slash_diamond_6_ready"
+    },
+    {
+      "label": "确认方块6杀",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "用诸葛连弩出梅花2杀",
+      "expect": [
+        "battle_idle",
+        "card_slash_club_2_ready",
+        "card_slash_club_3_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "card_slash_club_2_ready"
+    },
+    {
+      "label": "确认梅花2杀",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_club_2_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "出梅花3杀",
+      "expect": [
+        "battle_idle",
+        "card_slash_club_3_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "card_slash_club_3_ready"
+    },
+    {
+      "label": "确认梅花3杀",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_club_3_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "严白虎濒死时保留自己的桃。若已自动进入结算，则直接完成本关。",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g125_duel_disabled"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "guide_cancel"
+    }
+  ]
+}

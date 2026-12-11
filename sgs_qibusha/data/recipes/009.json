@@ -1,0 +1,697 @@
+{
+  "stage": 9,
+  "title": "勇猛无双",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1uMQSBQEos/?p=9",
+  "locators": {
+    "s9_wu_name": {
+      "region": [
+        0.29583333333333334,
+        0.06481481481481481,
+        0.31302083333333336,
+        0.14166666666666666
+      ],
+      "template": "ui/stage9/s9_wu_name.png",
+      "max_distance": 0.1
+    },
+    "s9_sun_name": {
+      "region": [
+        0.5817708333333333,
+        0.06481481481481481,
+        0.6010416666666667,
+        0.14444444444444443
+      ],
+      "template": "ui/stage9/s9_sun_name.png",
+      "max_distance": 0.1
+    },
+    "s9_chen_name": {
+      "region": [
+        0.04739583333333333,
+        0.2574074074074074,
+        0.06666666666666667,
+        0.32685185185185184
+      ],
+      "template": "ui/stage9/s9_chen_name.png",
+      "max_distance": 0.11
+    },
+    "s9_cancel": {
+      "region": [
+        0.6416666666666667,
+        0.6416666666666667,
+        0.7130208333333333,
+        0.6768518518518518
+      ],
+      "template": "ui/stage9/s9_cancel.png",
+      "max_distance": 0.12
+    },
+    "s9_ice_prompt": {
+      "region": [
+        0.3463541666666667,
+        0.7064814814814815,
+        0.5963541666666666,
+        0.7481481481481481
+      ],
+      "template": "ui/stage9/s9_ice_prompt.png",
+      "max_distance": 0.065
+    },
+    "s9_ice_panel": {
+      "region": [
+        0.4354166666666667,
+        0.11203703703703703,
+        0.571875,
+        0.175
+      ],
+      "template": "ui/stage9/s9_ice_panel.png",
+      "max_distance": 0.08
+    },
+    "s9_ice_hand": {
+      "region": [
+        0.13229166666666667,
+        0.2388888888888889,
+        0.22239583333333332,
+        0.42962962962962964
+      ],
+      "template": "ui/stage9/s9_ice_hand.png",
+      "max_distance": 0.055
+    },
+    "s9_ice_hand_empty": {
+      "region": [
+        0.13229166666666667,
+        0.2388888888888889,
+        0.22239583333333332,
+        0.42962962962962964
+      ],
+      "template": "ui/stage9/s9_ice_hand_empty.png",
+      "max_distance": 0.045
+    },
+    "s9_ice_armor": {
+      "region": [
+        0.23541666666666666,
+        0.47962962962962963,
+        0.30885416666666665,
+        0.6675925925925926
+      ],
+      "template": "ui/stage9/s9_ice_armor.png",
+      "max_distance": 0.06
+    },
+    "s9_wu_hit_club2": {
+      "region": [
+        0.45989583333333334,
+        0.4009259259259259,
+        0.4786458333333333,
+        0.43333333333333335
+      ],
+      "template": "ui/stage9/s9_wu_hit_club2.png",
+      "max_distance": 0.04
+    },
+    "s9_wu_hit_club4": {
+      "region": [
+        0.45989583333333334,
+        0.4009259259259259,
+        0.4786458333333333,
+        0.43333333333333335
+      ],
+      "template": "ui/stage9/s9_wu_hit_club4.png",
+      "max_distance": 0.04
+    },
+    "s9_dying_wu": {
+      "region": [
+        0.3489583333333333,
+        0.712037037037037,
+        0.4114583333333333,
+        0.7435185185185185
+      ],
+      "template": "ui/stage9/s9_dying_wu.png",
+      "max_distance": 0.055
+    },
+    "s9_dying_cao": {
+      "region": [
+        0.3489583333333333,
+        0.712037037037037,
+        0.4114583333333333,
+        0.7435185185185185
+      ],
+      "template": "ui/stage9/s9_dying_cao.png",
+      "max_distance": 0.055
+    },
+    "s9_dying_sun": {
+      "region": [
+        0.3489583333333333,
+        0.712037037037037,
+        0.4114583333333333,
+        0.7435185185185185
+      ],
+      "template": "ui/stage9/s9_dying_sun.png",
+      "max_distance": 0.055
+    },
+    "s9_dying_chen": {
+      "region": [
+        0.3489583333333333,
+        0.712037037037037,
+        0.4114583333333333,
+        0.7435185185185185
+      ],
+      "template": "ui/stage9/s9_dying_chen.png",
+      "max_distance": 0.055
+    },
+    "s9_victim_sun": {
+      "region": [
+        0.4322916666666667,
+        0.7138888888888889,
+        0.4666666666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage9/s9_victim_sun.png",
+      "max_distance": 0.045
+    },
+    "s9_victim_chen": {
+      "region": [
+        0.4322916666666667,
+        0.7138888888888889,
+        0.4666666666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage9/s9_victim_chen.png",
+      "max_distance": 0.045
+    },
+    "s9_counter_chain_sun": {
+      "region": [
+        0.30364583333333334,
+        0.712037037037037,
+        0.4765625,
+        0.7435185185185185
+      ],
+      "template": "ui/stage9/s9_counter_chain_sun.png",
+      "max_distance": 0.051
+    },
+    "s9_counter_chain_chen": {
+      "region": [
+        0.30364583333333334,
+        0.712037037037037,
+        0.4765625,
+        0.7435185185185185
+      ],
+      "template": "ui/stage9/s9_counter_chain_chen.png",
+      "max_distance": 0.051
+    },
+    "s9_counter_archer_cao": {
+      "region": [
+        0.2911458333333333,
+        0.712037037037037,
+        0.4901041666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage9/s9_counter_archer_cao.png",
+      "max_distance": 0.051
+    },
+    "s9_counter_archer_sun": {
+      "region": [
+        0.30364583333333334,
+        0.712037037037037,
+        0.4765625,
+        0.7435185185185185
+      ],
+      "template": "ui/stage9/s9_counter_archer_sun.png",
+      "max_distance": 0.051
+    },
+    "s9_counter_archer_chen": {
+      "region": [
+        0.30364583333333334,
+        0.712037037037037,
+        0.4765625,
+        0.7435185185185185
+      ],
+      "template": "ui/stage9/s9_counter_archer_chen.png",
+      "max_distance": 0.051
+    },
+    "s9_slash_club_4_ready": {
+      "hand_template": "ui/stage9/s9_slash_club_4_label.png",
+      "hand_state": "ready"
+    },
+    "s9_slash_club_4_raised": {
+      "hand_template": "ui/stage9/s9_slash_club_4_label.png",
+      "hand_state": "raised"
+    },
+    "s9_peach_heart_6_ready": {
+      "hand_template": "ui/stage9/s9_peach_heart_6_label.png",
+      "hand_state": "ready"
+    },
+    "s9_peach_heart_6_raised": {
+      "hand_template": "ui/stage9/s9_peach_heart_6_label.png",
+      "hand_state": "raised"
+    },
+    "s9_nullify_club_q_ready": {
+      "hand_template": "ui/stage9/s9_nullify_club_q_label.png",
+      "hand_state": "ready"
+    },
+    "s9_nullify_club_q_raised": {
+      "hand_template": "ui/stage9/s9_nullify_club_q_label.png",
+      "hand_state": "raised"
+    },
+    "s9_wu_glow": {
+      "region": [
+        0.28125,
+        0.125,
+        0.29791666666666666,
+        0.20833333333333334
+      ],
+      "selected_glow": 0.08
+    },
+    "s9_sun_glow": {
+      "region": [
+        0.5661458333333333,
+        0.125,
+        0.5833333333333334,
+        0.2074074074074074
+      ],
+      "selected_glow": 0.08
+    },
+    "s9_chen_glow": {
+      "region": [
+        0.0359375,
+        0.3138888888888889,
+        0.053125,
+        0.40555555555555556
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "♦6杀指向吴国太 · 选牌",
+      "tap": "card_slash_diamond_6_ready",
+      "expect": [
+        "battle_idle",
+        "card_slash_diamond_6_ready"
+      ]
+    },
+    {
+      "label": "♦6杀指向吴国太 · 指定目标",
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "card_slash_diamond_6_raised",
+        "battle_disabled_confirm",
+        "s9_wu_name"
+      ]
+    },
+    {
+      "label": "♦6杀指向吴国太 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "s9_wu_glow"
+      ],
+      "settle": 0.65
+    },
+    {
+      "label": "确认发动寒冰剑",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s9_ice_prompt",
+        "battle_active_confirm"
+      ],
+      "settle": 0.45,
+      "timeout": 12
+    },
+    {
+      "label": "寒冰剑弃置吴国太手牌",
+      "tap": [
+        0.171875,
+        0.3425925925925926
+      ],
+      "expect": [
+        "s9_ice_panel",
+        "s9_ice_hand"
+      ],
+      "settle": 0.45,
+      "timeout": 12
+    },
+    {
+      "label": "寒冰剑弃置吴国太的♣2仁王盾",
+      "tap": [
+        0.28125,
+        0.5944444444444444
+      ],
+      "expect": [
+        "s9_ice_panel",
+        "s9_ice_hand_empty",
+        "s9_ice_armor"
+      ],
+      "settle": 0.45,
+      "timeout": 12
+    },
+    {
+      "label": "装备♠A古锭刀 · 选牌",
+      "tap": "card_ancient_blade_spade_a_ready",
+      "expect": [
+        "battle_idle",
+        "card_ancient_blade_spade_a_ready"
+      ]
+    },
+    {
+      "label": "装备♠A古锭刀 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_ancient_blade_spade_a_raised"
+      ],
+      "settle": 0.65
+    },
+    {
+      "label": "♣3杀指向吴国太 · 选牌",
+      "tap": "card_slash_club_3_ready",
+      "expect": [
+        "battle_idle",
+        "card_slash_club_3_ready"
+      ]
+    },
+    {
+      "label": "♣3杀指向吴国太 · 指定目标",
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "card_slash_club_3_raised",
+        "battle_disabled_confirm",
+        "s9_wu_name"
+      ]
+    },
+    {
+      "label": "♣3杀指向吴国太 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_club_3_raised",
+        "s9_wu_glow"
+      ],
+      "settle": 0.65
+    },
+    {
+      "label": "♣2杀指向吴国太 · 选牌",
+      "tap": "card_slash_club_2_ready",
+      "expect": [
+        "battle_idle",
+        "card_slash_club_2_ready"
+      ]
+    },
+    {
+      "label": "♣2杀指向吴国太 · 指定目标",
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "card_slash_club_2_raised",
+        "battle_disabled_confirm",
+        "s9_wu_name"
+      ]
+    },
+    {
+      "label": "♣2杀指向吴国太 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_club_2_raised",
+        "s9_wu_glow"
+      ],
+      "settle": 0.65
+    },
+    {
+      "label": "第一次取消救援吴国太，等待孙皓出桃",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s9_cancel",
+        "s9_dying_wu",
+        "s9_wu_hit_club2"
+      ],
+      "settle": 0.55,
+      "timeout": 19
+    },
+    {
+      "label": "♣4杀指向吴国太 · 选牌",
+      "tap": "s9_slash_club_4_ready",
+      "expect": [
+        "battle_idle",
+        "s9_slash_club_4_ready"
+      ]
+    },
+    {
+      "label": "♣4杀指向吴国太 · 指定目标",
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "s9_slash_club_4_raised",
+        "battle_disabled_confirm",
+        "s9_wu_name"
+      ]
+    },
+    {
+      "label": "♣4杀指向吴国太 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s9_slash_club_4_raised",
+        "s9_wu_glow"
+      ],
+      "settle": 0.65
+    },
+    {
+      "label": "第二次取消救援吴国太，等待击杀摸牌",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s9_cancel",
+        "s9_dying_wu",
+        "s9_wu_hit_club4"
+      ],
+      "settle": 0.55,
+      "timeout": 19
+    },
+    {
+      "label": "选择♠J铁索连环",
+      "tap": "card_chain_spade_j_ready",
+      "expect": [
+        "battle_idle",
+        "card_chain_spade_j_ready"
+      ],
+      "settle": 0.45,
+      "timeout": 20
+    },
+    {
+      "label": "铁索连环先选陈宫",
+      "tap": [
+        0.1171875,
+        0.36018518518518516
+      ],
+      "expect": [
+        "card_chain_spade_j_raised",
+        "battle_disabled_confirm",
+        "s9_chen_name"
+      ],
+      "settle": 0.45,
+      "timeout": 12
+    },
+    {
+      "label": "铁索连环再选孙皓",
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "card_chain_spade_j_raised",
+        "battle_active_confirm",
+        "s9_chen_glow",
+        "s9_sun_name"
+      ],
+      "settle": 0.45,
+      "timeout": 12
+    },
+    {
+      "label": "确认同时连环两名目标",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "card_chain_spade_j_raised",
+        "s9_chen_glow",
+        "s9_sun_glow",
+        "battle_active_confirm"
+      ],
+      "settle": 0.45,
+      "timeout": 12
+    },
+    {
+      "label": "取消无懈，铁索连环对孙皓生效",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s9_cancel",
+        "s9_counter_chain_sun",
+        "s9_victim_sun"
+      ],
+      "settle": 0.55,
+      "timeout": 19
+    },
+    {
+      "label": "取消无懈，铁索连环对陈宫生效",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s9_cancel",
+        "s9_counter_chain_chen",
+        "s9_victim_chen"
+      ],
+      "settle": 0.55,
+      "timeout": 19
+    },
+    {
+      "label": "使用♥A万箭齐发 · 选牌",
+      "tap": "card_archers_heart_a_ready",
+      "expect": [
+        "battle_idle",
+        "card_archers_heart_a_ready"
+      ]
+    },
+    {
+      "label": "使用♥A万箭齐发 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_archers_heart_a_raised"
+      ],
+      "settle": 0.65
+    },
+    {
+      "label": "取消无懈，让万箭齐发命中神曹操",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s9_cancel",
+        "s9_counter_archer_cao"
+      ],
+      "settle": 0.55,
+      "timeout": 19
+    },
+    {
+      "label": "确认使用预选的♥6桃救神曹操",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s9_dying_cao",
+        "s9_peach_heart_6_raised",
+        "battle_active_confirm"
+      ],
+      "settle": 0.45,
+      "timeout": 12
+    },
+    {
+      "label": "等待归心结算，取消万箭对孙皓的无懈",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s9_cancel",
+        "s9_counter_archer_sun",
+        "s9_victim_sun"
+      ],
+      "settle": 0.55,
+      "timeout": 19
+    },
+    {
+      "label": "万箭即将对陈宫生效，选择♣Q无懈可击",
+      "tap": "s9_nullify_club_q_ready",
+      "expect": [
+        "s9_counter_archer_chen",
+        "s9_victim_chen",
+        "battle_disabled_confirm",
+        "s9_nullify_club_q_ready"
+      ],
+      "settle": 0.45,
+      "timeout": 12
+    },
+    {
+      "label": "确认用无懈可击保留陈宫的体力",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s9_counter_archer_chen",
+        "s9_victim_chen",
+        "s9_nullify_club_q_raised",
+        "battle_active_confirm"
+      ],
+      "settle": 0.45,
+      "timeout": 12
+    },
+    {
+      "label": "♠4雷杀指向孙皓 · 选牌",
+      "tap": "card_slash_thunder_spade_4_ready",
+      "expect": [
+        "battle_idle",
+        "card_slash_thunder_spade_4_ready"
+      ]
+    },
+    {
+      "label": "♠4雷杀指向孙皓 · 指定目标",
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "card_slash_thunder_spade_4_raised",
+        "battle_disabled_confirm",
+        "s9_sun_name"
+      ]
+    },
+    {
+      "label": "♠4雷杀指向孙皓 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_thunder_spade_4_raised",
+        "s9_sun_glow"
+      ],
+      "settle": 0.65
+    },
+    {
+      "label": "拒绝救援孙皓，等待雷伤传导",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s9_cancel",
+        "s9_dying_sun"
+      ],
+      "settle": 0.55,
+      "timeout": 19
+    },
+    {
+      "label": "拒绝救援陈宫",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s9_cancel",
+        "s9_dying_chen"
+      ],
+      "settle": 0.55,
+      "timeout": 19
+    }
+  ]
+}

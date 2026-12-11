@@ -1,0 +1,190 @@
+{
+  "stage": 179,
+  "source": "https://www.bilibili.com/video/BV1YUX5BhEDs/?p=9",
+  "stage_name": "勇斗黄须",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "刘封",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "准备阶段陷嗣同时指定自己和正上曹彰。先从自己的装备区放♣A白银狮子为逆，触发白银狮子回复，再放曹彰装备区♣2仁王盾为逆。",
+      "source_seconds": [
+        1,
+        7
+      ],
+      "phase": "prepare",
+      "inputs": [
+        {
+          "op": "select_target",
+          "value": [
+            "自己",
+            "正上曹彰"
+          ],
+          "evidence": "准备阶段陷嗣同时指定自己和正上曹彰"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "owner": "自己",
+            "zone": "装备区",
+            "card": "♣A白银狮子",
+            "intent": "置为逆"
+          },
+          "evidence": "先从自己的装备区放♣A白银狮子为逆"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "owner": "曹彰",
+            "zone": "装备区",
+            "card": "♣2仁王盾",
+            "intent": "置为逆"
+          },
+          "evidence": "再放曹彰装备区♣2仁王盾为逆"
+        }
+      ],
+      "postcondition": "白银狮子回复体力"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "等摸到♠2寒冰剑和♠2雌雄双股剑，装备寒冰剑。用♣2杀打曹彰，确认寒冰剑，连续点两张背面手牌，实录依次弃出♦6杀、♦Q桃。",
+      "source_seconds": [
+        7,
+        13
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等摸到♠2寒冰剑和♠2雌雄双股剑",
+          "evidence": "等摸到♠2寒冰剑和♠2雌雄双股剑"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "寒冰剑",
+            "intent": "装备",
+            "instruction": "装备寒冰剑"
+          },
+          "evidence": "装备寒冰剑"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣2杀",
+            "intent": "用",
+            "instruction": "用♣2杀打曹彰",
+            "target": "曹彰"
+          },
+          "evidence": "用♣2杀打曹彰"
+        },
+        {
+          "op": "confirm",
+          "value": "确认寒冰剑",
+          "evidence": "确认寒冰剑"
+        }
+      ],
+      "postcondition": "等摸到♠2寒冰剑和♠2雌雄双股剑",
+      "unresolved": [
+        {
+          "source_text": "连续点两张背面手牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "用♦A决斗打空手的曹彰，等他降到1点体力。用♠J铁索连环横置曹彰和自己。",
+      "source_seconds": [
+        13,
+        18
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗打空手的曹彰",
+            "target": "空手的曹彰"
+          },
+          "evidence": "用♦A决斗打空手的曹彰"
+        },
+        {
+          "op": "wait",
+          "value": "等他降到1点体力",
+          "evidence": "等他降到1点体力"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环横置曹彰和自己"
+          },
+          "evidence": "用♠J铁索连环横置曹彰和自己"
+        }
+      ],
+      "postcondition": "等他降到1点体力"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♥2火攻打自己，先展示手里的♠2雌雄双股剑，再弃同一张牌并确认。取消曹彰濒死求桃，等铁索伤害击败曹彰。",
+      "source_seconds": [
+        18,
+        29
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻打自己",
+            "target": "自己"
+          },
+          "evidence": "用♥2火攻打自己"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♠2雌雄双股剑"
+            ],
+            "instruction": "展示手里的♠2雌雄双股剑",
+            "intent": "展示"
+          },
+          "evidence": "先展示手里的♠2雌雄双股剑"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃同一张牌"
+          },
+          "evidence": "弃同一张牌"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "再弃同一张牌并确认"
+        },
+        {
+          "op": "cancel",
+          "value": "取消曹彰濒死求桃",
+          "evidence": "取消曹彰濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等铁索伤害击败曹彰",
+          "evidence": "等铁索伤害击败曹彰"
+        }
+      ],
+      "postcondition": "等铁索伤害击败曹彰"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "stage": 186,
+  "source": "https://www.bilibili.com/video/BV1vTXDBNEUe/?p=6",
+  "stage_name": "屯兵御敌",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "朱然",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "发动第一次胆守，弃♦6闪，选正上曹操。打开选牌面板后取装备区的♣A白银狮子弃置。",
+      "source_seconds": [
+        1,
+        4
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "第一次胆守",
+          "evidence": "发动第一次胆守"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♦6闪",
+            "cards": [
+              "♦6闪"
+            ]
+          },
+          "evidence": "弃♦6闪"
+        },
+        {
+          "op": "select_target",
+          "value": "正上曹操",
+          "evidence": "选正上曹操"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "打开选牌面板后取装备区的♣A白银狮子弃置",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "用♦A决斗指定曹操。等决斗伤害和奸雄结算，曹操拿到决斗。",
+      "source_seconds": [
+        4,
+        8
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗指定曹操",
+            "target": "曹操"
+          },
+          "evidence": "用♦A决斗指定曹操"
+        },
+        {
+          "op": "wait",
+          "value": "等决斗伤害和奸雄结算",
+          "evidence": "等决斗伤害和奸雄结算"
+        }
+      ],
+      "postcondition": "等决斗伤害和奸雄结算",
+      "unresolved": [
+        {
+          "source_text": "曹操拿到决斗",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "发动第二次胆守，弃♦5闪和♦7闪，指定曹操，使他交还♦A决斗。此时保留♦2、♦3、♦4、♦8闪。",
+      "source_seconds": [
+        7,
+        11
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "第二次胆守",
+          "evidence": "发动第二次胆守"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♦5闪和♦7闪",
+            "cards": [
+              "♦5闪",
+              "♦7闪"
+            ]
+          },
+          "evidence": "弃♦5闪和♦7闪"
+        },
+        {
+          "op": "select_target",
+          "value": "曹操",
+          "evidence": "指定曹操"
+        }
+      ],
+      "postcondition": "使他交还♦A决斗",
+      "unresolved": [
+        {
+          "source_text": "此时保留♦2、♦3、♦4、♦8闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "装备♠Q丈八蛇矛。点丈八蛇矛技能，用♦4闪与♦8闪转化杀，指定曹操并确认。等曹操受伤后发动奸雄拿走两张闪。",
+      "source_seconds": [
+        11,
+        18
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠Q丈八蛇矛",
+            "intent": "装备",
+            "instruction": "装备♠Q丈八蛇矛"
+          },
+          "evidence": "装备♠Q丈八蛇矛"
+        },
+        {
+          "op": "activate_skill",
+          "value": "丈八蛇矛技能",
+          "evidence": "点丈八蛇矛技能"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦4闪",
+            "intent": "用",
+            "instruction": "用♦4闪与♦8闪转化杀"
+          },
+          "evidence": "用♦4闪与♦8闪转化杀"
+        },
+        {
+          "op": "select_target",
+          "value": "曹操",
+          "evidence": "指定曹操"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "指定曹操并确认"
+        },
+        {
+          "op": "wait",
+          "value": "等曹操受伤后发动奸雄拿走两张闪",
+          "evidence": "等曹操受伤后发动奸雄拿走两张闪"
+        }
+      ],
+      "postcondition": "等曹操受伤后发动奸雄拿走两张闪"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "发动第三次胆守，选♦2闪、♦3闪和装备区的♠Q丈八蛇矛，指定曹操造成1点伤害。",
+      "source_seconds": [
+        18,
+        22
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "第三次胆守",
+          "evidence": "发动第三次胆守"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦2闪",
+              "♦3闪",
+              "♠Q丈八蛇矛"
+            ],
+            "instruction": "选♦2闪、♦3闪和装备区的♠Q丈八蛇矛"
+          },
+          "evidence": "选♦2闪、♦3闪和装备区的♠Q丈八蛇矛"
+        },
+        {
+          "op": "select_target",
+          "value": "曹操造成1点伤害",
+          "evidence": "指定曹操造成1点伤害"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "再用♦A决斗指定曹操，取消求桃，等待通关。",
+      "source_seconds": [
+        21,
+        31
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗指定曹操",
+            "target": "曹操"
+          },
+          "evidence": "再用♦A决斗指定曹操"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

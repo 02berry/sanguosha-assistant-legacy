@@ -1,0 +1,838 @@
+{
+  "stage": 46,
+  "title": "讨伐吕布",
+  "requires_manual": true,
+  "source": "https://www.bilibili.com/video/BV1fvD3BREvN/?p=46",
+  "locators": {
+    "g46_cancel_duel_nullify": {
+      "region": [
+        0.6364583333333333,
+        0.6342592592592593,
+        0.71875,
+        0.6916666666666667
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.08
+    },
+    "g46_cao_gift_selected": {
+      "region": [
+        0.8572916666666667,
+        0.4564814814814815,
+        0.9989583333333333,
+        0.5472222222222223
+      ],
+      "template": "ui/stage46/g46_cao_gift_selected_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g46_cao_one_card": {
+      "region": [
+        0.8703125,
+        0.49074074074074076,
+        0.8947916666666667,
+        0.5351851851851852
+      ],
+      "template": "ui/stage46/g46_cao_one_card.png",
+      "max_distance": 0.08
+    },
+    "g46_cao_rescue": {
+      "region": [
+        0.36302083333333335,
+        0.7129629629629629,
+        0.6270833333333333,
+        0.7435185185185185
+      ],
+      "template": "ui/stage46/g46_cao_rescue_official.png",
+      "max_distance": 0.089
+    },
+    "g46_cao_snatch_selected": {
+      "region": [
+        0.853125,
+        0.3175925925925926,
+        0.8677083333333333,
+        0.4064814814814815
+      ],
+      "template": "ui/stage46/g46_cao_snatch_selected.png",
+      "max_distance": 0.08
+    },
+    "g46_cao_target": {
+      "region": [
+        0.8671875,
+        0.23425925925925925,
+        0.8864583333333333,
+        0.33055555555555555
+      ],
+      "template": "ui/stage46/g46_cao_target_native_0012.png",
+      "max_distance": 0.09
+    },
+    "g46_diamond6_raised": {
+      "region": [
+        0.075,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.084
+    },
+    "g46_diamond7_available": {
+      "region": [
+        0.17135416666666667,
+        0.7601851851851852,
+        0.23177083333333334,
+        0.8046296296296296
+      ],
+      "template": "ui/stage46/diamond7_visible_official_2340.png",
+      "max_distance": 0.085
+    },
+    "g46_diamond7_raised_second": {
+      "region": [
+        0.07291666666666667,
+        0.75,
+        0.13541666666666666,
+        0.8148148148148148
+      ],
+      "template": "ui/stage46/g46_diamond7_raised_second.png",
+      "max_distance": 0.084
+    },
+    "g46_double_slash": {
+      "region": [
+        0.5015625,
+        0.716666667,
+        0.6390625,
+        0.741666667
+      ],
+      "template": "ui/stage46/g46_double_slash_official_2340.png",
+      "max_distance": 0.09
+    },
+    "g46_duel_nullify": {
+      "template": "ui/stage46/g46_duel_nullify_official.png",
+      "max_distance": 0.085,
+      "region": [
+        0.26614583333333336,
+        0.7148148148148148,
+        0.4973958333333333,
+        0.7444444444444445
+      ]
+    },
+    "g46_duel_nullify_cq_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage9/s9_nullify_club_q_label.png",
+      "max_distance": 0.084
+    },
+    "g46_gift_h2_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7416666666666667,
+        0.14479166666666668,
+        0.8074074074074075
+      ],
+      "template": "ui/stage46/g46_gift_h2_raised_native_0012.png",
+      "max_distance": 0.09
+    },
+    "g46_gift_h2_ready": {
+      "region": [
+        0.075,
+        0.762962962962963,
+        0.14427083333333332,
+        0.8361111111111111
+      ],
+      "template": "ui/stage46/g46_gift_h2_ready_native_2359.png",
+      "max_distance": 0.095
+    },
+    "g46_gift_hk_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/g40_jink_hk_label.png",
+      "max_distance": 0.084
+    },
+    "g46_gift_hk_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/g40_jink_hk_label.png",
+      "max_distance": 0.084
+    },
+    "g46_gift_select": {
+      "region": [
+        0.3984375,
+        0.7157407407407408,
+        0.5520833333333334,
+        0.7509259259259259
+      ],
+      "template": "ui/g45_yiji_native_give_prompt.png",
+      "max_distance": 0.09
+    },
+    "g46_give_choice": {
+      "region": [
+        0.3463541666666667,
+        0.6240740740740741,
+        0.4734375,
+        0.6731481481481482
+      ],
+      "template": "ui/stage46/g46_give_choice_native_2359.png",
+      "max_distance": 0.095
+    },
+    "g46_indulgence_title": {
+      "region": [
+        0.428125,
+        0.0787037037037037,
+        0.5755208333333334,
+        0.1388888888888889
+      ],
+      "template": "ui/stage46/g46_indulgence_title.png",
+      "max_distance": 0.08
+    },
+    "g46_judged_d3": {
+      "region": [
+        0.5338541666666666,
+        0.17314814814814813,
+        0.6239583333333333,
+        0.25555555555555554
+      ],
+      "template": "ui/stage46/g46_judged_d3.png",
+      "max_distance": 0.08
+    },
+    "g46_lv_rescue": {
+      "region": [
+        0.3854166666666667,
+        0.7166666666666667,
+        0.6114583333333333,
+        0.7481481481481481
+      ],
+      "template": "ui/stage46/g46_lv_rescue.png",
+      "max_distance": 0.08
+    },
+    "g46_lv_target": {
+      "region": [
+        0.30885416666666665,
+        0.05648148148148148,
+        0.3541666666666667,
+        0.1111111111111111
+      ],
+      "template": "ui/stage46/g46_lv_target.png",
+      "max_distance": 0.08
+    },
+    "g46_official_cao_one_card": {
+      "region": [
+        0.8614583333333333,
+        0.4888888888888889,
+        0.8895833333333333,
+        0.5277777777777778
+      ],
+      "template": "ui/stage46/g46_official_cao_one_card.png",
+      "max_distance": 0.065
+    },
+    "g46_official_cao_snatch_selected": {
+      "region": [
+        0.8645833333333334,
+        0.5166666666666667,
+        0.9083333333333333,
+        0.5425925925925926
+      ],
+      "template": "ui/stage46/g46_official_cao_snatch_selected.png",
+      "max_distance": 0.085
+    },
+    "g46_official_indulgence_nullify": {
+      "region": [
+        0.259375,
+        0.5731481481481482,
+        0.7333333333333333,
+        0.6092592592592593
+      ],
+      "template": "ui/stage46/g46_official_indulgence_nullify.png",
+      "max_distance": 0.065
+    },
+    "g46_official_indulgence_title": {
+      "region": [
+        0.42552083333333335,
+        0.08703703703703704,
+        0.5739583333333333,
+        0.14351851851851852
+      ],
+      "template": "ui/stage46/g46_official_indulgence_title.png",
+      "max_distance": 0.065
+    },
+    "g46_official_lv_rescue": {
+      "region": [
+        0.32135416666666666,
+        0.7111111111111111,
+        0.6364583333333333,
+        0.7462962962962963
+      ],
+      "template": "ui/stage46/g46_official_lv_rescue.png",
+      "max_distance": 0.075
+    },
+    "g46_official_lv_target": {
+      "region": [
+        0.30520833333333336,
+        0.05740740740740741,
+        0.39947916666666666,
+        0.1925925925925926
+      ],
+      "template": "ui/stage46/g46_official_lv_target.png",
+      "max_distance": 0.08
+    },
+    "g46_official_snatch_d3_left": {
+      "region": [
+        0.07239583333333334,
+        0.7601851851851852,
+        0.16770833333333332,
+        0.9953703703703703
+      ],
+      "template": "ui/stage46/g46_official_snatch_d3_left.png",
+      "max_distance": 0.065
+    },
+    "g46_official_take_s4": {
+      "region": [
+        0.1265625,
+        0.24814814814814815,
+        0.22135416666666666,
+        0.4787037037037037
+      ],
+      "template": "ui/stage46/g46_official_take_s4.png",
+      "max_distance": 0.075
+    },
+    "g46_official_take_title": {
+      "region": [
+        0.42604166666666665,
+        0.15462962962962962,
+        0.571875,
+        0.20833333333333334
+      ],
+      "template": "ui/stage46/g46_official_take_title.png",
+      "max_distance": 0.075
+    },
+    "g46_official_thunder_s4_ready": {
+      "region": [
+        0.07239583333333334,
+        0.7601851851851852,
+        0.16770833333333332,
+        0.9953703703703703
+      ],
+      "template": "ui/stage46/g46_official_thunder_s4_ready.png",
+      "max_distance": 0.065
+    },
+    "g46_official_tiandu_snatch_d3": {
+      "region": [
+        0.3145833333333333,
+        0.5722222222222222,
+        0.6802083333333333,
+        0.6111111111111112
+      ],
+      "template": "ui/stage46/g46_official_tiandu_snatch_d3.png",
+      "max_distance": 0.065
+    },
+    "g46_official_yiji_request": {
+      "region": [
+        0.2869791666666667,
+        0.7138888888888889,
+        0.4765625,
+        0.7462962962962963
+      ],
+      "template": "ui/stage46/g46_official_yiji_request.png",
+      "max_distance": 0.07
+    },
+    "g46_one_slash_remaining": {
+      "region": [
+        0.5015625,
+        0.7157407407407408,
+        0.6328125,
+        0.7444444444444445
+      ],
+      "template": "ui/stage46/g46_one_slash_remaining.png",
+      "max_distance": 0.084
+    },
+    "g46_peach_dq_raised": {
+      "region": [
+        0.2703125,
+        0.7444444444444445,
+        0.35520833333333335,
+        0.8333333333333334
+      ],
+      "template": "ui/stage46/g46_peach_dq_raised_official.png",
+      "max_distance": 0.086
+    },
+    "g46_snatch_d3_raised": {
+      "region": [
+        0.075,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage20/s20_snatch_diamond3_label.png",
+      "max_distance": 0.084
+    },
+    "g46_supply_nullify": {
+      "region": [
+        0.32083333333333336,
+        0.562962962962963,
+        0.6791666666666667,
+        0.6092592592592593
+      ],
+      "template": "ui/stage46/g46_supply_nullify.png",
+      "max_distance": 0.08
+    },
+    "g46_supply_nullify_cq_raised": {
+      "region": [
+        0.075,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage9/s9_nullify_club_q_label.png",
+      "max_distance": 0.084
+    },
+    "g46_supply_nullify_live0614": {
+      "region": [
+        0.2604166666666667,
+        0.5787037037037037,
+        0.734375,
+        0.6092592592592593
+      ],
+      "template": "ui/stage46/g46_supply_nullify_live0614.png",
+      "max_distance": 0.084
+    },
+    "g46_supply_title": {
+      "region": [
+        0.428125,
+        0.0787037037037037,
+        0.5755208333333334,
+        0.1388888888888889
+      ],
+      "template": "ui/stage46/g46_supply_title.png",
+      "max_distance": 0.08
+    },
+    "g46_supply_title_live0614": {
+      "region": [
+        0.42291666666666666,
+        0.08888888888888889,
+        0.5869791666666667,
+        0.14814814814814814
+      ],
+      "template": "ui/stage46/g46_supply_title_live0614.png",
+      "max_distance": 0.084
+    },
+    "g46_take_thunder": {
+      "region": [
+        0.13541666666666666,
+        0.2518518518518518,
+        0.2140625,
+        0.41759259259259257
+      ],
+      "template": "ui/stage46/g46_take_thunder.png",
+      "max_distance": 0.08
+    },
+    "g46_thunder_s4_ready": {
+      "region": [
+        0.075,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_slash_thunder_spade_4.png",
+      "max_distance": 0.084
+    },
+    "g46_tiandu": {
+      "region": [
+        0.42552083333333335,
+        0.5740740740740741,
+        0.5734375,
+        0.6148148148148148
+      ],
+      "template": "ui/stage46/g46_tiandu.png",
+      "max_distance": 0.08
+    },
+    "g46_used_nullify_snatch_d3": {
+      "region": [
+        0.075,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage20/s20_snatch_diamond3_label.png",
+      "max_distance": 0.084
+    },
+    "g46_yiji": {
+      "region": [
+        0.31302083333333336,
+        0.7157407407407408,
+        0.4583333333333333,
+        0.75
+      ],
+      "template": "ui/g45_yiji_prompt.png",
+      "max_distance": 0.106
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "曹操遭黑桃4雷杀濒死，确认自动抬起的方块Q桃",
+      "timeout": 30,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g46_cao_rescue",
+        "g46_peach_dq_raised"
+      ]
+    },
+    {
+      "label": "保留已抬起的梅花Q无懈，取消对利驭决斗的无懈询问",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": "g46_cancel_duel_nullify",
+      "expect": [
+        "g46_duel_nullify",
+        "g46_duel_nullify_cq_raised",
+        "g46_cancel_duel_nullify"
+      ]
+    },
+    {
+      "label": "无双首次决斗，确认已抬起的方块6杀",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g46_double_slash",
+        "g46_diamond6_raised",
+        "g46_diamond7_available"
+      ]
+    },
+    {
+      "label": "还需出1张杀，确认已抬起的方块7杀",
+      "timeout": 12,
+      "settle": 0.06,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g46_one_slash_remaining",
+        "g46_diamond7_raised_second"
+      ]
+    },
+    {
+      "label": "第二次无双决斗无杀可出，取消响应并保留梅花Q无懈",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g46_double_slash",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "确认遗计从牌堆摸两张闪",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g46_yiji"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g46_official_yiji_request"
+        ]
+      ],
+      "skip_if": [
+        "g46_give_choice",
+        "g46_gift_h2_ready",
+        "g46_gift_hk_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "在遗计选项点击交出1张牌",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": "g46_give_choice",
+      "expect": [
+        "g46_give_choice",
+        "g46_gift_h2_ready",
+        "g46_gift_hk_ready"
+      ]
+    },
+    {
+      "label": "先选红桃K闪，保留尚未选起的红桃2闪",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": "g46_gift_hk_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g46_gift_select",
+        "g46_gift_h2_ready",
+        "g46_gift_hk_ready"
+      ],
+      "skip_if": [
+        "g46_gift_select",
+        "g46_gift_hk_raised",
+        "g46_gift_h2_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "已选红桃K闪，再选红桃2闪",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": "g46_gift_h2_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g46_gift_select",
+        "g46_gift_hk_raised",
+        "g46_gift_h2_ready"
+      ],
+      "skip_if": [
+        "g46_gift_select",
+        "g46_gift_h2_raised",
+        "g46_gift_hk_raised"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "两张红桃闪均抬起后，指定右侧曹操收牌",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": [
+        0.9541666666666667,
+        0.36574074074074076
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g46_gift_select",
+        "g46_gift_hk_raised",
+        "g46_gift_h2_raised",
+        "g46_cao_target"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g46_gift_select",
+        "g46_gift_hk_raised",
+        "g46_gift_h2_raised",
+        "g46_cao_gift_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认把红桃2闪和红桃K闪一起交给曹操",
+      "timeout": 24,
+      "settle": 0.08,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g46_gift_select",
+        "g46_gift_hk_raised",
+        "g46_gift_h2_raised",
+        "g46_cao_gift_selected"
+      ]
+    },
+    {
+      "label": "兵粮寸断判定前点上排取消，不用梅花Q无懈",
+      "timeout": 35,
+      "settle": 0,
+      "tap": "judgment_upper_cancel",
+      "expect": [
+        "g46_supply_title",
+        "g46_supply_nullify",
+        "g46_supply_nullify_cq_raised",
+        "judgment_upper_cancel"
+      ],
+      "expect_any": [
+        [
+          "g46_supply_title_live0614",
+          "g46_supply_nullify_live0614",
+          "g46_supply_nullify_cq_raised",
+          "judgment_upper_cancel"
+        ]
+      ],
+      "judgment_countdown": "first"
+    },
+    {
+      "label": "看到兵粮判定为方块3顺手牵羊，点上排确定发动天妒",
+      "timeout": 24,
+      "settle": 0,
+      "tap": "judgment_upper_confirm",
+      "expect": [
+        "g46_supply_title",
+        "g46_judged_d3",
+        "g46_tiandu",
+        "judgment_upper_confirm"
+      ],
+      "expect_any": [
+        [
+          "g46_official_tiandu_snatch_d3",
+          "judgment_upper_confirm"
+        ]
+      ],
+      "judgment_countdown": "next"
+    },
+    {
+      "label": "对乐不思蜀确定使用梅花Q无懈可击",
+      "timeout": 24,
+      "settle": 0,
+      "tap": "judgment_upper_confirm",
+      "expect": [
+        "g46_indulgence_title",
+        "g46_supply_nullify_cq_raised",
+        "judgment_upper_confirm"
+      ],
+      "expect_any": [
+        [
+          "g46_official_indulgence_title",
+          "g46_official_indulgence_nullify",
+          "judgment_upper_confirm"
+        ]
+      ],
+      "judgment_countdown": "next"
+    },
+    {
+      "label": "出牌阶段选择方块3顺手，右侧队友曹操仅一张手牌",
+      "timeout": 24,
+      "settle": 0,
+      "tap": "g46_official_snatch_d3_left",
+      "expect": [
+        "battle_idle",
+        "g46_used_nullify_snatch_d3",
+        "g46_cao_one_card",
+        "g46_official_snatch_d3_left"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g46_official_snatch_d3_left",
+          "g46_official_cao_one_card"
+        ]
+      ]
+    },
+    {
+      "label": "曹操唯一合法，自动选中右侧曹操后确认顺手",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g46_snatch_d3_raised",
+        "g46_cao_snatch_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g46_snatch_d3_raised",
+          "g46_official_cao_snatch_selected"
+        ]
+      ]
+    },
+    {
+      "label": "在顺手牵羊面板取曹操手牌区唯一的黑桃4雷杀",
+      "timeout": 24,
+      "settle": 0,
+      "tap": "g46_official_take_s4",
+      "expect": [
+        "guide_snatch_title",
+        "g46_take_thunder",
+        "g46_official_take_s4"
+      ],
+      "expect_any": [
+        [
+          "g46_official_take_title",
+          "g46_official_take_s4"
+        ]
+      ]
+    },
+    {
+      "label": "从平放黑桃4雷杀拖到左上界吕布，放手直接出杀",
+      "timeout": 24,
+      "settle": 0,
+      "swipe": {
+        "start": [
+          0.10885416666666667,
+          0.8731481481481481
+        ],
+        "end": [
+          0.3302083333333333,
+          0.14444444444444443
+        ],
+        "milliseconds": 430
+      },
+      "expect": [
+        "battle_idle",
+        "g46_thunder_s4_ready",
+        "g46_lv_target"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g46_official_thunder_s4_ready",
+          "g46_official_lv_target"
+        ]
+      ]
+    },
+    {
+      "label": "只在界吕布求一个桃时取消救援",
+      "timeout": 24,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g46_lv_rescue"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g46_official_lv_rescue"
+        ]
+      ]
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

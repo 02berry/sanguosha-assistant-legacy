@@ -1,0 +1,422 @@
+{
+  "stage": 486,
+  "title": "奋敌护主",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=86",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g486_diamond6_slash": {
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g486_diamond6_slash_suit_rank": {
+      "template": "ui/stage486/g486_diamond6_slash_suit_rank.png",
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.090625,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g486_diamond7_slash": {
+      "template": "ui/stage37/s37_slash_d7_label.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g486_diamond7_slash_raised": {
+      "template": "ui/stage37/s37_slash_d7_label.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g486_diamond7_slash_raised_suit_rank": {
+      "template": "ui/stage486/g486_diamond7_slash_raised_suit_rank.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.1890625,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076
+    },
+    "g486_diamond7_slash_suit_rank": {
+      "template": "ui/stage486/g486_diamond7_slash_suit_rank.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.1890625,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g486_diamond7_slash_suit_rank_step2_0231": {
+      "region": [
+        0.171875,
+        0.7666666666666667,
+        0.190625,
+        0.8314814814814815
+      ],
+      "template": "ui/stage486/g486_diamond7_slash_suit_rank_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g486_heart6_indulgence": {
+      "template": "ui/stage12/s12_indulgence_heart_6_label.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "max_distance": 0.082
+    },
+    "g486_heart6_indulgence_raised": {
+      "template": "ui/stage12/s12_indulgence_heart_6_label.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "max_distance": 0.082
+    },
+    "g486_heart6_indulgence_raised_suit_rank": {
+      "template": "ui/stage486/g486_heart6_indulgence_raised_suit_rank.png",
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.1890625,
+        0.8074074074074075
+      ],
+      "max_distance": 0.076
+    },
+    "g486_heart6_indulgence_suit_rank": {
+      "template": "ui/stage486/g486_heart6_indulgence_suit_rank.png",
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.1890625,
+        0.8231481481481482
+      ],
+      "max_distance": 0.076
+    },
+    "g486_panel_heart6_indulgence": {
+      "template": "ui/stage486/g486_panel_heart6_indulgence.png",
+      "region": [
+        0.12864583333333332,
+        0.3398148148148148,
+        0.22135416666666666,
+        0.4425925925925926
+      ],
+      "max_distance": 0.13
+    },
+    "g486_panel_keep_diamond2_jink": {
+      "template": "ui/stage486/g486_panel_keep_diamond2_jink.png",
+      "region": [
+        0.23072916666666668,
+        0.3388888888888889,
+        0.3234375,
+        0.4425925925925926
+      ],
+      "max_distance": 0.13
+    },
+    "g486_shangyi_available": {
+      "template": "ui/stage486/g486_shangyi_available.png",
+      "region": [
+        0.7572916666666667,
+        0.8555555555555555,
+        0.8447916666666667,
+        0.9037037037037037
+      ],
+      "max_distance": 0.13
+    },
+    "g486_shangyi_instruction": {
+      "template": "ui/stage486/g486_shangyi_instruction.png",
+      "region": [
+        0.2604166666666667,
+        0.7175925925925926,
+        0.5364583333333334,
+        0.737037037037037
+      ],
+      "max_distance": 0.103
+    },
+    "g486_shangyi_panel": {
+      "template": "ui/stage486/g486_shangyi_panel.png",
+      "region": [
+        0.46145833333333336,
+        0.2675925925925926,
+        0.5161458333333333,
+        0.30277777777777776
+      ],
+      "max_distance": 0.117
+    },
+    "g486_sunquan_selectable": {
+      "template": "ui/stage486/g486_sunquan_selectable.png",
+      "region": [
+        0.2890625,
+        0.11666666666666667,
+        0.371875,
+        0.2490740740740741
+      ],
+      "max_distance": 0.138
+    },
+    "g486_sunquan_selected": {
+      "template": "ui/stage486/g486_sunquan_selected.png",
+      "region": [
+        0.28489583333333335,
+        0.3287037037037037,
+        0.3880208333333333,
+        0.3537037037037037
+      ],
+      "max_distance": 0.116
+    },
+    "g486_xuchu_indulgence": {
+      "template": "ui/stage486/g486_xuchu_indulgence.png",
+      "region": [
+        0.7317708333333334,
+        0.36574074074074076,
+        0.7432291666666667,
+        0.3851851851851852
+      ],
+      "max_distance": 0.1
+    },
+    "g486_xuchu_selectable": {
+      "template": "ui/stage486/g486_xuchu_selectable.png",
+      "region": [
+        0.6265625,
+        0.11481481481481481,
+        0.7057291666666666,
+        0.2361111111111111
+      ],
+      "max_distance": 0.15
+    },
+    "g486_xuchu_selected": {
+      "template": "ui/stage486/g486_xuchu_selected.png",
+      "region": [
+        0.6130208333333333,
+        0.3287037037037037,
+        0.7161458333333334,
+        0.3527777777777778
+      ],
+      "max_distance": 0.115
+    },
+    "g486_table_picker_single_row_lower_progress": {
+      "countdown_layout": "judgment",
+      "countdown_control_row": "lower"
+    },
+    "g486_table_picker_335_496_72_present": {
+      "region": [
+        0.13697916666666668,
+        0.3648148148148148,
+        0.21197916666666666,
+        0.42777777777777776
+      ],
+      "min_brightness": 0.52
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "发动尚义",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g486_shangyi_available",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g486_shangyi_available",
+        "g486_diamond7_slash",
+        "g486_diamond7_slash_suit_rank"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g486_shangyi_available",
+          "g486_diamond7_slash",
+          "g486_diamond7_slash_suit_rank_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "弃置成本选♦7杀，保留♦6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.21927083333333333,
+        0.862037037037037
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g486_shangyi_instruction",
+        "g486_diamond7_slash",
+        "g486_diamond7_slash_suit_rank"
+      ]
+    },
+    {
+      "label": "尚义选左上主公孙权",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.34375,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g486_shangyi_instruction",
+        "g486_diamond7_slash_raised",
+        "g486_diamond7_slash_raised_suit_rank",
+        "g486_sunquan_selectable"
+      ],
+      "skip_if": [
+        "g486_sunquan_selected",
+        "battle_active_confirm",
+        "g486_shangyi_instruction",
+        "g486_diamond7_slash_raised",
+        "g486_diamond7_slash_raised_suit_rank"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认以♦7杀对孙权发动尚义",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g486_diamond7_slash_raised",
+        "g486_diamond7_slash_raised_suit_rank",
+        "g486_shangyi_instruction",
+        "g486_sunquan_selected"
+      ]
+    },
+    {
+      "skill": "尚义",
+      "take": [
+        {
+          "label": "尚义从孙权取得1/2槽红桃6乐不思蜀",
+          "target": "孙权",
+          "card": "红桃6乐不思蜀",
+          "picker_slot": {
+            "area": "hand",
+            "slot": 1,
+            "count": 2,
+            "layout": "single_row_lower"
+          }
+        }
+      ]
+    },
+    {
+      "label": "抬起♥6乐不思蜀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.21927083333333333,
+        0.862037037037037
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g486_heart6_indulgence",
+        "g486_heart6_indulgence_suit_rank"
+      ]
+    },
+    {
+      "label": "乐不思蜀选右上反贼界许褚",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g486_heart6_indulgence_raised",
+        "g486_heart6_indulgence_raised_suit_rank",
+        "g486_xuchu_selectable"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g486_heart6_indulgence_raised",
+        "g486_heart6_indulgence_raised_suit_rank",
+        "g486_xuchu_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定对界许褚使用♥6乐不思蜀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g486_heart6_indulgence_raised",
+        "g486_heart6_indulgence_raised_suit_rank",
+        "g486_xuchu_selected"
+      ]
+    },
+    {
+      "label": "确认界许褚判定区有乐，结束出牌",
+      "timeout": 16,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g486_xuchu_indulgence",
+        "g486_diamond6_slash",
+        "g486_diamond6_slash_suit_rank"
+      ]
+    }
+  ]
+}

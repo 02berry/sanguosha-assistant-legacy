@@ -1,0 +1,254 @@
+{
+  "stage": 239,
+  "source": "https://www.bilibili.com/video/BV1rtXvBvE4u/?p=9",
+  "stage_name": "龙魂显威",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "神赵云",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "装备♦A诸葛连弩，换下青釭剑。发动龙魂，用♦3闪当火杀打左上界曹仁，让他的藤甲加伤。",
+      "source_seconds": [
+        1,
+        5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♦A诸葛连弩"
+          },
+          "evidence": "装备♦A诸葛连弩"
+        },
+        {
+          "op": "activate_skill",
+          "value": "龙魂",
+          "evidence": "发动龙魂"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3闪",
+            "intent": "用",
+            "instruction": "用♦3闪当火杀打左上界曹仁",
+            "target": "打左上界曹仁"
+          },
+          "evidence": "用♦3闪当火杀打左上界曹仁"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "换下青釭剑",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "让他的藤甲加伤",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "再次发动龙魂，这次用♦2闪单独当火杀，仍打左上界曹仁。取消濒死救援并等击杀奖励入手。",
+      "source_seconds": [
+        4,
+        13
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "龙魂",
+          "evidence": "再次发动龙魂"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦2闪",
+            "intent": "用",
+            "instruction": "用♦2闪单独当火杀"
+          },
+          "evidence": "这次用♦2闪单独当火杀"
+        },
+        {
+          "op": "cancel",
+          "value": "取消濒死救援并等击杀奖励入手",
+          "evidence": "取消濒死救援并等击杀奖励入手"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "仍打左上界曹仁",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "使用♥3五谷丰登，自己选♥7无中生有，让界夏侯惇拿另一张牌。无懈询问取消，保留手里的牌。接着用♥7无中生有拿♣2杀和♠J铁索连环。",
+      "source_seconds": [
+        13,
+        25
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥3五谷丰登",
+            "intent": "使用",
+            "instruction": "使用♥3五谷丰登"
+          },
+          "evidence": "使用♥3五谷丰登"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7无中生有",
+            "intent": "用",
+            "instruction": "用♥7无中生有拿♣2杀和♠J铁索连环"
+          },
+          "evidence": "接着用♥7无中生有拿♣2杀和♠J铁索连环"
+        }
+      ],
+      "postcondition": "自己选♥7无中生有。保留手里的牌",
+      "unresolved": [
+        {
+          "source_text": "让界夏侯惇拿另一张牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "无懈询问取消",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "用♣2杀打右上界夏侯惇。等刚烈判出♥K闪，接受1点反伤。然后重铸♠J铁索连环，得到♣3杀。",
+      "source_seconds": [
+        25,
+        33
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣2杀",
+            "intent": "用",
+            "instruction": "用♣2杀打右上界夏侯惇",
+            "target": "右上界夏侯惇"
+          },
+          "evidence": "用♣2杀打右上界夏侯惇"
+        },
+        {
+          "op": "wait",
+          "value": "等刚烈判出♥K闪",
+          "evidence": "等刚烈判出♥K闪"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "重铸",
+            "instruction": "重铸♠J铁索连环"
+          },
+          "evidence": "然后重铸♠J铁索连环"
+        }
+      ],
+      "postcondition": "等刚烈判出♥K闪。得到♣3杀",
+      "unresolved": [
+        {
+          "source_text": "接受1点反伤",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "use_card",
+      "source_text": "再用♣3杀打右上界夏侯惇，等刚烈判出♥3桃。自己被反伤打至濒死时，绝境摸到♥4桃，使用这张桃自救。",
+      "source_seconds": [
+        32,
+        39
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣3杀",
+            "intent": "用",
+            "instruction": "用♣3杀打右上界夏侯惇",
+            "target": "右上界夏侯惇"
+          },
+          "evidence": "再用♣3杀打右上界夏侯惇"
+        },
+        {
+          "op": "wait",
+          "value": "等刚烈判出♥3桃",
+          "evidence": "等刚烈判出♥3桃"
+        }
+      ],
+      "postcondition": "等刚烈判出♥3桃。自己被反伤打至濒死时。使用这张桃自救",
+      "unresolved": [
+        {
+          "source_text": "绝境摸到♥4桃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "发动龙魂，把手中的♦4闪单独当火杀，继续打右上界夏侯惇。放弃他的濒死救援，等待胜利。",
+      "source_seconds": [
+        38,
+        48
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "龙魂",
+          "evidence": "发动龙魂"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "instruction": "把手中的♦4闪单独当火杀",
+            "candidate": "手中的♦4闪单独",
+            "as": "火杀",
+            "cards": [
+              "♦4闪"
+            ]
+          },
+          "evidence": "把手中的♦4闪单独当火杀"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃他的濒死救援",
+          "evidence": "放弃他的濒死救援"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利",
+      "unresolved": [
+        {
+          "source_text": "继续打右上界夏侯惇",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

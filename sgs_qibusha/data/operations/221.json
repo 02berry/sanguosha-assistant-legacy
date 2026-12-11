@@ -1,0 +1,192 @@
+{
+  "stage": 221,
+  "source": "https://www.bilibili.com/video/BV1oqXvBbEys/?p=1",
+  "stage_name": "途穷志坚",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有农民",
+  "player": "刘谌",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "用♥Q过河拆桥指定左上谯周，拆他装备的♦K骅骝，保留两名农民的藤甲。",
+      "source_seconds": [
+        0,
+        3
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥Q过河拆桥",
+            "intent": "用",
+            "instruction": "用♥Q过河拆桥指定左上谯周",
+            "target": "左上谯周"
+          },
+          "evidence": "用♥Q过河拆桥指定左上谯周"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "拆他装备的♦K骅骝",
+            "cards": [
+              "♦K骅骝"
+            ]
+          },
+          "evidence": "拆他装备的♦K骅骝"
+        }
+      ],
+      "postcondition": "保留两名农民的藤甲"
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "用♠J铁索连环串联左上谯周和右上刘禅。用♠4雷杀打谯周，先把雷伤传给刘禅。",
+      "source_seconds": [
+        2,
+        5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环串联左上谯周和右上刘禅"
+          },
+          "evidence": "用♠J铁索连环串联左上谯周和右上刘禅"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "用",
+            "instruction": "用♠4雷杀打谯周",
+            "target": "谯周"
+          },
+          "evidence": "用♠4雷杀打谯周"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "先把雷伤传给刘禅",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "继续用♠5雷杀打左上谯周。接着发动战绝，将唯一手牌♣A白银狮子变成决斗，指定谯周。",
+      "source_seconds": [
+        5,
+        8
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠5雷杀",
+            "intent": "用",
+            "instruction": "用♠5雷杀打左上谯周",
+            "target": "左上谯周"
+          },
+          "evidence": "继续用♠5雷杀打左上谯周"
+        },
+        {
+          "op": "activate_skill",
+          "value": "战绝",
+          "evidence": "接着发动战绝"
+        },
+        {
+          "op": "select_target",
+          "value": "谯周",
+          "evidence": "指定谯周"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "将唯一手牌♣A白银狮子变成决斗",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "cancel",
+      "source_text": "放弃谯周的濒死救援，等击杀奖励与战绝摸牌结算。用新入手的♥7无中生有，摸到♥2火攻、♦Q无懈可击。",
+      "source_seconds": [
+        7,
+        16
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "放弃谯周的濒死救援",
+          "evidence": "放弃谯周的濒死救援"
+        },
+        {
+          "op": "wait",
+          "value": "等击杀奖励与战绝摸牌结算",
+          "evidence": "等击杀奖励与战绝摸牌结算"
+        }
+      ],
+      "postcondition": "等击杀奖励与战绝摸牌结算。摸到♥2火攻、♦Q无懈可击",
+      "unresolved": [
+        {
+          "source_text": "用新入手的♥7无中生有",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "对右上刘禅用♥2火攻。取消对此火攻使用无懈的提示，刘禅展示♦K紫骍后，在火攻提示中选♦Q无懈可击作为同花色弃牌，借藤甲加伤击杀刘禅，放弃救援。",
+      "source_seconds": [
+        15,
+        28
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "target": "右上刘禅",
+            "instruction": "对右上刘禅用♥2火攻"
+          },
+          "evidence": "对右上刘禅用♥2火攻"
+        },
+        {
+          "op": "cancel",
+          "value": "取消对此火攻使用无懈的提示",
+          "evidence": "取消对此火攻使用无懈的提示"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃救援",
+          "evidence": "放弃救援"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "刘禅展示♦K紫骍后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "在火攻提示中选♦Q无懈可击作为同花色弃牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "借藤甲加伤击杀刘禅",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

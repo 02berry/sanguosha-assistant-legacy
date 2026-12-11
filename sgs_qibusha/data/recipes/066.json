@@ -1,0 +1,214 @@
+{
+  "stage": 66,
+  "title": "长沙之战",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1jdXpBZEms/?p=6",
+  "locators": {
+    "g66_snatch": {
+      "hand_template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "hand_state": "ready"
+    },
+    "g66_snatch_up": {
+      "hand_template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "hand_state": "raised"
+    },
+    "g66_second_diamond3_jink": {
+      "region": [
+        0.23072916666666668,
+        0.25462962962962965,
+        0.31354166666666666,
+        0.3277777777777778
+      ],
+      "template": "ui/guide/g66_second_diamond3_jink.png",
+      "max_distance": 0.065
+    },
+    "g66_fire_ready": {
+      "hand_template": "ui/stage12/s12_fire_heart_2_label.png",
+      "hand_state": "ready"
+    },
+    "g66_fire_raised": {
+      "hand_template": "ui/stage12/s12_fire_heart_2_label.png",
+      "hand_state": "raised"
+    },
+    "g66_red_slash_ready": {
+      "hand_template": "ui/stage15/s15_slash_heart_10_label.png",
+      "hand_state": "ready"
+    },
+    "g66_red_slash_raised": {
+      "hand_template": "ui/stage15/s15_slash_heart_10_label.png",
+      "hand_state": "raised"
+    },
+    "g66_diamond3_jink": {
+      "hand_template": "ui/stage17/s17_dodge_diamond_3_label.png",
+      "hand_state": "ready"
+    },
+    "g66_diamond3_jink_up": {
+      "hand_template": "ui/stage17/s17_dodge_diamond_3_label.png",
+      "hand_state": "auto_raised"
+    }
+  },
+  "actions": [
+    {
+      "label": "选择第3张方块3顺手牵羊",
+      "expect": [
+        "battle_idle",
+        "g66_snatch"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g66_snatch"
+    },
+    {
+      "label": "确定第3张方块3顺手牵羊（确认关羽橙框）",
+      "expect": [
+        "battle_active_confirm",
+        "g66_snatch_up",
+        "guide_north_selected"
+      ],
+      "settle": 0.78,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "顺手面板选第二张方块3闪，给关羽留下方块2闪",
+      "expect": [
+        "guide_snatch_title",
+        "g66_second_diamond3_jink"
+      ],
+      "settle": 0.55,
+      "timeout": 12,
+      "tap": "g66_second_diamond3_jink"
+    },
+    {
+      "label": "选择第6张黑桃J铁索连环",
+      "expect": [
+        "battle_idle",
+        "card_chain_spade_j_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "card_chain_spade_j_ready"
+    },
+    {
+      "label": "选择重铸，摸红桃10杀",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_chain_spade_j_raised"
+      ],
+      "settle": 0.55,
+      "timeout": 12,
+      "tap": [
+        0.23333333333333334,
+        0.6620370370370371
+      ]
+    },
+    {
+      "label": "选择重铸后的第4张红桃2火攻",
+      "expect": [
+        "battle_idle",
+        "g66_fire_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g66_fire_ready"
+    },
+    {
+      "label": "确定红桃2火攻关羽（确认关羽橙框）",
+      "expect": [
+        "battle_active_confirm",
+        "g66_fire_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.85,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择方块3闪用作火攻弃牌",
+      "expect": [
+        "battle_disabled_confirm",
+        "g66_diamond3_jink"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g66_diamond3_jink",
+      "skip_if": [
+        "battle_active_confirm",
+        "g66_diamond3_jink_up"
+      ]
+    },
+    {
+      "label": "确定弃方块3闪",
+      "expect": [
+        "battle_active_confirm",
+        "g66_diamond3_jink_up"
+      ],
+      "settle": 0.62,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择第1槽梅花2杀",
+      "expect": [
+        "battle_idle",
+        "card_slash_club_2_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "card_slash_club_2_ready"
+    },
+    {
+      "label": "提交梅花2杀（确认关羽橙框）",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_club_2_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.08,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择梅花3杀关羽",
+      "expect": [
+        "battle_idle",
+        "card_slash_club_3_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "card_slash_club_3_ready"
+    },
+    {
+      "label": "确定梅花3杀关羽（确认关羽橙框）",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_club_3_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.08,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择第2张红桃10杀收尾关羽",
+      "expect": [
+        "battle_idle",
+        "g66_red_slash_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g66_red_slash_ready"
+    },
+    {
+      "label": "确定第2张红桃10杀收尾关羽（确认关羽橙框）",
+      "expect": [
+        "battle_active_confirm",
+        "g66_red_slash_raised",
+        "guide_north_selected"
+      ],
+      "settle": 0.08,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    }
+  ]
+}

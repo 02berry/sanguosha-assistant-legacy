@@ -1,0 +1,172 @@
+{
+  "stage": 216,
+  "source": "https://www.bilibili.com/video/BV1bQXYB3ENX/?p=6",
+  "stage_name": "从父狩鹿",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "曹叡",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "放弃响应曹丕的第一张杀，触发恢拓。选正上曹丕、确认，让黑判定给曹丕摸牌。",
+      "source_seconds": [
+        1,
+        6
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "放弃响应曹丕的第一张杀",
+          "evidence": "放弃响应曹丕的第一张杀"
+        },
+        {
+          "op": "select_target",
+          "value": "正上曹丕、确认",
+          "evidence": "选正上曹丕、确认"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "触发恢拓",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "让黑判定给曹丕摸牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "cancel",
+      "source_text": "放弃第二张杀的响应，恢拓改选自己并确认，红色判定回复1点体力。",
+      "source_seconds": [
+        6,
+        12
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "放弃第二张杀的响应",
+          "evidence": "放弃第二张杀的响应"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "恢拓改选自己并确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "红色判定回复1点体力",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "cancel",
+      "source_text": "放弃第三张杀的响应，恢拓继续选自己并确认，红色判定再回复1点体力。",
+      "source_seconds": [
+        11,
+        16
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "放弃第三张杀的响应",
+          "evidence": "放弃第三张杀的响应"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "恢拓继续选自己并确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "红色判定再回复1点体力",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "放弃第四张杀的响应，恢拓再选自己并确认。黑判定后出现颂威，点击确定让曹丕摸1张。等自己进入出牌阶段，手里有♣2八卦阵、♦2闪、♦A决斗。",
+      "source_seconds": [
+        15,
+        22
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "放弃第四张杀的响应",
+          "evidence": "放弃第四张杀的响应"
+        },
+        {
+          "op": "confirm",
+          "value": "点击确定让曹丕摸1张",
+          "evidence": "点击确定让曹丕摸1张"
+        },
+        {
+          "op": "wait",
+          "value": "等自己进入出牌阶段",
+          "evidence": "等自己进入出牌阶段"
+        }
+      ],
+      "postcondition": "等自己进入出牌阶段",
+      "unresolved": [
+        {
+          "source_text": "恢拓再选自己并确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "黑判定后出现颂威",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "手里有♣2八卦阵、♦2闪、♦A决斗",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "直接用♦A决斗指定正上曹丕，确认并取消他的求桃，等待胜利。",
+      "source_seconds": [
+        22,
+        31
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "确认并取消他的求桃"
+        },
+        {
+          "op": "cancel",
+          "value": "取消他的求桃",
+          "evidence": "确认并取消他的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利",
+      "unresolved": [
+        {
+          "source_text": "直接用♦A决斗指定正上曹丕",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

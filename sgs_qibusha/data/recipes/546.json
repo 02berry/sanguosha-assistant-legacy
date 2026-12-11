@@ -1,0 +1,544 @@
+{
+  "stage": 546,
+  "title": "仓皇出逃",
+  "source": "https://www.bilibili.com/video/BV169kszhEpH/?t=0",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g546_taoluan_ready": {
+      "region": [
+        0.765807962529274,
+        0.8567708333333334,
+        0.8243559718969555,
+        0.9270833333333334
+      ],
+      "green_button": 0.1
+    },
+    "g546_taoluan_title": {
+      "text": [
+        "滔乱"
+      ],
+      "region": [
+        0.45433255269320844,
+        0.20833333333333334,
+        0.5620608899297423,
+        0.28125
+      ],
+      "scale": 1.6
+    },
+    "g546_taoluan_payment": {
+      "region": [
+        0.7286458333333333,
+        0.7138888888888889,
+        0.7791666666666667,
+        0.7444444444444445
+      ],
+      "cyan_text": 0.09
+    },
+    "g546_ready_2_2": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g546_selected_2_2": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g546_ready_1_1": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g546_selected_1_1": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      }
+    },
+    "g546_nullification": {
+      "region": [
+        0.646875,
+        0.7138888888888889,
+        0.7270833333333333,
+        0.7444444444444445
+      ],
+      "cyan_text": 0.08
+    },
+    "g546_ready_1_3": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g546_selected_1_3": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g546_own_wine_or_peach": {
+      "region": [
+        0.5536458333333333,
+        0.7148148148148148,
+        0.6375,
+        0.7453703703703703
+      ],
+      "cyan_text": 0.085
+    },
+    "g546_liuxie_peach_request": {
+      "dying_response": {
+        "seat_roi": [
+          0.47708333333333336,
+          0.10185185185185185,
+          0.5229166666666667,
+          0.22962962962962963
+        ]
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "刘协火杀时发动滔乱",
+      "tap": [
+        0.7950819672131147,
+        0.8932291666666666
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "battle_cancel_button",
+        "g546_taoluan_ready"
+      ],
+      "settle": 0,
+      "timeout": 18
+    },
+    {
+      "label": "选滔乱临时装备黑桃2藤甲 2/2",
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_cancel_button",
+        "g546_ready_2_2"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "skip_if": [
+        [
+          "battle_cancel_button",
+          "g546_selected_2_2"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "用藤甲声明闪",
+      "tap": [
+        0.2942708333333333,
+        0.35185185185185186
+      ],
+      "expect": [
+        "card_declaration_countdown"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "expect_any": [
+        [
+          "g546_taoluan_title"
+        ]
+      ]
+    },
+    {
+      "label": "确认打出藤甲转化的闪",
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g546_selected_2_2"
+      ],
+      "settle": 0,
+      "timeout": 18
+    },
+    {
+      "label": "滔乱索牌选择上方刘协",
+      "seat": "north",
+      "expect": [
+        "battle_disabled_confirm",
+        "g546_taoluan_payment"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g546_taoluan_payment"
+        ],
+        [
+          "battle_cancel_button",
+          "g546_own_wine_or_peach"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认第一次向刘协索牌",
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g546_taoluan_payment"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "skip_if": [
+        [
+          "battle_cancel_button",
+          "g546_own_wine_or_peach"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "刘协拒给牌后自救，选方块Q桃 1/1",
+      "hand_slot": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_cancel_button",
+        "g546_ready_1_1",
+        "g546_own_wine_or_peach"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "skip_if": [
+        [
+          "battle_cancel_button",
+          "g546_selected_1_1",
+          "g546_own_wine_or_peach"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "提交方块Q桃自救",
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g546_selected_1_1",
+        "g546_own_wine_or_peach"
+      ],
+      "settle": 0,
+      "timeout": 18
+    },
+    {
+      "label": "出牌阶段再次发动滔乱",
+      "tap": [
+        0.7950819672131147,
+        0.8932291666666666
+      ],
+      "expect": [
+        "battle_idle",
+        "g546_taoluan_ready"
+      ],
+      "settle": 0,
+      "timeout": 18
+    },
+    {
+      "label": "选作为滔乱代价的方块6杀 2/2",
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_cancel_button",
+        "g546_ready_2_2"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "skip_if": [
+        [
+          "battle_cancel_button",
+          "g546_selected_2_2"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "用方块6杀声明无中生有",
+      "tap": [
+        0.8322916666666667,
+        0.35185185185185186
+      ],
+      "expect": [
+        "card_declaration_countdown"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "expect_any": [
+        [
+          "g546_taoluan_title"
+        ]
+      ]
+    },
+    {
+      "label": "使用滔乱转化的无中生有",
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g546_selected_2_2"
+      ],
+      "settle": 0,
+      "timeout": 18
+    },
+    {
+      "label": "取消无中生有前的无懈询问",
+      "tap": "battle_cancel_button",
+      "expect": [
+        "battle_cancel_button",
+        "battle_disabled_confirm",
+        "g546_nullification"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "skip_if": [
+        [
+          "g546_taoluan_payment"
+        ],
+        [
+          "battle_cancel_button",
+          "g546_own_wine_or_peach"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "摸到两张决斗后再次选择上方刘协索牌",
+      "seat": "north",
+      "expect": [
+        "battle_disabled_confirm",
+        "g546_taoluan_payment"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g546_taoluan_payment"
+        ],
+        [
+          "battle_cancel_button",
+          "g546_own_wine_or_peach"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认第二次向刘协索牌",
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g546_taoluan_payment"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "skip_if": [
+        [
+          "battle_cancel_button",
+          "g546_own_wine_or_peach"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选红桃3桃自救 1/3",
+      "hand_slot": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_cancel_button",
+        "g546_ready_1_3",
+        "g546_own_wine_or_peach"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "skip_if": [
+        [
+          "battle_cancel_button",
+          "g546_selected_1_3",
+          "g546_own_wine_or_peach"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "提交红桃3桃自救",
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g546_selected_1_3",
+        "g546_own_wine_or_peach"
+      ],
+      "settle": 0,
+      "timeout": 18
+    },
+    {
+      "label": "选择梅花A决斗 2/2",
+      "hand_slot": {
+        "slot": 2,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g546_ready_2_2"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "skip_if": [
+        [
+          "battle_idle",
+          "g546_selected_2_2"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "梅花A决斗指定上方刘协",
+      "seat": "north",
+      "expect": [
+        "battle_disabled_confirm",
+        "g546_selected_2_2"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g546_selected_2_2"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认梅花A决斗",
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g546_selected_2_2"
+      ],
+      "settle": 0,
+      "timeout": 18
+    },
+    {
+      "label": "选择方块A决斗 1/1",
+      "hand_slot": {
+        "slot": 1,
+        "count": 1,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "g546_ready_1_1"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "skip_if": [
+        [
+          "battle_idle",
+          "g546_selected_1_1"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "方块A决斗指定上方刘协",
+      "seat": "north",
+      "expect": [
+        "battle_disabled_confirm",
+        "g546_selected_1_1"
+      ],
+      "settle": 0,
+      "timeout": 18,
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g546_selected_1_1"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认方块A决斗并等胜利",
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g546_selected_1_1"
+      ],
+      "settle": 0,
+      "timeout": 18
+    },
+    {
+      "label": "第二张决斗后取消刘协求桃",
+      "tap": "battle_cancel_button",
+      "expect": [
+        "battle_cancel_button",
+        "g546_liuxie_peach_request"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory",
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true,
+      "settle": 0,
+      "timeout": 18
+    }
+  ],
+  "table_size": 2
+}

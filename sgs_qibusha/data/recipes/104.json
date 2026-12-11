@@ -1,0 +1,1151 @@
+{
+  "stage": 104,
+  "title": "交恶袁术",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1ajX8BBEyT/?p=4",
+  "locators": {
+    "g104_confirm_bow": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.091
+    },
+    "g104_confirm_h7": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.091
+    },
+    "g104_crossbow_dia_raised": {
+      "region": [
+        0.34270833333333334,
+        0.7481481481481481,
+        0.42135416666666664,
+        0.8240740740740741
+      ],
+      "template": "ui/stage15/s15_crossbow_diamond_a_label.png",
+      "max_distance": 0.1
+    },
+    "g104_crossbow_dia_ready": {
+      "region": [
+        0.34270833333333334,
+        0.7648148148148148,
+        0.42135416666666664,
+        0.8407407407407408
+      ],
+      "template": "ui/stage15/s15_crossbow_diamond_a_label.png",
+      "max_distance": 0.1
+    },
+    "g104_crossbow_prompt": {
+      "region": [
+        0.37604166666666666,
+        0.7064814814814815,
+        0.671875,
+        0.7453703703703703
+      ],
+      "template": "ui/stage104/g104_crossbow_prompt.png",
+      "max_distance": 0.114
+    },
+    "g104_fire_heart10_ready": {
+      "region": [
+        0.3692708333333333,
+        0.7648148148148148,
+        0.4479166666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage105/g105_slash_fire_h10_local_label.png",
+      "max_distance": 0.1
+    },
+    "g104_fire_heart7_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage104/official_b53e0a4994f4c6c01af37927.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261203_015007_65ad1c",
+        "frame": "21_fire7_yuan.png"
+      }
+    },
+    "g104_heart10_fire_public": {
+      "region": [
+        0.5,
+        0.4064814814814815,
+        0.5505208333333333,
+        0.48148148148148145
+      ],
+      "template": "ui/stage104/g104_heart10_fire_public.png",
+      "max_distance": 0.061
+    },
+    "g104_heart7_draw_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage114/heart7_draw2_label.png",
+      "max_distance": 0.1
+    },
+    "g104_heart7_draw_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage114/heart7_draw2_label.png",
+      "max_distance": 0.1
+    },
+    "g104_heart8_draw_ready": {
+      "region": [
+        0.46770833333333334,
+        0.7648148148148148,
+        0.5463541666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage104/g104_heart8_draw_ready_reference_label.png",
+      "max_distance": 0.1
+    },
+    "g104_heart9_draw_in_six_cards": {
+      "region": [
+        0.565625,
+        0.7648148148148148,
+        0.6442708333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/stage104/g104_heart9_draw_in_six_cards_reference_label.png",
+      "max_distance": 0.1
+    },
+    "g104_heart9_draw_ready": {
+      "region": [
+        0.46770833333333334,
+        0.7648148148148148,
+        0.5463541666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage104/official_17cc9c92a79a6f9fe6279d63.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261203_015007_65ad1c",
+        "frame": "16_use_h9_draw.png"
+      }
+    },
+    "g104_lejiu_available": {
+      "region": [
+        0.2760416666666667,
+        0.05648148148148148,
+        0.3927083333333333,
+        0.26481481481481484
+      ],
+      "template": "ui/stage104/g104_lejiu_available.png",
+      "max_distance": 0.125
+    },
+    "g104_lejiu_dead_after_rescue": {
+      "region": [
+        0.2796875,
+        0.049074074074074076,
+        0.3921875,
+        0.3055555555555556
+      ],
+      "template": "ui/stage104/g104_lejiu_dead_after_rescue.png",
+      "max_distance": 0.12
+    },
+    "g104_lejiu_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.33645833333333336,
+          0.10462962962962963,
+          0.3765625,
+          0.2111111111111111
+        ]
+      }
+    },
+    "g104_lejiu_hand_empty": {
+      "region": [
+        0.2630208333333333,
+        0.2953703703703704,
+        0.28489583333333335,
+        0.337037037037037
+      ],
+      "template": "ui/stage104/g104_lejiu_hand_empty.png",
+      "max_distance": 0.073
+    },
+    "g104_lejiu_rescue": {
+      "region": [
+        0.36354166666666665,
+        0.7111111111111111,
+        0.44583333333333336,
+        0.7425925925925926
+      ],
+      "template": "ui/stage104/g104_lejiu_rescue.png",
+      "max_distance": 0.089
+    },
+    "g104_lejiu_selected": {
+      "region": [
+        0.26666666666666666,
+        0.3194444444444444,
+        0.40677083333333336,
+        0.3611111111111111
+      ],
+      "selected_glow": 0.05
+    },
+    "g104_lejiu_two_cards": {
+      "region": [
+        0.2630208333333333,
+        0.2962962962962963,
+        0.28541666666666665,
+        0.3388888888888889
+      ],
+      "template": "ui/stage104/g104_lejiu_two_cards.png",
+      "max_distance": 0.086
+    },
+    "g104_lejiu_two_native_prompt": {
+      "region": [
+        0.2994791666666667,
+        0.2962962962962963,
+        0.3151041666666667,
+        0.3287037037037037
+      ],
+      "template": "ui/stage104/g104_lejiu_two_native_prompt.png",
+      "max_distance": 0.075
+    },
+    "g104_native_ask_jink_short": {
+      "region": [
+        0.5614583333333333,
+        0.7129629629629629,
+        0.6614583333333334,
+        0.7453703703703703
+      ],
+      "template": "ui/stage104/g104_native_ask_jink_short.png",
+      "max_distance": 0.075
+    },
+    "g104_native_ask_slash_short": {
+      "region": [
+        0.5848958333333333,
+        0.7129629629629629,
+        0.6625,
+        0.7453703703703703
+      ],
+      "template": "ui/stage104/g104_native_ask_slash_short.png",
+      "max_distance": 0.075
+    },
+    "g104_native_club2_raised": {
+      "region": [
+        0.37083333333333335,
+        0.7472222222222222,
+        0.45364583333333336,
+        0.8148148148148148
+      ],
+      "template": "ui/stage104/g104_native_club2_raised.png",
+      "max_distance": 0.075
+    },
+    "g104_native_table_nanman": {
+      "region": [
+        0.45989583333333334,
+        0.4,
+        0.5369791666666667,
+        0.4537037037037037
+      ],
+      "template": "ui/stage104/g104_native_table_nanman.png",
+      "max_distance": 0.075
+    },
+    "g104_native_yinghun_offer_short": {
+      "region": [
+        0.184375,
+        0.7148148148148148,
+        0.321875,
+        0.7453703703703703
+      ],
+      "template": "ui/stage104/g104_native_yinghun_offer_short.png",
+      "max_distance": 0.075
+    },
+    "g104_second_draw_progress_prompt": {
+      "region": [
+        0.565625,
+        0.7666666666666667,
+        0.5786458333333333,
+        0.7916666666666666
+      ],
+      "template": "ui/stage104/official_e699cab6ee8e13b3bfa010a6.png",
+      "max_distance": 0.048,
+      "reference_capture": {
+        "run": "20261203_015007_65ad1c",
+        "frame": "15_slash6_yuan.png"
+      }
+    },
+    "g104_slash5_target_prompt": {
+      "region": [
+        0.321875,
+        0.7101851851851851,
+        0.6744791666666666,
+        0.7416666666666667
+      ],
+      "template": "ui/stage104/g104_slash5_target_prompt.png",
+      "max_distance": 0.1
+    },
+    "g104_slash_club2_auto": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/hand/card_slash_club_2.png",
+      "max_distance": 0.1
+    },
+    "g104_slash_club3_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_club_3.png",
+      "max_distance": 0.1
+    },
+    "g104_slash_club6_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7648148148148148,
+        0.3494791666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage102/g102_slash_club6_ready_reference_label.png",
+      "max_distance": 0.1
+    },
+    "g104_slash_spade5_raised": {
+      "region": [
+        0.5213541666666667,
+        0.7481481481481481,
+        0.6,
+        0.8240740740740741
+      ],
+      "template": "ui/stage104/g104_slash_spade5_ready_reference_label.png",
+      "max_distance": 0.1
+    },
+    "g104_slash_spade5_ready": {
+      "region": [
+        0.5213541666666667,
+        0.7648148148148148,
+        0.6,
+        0.8407407407407408
+      ],
+      "template": "ui/stage104/g104_slash_spade5_ready_reference_label.png",
+      "max_distance": 0.1
+    },
+    "g104_slash_spade7_ready": {
+      "region": [
+        0.46770833333333334,
+        0.7648148148148148,
+        0.5463541666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage104/official_a87219dc2d71d265962a09f6.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261203_015007_65ad1c",
+        "frame": "17_slash7_lejiu.png"
+      }
+    },
+    "g104_slash_spade8_ready": {
+      "region": [
+        0.46770833333333334,
+        0.7648148148148148,
+        0.5463541666666667,
+        0.8407407407407408
+      ],
+      "template": "ui/stage104/official_20f33128802de4615087f10f.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261203_015007_65ad1c",
+        "frame": "18_slash8_lejiu.png"
+      }
+    },
+    "g104_slot_1_of_6_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 6
+      }
+    },
+    "g104_slot_3_of_3_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g104_slot_3_of_6_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 6
+      }
+    },
+    "g104_slot_4_of_4_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g104_slot_4_of_5_raised": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 5
+      }
+    },
+    "g104_slot_4_of_7_raised": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 7
+      }
+    },
+    "g104_slot_5_of_5_ready": {
+      "hand_slot_ready": {
+        "slot": 5,
+        "count": 5
+      }
+    },
+    "g104_slot_5_of_6_ready": {
+      "hand_slot_ready": {
+        "slot": 5,
+        "count": 6
+      }
+    },
+    "g104_slot_6_of_6_ready": {
+      "hand_slot_ready": {
+        "slot": 6,
+        "count": 6
+      }
+    },
+    "g104_slot_6_of_7_raised": {
+      "hand_slot_selected": {
+        "slot": 6,
+        "count": 7
+      }
+    },
+    "g104_slot_6_of_7_ready": {
+      "hand_slot_ready": {
+        "slot": 6,
+        "count": 7
+      }
+    },
+    "g104_yinghun_draw1_discard3": {
+      "region": [
+        0.5161458333333333,
+        0.6157407407407407,
+        0.65625,
+        0.687037037037037
+      ],
+      "template": "ui/stage104/g104_yinghun_draw1_discard3.png",
+      "max_distance": 0.086
+    },
+    "g104_yinghun_draw3_discard1": {
+      "region": [
+        0.3411458333333333,
+        0.6157407407407407,
+        0.48072916666666665,
+        0.687037037037037
+      ],
+      "template": "ui/stage104/g104_yinghun_draw3_discard1.png",
+      "max_distance": 0.086
+    },
+    "g104_yinghun_offer": {
+      "region": [
+        0.3151041666666667,
+        0.7111111111111111,
+        0.6760416666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage104/g104_yinghun_offer.png",
+      "max_distance": 0.107
+    },
+    "g104_yuan_asks_for_dodge": {
+      "region": [
+        0.32395833333333335,
+        0.7157407407407408,
+        0.509375,
+        0.7453703703703703
+      ],
+      "template": "ui/stage104/g104_yuan_asks_for_dodge_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g104_yuan_available": {
+      "region": [
+        0.08333333333333333,
+        0.11666666666666667,
+        0.19947916666666668,
+        0.2861111111111111
+      ],
+      "template": "ui/stage104/g104_yuan_available.png",
+      "max_distance": 0.132
+    },
+    "g104_yuan_dying_response": {
+      "dying_response": {
+        "seat_roi": [
+          0.17083333333333334,
+          0.19074074074074074,
+          0.209375,
+          0.2972222222222222
+        ]
+      }
+    },
+    "g104_yuan_nanman_ask_slash": {
+      "region": [
+        0.3255208333333333,
+        0.7129629629629629,
+        0.6791666666666667,
+        0.7416666666666667
+      ],
+      "template": "ui/stage104/g104_yuan_nanman_ask_slash.png",
+      "max_distance": 0.105
+    },
+    "g104_yuan_rescue": {
+      "region": [
+        0.3421875,
+        0.7101851851851851,
+        0.46145833333333336,
+        0.7416666666666667
+      ],
+      "template": "ui/stage104/g104_yuan_rescue.png",
+      "max_distance": 0.089
+    },
+    "g104_zhu_dead_before_yinghun": {
+      "region": [
+        0.94375,
+        0.27314814814814814,
+        0.9989583333333333,
+        0.49722222222222223
+      ],
+      "template": "ui/stage104/g104_zhu_dead_before_yinghun.png",
+      "max_distance": 0.106
+    },
+    "g104_zhu_rescue": {
+      "region": [
+        0.35260416666666666,
+        0.712037037037037,
+        0.496875,
+        0.7425925925925926
+      ],
+      "template": "ui/stage104/g104_zhu_rescue.png",
+      "max_distance": 0.077
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage104/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_015007_65ad1c",
+        "frame": "19_decline_lejiu.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "仲帝袁术使用梅花4杀，取消方块2闪",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "guide_cancel",
+        "g104_native_ask_jink_short"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g104_yuan_asks_for_dodge"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g104_yuan_nanman_ask_slash",
+          "g104_slash_club2_auto"
+        ],
+        [
+          "g104_native_table_nanman",
+          "g104_native_ask_slash_short"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "南蛮应杀时若未自动抬牌，点第4/5槽梅花2杀",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.4036458333333333,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g104_native_table_nanman",
+        "g104_native_ask_slash_short"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g104_native_table_nanman",
+          "g104_slot_4_of_5_raised"
+        ],
+        [
+          "battle_active_confirm",
+          "g104_yuan_nanman_ask_slash",
+          "g104_slash_club2_auto"
+        ],
+        [
+          "battle_active_confirm",
+          "g104_native_table_nanman",
+          "g104_native_club2_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认自动选中的梅花2杀，保留梅花3杀",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g104_native_table_nanman",
+        "g104_slot_4_of_5_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g104_yuan_nanman_ask_slash",
+          "g104_slash_club2_auto"
+        ],
+        [
+          "battle_active_confirm",
+          "g104_native_table_nanman",
+          "g104_native_club2_raised"
+        ]
+      ]
+    },
+    {
+      "label": "取消界朱治求桃",
+      "timeout": 25,
+      "settle": 0.27,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g104_zhu_rescue"
+      ],
+      "skip_if": [
+        "g104_zhu_dead_before_yinghun",
+        "g104_yinghun_offer"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "英魂选上方乐就",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.32708333333333334,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g104_native_yinghun_offer_short"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g104_yinghun_offer"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g104_yinghun_offer",
+          "g104_lejiu_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g104_native_yinghun_offer_short",
+          "g104_lejiu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对乐就发动英魂",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g104_native_yinghun_offer_short",
+        "g104_lejiu_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g104_yinghun_offer",
+          "g104_lejiu_selected"
+        ]
+      ]
+    },
+    {
+      "label": "英魂选右侧摸1弃3",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": "g104_yinghun_draw1_discard3",
+      "expect": [
+        "g104_yinghun_draw3_discard1",
+        "g104_yinghun_draw1_discard3"
+      ]
+    },
+    {
+      "label": "选黑桃5杀",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "slot": 6,
+        "count": 7
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g104_lejiu_two_native_prompt",
+        "g104_slot_6_of_7_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g104_slash_spade5_ready",
+          "g104_lejiu_available",
+          "g104_lejiu_two_cards"
+        ]
+      ]
+    },
+    {
+      "label": "点选上方乐就作为黑桃5杀的目标",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.32708333333333334,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g104_slash_spade5_raised",
+        "g104_slash5_target_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g104_slot_6_of_7_raised"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g104_slash_spade5_raised",
+          "g104_slash5_target_prompt",
+          "g104_lejiu_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g104_slot_6_of_7_raised",
+          "g104_lejiu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认黑桃5杀指定上方乐就",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g104_slot_6_of_7_raised",
+        "g104_lejiu_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g104_slash_spade5_raised",
+          "g104_slash5_target_prompt",
+          "g104_lejiu_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选红桃7无中生有",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "slot": 1,
+        "count": 6
+      },
+      "expect": [
+        "battle_idle",
+        "g104_heart7_draw_ready",
+        "g104_lejiu_hand_empty"
+      ]
+    },
+    {
+      "label": "确定红桃7无中生有",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g104_slot_1_of_6_raised"
+      ],
+      "expect_any": [
+        [
+          "g104_confirm_h7",
+          "g104_heart7_draw_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选方块A诸葛连弩",
+      "timeout": 15,
+      "settle": 0.27,
+      "hand_slot": {
+        "slot": 4,
+        "count": 7
+      },
+      "expect": [
+        "battle_idle",
+        "g104_crossbow_dia_ready"
+      ]
+    },
+    {
+      "label": "确定装备诸葛连弩",
+      "timeout": 15,
+      "settle": 0.27,
+      "tap": [
+        0.46875,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g104_slot_4_of_7_raised"
+      ],
+      "expect_any": [
+        [
+          "g104_confirm_bow",
+          "g104_crossbow_dia_raised",
+          "g104_crossbow_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "拖梅花3杀至左上仲帝袁术",
+      "timeout": 15,
+      "settle": 0.27,
+      "swipe": {
+        "end": [
+          0.14322916666666666,
+          0.21481481481481482
+        ],
+        "milliseconds": 350,
+        "hand_slot": {
+          "slot": 3,
+          "count": 6
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "g104_slash_club3_ready",
+        "g104_yuan_available"
+      ]
+    },
+    {
+      "label": "将红桃8无中生有上拖至出牌区使用",
+      "timeout": 15,
+      "settle": 0.27,
+      "swipe": {
+        "end": [
+          0.49583333333333335,
+          0.48703703703703705
+        ],
+        "milliseconds": 350,
+        "hand_slot": {
+          "slot": 5,
+          "count": 5
+        }
+      },
+      "expect": [
+        "battle_idle",
+        "g104_heart8_draw_ready"
+      ]
+    },
+    {
+      "label": "拖梅花6杀至左上仲帝袁术",
+      "timeout": 15,
+      "settle": 0.27,
+      "swipe": {
+        "end": [
+          0.14322916666666666,
+          0.21481481481481482
+        ],
+        "milliseconds": 280,
+        "hand_slot": {
+          "slot": 3,
+          "count": 6
+        }
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g104_slot_3_of_6_ready",
+        "g104_second_draw_progress_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g104_slash_club6_ready",
+          "g104_heart9_draw_in_six_cards"
+        ]
+      ]
+    },
+    {
+      "label": "将红桃9无中生有上拖至出牌区使用",
+      "timeout": 15,
+      "settle": 0.27,
+      "unless": [
+        "g104_slot_6_of_6_ready"
+      ],
+      "swipe": {
+        "end": [
+          0.49583333333333335,
+          0.48703703703703705
+        ],
+        "milliseconds": 350,
+        "hand_slot": {
+          "slot": 5,
+          "count": 5
+        }
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g104_slot_5_of_5_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g104_heart9_draw_ready"
+        ]
+      ]
+    },
+    {
+      "label": "拖黑桃7杀至上方乐就",
+      "timeout": 15,
+      "settle": 0.27,
+      "swipe": {
+        "end": [
+          0.32708333333333334,
+          0.1574074074074074
+        ],
+        "milliseconds": 280,
+        "hand_slot": {
+          "slot": 5,
+          "count": 6
+        }
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g104_slot_5_of_6_ready",
+        "g104_slot_6_of_6_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g104_slash_spade7_ready"
+        ]
+      ]
+    },
+    {
+      "label": "拖黑桃8杀至上方乐就",
+      "timeout": 15,
+      "settle": 0.27,
+      "unless": [
+        "g104_slot_6_of_6_ready"
+      ],
+      "swipe": {
+        "end": [
+          0.32708333333333334,
+          0.1574074074074074
+        ],
+        "milliseconds": 280,
+        "hand_slot": {
+          "slot": 5,
+          "count": 5
+        }
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g104_slot_5_of_5_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g104_slash_spade8_ready"
+        ]
+      ]
+    },
+    {
+      "label": "取消乐就求桃",
+      "timeout": 15,
+      "settle": 0.27,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g104_lejiu_dying_response"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g104_lejiu_rescue"
+        ]
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g104_lejiu_dead_after_rescue",
+        "g104_fire_heart10_ready"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "拖红桃10火杀至左上仲帝袁术",
+      "timeout": 15,
+      "settle": 0.27,
+      "swipe": {
+        "end": [
+          0.14322916666666666,
+          0.21481481481481482
+        ],
+        "milliseconds": 280,
+        "hand_slot": {
+          "slot": 4,
+          "count": 4
+        }
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g104_slot_4_of_4_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g104_fire_heart10_ready",
+          "g104_lejiu_dead_after_rescue"
+        ]
+      ]
+    },
+    {
+      "label": "拖红桃7火杀至左上仲帝袁术",
+      "timeout": 15,
+      "settle": 0.27,
+      "unless": [
+        "g104_slot_4_of_4_ready"
+      ],
+      "swipe": {
+        "end": [
+          0.14322916666666666,
+          0.21481481481481482
+        ],
+        "milliseconds": 280,
+        "hand_slot": {
+          "slot": 3,
+          "count": 3
+        }
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g104_slot_3_of_3_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g104_fire_heart7_ready",
+          "g104_lejiu_dead_after_rescue",
+          "g104_heart10_fire_public"
+        ]
+      ]
+    },
+    {
+      "label": "取消仲帝袁术求桃并等待胜利",
+      "timeout": 25,
+      "settle": 0.27,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g104_yuan_dying_response"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g104_yuan_rescue",
+          "g104_lejiu_dead_after_rescue"
+        ]
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

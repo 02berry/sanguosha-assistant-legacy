@@ -1,0 +1,182 @@
+{
+  "stage": 231,
+  "source": "https://www.bilibili.com/video/BV1rtXvBvE4u/?p=1",
+  "stage_name": "阳奉阴违",
+  "difficulty": "普通",
+  "objective": "一回合内取得内奸胜利",
+  "player": "公孙渊",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "发动怀异，选择红色，弃掉♦J闪与♦6杀，只保留♠J铁索连环。",
+      "source_seconds": [
+        1,
+        9
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "怀异",
+          "evidence": "发动怀异"
+        },
+        {
+          "op": "choose_option",
+          "value": "选择红色",
+          "evidence": "选择红色"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃掉♦J闪与♦6杀",
+            "cards": [
+              "♦J闪",
+              "♦6杀"
+            ]
+          },
+          "evidence": "弃掉♦J闪与♦6杀"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "只保留♠J铁索连环",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "select_target",
+      "source_text": "选择右上主公界孙权、左上反贼曹叡。界孙权牌窗取装备♠A古锭刀，曹叡牌窗取唯一手牌♠4雷杀，保留他的坐骑。",
+      "source_seconds": [
+        8,
+        12
+      ],
+      "inputs": [
+        {
+          "op": "select_target",
+          "value": "右上主公界孙权、左上反贼曹叡",
+          "evidence": "选择右上主公界孙权、左上反贼曹叡"
+        }
+      ],
+      "postcondition": "保留他的坐骑",
+      "unresolved": [
+        {
+          "source_text": "界孙权牌窗取装备♠A古锭刀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "曹叡牌窗取唯一手牌♠4雷杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "用♠J铁索连环串联左上曹叡和右上界孙权，装备♠A古锭刀。",
+      "source_seconds": [
+        11,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环串联左上曹叡和右上界孙权"
+          },
+          "evidence": "用♠J铁索连环串联左上曹叡和右上界孙权"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "装备",
+            "instruction": "装备♠A古锭刀"
+          },
+          "evidence": "装备♠A古锭刀"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♠4雷杀打空手的曹叡，取消曹叡的濒死救援。古锭刀加伤经铁索传到界孙权，等反贼击杀奖励入手。",
+      "source_seconds": [
+        14,
+        21
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "用",
+            "instruction": "用♠4雷杀打空手的曹叡",
+            "target": "空手的曹叡"
+          },
+          "evidence": "用♠4雷杀打空手的曹叡"
+        },
+        {
+          "op": "cancel",
+          "value": "取消曹叡的濒死救援",
+          "evidence": "取消曹叡的濒死救援"
+        },
+        {
+          "op": "wait",
+          "value": "等反贼击杀奖励入手",
+          "evidence": "等反贼击杀奖励入手"
+        }
+      ],
+      "postcondition": "等反贼击杀奖励入手",
+      "unresolved": [
+        {
+          "source_text": "古锭刀加伤经铁索传到界孙权",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用新摸到的♦A决斗指定右上界孙权并确认，放弃求桃，等内奸胜利。",
+      "source_seconds": [
+        20,
+        30
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用新摸到的♦A决斗指定右上界孙权",
+            "target": "右上界孙权"
+          },
+          "evidence": "用新摸到的♦A决斗指定右上界孙权"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "用新摸到的♦A决斗指定右上界孙权并确认"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃求桃",
+          "evidence": "放弃求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等内奸胜利",
+          "evidence": "等内奸胜利"
+        }
+      ],
+      "postcondition": "等内奸胜利"
+    }
+  ]
+}

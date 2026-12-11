@@ -1,0 +1,425 @@
+{
+  "stage": 406,
+  "title": "东抵周郎",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=6",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "s406_diamond3_snatch": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "max_distance": 0.105
+    },
+    "s406_diamond3_snatch_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "max_distance": 0.105
+    },
+    "s406_heart_k_horse": {
+      "region": [
+        0.07239583333333334,
+        0.7638888888888888,
+        0.16614583333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/stage406/s406_heart_k_horse_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "s406_heart_k_horse_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage250/s250_claw_horse_ready.png",
+      "max_distance": 0.105
+    },
+    "s406_jiewei_enabled": {
+      "region": [
+        0.7661458333333333,
+        0.8555555555555555,
+        0.8520833333333333,
+        0.9287037037037037
+      ],
+      "template": "ui/stage406/jiewei_enabled.png",
+      "max_distance": 0.135
+    },
+    "s406_mounted_horse": {
+      "region": [
+        0.17708333333333334,
+        0.8546296296296296,
+        0.25833333333333336,
+        0.9203703703703704
+      ],
+      "template": "ui/stage406/mounted_horse.png",
+      "max_distance": 0.135
+    },
+    "s406_mounted_horse_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage250/s250_claw_horse_ready.png",
+      "max_distance": 0.12
+    },
+    "s406_mounted_horse_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage250/s250_claw_horse_ready.png",
+      "max_distance": 0.13
+    },
+    "s406_own_snatch_on_table": {
+      "region": [
+        0.4630208333333333,
+        0.4185185185185185,
+        0.5359375,
+        0.5212962962962963
+      ],
+      "template": "ui/stage406/own_snatch_on_table.png",
+      "max_distance": 0.115
+    },
+    "s406_panel_diamond2_jink": {
+      "region": [
+        0.13020833333333334,
+        0.2537037037037037,
+        0.2171875,
+        0.4462962962962963
+      ],
+      "template": "ui/stage406/panel_diamond2_jink.png",
+      "max_distance": 0.145
+    },
+    "s406_panel_spade_a_blade": {
+      "region": [
+        0.13020833333333334,
+        0.5083333333333333,
+        0.2171875,
+        0.7
+      ],
+      "template": "ui/stage406/panel_spade_a_blade.png",
+      "max_distance": 0.145
+    },
+    "s406_snatch_title": {
+      "region": [
+        0.42083333333333334,
+        0.15833333333333333,
+        0.59375,
+        0.21666666666666667
+      ],
+      "template": "ui/stage406/snatch_title.png",
+      "max_distance": 0.145
+    },
+    "s406_spade4_slash": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage406/spade4_slash.png",
+      "max_distance": 0.105
+    },
+    "s406_spade4_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.153125,
+        0.8240740740740741
+      ],
+      "template": "ui/stage406/spade4_slash_raised.png",
+      "max_distance": 0.108
+    },
+    "s406_spade_q_counter_nullification": {
+      "region": [
+        0.5,
+        0.39166666666666666,
+        0.5734375,
+        0.49537037037037035
+      ],
+      "template": "ui/stage406/spade_q_counter_nullification.png",
+      "max_distance": 0.127
+    },
+    "s406_zhouyu_dying": {
+      "region": [
+        0.4791666666666667,
+        0.10462962962962963,
+        0.5151041666666667,
+        0.21851851851851853
+      ],
+      "template": "ui/stage406/zhouyu_dying.png",
+      "max_distance": 0.145
+    },
+    "s406_zhouyu_selected": {
+      "region": [
+        0.42916666666666664,
+        0.17592592592592593,
+        0.4375,
+        0.3055555555555556
+      ],
+      "selected_glow": 0.125
+    },
+    "packed_unique_picker_countdown": {
+      "countdown_layout": "card_picker"
+    },
+    "packed_unique_picker_first_full": {
+      "region": [
+        0.12864583333333332,
+        0.25,
+        0.21458333333333332,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.6
+    },
+    "packed_unique_picker_second_empty": {
+      "region": [
+        0.23020833333333332,
+        0.25,
+        0.31614583333333335,
+        0.2916666666666667
+      ],
+      "max_brightness": 0.48
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选首槽红桃K爪黄飞电",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s406_heart_k_horse",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "s406_heart_k_horse"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "s406_heart_k_horse"
+        ]
+      ]
+    },
+    {
+      "label": "确定装备红桃K爪黄飞电",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s406_heart_k_horse_raised"
+      ]
+    },
+    {
+      "label": "选首槽方块3顺手牵羊",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s406_diamond3_snatch",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "s406_diamond3_snatch"
+      ]
+    },
+    {
+      "label": "确认方块3顺手牵羊指定已自动选中的正上周瑜",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s406_diamond3_snatch_raised",
+        "s406_zhouyu_selected"
+      ]
+    },
+    {
+      "label": "第一次无懈询问保留装备牌，取消",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s406_own_snatch_on_table"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s406_spade_q_counter_nullification"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "周瑜打出无懈可击后点解围",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.8072916666666666,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s406_spade_q_counter_nullification",
+        "s406_jiewei_enabled"
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "s406_spade_q_counter_nullification",
+        "s406_mounted_horse_ready",
+        "s406_mounted_horse"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "解围选第二槽标记已装备的爪黄飞电",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s406_mounted_horse_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s406_spade_q_counter_nullification",
+        "s406_mounted_horse_ready",
+        "s406_mounted_horse"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "s406_spade_q_counter_nullification",
+        "s406_mounted_horse_raised"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定把已装备的红桃K爪黄飞电转化为无懈可击",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s406_spade_q_counter_nullification",
+        "s406_mounted_horse_raised"
+      ]
+    },
+    {
+      "label": "顺手牵羊拿走周瑜唯一手牌方块2闪",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.17083333333333334,
+        0.3648148148148148
+      ],
+      "expect": [
+        "s406_snatch_title",
+        "s406_panel_diamond2_jink",
+        "s406_panel_spade_a_blade"
+      ]
+    },
+    {
+      "label": "选择首槽黑桃4杀",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "s406_spade4_slash",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "s406_spade4_slash"
+      ]
+    },
+    {
+      "label": "确定黑桃4杀指定已自动选中的正上周瑜",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "s406_spade4_slash_raised",
+        "s406_zhouyu_selected"
+      ]
+    },
+    {
+      "label": "周瑜濒死时取消求桃",
+      "timeout": 22,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "s406_zhouyu_dying"
+      ],
+      "skip_if": [
+        "mvp"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

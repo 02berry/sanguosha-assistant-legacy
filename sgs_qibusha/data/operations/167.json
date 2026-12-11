@@ -1,0 +1,192 @@
+{
+  "stage": 167,
+  "source": "https://www.bilibili.com/video/BV193XTBkEmb/?p=7",
+  "stage_name": "潜袭骁将",
+  "difficulty": "困难",
+  "objective": "一轮内击杀所有反贼",
+  "player": "马岱",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "等左上主公刘禅放权并弃♦2闪。马岱进入额外回合，用♦6杀打右上魏延，确认潜袭，等♠A决斗判定降低魏延1点体力上限。",
+      "source_seconds": [
+        0,
+        9
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等左上主公刘禅放权并弃♦2闪",
+          "evidence": "等左上主公刘禅放权并弃♦2闪"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打右上魏延",
+            "target": "右上魏延"
+          },
+          "evidence": "用♦6杀打右上魏延"
+        },
+        {
+          "op": "confirm",
+          "value": "确认潜袭",
+          "evidence": "确认潜袭"
+        },
+        {
+          "op": "wait",
+          "value": "等♠A决斗判定降低魏延1点体力上限",
+          "evidence": "等♠A决斗判定降低魏延1点体力上限"
+        }
+      ],
+      "postcondition": "等左上主公刘禅放权并弃♦2闪。等♠A决斗判定降低魏延1点体力上限",
+      "unresolved": [
+        {
+          "source_text": "马岱进入额外回合",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "用♥3五谷丰登并选♦A诸葛连弩。等其他角色选完，再结束当前回合出牌。等紧接着的下一回合摸到♥7无中生有和♦7杀。",
+      "source_seconds": [
+        9,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥3五谷丰登",
+            "intent": "用",
+            "instruction": "用♥3五谷丰登并选♦A诸葛连弩",
+            "target": "♦A诸葛连弩"
+          },
+          "evidence": "用♥3五谷丰登并选♦A诸葛连弩"
+        },
+        {
+          "op": "wait",
+          "value": "等其他角色选完",
+          "evidence": "等其他角色选完"
+        },
+        {
+          "op": "wait",
+          "value": "等紧接着的下一回合摸到♥7无中生有和♦7杀",
+          "evidence": "等紧接着的下一回合摸到♥7无中生有和♦7杀"
+        }
+      ],
+      "postcondition": "等其他角色选完。等紧接着的下一回合摸到♥7无中生有和♦7杀",
+      "unresolved": [
+        {
+          "source_text": "再结束当前回合出牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "使用♥7无中生有，获得♠7杀、♦8杀。装备♦A诸葛连弩。",
+      "source_seconds": [
+        15,
+        17
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7无中生有",
+            "intent": "使用",
+            "instruction": "使用♥7无中生有"
+          },
+          "evidence": "使用♥7无中生有"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♦A诸葛连弩"
+          },
+          "evidence": "装备♦A诸葛连弩"
+        }
+      ],
+      "postcondition": "获得♠7杀、♦8杀"
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "依次用♦7杀、♠7杀、♦8杀打右上魏延。每次均确认潜袭，按顺序判♠8杀、♠9杀、♠10杀，使魏延体力上限归零。",
+      "source_seconds": [
+        17,
+        29
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "依次用♦7杀、♠7杀、♦8杀打右上魏延",
+            "cards": [
+              "♦7杀",
+              "♠7杀",
+              "♦8杀"
+            ],
+            "literal_order": true,
+            "target": "右上魏延"
+          },
+          "evidence": "依次用♦7杀、♠7杀、♦8杀打右上魏延"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠7杀",
+            "intent": "用",
+            "instruction": "依次用♦7杀、♠7杀、♦8杀打右上魏延",
+            "cards": [
+              "♦7杀",
+              "♠7杀",
+              "♦8杀"
+            ],
+            "literal_order": true,
+            "target": "右上魏延"
+          },
+          "evidence": "依次用♦7杀、♠7杀、♦8杀打右上魏延"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦8杀",
+            "intent": "用",
+            "instruction": "依次用♦7杀、♠7杀、♦8杀打右上魏延",
+            "cards": [
+              "♦7杀",
+              "♠7杀",
+              "♦8杀"
+            ],
+            "literal_order": true,
+            "target": "右上魏延"
+          },
+          "evidence": "依次用♦7杀、♠7杀、♦8杀打右上魏延"
+        }
+      ],
+      "postcondition": "使魏延体力上限归零",
+      "unresolved": [
+        {
+          "source_text": "每次均确认潜袭",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "按顺序判♠8杀、♠9杀、♠10杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

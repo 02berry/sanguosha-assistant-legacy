@@ -1,0 +1,365 @@
+{
+  "stage": 255,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=55",
+  "stage_name": "夷陵业火",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀所有龙方角色",
+  "player": "神陆逊",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "确认开局【摧克】，选上方关兴张苞，将他连环并在两张背面手牌里点右侧一张。核对弃牌为♥4桃，留下♥6桃到额外出牌阶段。",
+      "source_seconds": [
+        0,
+        3.4
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认开局【摧克】",
+          "evidence": "确认开局【摧克】"
+        },
+        {
+          "op": "select_target",
+          "value": "上方关兴张苞",
+          "evidence": "选上方关兴张苞"
+        }
+      ],
+      "postcondition": "核对弃牌为♥4桃。留下♥6桃到额外出牌阶段",
+      "unresolved": [
+        {
+          "source_text": "将他连环并在两张背面手牌里点右侧一张",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "对右侧队友潘濬使用♠3顺手牵羊，取消对自己的顺手使用无懈，从他的装备区取♣2藤甲。",
+      "source_seconds": [
+        3.8,
+        6.2
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠3顺手牵羊",
+            "target": "右侧队友潘濬",
+            "instruction": "对右侧队友潘濬使用♠3顺手牵羊"
+          },
+          "evidence": "对右侧队友潘濬使用♠3顺手牵羊"
+        },
+        {
+          "op": "cancel",
+          "value": "取消对自己的顺手使用无懈",
+          "evidence": "取消对自己的顺手使用无懈"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "从他的装备区取♣2藤甲",
+            "cards": [
+              "♣2藤甲"
+            ],
+            "zone": "装备区"
+          },
+          "evidence": "从他的装备区取♣2藤甲"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♠7南蛮入侵。仅在潘濬成为目标时以♠J无懈可击保护他。其余无懈提示均取消，保留♥A无懈可击。",
+      "source_seconds": [
+        6.2,
+        15.9
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠7南蛮入侵",
+            "intent": "用",
+            "instruction": "用♠7南蛮入侵"
+          },
+          "evidence": "用♠7南蛮入侵"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J无懈可击",
+            "intent": "以",
+            "instruction": "以♠J无懈可击保护他"
+          },
+          "evidence": "仅在潘濬成为目标时以♠J无懈可击保护他",
+          "when": "仅在潘濬成为目标"
+        },
+        {
+          "op": "cancel",
+          "value": "其余无懈提示均取消",
+          "evidence": "其余无懈提示均取消"
+        }
+      ],
+      "postcondition": "保留♥A无懈可击"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "再用♠K南蛮入侵。此轮无懈提示全部取消，使伤害结算。",
+      "source_seconds": [
+        16.6,
+        29.5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠K南蛮入侵",
+            "intent": "用",
+            "instruction": "用♠K南蛮入侵"
+          },
+          "evidence": "再用♠K南蛮入侵"
+        },
+        {
+          "op": "cancel",
+          "value": "此轮无懈提示全部取消",
+          "evidence": "此轮无懈提示全部取消"
+        }
+      ],
+      "postcondition": "使伤害结算"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用♠4雷杀指定关兴张苞，让雷伤传导至神刘备。手中其余牌都保留，点击【结束出牌】。第一阶段所有用牌保持黑桃，潘濬触发【观微】给神陆逊额外出牌阶段。主录中间的停顿可跳过。",
+      "source_seconds": [
+        30,
+        59.3
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "用",
+            "instruction": "用♠4雷杀指定关兴张苞",
+            "target": "关兴张苞"
+          },
+          "evidence": "用♠4雷杀指定关兴张苞"
+        },
+        {
+          "op": "end_play",
+          "value": "点击【结束出牌】",
+          "evidence": "点击【结束出牌】"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "让雷伤传导至神刘备",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "手中其余牌都保留",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "第一阶段所有用牌保持黑桃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "潘濬触发【观微】给神陆逊额外出牌阶段",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "潘濬为观微弃♦2闪，自己摸♦5闪、♦6闪。额外出牌阶段确认【摧克】，选关兴张苞并弃他的唯一手牌♥6桃，令其再次连环。",
+      "source_seconds": [
+        60.3,
+        64.6
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认【摧克】",
+          "evidence": "额外出牌阶段确认【摧克】",
+          "when": "额外出牌阶段"
+        },
+        {
+          "op": "choose_option",
+          "value": "选关兴张苞",
+          "evidence": "选关兴张苞并弃他的唯一手牌♥6桃"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃他的唯一手牌♥6桃",
+            "cards": [
+              "♥6桃"
+            ],
+            "zone": "手牌"
+          },
+          "evidence": "选关兴张苞并弃他的唯一手牌♥6桃"
+        }
+      ],
+      "postcondition": "自己摸♦5闪、♦6闪",
+      "unresolved": [
+        {
+          "source_text": "潘濬为观微弃♦2闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "令其再次连环",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "确认【摧克】清空全部军略，对其他角色结算1点伤害。求桃提示取消，潘濬阵亡，等待神刘备给关兴张苞救援及关联效果结算。",
+      "source_seconds": [
+        64.4,
+        79.4
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认【摧克】清空全部军略",
+          "evidence": "确认【摧克】清空全部军略"
+        },
+        {
+          "op": "cancel",
+          "value": "求桃提示取消",
+          "evidence": "求桃提示取消"
+        },
+        {
+          "op": "wait",
+          "value": "等待神刘备给关兴张苞救援及关联效果结算",
+          "evidence": "等待神刘备给关兴张苞救援及关联效果结算"
+        }
+      ],
+      "postcondition": "潘濬阵亡。等待神刘备给关兴张苞救援及关联效果结算",
+      "unresolved": [
+        {
+          "source_text": "对其他角色结算1点伤害",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 8,
+      "pattern": "source_sequence",
+      "source_text": "向关兴张苞用♠7杀。求桃时取消，等神刘备再次救起关兴张苞并因武将效果降至3点体力。",
+      "source_seconds": [
+        88.6,
+        95.7
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠7杀",
+            "target": "关兴张苞",
+            "instruction": "向关兴张苞用♠7杀"
+          },
+          "evidence": "向关兴张苞用♠7杀"
+        },
+        {
+          "op": "cancel",
+          "value": "取消",
+          "evidence": "求桃时取消",
+          "when": "求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等神刘备再次救起关兴张苞并因武将效果降至3点体力",
+          "evidence": "等神刘备再次救起关兴张苞并因武将效果降至3点体力"
+        }
+      ],
+      "postcondition": "等神刘备再次救起关兴张苞并因武将效果降至3点体力"
+    },
+    {
+      "source_step": 9,
+      "pattern": "use_card",
+      "source_text": "装备新获得的♦A诸葛连弩，替下自己的麒麟弓。",
+      "source_seconds": [
+        95.8,
+        98.9
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备新获得的♦A诸葛连弩"
+          },
+          "evidence": "装备新获得的♦A诸葛连弩"
+        }
+      ],
+      "postcondition": "替下自己的麒麟弓"
+    },
+    {
+      "source_step": 10,
+      "pattern": "source_sequence",
+      "source_text": "发动【绽火】，弃装备对象选左上神刘备并确认，再把火伤指定神刘备。等神刘备的八卦阵弃置、火伤经铁索传至关兴张苞，凡求桃提示都取消，直到敌方两人阵亡。",
+      "source_seconds": [
+        96.8,
+        110.9
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "绽火",
+          "evidence": "发动【绽火】"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃装备对象选左上神刘备"
+          },
+          "evidence": "弃装备对象选左上神刘备"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "弃装备对象选左上神刘备并确认"
+        },
+        {
+          "op": "wait",
+          "value": "等神刘备的八卦阵弃置、火伤经铁索传至关兴张苞",
+          "evidence": "等神刘备的八卦阵弃置、火伤经铁索传至关兴张苞"
+        },
+        {
+          "op": "cancel",
+          "value": "凡求桃提示都取消",
+          "evidence": "凡求桃提示都取消"
+        },
+        {
+          "op": "wait",
+          "value": "直到敌方两人阵亡",
+          "evidence": "直到敌方两人阵亡"
+        }
+      ],
+      "postcondition": "等神刘备的八卦阵弃置、火伤经铁索传至关兴张苞。直到敌方两人阵亡",
+      "unresolved": [
+        {
+          "source_text": "再把火伤指定神刘备",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

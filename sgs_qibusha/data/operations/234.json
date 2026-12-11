@@ -1,0 +1,245 @@
+{
+  "stage": 234,
+  "source": "https://www.bilibili.com/video/BV1rtXvBvE4u/?p=4",
+  "stage_name": "白马之围",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "郭图逢纪",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "出牌阶段点击确定发动急攻。先喝摸到的♠3酒，再装备♠A古锭刀。",
+      "source_seconds": [
+        0,
+        6
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "点击确定发动急攻",
+          "evidence": "出牌阶段点击确定发动急攻",
+          "when": "出牌阶段"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "装备",
+            "instruction": "装备♠A古锭刀"
+          },
+          "evidence": "再装备♠A古锭刀"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "先喝摸到的♠3酒",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "出♠Q借刀杀人，先点最左SP关羽，再点自己。等SP关羽以武圣把♥5赤兔当成杀。",
+      "source_seconds": [
+        5,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠Q借刀杀人",
+            "intent": "出",
+            "instruction": "出♠Q借刀杀人"
+          },
+          "evidence": "出♠Q借刀杀人"
+        },
+        {
+          "op": "wait",
+          "value": "等SP关羽以武圣把♥5赤兔当成杀",
+          "evidence": "等SP关羽以武圣把♥5赤兔当成杀"
+        }
+      ],
+      "postcondition": "等SP关羽以武圣把♥5赤兔当成杀",
+      "unresolved": [
+        {
+          "source_text": "先点最左SP关羽",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "再点自己",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "响应这张杀时确认发动饰非。弹出的界曹操手牌窗选中间背面牌，弃牌为♣3酒。等饰非出闪并摸到♦6杀。",
+      "source_seconds": [
+        7,
+        11
+      ],
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认发动饰非",
+          "evidence": "响应这张杀时确认发动饰非",
+          "when": "响应这张杀"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃牌为♣3酒",
+            "cards": [
+              "♣3酒"
+            ]
+          },
+          "evidence": "弃牌为♣3酒"
+        },
+        {
+          "op": "wait",
+          "value": "等饰非出闪并摸到♦6杀",
+          "evidence": "等饰非出闪并摸到♦6杀"
+        }
+      ],
+      "postcondition": "等饰非出闪并摸到♦6杀",
+      "unresolved": [
+        {
+          "source_text": "弹出的界曹操手牌窗选中间背面牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "用♥Q过河拆桥指定正上界曹操，在两张酒中拆左侧♦9酒。用♦6杀打空手的最左SP关羽，利用酒和古锭刀击杀。",
+      "source_seconds": [
+        10,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥Q过河拆桥",
+            "intent": "用",
+            "instruction": "用♥Q过河拆桥指定正上界曹操",
+            "target": "正上界曹操"
+          },
+          "evidence": "用♥Q过河拆桥指定正上界曹操"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打空手的最左SP关羽",
+            "target": "空手的最左SP关羽"
+          },
+          "evidence": "用♦6杀打空手的最左SP关羽"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "在两张酒中拆左侧♦9酒",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "利用酒和古锭刀击杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "cancel",
+      "source_text": "取消SP关羽的求桃并等击杀奖励，入手♠3过河拆桥、♠Q无懈可击、♦A决斗。",
+      "source_seconds": [
+        15,
+        25
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消SP关羽的求桃并等击杀奖励",
+          "evidence": "取消SP关羽的求桃并等击杀奖励"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "入手♠3过河拆桥、♠Q无懈可击、♦A决斗",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "用♠3过河拆桥拆正上界曹操手里最后的♠9酒。无懈提示出现时点取消，让拆桥生效。接着用♦A决斗打界曹操。",
+      "source_seconds": [
+        24,
+        30
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠3过河拆桥",
+            "intent": "用",
+            "instruction": "用♠3过河拆桥拆正上界曹操手里最后的♠9酒"
+          },
+          "evidence": "用♠3过河拆桥拆正上界曹操手里最后的♠9酒"
+        },
+        {
+          "op": "cancel",
+          "value": "无懈提示出现时点取消",
+          "evidence": "无懈提示出现时点取消"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗打界曹操",
+            "target": "界曹操"
+          },
+          "evidence": "接着用♦A决斗打界曹操"
+        }
+      ],
+      "postcondition": "让拆桥生效"
+    },
+    {
+      "source_step": 7,
+      "pattern": "cancel",
+      "source_text": "取消界曹操的求桃，等待胜利。",
+      "source_seconds": [
+        29,
+        37
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消界曹操的求桃",
+          "evidence": "取消界曹操的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利"
+    }
+  ]
+}

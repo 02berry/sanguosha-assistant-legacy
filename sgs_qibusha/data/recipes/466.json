@@ -1,0 +1,552 @@
+{
+  "stage": 466,
+  "title": "青出于蓝",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=66",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g466_after_tiaoxin_thunder4": {
+      "region": [
+        0.2713541666666667,
+        0.7648148148148148,
+        0.35,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_thunder_spade_4.png",
+      "max_distance": 0.083
+    },
+    "g466_club_duel_rank": {
+      "region": [
+        0.07447916666666667,
+        0.7833333333333333,
+        0.0921875,
+        0.8175925925925925
+      ],
+      "template": "ui/stage466/g466_club_duel_rank.png",
+      "max_distance": 0.065
+    },
+    "g466_club_duel_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_duel_club_a.png",
+      "max_distance": 0.083
+    },
+    "g466_club_duel_selected": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_duel_club_a.png",
+      "max_distance": 0.083
+    },
+    "g466_diamond_duel_rank": {
+      "region": [
+        0.07447916666666667,
+        0.7833333333333333,
+        0.0921875,
+        0.8175925925925925
+      ],
+      "template": "ui/stage466/g466_diamond_duel_rank.png",
+      "max_distance": 0.065
+    },
+    "g466_diamond_duel_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.083
+    },
+    "g466_diamond_duel_selected": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.083
+    },
+    "g466_jiangwei_first_duel_selected": {
+      "region": [
+        0.4421875,
+        0.3296296296296296,
+        0.5630208333333333,
+        0.3453703703703704
+      ],
+      "template": "ui/stage466/g466_jiangwei_first_duel_selected.png",
+      "max_distance": 0.061
+    },
+    "g466_jiangwei_rescue": {
+      "region": [
+        0.3578125,
+        0.7083333333333334,
+        0.5958333333333333,
+        0.7462962962962963
+      ],
+      "template": "ui/stage466/g466_jiangwei_rescue.png",
+      "max_distance": 0.09
+    },
+    "g466_jiangwei_selected": {
+      "region": [
+        0.4739583333333333,
+        0.3296296296296296,
+        0.5286458333333334,
+        0.3472222222222222
+      ],
+      "selected_glow": 0.115
+    },
+    "g466_jianwei_slash_reply": {
+      "region": [
+        0.3541666666666667,
+        0.7083333333333334,
+        0.6145833333333334,
+        0.7462962962962963
+      ],
+      "template": "ui/stage466/g466_jianwei_slash_reply.png",
+      "max_distance": 0.087
+    },
+    "g466_opening_diamond_duel": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.083
+    },
+    "g466_thunder4_rank": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.0921875,
+        0.7916666666666666
+      ],
+      "template": "ui/stage466/g466_thunder4_rank.png",
+      "max_distance": 0.065
+    },
+    "g466_thunder4_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_thunder_spade_4.png",
+      "max_distance": 0.083
+    },
+    "g466_thunder4_selected": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_slash_thunder_spade_4.png",
+      "max_distance": 0.083
+    },
+    "g466_thunder5_rank": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.0921875,
+        0.7916666666666666
+      ],
+      "template": "ui/stage466/g466_thunder5_rank.png",
+      "max_distance": 0.065
+    },
+    "g466_thunder5_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage104/g104_slash_spade5_ready_reference_label.png",
+      "max_distance": 0.083
+    },
+    "g466_thunder5_selected": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/stage104/g104_slash_spade5_ready_reference_label.png",
+      "max_distance": 0.083
+    },
+    "g466_tiaoxin_button": {
+      "region": [
+        0.759375,
+        0.8388888888888889,
+        0.8510416666666667,
+        0.9120370370370371
+      ],
+      "template": "ui/stage466/g466_tiaoxin_button.png",
+      "max_distance": 0.1
+    },
+    "g466_tiaoxin_prompt": {
+      "region": [
+        0.30520833333333336,
+        0.7074074074074074,
+        0.7666666666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage466/g466_tiaoxin_prompt.png",
+      "max_distance": 0.115
+    },
+    "g466_tiaoxin_prompt_step2_0231": {
+      "region": [
+        0.23958333333333334,
+        0.7175925925925926,
+        0.7416666666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage466/g466_tiaoxin_prompt_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g466_diamond_duel_selected__raised_slot_standard_1_4": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_duel_diamond_a.png",
+      "max_distance": 0.083,
+      "recorded_slot_geometry": {
+        "count": 4,
+        "slot": 1,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g466_club_duel_selected__raised_slot_standard_1_3": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_duel_club_a.png",
+      "max_distance": 0.083,
+      "recorded_slot_geometry": {
+        "count": 3,
+        "slot": 1,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g466_thunder4_selected__raised_slot_standard_1_2": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_slash_thunder_spade_4.png",
+      "max_distance": 0.083,
+      "recorded_slot_geometry": {
+        "count": 2,
+        "slot": 1,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g466_thunder5_selected__raised_slot_standard_1_1": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/stage104/g104_slash_spade5_ready_reference_label.png",
+      "max_distance": 0.083,
+      "recorded_slot_geometry": {
+        "count": 1,
+        "slot": 1,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g466_diamond_duel_selected__raised_slot_standard_1_4__native_pose": {
+      "hand_slot_selected": {
+        "count": 4,
+        "slot": 1,
+        "layout": "standard"
+      }
+    },
+    "g466_club_duel_selected__raised_slot_standard_1_3__native_pose": {
+      "hand_slot_selected": {
+        "count": 3,
+        "slot": 1,
+        "layout": "standard"
+      }
+    },
+    "g466_thunder4_selected__raised_slot_standard_1_2__native_pose": {
+      "hand_slot_selected": {
+        "count": 2,
+        "slot": 1,
+        "layout": "standard"
+      }
+    },
+    "g466_thunder5_selected__raised_slot_standard_1_1__native_pose": {
+      "hand_slot_selected": {
+        "count": 1,
+        "slot": 1,
+        "layout": "standard"
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "发动夏侯霸的挑衅",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g466_tiaoxin_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g466_opening_diamond_duel",
+        "g466_tiaoxin_button"
+      ]
+    },
+    {
+      "label": "挑衅已自动选中正上方姜维，点确定",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g466_tiaoxin_prompt",
+        "g466_jiangwei_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g466_tiaoxin_prompt_step2_0231",
+          "g466_jiangwei_selected"
+        ]
+      ]
+    },
+    {
+      "label": "取消回应姜维的杀，承伤以启用咆哮",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g466_jianwei_slash_reply"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g466_opening_diamond_duel",
+          "g466_after_tiaoxin_thunder4"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择方块A决斗打姜维",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.109375,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g466_diamond_duel_ready",
+        "g466_diamond_duel_rank"
+      ]
+    },
+    {
+      "label": "确定方块A决斗打姜维",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g466_diamond_duel_selected",
+        "g466_jiangwei_first_duel_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g466_diamond_duel_selected",
+          "g466_jiangwei_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择梅花A决斗打姜维",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.109375,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g466_club_duel_ready",
+        "g466_club_duel_rank"
+      ]
+    },
+    {
+      "label": "确定梅花A决斗打姜维",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g466_club_duel_selected",
+        "g466_jiangwei_selected"
+      ]
+    },
+    {
+      "label": "选择黑桃4雷杀打姜维",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.109375,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g466_thunder4_ready",
+        "g466_thunder4_rank"
+      ]
+    },
+    {
+      "label": "确定黑桃4雷杀打姜维",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g466_thunder4_selected",
+        "g466_jiangwei_selected"
+      ]
+    },
+    {
+      "label": "选择黑桃5雷杀打姜维",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.109375,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g466_thunder5_ready",
+        "g466_thunder5_rank"
+      ]
+    },
+    {
+      "label": "确定黑桃5雷杀打姜维",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g466_thunder5_selected",
+        "g466_jiangwei_selected"
+      ]
+    },
+    {
+      "label": "姜维濒死求桃仍停留时取消",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g466_jiangwei_rescue"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

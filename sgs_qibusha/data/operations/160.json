@@ -1,0 +1,231 @@
+{
+  "stage": 160,
+  "source": "https://www.bilibili.com/video/BV1wqXTBdEpW/?p=10",
+  "stage_name": "老骥伏枥",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼和内奸",
+  "player": "廖化",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "开局已经连环并装备♣2藤甲。当先阶段用♥4火杀打最右内奸钟会。等待权计后，用♠J铁索连环横置原本未横置的左上邓艾和最右钟会。",
+      "source_seconds": [
+        0,
+        8
+      ],
+      "phase": "opening",
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥4火杀",
+            "intent": "用",
+            "instruction": "用♥4火杀打最右内奸钟会",
+            "target": "最右内奸钟会"
+          },
+          "evidence": "当先阶段用♥4火杀打最右内奸钟会",
+          "when": "当先阶段"
+        },
+        {
+          "op": "wait",
+          "value": "等待权计后",
+          "evidence": "等待权计后"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环横置原本未横置的左上邓艾和最右钟会"
+          },
+          "evidence": "用♠J铁索连环横置原本未横置的左上邓艾和最右钟会"
+        }
+      ],
+      "postcondition": "等待权计后",
+      "unresolved": [
+        {
+          "source_text": "开局已经连环并装备♣2藤甲",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "结束当先出牌阶段，等摸到♠7杀和♥2火攻。用♠7杀打钟会，等其再次权计且降到2点体力。",
+      "source_seconds": [
+        7,
+        12
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等摸到♠7杀和♥2火攻",
+          "evidence": "等摸到♠7杀和♥2火攻"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠7杀",
+            "intent": "用",
+            "instruction": "用♠7杀打钟会",
+            "target": "钟会"
+          },
+          "evidence": "用♠7杀打钟会"
+        },
+        {
+          "op": "wait",
+          "value": "等其再次权计且降到2点体力",
+          "evidence": "等其再次权计且降到2点体力"
+        }
+      ],
+      "postcondition": "等摸到♠7杀和♥2火攻。等其再次权计且降到2点体力",
+      "unresolved": [
+        {
+          "source_text": "结束当先出牌阶段",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♥2火攻指定自己。先展示仅剩的♦2闪，再选同一张♦2闪弃置并确认。自伤由藤甲加重，廖化濒死时等待伏枥自动将自己救回并翻面。",
+      "source_seconds": [
+        12,
+        18
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻指定自己",
+            "target": "自己"
+          },
+          "evidence": "用♥2火攻指定自己"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦2闪"
+            ],
+            "instruction": "展示仅剩的♦2闪",
+            "intent": "展示"
+          },
+          "evidence": "先展示仅剩的♦2闪"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦2闪"
+            ],
+            "instruction": "选同一张♦2闪弃置"
+          },
+          "evidence": "选同一张♦2闪弃置"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "再选同一张♦2闪弃置并确认"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "自伤由藤甲加重",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "廖化濒死时等待伏枥自动将自己救回并翻面",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "等待铁索依次传伤。取消钟会、右上忠臣姜维和最左SP夏侯霸的求桃，确认三人阵亡。等忠臣阵亡导致我方弃掉藤甲，再等击杀夏侯霸奖励♦A决斗、♠A闪电、♣7南蛮入侵。",
+      "source_seconds": [
+        18,
+        42
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待铁索依次传伤",
+          "evidence": "等待铁索依次传伤"
+        },
+        {
+          "op": "cancel",
+          "value": "取消钟会、右上忠臣姜维和最左SP夏侯霸的求桃",
+          "evidence": "取消钟会、右上忠臣姜维和最左SP夏侯霸的求桃"
+        },
+        {
+          "op": "confirm",
+          "value": "确认三人阵亡",
+          "evidence": "确认三人阵亡"
+        },
+        {
+          "op": "wait",
+          "value": "等忠臣阵亡导致我方弃掉藤甲",
+          "evidence": "等忠臣阵亡导致我方弃掉藤甲"
+        },
+        {
+          "op": "wait",
+          "value": "等击杀夏侯霸奖励♦A决斗、♠A闪电、♣7南蛮入侵",
+          "evidence": "再等击杀夏侯霸奖励♦A决斗、♠A闪电、♣7南蛮入侵"
+        }
+      ],
+      "postcondition": "等待铁索依次传伤。等忠臣阵亡导致我方弃掉藤甲。再等击杀夏侯霸奖励♦A决斗、♠A闪电、♣7南蛮入侵"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "使用♣7南蛮入侵，再用♦A决斗指定剩余的左上反贼邓艾。取消邓艾的求桃，等待通关。",
+      "source_seconds": [
+        42,
+        55
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "使用",
+            "instruction": "使用♣7南蛮入侵"
+          },
+          "evidence": "使用♣7南蛮入侵"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗指定剩余的左上反贼邓艾",
+            "target": "剩余的左上反贼邓艾"
+          },
+          "evidence": "再用♦A决斗指定剩余的左上反贼邓艾"
+        },
+        {
+          "op": "cancel",
+          "value": "取消邓艾的求桃",
+          "evidence": "取消邓艾的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

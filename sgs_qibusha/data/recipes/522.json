@@ -1,0 +1,688 @@
+{
+  "stage": 522,
+  "title": "曹氏英杰",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=122",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g522_arrows_confirm_prompt": {
+      "region": [
+        0.2921875,
+        0.7138888888888889,
+        0.7005208333333334,
+        0.7472222222222222
+      ],
+      "template": "ui/stage522/g522_arrows_confirm_prompt.png",
+      "max_distance": 0.076
+    },
+    "g522_c7_nanman_held": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16510416666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage522/g522_c7_nanman_held.png",
+      "max_distance": 0.061
+    },
+    "g522_c7_nanman_on_table": {
+      "region": [
+        0.45729166666666665,
+        0.39351851851851855,
+        0.5421875,
+        0.4685185185185185
+      ],
+      "template": "ui/stage522/g522_c7_nanman_on_table.png",
+      "max_distance": 0.07
+    },
+    "g522_c7_nanman_raised": {
+      "region": [
+        0.07447916666666667,
+        0.737037037037037,
+        0.16510416666666666,
+        0.8018518518518518
+      ],
+      "template": "ui/stage522/g522_c7_nanman_raised.png",
+      "max_distance": 0.061
+    },
+    "g522_c7_nanman_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16510416666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage522/g522_c7_nanman_ready.png",
+      "max_distance": 0.061
+    },
+    "g522_caocao_left_available": {
+      "region": [
+        0.051041666666666666,
+        0.23703703703703705,
+        0.07864583333333333,
+        0.3537037037037037
+      ],
+      "template": "ui/stage522/g522_caocao_left_available.png",
+      "max_distance": 0.087
+    },
+    "g522_caocao_selected_for_slash": {
+      "region": [
+        0.036458333333333336,
+        0.47129629629629627,
+        0.18854166666666666,
+        0.5601851851851852
+      ],
+      "template": "ui/stage522/g522_caocao_selected_for_slash.png",
+      "max_distance": 0.093
+    },
+    "g522_caozhang_nanman_dying": {
+      "region": [
+        0.3697916666666667,
+        0.7138888888888889,
+        0.6463541666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage522/g522_caozhang_nanman_dying.png",
+      "max_distance": 0.076
+    },
+    "g522_caozhang_rebel_dead": {
+      "region": [
+        0.46458333333333335,
+        0.05185185185185185,
+        0.5557291666666667,
+        0.3101851851851852
+      ],
+      "template": "ui/stage522/g522_caozhang_rebel_dead.png",
+      "max_distance": 0.105
+    },
+    "g522_caozhi_arrows_dying": {
+      "region": [
+        0.3723958333333333,
+        0.7138888888888889,
+        0.6276041666666666,
+        0.7472222222222222
+      ],
+      "template": "ui/stage522/g522_caozhi_arrows_dying.png",
+      "max_distance": 0.076
+    },
+    "g522_caozhi_flipped_by_jiushi": {
+      "region": [
+        0.8744791666666667,
+        0.31296296296296294,
+        0.9755208333333333,
+        0.47129629629629627
+      ],
+      "template": "ui/stage522/g522_caozhi_flipped_by_jiushi.png",
+      "max_distance": 0.1
+    },
+    "g522_caozhi_nanman_dying": {
+      "region": [
+        0.3723958333333333,
+        0.7138888888888889,
+        0.6317708333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage522/g522_caozhi_nanman_dying.png",
+      "max_distance": 0.076
+    },
+    "g522_caozhi_neutral_dead": {
+      "region": [
+        0.89375,
+        0.24259259259259258,
+        0.9828125,
+        0.4842592592592593
+      ],
+      "template": "ui/stage522/g522_caozhi_neutral_dead.png",
+      "max_distance": 0.103
+    },
+    "g522_d6_slash_initial": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16510416666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage522/g522_d6_slash_initial.png",
+      "max_distance": 0.061
+    },
+    "g522_d6_slash_initial_step2_0231": {
+      "region": [
+        0.07239583333333334,
+        0.7638888888888888,
+        0.16614583333333333,
+        0.8333333333333334
+      ],
+      "template": "ui/stage522/g522_d6_slash_initial_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g522_d6_slash_raised": {
+      "region": [
+        0.07864583333333333,
+        0.75,
+        0.15625,
+        0.8277777777777777
+      ],
+      "template": "ui/stage522/g522_d6_slash_raised.png",
+      "max_distance": 0.075
+    },
+    "g522_d6_slash_target_prompt": {
+      "region": [
+        0.3625,
+        0.7138888888888889,
+        0.640625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage522/g522_d6_slash_target_prompt.png",
+      "max_distance": 0.076
+    },
+    "g522_h7_draw_initial": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.26927083333333335,
+        0.8231481481481482
+      ],
+      "template": "ui/stage522/g522_h7_draw_initial.png",
+      "max_distance": 0.061
+    },
+    "g522_h7_draw_initial_step2_0231": {
+      "region": [
+        0.17135416666666667,
+        0.7638888888888888,
+        0.26458333333333334,
+        0.8324074074074074
+      ],
+      "template": "ui/stage522/g522_h7_draw_initial_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g522_h7_draw_raised": {
+      "region": [
+        0.07447916666666667,
+        0.737037037037037,
+        0.16510416666666666,
+        0.8018518518518518
+      ],
+      "template": "ui/stage522/g522_h7_draw_raised.png",
+      "max_distance": 0.061
+    },
+    "g522_h7_draw_retained": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16510416666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage522/g522_h7_draw_retained.png",
+      "max_distance": 0.061
+    },
+    "g522_hA_arrows_on_table": {
+      "region": [
+        0.45625,
+        0.39351851851851855,
+        0.5411458333333333,
+        0.4685185185185185
+      ],
+      "template": "ui/stage522/g522_hA_arrows_on_table.png",
+      "max_distance": 0.07
+    },
+    "g522_hA_arrows_raised": {
+      "region": [
+        0.17864583333333334,
+        0.737037037037037,
+        0.26927083333333335,
+        0.8018518518518518
+      ],
+      "template": "ui/stage522/g522_hA_arrows_raised.png",
+      "max_distance": 0.061
+    },
+    "g522_hA_arrows_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.26927083333333335,
+        0.8231481481481482
+      ],
+      "template": "ui/stage522/g522_hA_arrows_ready.png",
+      "max_distance": 0.061
+    },
+    "g522_kangkai_offer_for_caocao": {
+      "region": [
+        0.2786458333333333,
+        0.7138888888888889,
+        0.7213541666666666,
+        0.7472222222222222
+      ],
+      "template": "ui/stage522/g522_kangkai_offer_for_caocao.png",
+      "max_distance": 0.076
+    },
+    "g522_kangkai_pass_card_to_caocao": {
+      "region": [
+        0.3536458333333333,
+        0.7138888888888889,
+        0.6520833333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage522/g522_kangkai_pass_card_to_caocao.png",
+      "max_distance": 0.076
+    },
+    "g522_nanman_confirm_prompt": {
+      "region": [
+        0.2921875,
+        0.7138888888888889,
+        0.7020833333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage522/g522_nanman_confirm_prompt.png",
+      "max_distance": 0.076
+    },
+    "g522_s2_tengjia_chosen_to_pass": {
+      "region": [
+        0.17864583333333334,
+        0.737037037037037,
+        0.26927083333333335,
+        0.8018518518518518
+      ],
+      "template": "ui/stage522/g522_s2_tengjia_chosen_to_pass.png",
+      "max_distance": 0.061
+    },
+    "g522_s2_tengjia_installed_on_left": {
+      "region": [
+        0.07604166666666666,
+        0.4527777777777778,
+        0.15052083333333333,
+        0.49722222222222223
+      ],
+      "template": "ui/stage522/g522_s2_tengjia_installed_on_left.png",
+      "max_distance": 0.09
+    },
+    "g522_s2_tengjia_ready_to_pass": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.26927083333333335,
+        0.8231481481481482
+      ],
+      "template": "ui/stage522/g522_s2_tengjia_ready_to_pass.png",
+      "max_distance": 0.061
+    },
+    "g522_wuzhong_draw_two": {
+      "region": [
+        0.3770833333333333,
+        0.7138888888888889,
+        0.596875,
+        0.7472222222222222
+      ],
+      "template": "ui/stage522/g522_wuzhong_draw_two.png",
+      "max_distance": 0.076
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g522_d6_slash_raised__raised_slot_standard_1_4": {
+      "region": [
+        0.07864583333333333,
+        0.75,
+        0.15625,
+        0.8277777777777777
+      ],
+      "template": "ui/stage522/g522_d6_slash_raised.png",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "count": 4,
+        "slot": 1,
+        "layout": "standard"
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g522_d6_slash_raised__raised_slot_standard_1_4__native_pose": {
+      "hand_slot_selected": {
+        "count": 4,
+        "slot": 1,
+        "layout": "standard"
+      }
+    },
+    "fixed_hand_ready_standard_2_4": {
+      "hand_slot_ready": {
+        "count": 4,
+        "slot": 2,
+        "layout": "standard"
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择首槽方块6杀，保留红桃7无中生有",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.1140625,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g522_d6_slash_initial",
+        "g522_h7_draw_initial"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g522_d6_slash_initial_step2_0231",
+          "g522_h7_draw_initial_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "用方块6杀选左侧界曹操",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.109375,
+        0.3648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g522_d6_slash_raised",
+        "g522_d6_slash_target_prompt",
+        "g522_caocao_left_available"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g522_d6_slash_raised",
+          "g522_d6_slash_target_prompt",
+          "g522_caocao_selected_for_slash"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核实左侧界曹操已选，点确定出杀",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g522_d6_slash_raised",
+        "g522_d6_slash_target_prompt",
+        "g522_caocao_selected_for_slash"
+      ]
+    },
+    {
+      "label": "确认发动慷忾并为界曹操摸牌",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g522_kangkai_offer_for_caocao"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g522_kangkai_pass_card_to_caocao",
+          "g522_s2_tengjia_ready_to_pass"
+        ],
+        [
+          "battle_active_confirm",
+          "g522_kangkai_pass_card_to_caocao",
+          "g522_s2_tengjia_chosen_to_pass"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "慷忾选择第二槽黑桃2藤甲交给界曹操",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.21770833333333334,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g522_kangkai_pass_card_to_caocao",
+        "g522_s2_tengjia_ready_to_pass"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g522_kangkai_pass_card_to_caocao",
+          "g522_s2_tengjia_chosen_to_pass"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认交出已抬起的黑桃2藤甲",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g522_kangkai_pass_card_to_caocao",
+        "g522_s2_tengjia_chosen_to_pass"
+      ]
+    },
+    {
+      "label": "核对左侧界曹操装备藤甲，使用唯一红桃7无中生有",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.1140625,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g522_s2_tengjia_installed_on_left",
+        "g522_h7_draw_retained"
+      ]
+    },
+    {
+      "label": "确认无中生有摸两张牌",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g522_h7_draw_raised",
+        "g522_wuzhong_draw_two",
+        "g522_s2_tengjia_installed_on_left"
+      ]
+    },
+    {
+      "label": "选择第二槽红桃A万箭齐发，保留梅花7南蛮入侵",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.21770833333333334,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g522_hA_arrows_ready",
+        "g522_c7_nanman_held"
+      ]
+    },
+    {
+      "label": "确认使用红桃A万箭齐发",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g522_hA_arrows_raised",
+        "g522_arrows_confirm_prompt",
+        "g522_s2_tengjia_installed_on_left"
+      ]
+    },
+    {
+      "label": "取消万箭齐发后的曹植求桃，等他自行用酒",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g522_caozhi_arrows_dying",
+        "g522_hA_arrows_on_table"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g522_c7_nanman_ready",
+          "g522_caozhi_flipped_by_jiushi"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹植酒诗翻面后，选择唯一梅花7南蛮入侵",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.1140625,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g522_c7_nanman_ready",
+        "g522_caozhi_flipped_by_jiushi"
+      ]
+    },
+    {
+      "label": "确认使用梅花7南蛮入侵",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g522_c7_nanman_raised",
+        "g522_nanman_confirm_prompt",
+        "g522_caozhi_flipped_by_jiushi",
+        "g522_s2_tengjia_installed_on_left"
+      ]
+    },
+    {
+      "label": "取消南蛮入侵后的曹植第二次求桃",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g522_caozhi_nanman_dying",
+        "g522_c7_nanman_on_table"
+      ],
+      "skip_if": [
+        [
+          "g522_caozhi_neutral_dead",
+          "g522_caozhang_nanman_dying",
+          "g522_c7_nanman_on_table"
+        ],
+        [
+          "g522_caozhang_rebel_dead"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认曹植已阵亡，取消曹彰濒死求桃",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g522_caozhang_nanman_dying",
+        "g522_c7_nanman_on_table",
+        "g522_caozhi_neutral_dead"
+      ],
+      "skip_if": [
+        [
+          "g522_caozhang_rebel_dead"
+        ],
+        [
+          "victory"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

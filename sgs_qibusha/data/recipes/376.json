@@ -1,0 +1,938 @@
+{
+  "stage": 376,
+  "title": "素心傲雪",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=176",
+  "locators": {
+    "g376_caocao_dying_prompt": {
+      "template": "ui/stage376/g376_caocao_dying_prompt.png",
+      "region": [
+        0.36822916666666666,
+        0.7138888888888889,
+        0.6302083333333334,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g376_club3_wine_selected": {
+      "template": "ui/stage376/g376_club3_wine_selected.png",
+      "region": [
+        0.38333333333333336,
+        0.7342592592592593,
+        0.45989583333333334,
+        0.7916666666666666
+      ],
+      "max_distance": 0.078
+    },
+    "g376_club7_nanman_raised": {
+      "template": "ui/stage376/g376_club7_nanman_raised.png",
+      "region": [
+        0.17708333333333334,
+        0.7296296296296296,
+        0.253125,
+        0.7861111111111111
+      ],
+      "max_distance": 0.078
+    },
+    "g376_dying_cancel_glow": {
+      "template": "ui/stage376/g376_dying_cancel_glow.png",
+      "region": [
+        0.61875,
+        0.6148148148148148,
+        0.734375,
+        0.700925925925926
+      ],
+      "max_distance": 0.108
+    },
+    "g376_reveal_first_number_1": {
+      "template": "ui/stage376/g376_reveal_first_number_1.png",
+      "region": [
+        0.3020833333333333,
+        0.6435185185185185,
+        0.3125,
+        0.6666666666666666
+      ],
+      "max_distance": 0.045
+    },
+    "g376_reveal_first_number_2": {
+      "template": "ui/stage376/g376_reveal_first_number_2.png",
+      "region": [
+        0.3020833333333333,
+        0.6435185185185185,
+        0.3125,
+        0.6666666666666666
+      ],
+      "max_distance": 0.043
+    },
+    "g376_reveal_second_number_1": {
+      "template": "ui/stage376/g376_reveal_second_number_1.png",
+      "region": [
+        0.3020833333333333,
+        0.6435185185185185,
+        0.3125,
+        0.6666666666666666
+      ],
+      "max_distance": 0.042
+    },
+    "g376_reveal_second_number_2": {
+      "template": "ui/stage376/g376_reveal_second_number_2.png",
+      "region": [
+        0.3020833333333333,
+        0.6435185185185185,
+        0.3125,
+        0.6666666666666666
+      ],
+      "max_distance": 0.042
+    },
+    "g376_reveal_second_number_3": {
+      "template": "ui/stage376/g376_reveal_second_number_3.png",
+      "region": [
+        0.3020833333333333,
+        0.6435185185185185,
+        0.3125,
+        0.6666666666666666
+      ],
+      "max_distance": 0.042
+    },
+    "g376_reveal_second_number_4": {
+      "template": "ui/stage376/g376_reveal_second_number_4.png",
+      "region": [
+        0.3020833333333333,
+        0.6435185185185185,
+        0.3125,
+        0.6666666666666666
+      ],
+      "max_distance": 0.042
+    },
+    "g376_reveal_second_number_5": {
+      "template": "ui/stage376/g376_reveal_second_number_5.png",
+      "region": [
+        0.3020833333333333,
+        0.6435185185185185,
+        0.3125,
+        0.6666666666666666
+      ],
+      "max_distance": 0.042
+    },
+    "g376_runwei_button_after_first_settlement": {
+      "template": "ui/stage376/g376_runwei_button_after_first_settlement.png",
+      "region": [
+        0.7557291666666667,
+        0.8277777777777777,
+        0.8421875,
+        0.9064814814814814
+      ],
+      "max_distance": 0.108
+    },
+    "g376_runwei_button_ready": {
+      "template": "ui/stage376/g376_runwei_button_ready.png",
+      "region": [
+        0.7572916666666667,
+        0.8277777777777777,
+        0.8453125,
+        0.9064814814814814
+      ],
+      "max_distance": 0.108
+    },
+    "g376_runwei_red_active": {
+      "template": "ui/stage376/g376_runwei_red_active.png",
+      "region": [
+        0.3416666666666667,
+        0.6148148148148148,
+        0.48072916666666665,
+        0.6898148148148148
+      ],
+      "max_distance": 0.083
+    },
+    "g376_runwei_reveal_count_prompt": {
+      "template": "ui/stage376/g376_runwei_reveal_count_prompt.png",
+      "region": [
+        0.4005208333333333,
+        0.7138888888888889,
+        0.8208333333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g376_runwei_select_color_and_recipient": {
+      "template": "ui/stage376/g376_runwei_select_color_and_recipient.png",
+      "region": [
+        0.2994791666666667,
+        0.7138888888888889,
+        0.7109375,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g376_runwei_two_red_jinks": {
+      "template": "ui/stage376/g376_runwei_two_red_jinks.png",
+      "region": [
+        0.4192708333333333,
+        0.39814814814814814,
+        0.5833333333333334,
+        0.47685185185185186
+      ],
+      "max_distance": 0.11
+    },
+    "g376_shuanghuai_caocao_option": {
+      "template": "ui/stage376/g376_shuanghuai_caocao_option.png",
+      "region": [
+        0.35208333333333336,
+        0.612037037037037,
+        0.6755208333333333,
+        0.6851851851851852
+      ],
+      "max_distance": 0.1
+    },
+    "g376_shuanghuai_select_action": {
+      "template": "ui/stage376/g376_shuanghuai_select_action.png",
+      "region": [
+        0.36822916666666666,
+        0.7138888888888889,
+        0.6302083333333334,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g376_shuanghuai_sunquan_option": {
+      "template": "ui/stage376/g376_shuanghuai_sunquan_option.png",
+      "region": [
+        0.35208333333333336,
+        0.612037037037037,
+        0.6755208333333333,
+        0.6851851851851852
+      ],
+      "max_distance": 0.105
+    },
+    "g376_starting_h4_harvest_step2_0231": {
+      "region": [
+        0.07239583333333334,
+        0.7638888888888888,
+        0.165625,
+        0.8324074074074074
+      ],
+      "template": "ui/stage376/g376_starting_h4_harvest_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g376_sunquan_dying_prompt": {
+      "template": "ui/stage376/g376_sunquan_dying_prompt.png",
+      "region": [
+        0.3651041666666667,
+        0.7138888888888889,
+        0.6348958333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.13
+    },
+    "g376_sunquan_is_dead": {
+      "template": "ui/stage376/g376_sunquan_is_dead.png",
+      "region": [
+        0.6286458333333333,
+        0.05185185185185185,
+        0.7182291666666667,
+        0.2916666666666667
+      ],
+      "max_distance": 0.13
+    },
+    "g376_sunquan_selected_border": {
+      "template": "ui/stage376/g376_sunquan_selected_border.png",
+      "region": [
+        0.615625,
+        0.32592592592592595,
+        0.7255208333333333,
+        0.3592592592592593
+      ],
+      "max_distance": 0.11
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "hold376_c3_wine_raised": {
+      "hand_template": "ui/stage376/hold376_c3_wine_label.png",
+      "hand_state": "raised",
+      "slot_hint": 705,
+      "rank_distance": 0.054,
+      "face_distance": 0.067
+    },
+    "hold376_c3_wine_ready": {
+      "hand_template": "ui/stage376/hold376_c3_wine_label.png",
+      "hand_state": "ready",
+      "slot_hint": 705,
+      "rank_distance": 0.054,
+      "face_distance": 0.067
+    },
+    "hold376_caocao_already_received": {
+      "region": [
+        0.3046875,
+        0.09907407407407408,
+        0.396875,
+        0.2675925925925926
+      ],
+      "template": "ui/stage376/hold376_caocao_already_received.png",
+      "max_distance": 0.055
+    },
+    "hold376_caocao_retained_one_card": {
+      "region": [
+        0.290625,
+        0.2638888888888889,
+        0.42083333333333334,
+        0.33796296296296297
+      ],
+      "template": "ui/stage376/hold376_caocao_retained_one_card.png",
+      "max_distance": 0.055
+    },
+    "hold376_club7_nanman_on_table": {
+      "region": [
+        0.4588541666666667,
+        0.39814814814814814,
+        0.5401041666666667,
+        0.5879629629629629
+      ],
+      "template": "ui/stage376/hold376_club7_nanman_on_table.png",
+      "max_distance": 0.055
+    },
+    "hold376_club7_nanman_raised": {
+      "hand_template": "ui/stage376/hold376_club7_nanman_label.png",
+      "hand_state": "raised",
+      "slot_hint": 328,
+      "rank_distance": 0.052,
+      "face_distance": 0.064
+    },
+    "hold376_club7_nanman_ready": {
+      "hand_template": "ui/stage376/hold376_club7_nanman_label.png",
+      "hand_state": "ready",
+      "slot_hint": 328,
+      "rank_distance": 0.052,
+      "face_distance": 0.064
+    },
+    "hold376_frost_cancel_right": {
+      "region": [
+        0.71875,
+        0.6101851851851852,
+        0.8546875,
+        0.687962962962963
+      ],
+      "template": "ui/stage376/hold376_frost_cancel_right.png",
+      "max_distance": 0.055
+    },
+    "hold376_frost_offer_caocao": {
+      "region": [
+        0.3578125,
+        0.6129629629629629,
+        0.675,
+        0.6898148148148148
+      ],
+      "template": "ui/stage376/hold376_frost_offer_caocao.png",
+      "max_distance": 0.055
+    },
+    "hold376_frost_offer_sunquan": {
+      "region": [
+        0.3578125,
+        0.6129629629629629,
+        0.675,
+        0.6898148148148148
+      ],
+      "template": "ui/stage376/hold376_frost_offer_sunquan.png",
+      "max_distance": 0.055
+    },
+    "hold376_frost_skill_prompt": {
+      "region": [
+        0.36875,
+        0.7148148148148148,
+        0.6354166666666666,
+        0.7462962962962963
+      ],
+      "template": "ui/stage376/hold376_frost_skill_prompt.png",
+      "max_distance": 0.055
+    },
+    "hold376_runwei_black_on": {
+      "region": [
+        0.5192708333333333,
+        0.6111111111111112,
+        0.6567708333333333,
+        0.6898148148148148
+      ],
+      "template": "ui/stage376/hold376_runwei_black_on.png",
+      "max_distance": 0.055
+    },
+    "hold376_runwei_four_black_cards_table": {
+      "region": [
+        0.3765625,
+        0.4009259259259259,
+        0.7046875,
+        0.5361111111111111
+      ],
+      "template": "ui/stage376/hold376_runwei_four_black_cards_table.png",
+      "max_distance": 0.055
+    },
+    "hold376_runwei_native_region_4": {
+      "template": "ui/stage376/g376_reveal_second_number_4.png",
+      "region": [
+        0.3020833333333333,
+        0.6435185185185185,
+        0.3125,
+        0.6666666666666666
+      ],
+      "max_distance": 0.097
+    },
+    "hold376_runwei_native_region_5": {
+      "template": "ui/stage376/g376_reveal_second_number_5.png",
+      "region": [
+        0.3020833333333333,
+        0.6435185185185185,
+        0.3125,
+        0.6666666666666666
+      ],
+      "max_distance": 0.097
+    },
+    "hold376_runwei_opening_count1": {
+      "region": [
+        0.29375,
+        0.6296296296296297,
+        0.325,
+        0.6861111111111111
+      ],
+      "template": "ui/stage376/hold376_runwei_opening_count1.png",
+      "max_distance": 0.055
+    },
+    "hold376_runwei_opening_count2": {
+      "region": [
+        0.29375,
+        0.6296296296296297,
+        0.325,
+        0.6861111111111111
+      ],
+      "template": "ui/stage376/hold376_runwei_opening_count2.png",
+      "max_distance": 0.055
+    },
+    "hold376_runwei_pair_jinks": {
+      "region": [
+        0.41770833333333335,
+        0.4,
+        0.5802083333333333,
+        0.5861111111111111
+      ],
+      "template": "ui/stage376/hold376_runwei_pair_jinks.png",
+      "max_distance": 0.055
+    },
+    "hold376_runwei_plus_fixed": {
+      "region": [
+        0.25104166666666666,
+        0.6296296296296297,
+        0.28229166666666666,
+        0.6888888888888889
+      ],
+      "template": "ui/stage376/hold376_runwei_plus_fixed.png",
+      "max_distance": 0.055
+    },
+    "hold376_runwei_red_gray": {
+      "region": [
+        0.34270833333333334,
+        0.6111111111111112,
+        0.478125,
+        0.6925925925925925
+      ],
+      "template": "ui/stage376/hold376_runwei_red_gray.png",
+      "max_distance": 0.055
+    },
+    "hold376_runwei_second_button_ready": {
+      "region": [
+        0.7645833333333333,
+        0.8333333333333334,
+        0.85,
+        0.9037037037037037
+      ],
+      "template": "ui/stage376/hold376_runwei_second_button_ready.png",
+      "max_distance": 0.055
+    },
+    "hold376_runwei_second_count3": {
+      "region": [
+        0.3020833333333333,
+        0.6444444444444445,
+        0.3125,
+        0.6675925925925926
+      ],
+      "template": "ui/stage376/hold376_runwei_second_count3.png",
+      "max_distance": 0.055
+    },
+    "hold376_s7_slash_ready": {
+      "hand_template": "ui/stage376/hold376_s7_slash_label.png",
+      "hand_state": "ready",
+      "slot_hint": 516,
+      "rank_distance": 0.054,
+      "face_distance": 0.067
+    },
+    "hold376_self_auto_selected_glow": {
+      "region": [
+        0.853125,
+        0.875,
+        0.9984375,
+        0.9981481481481481
+      ],
+      "template": "ui/stage376/hold376_self_auto_selected_glow.png",
+      "max_distance": 0.055
+    },
+    "hold376_sunquan_dead_stamp": {
+      "region": [
+        0.5901041666666667,
+        0.05185185185185185,
+        0.6953125,
+        0.32037037037037036
+      ],
+      "template": "ui/stage376/hold376_sunquan_dead_stamp.png",
+      "max_distance": 0.055
+    },
+    "hold376_sunquan_right_eligible": {
+      "region": [
+        0.5802083333333333,
+        0.03981481481481482,
+        0.7067708333333333,
+        0.32407407407407407
+      ],
+      "template": "ui/stage376/hold376_sunquan_right_eligible.png",
+      "max_distance": 0.055
+    },
+    "hold376_sunquan_selected_bottom": {
+      "region": [
+        0.571875,
+        0.2916666666666667,
+        0.7151041666666667,
+        0.36018518518518516
+      ],
+      "selected_glow": 0.045
+    }
+  },
+  "actions": [
+    {
+      "label": "兵粮寸断结算后发动第一次润微",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g376_runwei_button_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g376_starting_h4_harvest_step2_0231",
+        "g376_runwei_button_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g376_runwei_reveal_count_prompt",
+          "g376_reveal_first_number_1"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "亮牌数从1加到2",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.265625,
+        0.6509259259259259
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g376_runwei_reveal_count_prompt",
+        "hold376_runwei_opening_count1",
+        "hold376_runwei_plus_fixed"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g376_runwei_reveal_count_prompt",
+          "g376_reveal_first_number_2"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认第一次润微亮出两张牌",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g376_runwei_reveal_count_prompt",
+        "hold376_runwei_plus_fixed",
+        "hold376_runwei_opening_count2"
+      ]
+    },
+    {
+      "label": "指定上偏右孙权获得红色牌",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.6713541666666667,
+        0.16666666666666666
+      ],
+      "expect": [
+        "g376_runwei_select_color_and_recipient",
+        "hold376_sunquan_right_eligible",
+        "hold376_runwei_pair_jinks",
+        "hold376_runwei_red_gray"
+      ],
+      "skip_if": [
+        [
+          "g376_runwei_select_color_and_recipient",
+          "g376_runwei_two_red_jinks",
+          "g376_sunquan_selected_border",
+          "g376_runwei_red_active"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选红色，将两张红色闪给孙权",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g376_runwei_red_active",
+      "expect": [
+        "g376_runwei_select_color_and_recipient",
+        "hold376_runwei_pair_jinks",
+        "hold376_sunquan_selected_bottom",
+        "g376_runwei_red_active"
+      ]
+    },
+    {
+      "label": "选梅花7南蛮入侵",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.21666666666666667,
+        0.8722222222222222
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "hold376_club7_nanman_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g376_club7_nanman_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用第一张南蛮入侵",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "hold376_club7_nanman_raised"
+      ]
+    },
+    {
+      "label": "取消南蛮伤害孙权时的霜怀",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "hold376_frost_cancel_right",
+      "expect": [
+        "g376_shuanghuai_select_action",
+        "g376_shuanghuai_sunquan_option",
+        "hold376_frost_cancel_right",
+        "hold376_frost_offer_sunquan",
+        "hold376_frost_skill_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g376_sunquan_dying_prompt",
+          "g376_dying_cancel_glow"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "取消孙权的濒死救援以使其阵亡",
+      "timeout": 30,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g376_sunquan_dying_prompt",
+        "battle_disabled_confirm",
+        "g376_dying_cancel_glow",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g376_sunquan_is_dead",
+          "g376_shuanghuai_caocao_option"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "失去五谷后取消南蛮伤害曹操时的霜怀",
+      "timeout": 30,
+      "settle": 0.12,
+      "tap": "hold376_frost_cancel_right",
+      "expect": [
+        "hold376_frost_cancel_right",
+        "hold376_frost_skill_prompt",
+        "hold376_frost_offer_caocao",
+        "hold376_sunquan_dead_stamp",
+        "hold376_club7_nanman_on_table"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g376_runwei_button_after_first_settlement",
+          "g376_sunquan_is_dead"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹操奸雄结算后发动第二次润微",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "g376_runwei_button_after_first_settlement",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "hold376_sunquan_dead_stamp",
+        "g376_runwei_button_after_first_settlement",
+        "hold376_runwei_second_button_ready",
+        "hold376_caocao_retained_one_card"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g376_runwei_reveal_count_prompt",
+          "g376_sunquan_is_dead",
+          "g376_reveal_second_number_1"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第二次润微把亮牌数从1加到2",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.26666666666666666,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g376_runwei_reveal_count_prompt",
+        "hold376_sunquan_dead_stamp",
+        "hold376_runwei_opening_count1"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g376_runwei_reveal_count_prompt",
+          "g376_sunquan_is_dead",
+          "g376_reveal_second_number_2"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第二次润微把亮牌数从2加到3",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.26666666666666666,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g376_runwei_reveal_count_prompt",
+        "hold376_sunquan_dead_stamp",
+        "hold376_runwei_opening_count2"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g376_runwei_reveal_count_prompt",
+          "g376_sunquan_is_dead",
+          "g376_reveal_second_number_3"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第二次润微把亮牌数从3加到4",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.26666666666666666,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g376_runwei_reveal_count_prompt",
+        "hold376_sunquan_dead_stamp",
+        "hold376_runwei_plus_fixed",
+        "hold376_runwei_second_count3"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g376_runwei_reveal_count_prompt",
+          "g376_sunquan_is_dead",
+          "g376_reveal_second_number_4"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第二次润微把亮牌数从4加到5",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.26666666666666666,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g376_runwei_reveal_count_prompt",
+        "hold376_sunquan_dead_stamp",
+        "hold376_runwei_native_region_4"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g376_runwei_reveal_count_prompt",
+          "g376_sunquan_is_dead",
+          "g376_reveal_second_number_5"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认第二次润微亮出五张",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g376_runwei_reveal_count_prompt",
+        "hold376_sunquan_dead_stamp",
+        "hold376_runwei_native_region_5"
+      ]
+    },
+    {
+      "label": "自己自动选中后点黑色，取得刀、闪电、杀和酒",
+      "timeout": 27,
+      "settle": 0.12,
+      "tap": "hold376_runwei_black_on",
+      "expect": [
+        "hold376_sunquan_dead_stamp",
+        "hold376_runwei_black_on",
+        "hold376_runwei_four_black_cards_table",
+        "hold376_self_auto_selected_glow",
+        "hold376_caocao_already_received"
+      ]
+    },
+    {
+      "label": "选择梅花3酒",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.4140625,
+        0.8703703703703703
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "hold376_c3_wine_ready",
+        "hold376_s7_slash_ready",
+        "hold376_sunquan_dead_stamp"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g376_club3_wine_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认饮梅花3酒",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "hold376_c3_wine_raised",
+        "hold376_sunquan_dead_stamp"
+      ]
+    },
+    {
+      "label": "拖黑桃7杀到上偏左反贼曹操",
+      "timeout": 19,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.31145833333333334,
+          0.8722222222222222
+        ],
+        "end": [
+          0.35260416666666666,
+          0.1648148148148148
+        ],
+        "milliseconds": 270
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "hold376_s7_slash_ready",
+        "hold376_sunquan_dead_stamp",
+        "hold376_caocao_retained_one_card"
+      ]
+    },
+    {
+      "label": "取消酒杀伤害曹操时出现的第三次霜怀",
+      "timeout": 19,
+      "settle": 0.12,
+      "tap": "hold376_frost_cancel_right",
+      "expect": [
+        "hold376_frost_cancel_right",
+        "hold376_frost_skill_prompt",
+        "hold376_frost_offer_caocao",
+        "hold376_sunquan_dead_stamp"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g376_caocao_dying_prompt",
+          "g376_dying_cancel_glow"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

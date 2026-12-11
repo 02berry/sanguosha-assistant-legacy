@@ -1,0 +1,88 @@
+{
+  "stage": 224,
+  "source": "https://www.bilibili.com/video/BV1oqXvBbEys/?p=4",
+  "stage_name": "无当飞军",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "张嶷",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "observe",
+      "source_text": "先用手里唯一的方片杀打正上诸葛亮，保留♠7杀。",
+      "source_seconds": [
+        1,
+        4
+      ],
+      "inputs": [],
+      "postcondition": "保留♠7杀",
+      "unresolved": [
+        {
+          "source_text": "先用手里唯一的方片杀打正上诸葛亮",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "用♦A决斗继续指定诸葛亮。他通过技能响应杀后，自己打出♠7杀接续决斗。",
+      "source_seconds": [
+        3,
+        8
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗继续指定诸葛亮",
+            "target": "诸葛亮"
+          },
+          "evidence": "用♦A决斗继续指定诸葛亮"
+        }
+      ],
+      "postcondition": "自己打出♠7杀接续决斗",
+      "unresolved": [
+        {
+          "source_text": "他通过技能响应杀后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♠7南蛮入侵打空手的诸葛亮，取消其濒死救援并等待胜利。",
+      "source_seconds": [
+        7,
+        17
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠7南蛮入侵",
+            "intent": "用",
+            "instruction": "用♠7南蛮入侵打空手的诸葛亮",
+            "target": "空手的诸葛亮"
+          },
+          "evidence": "用♠7南蛮入侵打空手的诸葛亮"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其濒死救援",
+          "evidence": "取消其濒死救援并等待胜利"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "取消其濒死救援并等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利"
+    }
+  ]
+}

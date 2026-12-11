@@ -1,0 +1,335 @@
+{
+  "stage": 194,
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=5",
+  "stage_name": "付之一炬",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀所有反贼",
+  "player": "李儒",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "用♦A决斗指定右上SP刘协。保持李儒初始装备♠A古锭刀，等刘协降到2体力。",
+      "source_seconds": [
+        1,
+        8
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "用♦A决斗指定右上SP刘协",
+            "target": "右上SP刘协"
+          },
+          "evidence": "用♦A决斗指定右上SP刘协"
+        },
+        {
+          "op": "wait",
+          "value": "等刘协降到2体力",
+          "evidence": "等刘协降到2体力"
+        }
+      ],
+      "postcondition": "等刘协降到2体力",
+      "unresolved": [
+        {
+          "source_text": "保持李儒初始装备♠A古锭刀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♠A闪电发动灭计，指定最右陈宫。等待陈宫弃置其♣5的卢。",
+      "source_seconds": [
+        7,
+        13
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A闪电",
+            "intent": "用",
+            "instruction": "用♠A闪电发动灭计"
+          },
+          "evidence": "用♠A闪电发动灭计"
+        },
+        {
+          "op": "select_target",
+          "value": "最右陈宫",
+          "evidence": "指定最右陈宫"
+        },
+        {
+          "op": "wait",
+          "value": "等待陈宫弃置其♣5的卢",
+          "evidence": "等待陈宫弃置其♣5的卢"
+        }
+      ],
+      "postcondition": "等待陈宫弃置其♣5的卢"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "点焚城并按橙色确定。依次确认前两次董卓暴虐提示，分别以♠A闪电和♠2雌雄双股剑判中回血。焚城烧到左侧主公董卓后，第三次暴虐提示按取消。",
+      "source_seconds": [
+        12,
+        26
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "焚城",
+          "evidence": "点焚城"
+        },
+        {
+          "op": "confirm",
+          "value": "橙色确定",
+          "evidence": "并按橙色确定"
+        },
+        {
+          "op": "confirm",
+          "value": "董卓第一次暴虐",
+          "evidence": "依次确认前两次董卓暴虐提示"
+        },
+        {
+          "op": "confirm",
+          "value": "董卓第二次暴虐",
+          "evidence": "依次确认前两次董卓暴虐提示"
+        },
+        {
+          "op": "cancel",
+          "value": "董卓第三次暴虐",
+          "evidence": "第三次暴虐提示按取消"
+        }
+      ],
+      "postcondition": "前两次暴虐分别以♠A闪电和♠2雌雄双股剑判中回血。焚城烧到左侧主公董卓"
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "用♥7无中生有，装备摸到的♥5赤兔。用♦3顺手牵羊指定左上界曹操，取得他手牌区唯一的♠2八卦阵。",
+      "source_seconds": [
+        26,
+        36
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7无中生有",
+            "intent": "用",
+            "instruction": "用♥7无中生有"
+          },
+          "evidence": "用♥7无中生有"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "intent": "用",
+            "instruction": "用♦3顺手牵羊指定左上界曹操",
+            "target": "左上界曹操"
+          },
+          "evidence": "用♦3顺手牵羊指定左上界曹操"
+        }
+      ],
+      "postcondition": "取得他手牌区唯一的♠2八卦阵",
+      "unresolved": [
+        {
+          "source_text": "装备摸到的♥5赤兔",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用♠2杀打已空手的界曹操，取消求桃。等待补牌并取消此时出现的董卓暴虐提示。",
+      "source_seconds": [
+        35,
+        49
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠2杀",
+            "intent": "用",
+            "instruction": "用♠2杀打已空手的界曹操",
+            "target": "已空手的界曹操"
+          },
+          "evidence": "用♠2杀打已空手的界曹操"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待补牌",
+          "evidence": "等待补牌并取消此时出现的董卓暴虐提示"
+        },
+        {
+          "op": "cancel",
+          "value": "取消此时出现的董卓暴虐提示",
+          "evidence": "等待补牌并取消此时出现的董卓暴虐提示"
+        }
+      ],
+      "postcondition": "等待补牌"
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "装备刚摸到的♦A诸葛连弩。喝♠3酒，用♥4火杀指定右上SP刘协。刘协发动天命时，选手中♠2八卦阵和已装备的♥5赤兔，确认弃掉以摸两张。",
+      "source_seconds": [
+        49,
+        63
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备刚摸到的♦A诸葛连弩"
+          },
+          "evidence": "装备刚摸到的♦A诸葛连弩"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠3酒",
+            "intent": "喝",
+            "instruction": "喝♠3酒"
+          },
+          "evidence": "喝♠3酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥4火杀",
+            "intent": "用",
+            "instruction": "用♥4火杀指定右上SP刘协",
+            "target": "右上SP刘协"
+          },
+          "evidence": "用♥4火杀指定右上SP刘协"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♠2八卦阵",
+              "♥5赤兔"
+            ],
+            "instruction": "选手中♠2八卦阵和已装备的♥5赤兔"
+          },
+          "evidence": "选手中♠2八卦阵和已装备的♥5赤兔",
+          "when": "刘协发动天命时"
+        },
+        {
+          "op": "confirm",
+          "value": "确认弃掉以摸两张",
+          "evidence": "确认弃掉以摸两张"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "取消刘协的求桃，等待阵亡及奖励摸牌。这次确认董卓暴虐，翻出红色♥A乱击，判定失败。",
+      "source_seconds": [
+        61,
+        73
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消刘协的求桃",
+          "evidence": "取消刘协的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待阵亡及奖励摸牌",
+          "evidence": "等待阵亡及奖励摸牌"
+        },
+        {
+          "op": "confirm",
+          "value": "确认董卓暴虐",
+          "evidence": "这次确认董卓暴虐"
+        }
+      ],
+      "postcondition": "等待阵亡及奖励摸牌。判定失败",
+      "unresolved": [
+        {
+          "source_text": "翻出红色♥A乱击",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 8,
+      "pattern": "end_play",
+      "source_text": "结束出牌，在弃牌阶段丢掉♣Q铁索连环、♥2火攻、♥3桃，保留♦Q桃、♠A决斗和♥8无中生有。",
+      "source_seconds": [
+        72,
+        77
+      ],
+      "phase": "discard",
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "结束出牌",
+          "evidence": "结束出牌"
+        }
+      ],
+      "postcondition": "保留♦Q桃、♠A决斗和♥8无中生有",
+      "unresolved": [
+        {
+          "source_text": "在弃牌阶段丢掉♣Q铁索连环、♥2火攻、♥3桃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 9,
+      "pattern": "source_sequence",
+      "source_text": "在结束阶段点最右空手的陈宫，确认绝策。取消其求桃并等待通关。",
+      "source_seconds": [
+        74,
+        86
+      ],
+      "phase": "end",
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认绝策",
+          "evidence": "确认绝策"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其求桃",
+          "evidence": "取消其求桃并等待通关"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "取消其求桃并等待通关"
+        }
+      ],
+      "postcondition": "等待通关",
+      "unresolved": [
+        {
+          "source_text": "在结束阶段点最右空手的陈宫",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

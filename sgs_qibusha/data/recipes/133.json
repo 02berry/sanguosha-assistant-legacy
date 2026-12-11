@@ -1,0 +1,352 @@
+{
+  "stage": 133,
+  "title": "诗兴大发",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1xmXKBFEC4/?p=3",
+  "locators": {
+    "g133_crossbow_ready": {
+      "hand_template": "ui/stage133/crossbow_club_a_label.png",
+      "hand_state": "ready"
+    },
+    "g133_crossbow_raised": {
+      "hand_template": "ui/stage133/crossbow_club_a_label.png",
+      "hand_state": "auto_raised"
+    },
+    "g133_peach_raised": {
+      "hand_template": "ui/stage25/s25_peach_diamond_q_label.png",
+      "hand_state": "auto_raised"
+    },
+    "g133_club2_raised": {
+      "hand_template": "ui/hand/card_slash_club_2.png",
+      "hand_state": "auto_raised"
+    },
+    "g133_diamond7_ready": {
+      "hand_template": "ui/stage133/slash_diamond_7_label.png",
+      "hand_state": "ready"
+    },
+    "g133_diamond7_raised": {
+      "hand_template": "ui/stage133/slash_diamond_7_label.png",
+      "hand_state": "auto_raised"
+    },
+    "g133_fire_attack_card": {
+      "region": [
+        0.45989583333333334,
+        0.39814814814814814,
+        0.4979166666666667,
+        0.45555555555555555
+      ],
+      "template": "ui/stage133/fire_attack_card.png",
+      "max_distance": 0.1
+    },
+    "g133_luoying_prompt": {
+      "region": [
+        0.36302083333333335,
+        0.7148148148148148,
+        0.6276041666666666,
+        0.75
+      ],
+      "template": "ui/stage133/luoying_prompt.png",
+      "max_distance": 0.12
+    },
+    "g133_jiushi_button": {
+      "region": [
+        0.7828125,
+        0.8481481481481481,
+        0.8333333333333334,
+        0.8796296296296297
+      ],
+      "template": "ui/stage133/jiushi_button.png",
+      "max_distance": 0.085
+    },
+    "g133_diamond7_first_slot": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.09895833333333333,
+        0.8203703703703704
+      ],
+      "template": "ui/stage133/diamond7_first_slot.png",
+      "max_distance": 0.085
+    },
+    "g133_jiushi_prompt": {
+      "region": [
+        0.40520833333333334,
+        0.7148148148148148,
+        0.5947916666666667,
+        0.75
+      ],
+      "template": "ui/stage133/jiushi_prompt.png",
+      "max_distance": 0.12
+    },
+    "g133_jiushi_wine": {
+      "region": [
+        0.45989583333333334,
+        0.39814814814814814,
+        0.5104166666666666,
+        0.4648148148148148
+      ],
+      "template": "ui/stage133/jiushi_wine.png",
+      "max_distance": 0.12
+    },
+    "g133_caopi_dying_prompt": {
+      "region": [
+        0.36302083333333335,
+        0.7148148148148148,
+        0.6375,
+        0.75
+      ],
+      "template": "ui/stage133/caopi_dying_prompt.png",
+      "max_distance": 0.135
+    },
+    "g133_club2_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g133_self_peach_request": {
+      "region": [
+        0.3567708333333333,
+        0.7175925925925926,
+        0.5869791666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage133/g133_self_peach_request_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g133_luoying_award_club2": {
+      "region": [
+        0.3703125,
+        0.7648148148148148,
+        0.4453125,
+        0.8333333333333334
+      ],
+      "template": "ui/stage133/g133_luoying_award_club2_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g133_jiushi_prompt_native_0231": {
+      "region": [
+        0.35,
+        0.7175925925925926,
+        0.6479166666666667,
+        0.7462962962962963
+      ],
+      "template": "ui/stage133/g133_jiushi_prompt_native_0231.png",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "曹丕火攻时选梅花A诸葛连弩展示",
+      "expect": [
+        "battle_disabled_confirm",
+        "g133_fire_attack_card",
+        "g133_crossbow_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g133_crossbow_ready"
+    },
+    {
+      "label": "确认向曹丕展示诸葛连弩",
+      "expect": [
+        "battle_active_confirm",
+        "g133_fire_attack_card",
+        "g133_crossbow_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "曹丕弃梅花2杀时确认落英收牌",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g133_luoying_prompt"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g133_self_peach_request",
+          "g133_peach_raised",
+          "g133_luoying_award_club2"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认已自动抬起的方块Q桃自救",
+      "expect": [
+        "battle_active_confirm",
+        "g133_peach_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "自己的出牌阶段选梅花A诸葛连弩",
+      "expect": [
+        "battle_idle",
+        "g133_crossbow_ready",
+        "card_slash_club_2_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g133_crossbow_ready"
+    },
+    {
+      "label": "确定装备梅花A诸葛连弩",
+      "expect": [
+        "battle_active_confirm",
+        "g133_crossbow_raised",
+        "card_slash_club_2_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "先选落英获得的梅花2杀",
+      "expect": [
+        "battle_idle",
+        "card_slash_club_2_ready",
+        "g133_diamond7_ready"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "card_slash_club_2_ready"
+    },
+    {
+      "label": "校验曹丕自动选中并确认梅花2杀",
+      "expect": [
+        "g133_club2_confirm",
+        "guide_north_selected",
+        "g133_club2_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g133_club2_confirm"
+    },
+    {
+      "label": "第一次杀结算后发动酒诗",
+      "expect": [
+        "battle_idle",
+        "g133_diamond7_ready",
+        "g133_diamond7_first_slot",
+        "g133_jiushi_button"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ]
+    },
+    {
+      "label": "确认酒诗翻面视为用酒",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g133_jiushi_prompt"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g133_jiushi_prompt_native_0231"
+        ]
+      ]
+    },
+    {
+      "label": "酒诗完成后选方块7杀",
+      "expect": [
+        "battle_idle",
+        "g133_diamond7_ready",
+        "g133_jiushi_wine"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g133_diamond7_ready"
+    },
+    {
+      "label": "校验同一曹丕目标后确认酒杀",
+      "expect": [
+        "battle_active_confirm",
+        "guide_north_selected",
+        "g133_diamond7_raised"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "曹丕濒死提示仍显示时取消，自动结算时由批跑直接接管",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g133_caopi_dying_prompt"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [
+    "g133_crossbow_raised",
+    "g133_crossbow_ready",
+    "g133_diamond7_raised",
+    "g133_diamond7_ready"
+  ]
+}

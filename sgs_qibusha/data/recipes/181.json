@@ -1,0 +1,770 @@
+{
+  "stage": 181,
+  "title": "落井下石",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1vTXDBNEUe/?p=1",
+  "locators": {
+    "g181_bow_slot_available": {
+      "region": [
+        0.17395833333333333,
+        0.762962962962963,
+        0.259375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage181/g181_bow_slot_available.png",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g181_bow_slot_selected": {
+      "region": [
+        0.17395833333333333,
+        0.7472222222222222,
+        0.259375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage181/g181_bow_slot_selected.png",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 4
+      },
+      "recorded_slot_selected": true,
+      "recorded_slot_source": "g181_bow_raised"
+    },
+    "g181_crossbow_slot_available": {
+      "region": [
+        0.27239583333333334,
+        0.762962962962963,
+        0.3572916666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage181/official_4e785fbd7510d55aa5e5e11b.png",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 5
+      },
+      "reference_capture": {
+        "run": "20261203_105803_30da6e",
+        "frame": "crossbow_pick.png"
+      }
+    },
+    "g181_crossbow_slot_selected": {
+      "region": [
+        0.27239583333333334,
+        0.7472222222222222,
+        0.3572916666666667,
+        0.8074074074074075
+      ],
+      "template": "ui/stage181/g181_crossbow_slot_selected.png",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 5
+      },
+      "recorded_slot_selected": true,
+      "recorded_slot_source": "g181_crossbow_raised"
+    },
+    "g181_dismantle_slot_available": {
+      "region": [
+        0.27239583333333334,
+        0.762962962962963,
+        0.3572916666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage181/g181_dismantle_slot_available.png",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 6
+      }
+    },
+    "g181_dismantle_slot_selected": {
+      "region": [
+        0.27239583333333334,
+        0.7472222222222222,
+        0.3572916666666667,
+        0.8074074074074075
+      ],
+      "template": "ui/stage181/g181_dismantle_slot_selected.png",
+      "max_distance": 0.078,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 6
+      },
+      "recorded_slot_selected": true,
+      "recorded_slot_source": "g181_dismantle_raised"
+    },
+    "g181_duodao_prompt": {
+      "region": [
+        0.28541666666666665,
+        0.7166666666666667,
+        0.5369791666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage181/g181_duodao_prompt_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g181_duodao_prompt_before_0026": {
+      "region": [
+        0.25677083333333334,
+        0.7111111111111111,
+        0.7416666666666667,
+        0.7398148148148148
+      ],
+      "template": "ui/stage181/g181_duodao_prompt.png",
+      "max_distance": 0.081
+    },
+    "g181_guan_yu_dying": {
+      "region": [
+        0.34739583333333335,
+        0.7138888888888889,
+        0.6583333333333333,
+        0.7398148148148148
+      ],
+      "template": "ui/stage181/g181_guan_yu_dying.png",
+      "max_distance": 0.086
+    },
+    "g181_guan_yu_selected": {
+      "region": [
+        0.5583333333333333,
+        0.18703703703703703,
+        0.5734375,
+        0.29907407407407405
+      ],
+      "selected_glow": 0.058
+    },
+    "g181_hand_count_1_phase_prompt": {
+      "region": [
+        0.8166666666666667,
+        0.962037037037037,
+        0.8322916666666667,
+        0.9888888888888889
+      ],
+      "template": "ui/stage181/g181_hand_count_1_phase_prompt.png",
+      "max_distance": 0.07
+    },
+    "g181_hand_count_5_phase_prompt": {
+      "region": [
+        0.8166666666666667,
+        0.962037037037037,
+        0.8322916666666667,
+        0.9888888888888889
+      ],
+      "template": "ui/stage181/g181_hand_count_5_phase_prompt.png",
+      "max_distance": 0.07
+    },
+    "g181_hand_count_6_phase_prompt": {
+      "region": [
+        0.8166666666666667,
+        0.962037037037037,
+        0.8322916666666667,
+        0.9888888888888889
+      ],
+      "template": "ui/stage181/g181_hand_count_6_phase_prompt.png",
+      "max_distance": 0.07
+    },
+    "g181_hand_count_four_phase_prompt": {
+      "region": [
+        0.8114583333333333,
+        0.9638888888888889,
+        0.8307291666666666,
+        0.9925925925925926
+      ],
+      "template": "ui/stage181/g181_hand_count_four_phase_prompt.png",
+      "max_distance": 0.045
+    },
+    "g181_hand_count_three_phase_prompt": {
+      "region": [
+        0.8114583333333333,
+        0.9638888888888889,
+        0.8307291666666666,
+        0.9925925925925926
+      ],
+      "template": "ui/stage181/g181_hand_count_three_phase_prompt.png",
+      "max_distance": 0.045
+    },
+    "g181_hand_count_two_phase_prompt": {
+      "region": [
+        0.8114583333333333,
+        0.9638888888888889,
+        0.8307291666666666,
+        0.9925925925925926
+      ],
+      "template": "ui/stage181/g181_hand_count_two_phase_prompt.png",
+      "max_distance": 0.045
+    },
+    "g181_hp1_four_cards_phase_prompt": {
+      "region": [
+        0.8421875,
+        0.9611111111111111,
+        0.8583333333333333,
+        0.9925925925925926
+      ],
+      "template": "ui/stage181/g181_hp1_four_cards_phase_prompt.png",
+      "max_distance": 0.049
+    },
+    "g181_hp1_native_phase_prompt": {
+      "region": [
+        0.840625,
+        0.962037037037037,
+        0.8541666666666666,
+        0.9888888888888889
+      ],
+      "template": "ui/stage181/g181_hp1_native_phase_prompt.png",
+      "max_distance": 0.05
+    },
+    "g181_hp2_four_cards_before_0026_phase_prompt": {
+      "region": [
+        0.8421875,
+        0.9611111111111111,
+        0.8583333333333333,
+        0.9925925925925926
+      ],
+      "template": "ui/stage181/g181_hp2_four_cards_before_0026_phase_prompt.png",
+      "max_distance": 0.049
+    },
+    "g181_hp2_native_phase_prompt": {
+      "region": [
+        0.840625,
+        0.962037037037037,
+        0.8541666666666666,
+        0.9888888888888889
+      ],
+      "template": "ui/stage181/g181_hp2_native_phase_prompt.png",
+      "max_distance": 0.05
+    },
+    "g181_hp3_four_cards_phase_prompt": {
+      "region": [
+        0.8421875,
+        0.9611111111111111,
+        0.8583333333333333,
+        0.9925925925925926
+      ],
+      "template": "ui/stage181/g181_hp3_four_cards_phase_prompt.png",
+      "max_distance": 0.049
+    },
+    "g181_mvp_win": {
+      "region": [
+        0.56875,
+        0.21574074074074073,
+        0.8927083333333333,
+        0.36944444444444446
+      ],
+      "template": "ui/stage181/g181_mvp_win.png",
+      "max_distance": 0.1
+    },
+    "g181_native_dismantle_hand_present": {
+      "region": [
+        0.1328125,
+        0.2518518518518518,
+        0.20885416666666667,
+        0.2777777777777778
+      ],
+      "min_brightness": 0.55
+    },
+    "g181_native_dismantle_red_hare_slot": {
+      "region": [
+        0.45,
+        0.5120370370370371,
+        0.5223958333333333,
+        0.5388888888888889
+      ],
+      "min_brightness": 0.55
+    },
+    "g181_native_dismantle_timer": {
+      "countdown_layout": "card_picker"
+    },
+    "g181_respond_jink": {
+      "region": [
+        0.3359375,
+        0.7111111111111111,
+        0.6520833333333333,
+        0.7398148148148148
+      ],
+      "template": "ui/stage181/g181_respond_jink.png",
+      "max_distance": 0.085
+    },
+    "g181_slash6_slot_available": {
+      "region": [
+        0.17395833333333333,
+        0.762962962962963,
+        0.259375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage181/official_4525b4a754cc8a481821062f.png",
+      "max_distance": 0.062,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 2
+      },
+      "reference_capture": {
+        "run": "20261203_105803_30da6e",
+        "frame": "slash6_pick.png"
+      }
+    },
+    "g181_slash6_slot_selected": {
+      "region": [
+        0.17395833333333333,
+        0.7472222222222222,
+        0.259375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage181/g181_slash6_slot_selected.png",
+      "max_distance": 0.065,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 2
+      },
+      "recorded_slot_selected": true,
+      "recorded_slot_source": "g181_slash6_raised"
+    },
+    "g181_slash7_slot_available": {
+      "region": [
+        0.27239583333333334,
+        0.762962962962963,
+        0.3572916666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage181/official_df768909ec26a0624ce1a700.png",
+      "max_distance": 0.062,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3
+      },
+      "reference_capture": {
+        "run": "20261203_105803_30da6e",
+        "frame": "slash7_pick.png"
+      }
+    },
+    "g181_slash7_slot_selected": {
+      "region": [
+        0.27239583333333334,
+        0.7472222222222222,
+        0.3572916666666667,
+        0.8074074074074075
+      ],
+      "template": "ui/stage181/g181_slash7_slot_selected.png",
+      "max_distance": 0.065,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3
+      },
+      "recorded_slot_selected": true,
+      "recorded_slot_source": "g181_slash7_raised"
+    },
+    "g181_slash8_slot_available": {
+      "region": [
+        0.3703125,
+        0.762962962962963,
+        0.4552083333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage181/official_6fd5fb105e8d0f366bda4a91.png",
+      "max_distance": 0.062,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 4
+      },
+      "reference_capture": {
+        "run": "20261203_105803_30da6e",
+        "frame": "slash8_pick.png"
+      }
+    },
+    "g181_slash8_slot_selected": {
+      "region": [
+        0.3703125,
+        0.7472222222222222,
+        0.4552083333333333,
+        0.8074074074074075
+      ],
+      "template": "ui/stage181/g181_slash8_slot_selected.png",
+      "max_distance": 0.065,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 4
+      },
+      "recorded_slot_selected": true,
+      "recorded_slot_source": "g181_slash8_raised"
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage181/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_105803_30da6e",
+        "frame": "guan_yu_dying_decline.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "第一次武圣杀来时无闪，取消出闪",
+      "timeout": 14,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g181_respond_jink",
+        "g181_hp3_four_cards_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g181_duodao_prompt",
+          "g181_hp2_native_phase_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g181_duodao_prompt_before_0026",
+          "g181_hp2_four_cards_before_0026_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第一次夺刀时留住装备与手牌",
+      "timeout": 14,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g181_duodao_prompt",
+        "g181_hp2_native_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g181_duodao_prompt_before_0026",
+          "g181_hp2_four_cards_before_0026_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "第二次武圣杀来时无闪，取消出闪",
+      "timeout": 14,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g181_respond_jink",
+        "g181_hp2_native_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g181_respond_jink",
+          "g181_hp2_four_cards_before_0026_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g181_duodao_prompt",
+          "g181_hp1_native_phase_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g181_duodao_prompt_before_0026",
+          "g181_hp1_four_cards_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第二次夺刀选择红桃5麒麟弓",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g181_duodao_prompt",
+        "g181_hp1_native_phase_prompt",
+        "g181_bow_slot_available"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g181_duodao_prompt_before_0026",
+          "g181_hp1_four_cards_phase_prompt",
+          "g181_bow_slot_available"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g181_duodao_prompt",
+          "g181_hp1_native_phase_prompt",
+          "g181_bow_slot_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g181_duodao_prompt_before_0026",
+          "g181_hp1_four_cards_phase_prompt",
+          "g181_bow_slot_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃红桃5麒麟弓，收关羽诸葛连弩",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g181_duodao_prompt",
+        "g181_hp1_native_phase_prompt",
+        "g181_bow_slot_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g181_duodao_prompt_before_0026",
+          "g181_hp1_four_cards_phase_prompt",
+          "g181_bow_slot_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选择红桃Q过河拆桥",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g181_dismantle_slot_available",
+        "g181_hand_count_6_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g181_dismantle_slot_selected",
+          "g181_guan_yu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对已选中的关羽使用过河拆桥",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g181_dismantle_slot_selected",
+        "g181_guan_yu_selected"
+      ]
+    },
+    {
+      "label": "只拆关羽装备格红桃5赤兔",
+      "timeout": 14,
+      "settle": 0,
+      "picker_slot": {
+        "area": "equipment",
+        "slot": "minus_one"
+      },
+      "expect": [
+        "g181_native_dismantle_timer",
+        "g181_native_dismantle_hand_present",
+        "g181_native_dismantle_red_hare_slot"
+      ]
+    },
+    {
+      "label": "选择加在手中的方块A诸葛连弩",
+      "timeout": 14,
+      "settle": 0,
+      "unless": [
+        "g181_hand_count_6_phase_prompt"
+      ],
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g181_crossbow_slot_available",
+        "g181_hand_count_5_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g181_crossbow_slot_selected",
+          "g181_hand_count_5_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认装备诸葛连弩",
+      "timeout": 14,
+      "settle": 0,
+      "unless": [
+        "g181_guan_yu_selected"
+      ],
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g181_crossbow_slot_selected",
+        "g181_hand_count_5_phase_prompt"
+      ]
+    },
+    {
+      "label": "第一次对关羽出杀，先选方块8",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.4036458333333333,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g181_slash8_slot_available",
+        "g181_hand_count_four_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g181_slash8_slot_selected",
+          "g181_guan_yu_selected",
+          "g181_hand_count_four_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "对已选关羽提交方块8杀，让他消耗最后的闪",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g181_slash8_slot_selected",
+        "g181_guan_yu_selected",
+        "g181_hand_count_four_phase_prompt"
+      ]
+    },
+    {
+      "label": "第二次选方块7杀",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g181_slash7_slot_available",
+        "g181_hand_count_three_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g181_slash7_slot_selected",
+          "g181_guan_yu_selected",
+          "g181_hand_count_three_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "对已选关羽提交方块7杀",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g181_slash7_slot_selected",
+        "g181_guan_yu_selected",
+        "g181_hand_count_three_phase_prompt"
+      ]
+    },
+    {
+      "label": "第三次选方块6杀",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g181_slash6_slot_available",
+        "g181_hand_count_two_phase_prompt"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g181_slash6_slot_selected",
+          "g181_guan_yu_selected",
+          "g181_hand_count_two_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "对已选关羽提交方块6杀",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g181_slash6_slot_selected",
+        "g181_guan_yu_selected",
+        "g181_hand_count_two_phase_prompt"
+      ]
+    },
+    {
+      "label": "关羽濒死且来牌方块6杀，取消求桃",
+      "timeout": 23,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g181_guan_yu_dying",
+        "g181_hand_count_1_phase_prompt"
+      ],
+      "skip_if": [
+        "g181_mvp_win"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [],
+  "status": "replay_ready"
+}

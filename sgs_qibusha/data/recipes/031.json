@@ -1,0 +1,557 @@
+{
+  "stage": 31,
+  "title": "夷陵之战",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV14tXEBhEsS/?p=1",
+  "locators": {
+    "s31_objective": {
+      "region": [
+        0.033854166666666664,
+        0.06851851851851852,
+        0.16458333333333333,
+        0.14351851851851852
+      ],
+      "template": "ui/stage31/s31_objective.png",
+      "max_distance": 0.08
+    },
+    "s31_self_initial_chained": {
+      "region": [
+        0.9802083333333333,
+        0.7768518518518519,
+        0.99375,
+        0.8055555555555556
+      ],
+      "template": "ui/stage31/s31_self_initial_chained.png",
+      "max_distance": 0.08
+    },
+    "s31_zhao_portrait": {
+      "region": [
+        0.5802083333333333,
+        0.06296296296296296,
+        0.6005208333333333,
+        0.14537037037037037
+      ],
+      "template": "ui/stage31/s31_zhao_portrait.png",
+      "max_distance": 0.097
+    },
+    "s31_zhao_chained": {
+      "region": [
+        0.5916666666666667,
+        0.05277777777777778,
+        0.6927083333333334,
+        0.3055555555555556
+      ],
+      "template": "ui/stage31/s31_zhao_chained.png",
+      "max_distance": 0.093
+    },
+    "s31_liu_3hp": {
+      "region": [
+        0.29322916666666665,
+        0.1935185185185185,
+        0.31145833333333334,
+        0.2777777777777778
+      ],
+      "template": "ui/stage31/s31_liu_3hp.png",
+      "max_distance": 0.073
+    },
+    "s31_liu_chained": {
+      "region": [
+        0.31197916666666664,
+        0.062037037037037036,
+        0.39375,
+        0.29259259259259257
+      ],
+      "template": "ui/stage31/s31_liu_chained.png",
+      "max_distance": 0.097
+    },
+    "s31_left_portrait": {
+      "region": [
+        0.051041666666666666,
+        0.2462962962962963,
+        0.07239583333333334,
+        0.32407407407407407
+      ],
+      "template": "ui/stage31/s31_left_portrait.png",
+      "max_distance": 0.098
+    },
+    "s31_left_empty": {
+      "region": [
+        0.042708333333333334,
+        0.47314814814814815,
+        0.07552083333333333,
+        0.5268518518518519
+      ],
+      "template": "ui/stage31/s31_left_empty.png",
+      "max_distance": 0.086
+    },
+    "s31_left_chained": {
+      "region": [
+        0.0640625,
+        0.24074074074074073,
+        0.153125,
+        0.475
+      ],
+      "template": "ui/stage31/s31_left_chained.png",
+      "max_distance": 0.093
+    },
+    "s31_blade_equipped": {
+      "region": [
+        0.89375,
+        0.887962962962963,
+        0.9833333333333333,
+        0.9194444444444444
+      ],
+      "template": "ui/stage31/s31_blade_equipped.png",
+      "max_distance": 0.09
+    },
+    "s31_rescue_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage31/s31_rescue_cancel.png",
+      "max_distance": 0.09
+    },
+    "s31_discard_zhao": {
+      "region": [
+        0.2526041666666667,
+        0.7138888888888889,
+        0.7473958333333334,
+        0.7490740740740741
+      ],
+      "template": "ui/stage31/s31_discard_zhao.png",
+      "max_distance": 0.095
+    },
+    "s31_lianying": {
+      "region": [
+        0.3854166666666667,
+        0.7138888888888889,
+        0.6145833333333334,
+        0.7490740740740741
+      ],
+      "template": "ui/stage31/s31_lianying.png",
+      "max_distance": 0.095
+    },
+    "s31_liu_dying_prompt": {
+      "region": [
+        0.3307291666666667,
+        0.7138888888888889,
+        0.671875,
+        0.7490740740740741
+      ],
+      "template": "ui/stage31/s31_liu_dying_prompt.png",
+      "max_distance": 0.095
+    },
+    "s31_lianying_1_context": {
+      "region": [
+        0.4296875,
+        0.375,
+        0.5729166666666666,
+        0.6018518518518519
+      ],
+      "template": "ui/stage31/s31_lianying_1_context.png",
+      "max_distance": 0.07
+    },
+    "s31_lianying_2_context": {
+      "region": [
+        0.4296875,
+        0.375,
+        0.5729166666666666,
+        0.6018518518518519
+      ],
+      "template": "ui/stage31/s31_lianying_2_context.png",
+      "max_distance": 0.07
+    },
+    "s31_lianying_3_context": {
+      "region": [
+        0.4296875,
+        0.375,
+        0.5729166666666666,
+        0.6018518518518519
+      ],
+      "template": "ui/stage31/s31_lianying_3_context.png",
+      "max_distance": 0.07
+    },
+    "s31_hand_0": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage31/s31_hand_0.png",
+      "max_distance": 0.053
+    },
+    "s31_hand_1": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage31/s31_hand_1.png",
+      "max_distance": 0.053
+    },
+    "s31_hand_2": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage31/s31_hand_2.png",
+      "max_distance": 0.053
+    },
+    "s31_hand_3": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage31/s31_hand_3.png",
+      "max_distance": 0.053
+    },
+    "s31_self_before_selection": {
+      "region": [
+        0.8536458333333333,
+        0.6842592592592592,
+        0.8682291666666667,
+        0.8111111111111111
+      ],
+      "template": "ui/stage31/s31_self_before_selection.png",
+      "max_distance": 0.092
+    },
+    "s31_fire_h2_ready": {
+      "hand_template": "ui/stage31/s31_fire_h2_label.png",
+      "hand_state": "ready"
+    },
+    "s31_fire_h2_raised": {
+      "hand_template": "ui/stage31/s31_fire_h2_label.png",
+      "hand_state": "raised"
+    },
+    "s31_peach_dq_ready": {
+      "hand_template": "ui/stage31/s31_peach_dq_label.png",
+      "hand_state": "ready"
+    },
+    "s31_peach_dq_raised": {
+      "hand_template": "ui/stage31/s31_peach_dq_label.png",
+      "hand_state": "raised"
+    },
+    "s31_draw_h7_ready": {
+      "hand_template": "ui/stage31/s31_draw_h7_label.png",
+      "hand_state": "ready"
+    },
+    "s31_draw_h7_raised": {
+      "hand_template": "ui/stage31/s31_draw_h7_label.png",
+      "hand_state": "raised"
+    },
+    "s31_chain_sq_ready": {
+      "hand_template": "ui/stage31/s31_chain_sq_label.png",
+      "hand_state": "ready"
+    },
+    "s31_chain_sq_raised": {
+      "hand_template": "ui/stage31/s31_chain_sq_label.png",
+      "hand_state": "raised"
+    },
+    "s31_zhao_selected": {
+      "region": [
+        0.5661458333333333,
+        0.125,
+        0.58125,
+        0.2074074074074074
+      ],
+      "selected_glow": 0.08
+    },
+    "s31_left_selected": {
+      "region": [
+        0.035416666666666666,
+        0.31296296296296294,
+        0.0515625,
+        0.4074074074074074
+      ],
+      "selected_glow": 0.08
+    },
+    "s31_self_selected": {
+      "region": [
+        0.8505208333333333,
+        0.7685185185185185,
+        0.8661458333333333,
+        0.850925925925926
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "第31关 · 选择黑桃J铁索连环",
+      "tap": "card_chain_spade_j_ready",
+      "expect": [
+        "s31_objective",
+        "battle_idle",
+        "card_chain_spade_j_ready",
+        "s31_hand_3",
+        "s31_self_initial_chained"
+      ],
+      "settle": 0.08,
+      "timeout": 24
+    },
+    {
+      "label": "第31关 · 铁索连环先指定右上界赵云",
+      "expect": [
+        "s31_objective",
+        "battle_disabled_confirm",
+        "card_chain_spade_j_raised",
+        "s31_zhao_portrait"
+      ],
+      "settle": 0.08,
+      "timeout": 12,
+      "seat": "northeast"
+    },
+    {
+      "label": "第31关 · 铁索连环再指定右下陆逊本人",
+      "expect": [
+        "s31_objective",
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "s31_zhao_selected",
+        "s31_self_initial_chained",
+        "s31_self_before_selection"
+      ],
+      "settle": 0.08,
+      "timeout": 12,
+      "seat": "self"
+    },
+    {
+      "label": "第31关 · 确认界赵云和陆逊同时选中",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s31_objective",
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "s31_zhao_selected",
+        "s31_self_selected"
+      ],
+      "settle": 1,
+      "timeout": 12
+    },
+    {
+      "label": "第31关 · 拖红桃2火攻到右上界赵云",
+      "expect": [
+        "s31_objective",
+        "battle_idle",
+        "s31_fire_h2_ready",
+        "s31_hand_2",
+        "s31_zhao_chained"
+      ],
+      "settle": 0.1,
+      "timeout": 12,
+      "swipe": {
+        "start": [
+          0.10885416666666667,
+          0.8731481481481481
+        ],
+        "end": [
+          0.6432291666666666,
+          0.1574074074074074
+        ],
+        "milliseconds": 260
+      }
+    },
+    {
+      "label": "第31关 · 界赵云展示方块2闪时选方块Q桃",
+      "tap": "s31_peach_dq_ready",
+      "expect": [
+        "s31_objective",
+        "battle_disabled_confirm",
+        "s31_peach_dq_ready",
+        "s31_discard_zhao",
+        "s31_hand_1"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第31关 · 确认弃置方块Q桃触发火攻",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s31_objective",
+        "battle_active_confirm",
+        "s31_peach_dq_raised",
+        "s31_discard_zhao"
+      ],
+      "settle": 0.98,
+      "timeout": 12
+    },
+    {
+      "label": "第31关 · 火攻弃桃后确认连营，补红桃7无中生有",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s31_objective",
+        "battle_active_confirm",
+        "s31_lianying",
+        "s31_hand_0",
+        "s31_lianying_1_context"
+      ],
+      "settle": 1.5,
+      "timeout": 20
+    },
+    {
+      "label": "第31关 · 神刘备剩三点体力时选择红桃7无中生有",
+      "tap": "s31_draw_h7_ready",
+      "expect": [
+        "s31_objective",
+        "battle_idle",
+        "s31_draw_h7_ready",
+        "s31_hand_1",
+        "s31_liu_3hp"
+      ],
+      "settle": 0.08,
+      "timeout": 30
+    },
+    {
+      "label": "第31关 · 确认使用无中生有",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s31_objective",
+        "battle_active_confirm",
+        "s31_draw_h7_raised"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第31关 · 无中生有后确认连营",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s31_objective",
+        "battle_active_confirm",
+        "s31_lianying",
+        "s31_hand_0",
+        "s31_lianying_2_context"
+      ],
+      "settle": 1.1,
+      "timeout": 20
+    },
+    {
+      "label": "第31关 · 选择黑桃A古锭刀",
+      "tap": "card_ancient_blade_spade_a_ready",
+      "expect": [
+        "s31_objective",
+        "battle_idle",
+        "card_ancient_blade_spade_a_ready",
+        "s31_hand_3",
+        "s31_chain_sq_ready",
+        "card_slash_fire_heart_4_ready"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第31关 · 确认装备黑桃A古锭刀",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s31_objective",
+        "battle_active_confirm",
+        "card_ancient_blade_spade_a_raised"
+      ],
+      "settle": 0.95,
+      "timeout": 12
+    },
+    {
+      "label": "第31关 · 选择黑桃Q铁索连环",
+      "tap": "s31_chain_sq_ready",
+      "expect": [
+        "s31_objective",
+        "battle_idle",
+        "s31_chain_sq_ready",
+        "s31_hand_2",
+        "s31_blade_equipped",
+        "card_slash_fire_heart_4_ready"
+      ],
+      "settle": 0.08,
+      "timeout": 12
+    },
+    {
+      "label": "第31关 · 铁索连环仅指定最左关兴张苞",
+      "expect": [
+        "s31_objective",
+        "battle_disabled_confirm",
+        "s31_chain_sq_raised",
+        "s31_left_portrait"
+      ],
+      "settle": 0.08,
+      "timeout": 12,
+      "seat": "left"
+    },
+    {
+      "label": "第31关 · 确认只选关兴张苞",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s31_objective",
+        "battle_active_confirm",
+        "s31_chain_sq_raised",
+        "s31_left_selected"
+      ],
+      "settle": 1.1,
+      "timeout": 12
+    },
+    {
+      "label": "第31关 · 拖红桃4火杀到左侧关兴张苞",
+      "expect": [
+        "s31_objective",
+        "battle_idle",
+        "card_slash_fire_heart_4_ready",
+        "s31_hand_1",
+        "s31_left_empty",
+        "s31_left_chained",
+        "s31_liu_chained",
+        "s31_blade_equipped"
+      ],
+      "settle": 0.1,
+      "timeout": 12,
+      "swipe": {
+        "start": [
+          0.10885416666666667,
+          0.8740740740740741
+        ],
+        "end": [
+          0.109375,
+          0.3675925925925926
+        ],
+        "milliseconds": 260
+      }
+    },
+    {
+      "label": "第31关 · 火杀后确认连营，补红桃2闪",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s31_objective",
+        "battle_active_confirm",
+        "s31_lianying",
+        "s31_hand_0",
+        "s31_lianying_3_context"
+      ],
+      "settle": 1.25,
+      "timeout": 20
+    },
+    {
+      "label": "第31关 · 神刘备求一个桃时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s31_objective",
+        "battle_disabled_confirm",
+        "s31_liu_dying_prompt",
+        "s31_rescue_cancel"
+      ],
+      "settle": 0.83,
+      "timeout": 30
+    }
+  ],
+  "table_size": 5
+}

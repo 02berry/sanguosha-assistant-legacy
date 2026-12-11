@@ -1,0 +1,488 @@
+{
+  "stage": 334,
+  "title": "屯田积粮",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=134",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g334_bagua_prompt": {
+      "region": [
+        0.22291666666666668,
+        0.7138888888888889,
+        0.7505208333333333,
+        0.7342592592592593
+      ],
+      "template": "ui/stage334/bagua_prompt.png",
+      "max_distance": 0.085
+    },
+    "g334_bagua_prompt_step2_0231": {
+      "region": [
+        0.2265625,
+        0.7175925925925926,
+        0.7447916666666666,
+        0.7444444444444445
+      ],
+      "template": "ui/stage334/g334_bagua_prompt_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g334_diamond_6_slash_shifted": {
+      "region": [
+        0.4192708333333333,
+        0.3962962962962963,
+        0.49270833333333336,
+        0.45555555555555555
+      ],
+      "template": "ui/stage334/diamond_6_slash_shifted.png",
+      "max_distance": 0.09
+    },
+    "g334_diamond_q_peach_auto": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1546875,
+        0.8083333333333333
+      ],
+      "template": "ui/stage334/diamond_q_peach_auto.png",
+      "max_distance": 0.106
+    },
+    "g334_dodge_prompt": {
+      "region": [
+        0.34322916666666664,
+        0.7138888888888889,
+        0.6510416666666666,
+        0.7342592592592593
+      ],
+      "template": "ui/stage334/dodge_prompt.png",
+      "max_distance": 0.085
+    },
+    "g334_enemy_rescue_prompt": {
+      "region": [
+        0.3625,
+        0.7138888888888889,
+        0.640625,
+        0.7342592592592593
+      ],
+      "template": "ui/stage334/enemy_rescue_prompt.png",
+      "max_distance": 0.085
+    },
+    "g334_fire_on_table": {
+      "region": [
+        0.45729166666666665,
+        0.39814814814814814,
+        0.5380208333333333,
+        0.45555555555555555
+      ],
+      "template": "ui/stage334/fire_on_table.png",
+      "max_distance": 0.09
+    },
+    "g334_fire_raised": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1546875,
+        0.8083333333333333
+      ],
+      "template": "ui/stage334/fire_raised.png",
+      "max_distance": 0.106
+    },
+    "g334_fire_ready": {
+      "region": [
+        0.0765625,
+        0.7675925925925926,
+        0.1546875,
+        0.8268518518518518
+      ],
+      "template": "ui/stage334/fire_ready.png",
+      "max_distance": 0.106
+    },
+    "g334_heart_3_on_table": {
+      "region": [
+        0.5,
+        0.3962962962962963,
+        0.5807291666666666,
+        0.4527777777777778
+      ],
+      "template": "ui/stage334/heart_3_on_table.png",
+      "max_distance": 0.09
+    },
+    "g334_heart_3_peach_auto": {
+      "region": [
+        0.0765625,
+        0.7490740740740741,
+        0.1546875,
+        0.8083333333333333
+      ],
+      "template": "ui/stage334/heart_3_peach_auto.png",
+      "max_distance": 0.106
+    },
+    "g334_heart_4_in_hand": {
+      "region": [
+        0.175,
+        0.7675925925925926,
+        0.253125,
+        0.8268518518518518
+      ],
+      "template": "ui/stage334/heart_4_in_hand.png",
+      "max_distance": 0.106
+    },
+    "g334_self_rescue_prompt": {
+      "region": [
+        0.3546875,
+        0.7138888888888889,
+        0.6463541666666667,
+        0.7342592592592593
+      ],
+      "template": "ui/stage334/self_rescue_prompt.png",
+      "max_distance": 0.085
+    },
+    "g334_tuntian_prompt": {
+      "region": [
+        0.42239583333333336,
+        0.7138888888888889,
+        0.5744791666666667,
+        0.7342592592592593
+      ],
+      "template": "ui/stage334/tuntian_prompt.png",
+      "max_distance": 0.085
+    },
+    "g334_victory_mvp": {
+      "region": [
+        0.5276041666666667,
+        0.20092592592592592,
+        0.896875,
+        0.36944444444444446
+      ],
+      "template": "ui/stage334/victory_mvp.png",
+      "max_distance": 0.09
+    },
+    "g334_wine_on_table": {
+      "region": [
+        0.45729166666666665,
+        0.4009259259259259,
+        0.5380208333333333,
+        0.4583333333333333
+      ],
+      "template": "ui/stage334/wine_on_table.png",
+      "max_distance": 0.09
+    },
+    "g334_wine_on_table_static": {
+      "region": [
+        0.45729166666666665,
+        0.39814814814814814,
+        0.5380208333333333,
+        0.4583333333333333
+      ],
+      "template": "ui/stage334/wine_on_table_static.png",
+      "max_distance": 0.09
+    },
+    "g334_wine_raised": {
+      "region": [
+        0.2734375,
+        0.7490740740740741,
+        0.3515625,
+        0.8083333333333333
+      ],
+      "template": "ui/stage334/wine_raised.png",
+      "max_distance": 0.106
+    },
+    "g334_wine_ready": {
+      "region": [
+        0.2734375,
+        0.7675925925925926,
+        0.3515625,
+        0.8268518518518518
+      ],
+      "template": "ui/stage334/wine_ready.png",
+      "max_distance": 0.106
+    },
+    "g334_xu_huang_diamond_6_slash": {
+      "region": [
+        0.4588541666666667,
+        0.3962962962962963,
+        0.5348958333333333,
+        0.4583333333333333
+      ],
+      "template": "ui/stage334/xu_huang_diamond_6_slash.png",
+      "max_distance": 0.09
+    },
+    "g334_xu_huang_diamond_7_slash": {
+      "region": [
+        0.45729166666666665,
+        0.39351851851851855,
+        0.5364583333333334,
+        0.45555555555555555
+      ],
+      "template": "ui/stage334/xu_huang_diamond_7_slash.png",
+      "max_distance": 0.09
+    },
+    "g334_xu_huang_diamond_8_slash": {
+      "region": [
+        0.45729166666666665,
+        0.39351851851851855,
+        0.5364583333333334,
+        0.45555555555555555
+      ],
+      "template": "ui/stage334/xu_huang_diamond_8_slash.png",
+      "max_distance": 0.09
+    },
+    "g334_xu_huang_selected": {
+      "region": [
+        0.4265625,
+        0.15648148148148147,
+        0.44583333333333336,
+        0.3388888888888889
+      ],
+      "selected_glow": 0.032
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "徐晃方块6杀触发第一次八卦阵，取消八卦阵",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g334_bagua_prompt",
+        "g334_xu_huang_diamond_6_slash",
+        "guide_cancel"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g334_bagua_prompt_step2_0231",
+          "g334_xu_huang_diamond_6_slash",
+          "guide_cancel"
+        ]
+      ]
+    },
+    {
+      "label": "同一张方块6杀的出闪询问，取消出闪",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g334_dodge_prompt",
+        "g334_xu_huang_diamond_6_slash",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "界邓艾濒死，方块Q桃已经自动抬起，确认自救",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g334_self_rescue_prompt",
+        "g334_diamond_q_peach_auto",
+        "g334_xu_huang_diamond_6_slash",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "首张桃用出后询问屯田，确认第一次屯田",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g334_tuntian_prompt",
+        "g334_diamond_6_slash_shifted",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "徐晃方块7杀在场，确认第二次八卦阵",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g334_bagua_prompt",
+        "g334_xu_huang_diamond_7_slash",
+        "g334_heart_4_in_hand",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "徐晃方块8杀触发第三次八卦阵，取消判定",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g334_bagua_prompt",
+        "g334_xu_huang_diamond_8_slash",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "同一张方块8杀的出闪询问，取消出闪",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g334_dodge_prompt",
+        "g334_xu_huang_diamond_8_slash",
+        "guide_cancel"
+      ]
+    },
+    {
+      "label": "界邓艾再次濒死，红桃3桃已经自动抬起，确认自救",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g334_self_rescue_prompt",
+        "g334_heart_3_peach_auto",
+        "g334_xu_huang_diamond_8_slash",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "红桃3桃在桌面后确认第二次屯田",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g334_tuntian_prompt",
+        "g334_heart_3_on_table",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "兵粮寸断判定结束并进入出牌阶段，选第三槽方块9酒",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g334_wine_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g334_wine_ready"
+      ]
+    },
+    {
+      "label": "确认使用已经抬起的方块9酒",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g334_wine_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "酒在桌上，选第一槽红桃4火杀",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": "g334_fire_ready",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g334_wine_on_table",
+        "g334_fire_ready"
+      ]
+    },
+    {
+      "label": "正上徐晃的边框已经自动亮起，确认红桃4火杀",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g334_fire_raised",
+        "g334_xu_huang_selected",
+        "g334_wine_on_table_static",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "徐晃濒死求桃，手里仍有红桃6桃，点击取消",
+      "timeout": 24,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g334_enemy_rescue_prompt",
+        "g334_fire_on_table",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        "g334_victory_mvp"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

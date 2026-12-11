@@ -1,0 +1,199 @@
+{
+  "stage": 164,
+  "source": "https://www.bilibili.com/video/BV193XTBkEmb/?p=4",
+  "stage_name": "江表三虎",
+  "difficulty": "困难",
+  "objective": "一回合内击杀主公",
+  "player": "韩当",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "保留装备区♥5麒麟弓，发动解烦指定自己。等摸到♦A诸葛连弩、♦7杀、♦2闪。",
+      "source_seconds": [
+        1,
+        8
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "解烦",
+          "evidence": "发动解烦指定自己"
+        },
+        {
+          "op": "select_target",
+          "value": "自己",
+          "evidence": "指定自己"
+        },
+        {
+          "op": "wait",
+          "value": "等摸到♦A诸葛连弩、♦7杀、♦2闪",
+          "evidence": "等摸到♦A诸葛连弩、♦7杀、♦2闪"
+        }
+      ],
+      "postcondition": "保留装备区♥5麒麟弓。等摸到♦A诸葛连弩、♦7杀、♦2闪"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "发动弓骑，选已装备的♥5麒麟弓作为弃牌并确认。随后指定装备区有三张牌的左上主公孙策，弃其♠2藤甲。",
+      "source_seconds": [
+        8,
+        14
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "弓骑",
+          "evidence": "发动弓骑"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♥5麒麟弓"
+            ],
+            "instruction": "选已装备的♥5麒麟弓作为弃牌"
+          },
+          "evidence": "选已装备的♥5麒麟弓作为弃牌"
+        },
+        {
+          "op": "confirm",
+          "value": "并确认",
+          "evidence": "选已装备的♥5麒麟弓作为弃牌并确认"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "zone": "装备区",
+            "instruction": "指定装备区有三张牌的左上主公孙策"
+          },
+          "evidence": "随后指定装备区有三张牌的左上主公孙策"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃其♠2藤甲",
+            "cards": [
+              "♠2藤甲"
+            ]
+          },
+          "evidence": "弃其♠2藤甲"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♦6杀打最左程普，取消求桃。等程普阵亡后获得♦A朱雀羽扇、♣2杀、♣3杀。",
+      "source_seconds": [
+        14,
+        24
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打最左程普",
+            "target": "最左程普"
+          },
+          "evidence": "用♦6杀打最左程普"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等程普阵亡后获得♦A朱雀羽扇、♣2杀、♣3杀",
+          "evidence": "等程普阵亡后获得♦A朱雀羽扇、♣2杀、♣3杀"
+        }
+      ],
+      "postcondition": "等程普阵亡后获得♦A朱雀羽扇、♣2杀、♣3杀"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "装备♦A诸葛连弩。用♦7杀打最右黄盖，取消其求桃并等阵亡奖励♦8杀、♠4雷杀、♦9杀。",
+      "source_seconds": [
+        24,
+        36
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♦A诸葛连弩"
+          },
+          "evidence": "装备♦A诸葛连弩"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀打最右黄盖",
+            "target": "最右黄盖"
+          },
+          "evidence": "用♦7杀打最右黄盖"
+        },
+        {
+          "op": "cancel",
+          "value": "取消其求桃并等阵亡奖励♦8杀、♠4雷杀、♦9杀",
+          "evidence": "取消其求桃并等阵亡奖励♦8杀、♠4雷杀、♦9杀"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用诸葛连弩连续指定孙策，出牌顺序为♦8杀、♣3杀、♣2杀、♠4雷杀、♦9杀。若激昂摸牌则等待，孙策濒死时取消求桃，等待通关。",
+      "source_seconds": [
+        36,
+        51
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "诸葛连弩",
+            "intent": "用",
+            "instruction": "用诸葛连弩连续指定孙策",
+            "target": "孙策"
+          },
+          "evidence": "用诸葛连弩连续指定孙策"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "孙策濒死时取消求桃",
+          "when": "孙策濒死"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关",
+      "unresolved": [
+        {
+          "source_text": "出牌顺序为♦8杀、♣3杀、♣2杀、♠4雷杀、♦9杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "若激昂摸牌则等待",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

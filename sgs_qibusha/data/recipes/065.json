@@ -1,0 +1,258 @@
+{
+  "stage": 65,
+  "title": "仲氏皇帝",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1jdXpBZEms/?p=5",
+  "locators": {
+    "g65_duel_spade_ready": {
+      "hand_template": "ui/stage65/g65_duel_spade.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g65_slash_ten_ready": {
+      "hand_template": "ui/stage65/g65_slash_ten.png",
+      "hand_state": "ready",
+      "rank_distance": 0.05,
+      "face_distance": 0.065
+    },
+    "g65_zhangfei": {
+      "region": [
+        0.29375,
+        0.05,
+        0.31197916666666664,
+        0.1425925925925926
+      ],
+      "template": "ui/stage65/g65_zhangfei_native_0026.png",
+      "max_distance": 0.09
+    },
+    "g65_first_enemy_hand": {
+      "region": [
+        0.26979166666666665,
+        0.30185185185185187,
+        0.29010416666666666,
+        0.3472222222222222
+      ],
+      "template": "ui/stage65/g65_first_enemy_hand.png",
+      "max_distance": 0.12
+    },
+    "g65_second_enemy_hand": {
+      "region": [
+        0.26927083333333335,
+        0.30277777777777776,
+        0.28958333333333336,
+        0.34814814814814815
+      ],
+      "template": "ui/stage65/g65_second_enemy_hand.png",
+      "max_distance": 0.12
+    },
+    "g65_opening_prompt": {
+      "region": [
+        0.3697916666666667,
+        0.7166666666666667,
+        0.578125,
+        0.7342592592592593
+      ],
+      "template": "ui/stage65/g65_opening_prompt.png",
+      "max_distance": 0.067
+    },
+    "g65_enemy_dying": {
+      "region": [
+        0.40625,
+        0.712037037037037,
+        0.5807291666666666,
+        0.737037037037037
+      ],
+      "template": "ui/stage65/g65_enemy_dying.png",
+      "max_distance": 0.071
+    },
+    "g65_enemy_dead": {
+      "region": [
+        0.29010416666666666,
+        0.041666666666666664,
+        0.38645833333333335,
+        0.3194444444444444
+      ],
+      "template": "ui/stage65/g65_enemy_dead.png",
+      "max_distance": 0.16
+    },
+    "g65_club_duel_find": {
+      "region": [
+        0.17239583333333333,
+        0.7620370370370371,
+        0.24895833333333334,
+        0.8388888888888889
+      ],
+      "template": "ui/stage65/g65_club_duel_find_slot_native_0026.png",
+      "max_distance": 0.08
+    },
+    "g65_spade_duel_find": {
+      "hand_template": "ui/stage65/g65_spade_duel_find_native_0026.png",
+      "hand_state": "ready",
+      "rank_distance": 0.036,
+      "face_distance": 0.065
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "张飞第一杀转向袁术，无闪时取消",
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g65_opening_prompt",
+        "g65_first_enemy_hand"
+      ],
+      "settle": 0.2,
+      "timeout": 30,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "guide_cancel",
+          "g65_opening_prompt",
+          "g65_second_enemy_hand"
+        ],
+        [
+          "battle_idle",
+          "card_duel_club_a_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "张飞第二杀转向袁术，无闪时取消",
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g65_opening_prompt",
+        "g65_second_enemy_hand"
+      ],
+      "settle": 0.2,
+      "timeout": 30,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "card_duel_club_a_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "将梅花A决斗拖给左上张飞",
+      "expect": [
+        "battle_idle",
+        "card_duel_club_a_ready",
+        "g65_zhangfei",
+        "g65_club_duel_find"
+      ],
+      "settle": 0.35,
+      "timeout": 14,
+      "swipe": {
+        "start": "g65_club_duel_find",
+        "end": [
+          0.3609375,
+          0.15925925925925927
+        ],
+        "milliseconds": 460
+      }
+    },
+    {
+      "label": "将黑桃A决斗拖给左上张飞",
+      "expect": [
+        "battle_idle",
+        "g65_duel_spade_ready",
+        "g65_spade_duel_find"
+      ],
+      "settle": 0.35,
+      "timeout": 14,
+      "swipe": {
+        "start": "g65_spade_duel_find",
+        "end": [
+          0.3609375,
+          0.15925925925925927
+        ],
+        "milliseconds": 460
+      }
+    },
+    {
+      "label": "将第一槽方块A决斗拖给左上张飞",
+      "expect": [
+        "battle_idle",
+        "card_duel_diamond_a_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 14,
+      "swipe": {
+        "start": [
+          0.10989583333333333,
+          0.875
+        ],
+        "end": [
+          0.3609375,
+          0.15925925925925927
+        ],
+        "milliseconds": 460
+      }
+    },
+    {
+      "label": "将第一槽方块10杀拖给左上张飞",
+      "expect": [
+        "battle_idle",
+        "g65_slash_ten_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 14,
+      "swipe": {
+        "start": [
+          0.10989583333333333,
+          0.875
+        ],
+        "end": [
+          0.3609375,
+          0.15925925925925927
+        ],
+        "milliseconds": 460
+      }
+    },
+    {
+      "label": "张飞濒死且空手，无桃时取消；已阵亡则跳过",
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g65_enemy_dying"
+      ],
+      "settle": 0.2,
+      "timeout": 14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "g65_enemy_dead"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [
+    "g65_duel_spade_ready",
+    "g65_slash_ten_ready"
+  ]
+}

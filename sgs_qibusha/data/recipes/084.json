@@ -1,0 +1,963 @@
+{
+  "stage": 84,
+  "title": "铁索连舟",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1beXsBDEtr/?p=4",
+  "locators": {
+    "g84_barbarian_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage84/g84_barbarian_raised.png",
+      "max_distance": 0.067
+    },
+    "g84_barbarian_ready": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage84/g84_barbarian_ready.png",
+      "max_distance": 0.067
+    },
+    "g84_caocao_chain": {
+      "region": [
+        0.4427083333333333,
+        0.11944444444444445,
+        0.5661458333333333,
+        0.15648148148148147
+      ],
+      "template": "ui/stage84/g84_caocao_chain.png",
+      "max_distance": 0.112
+    },
+    "g84_caocao_chain_native_0231": {
+      "region": [
+        0.43020833333333336,
+        0.13425925925925927,
+        0.5640625,
+        0.1787037037037037
+      ],
+      "template": "ui/stage84/g84_caocao_chain_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g84_caocao_defeated": {
+      "region": [
+        0.4640625,
+        0.06388888888888888,
+        0.5359375,
+        0.2712962962962963
+      ],
+      "template": "ui/stage84/g84_caocao_defeated.png",
+      "max_distance": 0.092
+    },
+    "g84_caocao_dying": {
+      "region": [
+        0.4817708333333333,
+        0.10185185185185185,
+        0.5182291666666666,
+        0.22407407407407406
+      ],
+      "template": "ui/stage84/g84_caocao_dying.png",
+      "max_distance": 0.077
+    },
+    "g84_caocao_selected": {
+      "region": [
+        0.43020833333333336,
+        0.0787037037037037,
+        0.4421875,
+        0.2833333333333333
+      ],
+      "selected_glow": 0.072
+    },
+    "g84_chain_recast_button": {
+      "region": [
+        0.22604166666666667,
+        0.6185185185185185,
+        0.32760416666666664,
+        0.6962962962962963
+      ],
+      "template": "ui/stage84/official_c54c526804e6d8bed67bf196.png",
+      "max_distance": 0.087,
+      "reference_capture": {
+        "run": "20261202_225726_c2eab3",
+        "frame": "04_chain_confirm.png"
+      }
+    },
+    "g84_club_duel_on_table": {
+      "region": [
+        0.45364583333333336,
+        0.40185185185185185,
+        0.5322916666666667,
+        0.4898148148148148
+      ],
+      "template": "ui/stage84/official_33d8174b8a50224323319384.png",
+      "max_distance": 0.085,
+      "reference_capture": {
+        "run": "20261202_225726_c2eab3",
+        "frame": "18_decline_caocao_dying.png"
+      }
+    },
+    "g84_club_duel_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.25052083333333336,
+        0.8240740740740741
+      ],
+      "template": "ui/stage84/g84_club_duel_raised.png",
+      "max_distance": 0.067
+    },
+    "g84_club_duel_ready": {
+      "region": [
+        0.17291666666666666,
+        0.762962962962963,
+        0.25052083333333336,
+        0.8388888888888889
+      ],
+      "template": "ui/stage84/official_28e31b732ee59141e5738325.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_225726_c2eab3",
+        "frame": "16_duel_second_ready.png"
+      }
+    },
+    "g84_diamond_duel_native_title": {
+      "region": [
+        0.4578125,
+        0.39814814814814814,
+        0.540625,
+        0.4888888888888889
+      ],
+      "template": "ui/stage84/official_67b165157eafa13dda2e8f61.png",
+      "max_distance": 0.078,
+      "reference_capture": {
+        "run": "20261202_225726_c2eab3",
+        "frame": "12_take_duel_damage.png"
+      }
+    },
+    "g84_diamond_duel_on_table": {
+      "region": [
+        0.41822916666666665,
+        0.4009259259259259,
+        0.4895833333333333,
+        0.48703703703703705
+      ],
+      "template": "ui/stage84/g84_diamond_duel_on_table.png",
+      "max_distance": 0.085
+    },
+    "g84_diamond_duel_on_table_title": {
+      "region": [
+        0.41822916666666665,
+        0.4009259259259259,
+        0.4895833333333333,
+        0.48703703703703705
+      ],
+      "template": "ui/stage84/g84_diamond_duel_on_table_title.png",
+      "max_distance": 0.085
+    },
+    "g84_diamond_duel_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage84/official_a7ac550dea83bd12b89cf761.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_225726_c2eab3",
+        "frame": "10_duel_first_target.png"
+      }
+    },
+    "g84_diamond_duel_ready": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage84/official_1bf2cc11787e678ff0c0eccc.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_225726_c2eab3",
+        "frame": "09_duel_first_ready.png"
+      }
+    },
+    "g84_duel_cancel_prompt": {
+      "region": [
+        0.35260416666666666,
+        0.7101851851851851,
+        0.6354166666666666,
+        0.7314814814814815
+      ],
+      "template": "ui/stage84/g84_duel_cancel_prompt.png",
+      "max_distance": 0.073
+    },
+    "g84_heart_fire_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7481481481481481,
+        0.15208333333333332,
+        0.8240740740740741
+      ],
+      "template": "ui/stage84/official_fcb7369a0767195c1dc7128e.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_225726_c2eab3",
+        "frame": "06_fire_target.png"
+      }
+    },
+    "g84_heart_fire_ready": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage84/g84_heart_fire_ready.png",
+      "max_distance": 0.067
+    },
+    "g84_huanggai_chain": {
+      "region": [
+        0.8682291666666667,
+        0.33055555555555555,
+        0.9984375,
+        0.3731481481481482
+      ],
+      "template": "ui/stage84/g84_huanggai_chain.png",
+      "max_distance": 0.125
+    },
+    "g84_huanggai_chain_native_0231": {
+      "region": [
+        0.8604166666666667,
+        0.31666666666666665,
+        0.9932291666666667,
+        0.36203703703703705
+      ],
+      "template": "ui/stage84/official_fa408fccabdc280ebb18b705.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261202_225726_c2eab3",
+        "frame": "05_fire_ready.png"
+      }
+    },
+    "g84_huanggai_defeated": {
+      "region": [
+        0.8963541666666667,
+        0.24722222222222223,
+        0.9838541666666667,
+        0.4861111111111111
+      ],
+      "template": "ui/stage84/g84_huanggai_defeated.png",
+      "max_distance": 0.085
+    },
+    "g84_huanggai_dying": {
+      "region": [
+        0.9130208333333333,
+        0.3101851851851852,
+        0.9567708333333333,
+        0.45185185185185184
+      ],
+      "template": "ui/stage84/g84_huanggai_dying.png",
+      "max_distance": 0.082
+    },
+    "g84_huanggai_selected": {
+      "region": [
+        0.8645833333333334,
+        0.512962962962963,
+        0.9947916666666666,
+        0.5472222222222223
+      ],
+      "selected_glow": 0.055
+    },
+    "g84_huanggai_vine_empty": {
+      "region": [
+        0.8645833333333334,
+        0.4601851851851852,
+        0.9557291666666666,
+        0.5212962962962963
+      ],
+      "template": "ui/stage84/g84_huanggai_vine_empty.png",
+      "max_distance": 0.095
+    },
+    "g84_huanggai_vine_empty_live0614": {
+      "region": [
+        0.8619791666666666,
+        0.42592592592592593,
+        0.9869791666666666,
+        0.5231481481481481
+      ],
+      "template": "ui/stage84/official_41e7fb4fe327e13a2edbd2d3.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261202_225726_c2eab3",
+        "frame": "06_fire_target.png"
+      }
+    },
+    "g84_lianhuan_active": {
+      "region": [
+        0.7760416666666666,
+        0.8592592592592593,
+        0.8416666666666667,
+        0.9157407407407407
+      ],
+      "template": "ui/stage84/official_9fac84894e53e6e9eaa1cd84.png",
+      "max_distance": 0.084,
+      "reference_capture": {
+        "run": "20261202_225726_c2eab3",
+        "frame": "01_chain_ready.png"
+      }
+    },
+    "g84_lianhuan_button": {
+      "region": [
+        0.7760416666666666,
+        0.8592592592592593,
+        0.8416666666666667,
+        0.9157407407407407
+      ],
+      "template": "ui/stage84/g84_lianhuan_button.png",
+      "max_distance": 0.093
+    },
+    "g84_nirvana_cyan": {
+      "region": [
+        0.46041666666666664,
+        0.7157407407407408,
+        0.49583333333333335,
+        0.7481481481481481
+      ],
+      "cyan_text": 0.09
+    },
+    "g84_nirvana_orange_confirm": {
+      "region": [
+        0.5140625,
+        0.6388888888888888,
+        0.5322916666666667,
+        0.674074074074074
+      ],
+      "template": "ui/stage84/official_10ba7cf23f64497dbde614f2.png",
+      "max_distance": 0.079,
+      "reference_capture": {
+        "run": "20261202_225726_c2eab3",
+        "frame": "13_confirm_nirvana.png"
+      }
+    },
+    "g84_nirvana_prompt": {
+      "region": [
+        0.41354166666666664,
+        0.7111111111111111,
+        0.6130208333333333,
+        0.7305555555555555
+      ],
+      "template": "ui/stage84/g84_nirvana_prompt.png",
+      "max_distance": 0.074
+    },
+    "g84_reborn_duel": {
+      "region": [
+        0.2708333333333333,
+        0.762962962962963,
+        0.3484375,
+        0.8388888888888889
+      ],
+      "template": "ui/stage84/g84_reborn_duel.png",
+      "max_distance": 0.067
+    },
+    "g84_reborn_wine": {
+      "region": [
+        0.17291666666666666,
+        0.762962962962963,
+        0.25052083333333336,
+        0.8388888888888889
+      ],
+      "template": "ui/stage84/g84_reborn_wine.png",
+      "max_distance": 0.067
+    },
+    "g84_returned_heart_fire_slash": {
+      "region": [
+        0.5,
+        0.4,
+        0.5776041666666667,
+        0.4787037037037037
+      ],
+      "template": "ui/stage84/g84_returned_heart_fire_slash.png",
+      "max_distance": 0.083
+    },
+    "g84_returned_heart_fire_slash_title": {
+      "region": [
+        0.5,
+        0.4,
+        0.5776041666666667,
+        0.4787037037037037
+      ],
+      "template": "ui/stage84/g84_returned_heart_fire_slash_title.png",
+      "max_distance": 0.083
+    },
+    "g84_reward_diamond_peach": {
+      "region": [
+        0.2708333333333333,
+        0.762962962962963,
+        0.3484375,
+        0.8388888888888889
+      ],
+      "template": "ui/stage84/official_e43c438544b4de9953d2299e.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_225726_c2eab3",
+        "frame": "11_duel_first_confirm.png"
+      }
+    },
+    "g84_slot_1_of_1_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g84_slot_1_of_2_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2
+      }
+    },
+    "g84_slot_1_of_3_raised": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3
+      }
+    },
+    "g84_slot_2_of_2_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g84_supply_as_chain": {
+      "region": [
+        0.07395833333333333,
+        0.75,
+        0.14895833333333333,
+        0.862037037037037
+      ],
+      "template": "ui/stage84/official_f768b21d1336092c1e455260.png",
+      "max_distance": 0.096,
+      "reference_capture": {
+        "run": "20261202_225726_c2eab3",
+        "frame": "04_chain_confirm.png"
+      }
+    },
+    "g84_supply_ready": {
+      "region": [
+        0.07447916666666667,
+        0.762962962962963,
+        0.15208333333333332,
+        0.8388888888888889
+      ],
+      "template": "ui/stage84/official_cb3a7c7abe8a51335addeb99.png",
+      "max_distance": 0.067,
+      "reference_capture": {
+        "run": "20261202_225726_c2eab3",
+        "frame": "01_chain_ready.png"
+      }
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage84/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261202_225726_c2eab3",
+        "frame": "18_decline_caocao_dying.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "发动庞统连环",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.8057291666666667,
+        0.8685185185185185
+      ],
+      "expect": [
+        "battle_idle",
+        "g84_lianhuan_button",
+        "g84_supply_ready"
+      ]
+    },
+    {
+      "label": "选手牌第1张梅花4兵粮寸断当铁索，横置曹操、黄盖",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "count": 2,
+        "slot": 1
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g84_lianhuan_active",
+        "g84_supply_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g84_supply_as_chain",
+          "g84_chain_recast_button"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选手牌第1张梅花4兵粮寸断当铁索，横置曹操、黄盖第一目标",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g84_slot_1_of_2_raised",
+        "g84_chain_recast_button"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g84_supply_as_chain",
+          "g84_chain_recast_button"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g84_supply_as_chain",
+          "g84_chain_recast_button",
+          "g84_caocao_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g84_slot_1_of_2_raised",
+          "g84_caocao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选手牌第1张梅花4兵粮寸断当铁索，横置曹操、黄盖第二目标",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g84_slot_1_of_2_raised",
+        "g84_caocao_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g84_supply_as_chain",
+          "g84_chain_recast_button",
+          "g84_caocao_selected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g84_supply_as_chain",
+          "g84_chain_recast_button",
+          "g84_caocao_selected",
+          "g84_huanggai_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g84_slot_1_of_2_raised",
+          "g84_caocao_selected",
+          "g84_huanggai_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对两人描边，确定铁索",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g84_slot_1_of_2_raised",
+        "g84_caocao_selected",
+        "g84_huanggai_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g84_supply_as_chain",
+          "g84_chain_recast_button",
+          "g84_caocao_selected",
+          "g84_huanggai_selected"
+        ]
+      ]
+    },
+    {
+      "label": "选红桃4火杀右侧空手藤甲黄盖",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "count": 1,
+        "slot": 1
+      },
+      "expect": [
+        "battle_idle",
+        "g84_heart_fire_ready",
+        "g84_caocao_chain",
+        "g84_huanggai_chain"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "g84_heart_fire_ready",
+          "g84_caocao_chain_native_0231",
+          "g84_huanggai_chain_native_0231"
+        ],
+        [
+          "battle_idle",
+          "g84_heart_fire_ready"
+        ]
+      ]
+    },
+    {
+      "label": "指定红桃4火杀右侧空手藤甲黄盖目标",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g84_slot_1_of_1_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g84_heart_fire_raised",
+          "g84_huanggai_vine_empty_live0614"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g84_heart_fire_raised",
+          "g84_huanggai_vine_empty"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g84_heart_fire_raised"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g84_heart_fire_raised",
+          "g84_huanggai_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g84_slot_1_of_1_raised",
+          "g84_huanggai_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定红桃4火杀右侧空手藤甲黄盖",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g84_slot_1_of_1_raised",
+        "g84_huanggai_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g84_heart_fire_raised",
+          "g84_huanggai_selected"
+        ]
+      ]
+    },
+    {
+      "label": "黄盖求桃时取消，若已阵亡则跳过",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "g84_huanggai_dying"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g84_huanggai_dying"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g84_huanggai_defeated"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选方块A决斗北位曹操",
+      "timeout": 45,
+      "settle": 0.16,
+      "hand_slot": {
+        "count": 3,
+        "slot": 1
+      },
+      "expect": [
+        "battle_idle",
+        "g84_huanggai_defeated",
+        "g84_diamond_duel_ready",
+        "g84_reward_diamond_peach"
+      ]
+    },
+    {
+      "label": "指定方块A决斗北位曹操目标",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g84_slot_1_of_3_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g84_diamond_duel_raised",
+          "g84_huanggai_defeated"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g84_diamond_duel_raised",
+          "g84_caocao_selected",
+          "g84_reward_diamond_peach"
+        ],
+        [
+          "battle_active_confirm",
+          "g84_slot_1_of_3_raised",
+          "g84_caocao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定方块A决斗北位曹操",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g84_slot_1_of_3_raised",
+        "g84_caocao_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g84_diamond_duel_raised",
+          "g84_caocao_selected",
+          "g84_reward_diamond_peach"
+        ]
+      ]
+    },
+    {
+      "label": "曹操出红桃4火杀时取消应杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "battle_countdown",
+        "guide_cancel",
+        "g84_diamond_duel_native_title"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "guide_cancel",
+          "g84_diamond_duel_on_table",
+          "g84_returned_heart_fire_slash",
+          "g84_duel_cancel_prompt"
+        ],
+        [
+          "battle_countdown",
+          "guide_cancel",
+          "g84_diamond_duel_on_table_title",
+          "g84_returned_heart_fire_slash_title"
+        ]
+      ]
+    },
+    {
+      "label": "橙色涅槃提示时确认，已复活发牌则跳过",
+      "timeout": 45,
+      "settle": 0.16,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_countdown",
+        "g84_nirvana_orange_confirm",
+        "g84_nirvana_cyan"
+      ],
+      "expect_any": [
+        [
+          "battle_nirvana_confirm",
+          "g84_nirvana_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "g84_barbarian_ready",
+          "g84_reborn_wine",
+          "g84_reborn_duel"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选复活摸到的第1张黑桃7南蛮",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "count": 3,
+        "slot": 1
+      },
+      "expect": [
+        "battle_idle",
+        "g84_barbarian_ready",
+        "g84_reborn_wine",
+        "g84_reborn_duel"
+      ]
+    },
+    {
+      "label": "确定复活摸到的第1张黑桃7南蛮",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g84_slot_1_of_3_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g84_barbarian_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选择右槽第2/2张黑桃A决斗",
+      "timeout": 18,
+      "settle": 0.16,
+      "hand_slot": {
+        "count": 2,
+        "slot": 2
+      },
+      "expect": [
+        "battle_idle",
+        "g84_club_duel_ready",
+        "g84_huanggai_defeated"
+      ]
+    },
+    {
+      "label": "黑桃A决斗选中后如未自动选曹操则点正上",
+      "timeout": 18,
+      "settle": 0.16,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g84_slot_2_of_2_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g84_slot_2_of_2_raised",
+          "g84_caocao_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g84_club_duel_raised",
+          "g84_caocao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定第2张黑桃A决斗曹操",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g84_slot_2_of_2_raised",
+        "g84_caocao_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g84_club_duel_raised",
+          "g84_caocao_selected"
+        ]
+      ]
+    },
+    {
+      "label": "仅在曹操求桃时取消，若已阵亡则跳过",
+      "timeout": 18,
+      "settle": 0.16,
+      "control": "guide_cancel",
+      "expect": [
+        "guide_cancel",
+        "g84_caocao_dying"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g84_club_duel_on_table",
+          "g84_caocao_dying"
+        ]
+      ],
+      "skip_if": [
+        [
+          "g84_caocao_defeated"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

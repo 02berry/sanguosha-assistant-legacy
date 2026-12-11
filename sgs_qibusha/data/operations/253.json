@@ -1,0 +1,162 @@
+{
+  "stage": 253,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=53",
+  "stage_name": "克敌要略",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "神陆逊",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "出牌阶段开始确认【摧克】，选上方吕蒙，使其连环，弃其装备区的♥K爪黄飞电。保留藤甲。",
+      "source_seconds": [
+        0,
+        2.5
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "select_target",
+          "value": "上方吕蒙",
+          "evidence": "选上方吕蒙"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃其装备区的♥K爪黄飞电",
+            "cards": [
+              "♥K爪黄飞电"
+            ],
+            "zone": "装备区"
+          },
+          "evidence": "弃其装备区的♥K爪黄飞电"
+        }
+      ],
+      "postcondition": "使其连环。保留藤甲",
+      "unresolved": [
+        {
+          "source_text": "出牌阶段开始确认【摧克】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "对吕蒙用♠4雷杀。等他降至1点体力并解除第一次连环。",
+      "source_seconds": [
+        2.9,
+        4.5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "target": "吕蒙",
+            "instruction": "对吕蒙用♠4雷杀"
+          },
+          "evidence": "对吕蒙用♠4雷杀"
+        },
+        {
+          "op": "wait",
+          "value": "等他降至1点体力并解除第一次连环",
+          "evidence": "等他降至1点体力并解除第一次连环"
+        }
+      ],
+      "postcondition": "等他降至1点体力并解除第一次连环"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♠J铁索连环，同时选吕蒙与自己的神陆逊，确认两人都处于连环。",
+      "source_seconds": [
+        4.6,
+        8.8
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环"
+          },
+          "evidence": "用♠J铁索连环"
+        },
+        {
+          "op": "select_target",
+          "value": "吕蒙与自己的神陆逊",
+          "evidence": "同时选吕蒙与自己的神陆逊"
+        }
+      ],
+      "postcondition": "确认两人都处于连环"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "发动【绽火】。弃装备对象与接收火伤的对象都只选自己。主录此时吕蒙显示「不是绽火目标」，他的藤甲仍在。",
+      "source_seconds": [
+        9,
+        11.1
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "绽火",
+          "evidence": "发动【绽火】"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃装备对象与接收火伤的对象都只选自己"
+          },
+          "evidence": "弃装备对象与接收火伤的对象都只选自己"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "他的藤甲仍在",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "cancel",
+      "source_text": "等自己先受1点火焰伤害，再沿铁索传导给吕蒙，藤甲追加伤害。吕蒙求桃时取消并等通关。",
+      "source_seconds": [
+        11.1,
+        15.9
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等自己先受1点火焰伤害",
+          "evidence": "等自己先受1点火焰伤害"
+        },
+        {
+          "op": "cancel",
+          "value": "取消并等通关",
+          "evidence": "吕蒙求桃时取消并等通关",
+          "when": "吕蒙求桃"
+        }
+      ],
+      "postcondition": "等自己先受1点火焰伤害",
+      "unresolved": [
+        {
+          "source_text": "再沿铁索传导给吕蒙",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "藤甲追加伤害",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

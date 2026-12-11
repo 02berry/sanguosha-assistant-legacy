@@ -1,0 +1,936 @@
+{
+  "stage": 16,
+  "title": "割须弃袍",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1xiQUBCE7g/?p=6",
+  "locators": {
+    "s16_objective": {
+      "region": [
+        0.033854166666666664,
+        0.06944444444444445,
+        0.15729166666666666,
+        0.13240740740740742
+      ],
+      "template": "ui/stage16/s16_objective.png",
+      "max_distance": 0.08
+    },
+    "s16_wang_name": {
+      "region": [
+        0.8661458333333333,
+        0.25925925925925924,
+        0.8864583333333333,
+        0.33796296296296297
+      ],
+      "template": "ui/stage16/s16_wang_name.png",
+      "max_distance": 0.112
+    },
+    "s16_guan_name": {
+      "region": [
+        0.04739583333333333,
+        0.25925925925925924,
+        0.06770833333333333,
+        0.3388888888888889
+      ],
+      "template": "ui/stage16/s16_guan_name.png",
+      "max_distance": 0.112
+    },
+    "s16_cao_name": {
+      "region": [
+        0.43645833333333334,
+        0.062037037037037036,
+        0.4578125,
+        0.13518518518518519
+      ],
+      "template": "ui/stage16/s16_cao_name.png",
+      "max_distance": 0.112
+    },
+    "s16_friend_name": {
+      "region": [
+        0.6526041666666667,
+        0.13240740740740742,
+        0.671875,
+        0.21666666666666667
+      ],
+      "template": "ui/stage16/s16_friend_name.png",
+      "max_distance": 0.11
+    },
+    "s16_snatch_popup": {
+      "region": [
+        0.4244791666666667,
+        0.15833333333333333,
+        0.5755208333333334,
+        0.21203703703703702
+      ],
+      "template": "ui/stage16/s16_snatch_popup.png",
+      "max_distance": 0.08
+    },
+    "s16_wine_spade3": {
+      "region": [
+        0.13125,
+        0.25833333333333336,
+        0.2109375,
+        0.33796296296296297
+      ],
+      "template": "ui/stage16/s16_wine_spade3.png",
+      "max_distance": 0.08
+    },
+    "s16_harvest_heart4": {
+      "region": [
+        0.13125,
+        0.25833333333333336,
+        0.2109375,
+        0.33796296296296297
+      ],
+      "template": "ui/stage16/s16_harvest_heart4.png",
+      "max_distance": 0.085
+    },
+    "s16_borrow_prompt": {
+      "region": [
+        0.20260416666666667,
+        0.7129629629629629,
+        0.44427083333333334,
+        0.75
+      ],
+      "template": "ui/stage16/s16_borrow_prompt.png",
+      "max_distance": 0.095
+    },
+    "s16_iron_prompt": {
+      "region": [
+        0.3229166666666667,
+        0.7129629629629629,
+        0.6510416666666666,
+        0.7472222222222222
+      ],
+      "template": "ui/stage16/s16_iron_prompt.png",
+      "max_distance": 0.105
+    },
+    "s16_bow_prompt": {
+      "region": [
+        0.28854166666666664,
+        0.712037037037037,
+        0.46041666666666664,
+        0.7453703703703703
+      ],
+      "template": "ui/stage16/s16_bow_prompt.png",
+      "max_distance": 0.1
+    },
+    "s16_horse": {
+      "region": [
+        0.4244791666666667,
+        0.3509259259259259,
+        0.5125,
+        0.43148148148148147
+      ],
+      "template": "ui/stage16/s16_horse.png",
+      "max_distance": 0.089
+    },
+    "s16_horse_popup": {
+      "region": [
+        0.4010416666666667,
+        0.6527777777777778,
+        0.6083333333333333,
+        0.6898148148148148
+      ],
+      "template": "ui/stage16/s16_horse_popup.png",
+      "max_distance": 0.085
+    },
+    "s16_harvest_popup": {
+      "region": [
+        0.44375,
+        0.14907407407407408,
+        0.5723958333333333,
+        0.21296296296296297
+      ],
+      "template": "ui/stage16/s16_harvest_popup.png",
+      "max_distance": 0.094
+    },
+    "s16_harvest_slash9": {
+      "region": [
+        0.5072916666666667,
+        0.21944444444444444,
+        0.5822916666666667,
+        0.29259259259259257
+      ],
+      "template": "ui/stage16/s16_harvest_slash9.png",
+      "max_distance": 0.083
+    },
+    "s16_xuan_button": {
+      "region": [
+        0.7755208333333333,
+        0.8453703703703703,
+        0.8421875,
+        0.8907407407407407
+      ],
+      "template": "ui/stage16/s16_xuan_button.png",
+      "max_distance": 0.102
+    },
+    "s16_xuan_prompt": {
+      "region": [
+        0.3151041666666667,
+        0.7111111111111111,
+        0.6729166666666667,
+        0.75
+      ],
+      "template": "ui/stage16/s16_xuan_prompt.png",
+      "max_distance": 0.109
+    },
+    "s16_cao_dying": {
+      "region": [
+        0.36354166666666665,
+        0.712037037037037,
+        0.625,
+        0.7481481481481481
+      ],
+      "template": "ui/stage16/s16_cao_dying.png",
+      "max_distance": 0.105
+    },
+    "s16_cao_help": {
+      "region": [
+        0.484375,
+        0.10648148148148148,
+        0.5140625,
+        0.20833333333333334
+      ],
+      "template": "ui/stage16/s16_cao_help.png",
+      "max_distance": 0.103
+    },
+    "s16_cancel_rescue": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6888888888888889
+      ],
+      "template": "ui/stage16/s16_cancel_rescue.png",
+      "max_distance": 0.092
+    },
+    "s16_iron_hand_4": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage16/s16_iron_hand_4.png",
+      "max_distance": 0.049
+    },
+    "s16_iron_hand_2": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage16/s16_iron_hand_2.png",
+      "max_distance": 0.049
+    },
+    "s16_iron_hand_1": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage16/s16_iron_hand_1.png",
+      "max_distance": 0.049
+    },
+    "s16_iron_hand_0": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage16/s16_iron_hand_0.png",
+      "max_distance": 0.049
+    },
+    "s16_hand_five": {
+      "region": [
+        0.8104166666666667,
+        0.9527777777777777,
+        0.8322916666666667,
+        0.9935185185185185
+      ],
+      "template": "ui/stage16/s16_hand_five.png",
+      "max_distance": 0.061
+    },
+    "s16_cao_full": {
+      "region": [
+        0.43854166666666666,
+        0.16203703703703703,
+        0.4546875,
+        0.29444444444444445
+      ],
+      "template": "ui/stage16/s16_cao_full.png",
+      "max_distance": 0.061
+    },
+    "s16_cao_horse_removed": {
+      "region": [
+        0.4708333333333333,
+        0.29907407407407405,
+        0.5078125,
+        0.32314814814814813
+      ],
+      "template": "ui/stage16/s16_cao_horse_removed.png",
+      "max_distance": 0.061
+    },
+    "s16_friend_not_selected": {
+      "region": [
+        0.6359375,
+        0.17777777777777778,
+        0.6546875,
+        0.25833333333333336
+      ],
+      "template": "ui/stage16/s16_friend_not_selected.png",
+      "max_distance": 0.061
+    },
+    "s16_snatch_spade4_ready": {
+      "hand_template": "ui/stage16/s16_snatch_spade4_label.png",
+      "hand_state": "ready"
+    },
+    "s16_snatch_spade4_raised": {
+      "hand_template": "ui/stage16/s16_snatch_spade4_label.png",
+      "hand_state": "raised"
+    },
+    "s16_snatch_spade3_ready": {
+      "hand_template": "ui/stage16/s16_snatch_spade3_label.png",
+      "hand_state": "ready"
+    },
+    "s16_snatch_spade3_raised": {
+      "hand_template": "ui/stage16/s16_snatch_spade3_label.png",
+      "hand_state": "raised"
+    },
+    "s16_dismantle_club3_ready": {
+      "hand_template": "ui/stage16/s16_dismantle_club3_label.png",
+      "hand_state": "ready"
+    },
+    "s16_dismantle_club3_raised": {
+      "hand_template": "ui/stage16/s16_dismantle_club3_label.png",
+      "hand_state": "raised"
+    },
+    "s16_wine_spade3_ready": {
+      "hand_template": "ui/stage16/s16_wine_spade3_label.png",
+      "hand_state": "ready"
+    },
+    "s16_wine_spade3_raised": {
+      "hand_template": "ui/stage16/s16_wine_spade3_label.png",
+      "hand_state": "raised"
+    },
+    "s16_harvest_heart4_ready": {
+      "hand_template": "ui/stage16/s16_harvest_heart4_label.png",
+      "hand_state": "ready"
+    },
+    "s16_harvest_heart4_raised": {
+      "hand_template": "ui/stage16/s16_harvest_heart4_label.png",
+      "hand_state": "raised"
+    },
+    "s16_sword_spade9_ready": {
+      "hand_template": "ui/stage16/s16_sword_spade9_label.png",
+      "hand_state": "ready"
+    },
+    "s16_sword_spade9_raised": {
+      "hand_template": "ui/stage16/s16_sword_spade9_label.png",
+      "hand_state": "raised"
+    },
+    "s16_slash_diamond9_ready": {
+      "hand_template": "ui/stage16/s16_slash_diamond9_label.png",
+      "hand_state": "ready"
+    },
+    "s16_slash_diamond9_raised": {
+      "hand_template": "ui/stage16/s16_slash_diamond9_label.png",
+      "hand_state": "raised"
+    },
+    "s16_wang_selected": {
+      "region": [
+        0.8520833333333333,
+        0.3148148148148148,
+        0.86875,
+        0.4101851851851852
+      ],
+      "selected_glow": 0.08
+    },
+    "s16_guan_selected": {
+      "region": [
+        0.035416666666666666,
+        0.31296296296296294,
+        0.050520833333333334,
+        0.40555555555555556
+      ],
+      "selected_glow": 0.08
+    },
+    "s16_cao_selected": {
+      "region": [
+        0.421875,
+        0.12685185185185185,
+        0.4375,
+        0.2037037037037037
+      ],
+      "selected_glow": 0.08
+    },
+    "s16_friend_selected": {
+      "region": [
+        0.6359375,
+        0.17777777777777778,
+        0.6546875,
+        0.25833333333333336
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "第16关 · 选择黑桃4顺手牵羊",
+      "tap": "s16_snatch_spade4_ready",
+      "expect": [
+        "s16_objective",
+        "battle_idle",
+        "s16_snatch_spade4_ready"
+      ],
+      "timeout": 14,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 黑桃4顺手牵羊指定目标",
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "s16_objective",
+        "battle_disabled_confirm",
+        "s16_snatch_spade4_raised",
+        "s16_wang_name"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 确认使用黑桃4顺手牵羊",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s16_objective",
+        "battle_active_confirm",
+        "s16_snatch_spade4_raised",
+        "s16_wang_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.7
+    },
+    {
+      "label": "第16关 · 从王经取左起黑桃3酒",
+      "tap": [
+        0.17447916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "s16_objective",
+        "s16_snatch_popup",
+        "s16_wine_spade3"
+      ],
+      "timeout": 12,
+      "settle": 0.7
+    },
+    {
+      "label": "第16关 · 选择黑桃3酒",
+      "tap": "s16_wine_spade3_ready",
+      "expect": [
+        "s16_objective",
+        "battle_idle",
+        "s16_wine_spade3_ready"
+      ],
+      "timeout": 14,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 确认使用黑桃3酒",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s16_objective",
+        "battle_active_confirm",
+        "s16_wine_spade3_raised"
+      ],
+      "timeout": 8,
+      "settle": 0.7
+    },
+    {
+      "label": "第16关 · 选择方块6酒杀曹操",
+      "tap": "card_slash_diamond_6_ready",
+      "expect": [
+        "s16_objective",
+        "battle_idle",
+        "card_slash_diamond_6_ready",
+        "s16_hand_five",
+        "s16_cao_full"
+      ],
+      "timeout": 14,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 方块6酒杀曹操指定目标",
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s16_objective",
+        "battle_disabled_confirm",
+        "card_slash_diamond_6_raised",
+        "s16_cao_name"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 确认使用方块6酒杀曹操",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s16_objective",
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "s16_cao_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.7
+    },
+    {
+      "label": "第16关 · 确认发动酒杀的铁骑",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s16_objective",
+        "s16_iron_prompt",
+        "s16_iron_hand_4",
+        "battle_active_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.75
+    },
+    {
+      "label": "第16关 · 确认麒麟弓弃马",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s16_objective",
+        "s16_bow_prompt",
+        "battle_active_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.5
+    },
+    {
+      "label": "第16关 · 弃曹操红桃K爪黄飞电",
+      "tap": [
+        0.46875,
+        0.4675925925925926
+      ],
+      "expect": [
+        "s16_objective",
+        "s16_horse",
+        "s16_horse_popup"
+      ],
+      "timeout": 10,
+      "settle": 0.82
+    },
+    {
+      "label": "第16关 · 选择黑桃3顺手牵羊",
+      "tap": "s16_snatch_spade3_ready",
+      "expect": [
+        "s16_objective",
+        "battle_idle",
+        "s16_snatch_spade3_ready",
+        "s16_cao_horse_removed"
+      ],
+      "timeout": 14,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 黑桃3顺手牵羊指定目标",
+      "tap": [
+        0.1109375,
+        0.3611111111111111
+      ],
+      "expect": [
+        "s16_objective",
+        "battle_disabled_confirm",
+        "s16_snatch_spade3_raised",
+        "s16_guan_name"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 确认使用黑桃3顺手牵羊",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s16_objective",
+        "battle_active_confirm",
+        "s16_snatch_spade3_raised",
+        "s16_guan_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.7
+    },
+    {
+      "label": "第16关 · 从关平取左起红桃4五谷丰登",
+      "tap": [
+        0.17447916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "s16_objective",
+        "s16_snatch_popup",
+        "s16_harvest_heart4"
+      ],
+      "timeout": 12,
+      "settle": 0.75
+    },
+    {
+      "label": "第16关 · 选择梅花Q借刀杀人",
+      "tap": "card_borrow_club_q_ready",
+      "expect": [
+        "s16_objective",
+        "battle_idle",
+        "card_borrow_club_q_ready",
+        "s16_harvest_heart4_ready"
+      ],
+      "timeout": 14,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 借刀先指定友徐庶",
+      "tap": [
+        0.7135416666666666,
+        0.24259259259259258
+      ],
+      "expect": [
+        "s16_objective",
+        "s16_borrow_prompt",
+        "s16_friend_name",
+        "battle_disabled_confirm",
+        "card_borrow_club_q_raised",
+        "s16_friend_not_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 借刀再指定曹操",
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s16_objective",
+        "s16_borrow_prompt",
+        "s16_cao_name",
+        "battle_disabled_confirm",
+        "card_borrow_club_q_raised",
+        "s16_friend_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 核对两目标后确定借刀",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s16_objective",
+        "s16_borrow_prompt",
+        "card_borrow_club_q_raised",
+        "s16_friend_selected",
+        "s16_cao_selected",
+        "battle_active_confirm"
+      ],
+      "timeout": 8,
+      "settle": 0.8
+    },
+    {
+      "label": "第16关 · 选择红桃4五谷丰登",
+      "tap": "s16_harvest_heart4_ready",
+      "expect": [
+        "s16_objective",
+        "battle_idle",
+        "s16_harvest_heart4_ready",
+        "s16_sword_spade9_ready"
+      ],
+      "timeout": 14,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 确认使用红桃4五谷丰登",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s16_objective",
+        "battle_active_confirm",
+        "s16_harvest_heart4_raised"
+      ],
+      "timeout": 8,
+      "settle": 0.7
+    },
+    {
+      "label": "第16关 · 选择五谷丰登中第4张方块9杀",
+      "tap": [
+        0.5489583333333333,
+        0.3314814814814815
+      ],
+      "expect": [
+        "s16_objective",
+        "s16_harvest_popup",
+        "s16_harvest_slash9"
+      ],
+      "timeout": 15,
+      "settle": 1.1
+    },
+    {
+      "label": "第16关 · 选择黑桃9玄剑",
+      "tap": "s16_sword_spade9_ready",
+      "expect": [
+        "s16_objective",
+        "battle_idle",
+        "s16_sword_spade9_ready",
+        "s16_slash_diamond9_ready"
+      ],
+      "timeout": 14,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 确认使用黑桃9玄剑",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s16_objective",
+        "battle_active_confirm",
+        "s16_sword_spade9_raised"
+      ],
+      "timeout": 8,
+      "settle": 0.7
+    },
+    {
+      "label": "第16关 · 点击玄剑准备转换方块9杀",
+      "tap": [
+        0.8083333333333333,
+        0.8685185185185185
+      ],
+      "expect": [
+        "s16_objective",
+        "battle_idle",
+        "s16_xuan_button",
+        "s16_slash_diamond9_ready"
+      ],
+      "timeout": 19,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 在玄剑模式选择方块9杀",
+      "tap": "s16_slash_diamond9_ready",
+      "expect": [
+        "s16_objective",
+        "battle_disabled_confirm",
+        "s16_xuan_prompt",
+        "s16_slash_diamond9_ready"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 用方块9杀转化的杀指定曹操",
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s16_objective",
+        "battle_disabled_confirm",
+        "s16_xuan_prompt",
+        "s16_cao_name",
+        "s16_slash_diamond9_raised"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 确认玄剑转杀攻击曹操",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s16_objective",
+        "battle_active_confirm",
+        "s16_slash_diamond9_raised",
+        "s16_cao_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.7,
+      "auxiliary": [
+        "s16_xuan_prompt"
+      ]
+    },
+    {
+      "label": "第16关 · 确认玄剑转杀后的铁骑",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s16_objective",
+        "s16_iron_prompt",
+        "s16_iron_hand_2",
+        "battle_active_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.8
+    },
+    {
+      "label": "第16关 · 点击玄剑准备转换红桃A万箭齐发",
+      "tap": [
+        0.8083333333333333,
+        0.8685185185185185
+      ],
+      "expect": [
+        "s16_objective",
+        "battle_idle",
+        "s16_xuan_button",
+        "card_archers_heart_a_ready",
+        "s16_iron_hand_2"
+      ],
+      "timeout": 19,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 在玄剑模式选择红桃A万箭齐发",
+      "tap": "card_archers_heart_a_ready",
+      "expect": [
+        "s16_objective",
+        "battle_disabled_confirm",
+        "s16_xuan_prompt",
+        "card_archers_heart_a_ready",
+        "s16_iron_hand_2"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 用红桃A万箭齐发转化的杀指定曹操",
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s16_objective",
+        "battle_disabled_confirm",
+        "s16_xuan_prompt",
+        "s16_cao_name",
+        "card_archers_heart_a_raised"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 确认玄剑转杀攻击曹操",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s16_objective",
+        "battle_active_confirm",
+        "card_archers_heart_a_raised",
+        "s16_cao_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.7,
+      "auxiliary": [
+        "s16_xuan_prompt"
+      ]
+    },
+    {
+      "label": "第16关 · 确认玄剑转杀后的铁骑",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s16_objective",
+        "s16_iron_prompt",
+        "s16_iron_hand_1",
+        "battle_active_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.8
+    },
+    {
+      "label": "第16关 · 点击玄剑准备转换梅花3过河拆桥",
+      "tap": [
+        0.8083333333333333,
+        0.8685185185185185
+      ],
+      "expect": [
+        "s16_objective",
+        "battle_idle",
+        "s16_xuan_button",
+        "s16_dismantle_club3_ready",
+        "s16_iron_hand_1"
+      ],
+      "timeout": 19,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 在玄剑模式选择梅花3过河拆桥",
+      "tap": "s16_dismantle_club3_ready",
+      "expect": [
+        "s16_objective",
+        "battle_disabled_confirm",
+        "s16_xuan_prompt",
+        "s16_dismantle_club3_ready",
+        "s16_iron_hand_1"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 用梅花3过河拆桥转化的杀指定曹操",
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s16_objective",
+        "battle_disabled_confirm",
+        "s16_xuan_prompt",
+        "s16_cao_name",
+        "s16_dismantle_club3_raised"
+      ],
+      "timeout": 8,
+      "settle": 0.35
+    },
+    {
+      "label": "第16关 · 确认玄剑转杀攻击曹操",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s16_objective",
+        "battle_active_confirm",
+        "s16_dismantle_club3_raised",
+        "s16_cao_selected"
+      ],
+      "timeout": 8,
+      "settle": 0.7,
+      "auxiliary": [
+        "s16_xuan_prompt"
+      ]
+    },
+    {
+      "label": "第16关 · 确认玄剑转杀后的铁骑",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s16_objective",
+        "s16_iron_prompt",
+        "s16_iron_hand_0",
+        "battle_active_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.8
+    },
+    {
+      "label": "第16关 · 曹操濒死时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s16_objective",
+        "s16_cao_dying",
+        "s16_cao_help",
+        "s16_cancel_rescue",
+        "battle_disabled_confirm"
+      ],
+      "timeout": 25,
+      "settle": 0.85
+    }
+  ]
+}

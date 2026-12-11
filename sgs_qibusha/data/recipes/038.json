@@ -1,0 +1,874 @@
+{
+  "stage": 38,
+  "title": "天命所归",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV14tXEBhEsS/?p=8",
+  "locators": {
+    "g38_lightning": {
+      "template": "ui/stage38/g38_lightning.png",
+      "region": [
+        0.4557291666666667,
+        0.08703703703703704,
+        0.559375,
+        0.1398148148148148
+      ],
+      "max_distance": 0.09
+    },
+    "g38_self_old_sword": {
+      "template": "ui/stage38/g38_self_old_sword.png",
+      "region": [
+        0.55,
+        0.18703703703703703,
+        0.6427083333333333,
+        0.2851851851851852
+      ],
+      "max_distance": 0.09
+    },
+    "g38_self_guicai": {
+      "region": [
+        0.284375,
+        0.5731481481481482,
+        0.390625,
+        0.6046296296296296
+      ],
+      "template": "ui/stage38/g38_self_guicai_official.png",
+      "max_distance": 0.093
+    },
+    "g38_self_rescue": {
+      "region": [
+        0.353125,
+        0.7111111111111111,
+        0.5677083333333334,
+        0.7444444444444445
+      ],
+      "template": "ui/stage38/g38_self_rescue_official.png",
+      "max_distance": 0.095
+    },
+    "g38_dismantle_panel": {
+      "template": "ui/stage38/g38_dismantle_panel.png",
+      "region": [
+        0.42239583333333336,
+        0.16296296296296298,
+        0.5911458333333334,
+        0.20555555555555555
+      ],
+      "max_distance": 0.09
+    },
+    "g38_lightning_zhang_slash": {
+      "template": "ui/stage38/g38_lightning_zhang_slash.png",
+      "region": [
+        0.546875,
+        0.18888888888888888,
+        0.6447916666666667,
+        0.2824074074074074
+      ],
+      "max_distance": 0.09
+    },
+    "g38_zhang_dying": {
+      "template": "ui/stage38/g38_zhang_dying.png",
+      "region": [
+        0.35833333333333334,
+        0.7055555555555556,
+        0.4114583333333333,
+        0.7324074074074074
+      ],
+      "max_distance": 0.09
+    },
+    "g38_jia_dying": {
+      "template": "ui/stage38/g38_jia_dying.png",
+      "region": [
+        0.35833333333333334,
+        0.7055555555555556,
+        0.4114583333333333,
+        0.7324074074074074
+      ],
+      "max_distance": 0.09
+    },
+    "g38_zhang_dead": {
+      "template": "ui/stage38/g38_zhang_dead.png",
+      "region": [
+        0.8947916666666667,
+        0.31203703703703706,
+        0.9755208333333333,
+        0.4824074074074074
+      ],
+      "max_distance": 0.09
+    },
+    "g38_left_chain": {
+      "region": [
+        0.040625,
+        0.32407407407407407,
+        0.16770833333333332,
+        0.3638888888888889
+      ],
+      "template": "ui/stage38/g38_left_chain_official.png",
+      "max_distance": 0.089
+    },
+    "g38_north_chain": {
+      "template": "ui/stage38/g38_north_chain.png",
+      "region": [
+        0.4390625,
+        0.13055555555555556,
+        0.55625,
+        0.16574074074074074
+      ],
+      "max_distance": 0.09
+    },
+    "g38_right_chain": {
+      "region": [
+        0.8692708333333333,
+        0.32222222222222224,
+        0.99375,
+        0.36203703703703705
+      ],
+      "template": "ui/stage38/g38_right_chain_official.png",
+      "max_distance": 0.089
+    },
+    "g38_jiang_name": {
+      "template": "ui/stage38/g38_jiang_name.png",
+      "region": [
+        0.0453125,
+        0.2601851851851852,
+        0.058333333333333334,
+        0.3574074074074074
+      ],
+      "max_distance": 0.083
+    },
+    "g38_chain_j_first": {
+      "template": "ui/stage38/g38_chain_j_first.png",
+      "region": [
+        0.07552083333333333,
+        0.7638888888888888,
+        0.15104166666666666,
+        0.8222222222222222
+      ],
+      "max_distance": 0.09
+    },
+    "g38_jink_third": {
+      "template": "ui/stage38/g38_jink_third.png",
+      "region": [
+        0.2703125,
+        0.7657407407407407,
+        0.340625,
+        0.8268518518518518
+      ],
+      "max_distance": 0.09
+    },
+    "g38_peach_second": {
+      "template": "ui/stage38/g38_peach_second.png",
+      "region": [
+        0.1734375,
+        0.7638888888888888,
+        0.24635416666666668,
+        0.8240740740740741
+      ],
+      "max_distance": 0.09
+    },
+    "g38_jia_name": {
+      "template": "ui/stage38/g38_jia_name.png",
+      "region": [
+        0.43697916666666664,
+        0.053703703703703705,
+        0.4510416666666667,
+        0.13148148148148148
+      ],
+      "max_distance": 0.083
+    },
+    "g38_idle_after_slash": {
+      "region": [
+        0.6213541666666667,
+        0.6287037037037037,
+        0.7328125,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_idle.png",
+      "max_distance": 0.06
+    },
+    "g38_chain_q_no_target_button": {
+      "region": [
+        0.4125,
+        0.6333333333333333,
+        0.5265625,
+        0.687962962962963
+      ],
+      "template": "ui/battle_disabled_confirm.png",
+      "max_distance": 0.06
+    },
+    "g38_chain_q_one_target_button": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g38_jiang_yes": {
+      "region": [
+        0.033854166666666664,
+        0.31296296296296294,
+        0.052083333333333336,
+        0.41203703703703703
+      ],
+      "selected_glow": 0.102
+    },
+    "g38_jiang_no": {
+      "region": [
+        0.033854166666666664,
+        0.31296296296296294,
+        0.052083333333333336,
+        0.41203703703703703
+      ],
+      "unselected_glow": 0.102
+    },
+    "g38_jia_yes": {
+      "region": [
+        0.421875,
+        0.13425925925925927,
+        0.44114583333333335,
+        0.23055555555555557
+      ],
+      "selected_glow": 0.075
+    },
+    "g38_jia_no": {
+      "region": [
+        0.421875,
+        0.13425925925925927,
+        0.44114583333333335,
+        0.23055555555555557
+      ],
+      "unselected_glow": 0.075
+    },
+    "g38_zhang_yes": {
+      "region": [
+        0.8536458333333333,
+        0.325,
+        0.8692708333333333,
+        0.42314814814814816
+      ],
+      "selected_glow": 0.075
+    },
+    "g38_zhang_no": {
+      "region": [
+        0.8536458333333333,
+        0.325,
+        0.8692708333333333,
+        0.42314814814814816
+      ],
+      "unselected_glow": 0.075
+    },
+    "g38_self_no": {
+      "region": [
+        0.853125,
+        0.7675925925925926,
+        0.8692708333333333,
+        0.8722222222222222
+      ],
+      "unselected_glow": 0.102
+    },
+    "g38_dismantle_ready": {
+      "hand_template": "ui/stage99/heartq_dismantle_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.068,
+      "face_distance": 0.076
+    },
+    "g38_dismantle_raised": {
+      "hand_template": "ui/stage99/heartq_dismantle_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.068,
+      "face_distance": 0.076
+    },
+    "g38_sword_ready": {
+      "hand_template": "ui/stage99/spade6_sword_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.068,
+      "face_distance": 0.076
+    },
+    "g38_sword_raised": {
+      "hand_template": "ui/stage99/spade6_sword_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.068,
+      "face_distance": 0.076
+    },
+    "g38_chain_q_ready": {
+      "hand_template": "ui/stage23/s23_chain_spade_q_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.068,
+      "face_distance": 0.076
+    },
+    "g38_chain_q_raised": {
+      "hand_template": "ui/stage23/s23_chain_spade_q_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.068,
+      "face_distance": 0.076
+    },
+    "g38_peach_hq_auto_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7407407407407407,
+        0.23177083333333334,
+        0.8240740740740741
+      ],
+      "template": "ui/stage38/g38_peach_hq_auto_raised_official.png",
+      "max_distance": 0.095
+    },
+    "g38_peach_dq_ready": {
+      "hand_template": "ui/stage38/g38_peach_dq.png",
+      "hand_state": "ready",
+      "rank_distance": 0.068,
+      "face_distance": 0.076
+    },
+    "g38_peach_dq_raised": {
+      "hand_template": "ui/stage38/g38_peach_dq.png",
+      "hand_state": "raised",
+      "rank_distance": 0.068,
+      "face_distance": 0.076
+    },
+    "g38_halberd_fixed_9": {
+      "region": [
+        0.1328125,
+        0.5092592592592593,
+        0.21875,
+        0.5722222222222222
+      ],
+      "template": "ui/stage38/g38_halberd_fixed_9_official.png",
+      "max_distance": 0.09
+    },
+    "g38_sword_third_after_peach": {
+      "region": [
+        0.2708333333333333,
+        0.7685185185185185,
+        0.35520833333333335,
+        0.8361111111111111
+      ],
+      "template": "ui/stage38/g38_sword_third_after_peach.png",
+      "max_distance": 0.078
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "司马懿自己的闪电判出黑桃2雌雄双股剑，取消鬼才",
+      "expect": [
+        "g38_lightning",
+        "g38_self_old_sword",
+        "g38_self_guicai",
+        "judgment_upper_cancel"
+      ],
+      "settle": 0.18,
+      "timeout": 27,
+      "tap": [
+        0.6505208333333333,
+        0.4842592592592593
+      ]
+    },
+    {
+      "label": "红桃Q桃已经自动抬起，确认救司马懿",
+      "expect": [
+        "g38_self_rescue",
+        "g38_peach_hq_auto_raised",
+        "battle_active_confirm"
+      ],
+      "settle": 0.18,
+      "timeout": 26,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择梅花Q借刀杀人",
+      "expect": [
+        "battle_idle",
+        "card_borrow_club_q_ready"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": "card_borrow_club_q_ready",
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "card_borrow_club_q_raised",
+          "g38_zhang_no"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "借刀第一目标点最右张角",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_borrow_club_q_raised",
+        "g38_zhang_no",
+        "g38_jiang_no"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.9291666666666667,
+        0.36018518518518516
+      ],
+      "skip_if": [
+        [
+          "card_borrow_club_q_raised",
+          "g38_zhang_yes",
+          "g38_jiang_no"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "借刀第二目标点最左姜维",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_borrow_club_q_raised",
+        "g38_zhang_yes",
+        "g38_jiang_no"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.10520833333333333,
+        0.35833333333333334
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_borrow_club_q_raised",
+          "g38_zhang_yes",
+          "g38_jiang_yes"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "张角与姜维依序选定，确定借刀",
+      "expect": [
+        "battle_active_confirm",
+        "card_borrow_club_q_raised",
+        "g38_zhang_yes",
+        "g38_jiang_yes",
+        "g38_jia_no"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择红桃Q过河拆桥并留住青釭剑",
+      "expect": [
+        "battle_idle",
+        "g38_dismantle_ready",
+        "g38_sword_ready"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": "g38_dismantle_ready",
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g38_dismantle_raised",
+          "g38_jia_no"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "过拆目标点正上SP贾逵",
+      "expect": [
+        "battle_disabled_confirm",
+        "g38_dismantle_raised",
+        "g38_jia_name",
+        "g38_jia_no"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.4984375,
+        0.16666666666666666
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g38_dismantle_raised",
+          "g38_jia_yes"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "仅在SP贾逵已选时确定红桃Q过拆",
+      "expect": [
+        "battle_active_confirm",
+        "g38_dismantle_raised",
+        "g38_jia_yes",
+        "g38_zhang_no",
+        "g38_jiang_no"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "在过拆装备区点方块Q方天画戟",
+      "expect": [
+        "g38_dismantle_panel",
+        "g38_halberd_fixed_9"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.16927083333333334,
+        0.6203703703703703
+      ]
+    },
+    {
+      "label": "选择方块6杀",
+      "expect": [
+        "battle_idle",
+        "card_slash_diamond_6_ready",
+        "g38_sword_ready",
+        "g38_chain_j_first"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": "card_slash_diamond_6_ready",
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "card_slash_diamond_6_raised",
+          "g38_jiang_no"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "方块6杀点最左姜维",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_slash_diamond_6_raised",
+        "g38_jiang_no",
+        "g38_jiang_name"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.10520833333333333,
+        0.35833333333333334
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_slash_diamond_6_raised",
+          "g38_jiang_yes",
+          "g38_zhang_no",
+          "g38_jia_no"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "姜维已选中，确定方块6杀",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised",
+        "g38_jiang_yes",
+        "g38_zhang_no",
+        "g38_jia_no"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择第二槽黑桃Q铁索连环",
+      "expect": [
+        "g38_idle_after_slash",
+        "g38_chain_q_ready",
+        "card_chain_spade_j_ready",
+        "g38_jink_third"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": "g38_chain_q_ready",
+      "skip_if": [
+        [
+          "g38_chain_q_raised",
+          "g38_chain_q_no_target_button",
+          "g38_jiang_no"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "黑桃Q铁索先点最左姜维",
+      "expect": [
+        "g38_chain_q_no_target_button",
+        "g38_chain_q_raised",
+        "g38_jiang_no",
+        "g38_jia_no"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.10520833333333333,
+        0.35833333333333334
+      ],
+      "skip_if": [
+        [
+          "g38_chain_q_raised",
+          "g38_jiang_yes",
+          "g38_jia_no"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "保留姜维，黑桃Q铁索再点正上SP贾逵",
+      "expect": [
+        "g38_chain_q_one_target_button",
+        "g38_chain_q_raised",
+        "g38_jiang_yes",
+        "g38_jia_no"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.4984375,
+        0.16666666666666666
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g38_chain_q_raised",
+          "g38_jiang_yes",
+          "g38_jia_yes"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定以黑桃Q铁索同时横置姜维和贾逵",
+      "expect": [
+        "battle_active_confirm",
+        "g38_chain_q_raised",
+        "g38_jiang_yes",
+        "g38_jia_yes",
+        "g38_zhang_no",
+        "g38_self_no"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "姜维和贾逵横置后选择首槽黑桃J铁索",
+      "expect": [
+        "battle_idle",
+        "card_chain_spade_j_ready",
+        "g38_north_chain"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "card_chain_spade_j_raised",
+          "g38_zhang_no"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "黑桃J铁索只点最右张角",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_chain_spade_j_raised",
+        "g38_zhang_no",
+        "g38_jiang_no",
+        "g38_jia_no"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.9291666666666667,
+        0.36018518518518516
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "card_chain_spade_j_raised",
+          "g38_zhang_yes",
+          "g38_jiang_no",
+          "g38_jia_no",
+          "g38_self_no"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定仅横置张角，保留前两名对手横置",
+      "expect": [
+        "battle_active_confirm",
+        "card_chain_spade_j_raised",
+        "g38_zhang_yes",
+        "g38_jiang_no",
+        "g38_jia_no",
+        "g38_self_no"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "三名对手横置，选方块Q桃回血",
+      "expect": [
+        "battle_idle",
+        "g38_peach_dq_ready",
+        "g38_peach_second",
+        "g38_sword_ready",
+        "g38_left_chain",
+        "g38_north_chain",
+        "g38_right_chain"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g38_peach_dq_raised"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定使用抬起的方块Q桃，青釭剑保留",
+      "expect": [
+        "battle_active_confirm",
+        "g38_peach_dq_raised",
+        "g38_sword_third_after_peach"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "三名对手已横置，保留闪、青釭剑，结束出牌",
+      "expect": [
+        "battle_idle",
+        "g38_sword_ready",
+        "g38_left_chain",
+        "g38_north_chain",
+        "g38_right_chain"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ]
+    },
+    {
+      "label": "张角已用鬼道把方块2闪换成梅花2杀，司马懿选黑桃6青釭剑",
+      "expect": [
+        "g38_lightning",
+        "g38_lightning_zhang_slash",
+        "judgment_upper_cancel",
+        "judgment_upper_select",
+        "g38_sword_ready"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": "g38_sword_ready",
+      "skip_if": [
+        [
+          "judgment_upper_confirm",
+          "g38_sword_raised",
+          "g38_lightning",
+          "g38_lightning_zhang_slash"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "在闪电判定面板确认牺牲黑桃6青釭剑",
+      "expect": [
+        "g38_lightning",
+        "g38_lightning_zhang_slash",
+        "judgment_upper_confirm",
+        "g38_sword_raised"
+      ],
+      "settle": 0.18,
+      "timeout": 16,
+      "tap": [
+        0.5,
+        0.4842592592592593
+      ]
+    },
+    {
+      "label": "只在张角求桃提示出现时取消救援",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g38_zhang_dying"
+      ],
+      "settle": 0.18,
+      "timeout": 35,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g38_zhang_dead",
+          "g38_jia_dying"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

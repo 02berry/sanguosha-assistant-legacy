@@ -1,0 +1,282 @@
+{
+  "stage": 183,
+  "source": "https://www.bilibili.com/video/BV1vTXDBNEUe/?p=3",
+  "stage_name": "骑射之道",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀所有反贼",
+  "player": "潘璋马忠",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "左侧黄忠装备♣A诸葛连弩，出♦6杀并发动烈弓。受伤后发动夺刀，弃自身装备区♣A白银狮子取得他的♣A诸葛连弩。等白银狮子回复自身，以及蒋钦用俭衣收入白银狮子。",
+      "source_seconds": [
+        1,
+        7
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "出",
+            "instruction": "出♦6杀并发动烈弓"
+          },
+          "evidence": "出♦6杀并发动烈弓"
+        },
+        {
+          "op": "activate_skill",
+          "value": "夺刀",
+          "evidence": "受伤后发动夺刀",
+          "when": "受伤"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃自身装备区♣A白银狮子取得他的♣A诸葛连弩",
+            "cards": [
+              "♣A白银狮子",
+              "♣A诸葛连弩"
+            ],
+            "zone": "装备区"
+          },
+          "evidence": "弃自身装备区♣A白银狮子取得他的♣A诸葛连弩"
+        },
+        {
+          "op": "wait",
+          "value": "等白银狮子回复自身",
+          "evidence": "等白银狮子回复自身"
+        }
+      ],
+      "postcondition": "等白银狮子回复自身",
+      "unresolved": [
+        {
+          "source_text": "左侧黄忠装备♣A诸葛连弩",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "以及蒋钦用俭衣收入白银狮子",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♥3火攻指定正上忠臣公孙瓒。他展示♣2杀时，选♣Q借刀杀人确认。等藤甲加伤及义从效果。",
+      "source_seconds": [
+        7,
+        12
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥3火攻",
+            "intent": "用",
+            "instruction": "用♥3火攻指定正上忠臣公孙瓒",
+            "target": "正上忠臣公孙瓒"
+          },
+          "evidence": "用♥3火攻指定正上忠臣公孙瓒"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♣Q借刀杀人"
+            ],
+            "instruction": "选♣Q借刀杀人"
+          },
+          "evidence": "选♣Q借刀杀人"
+        },
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "选♣Q借刀杀人确认"
+        },
+        {
+          "op": "wait",
+          "value": "等藤甲加伤及义从效果",
+          "evidence": "等藤甲加伤及义从效果"
+        }
+      ],
+      "postcondition": "他展示♣2杀时。等藤甲加伤及义从效果"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "用♠J铁索连环。先选左侧反贼黄忠，再选正上公孙瓒，确认。",
+      "source_seconds": [
+        12,
+        16
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环"
+          },
+          "evidence": "用♠J铁索连环"
+        },
+        {
+          "op": "select_target",
+          "value": "左侧反贼黄忠",
+          "evidence": "先选左侧反贼黄忠"
+        },
+        {
+          "op": "select_target",
+          "value": "正上公孙瓒",
+          "evidence": "再选正上公孙瓒"
+        },
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "确认"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♥2火攻指定右侧反贼蒋钦。等他亮出♣A白银狮子，选刚夺到的♣A诸葛连弩确认同花色弃牌。",
+      "source_seconds": [
+        17,
+        24
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻指定右侧反贼蒋钦",
+            "target": "右侧反贼蒋钦"
+          },
+          "evidence": "用♥2火攻指定右侧反贼蒋钦"
+        },
+        {
+          "op": "wait",
+          "value": "等他亮出♣A白银狮子",
+          "evidence": "等他亮出♣A白银狮子"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♣A诸葛连弩"
+            ],
+            "instruction": "选刚夺到的♣A诸葛连弩确认同花色弃牌"
+          },
+          "evidence": "选刚夺到的♣A诸葛连弩确认同花色弃牌"
+        }
+      ],
+      "postcondition": "等他亮出♣A白银狮子"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用剩下的♠Q铁索连环，只选右侧蒋钦，确认。",
+      "source_seconds": [
+        24,
+        27
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠Q铁索连环",
+            "intent": "用",
+            "instruction": "用剩下的♠Q铁索连环"
+          },
+          "evidence": "用剩下的♠Q铁索连环"
+        },
+        {
+          "op": "select_target",
+          "value": "右侧蒋钦",
+          "evidence": "只选右侧蒋钦"
+        },
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "确认"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "用♥4火杀打正上公孙瓒。取消公孙瓒的求桃，让杀忠惩罚弃掉自身的♦2闪和装备；等火伤传至蒋钦，取消蒋钦的求桃并等其阵亡。",
+      "source_seconds": [
+        27,
+        49
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥4火杀",
+            "intent": "用",
+            "instruction": "用♥4火杀打正上公孙瓒",
+            "target": "正上公孙瓒"
+          },
+          "evidence": "用♥4火杀打正上公孙瓒"
+        },
+        {
+          "op": "cancel",
+          "value": "取消公孙瓒的求桃",
+          "evidence": "取消公孙瓒的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等火伤传至蒋钦",
+          "evidence": "等火伤传至蒋钦"
+        },
+        {
+          "op": "cancel",
+          "value": "取消蒋钦的求桃并等其阵亡",
+          "evidence": "取消蒋钦的求桃并等其阵亡"
+        }
+      ],
+      "postcondition": "等火伤传至蒋钦",
+      "unresolved": [
+        {
+          "source_text": "让杀忠惩罚弃掉自身的♦2闪和装备",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 7,
+      "pattern": "cancel",
+      "source_text": "用击杀蒋钦获得的♦A决斗打仍存活的左侧黄忠，取消求桃，等待通关。",
+      "source_seconds": [
+        49,
+        60
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关",
+      "unresolved": [
+        {
+          "source_text": "用击杀蒋钦获得的♦A决斗打仍存活的左侧黄忠",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

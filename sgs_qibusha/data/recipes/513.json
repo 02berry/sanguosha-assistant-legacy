@@ -1,0 +1,434 @@
+{
+  "stage": 513,
+  "title": "祝融夫人",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=113",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g513_cA_duel_on_table": {
+      "region": [
+        0.45729166666666665,
+        0.39351851851851855,
+        0.5411458333333333,
+        0.46574074074074073
+      ],
+      "template": "ui/stage513/g513_cA_duel_on_table.png",
+      "max_distance": 0.07
+    },
+    "g513_cA_duel_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7425925925925926,
+        0.26927083333333335,
+        0.8074074074074075
+      ],
+      "template": "ui/stage513/g513_cA_duel_raised.png",
+      "max_distance": 0.061
+    },
+    "g513_cA_duel_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.26927083333333335,
+        0.8231481481481482
+      ],
+      "template": "ui/stage513/g513_cA_duel_ready.png",
+      "max_distance": 0.061
+    },
+    "g513_cA_lion_chosen_pindian": {
+      "region": [
+        0.39427083333333335,
+        0.3101851851851852,
+        0.4895833333333333,
+        0.3851851851851852
+      ],
+      "template": "ui/stage513/g513_cA_lion_chosen_pindian.png",
+      "max_distance": 0.07
+    },
+    "g513_cA_lion_ready_pindian": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.26927083333333335,
+        0.8231481481481482
+      ],
+      "template": "ui/stage513/g513_cA_lion_ready_pindian.png",
+      "max_distance": 0.061
+    },
+    "g513_duel_target_prompt": {
+      "region": [
+        0.21875,
+        0.7185185185185186,
+        0.37864583333333335,
+        0.7444444444444445
+      ],
+      "template": "ui/stage513/g513_duel_target_prompt.png",
+      "max_distance": 0.07
+    },
+    "g513_fire_slash_target_prompt": {
+      "region": [
+        0.3651041666666667,
+        0.7157407407407408,
+        0.6302083333333334,
+        0.7472222222222222
+      ],
+      "template": "ui/stage513/g513_fire_slash_target_prompt.png",
+      "max_distance": 0.079
+    },
+    "g513_h4_fire_on_table": {
+      "region": [
+        0.45729166666666665,
+        0.39351851851851855,
+        0.5411458333333333,
+        0.46574074074074073
+      ],
+      "template": "ui/stage513/g513_h4_fire_on_table.png",
+      "max_distance": 0.07
+    },
+    "g513_h4_fire_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7472222222222222,
+        0.16510416666666666,
+        0.812962962962963
+      ],
+      "template": "ui/stage513/g513_h4_fire_raised.png",
+      "max_distance": 0.061
+    },
+    "g513_h4_fire_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16510416666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage513/g513_h4_fire_ready.png",
+      "max_distance": 0.061
+    },
+    "g513_h4_fire_ready_step2_0231": {
+      "region": [
+        0.07239583333333334,
+        0.7638888888888888,
+        0.16614583333333333,
+        0.8324074074074074
+      ],
+      "template": "ui/stage513/g513_h4_fire_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g513_hK_horse_retained": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16510416666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage513/g513_hK_horse_retained.png",
+      "max_distance": 0.061
+    },
+    "g513_lieren_offer_prompt": {
+      "region": [
+        0.23177083333333334,
+        0.7157407407407408,
+        0.31666666666666665,
+        0.7472222222222222
+      ],
+      "template": "ui/stage513/g513_lieren_offer_prompt.png",
+      "max_distance": 0.07
+    },
+    "g513_lieren_pindian_confirm_green": {
+      "region": [
+        0.4473958333333333,
+        0.5861111111111111,
+        0.5526041666666667,
+        0.6277777777777778
+      ],
+      "template": "ui/stage513/g513_lieren_pindian_confirm_green.png",
+      "max_distance": 0.09
+    },
+    "g513_lieren_pindian_disabled": {
+      "region": [
+        0.4473958333333333,
+        0.5731481481481482,
+        0.55,
+        0.6277777777777778
+      ],
+      "template": "ui/stage513/g513_lieren_pindian_disabled.png",
+      "max_distance": 0.07
+    },
+    "g513_lieren_pindian_title": {
+      "region": [
+        0.46041666666666664,
+        0.21851851851851853,
+        0.5526041666666667,
+        0.2759259259259259
+      ],
+      "template": "ui/stage513/g513_lieren_pindian_title.png",
+      "max_distance": 0.09
+    },
+    "g513_lieren_pindian_title_after_choice": {
+      "region": [
+        0.46041666666666664,
+        0.23703703703703705,
+        0.5541666666666667,
+        0.28888888888888886
+      ],
+      "template": "ui/stage513/g513_lieren_pindian_title_after_choice.png",
+      "max_distance": 0.09
+    },
+    "g513_zhugeliang_dead": {
+      "region": [
+        0.45729166666666665,
+        0.04722222222222222,
+        0.5411458333333333,
+        0.3101851851851852
+      ],
+      "template": "ui/stage513/g513_zhugeliang_dead.png",
+      "max_distance": 0.12
+    },
+    "g513_zhugeliang_duel_selected": {
+      "region": [
+        0.428125,
+        0.27037037037037037,
+        0.5703125,
+        0.3537037037037037
+      ],
+      "template": "ui/stage513/g513_zhugeliang_duel_selected.png",
+      "max_distance": 0.115
+    },
+    "g513_zhugeliang_dying_prompt": {
+      "region": [
+        0.35625,
+        0.7157407407407408,
+        0.6520833333333333,
+        0.75
+      ],
+      "template": "ui/stage513/g513_zhugeliang_dying_prompt.png",
+      "max_distance": 0.08
+    },
+    "g513_zhugeliang_slash_selected": {
+      "region": [
+        0.4296875,
+        0.27037037037037037,
+        0.571875,
+        0.35648148148148145
+      ],
+      "template": "ui/stage513/g513_zhugeliang_slash_selected.png",
+      "max_distance": 0.083
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g513_native_duel_card": {
+      "hand_template": "ui/hand/card_duel_club_a.png",
+      "hand_state": "ready",
+      "slot_hint": 328,
+      "video_compatible": true
+    },
+    "g513_duel_second_slot_raised": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g513_native_zhugeliang_selected": {
+      "region": [
+        0.43072916666666666,
+        0.3074074074074074,
+        0.56875,
+        0.35
+      ],
+      "selected_glow": 0.046
+    },
+    "pindian_selection_countdown": {
+      "countdown_layout": "single_row_picker_confirm"
+    },
+    "pindian_confirmation_countdown": {
+      "countdown_layout": "pindian_reward"
+    },
+    "pindian_own_card_present_1": {
+      "region": [
+        0.40520833333333334,
+        0.31851851851851853,
+        0.47604166666666664,
+        0.37777777777777777
+      ],
+      "min_brightness": 0.48
+    },
+    "pindian_active_confirm": {
+      "region": [
+        0.4515625,
+        0.575,
+        0.5484375,
+        0.6212962962962963
+      ],
+      "green_button": 0.24
+    },
+    "pindian_standard_2_2_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready",
+    "g513_native_duel_card"
+  ],
+  "actions": [
+    {
+      "label": "选择首槽红桃4火杀",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.1140625,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g513_h4_fire_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g513_h4_fire_ready_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "核对诸葛亮已自动选中并出红桃4火杀",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g513_zhugeliang_slash_selected",
+        "g513_h4_fire_raised",
+        "g513_fire_slash_target_prompt"
+      ]
+    },
+    {
+      "label": "确认发动烈刃",
+      "timeout": 16,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g513_lieren_offer_prompt",
+        "g513_h4_fire_on_table"
+      ],
+      "skip_if": [
+        [
+          "pindian_selection_countdown"
+        ],
+        [
+          "pindian_confirmation_countdown",
+          "pindian_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "skill": "拼点",
+      "hand_slot": {
+        "slot": 2,
+        "count": 2
+      },
+      "card": "梅花A白银狮子",
+      "auxiliary": [
+        "g513_lieren_pindian_title",
+        "g513_lieren_pindian_disabled",
+        "g513_cA_lion_ready_pindian"
+      ]
+    },
+    {
+      "label": "选择拼点换来的梅花A决斗",
+      "timeout": 16,
+      "settle": 0,
+      "tap": "g513_native_duel_card",
+      "expect": [
+        "battle_idle",
+        "g513_native_duel_card"
+      ]
+    },
+    {
+      "label": "核对诸葛亮已自动选中并出梅花A决斗",
+      "timeout": 16,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g513_duel_second_slot_raised",
+        "g513_native_zhugeliang_selected"
+      ]
+    },
+    {
+      "label": "取消诸葛亮濒死求桃",
+      "timeout": 16,
+      "settle": 0.14,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g513_zhugeliang_dying_prompt",
+        "g513_cA_duel_on_table"
+      ],
+      "skip_if": [
+        [
+          "g513_zhugeliang_dead"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

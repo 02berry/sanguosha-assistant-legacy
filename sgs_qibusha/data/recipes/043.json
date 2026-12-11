@@ -1,0 +1,163 @@
+{
+  "stage": 43,
+  "title": "缠斗马超",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1wpXHBaE1m/?p=3",
+  "locators": {
+    "guide43_ma_uses_slash": {
+      "region": [
+        0.4791666666666667,
+        0.10740740740740741,
+        0.5223958333333333,
+        0.24537037037037038
+      ],
+      "template": "ui/guide43_ma_uses_slash.png",
+      "max_distance": 0.085
+    },
+    "guide43_xuchu_receives_slash": {
+      "region": [
+        0.9057291666666667,
+        0.7305555555555555,
+        0.9453125,
+        0.9212962962962963
+      ],
+      "template": "ui/guide43_xuchu_receives_slash.png",
+      "max_distance": 0.085
+    },
+    "guide43_cancel": {
+      "region": [
+        0.6359375,
+        0.6324074074074074,
+        0.7166666666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/guide43_cancel.png",
+      "max_distance": 0.075
+    }
+  },
+  "actions": [
+    {
+      "label": "00_luoyi",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 1.1,
+      "timeout": 26,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "01_spade_duel_ready",
+      "expect": [
+        "battle_idle",
+        "card_duel_diamond_a_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 25,
+      "tap": [
+        0.21875,
+        0.8731481481481481
+      ]
+    },
+    {
+      "label": "02_spade_duel_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 1.1,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "03_duel_response",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 0.98,
+      "timeout": 22,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ]
+    },
+    {
+      "label": "04_borrow_ready",
+      "expect": [
+        "battle_idle",
+        "card_borrow_club_q_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": "card_borrow_club_q_ready"
+    },
+    {
+      "label": "07_borrow_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_borrow_club_q_raised",
+        "guide43_ma_uses_slash",
+        "guide43_xuchu_receives_slash"
+      ],
+      "settle": 1.25,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "08_borrow_dodge",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide43_cancel"
+      ],
+      "settle": 1.01,
+      "timeout": 25,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "skip_if": [
+        "battle_idle",
+        "card_duel_diamond_a_ready"
+      ]
+    },
+    {
+      "label": "09_diamond_duel_ready",
+      "expect": [
+        "battle_idle",
+        "card_duel_diamond_a_ready"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": "card_duel_diamond_a_ready"
+    },
+    {
+      "label": "10_diamond_duel_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_duel_diamond_a_raised"
+      ],
+      "settle": 1.15,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "11_slash_ready",
+      "expect": [
+        "battle_idle"
+      ],
+      "settle": 0.35,
+      "timeout": 12,
+      "tap": [
+        0.11979166666666667,
+        0.8731481481481481
+      ]
+    },
+    {
+      "label": "12_slash_confirm",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 1.14,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    }
+  ]
+}

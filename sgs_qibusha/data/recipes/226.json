@@ -1,0 +1,301 @@
+{
+  "stage": 226,
+  "title": "权柄交持",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1oqXvBbEys/?p=6",
+  "locators": {
+    "g226_banquet_button": {
+      "region": [
+        0.7651041666666667,
+        0.8435185185185186,
+        0.8395833333333333,
+        0.8814814814814815
+      ],
+      "template": "ui/stage226/banquet_button.png",
+      "max_distance": 0.1
+    },
+    "g226_banquet_prompt": {
+      "region": [
+        0.33541666666666664,
+        0.7166666666666667,
+        0.6182291666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage226/g226_banquet_prompt_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g226_sliang_opening_one": {
+      "region": [
+        0.4390625,
+        0.3101851851851852,
+        0.46145833333333336,
+        0.34074074074074073
+      ],
+      "template": "ui/stage226/sliang_opening_one.png",
+      "max_distance": 0.12
+    },
+    "g226_sliang_selected": {
+      "region": [
+        0.42916666666666664,
+        0.07407407407407407,
+        0.4348958333333333,
+        0.2962962962962963
+      ],
+      "selected_glow": 0.1
+    },
+    "g226_snatch": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "max_distance": 0.081
+    },
+    "g226_snatch_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "max_distance": 0.081
+    },
+    "g226_blade": {
+      "region": [
+        0.17291666666666666,
+        0.7648148148148148,
+        0.2515625,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_ancient_blade_spade_a.png",
+      "max_distance": 0.081
+    },
+    "g226_blade_up": {
+      "region": [
+        0.17291666666666666,
+        0.7490740740740741,
+        0.2515625,
+        0.825
+      ],
+      "template": "ui/hand/card_ancient_blade_spade_a.png",
+      "max_distance": 0.081
+    },
+    "g226_thunder": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_thunder_spade_4.png",
+      "max_distance": 0.081
+    },
+    "g226_thunder_up": {
+      "region": [
+        0.07447916666666667,
+        0.7490740740740741,
+        0.153125,
+        0.825
+      ],
+      "template": "ui/hand/card_slash_thunder_spade_4.png",
+      "max_distance": 0.081
+    },
+    "g226_snatch_window": {
+      "region": [
+        0.4244791666666667,
+        0.2712962962962963,
+        0.5994791666666667,
+        0.31296296296296294
+      ],
+      "template": "ui/stage226/snatch_window.png",
+      "max_distance": 0.102
+    },
+    "g226_blade_panel": {
+      "region": [
+        0.128125,
+        0.5101851851851852,
+        0.221875,
+        0.7342592592592593
+      ],
+      "template": "ui/stage226/g226_blade_panel_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g226_sliang_dying": {
+      "region": [
+        0.4817708333333333,
+        0.11481481481481481,
+        0.5114583333333333,
+        0.2175925925925926
+      ],
+      "template": "ui/stage226/sliang_dying.png",
+      "max_distance": 0.117
+    },
+    "g226_sliang_rescue": {
+      "region": [
+        0.3411458333333333,
+        0.7083333333333334,
+        0.5989583333333334,
+        0.737037037037037
+      ],
+      "template": "ui/stage226/sliang_rescue.png",
+      "max_distance": 0.123
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "发动宴诛",
+      "expect": [
+        "battle_idle",
+        "g226_banquet_button",
+        "g226_sliang_opening_one"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g226_banquet_button"
+    },
+    {
+      "label": "确认对孙亮发动宴诛",
+      "expect": [
+        "battle_active_confirm",
+        "g226_sliang_selected",
+        "g226_banquet_prompt"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择方片3顺手牵羊",
+      "expect": [
+        "battle_idle",
+        "g226_snatch"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g226_snatch"
+    },
+    {
+      "label": "确认对孙亮使用顺手牵羊",
+      "expect": [
+        "battle_active_confirm",
+        "g226_sliang_selected",
+        "g226_snatch_up"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选装备栏第1槽的古锭刀",
+      "expect": [
+        "g226_snatch_window",
+        "g226_blade_panel"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g226_blade_panel",
+      "expect_any": [
+        [
+          "g226_snatch_window",
+          "g226_blade_panel"
+        ]
+      ]
+    },
+    {
+      "label": "选择黑桃A古锭刀",
+      "expect": [
+        "battle_idle",
+        "g226_blade"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g226_blade"
+    },
+    {
+      "label": "确认装备古锭刀",
+      "expect": [
+        "battle_active_confirm",
+        "g226_blade_up"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "选择黑桃4雷杀",
+      "expect": [
+        "battle_idle",
+        "g226_thunder"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": "g226_thunder"
+    },
+    {
+      "label": "确认对孙亮使用黑桃4雷杀",
+      "expect": [
+        "battle_active_confirm",
+        "g226_sliang_selected",
+        "g226_thunder_up"
+      ],
+      "settle": 0.12,
+      "timeout": 14,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ]
+    },
+    {
+      "label": "孙亮濒死时取消求桃",
+      "expect": [
+        "guide_cancel",
+        "battle_disabled_confirm",
+        "g226_sliang_rescue",
+        "g226_sliang_dying"
+      ],
+      "settle": 0.12,
+      "timeout": 23,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "result_back"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "stage": 158,
+  "source": "https://www.bilibili.com/video/BV1wqXTBdEpW/?p=8",
+  "stage_name": "一战相识",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "廖化",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "当先给予额外出牌阶段，先用♥Q过河拆桥弃掉正上主公关羽的唯一手牌♦2闪。保留其装备区。",
+      "source_seconds": [
+        0,
+        4
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥Q过河拆桥",
+            "intent": "用",
+            "instruction": "用♥Q过河拆桥弃掉正上主公关羽的唯一手牌♦2闪"
+          },
+          "evidence": "先用♥Q过河拆桥弃掉正上主公关羽的唯一手牌♦2闪"
+        }
+      ],
+      "postcondition": "保留其装备区",
+      "unresolved": [
+        {
+          "source_text": "当先给予额外出牌阶段",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♦6杀打关羽。点击结束出牌结束当先阶段，等正常摸牌得到♦7杀、♦2闪，再在正常出牌阶段用♦7杀打关羽。",
+      "source_seconds": [
+        4,
+        8
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀打关羽",
+            "target": "关羽"
+          },
+          "evidence": "用♦6杀打关羽"
+        },
+        {
+          "op": "end_play",
+          "value": "点击结束出牌结束当先阶段",
+          "evidence": "点击结束出牌结束当先阶段"
+        },
+        {
+          "op": "wait",
+          "value": "等正常摸牌得到♦7杀、♦2闪",
+          "evidence": "等正常摸牌得到♦7杀、♦2闪"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦7杀",
+            "intent": "用",
+            "instruction": "用♦7杀打关羽",
+            "target": "关羽"
+          },
+          "evidence": "再在正常出牌阶段用♦7杀打关羽",
+          "when": "在正常出牌阶段"
+        }
+      ],
+      "postcondition": "等正常摸牌得到♦7杀、♦2闪"
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "使用♣7南蛮入侵，等结算。接着依次用♣A决斗和♦A决斗打关羽。关羽濒死时取消求桃，等待通关。",
+      "source_seconds": [
+        8,
+        22
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "使用",
+            "instruction": "使用♣7南蛮入侵"
+          },
+          "evidence": "使用♣7南蛮入侵"
+        },
+        {
+          "op": "wait",
+          "value": "等结算",
+          "evidence": "等结算"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣A决斗",
+            "intent": "用",
+            "instruction": "依次用♣A决斗和♦A决斗打关羽",
+            "cards": [
+              "♣A决斗",
+              "♦A决斗"
+            ],
+            "literal_order": true,
+            "target": "关羽"
+          },
+          "evidence": "接着依次用♣A决斗和♦A决斗打关羽"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "依次用♣A决斗和♦A决斗打关羽",
+            "cards": [
+              "♣A决斗",
+              "♦A决斗"
+            ],
+            "literal_order": true,
+            "target": "关羽"
+          },
+          "evidence": "接着依次用♣A决斗和♦A决斗打关羽"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "关羽濒死时取消求桃",
+          "when": "关羽濒死"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等结算。等待通关"
+    }
+  ]
+}

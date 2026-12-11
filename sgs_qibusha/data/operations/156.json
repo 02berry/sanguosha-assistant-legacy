@@ -1,0 +1,164 @@
+{
+  "stage": 156,
+  "source": "https://www.bilibili.com/video/BV1wqXTBdEpW/?p=6",
+  "stage_name": "伐吴首功",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "关兴张苞",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "confirm",
+      "source_text": "摸牌时确认父魂，等摸到♦6杀和♣2杀并获得武圣、咆哮。",
+      "source_seconds": [
+        1,
+        3
+      ],
+      "phase": "draw",
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认父魂",
+          "evidence": "摸牌时确认父魂",
+          "when": "摸牌"
+        },
+        {
+          "op": "wait",
+          "value": "等摸到♦6杀和♣2杀并获得武圣、咆哮",
+          "evidence": "等摸到♦6杀和♣2杀并获得武圣、咆哮"
+        }
+      ],
+      "postcondition": "等摸到♦6杀和♣2杀并获得武圣、咆哮"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♥Q过河拆桥指定正上主公朱然，弃掉他唯一的♦2闪。",
+      "source_seconds": [
+        2,
+        4
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥Q过河拆桥",
+            "intent": "用",
+            "instruction": "用♥Q过河拆桥指定正上主公朱然",
+            "target": "正上主公朱然"
+          },
+          "evidence": "用♥Q过河拆桥指定正上主公朱然"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃掉他唯一的♦2闪",
+            "cards": [
+              "♦2闪"
+            ]
+          },
+          "evidence": "弃掉他唯一的♦2闪"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "依次用♣2杀、♦6杀、♦A决斗打朱然。两次杀分别使用实体牌，后一张等咆哮结算。",
+      "source_seconds": [
+        4,
+        8
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣2杀",
+            "intent": "用",
+            "instruction": "依次用♣2杀、♦6杀、♦A决斗打朱然",
+            "cards": [
+              "♣2杀",
+              "♦6杀",
+              "♦A决斗"
+            ],
+            "literal_order": true,
+            "target": "朱然"
+          },
+          "evidence": "依次用♣2杀、♦6杀、♦A决斗打朱然"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "依次用♣2杀、♦6杀、♦A决斗打朱然",
+            "cards": [
+              "♣2杀",
+              "♦6杀",
+              "♦A决斗"
+            ],
+            "literal_order": true,
+            "target": "朱然"
+          },
+          "evidence": "依次用♣2杀、♦6杀、♦A决斗打朱然"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "intent": "用",
+            "instruction": "依次用♣2杀、♦6杀、♦A决斗打朱然",
+            "cards": [
+              "♣2杀",
+              "♦6杀",
+              "♦A决斗"
+            ],
+            "literal_order": true,
+            "target": "朱然"
+          },
+          "evidence": "依次用♣2杀、♦6杀、♦A决斗打朱然"
+        }
+      ],
+      "postcondition": "后一张等咆哮结算",
+      "unresolved": [
+        {
+          "source_text": "两次杀分别使用实体牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♣7南蛮入侵。取消朱然濒死求桃，等待通关。",
+      "source_seconds": [
+        8,
+        16
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "用",
+            "instruction": "用♣7南蛮入侵"
+          },
+          "evidence": "用♣7南蛮入侵"
+        },
+        {
+          "op": "cancel",
+          "value": "取消朱然濒死求桃",
+          "evidence": "取消朱然濒死求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等待通关"
+    }
+  ]
+}

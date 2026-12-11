@@ -1,0 +1,512 @@
+{
+  "stage": 257,
+  "title": "大战潼关",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=57",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g257_diamond_a_duel_raised": {
+      "region": [
+        0.1796875,
+        0.7342592592592593,
+        0.27239583333333334,
+        0.7814814814814814
+      ],
+      "template": "ui/stage257/g257_diamond_a_duel_raised.png",
+      "max_distance": 0.07
+    },
+    "g257_diamond_a_duel_ready": {
+      "region": [
+        0.1796875,
+        0.7555555555555555,
+        0.27239583333333334,
+        0.8333333333333334
+      ],
+      "template": "ui/stage257/g257_diamond_a_duel_ready.png",
+      "max_distance": 0.075
+    },
+    "g257_heart4_fire_slash_raised": {
+      "region": [
+        0.07291666666666667,
+        0.737037037037037,
+        0.16510416666666666,
+        0.8018518518518518
+      ],
+      "template": "ui/stage257/g257_heart4_fire_slash_raised.png",
+      "max_distance": 0.074
+    },
+    "g257_heart7_ex_nihilo_raised": {
+      "region": [
+        0.3848958333333333,
+        0.7342592592592593,
+        0.47708333333333336,
+        0.7814814814814814
+      ],
+      "template": "ui/stage257/g257_heart7_ex_nihilo_raised.png",
+      "max_distance": 0.07
+    },
+    "g257_heart7_ex_nihilo_raised_live0614f": {
+      "region": [
+        0.3697916666666667,
+        0.7453703703703703,
+        0.46510416666666665,
+        0.8398148148148148
+      ],
+      "template": "ui/stage257/g257_heart7_ex_nihilo_raised_live0614f.png",
+      "max_distance": 0.084
+    },
+    "g257_heart7_ex_nihilo_ready": {
+      "region": [
+        0.36822916666666666,
+        0.7648148148148148,
+        0.4588541666666667,
+        0.8296296296296296
+      ],
+      "template": "ui/stage257/g257_heart7_ex_nihilo_ready_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g257_litong_linked": {
+      "region": [
+        0.051041666666666666,
+        0.32314814814814813,
+        0.16666666666666666,
+        0.3675925925925926
+      ],
+      "template": "ui/stage257/g257_litong_linked.png",
+      "max_distance": 0.085
+    },
+    "g257_litong_selected": {
+      "region": [
+        0.058333333333333334,
+        0.5203703703703704,
+        0.16822916666666668,
+        0.549074074074074
+      ],
+      "selected_glow": 0.095
+    },
+    "g257_spade3_wine_on_table": {
+      "region": [
+        0.4588541666666667,
+        0.3962962962962963,
+        0.5338541666666666,
+        0.46574074074074073
+      ],
+      "template": "ui/stage257/g257_spade3_wine_on_table.png",
+      "max_distance": 0.08
+    },
+    "g257_spade3_wine_raised": {
+      "region": [
+        0.38645833333333335,
+        0.7342592592592593,
+        0.4786458333333333,
+        0.7814814814814814
+      ],
+      "template": "ui/stage257/g257_spade3_wine_raised.png",
+      "max_distance": 0.07
+    },
+    "g257_spade3_wine_ready": {
+      "region": [
+        0.38645833333333335,
+        0.7555555555555555,
+        0.4786458333333333,
+        0.8333333333333334
+      ],
+      "template": "ui/stage257/g257_spade3_wine_ready.png",
+      "max_distance": 0.075
+    },
+    "g257_spade4_thunder_slash": {
+      "region": [
+        0.07604166666666666,
+        0.7574074074074074,
+        0.16822916666666668,
+        0.8305555555555556
+      ],
+      "template": "ui/stage257/g257_spade4_thunder_slash.png",
+      "max_distance": 0.07
+    },
+    "g257_spade4_thunder_slash_on_table": {
+      "region": [
+        0.45729166666666665,
+        0.39814814814814814,
+        0.5338541666666666,
+        0.45092592592592595
+      ],
+      "template": "ui/stage257/g257_spade4_thunder_slash_on_table.png",
+      "max_distance": 0.09
+    },
+    "g257_spade_j_chain_raised": {
+      "region": [
+        0.3848958333333333,
+        0.7342592592592593,
+        0.47708333333333336,
+        0.7814814814814814
+      ],
+      "template": "ui/stage257/g257_spade_j_chain_raised.png",
+      "max_distance": 0.1
+    },
+    "g257_spade_j_chain_ready": {
+      "region": [
+        0.3848958333333333,
+        0.7555555555555555,
+        0.47708333333333336,
+        0.8333333333333334
+      ],
+      "template": "ui/stage257/g257_spade_j_chain_ready.png",
+      "max_distance": 0.075
+    },
+    "g257_tingwei_prompt": {
+      "region": [
+        0.28177083333333336,
+        0.7111111111111111,
+        0.46927083333333336,
+        0.7425925925925926
+      ],
+      "template": "ui/stage257/g257_tingwei_prompt.png",
+      "max_distance": 0.066
+    },
+    "g257_xuchu_death_stamp": {
+      "region": [
+        0.4661458333333333,
+        0.06759259259259259,
+        0.5453125,
+        0.2916666666666667
+      ],
+      "template": "ui/stage257/g257_xuchu_death_stamp.png",
+      "max_distance": 0.075
+    },
+    "g257_xuchu_duel_requires_slash": {
+      "region": [
+        0.3609375,
+        0.7111111111111111,
+        0.5541666666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage257/g257_xuchu_duel_requires_slash.png",
+      "max_distance": 0.078
+    },
+    "g257_xuchu_dying": {
+      "region": [
+        0.3546875,
+        0.7138888888888889,
+        0.5557291666666667,
+        0.7398148148148148
+      ],
+      "template": "ui/stage257/g257_xuchu_dying.png",
+      "max_distance": 0.074
+    },
+    "g257_xuchu_linked": {
+      "region": [
+        0.43385416666666665,
+        0.13055555555555556,
+        0.5614583333333333,
+        0.17407407407407408
+      ],
+      "template": "ui/stage257/g257_xuchu_linked.png",
+      "max_distance": 0.09
+    },
+    "g257_xuchu_one_hp_link_resolved": {
+      "region": [
+        0.43854166666666666,
+        0.20277777777777778,
+        0.4588541666666667,
+        0.28888888888888886
+      ],
+      "template": "ui/stage257/g257_xuchu_one_hp_link_resolved.png",
+      "max_distance": 0.1
+    },
+    "g257_xuchu_selected": {
+      "region": [
+        0.44583333333333336,
+        0.32314814814814813,
+        0.5572916666666666,
+        0.3537037037037037
+      ],
+      "selected_glow": 0.1
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选择红桃7无中生有",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g257_heart7_ex_nihilo_ready",
+      "expect": [
+        "g257_heart7_ex_nihilo_ready",
+        "battle_idle",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "确认无中生有，消耗张郃的无懈可击",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g257_heart7_ex_nihilo_raised"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g257_heart7_ex_nihilo_raised_live0614f"
+        ]
+      ]
+    },
+    {
+      "label": "选择已在手中的黑桃J铁索连环",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g257_spade_j_chain_ready",
+      "expect": [
+        "g257_spade_j_chain_ready",
+        "battle_idle",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "铁索先选左侧李通",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.1140625,
+        0.3592592592592593
+      ],
+      "expect": [
+        "g257_spade_j_chain_raised",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        "g257_spade_j_chain_raised",
+        "g257_litong_selected",
+        "battle_active_confirm"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索再选正上主公许褚",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1638888888888889
+      ],
+      "expect": [
+        "g257_spade_j_chain_raised",
+        "g257_litong_selected",
+        "battle_active_confirm"
+      ],
+      "skip_if": [
+        "g257_spade_j_chain_raised",
+        "g257_litong_selected",
+        "g257_xuchu_selected",
+        "battle_active_confirm"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认李通和许褚都连环",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g257_spade_j_chain_raised",
+        "g257_litong_selected",
+        "g257_xuchu_selected"
+      ]
+    },
+    {
+      "label": "选择黑桃3酒",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g257_spade3_wine_ready",
+      "expect": [
+        "g257_spade3_wine_ready",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g257_litong_linked",
+        "g257_xuchu_linked"
+      ]
+    },
+    {
+      "label": "确认饮酒",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g257_spade3_wine_raised"
+      ]
+    },
+    {
+      "label": "将黑桃4雷杀拖给左侧穿藤甲的李通",
+      "timeout": 20,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.12395833333333334,
+          0.8694444444444445
+        ],
+        "end": [
+          0.1140625,
+          0.3592592592592593
+        ],
+        "milliseconds": 470
+      },
+      "expect": [
+        "g257_spade4_thunder_slash",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g257_litong_linked",
+        "g257_xuchu_linked",
+        "g257_spade3_wine_on_table"
+      ]
+    },
+    {
+      "label": "核对霆威自动选中仍是李通并确认",
+      "timeout": 30,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g257_tingwei_prompt",
+        "g257_spade4_thunder_slash_on_table",
+        "g257_litong_selected"
+      ]
+    },
+    {
+      "label": "雷伤传导后，选择方片A决斗",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g257_diamond_a_duel_ready",
+      "expect": [
+        "g257_diamond_a_duel_ready",
+        "g257_xuchu_one_hp_link_resolved",
+        "battle_idle",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "决斗指定正上许褚",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1638888888888889
+      ],
+      "expect": [
+        "g257_diamond_a_duel_raised",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        "g257_diamond_a_duel_raised",
+        "g257_xuchu_selected",
+        "battle_active_confirm"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对许褚使用决斗",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g257_diamond_a_duel_raised",
+        "g257_xuchu_selected"
+      ]
+    },
+    {
+      "label": "许褚先出杀，确认客户端唯一自动抬起的红桃4火杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g257_xuchu_duel_requires_slash",
+        "g257_heart4_fire_slash_raised"
+      ]
+    },
+    {
+      "label": "取消许褚求桃并等待胜利",
+      "timeout": 28,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "guide_cancel",
+        "g257_xuchu_dying",
+        "battle_disabled_confirm"
+      ],
+      "skip_if": [
+        [
+          "g257_xuchu_death_stamp"
+        ],
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

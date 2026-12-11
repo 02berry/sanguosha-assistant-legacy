@@ -1,0 +1,741 @@
+{
+  "stage": 523,
+  "title": "宛城尽孝",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=123",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g523_caocao_dying": {
+      "template": "ui/stage523/g523_caocao_dying.png",
+      "region": [
+        0.3609375,
+        0.7138888888888889,
+        0.6510416666666666,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g523_close_deck_after_jiaxu": {
+      "template": "ui/stage523/g523_close_deck_after_jiaxu.png",
+      "region": [
+        0.44583333333333336,
+        0.5888888888888889,
+        0.5541666666666667,
+        0.6351851851851852
+      ],
+      "max_distance": 0.1
+    },
+    "g523_close_deck_after_zhangxiu": {
+      "template": "ui/stage523/g523_close_deck_after_zhangxiu.png",
+      "region": [
+        0.44583333333333336,
+        0.5888888888888889,
+        0.5541666666666667,
+        0.6351851851851852
+      ],
+      "max_distance": 0.1
+    },
+    "g523_club7_invasion_ready": {
+      "template": "ui/stage523/g523_club7_invasion_ready.png",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.23385416666666667,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g523_club7_invasion_selected": {
+      "template": "ui/stage523/g523_club7_invasion_selected.png",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g523_club_ace_duel_ready": {
+      "template": "ui/stage523/g523_club_ace_duel_ready.png",
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.13020833333333334,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g523_deck_after_jiaxu": {
+      "template": "ui/stage523/g523_deck_after_jiaxu.png",
+      "region": [
+        0.4239583333333333,
+        0.19537037037037036,
+        0.5776041666666667,
+        0.26296296296296295
+      ],
+      "max_distance": 0.1
+    },
+    "g523_deck_after_zhangxiu": {
+      "template": "ui/stage523/g523_deck_after_zhangxiu.png",
+      "region": [
+        0.4239583333333333,
+        0.19537037037037036,
+        0.5776041666666667,
+        0.26296296296296295
+      ],
+      "max_distance": 0.1
+    },
+    "g523_diamond2_jink_ready": {
+      "template": "ui/stage523/g523_diamond2_jink_ready.png",
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.13020833333333334,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g523_diamond2_jink_selected": {
+      "template": "ui/stage523/g523_diamond2_jink_selected.png",
+      "region": [
+        0.07604166666666666,
+        0.75,
+        0.13020833333333334,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g523_diamond_ace_duel_after_kill": {
+      "template": "ui/stage523/g523_diamond_ace_duel_after_kill.png",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.23385416666666667,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g523_diamond_jack_jink_dimmed": {
+      "template": "ui/stage523/g523_diamond_jack_jink_dimmed.png",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.23385416666666667,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g523_diamond_jack_jink_dimmed_step2_0231": {
+      "region": [
+        0.171875,
+        0.7638888888888888,
+        0.26510416666666664,
+        0.8342592592592593
+      ],
+      "template": "ui/stage523/g523_diamond_jack_jink_dimmed_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g523_diamond_jack_jink_ready": {
+      "template": "ui/stage523/g523_diamond_jack_jink_ready.png",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.23385416666666667,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g523_diamond_jack_jink_selected": {
+      "template": "ui/stage523/g523_diamond_jack_jink_selected.png",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g523_diamond_king_slash_dimmed": {
+      "template": "ui/stage523/g523_diamond_king_slash_dimmed.png",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.23385416666666667,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g523_diamond_king_slash_ready": {
+      "template": "ui/stage523/g523_diamond_king_slash_ready.png",
+      "region": [
+        0.1796875,
+        0.762962962962963,
+        0.23385416666666667,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g523_diamond_king_slash_selected": {
+      "template": "ui/stage523/g523_diamond_king_slash_selected.png",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g523_diamond_queen_peach_dimmed": {
+      "template": "ui/stage523/g523_diamond_queen_peach_dimmed.png",
+      "region": [
+        0.2838541666666667,
+        0.762962962962963,
+        0.3380208333333333,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g523_diamond_queen_peach_selected": {
+      "template": "ui/stage523/g523_diamond_queen_peach_selected.png",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g523_heart10_slash_ready": {
+      "template": "ui/stage523/g523_heart10_slash_ready.png",
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.13020833333333334,
+        0.8305555555555556
+      ],
+      "max_distance": 0.09
+    },
+    "g523_heart3_peach_selected": {
+      "template": "ui/stage523/g523_heart3_peach_selected.png",
+      "region": [
+        0.1796875,
+        0.75,
+        0.23385416666666667,
+        0.8175925925925925
+      ],
+      "max_distance": 0.09
+    },
+    "g523_jiaxu_defeated": {
+      "template": "ui/stage523/g523_jiaxu_defeated.png",
+      "region": [
+        0.45625,
+        0.05462962962962963,
+        0.5484375,
+        0.29907407407407405
+      ],
+      "max_distance": 0.11
+    },
+    "g523_jiaxu_dying": {
+      "template": "ui/stage523/g523_jiaxu_dying.png",
+      "region": [
+        0.3578125,
+        0.7138888888888889,
+        0.6510416666666666,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g523_jiaxu_target_top": {
+      "template": "ui/stage523/g523_jiaxu_target_top.png",
+      "region": [
+        0.43854166666666666,
+        0.03148148148148148,
+        0.475,
+        0.14814814814814814
+      ],
+      "max_distance": 0.11
+    },
+    "g523_kangkai_gift_for_caocao": {
+      "template": "ui/stage523/g523_kangkai_gift_for_caocao.png",
+      "region": [
+        0.3609375,
+        0.7138888888888889,
+        0.6375,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g523_kangkai_of_slash_on_jiaxu": {
+      "template": "ui/stage523/g523_kangkai_of_slash_on_jiaxu.png",
+      "region": [
+        0.29322916666666665,
+        0.7138888888888889,
+        0.7067708333333333,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g523_kangkai_offer_for_caocao": {
+      "template": "ui/stage523/g523_kangkai_offer_for_caocao.png",
+      "region": [
+        0.29791666666666666,
+        0.7138888888888889,
+        0.7078125,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g523_kangkai_offer_for_caocao_step2_0231": {
+      "region": [
+        0.2869791666666667,
+        0.7185185185185186,
+        0.7125,
+        0.7444444444444445
+      ],
+      "template": "ui/stage523/g523_kangkai_offer_for_caocao_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g523_zhangxiu_defeated": {
+      "template": "ui/stage523/g523_zhangxiu_defeated.png",
+      "region": [
+        0.06979166666666667,
+        0.25,
+        0.1625,
+        0.5055555555555555
+      ],
+      "max_distance": 0.11
+    },
+    "g523_zhangxiu_dying": {
+      "template": "ui/stage523/g523_zhangxiu_dying.png",
+      "region": [
+        0.3578125,
+        0.7138888888888889,
+        0.6510416666666666,
+        0.7444444444444445
+      ],
+      "max_distance": 0.1
+    },
+    "g523_zhangxiu_target_on_left": {
+      "template": "ui/stage523/g523_zhangxiu_target_on_left.png",
+      "region": [
+        0.051041666666666666,
+        0.23148148148148148,
+        0.10364583333333334,
+        0.39351851851851855
+      ],
+      "max_distance": 0.12
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "确认第一次慷忾给曹操摸牌",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g523_kangkai_offer_for_caocao",
+        "g523_diamond_jack_jink_dimmed"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g523_kangkai_offer_for_caocao_step2_0231",
+          "g523_diamond_jack_jink_dimmed_step2_0231"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g523_kangkai_gift_for_caocao",
+          "g523_diamond_jack_jink_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第一次赠牌选方块J闪",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g523_diamond_jack_jink_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g523_kangkai_gift_for_caocao",
+        "g523_diamond_jack_jink_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g523_kangkai_gift_for_caocao",
+          "g523_diamond_jack_jink_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认把方块J闪给曹操",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g523_kangkai_gift_for_caocao",
+        "g523_diamond_jack_jink_selected"
+      ]
+    },
+    {
+      "label": "确认第二次慷忾",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g523_kangkai_offer_for_caocao",
+        "g523_diamond_queen_peach_dimmed"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g523_kangkai_gift_for_caocao",
+          "g523_diamond2_jink_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第二次赠牌选方块2闪",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g523_diamond2_jink_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g523_kangkai_gift_for_caocao",
+        "g523_diamond2_jink_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g523_kangkai_gift_for_caocao",
+          "g523_diamond2_jink_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认把方块2闪给曹操",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g523_kangkai_gift_for_caocao",
+        "g523_diamond2_jink_selected"
+      ]
+    },
+    {
+      "label": "曹操第一次濒死，核对自动抬起的方块Q桃并确认",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g523_caocao_dying",
+        "g523_diamond_queen_peach_selected"
+      ]
+    },
+    {
+      "label": "确认第三次慷忾",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g523_kangkai_offer_for_caocao",
+        "g523_diamond_king_slash_dimmed"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g523_kangkai_gift_for_caocao",
+          "g523_diamond_king_slash_ready"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第三次赠牌选方块K杀",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g523_diamond_king_slash_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g523_kangkai_gift_for_caocao",
+        "g523_diamond_king_slash_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g523_kangkai_gift_for_caocao",
+          "g523_diamond_king_slash_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认把方块K杀给曹操",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g523_kangkai_gift_for_caocao",
+        "g523_diamond_king_slash_selected"
+      ]
+    },
+    {
+      "label": "曹操第二次濒死，核对自动抬起的红桃3桃并确认",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g523_caocao_dying",
+        "g523_heart3_peach_selected"
+      ]
+    },
+    {
+      "label": "恢复出牌后选梅花7南蛮",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g523_club7_invasion_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g523_club7_invasion_ready"
+      ]
+    },
+    {
+      "label": "确认使用南蛮入侵",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g523_club7_invasion_selected"
+      ]
+    },
+    {
+      "label": "拖梅花A决斗至左侧张绣",
+      "timeout": 21,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.12135416666666667,
+          0.8722222222222222
+        ],
+        "end": [
+          0.1140625,
+          0.36203703703703705
+        ],
+        "milliseconds": 260
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g523_zhangxiu_target_on_left",
+        "g523_club_ace_duel_ready"
+      ]
+    },
+    {
+      "label": "取消张绣濒死求桃",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g523_zhangxiu_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g523_zhangxiu_defeated"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "如有牌堆查看面板则关闭",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g523_close_deck_after_zhangxiu",
+      "expect": [
+        "g523_deck_after_zhangxiu",
+        "g523_close_deck_after_zhangxiu"
+      ],
+      "skip_if": [
+        [
+          "g523_zhangxiu_defeated",
+          "battle_disabled_confirm",
+          "battle_idle",
+          "g523_heart10_slash_ready",
+          "g523_diamond_ace_duel_after_kill"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "拖保留的红桃10杀至正上贾诩",
+      "timeout": 21,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.12291666666666666,
+          0.8722222222222222
+        ],
+        "end": [
+          0.4953125,
+          0.17962962962962964
+        ],
+        "milliseconds": 260
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g523_zhangxiu_defeated",
+        "g523_diamond_ace_duel_after_kill",
+        "g523_jiaxu_target_top",
+        "g523_heart10_slash_ready"
+      ]
+    },
+    {
+      "label": "取消针对贾诩的慷忾",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g523_kangkai_of_slash_on_jiaxu",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g523_jiaxu_dying"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "拒绝救援濒死的贾诩",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g523_jiaxu_dying",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g523_jiaxu_defeated"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "如有牌堆查看面板则关闭",
+      "timeout": 21,
+      "settle": 0.12,
+      "tap": "g523_close_deck_after_jiaxu",
+      "expect": [
+        "g523_deck_after_jiaxu",
+        "g523_close_deck_after_jiaxu"
+      ],
+      "skip_if": [
+        [
+          "g523_jiaxu_defeated"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

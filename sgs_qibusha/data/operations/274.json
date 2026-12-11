@@ -1,0 +1,106 @@
+{
+  "stage": 274,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=74",
+  "stage_name": "神亭酣战",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "神太史慈",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "choose_option",
+      "source_text": "上方孙策的回合开始时，自己的【破围】弹出三个按钮，点右侧「取消」，保留初始 ♠2【杀】。",
+      "source_seconds": [
+        2,
+        8.2
+      ],
+      "phase": "prepare",
+      "inputs": [
+        {
+          "op": "choose_option",
+          "value": {
+            "label": "取消",
+            "instruction": "点右侧「取消」"
+          },
+          "evidence": "点右侧「取消」",
+          "when": "上方孙策的回合开始时"
+        }
+      ],
+      "postcondition": "自己的【破围】弹出三个按钮。保留初始 ♠2【杀】"
+    },
+    {
+      "source_step": 2,
+      "pattern": "observe",
+      "source_text": "等待孙策出杀，神太史慈【笃烈】自动判定为 ♥3【桃】，免成为该杀的目标，随后摸 ♦9【酒】与 ♠3【酒】。",
+      "source_seconds": [
+        8.2,
+        14.8
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等待孙策出杀",
+          "evidence": "等待孙策出杀"
+        }
+      ],
+      "postcondition": "等待孙策出杀。随后摸 ♦9【酒】与 ♠3【酒】",
+      "unresolved": [
+        {
+          "source_text": "神太史慈【笃烈】自动判定为 ♥3【桃】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "免成为该杀的目标",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "使用 ♦9【酒】后，对上方孙策用 ♠2【杀】。取消求桃，等待胜利，手中保留 ♠3酒。",
+      "source_seconds": [
+        14.8,
+        23
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9【酒】",
+            "intent": "使用",
+            "instruction": "使用 ♦9【酒】后"
+          },
+          "evidence": "使用 ♦9【酒】后"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠2【杀】",
+            "target": "上方孙策",
+            "instruction": "对上方孙策用 ♠2【杀】"
+          },
+          "evidence": "对上方孙策用 ♠2【杀】"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利",
+      "unresolved": [
+        {
+          "source_text": "手中保留 ♠3酒",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

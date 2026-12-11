@@ -1,0 +1,254 @@
+{
+  "stage": 68,
+  "title": "英魂试炼",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1jdXpBZEms/?p=8",
+  "locators": {
+    "g68_snatch": {
+      "hand_template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "hand_state": "ready"
+    },
+    "g68_snatch_up": {
+      "hand_template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "hand_state": "raised"
+    },
+    "g68_kirin_ask": {
+      "region": [
+        0.378125,
+        0.7101851851851851,
+        0.43802083333333336,
+        0.7416666666666667
+      ],
+      "template": "ui/guide/g68_kirin_ask.png",
+      "max_distance": 0.08
+    },
+    "g68_kirin_title": {
+      "region": [
+        0.34,
+        0.23,
+        0.65,
+        0.34
+      ],
+      "text": [
+        "麒麟弓"
+      ],
+      "scale": 1.7
+    },
+    "g68_kirin_horse": {
+      "region": [
+        0.38,
+        0.32,
+        0.58,
+        0.47
+      ],
+      "text": [
+        "爪黄飞电"
+      ],
+      "scale": 1.7
+    },
+    "g68_redhare": {
+      "hand_template": "ui/guide/g68_redhare_label.png",
+      "hand_state": "ready"
+    },
+    "g68_redhare_raised": {
+      "hand_template": "ui/guide/g68_redhare_label.png",
+      "hand_state": "raised"
+    },
+    "g68_empty_hand": {
+      "region": [
+        0.09635416666666667,
+        0.7861111111111111,
+        0.14322916666666666,
+        0.8694444444444445
+      ],
+      "template": "ui/guide/g68_empty_hand.png",
+      "max_distance": 0.055
+    },
+    "g68_kirin_native_title": {
+      "region": [
+        0.44635416666666666,
+        0.2564814814814815,
+        0.553125,
+        0.30648148148148147
+      ],
+      "template": "ui/guide/g68_kirin_native_title.png",
+      "max_distance": 0.068
+    },
+    "g68_kirin_native_horse": {
+      "region": [
+        0.4265625,
+        0.3425925925925926,
+        0.5130208333333334,
+        0.3972222222222222
+      ],
+      "template": "ui/guide/g68_kirin_native_horse.png",
+      "max_distance": 0.068
+    }
+  },
+  "actions": [
+    {
+      "label": "选择第3张方块3顺手牵羊黄忠",
+      "expect": [
+        "battle_idle",
+        "g68_snatch"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g68_snatch"
+    },
+    {
+      "label": "指定第3张方块3顺手牵羊黄忠的目标",
+      "expect": [
+        "battle_disabled_confirm",
+        "g68_snatch_up"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ]
+    },
+    {
+      "label": "确定第3张方块3顺手牵羊黄忠",
+      "expect": [
+        "battle_active_confirm",
+        "g68_snatch_up"
+      ],
+      "settle": 0.72,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "顺手装备区选红桃5赤兔",
+      "expect": [
+        "guide_snatch_title",
+        "guide_pick_redhare_equipment"
+      ],
+      "settle": 0.53,
+      "timeout": 12,
+      "tap": [
+        0.484375,
+        0.6027777777777777
+      ]
+    },
+    {
+      "label": "选择最后一张红桃5赤兔",
+      "expect": [
+        "battle_idle",
+        "g68_redhare"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "g68_redhare"
+    },
+    {
+      "label": "确定最后一张红桃5赤兔",
+      "expect": [
+        "battle_active_confirm",
+        "g68_redhare_raised"
+      ],
+      "settle": 0.48,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选择方块6杀左上关羽",
+      "expect": [
+        "battle_idle",
+        "card_slash_diamond_6_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "card_slash_diamond_6_ready"
+    },
+    {
+      "label": "指定方块6杀左上关羽的目标",
+      "expect": [
+        "battle_disabled_confirm",
+        "card_slash_diamond_6_raised"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ]
+    },
+    {
+      "label": "确定方块6杀左上关羽",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_diamond_6_raised"
+      ],
+      "settle": 0.75,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "麒麟弓提示时确认发动",
+      "expect": [
+        "battle_active_confirm",
+        "kirin_skill_prompt"
+      ],
+      "auxiliary": ["g68_kirin_ask"],
+      "settle": 0.08,
+      "timeout": 10,
+      "tap": "battle_active_confirm",
+      "skip_if": [
+        [
+          "kirin_mount_panel"
+        ],
+        [
+          "battle_idle",
+          "card_archers_heart_a_ready"
+        ],
+        [
+          "g68_kirin_title",
+          "g68_kirin_horse"
+        ]
+      ]
+    },
+    {
+      "skill": "麒麟弓",
+      "take": [{
+        "label": "弃置关羽装备区的红桃K爪黄飞电", "target": "关羽", "card": "红桃K爪黄飞电",
+        "picker_slot": {"area": "kirin_mount", "slot": "plus_one"}, "timeout": 10, "settle": 0.08,
+        "skip_if": ["battle_idle", "card_archers_heart_a_ready"]
+      }]
+    },
+    {
+      "label": "选择红桃A万箭齐发",
+      "expect": [
+        "battle_idle",
+        "card_archers_heart_a_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": "card_archers_heart_a_ready"
+    },
+    {
+      "label": "确定红桃A万箭齐发",
+      "expect": [
+        "battle_active_confirm",
+        "card_archers_heart_a_raised"
+      ],
+      "settle": 0.85,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "狂骨结算至5体力后结束出牌",
+      "expect": [
+        "battle_idle",
+        "g68_empty_hand"
+      ],
+      "settle": 0,
+      "timeout": 22,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ]
+    }
+  ]
+}

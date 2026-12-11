@@ -1,0 +1,707 @@
+{
+  "stage": 23,
+  "title": "且缚关羽",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1fuQUBwESd/?p=3",
+  "locators": {
+    "s23_objective": {
+      "region": [
+        0.03333333333333333,
+        0.07222222222222222,
+        0.17083333333333334,
+        0.15833333333333333
+      ],
+      "template": "ui/stage23/s23_objective.png",
+      "max_distance": 0.067
+    },
+    "s23_cen_name": {
+      "region": [
+        0.8651041666666667,
+        0.25092592592592594,
+        0.8885416666666667,
+        0.3277777777777778
+      ],
+      "template": "ui/stage23/s23_cen_name.png",
+      "max_distance": 0.105
+    },
+    "s23_jiang_name": {
+      "region": [
+        0.4348958333333333,
+        0.049074074074074076,
+        0.45729166666666665,
+        0.14351851851851852
+      ],
+      "template": "ui/stage23/s23_jiang_name.png",
+      "max_distance": 0.102
+    },
+    "s23_guan_name": {
+      "region": [
+        0.046875,
+        0.25555555555555554,
+        0.06979166666666667,
+        0.3509259259259259
+      ],
+      "template": "ui/stage23/s23_guan_name.png",
+      "max_distance": 0.105
+    },
+    "s23_pan_name": {
+      "region": [
+        0.6505208333333333,
+        0.13240740740740742,
+        0.6729166666666667,
+        0.22962962962962963
+      ],
+      "template": "ui/stage23/s23_pan_name.png",
+      "max_distance": 0.105
+    },
+    "s23_masked_face": {
+      "region": [
+        0.2484375,
+        0.1574074074074074,
+        0.3260416666666667,
+        0.2222222222222222
+      ],
+      "template": "ui/stage23/s23_masked_face.png",
+      "max_distance": 0.112
+    },
+    "s23_ice_activate": {
+      "region": [
+        0.3,
+        0.7111111111111111,
+        0.5989583333333334,
+        0.7472222222222222
+      ],
+      "template": "ui/stage23/s23_ice_activate.png",
+      "max_distance": 0.084
+    },
+    "s23_ice_panel": {
+      "region": [
+        0.4354166666666667,
+        0.1175925925925926,
+        0.5677083333333334,
+        0.17592592592592593
+      ],
+      "template": "ui/stage23/s23_ice_panel.png",
+      "max_distance": 0.079
+    },
+    "s23_lion": {
+      "region": [
+        0.23697916666666666,
+        0.49537037037037035,
+        0.315625,
+        0.6537037037037037
+      ],
+      "template": "ui/stage23/s23_lion.png",
+      "max_distance": 0.07
+    },
+    "s23_no_armor": {
+      "region": [
+        0.23697916666666666,
+        0.49537037037037035,
+        0.315625,
+        0.6537037037037037
+      ],
+      "template": "ui/stage23/s23_no_armor.png",
+      "max_distance": 0.066
+    },
+    "s23_horse": {
+      "region": [
+        0.44166666666666665,
+        0.49537037037037035,
+        0.5234375,
+        0.6537037037037037
+      ],
+      "template": "ui/stage23/s23_horse.png",
+      "max_distance": 0.07
+    },
+    "s23_qixi_button": {
+      "region": [
+        0.7739583333333333,
+        0.862037037037037,
+        0.8411458333333334,
+        0.9175925925925926
+      ],
+      "template": "ui/stage23/s23_qixi_button.png",
+      "max_distance": 0.087
+    },
+    "s23_qixi_prompt": {
+      "region": [
+        0.35572916666666665,
+        0.712037037037037,
+        0.640625,
+        0.7472222222222222
+      ],
+      "template": "ui/stage23/s23_qixi_prompt.png",
+      "max_distance": 0.11
+    },
+    "s23_dismantle_panel": {
+      "region": [
+        0.4322916666666667,
+        0.15185185185185185,
+        0.5703125,
+        0.20833333333333334
+      ],
+      "template": "ui/stage23/s23_dismantle_panel.png",
+      "max_distance": 0.083
+    },
+    "s23_jiang_dodge": {
+      "region": [
+        0.12864583333333332,
+        0.2601851851851852,
+        0.20833333333333334,
+        0.3388888888888889
+      ],
+      "template": "ui/stage23/s23_jiang_dodge.png",
+      "max_distance": 0.075
+    },
+    "s23_guan_wine": {
+      "region": [
+        0.23020833333333332,
+        0.2601851851851852,
+        0.3078125,
+        0.3388888888888889
+      ],
+      "template": "ui/stage23/s23_guan_wine.png",
+      "max_distance": 0.075
+    },
+    "s23_cen_dying": {
+      "region": [
+        0.3458333333333333,
+        0.7111111111111111,
+        0.41302083333333334,
+        0.7453703703703703
+      ],
+      "template": "ui/stage23/s23_cen_dying.png",
+      "max_distance": 0.053
+    },
+    "s23_jiang_dying": {
+      "region": [
+        0.3411458333333333,
+        0.7111111111111111,
+        0.421875,
+        0.7453703703703703
+      ],
+      "template": "ui/stage23/s23_jiang_dying.png",
+      "max_distance": 0.056
+    },
+    "s23_cancel": {
+      "region": [
+        0.640625,
+        0.6407407407407407,
+        0.7130208333333333,
+        0.6777777777777778
+      ],
+      "template": "ui/stage23/s23_cancel.png",
+      "max_distance": 0.115
+    },
+    "s23_guan_one_hp": {
+      "region": [
+        0.05,
+        0.3851851851851852,
+        0.06145833333333333,
+        0.4962962962962963
+      ],
+      "template": "ui/stage23/s23_guan_one_hp.png",
+      "max_distance": 0.068
+    },
+    "s23_masked_fire": {
+      "region": [
+        0.12916666666666668,
+        0.2574074074074074,
+        0.21145833333333333,
+        0.33796296296296297
+      ],
+      "template": "ui/stage23/s23_masked_fire.png",
+      "max_distance": 0.074
+    },
+    "s23_guan_dying": {
+      "region": [
+        0.35260416666666666,
+        0.7111111111111111,
+        0.4348958333333333,
+        0.7453703703703703
+      ],
+      "template": "ui/stage23/s23_guan_dying.png",
+      "max_distance": 0.054
+    },
+    "s23_thunder_spade_5_ready": {
+      "hand_template": "ui/stage23/s23_thunder_spade_5_label.png",
+      "hand_state": "ready"
+    },
+    "s23_thunder_spade_5_raised": {
+      "hand_template": "ui/stage23/s23_thunder_spade_5_label.png",
+      "hand_state": "raised"
+    },
+    "s23_dawan_spade_k_ready": {
+      "hand_template": "ui/stage23/s23_dawan_spade_k_label.png",
+      "hand_state": "ready"
+    },
+    "s23_dawan_spade_k_raised": {
+      "hand_template": "ui/stage23/s23_dawan_spade_k_label.png",
+      "hand_state": "raised"
+    },
+    "s23_ice_spade_2_ready": {
+      "hand_template": "ui/stage23/s23_ice_spade_2_label.png",
+      "hand_state": "ready"
+    },
+    "s23_ice_spade_2_raised": {
+      "hand_template": "ui/stage23/s23_ice_spade_2_label.png",
+      "hand_state": "raised"
+    },
+    "s23_chain_spade_q_ready": {
+      "hand_template": "ui/stage23/s23_chain_spade_q_label.png",
+      "hand_state": "ready"
+    },
+    "s23_chain_spade_q_raised": {
+      "hand_template": "ui/stage23/s23_chain_spade_q_label.png",
+      "hand_state": "raised"
+    },
+    "s23_guan_glow": {
+      "region": [
+        0.035416666666666666,
+        0.3138888888888889,
+        0.0515625,
+        0.4074074074074074
+      ],
+      "selected_glow": 0.075
+    },
+    "s23_masked_glow": {
+      "region": [
+        0.20989583333333334,
+        0.18055555555555555,
+        0.228125,
+        0.2601851851851852
+      ],
+      "selected_glow": 0.075
+    },
+    "s23_jiang_glow": {
+      "region": [
+        0.42135416666666664,
+        0.1287037037037037,
+        0.4375,
+        0.2037037037037037
+      ],
+      "selected_glow": 0.075
+    },
+    "s23_pan_glow": {
+      "region": [
+        0.6354166666666666,
+        0.1787037037037037,
+        0.6546875,
+        0.25925925925925924
+      ],
+      "selected_glow": 0.075
+    },
+    "s23_cen_glow": {
+      "region": [
+        0.8520833333333333,
+        0.3148148148148148,
+        0.8692708333333333,
+        0.4101851851851852
+      ],
+      "selected_glow": 0.075
+    }
+  },
+  "actions": [
+    {
+      "label": "选择♠5雷杀",
+      "tap": "s23_thunder_spade_5_ready",
+      "expect": [
+        "s23_objective",
+        "battle_idle",
+        "s23_thunder_spade_5_ready"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "雷杀指定岑昏",
+      "tap": [
+        0.9302083333333333,
+        0.3611111111111111
+      ],
+      "expect": [
+        "s23_thunder_spade_5_raised",
+        "s23_cen_name",
+        "battle_disabled_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "核对岑昏已选中后确认",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s23_thunder_spade_5_raised",
+        "s23_cen_glow",
+        "battle_active_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "确认发动寒冰剑",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s23_ice_activate",
+        "battle_active_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "先弃岑昏白银狮子",
+      "tap": [
+        0.27760416666666665,
+        0.6027777777777777
+      ],
+      "expect": [
+        "s23_ice_panel",
+        "s23_lion"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "再弃岑昏紫骍",
+      "tap": [
+        0.484375,
+        0.6027777777777777
+      ],
+      "expect": [
+        "s23_ice_panel",
+        "s23_no_armor",
+        "s23_horse"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "发动第一次奇袭",
+      "tap": [
+        0.8083333333333333,
+        0.8907407407407407
+      ],
+      "expect": [
+        "battle_idle",
+        "s23_qixi_button"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "奇袭选择装备中的大宛",
+      "tap": "s23_dawan_spade_k_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s23_qixi_prompt",
+        "s23_dawan_spade_k_ready"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "奇袭大宛指定SP姜维",
+      "tap": [
+        0.49947916666666664,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s23_dawan_spade_k_raised",
+        "s23_jiang_name",
+        "battle_disabled_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "确认对SP姜维的奇袭",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s23_dawan_spade_k_raised",
+        "s23_jiang_glow",
+        "battle_active_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "弃掉SP姜维的♥K闪",
+      "tap": [
+        0.17447916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "s23_dismantle_panel",
+        "s23_jiang_dodge"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "装备大宛转化结算后再次发动奇袭",
+      "tap": [
+        0.8083333333333333,
+        0.8907407407407407
+      ],
+      "expect": [
+        "battle_idle",
+        "s23_qixi_button"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "奇袭选择装备中的寒冰剑",
+      "tap": "s23_ice_spade_2_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s23_qixi_prompt",
+        "s23_ice_spade_2_ready"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "奇袭寒冰剑指定神关羽",
+      "tap": [
+        0.11354166666666667,
+        0.3611111111111111
+      ],
+      "expect": [
+        "s23_ice_spade_2_raised",
+        "s23_guan_name",
+        "battle_disabled_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "确认对神关羽的奇袭",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s23_ice_spade_2_raised",
+        "s23_guan_glow",
+        "battle_active_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "保留其闪并弃掉神关羽的♠3酒",
+      "tap": [
+        0.2786458333333333,
+        0.36574074074074076
+      ],
+      "expect": [
+        "s23_dismantle_panel",
+        "s23_guan_wine"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "选择♠Q铁索连环",
+      "tap": "s23_chain_spade_q_ready",
+      "expect": [
+        "battle_idle",
+        "s23_chain_spade_q_ready"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "铁索先选神关羽",
+      "tap": [
+        0.11354166666666667,
+        0.3611111111111111
+      ],
+      "expect": [
+        "s23_chain_spade_q_raised",
+        "s23_guan_name",
+        "battle_disabled_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "铁索再选SP姜维",
+      "tap": [
+        0.49947916666666664,
+        0.1574074074074074
+      ],
+      "expect": [
+        "s23_chain_spade_q_raised",
+        "s23_guan_glow",
+        "s23_jiang_name"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "确认铁索连环双目标",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "s23_chain_spade_q_raised",
+        "s23_guan_glow",
+        "s23_jiang_glow",
+        "battle_active_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "选择♣Q借刀杀人",
+      "tap": "card_borrow_club_q_ready",
+      "expect": [
+        "battle_idle",
+        "card_borrow_club_q_ready"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "借刀先选界潘璋马忠",
+      "tap": [
+        0.7135416666666666,
+        0.24074074074074073
+      ],
+      "expect": [
+        "card_borrow_club_q_raised",
+        "s23_pan_name",
+        "battle_disabled_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "借刀再选岑昏",
+      "tap": [
+        0.9302083333333333,
+        0.3611111111111111
+      ],
+      "expect": [
+        "card_borrow_club_q_raised",
+        "s23_pan_glow",
+        "s23_cen_name"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "确认借刀双目标",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "card_borrow_club_q_raised",
+        "s23_pan_glow",
+        "s23_cen_glow",
+        "battle_active_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "岑昏濒死时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s23_cen_dying",
+        "s23_cancel"
+      ],
+      "timeout": 30,
+      "settle": 0.53
+    },
+    {
+      "label": "等待连环伤害后取消救援SP姜维",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s23_jiang_dying",
+        "s23_cancel"
+      ],
+      "timeout": 40,
+      "settle": 0.53
+    },
+    {
+      "label": "等神关羽剩1点体力后发动最后奇袭",
+      "tap": [
+        0.8083333333333333,
+        0.8907407407407407
+      ],
+      "expect": [
+        "s23_guan_one_hp",
+        "battle_idle",
+        "s23_qixi_button"
+      ],
+      "timeout": 35,
+      "settle": 0.53
+    },
+    {
+      "label": "用♠J铁索连环发动奇袭",
+      "tap": "card_chain_spade_j_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s23_qixi_prompt",
+        "card_chain_spade_j_ready"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "奇袭指向左上的未知将",
+      "tap": [
+        0.2864583333333333,
+        0.2388888888888889
+      ],
+      "expect": [
+        "card_chain_spade_j_raised",
+        "battle_disabled_confirm",
+        "s23_masked_face"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "确认对未知将的奇袭",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "card_chain_spade_j_raised",
+        "s23_masked_glow",
+        "battle_active_confirm"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "选择未知将的♥7火杀",
+      "tap": [
+        0.17447916666666666,
+        0.36574074074074076
+      ],
+      "expect": [
+        "s23_dismantle_panel",
+        "s23_masked_fire"
+      ],
+      "timeout": 18,
+      "settle": 0.53
+    },
+    {
+      "label": "神关羽濒死时取消救援",
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ],
+      "expect": [
+        "s23_guan_dying",
+        "s23_cancel",
+        "battle_disabled_confirm"
+      ],
+      "timeout": 37,
+      "settle": 0.55
+    }
+  ]
+}

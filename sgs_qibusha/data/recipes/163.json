@@ -1,0 +1,639 @@
+{
+  "stage": 163,
+  "title": "得遇明主",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV193XTBkEmb/?p=3",
+  "locators": {
+    "g163_after_chain_phase_prompt": {
+      "region": [
+        0.30104166666666665,
+        0.1361111111111111,
+        0.38385416666666666,
+        0.16018518518518518
+      ],
+      "template": "ui/stage163/g163_after_chain_phase_prompt.png",
+      "max_distance": 0.085
+    },
+    "g163_chain_pick_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g163_chain_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g163_chain_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/hand/card_chain_spade_j.png",
+      "max_distance": 0.075
+    },
+    "g163_fire_pick_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g163_fire_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g163_fire_ready": {
+      "region": [
+        0.2713541666666667,
+        0.7638888888888888,
+        0.35,
+        0.8398148148148148
+      ],
+      "template": "ui/stage163/g163_fire_ready.png",
+      "max_distance": 0.075,
+      "tap_point": [
+        0.30520833333333336,
+        0.875
+      ]
+    },
+    "g163_huang_chained": {
+      "region": [
+        0.5864583333333333,
+        0.13333333333333333,
+        0.7072916666666667,
+        0.17962962962962964
+      ],
+      "template": "ui/stage163/g163_huang_chained_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g163_huang_selected": {
+      "region": [
+        0.6078125,
+        0.3314814814814815,
+        0.7229166666666667,
+        0.3537037037037037
+      ],
+      "selected_glow": 0.09
+    },
+    "g163_huang_unselected": {
+      "region": [
+        0.6078125,
+        0.3314814814814815,
+        0.7229166666666667,
+        0.3537037037037037
+      ],
+      "unselected_glow": 0.09
+    },
+    "g163_jiefan_prompt_native_0231_phase_prompt": {
+      "region": [
+        0.1046875,
+        0.7166666666666667,
+        0.39166666666666666,
+        0.7444444444444445
+      ],
+      "template": "ui/stage163/g163_jiefan_prompt_native_0231_phase_prompt.png",
+      "max_distance": 0.084
+    },
+    "g163_jiefan_prompt_phase_prompt": {
+      "region": [
+        0.31197916666666664,
+        0.7148148148148148,
+        0.5552083333333333,
+        0.7462962962962963
+      ],
+      "template": "ui/stage163/g163_jiefan_prompt_phase_prompt.png",
+      "max_distance": 0.11
+    },
+    "g163_jiefan_ready": {
+      "region": [
+        0.7729166666666667,
+        0.7703703703703704,
+        0.8432291666666667,
+        0.8324074074074074
+      ],
+      "template": "ui/stage163/g163_jiefan_ready_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g163_mvp_finish": {
+      "region": [
+        0.5364583333333334,
+        0.22962962962962963,
+        0.8447916666666667,
+        0.3907407407407407
+      ],
+      "template": "ui/guide/g163_mvp_finish.png",
+      "max_distance": 0.14
+    },
+    "g163_self_outer_selected": {
+      "region": [
+        0.9901041666666667,
+        0.8222222222222222,
+        0.9994791666666667,
+        0.9814814814814815
+      ],
+      "selected_glow": 0.1
+    },
+    "g163_self_outer_unselected": {
+      "region": [
+        0.9901041666666667,
+        0.8222222222222222,
+        0.9994791666666667,
+        0.9814814814814815
+      ],
+      "unselected_glow": 0.1
+    },
+    "g163_self_selected_phase_prompt": {
+      "region": [
+        0.9244791666666666,
+        0.9407407407407408,
+        0.9541666666666667,
+        0.9898148148148148
+      ],
+      "template": "ui/stage163/g163_self_selected_phase_prompt.png",
+      "max_distance": 0.14
+    },
+    "g163_sun_chained": {
+      "region": [
+        0.3020833333333333,
+        0.13425925925925927,
+        0.4192708333333333,
+        0.17777777777777778
+      ],
+      "template": "ui/stage161/g161_sun_chained_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g163_sun_dying_phase_prompt": {
+      "region": [
+        0.3109375,
+        0.11388888888888889,
+        0.3609375,
+        0.21388888888888888
+      ],
+      "template": "ui/stage163/g163_sun_dying_phase_prompt.png",
+      "max_distance": 0.13
+    },
+    "g163_sun_dying_seat": {
+      "dying_response": {
+        "seat_roi": [
+          0.3203125,
+          0.10092592592592593,
+          0.37552083333333336,
+          0.23333333333333334
+        ]
+      }
+    },
+    "g163_sun_rescue_prompt_phase_prompt": {
+      "region": [
+        0.43072916666666666,
+        0.7083333333333334,
+        0.5802083333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage163/g163_sun_rescue_prompt_phase_prompt.png",
+      "max_distance": 0.12
+    },
+    "g163_sun_selected": {
+      "region": [
+        0.27708333333333335,
+        0.3314814814814815,
+        0.3921875,
+        0.3527777777777778
+      ],
+      "selected_glow": 0.09
+    },
+    "g163_sun_unselected": {
+      "region": [
+        0.27708333333333335,
+        0.3314814814814815,
+        0.3921875,
+        0.3527777777777778
+      ],
+      "unselected_glow": 0.09
+    },
+    "g163_wine_pick_slot_ready": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g163_wine_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4,
+        "layout": "standard"
+      }
+    },
+    "g163_wine_raised_phase_prompt": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage163/g163_wine_raised_phase_prompt.png",
+      "max_distance": 0.075
+    },
+    "g163_wine_ready": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage163/g163_wine_ready.png",
+      "max_distance": 0.075,
+      "tap_point": [
+        0.4036458333333333,
+        0.875
+      ]
+    },
+    "g163_wine_used_fourth_empty": {
+      "region": [
+        0.37083333333333335,
+        0.7620370370370371,
+        0.43854166666666666,
+        0.775
+      ],
+      "max_brightness": 0.58
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage163/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_075123_839efa",
+        "frame": "dying_sun_cancel.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选择手牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g163_chain_ready",
+        "battle_disabled_confirm",
+        "g163_chain_pick_slot_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g163_chain_pick_slot_selected",
+          "g163_sun_unselected",
+          "g163_huang_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g163_chain_pick_slot_selected",
+          "g163_sun_selected",
+          "g163_huang_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g163_chain_pick_slot_selected",
+          "g163_sun_selected",
+          "g163_huang_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第一名连环目标",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.3609375,
+        0.15925925925925927
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g163_chain_pick_slot_selected",
+        "g163_sun_unselected",
+        "g163_huang_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g163_chain_pick_slot_selected",
+          "g163_sun_selected",
+          "g163_huang_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g163_chain_pick_slot_selected",
+          "g163_sun_selected",
+          "g163_huang_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第二名连环目标",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g163_chain_pick_slot_selected",
+        "g163_sun_selected",
+        "g163_huang_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g163_chain_pick_slot_selected",
+          "g163_sun_selected",
+          "g163_huang_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用选中的牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g163_chain_pick_slot_selected",
+        "g163_sun_selected",
+        "g163_huang_selected"
+      ]
+    },
+    {
+      "label": "按技能选项身份点击指定按钮",
+      "timeout": 12,
+      "settle": 0.12,
+      "unless": [
+        "g163_chain_ready"
+      ],
+      "tap": "g163_jiefan_ready",
+      "expect": [
+        "battle_idle",
+        "g163_jiefan_ready",
+        "g163_sun_chained",
+        "g163_huang_chained"
+      ]
+    },
+    {
+      "label": "按技能选项身份点击指定按钮",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g163_jiefan_prompt_native_0231_phase_prompt",
+        "g163_self_outer_unselected"
+      ],
+      "expect_any": [
+        [
+          "g163_jiefan_prompt_phase_prompt",
+          "battle_disabled_confirm",
+          "g163_self_outer_unselected"
+        ],
+        [
+          "g163_jiefan_prompt_native_0231_phase_prompt",
+          "battle_disabled_confirm",
+          "g163_self_outer_unselected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_nirvana_confirm",
+          "g163_jiefan_prompt_native_0231_phase_prompt",
+          "g163_self_outer_selected"
+        ],
+        [
+          "battle_nirvana_confirm",
+          "g163_jiefan_prompt_phase_prompt",
+          "g163_self_selected_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "对应技能询问时确认",
+      "timeout": 12,
+      "settle": 0.12,
+      "tap": "battle_nirvana_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_nirvana_confirm",
+        "g163_jiefan_prompt_native_0231_phase_prompt",
+        "g163_self_outer_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_nirvana_confirm",
+          "g163_jiefan_prompt_phase_prompt",
+          "g163_self_selected_phase_prompt"
+        ]
+      ]
+    },
+    {
+      "label": "选择手牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 4,
+        "count": 4,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g163_wine_ready",
+        "g163_fire_ready",
+        "g163_wine_pick_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "g163_wine_ready",
+          "g163_fire_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g163_wine_pick_slot_selected",
+          "g163_wine_raised_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用选中的牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g163_wine_pick_slot_selected",
+        "g163_wine_raised_phase_prompt"
+      ]
+    },
+    {
+      "label": "选择手牌",
+      "timeout": 12,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 3,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "g163_fire_ready",
+        "g163_wine_used_fourth_empty",
+        "g163_after_chain_phase_prompt",
+        "g163_fire_pick_slot_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_idle",
+          "g163_fire_ready",
+          "g163_wine_used_fourth_empty",
+          "g163_after_chain_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "g163_fire_pick_slot_selected",
+          "g163_wine_used_fourth_empty",
+          "g163_huang_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g163_fire_pick_slot_selected",
+          "g163_wine_used_fourth_empty",
+          "g163_huang_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "仅在仍待选时补点目标",
+      "timeout": 12,
+      "settle": 0,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g163_fire_pick_slot_selected",
+        "g163_wine_used_fourth_empty",
+        "g163_huang_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g163_fire_pick_slot_selected",
+          "g163_wine_used_fourth_empty",
+          "g163_huang_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用选中的牌",
+      "timeout": 24,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g163_fire_pick_slot_selected",
+        "g163_wine_used_fourth_empty",
+        "g163_huang_selected"
+      ]
+    },
+    {
+      "label": "提示仍在时取消，已到后继则跳过",
+      "timeout": 24,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g163_sun_dying_seat"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g163_sun_rescue_prompt_phase_prompt",
+          "g163_sun_dying_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ],
+        [
+          "victory"
+        ],
+        [
+          "g163_mvp_finish"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": []
+}

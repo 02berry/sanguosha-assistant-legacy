@@ -1,0 +1,753 @@
+{
+  "stage": 310,
+  "title": "武艺教习",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=110",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g310_axe_two_discard_prompt": {
+      "template": "ui/stage310/g310_axe_two_discard_prompt.png",
+      "region": [
+        0.3848958333333333,
+        0.7166666666666667,
+        0.6354166666666666,
+        0.7416666666666667
+      ],
+      "max_distance": 0.09
+    },
+    "g310_diamond10_raised": {
+      "template": "ui/stage310/g310_diamond10_raised.png",
+      "region": [
+        0.46875,
+        0.7462962962962963,
+        0.5421875,
+        0.8148148148148148
+      ],
+      "max_distance": 0.11
+    },
+    "g310_diamond10_ready": {
+      "template": "ui/stage310/g310_diamond10_ready.png",
+      "region": [
+        0.46875,
+        0.7666666666666667,
+        0.5421875,
+        0.8351851851851851
+      ],
+      "max_distance": 0.11
+    },
+    "g310_diamond6_only": {
+      "template": "ui/stage310/g310_diamond6_only.png",
+      "region": [
+        0.075,
+        0.7666666666666667,
+        0.1484375,
+        0.8351851851851851
+      ],
+      "max_distance": 0.09
+    },
+    "g310_diamond6_raised": {
+      "template": "ui/stage310/g310_diamond6_raised.png",
+      "region": [
+        0.075,
+        0.7462962962962963,
+        0.1484375,
+        0.8148148148148148
+      ],
+      "max_distance": 0.11
+    },
+    "g310_diamond7_raised": {
+      "template": "ui/stage310/g310_diamond7_raised.png",
+      "region": [
+        0.1734375,
+        0.7462962962962963,
+        0.246875,
+        0.8148148148148148
+      ],
+      "max_distance": 0.11
+    },
+    "g310_diamond7_ready": {
+      "template": "ui/stage310/g310_diamond7_ready.png",
+      "region": [
+        0.1734375,
+        0.7666666666666667,
+        0.246875,
+        0.8351851851851851
+      ],
+      "max_distance": 0.1
+    },
+    "g310_diamond8_raised": {
+      "template": "ui/stage310/g310_diamond8_raised.png",
+      "region": [
+        0.271875,
+        0.7462962962962963,
+        0.3453125,
+        0.8148148148148148
+      ],
+      "max_distance": 0.1
+    },
+    "g310_diamond8_ready": {
+      "template": "ui/stage310/g310_diamond8_ready.png",
+      "region": [
+        0.271875,
+        0.7666666666666667,
+        0.3453125,
+        0.8351851851851851
+      ],
+      "max_distance": 0.1
+    },
+    "g310_diamond9_raised": {
+      "template": "ui/stage310/g310_diamond9_raised.png",
+      "region": [
+        0.3703125,
+        0.7462962962962963,
+        0.44375,
+        0.8148148148148148
+      ],
+      "max_distance": 0.1
+    },
+    "g310_diamond9_ready": {
+      "template": "ui/stage310/g310_diamond9_ready.png",
+      "region": [
+        0.3703125,
+        0.7666666666666667,
+        0.44375,
+        0.8351851851851851
+      ],
+      "max_distance": 0.105
+    },
+    "g310_diamondk_raised": {
+      "template": "ui/stage310/g310_diamondk_raised.png",
+      "region": [
+        0.5671875,
+        0.7462962962962963,
+        0.640625,
+        0.8148148148148148
+      ],
+      "max_distance": 0.11
+    },
+    "g310_diamondk_ready": {
+      "template": "ui/stage310/g310_diamondk_ready.png",
+      "region": [
+        0.5671875,
+        0.7666666666666667,
+        0.640625,
+        0.8351851851851851
+      ],
+      "max_distance": 0.105
+    },
+    "g310_equipped_axe": {
+      "template": "ui/stage310/g310_equipped_axe.png",
+      "region": [
+        0.9015625,
+        0.8925925925925926,
+        0.9885416666666667,
+        0.9231481481481482
+      ],
+      "max_distance": 0.12
+    },
+    "g310_equipped_axe_available": {
+      "template": "ui/stage310/g310_equipped_axe_available.png",
+      "region": [
+        0.271875,
+        0.7648148148148148,
+        0.34739583333333335,
+        0.8740740740740741
+      ],
+      "max_distance": 0.105
+    },
+    "g310_equipped_axe_raised": {
+      "template": "ui/stage310/g310_equipped_axe_raised.png",
+      "region": [
+        0.271875,
+        0.7425925925925926,
+        0.34739583333333335,
+        0.8518518518518519
+      ],
+      "max_distance": 0.115
+    },
+    "g310_fuhun_button": {
+      "template": "ui/stage310/g310_fuhun_button.png",
+      "region": [
+        0.7697916666666667,
+        0.8527777777777777,
+        0.8473958333333333,
+        0.9138888888888889
+      ],
+      "max_distance": 0.1
+    },
+    "g310_fuhun_two_cards_prompt": {
+      "template": "ui/stage310/g310_fuhun_two_cards_prompt.png",
+      "region": [
+        0.2677083333333333,
+        0.7129629629629629,
+        0.7385416666666667,
+        0.7425925925925926
+      ],
+      "max_distance": 0.09
+    },
+    "g310_initial_axe_raised": {
+      "template": "ui/stage310/g310_initial_axe_raised.png",
+      "region": [
+        0.6109375,
+        0.7462962962962963,
+        0.684375,
+        0.8166666666666667
+      ],
+      "max_distance": 0.105
+    },
+    "g310_initial_seventh_slot_axe": {
+      "template": "ui/stage310/g310_initial_seventh_slot_axe_native_0026.png",
+      "region": [
+        0.6104166666666667,
+        0.7648148148148148,
+        0.7015625,
+        0.8314814814814815
+      ],
+      "max_distance": 0.084
+    },
+    "g310_no_first_card": {
+      "template": "ui/stage310/g310_no_first_card.png",
+      "region": [
+        0.075,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8407407407407408
+      ],
+      "max_distance": 0.105
+    },
+    "g310_no_second_card": {
+      "template": "ui/stage310/g310_no_second_card.png",
+      "region": [
+        0.1734375,
+        0.7694444444444445,
+        0.24114583333333334,
+        0.8416666666666667
+      ],
+      "max_distance": 0.1
+    },
+    "g310_response_four_hp": {
+      "template": "ui/stage310/g310_response_four_hp.png",
+      "region": [
+        0.8328125,
+        0.9537037037037037,
+        0.85625,
+        0.9898148148148148
+      ],
+      "max_distance": 0.035
+    },
+    "g310_response_three_hp": {
+      "template": "ui/stage310/g310_response_three_hp.png",
+      "region": [
+        0.8328125,
+        0.9537037037037037,
+        0.85625,
+        0.9898148148148148
+      ],
+      "max_distance": 0.027
+    },
+    "g310_response_two_hp": {
+      "template": "ui/stage310/g310_response_two_hp.png",
+      "region": [
+        0.8328125,
+        0.9537037037037037,
+        0.85625,
+        0.9898148148148148
+      ],
+      "max_distance": 0.027
+    },
+    "g310_wusheng_button": {
+      "template": "ui/stage310/g310_wusheng_button.png",
+      "region": [
+        0.7697916666666667,
+        0.7444444444444445,
+        0.8473958333333333,
+        0.8046296296296296
+      ],
+      "max_distance": 0.11
+    },
+    "g310_wusheng_prompt": {
+      "template": "ui/stage310/g310_wusheng_prompt.png",
+      "region": [
+        0.36875,
+        0.7157407407407408,
+        0.6302083333333334,
+        0.7425925925925926
+      ],
+      "max_distance": 0.09
+    },
+    "g310_zhaoyun_dodge_prompt": {
+      "template": "ui/stage310/g310_zhaoyun_dodge_prompt.png",
+      "region": [
+        0.3776041666666667,
+        0.7166666666666667,
+        0.5859375,
+        0.7425925925925926
+      ],
+      "max_distance": 0.105
+    },
+    "g310_zhaoyun_final_selected": {
+      "template": "ui/stage310/g310_zhaoyun_final_selected.png",
+      "region": [
+        0.55,
+        0.09722222222222222,
+        0.5630208333333333,
+        0.28703703703703703
+      ],
+      "max_distance": 0.11
+    },
+    "g310_zhaoyun_selected": {
+      "template": "ui/stage310/g310_zhaoyun_selected.png",
+      "region": [
+        0.43697916666666664,
+        0.32407407407407407,
+        0.5640625,
+        0.3453703703703704
+      ],
+      "max_distance": 0.14
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g310_diamondk_raised__raised_slot_standard_6_6": {
+      "template": "ui/stage310/g310_diamondk_raised.png",
+      "region": [
+        0.5671875,
+        0.7462962962962963,
+        0.640625,
+        0.8148148148148148
+      ],
+      "max_distance": 0.11,
+      "recorded_slot_geometry": {
+        "count": 6,
+        "slot": 6
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 1082
+    },
+    "g310_diamond10_raised__raised_slot_standard_5_6": {
+      "template": "ui/stage310/g310_diamond10_raised.png",
+      "region": [
+        0.46875,
+        0.7462962962962963,
+        0.5421875,
+        0.8148148148148148
+      ],
+      "max_distance": 0.11,
+      "recorded_slot_geometry": {
+        "count": 6,
+        "slot": 5
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 894
+    },
+    "g310_diamond9_raised__raised_slot_standard_4_4": {
+      "template": "ui/stage310/g310_diamond9_raised.png",
+      "region": [
+        0.3703125,
+        0.7462962962962963,
+        0.44375,
+        0.8148148148148148
+      ],
+      "max_distance": 0.1,
+      "recorded_slot_geometry": {
+        "count": 4,
+        "slot": 4
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 705
+    },
+    "g310_diamond8_raised__raised_slot_standard_3_4": {
+      "template": "ui/stage310/g310_diamond8_raised.png",
+      "region": [
+        0.271875,
+        0.7462962962962963,
+        0.3453125,
+        0.8148148148148148
+      ],
+      "max_distance": 0.1,
+      "recorded_slot_geometry": {
+        "count": 4,
+        "slot": 3
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 516
+    },
+    "g310_diamond7_raised__raised_slot_standard_2_2": {
+      "template": "ui/stage310/g310_diamond7_raised.png",
+      "region": [
+        0.1734375,
+        0.7462962962962963,
+        0.246875,
+        0.8148148148148148
+      ],
+      "max_distance": 0.11,
+      "recorded_slot_geometry": {
+        "count": 2,
+        "slot": 2
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328
+    },
+    "g310_diamondk_raised__raised_slot_standard_6_6__native_pose": {
+      "hand_slot_selected": {
+        "count": 6,
+        "slot": 6
+      }
+    },
+    "g310_diamond10_raised__raised_slot_standard_5_6__native_pose": {
+      "hand_slot_selected": {
+        "count": 6,
+        "slot": 5
+      }
+    },
+    "g310_diamond9_raised__raised_slot_standard_4_4__native_pose": {
+      "hand_slot_selected": {
+        "count": 4,
+        "slot": 4
+      }
+    },
+    "g310_diamond8_raised__raised_slot_standard_3_4__native_pose": {
+      "hand_slot_selected": {
+        "count": 4,
+        "slot": 3
+      }
+    },
+    "g310_diamond7_raised__raised_slot_standard_2_2__native_pose": {
+      "hand_slot_selected": {
+        "count": 2,
+        "slot": 2
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "开局选择第七槽方块5贯石斧",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g310_initial_seventh_slot_axe",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g310_initial_seventh_slot_axe"
+      ]
+    },
+    {
+      "label": "确认已抬起的贯石斧",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g310_initial_axe_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "贯石斧已装备，点击父魂",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g310_fuhun_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g310_equipped_axe",
+        "g310_fuhun_button"
+      ]
+    },
+    {
+      "label": "在父魂两牌提示先选第六槽方块K杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g310_diamondk_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g310_fuhun_two_cards_prompt",
+        "g310_diamondk_ready"
+      ]
+    },
+    {
+      "label": "方块K杀已抬起，再选第五槽方块10杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g310_diamond10_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g310_fuhun_two_cards_prompt",
+        "g310_diamondk_raised",
+        "g310_diamond10_ready"
+      ]
+    },
+    {
+      "label": "两张材料已抬起且赵云自动选中，确认父魂杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g310_fuhun_two_cards_prompt",
+        "g310_diamondk_raised",
+        "g310_diamond10_raised",
+        "g310_zhaoyun_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "赵云出闪，贯石斧弃两张牌时先选方块9杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g310_diamond9_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g310_axe_two_discard_prompt",
+        "g310_diamond9_ready"
+      ]
+    },
+    {
+      "label": "方块9杀已选中，补选方块8杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g310_diamond8_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g310_axe_two_discard_prompt",
+        "g310_diamond9_raised",
+        "g310_diamond8_ready"
+      ]
+    },
+    {
+      "label": "方块9和8均抬起后确认，令父魂杀命中",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g310_axe_two_discard_prompt",
+        "g310_diamond9_raised",
+        "g310_diamond8_raised",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "父魂命中获得武圣，点击武圣技能按钮",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g310_wusheng_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g310_wusheng_button"
+      ]
+    },
+    {
+      "label": "武圣选择第三槽装备区方块5贯石斧作杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g310_equipped_axe_available",
+      "expect": [
+        "battle_disabled_confirm",
+        "g310_wusheng_prompt",
+        "g310_equipped_axe_available"
+      ]
+    },
+    {
+      "label": "贯石斧已抬起作杀，确认自动选择的赵云",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g310_wusheng_prompt",
+        "g310_equipped_axe_raised",
+        "g310_zhaoyun_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "贯石斧转换后再次点击武圣，按录像转换方块7杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g310_wusheng_button",
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g310_wusheng_button",
+        "g310_diamond7_ready"
+      ]
+    },
+    {
+      "label": "武圣选择第二槽方块7杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g310_diamond7_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "g310_wusheng_prompt",
+        "g310_diamond7_ready"
+      ]
+    },
+    {
+      "label": "方块7杀已抬起，确认自动选择的赵云",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g310_wusheng_prompt",
+        "g310_diamond7_raised",
+        "g310_zhaoyun_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "方块7杀结算后选最后一张方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g310_diamond6_only",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g310_diamond6_only",
+        "g310_no_second_card"
+      ]
+    },
+    {
+      "label": "最后一张方块6杀已抬起，确认自动选择的赵云",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g310_diamond6_raised",
+        "g310_zhaoyun_final_selected",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "手牌已空，结束当前出牌阶段",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g310_no_first_card",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "赵云第一次攻击，4体力且没有闪，取消响应",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g310_zhaoyun_dodge_prompt",
+        "g310_response_four_hp",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g310_zhaoyun_dodge_prompt",
+          "g310_response_three_hp"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "赵云第二次攻击，3体力时取消出闪",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g310_zhaoyun_dodge_prompt",
+        "g310_response_three_hp",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g310_zhaoyun_dodge_prompt",
+          "g310_response_two_hp"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "赵云第三次攻击，2体力时取消出闪并存活至结算",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g310_zhaoyun_dodge_prompt",
+        "g310_response_two_hp",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

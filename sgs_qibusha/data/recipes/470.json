@@ -1,0 +1,815 @@
+{
+  "stage": 470,
+  "title": "边城猛兵",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=70",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g470_borrow_clubk_raised": {
+      "region": [
+        0.178125,
+        0.75,
+        0.25677083333333334,
+        0.825925925925926
+      ],
+      "template": "ui/stage470/g470_borrow_clubk_raised.png",
+      "max_distance": 0.091
+    },
+    "g470_borrow_clubk_ready": {
+      "region": [
+        0.178125,
+        0.7648148148148148,
+        0.25677083333333334,
+        0.8407407407407408
+      ],
+      "template": "ui/stage470/g470_borrow_clubk_ready.png",
+      "max_distance": 0.091
+    },
+    "g470_borrow_clubk_ready_step2_0231": {
+      "region": [
+        0.17135416666666667,
+        0.7638888888888888,
+        0.26458333333333334,
+        0.8324074074074074
+      ],
+      "template": "ui/stage470/g470_borrow_clubk_ready_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g470_borrow_clubk_selected": {
+      "region": [
+        0.178125,
+        0.75,
+        0.25677083333333334,
+        0.825925925925926
+      ],
+      "template": "ui/stage470/g470_borrow_clubk_selected.png",
+      "max_distance": 0.091
+    },
+    "g470_borrow_clubq_raised": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_borrow_club_q.png",
+      "max_distance": 0.083
+    },
+    "g470_borrow_clubq_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_borrow_club_q.png",
+      "max_distance": 0.083
+    },
+    "g470_borrow_clubq_selected": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_borrow_club_q.png",
+      "max_distance": 0.083
+    },
+    "g470_borrow_order": {
+      "region": [
+        0.23541666666666666,
+        0.7083333333333334,
+        0.7489583333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage470/g470_borrow_order.png",
+      "max_distance": 0.111
+    },
+    "g470_equip_fan_ready": {
+      "region": [
+        0.2828125,
+        0.7648148148148148,
+        0.3614583333333333,
+        0.8407407407407408
+      ],
+      "template": "ui/stage470/g470_equip_fan_ready.png",
+      "max_distance": 0.091
+    },
+    "g470_equip_fan_selected": {
+      "region": [
+        0.2828125,
+        0.75,
+        0.3614583333333333,
+        0.825925925925926
+      ],
+      "template": "ui/stage470/g470_equip_fan_selected.png",
+      "max_distance": 0.091
+    },
+    "g470_fan_offer": {
+      "region": [
+        0.29322916666666665,
+        0.712037037037037,
+        0.7161458333333334,
+        0.7490740740740741
+      ],
+      "template": "ui/stage470/g470_fan_offer.png",
+      "max_distance": 0.098
+    },
+    "g470_first_slash_d6_dim": {
+      "region": [
+        0.0734375,
+        0.7648148148148148,
+        0.15208333333333332,
+        0.8407407407407408
+      ],
+      "template": "ui/stage470/g470_first_slash_d6_dim.png",
+      "max_distance": 0.091
+    },
+    "g470_guanyu_alive_during_rescue": {
+      "region": [
+        0.30625,
+        0.11018518518518519,
+        0.3729166666666667,
+        0.25277777777777777
+      ],
+      "template": "ui/stage470/g470_guanyu_alive_during_rescue.png",
+      "max_distance": 0.145
+    },
+    "g470_guanyu_borrow_first": {
+      "region": [
+        0.28854166666666664,
+        0.09722222222222222,
+        0.35520833333333335,
+        0.2388888888888889
+      ],
+      "template": "ui/stage470/g470_guanyu_borrow_first.png",
+      "max_distance": 0.144
+    },
+    "g470_guanyu_borrow_second": {
+      "region": [
+        0.2921875,
+        0.10092592592592593,
+        0.353125,
+        0.24259259259259258
+      ],
+      "template": "ui/stage470/g470_guanyu_borrow_second.png",
+      "max_distance": 0.124
+    },
+    "g470_guanyu_candidate": {
+      "region": [
+        0.2791666666666667,
+        0.06481481481481481,
+        0.3776041666666667,
+        0.262037037037037
+      ],
+      "template": "ui/stage470/g470_guanyu_candidate.png",
+      "max_distance": 0.15
+    },
+    "g470_guanyu_dead": {
+      "region": [
+        0.2604166666666667,
+        0.040740740740740744,
+        0.3932291666666667,
+        0.33055555555555555
+      ],
+      "template": "ui/stage470/g470_guanyu_dead.png",
+      "max_distance": 0.116
+    },
+    "g470_guanyu_dying": {
+      "region": [
+        0.34322916666666664,
+        0.7083333333333334,
+        0.609375,
+        0.7472222222222222
+      ],
+      "template": "ui/stage470/g470_guanyu_dying.png",
+      "max_distance": 0.092
+    },
+    "g470_guanyu_selected": {
+      "region": [
+        0.275,
+        0.325,
+        0.3880208333333333,
+        0.3472222222222222
+      ],
+      "selected_glow": 0.075
+    },
+    "g470_guanyu_slash": {
+      "region": [
+        0.3296875,
+        0.7064814814814815,
+        0.6276041666666666,
+        0.7472222222222222
+      ],
+      "template": "ui/stage470/g470_guanyu_slash.png",
+      "max_distance": 0.1
+    },
+    "g470_hand_slot1_empty": {
+      "region": [
+        0.07447916666666667,
+        0.7620370370370371,
+        0.1484375,
+        0.8268518518518518
+      ],
+      "template": "ui/stage470/g470_hand_slot1_empty.png",
+      "max_distance": 0.089
+    },
+    "g470_last_slash_d6_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7648148148148148,
+        0.153125,
+        0.8407407407407408
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.083
+    },
+    "g470_last_slash_d6_selected": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.083
+    },
+    "g470_luzhi_borrow_first": {
+      "region": [
+        0.6322916666666667,
+        0.09907407407407408,
+        0.6953125,
+        0.23981481481481481
+      ],
+      "template": "ui/stage470/g470_luzhi_borrow_first.png",
+      "max_distance": 0.124
+    },
+    "g470_luzhi_candidate": {
+      "region": [
+        0.609375,
+        0.06666666666666667,
+        0.7166666666666667,
+        0.2574074074074074
+      ],
+      "template": "ui/stage470/g470_luzhi_candidate.png",
+      "max_distance": 0.145
+    },
+    "g470_luzhi_dying": {
+      "region": [
+        0.34322916666666664,
+        0.7092592592592593,
+        0.6026041666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage470/g470_luzhi_dying.png",
+      "max_distance": 0.091
+    },
+    "g470_luzhi_selected": {
+      "region": [
+        0.6114583333333333,
+        0.32407407407407407,
+        0.7270833333333333,
+        0.34814814814814815
+      ],
+      "selected_glow": 0.075
+    },
+    "g470_wangshuang_borrow_second": {
+      "region": [
+        0.8833333333333333,
+        0.7379629629629629,
+        0.9463541666666667,
+        0.9185185185185185
+      ],
+      "template": "ui/stage470/g470_wangshuang_borrow_second.png",
+      "max_distance": 0.138
+    },
+    "g470_wangshuang_candidate": {
+      "region": [
+        0.8791666666666667,
+        0.725,
+        0.9427083333333334,
+        0.9009259259259259
+      ],
+      "template": "ui/stage470/g470_wangshuang_candidate.png",
+      "max_distance": 0.135
+    },
+    "g470_yiyong_offer": {
+      "region": [
+        0.2421875,
+        0.7101851851851851,
+        0.7489583333333333,
+        0.7490740740740741
+      ],
+      "template": "ui/stage470/g470_yiyong_offer.png",
+      "max_distance": 0.103
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g470_borrow_clubk_raised__raised_slot_standard_2_3": {
+      "region": [
+        0.178125,
+        0.75,
+        0.25677083333333334,
+        0.825925925925926
+      ],
+      "template": "ui/stage470/g470_borrow_clubk_raised.png",
+      "max_distance": 0.091,
+      "recorded_slot_geometry": {
+        "count": 3,
+        "slot": 2
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328
+    },
+    "g470_borrow_clubk_selected__raised_slot_standard_2_3": {
+      "region": [
+        0.178125,
+        0.75,
+        0.25677083333333334,
+        0.825925925925926
+      ],
+      "template": "ui/stage470/g470_borrow_clubk_selected.png",
+      "max_distance": 0.091,
+      "recorded_slot_geometry": {
+        "count": 3,
+        "slot": 2
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 328
+    },
+    "g470_borrow_clubq_raised__raised_slot_standard_1_2": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_borrow_club_q.png",
+      "max_distance": 0.083,
+      "recorded_slot_geometry": {
+        "count": 2,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g470_borrow_clubq_selected__raised_slot_standard_1_2": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_borrow_club_q.png",
+      "max_distance": 0.083,
+      "recorded_slot_geometry": {
+        "count": 2,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g470_last_slash_d6_selected__raised_slot_standard_1_1": {
+      "region": [
+        0.07447916666666667,
+        0.75,
+        0.153125,
+        0.825925925925926
+      ],
+      "template": "ui/hand/card_slash_diamond_6.png",
+      "max_distance": 0.083,
+      "recorded_slot_geometry": {
+        "count": 1,
+        "slot": 1
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 139
+    },
+    "g470_borrow_clubk_raised__raised_slot_standard_2_3__native_pose": {
+      "hand_slot_selected": {
+        "count": 3,
+        "slot": 2
+      }
+    },
+    "g470_borrow_clubk_selected__raised_slot_standard_2_3__native_pose": {
+      "hand_slot_selected": {
+        "count": 3,
+        "slot": 2
+      }
+    },
+    "g470_borrow_clubq_raised__raised_slot_standard_1_2__native_pose": {
+      "hand_slot_selected": {
+        "count": 2,
+        "slot": 1
+      }
+    },
+    "g470_borrow_clubq_selected__raised_slot_standard_1_2__native_pose": {
+      "hand_slot_selected": {
+        "count": 2,
+        "slot": 1
+      }
+    },
+    "g470_last_slash_d6_selected__raised_slot_standard_1_1__native_pose": {
+      "hand_slot_selected": {
+        "count": 1,
+        "slot": 1
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "先点第二槽梅花K借刀杀人",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.2078125,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g470_borrow_clubk_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g470_borrow_clubk_ready_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "第一次借刀先点右上鲁芝为使用杀者",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6666666666666666,
+        0.16203703703703703
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g470_borrow_clubk_raised",
+        "g470_luzhi_candidate"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g470_borrow_clubk_selected",
+          "g470_luzhi_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g470_borrow_clubk_selected",
+          "g470_luzhi_borrow_first",
+          "g470_guanyu_borrow_second"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第一次借刀第二个点左上关羽为承受杀者",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.32916666666666666,
+        0.16203703703703703
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g470_borrow_clubk_selected",
+        "g470_luzhi_selected",
+        "g470_guanyu_candidate"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g470_borrow_clubk_selected",
+          "g470_luzhi_borrow_first",
+          "g470_guanyu_borrow_second"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对鲁芝出杀与关羽承受杀的标记，再确认借刀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g470_borrow_clubk_selected",
+        "g470_borrow_order",
+        "g470_luzhi_borrow_first",
+        "g470_guanyu_borrow_second"
+      ]
+    },
+    {
+      "label": "选择刚拿到的第三槽方块A朱雀羽扇",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.30625,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g470_equip_fan_ready"
+      ]
+    },
+    {
+      "label": "确定刚拿到的第三槽方块A朱雀羽扇",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g470_equip_fan_selected"
+      ]
+    },
+    {
+      "label": "装备羽扇后点首槽梅花Q借刀杀人",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.109375,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g470_borrow_clubq_ready"
+      ]
+    },
+    {
+      "label": "第二次借刀先点左上关羽为使用杀者",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.32916666666666666,
+        0.16203703703703703
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g470_borrow_clubq_raised"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g470_borrow_clubq_selected",
+          "g470_guanyu_selected"
+        ],
+        [
+          "battle_active_confirm",
+          "g470_borrow_clubq_selected",
+          "g470_guanyu_borrow_first",
+          "g470_wangshuang_borrow_second"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "第二次借刀再点右下王双为承受杀者",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.9166666666666666,
+        0.8351851851851851
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g470_borrow_clubq_selected",
+        "g470_guanyu_selected",
+        "g470_wangshuang_candidate"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g470_borrow_clubq_selected",
+          "g470_guanyu_borrow_first",
+          "g470_wangshuang_borrow_second"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "核对关羽出杀和王双承受杀标记后确定",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g470_borrow_clubq_selected",
+        "g470_guanyu_borrow_first",
+        "g470_wangshuang_borrow_second"
+      ]
+    },
+    {
+      "label": "关羽武圣出杀时取消出闪，承伤触发异勇",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g470_guanyu_slash"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g470_yiyong_offer",
+          "g470_guanyu_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "点确定发动异勇，把关羽的杀反击给关羽",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g470_yiyong_offer",
+        "g470_guanyu_selected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g470_fan_offer",
+          "g470_first_slash_d6_dim"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定羽扇，把异勇反击改为火杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g470_fan_offer",
+        "g470_first_slash_d6_dim"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g470_guanyu_dying",
+          "g470_guanyu_alive_during_rescue"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "关羽进入濒死，出现求桃时取消",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g470_guanyu_dying",
+        "g470_guanyu_alive_during_rescue"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g470_guanyu_dead"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择方块6杀打右上鲁芝",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.109375,
+        0.8712962962962963
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "battle_idle",
+        "g470_last_slash_d6_ready",
+        "g470_guanyu_dead"
+      ]
+    },
+    {
+      "label": "确定方块6杀打右上鲁芝",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g470_last_slash_d6_selected",
+        "g470_luzhi_selected"
+      ]
+    },
+    {
+      "label": "确定羽扇，把最后的方块6杀改为火杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g470_fan_offer",
+        "g470_hand_slot1_empty",
+        "g470_guanyu_dead"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g470_luzhi_dying"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "鲁芝濒死求桃仍停留时取消",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g470_luzhi_dying",
+        "g470_guanyu_dead"
+      ],
+      "skip_if": [
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

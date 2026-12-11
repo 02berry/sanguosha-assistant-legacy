@@ -1,0 +1,121 @@
+{
+  "stage": 272,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=72",
+  "stage_name": "翻天覆地",
+  "difficulty": "普通",
+  "objective": "一回合内击杀所有反贼",
+  "player": "神孙策",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "发动【英霸】指定上方神赵云，确认其出现「平定」标记、体力上限下降。",
+      "source_seconds": [
+        10.8,
+        14
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "英霸",
+          "evidence": "发动【英霸】指定上方神赵云"
+        },
+        {
+          "op": "select_target",
+          "value": "上方神赵云",
+          "evidence": "指定上方神赵云"
+        },
+        {
+          "op": "confirm",
+          "value": "确认其出现「平定」标记、体力上限下降",
+          "evidence": "确认其出现「平定」标记、体力上限下降"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "对神赵云使用 ♦3【顺手牵羊】，选择装备区的 ♥K【爪黄飞电】，留【八卦阵】及【青釭剑】。经【覆海】摸到 ♦9【酒】。",
+      "source_seconds": [
+        14.5,
+        20.2
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3【顺手牵羊】",
+            "target": "神赵云",
+            "instruction": "对神赵云使用 ♦3【顺手牵羊】"
+          },
+          "evidence": "对神赵云使用 ♦3【顺手牵羊】"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♥K【爪黄飞电】"
+            ],
+            "instruction": "选择装备区的 ♥K【爪黄飞电】"
+          },
+          "evidence": "选择装备区的 ♥K【爪黄飞电】"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "留【八卦阵】及【青釭剑】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "经【覆海】摸到 ♦9【酒】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "使用 ♦9【酒】，用 ♦6【杀】打神赵云。过程中摸到桃也取消求桃，等待胜利。",
+      "source_seconds": [
+        20.2,
+        29
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦9【酒】",
+            "intent": "使用",
+            "instruction": "使用 ♦9【酒】"
+          },
+          "evidence": "使用 ♦9【酒】"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6【杀】",
+            "intent": "用",
+            "instruction": "用 ♦6【杀】打神赵云",
+            "target": "神赵云"
+          },
+          "evidence": "用 ♦6【杀】打神赵云"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利",
+      "unresolved": [
+        {
+          "source_text": "过程中摸到桃也取消求桃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

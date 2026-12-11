@@ -1,0 +1,250 @@
+{
+  "stage": 103,
+  "title": "激战华雄",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1ajX8BBEyT/?p=3",
+  "locators": {
+    "g103_yinghun_left": {
+      "region": [
+        0.39739583333333334,
+        0.6638888888888889,
+        0.4109375,
+        0.6787037037037037
+      ],
+      "template": "ui/guide_option_fill_left.png",
+      "max_distance": 0.083
+    },
+    "g103_yinghun_right": {
+      "region": [
+        0.5458333333333333,
+        0.6574074074074074,
+        0.5572916666666666,
+        0.6731481481481482
+      ],
+      "template": "ui/guide_option_fill_right.png",
+      "max_distance": 0.116
+    },
+    "g103_slash_response": {
+      "template": "ui/g103_slash_response.png",
+      "max_distance": 0.084,
+      "region": [
+        0.3614583333333333,
+        0.7111111111111111,
+        0.621875,
+        0.7462962962962963
+      ]
+    },
+    "g103_nanman_prompt": {
+      "template": "ui/g103_nanman_prompt.png",
+      "max_distance": 0.083,
+      "region": [
+        0.3578125,
+        0.712037037037037,
+        0.634375,
+        0.7462962962962963
+      ]
+    },
+    "g103_huaxiong_2_cards": {
+      "template": "ui/g103_huaxiong_2_cards.png",
+      "max_distance": 0.054,
+      "region": [
+        0.440625,
+        0.2972222222222222,
+        0.459375,
+        0.33240740740740743
+      ]
+    },
+    "g103_huaxiong_1_card": {
+      "template": "ui/g103_huaxiong_1_card.png",
+      "max_distance": 0.054,
+      "region": [
+        0.440625,
+        0.2972222222222222,
+        0.459375,
+        0.33240740740740743
+      ]
+    },
+    "g103_yinghun_prompt": {
+      "template": "ui/g103_yinghun_prompt.png",
+      "max_distance": 0.091,
+      "region": [
+        0.18177083333333333,
+        0.712037037037037,
+        0.39114583333333336,
+        0.7472222222222222
+      ]
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "华雄的杀来袭，取消出方块2闪",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g103_slash_response"
+      ],
+      "settle": 0.57,
+      "timeout": 17,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ]
+    },
+    {
+      "label": "第一次南蛮，华雄使用♣7时取消出♣2杀",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g103_nanman_prompt",
+        "g103_huaxiong_2_cards",
+        "card_slash_club_2_raised"
+      ],
+      "settle": 0.43,
+      "timeout": 17,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ]
+    },
+    {
+      "label": "第二次南蛮，华雄使用♠K时仍取消，孙坚降至1血",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g103_nanman_prompt",
+        "g103_huaxiong_1_card",
+        "card_slash_club_2_raised"
+      ],
+      "settle": 0.49,
+      "timeout": 16,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ]
+    },
+    {
+      "label": "确认英魂指定华雄",
+      "expect": [
+        "battle_active_confirm",
+        "guide_cancel",
+        "g103_yinghun_prompt"
+      ],
+      "settle": 0.47,
+      "timeout": 12,
+      "tap": "battle_active_confirm",
+      "skip_if": [
+        "g103_yinghun_left",
+        "g103_yinghun_right"
+      ]
+    },
+    {
+      "label": "英魂选择右边「摸1弃3」，保留华雄无手牌无仁王盾的路线",
+      "expect": [
+        "g103_yinghun_left",
+        "g103_yinghun_right"
+      ],
+      "settle": 0.57,
+      "timeout": 16,
+      "tap": [
+        0.5697916666666667,
+        0.6509259259259259
+      ],
+      "skip_if": [
+        "battle_idle",
+        "card_slash_club_3_ready"
+      ]
+    },
+    {
+      "label": "摸牌后选第5槽♣3酒",
+      "expect": [
+        "battle_idle",
+        "card_slash_club_3_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 12,
+      "tap": [
+        0.5020833333333333,
+        0.8731481481481481
+      ]
+    },
+    {
+      "label": "确定♣3酒",
+      "expect": [
+        "battle_active_confirm"
+      ],
+      "settle": 0.55,
+      "timeout": 12,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选♠A古锭刀",
+      "expect": [
+        "battle_idle",
+        "card_ancient_blade_spade_a_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 20,
+      "tap": "card_ancient_blade_spade_a_ready"
+    },
+    {
+      "label": "确认♠A古锭刀",
+      "expect": [
+        "battle_active_confirm",
+        "card_ancient_blade_spade_a_raised"
+      ],
+      "settle": 0.53,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选刚摸到的♣3杀",
+      "expect": [
+        "battle_idle",
+        "card_slash_club_3_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 20,
+      "tap": "card_slash_club_3_ready"
+    },
+    {
+      "label": "确认刚摸到的♣3杀",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_club_3_raised"
+      ],
+      "settle": 0.67,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "选♣A决斗",
+      "expect": [
+        "battle_idle",
+        "card_duel_club_a_ready"
+      ],
+      "settle": 0.23,
+      "timeout": 20,
+      "tap": "card_duel_club_a_ready"
+    },
+    {
+      "label": "确认♣A决斗",
+      "expect": [
+        "battle_active_confirm",
+        "card_duel_club_a_raised"
+      ],
+      "settle": 0,
+      "timeout": 14,
+      "tap": "battle_active_confirm"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "stage": 212,
+  "source": "https://www.bilibili.com/video/BV1bQXYB3ENX/?p=2",
+  "stage_name": "徐谋缓图",
+  "difficulty": "困难",
+  "objective": "一回合内击杀所有反贼",
+  "player": "沮授",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "用♥7无中生有。装备手里的♥5麒麟弓，确认渐营，摸到♠A闪电。",
+      "source_seconds": [
+        1,
+        4
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7无中生有",
+            "intent": "用",
+            "instruction": "用♥7无中生有"
+          },
+          "evidence": "用♥7无中生有"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥5麒麟弓",
+            "intent": "装备",
+            "instruction": "装备手里的♥5麒麟弓"
+          },
+          "evidence": "装备手里的♥5麒麟弓"
+        },
+        {
+          "op": "confirm",
+          "value": "确认渐营",
+          "evidence": "确认渐营"
+        }
+      ],
+      "postcondition": "摸到♠A闪电"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "装备♠5绝影，确认渐营。接着使用♠A闪电放入自己的判定区，再确认渐营。",
+      "source_seconds": [
+        4,
+        7
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠5绝影",
+            "intent": "装备",
+            "instruction": "装备♠5绝影"
+          },
+          "evidence": "装备♠5绝影"
+        },
+        {
+          "op": "confirm",
+          "value": "确认渐营",
+          "evidence": "确认渐营"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A闪电",
+            "intent": "使用",
+            "instruction": "使用♠A闪电放入自己的判定区"
+          },
+          "evidence": "接着使用♠A闪电放入自己的判定区"
+        },
+        {
+          "op": "confirm",
+          "value": "确认渐营",
+          "evidence": "再确认渐营"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "装备♣A诸葛连弩，替换麒麟弓。确认渐营后摸到♣2杀。",
+      "source_seconds": [
+        7,
+        10
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♣A诸葛连弩"
+          },
+          "evidence": "装备♣A诸葛连弩"
+        },
+        {
+          "op": "confirm",
+          "value": "确认渐营后",
+          "evidence": "确认渐营后摸到♣2杀"
+        }
+      ],
+      "postcondition": "替换麒麟弓。摸到♣2杀"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "依次使用♣2杀、♣3杀、♣5杀、♣7杀打正上界曹操。每次出现渐营时确认，等上一张杀和奸雄结算、新杀到手后再继续。最后取消界曹操的求桃，等待通关。",
+      "source_seconds": [
+        9,
+        25
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣2杀",
+            "intent": "使用",
+            "instruction": "依次使用♣2杀、♣3杀、♣5杀、♣7杀打正上界曹操",
+            "cards": [
+              "♣2杀",
+              "♣3杀",
+              "♣5杀",
+              "♣7杀"
+            ],
+            "literal_order": true,
+            "target": "正上界曹操"
+          },
+          "evidence": "依次使用♣2杀、♣3杀、♣5杀、♣7杀打正上界曹操"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣3杀",
+            "intent": "使用",
+            "instruction": "依次使用♣2杀、♣3杀、♣5杀、♣7杀打正上界曹操",
+            "cards": [
+              "♣2杀",
+              "♣3杀",
+              "♣5杀",
+              "♣7杀"
+            ],
+            "literal_order": true,
+            "target": "正上界曹操"
+          },
+          "evidence": "依次使用♣2杀、♣3杀、♣5杀、♣7杀打正上界曹操"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣5杀",
+            "intent": "使用",
+            "instruction": "依次使用♣2杀、♣3杀、♣5杀、♣7杀打正上界曹操",
+            "cards": [
+              "♣2杀",
+              "♣3杀",
+              "♣5杀",
+              "♣7杀"
+            ],
+            "literal_order": true,
+            "target": "正上界曹操"
+          },
+          "evidence": "依次使用♣2杀、♣3杀、♣5杀、♣7杀打正上界曹操"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7杀",
+            "intent": "使用",
+            "instruction": "依次使用♣2杀、♣3杀、♣5杀、♣7杀打正上界曹操",
+            "cards": [
+              "♣2杀",
+              "♣3杀",
+              "♣5杀",
+              "♣7杀"
+            ],
+            "literal_order": true,
+            "target": "正上界曹操"
+          },
+          "evidence": "依次使用♣2杀、♣3杀、♣5杀、♣7杀打正上界曹操"
+        },
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "每次出现渐营时确认",
+          "when": "每次出现渐营"
+        },
+        {
+          "op": "wait",
+          "value": "等上一张杀和奸雄结算、新杀到手后再继续",
+          "evidence": "等上一张杀和奸雄结算、新杀到手后再继续"
+        },
+        {
+          "op": "cancel",
+          "value": "取消界曹操的求桃",
+          "evidence": "最后取消界曹操的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "等待通关"
+        }
+      ],
+      "postcondition": "等上一张杀和奸雄结算、新杀到手后再继续。等待通关"
+    }
+  ]
+}

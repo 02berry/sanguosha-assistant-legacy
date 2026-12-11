@@ -1,0 +1,221 @@
+{
+  "stage": 249,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=49",
+  "stage_name": "为弟报仇",
+  "difficulty": "困难",
+  "objective": "第二个回合结束前击杀所有反贼和内奸",
+  "player": "神刘备",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "等刘禅放权，进入己方阳面龙怒的出牌阶段。装备♠A古锭刀，用♠J铁索连环串联右侧界孙权与右上潘璋马忠。",
+      "source_seconds": [
+        5,
+        16
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等刘禅放权",
+          "evidence": "等刘禅放权"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "装备",
+            "instruction": "装备♠A古锭刀"
+          },
+          "evidence": "装备♠A古锭刀"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环串联右侧界孙权与右上潘璋马忠"
+          },
+          "evidence": "用♠J铁索连环串联右侧界孙权与右上潘璋马忠"
+        }
+      ],
+      "postcondition": "等刘禅放权。进入己方阳面龙怒的出牌阶段"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♦6杀转火杀打空手的右侧界孙权。古锭刀加伤并传到潘璋马忠，放弃潘璋马忠的求桃并等击杀奖励。",
+      "source_seconds": [
+        15,
+        29
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦6杀",
+            "intent": "用",
+            "instruction": "用♦6杀转火杀打空手的右侧界孙权",
+            "target": "打空手的右侧界孙权"
+          },
+          "evidence": "用♦6杀转火杀打空手的右侧界孙权"
+        },
+        {
+          "op": "cancel",
+          "value": "放弃潘璋马忠的求桃并等击杀奖励",
+          "evidence": "放弃潘璋马忠的求桃并等击杀奖励"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "古锭刀加伤并传到潘璋马忠",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "装备♣A诸葛连弩，然后把♥A桃园结义当火杀打界孙权。取消他的救援，等他阵亡。",
+      "source_seconds": [
+        28,
+        39
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣A诸葛连弩",
+            "intent": "装备",
+            "instruction": "装备♣A诸葛连弩"
+          },
+          "evidence": "装备♣A诸葛连弩"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "instruction": "把♥A桃园结义当火杀打界孙权",
+            "candidate": "♥A桃园结义",
+            "as": "火杀打界孙权",
+            "cards": [
+              "♥A桃园结义"
+            ]
+          },
+          "evidence": "然后把♥A桃园结义当火杀打界孙权"
+        },
+        {
+          "op": "cancel",
+          "value": "取消他的救援",
+          "evidence": "取消他的救援"
+        },
+        {
+          "op": "wait",
+          "value": "等他阵亡",
+          "evidence": "等他阵亡"
+        }
+      ],
+      "postcondition": "等他阵亡"
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "对左上界陆逊依次打♥4火杀、用♥Q闪电转火杀、用♥Q过河拆桥转火杀。第一张被♦2闪挡下，后两张将其打到1点。",
+      "source_seconds": [
+        39,
+        44
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥Q闪电",
+            "target": "左上界陆逊依次打♥4火杀、",
+            "instruction": "对左上界陆逊依次打♥4火杀、用♥Q闪电转火杀、用♥Q过河拆桥转火杀"
+          },
+          "evidence": "对左上界陆逊依次打♥4火杀、用♥Q闪电转火杀、用♥Q过河拆桥转火杀"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "第一张被♦2闪挡下",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "后两张将其打到1点",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "结束当前出牌。结营提示时选择左上界陆逊令其进入连环，等下一己方回合触发另一面的龙怒。",
+      "source_seconds": [
+        43,
+        46
+      ],
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "结束当前出牌",
+          "evidence": "结束当前出牌"
+        },
+        {
+          "op": "select_target",
+          "value": "左上界陆逊令其进入连环",
+          "evidence": "结营提示时选择左上界陆逊令其进入连环",
+          "when": "结营提示"
+        },
+        {
+          "op": "wait",
+          "value": "等下一己方回合触发另一面的龙怒",
+          "evidence": "等下一己方回合触发另一面的龙怒"
+        }
+      ],
+      "postcondition": "等下一己方回合触发另一面的龙怒"
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "将新摸到的♠Q无懈可击转成雷杀，指定左上界陆逊。取消求桃，等待胜利。",
+      "source_seconds": [
+        45,
+        54
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "instruction": "将新摸到的♠Q无懈可击转成雷杀",
+            "candidate": "新摸到的♠Q无懈可击",
+            "as": "雷杀",
+            "cards": [
+              "♠Q无懈可击"
+            ]
+          },
+          "evidence": "将新摸到的♠Q无懈可击转成雷杀"
+        },
+        {
+          "op": "select_target",
+          "value": "左上界陆逊",
+          "evidence": "指定左上界陆逊"
+        },
+        {
+          "op": "cancel",
+          "value": "取消求桃",
+          "evidence": "取消求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待胜利",
+          "evidence": "等待胜利"
+        }
+      ],
+      "postcondition": "等待胜利"
+    }
+  ]
+}

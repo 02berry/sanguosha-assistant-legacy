@@ -1,0 +1,893 @@
+{
+  "stage": 12,
+  "title": "收服幼麟",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1xiQUBCE7g/?p=2",
+  "locators": {
+    "s12_stars_question": {
+      "region": [
+        0.3807291666666667,
+        0.7129629629629629,
+        0.6041666666666666,
+        0.7490740740740741
+      ],
+      "template": "ui/stage12/s12_stars_question.png",
+      "max_distance": 0.1
+    },
+    "s12_stars_window": {
+      "region": [
+        0.45989583333333334,
+        0.08333333333333333,
+        0.5510416666666667,
+        0.13055555555555556
+      ],
+      "template": "ui/stage12/s12_stars_window.png",
+      "max_distance": 0.08
+    },
+    "s12_stars_confirm": {
+      "region": [
+        0.45416666666666666,
+        0.7203703703703703,
+        0.5432291666666667,
+        0.7703703703703704
+      ],
+      "template": "ui/stage12/s12_stars_confirm.png",
+      "max_distance": 0.075
+    },
+    "s12_zhong_name": {
+      "region": [
+        0.4348958333333333,
+        0.06481481481481481,
+        0.4578125,
+        0.14351851851851852
+      ],
+      "template": "ui/stage12/s12_zhong_name.png",
+      "max_distance": 0.12
+    },
+    "s12_jiang_name": {
+      "region": [
+        0.865625,
+        0.25925925925925924,
+        0.8875,
+        0.3685185185185185
+      ],
+      "template": "ui/stage12/s12_jiang_name.png",
+      "max_distance": 0.11
+    },
+    "s12_snatch_window": {
+      "region": [
+        0.44114583333333335,
+        0.15925925925925927,
+        0.5729166666666666,
+        0.225
+      ],
+      "template": "ui/stage12/s12_snatch_window.png",
+      "max_distance": 0.085
+    },
+    "s12_snatch_fire": {
+      "region": [
+        0.12083333333333333,
+        0.22777777777777777,
+        0.2109375,
+        0.3148148148148148
+      ],
+      "template": "ui/stage12/s12_snatch_fire.png",
+      "max_distance": 0.09
+    },
+    "s12_zhong_linked": {
+      "region": [
+        0.45364583333333336,
+        0.1259259259259259,
+        0.503125,
+        0.18611111111111112
+      ],
+      "template": "ui/stage12/s12_zhong_linked.png",
+      "max_distance": 0.12
+    },
+    "s12_jiang_linked": {
+      "region": [
+        0.8932291666666666,
+        0.30462962962962964,
+        0.9463541666666667,
+        0.4027777777777778
+      ],
+      "template": "ui/stage12/s12_jiang_linked.png",
+      "max_distance": 0.12
+    },
+    "s12_zhong_dying": {
+      "region": [
+        0.35989583333333336,
+        0.7129629629629629,
+        0.4401041666666667,
+        0.7472222222222222
+      ],
+      "template": "ui/stage12/s12_zhong_dying.png",
+      "max_distance": 0.09
+    },
+    "s12_jiang_dying": {
+      "region": [
+        0.3484375,
+        0.7138888888888889,
+        0.4453125,
+        0.7481481481481481
+      ],
+      "template": "ui/stage12/s12_jiang_dying.png",
+      "max_distance": 0.095
+    },
+    "s12_cancel_rescue": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6888888888888889
+      ],
+      "template": "ui/stage12/s12_cancel_rescue.png",
+      "max_distance": 0.093
+    },
+    "s12_zhong_defeated": {
+      "region": [
+        0.4666666666666667,
+        0.08333333333333333,
+        0.5260416666666666,
+        0.2777777777777778
+      ],
+      "template": "ui/stage12/s12_zhong_defeated.png",
+      "max_distance": 0.09
+    },
+    "s12_jiang_fengliang": {
+      "region": [
+        0.9677083333333333,
+        0.2833333333333333,
+        0.9979166666666667,
+        0.32037037037037036
+      ],
+      "template": "ui/stage12/s12_jiang_fengliang.png",
+      "max_distance": 0.11
+    },
+    "s12_harvest_window": {
+      "region": [
+        0.4510416666666667,
+        0.16111111111111112,
+        0.58125,
+        0.22592592592592592
+      ],
+      "template": "ui/stage12/s12_harvest_window.png",
+      "max_distance": 0.09
+    },
+    "s12_harvest_dodge": {
+      "region": [
+        0.4505208333333333,
+        0.2074074074074074,
+        0.5401041666666667,
+        0.2962962962962963
+      ],
+      "template": "ui/stage12/s12_harvest_dodge.png",
+      "max_distance": 0.09
+    },
+    "s12_fire_discard_prompt": {
+      "region": [
+        0.4427083333333333,
+        0.7157407407407408,
+        0.640625,
+        0.7490740740740741
+      ],
+      "template": "ui/stage12/s12_fire_discard_prompt.png",
+      "max_distance": 0.1
+    },
+    "s12_objective": {
+      "region": [
+        0.034895833333333334,
+        0.07685185185185185,
+        0.15104166666666666,
+        0.15648148148148147
+      ],
+      "template": "ui/stage12/s12_objective.png",
+      "max_distance": 0.055
+    },
+    "s12_preparation_chain": {
+      "region": [
+        0.075,
+        0.7638888888888888,
+        0.15729166666666666,
+        0.837037037037037
+      ],
+      "template": "ui/stage12/s12_preparation_chain.png",
+      "max_distance": 0.085
+    },
+    "s12_fire_revealed_diamond": {
+      "region": [
+        0.5010416666666667,
+        0.4,
+        0.5208333333333334,
+        0.45
+      ],
+      "template": "ui/stage12/s12_fire_revealed_diamond.png",
+      "max_distance": 0.07
+    },
+    "s12_holding_dodge": {
+      "region": [
+        0.3692708333333333,
+        0.7666666666666667,
+        0.4395833333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage12/s12_holding_dodge.png",
+      "max_distance": 0.087
+    },
+    "s12_dismantle_club_3_ready": {
+      "hand_template": "ui/stage12/s12_dismantle_club_3_label.png",
+      "hand_state": "ready"
+    },
+    "s12_dismantle_club_3_raised": {
+      "hand_template": "ui/stage12/s12_dismantle_club_3_label.png",
+      "hand_state": "raised"
+    },
+    "s12_fire_heart_2_ready": {
+      "hand_template": "ui/stage12/s12_fire_heart_2_label.png",
+      "hand_state": "ready"
+    },
+    "s12_fire_heart_2_raised": {
+      "hand_template": "ui/stage12/s12_fire_heart_2_label.png",
+      "hand_state": "raised"
+    },
+    "s12_harvest_heart_3_ready": {
+      "hand_template": "ui/stage12/s12_harvest_heart_3_label.png",
+      "hand_state": "ready"
+    },
+    "s12_harvest_heart_3_raised": {
+      "hand_template": "ui/stage12/s12_harvest_heart_3_label.png",
+      "hand_state": "raised"
+    },
+    "s12_snatch_diamond_3_ready": {
+      "hand_template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "hand_state": "ready"
+    },
+    "s12_snatch_diamond_3_raised": {
+      "hand_template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "hand_state": "raised"
+    },
+    "s12_indulgence_heart_6_ready": {
+      "hand_template": "ui/stage12/s12_indulgence_heart_6_label.png",
+      "hand_state": "ready"
+    },
+    "s12_indulgence_heart_6_raised": {
+      "hand_template": "ui/stage12/s12_indulgence_heart_6_label.png",
+      "hand_state": "raised"
+    },
+    "s12_dodge_diamond_3_ready": {
+      "hand_template": "ui/stage12/s12_dodge_diamond_3_label.png",
+      "hand_state": "ready"
+    },
+    "s12_dodge_diamond_3_raised": {
+      "hand_template": "ui/stage12/s12_dodge_diamond_3_label.png",
+      "hand_state": "raised"
+    },
+    "card_chain_spade_j_t1": {
+      "hand_template": "ui/hand/card_chain_spade_j.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 1
+      }
+    },
+    "card_borrow_club_q_t2": {
+      "hand_template": "ui/hand/card_borrow_club_q.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 2
+      }
+    },
+    "s12_dismantle_club_3_t3": {
+      "hand_template": "ui/stage12/s12_dismantle_club_3_label.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 3
+      }
+    },
+    "s12_fire_heart_2_t4": {
+      "hand_template": "ui/stage12/s12_fire_heart_2_label.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 4
+      }
+    },
+    "card_borrow_club_q_t1": {
+      "hand_template": "ui/hand/card_borrow_club_q.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 1
+      }
+    },
+    "card_chain_spade_j_t2": {
+      "hand_template": "ui/hand/card_chain_spade_j.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 2
+      }
+    },
+    "s12_fire_heart_2_t3": {
+      "hand_template": "ui/stage12/s12_fire_heart_2_label.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 3
+      }
+    },
+    "s12_dismantle_club_3_b1": {
+      "hand_template": "ui/stage12/s12_dismantle_club_3_label.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "bottom",
+        "column": 1
+      }
+    },
+    "s12_harvest_heart_3_t1": {
+      "hand_template": "ui/stage12/s12_harvest_heart_3_label.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 1
+      }
+    },
+    "s12_snatch_diamond_3_t2": {
+      "hand_template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 2
+      }
+    },
+    "card_wine_diamond_9_t3": {
+      "hand_template": "ui/hand/card_wine_diamond_9.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 3
+      }
+    },
+    "s12_indulgence_heart_6_t4": {
+      "hand_template": "ui/stage12/s12_indulgence_heart_6_label.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 4
+      }
+    },
+    "s12_snatch_diamond_3_t1": {
+      "hand_template": "ui/stage12/s12_snatch_diamond_3_label.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 1
+      }
+    },
+    "card_wine_diamond_9_t2": {
+      "hand_template": "ui/hand/card_wine_diamond_9.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 2
+      }
+    },
+    "s12_indulgence_heart_6_t3": {
+      "hand_template": "ui/stage12/s12_indulgence_heart_6_label.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 3
+      }
+    },
+    "s12_harvest_heart_3_t4": {
+      "hand_template": "ui/stage12/s12_harvest_heart_3_label.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 4
+      }
+    },
+    "s12_harvest_heart_3_t3": {
+      "hand_template": "ui/stage12/s12_harvest_heart_3_label.png",
+      "guanxing_slot": {
+        "columns": 4,
+        "row": "top",
+        "column": 3
+      }
+    },
+    "s12_zhong_glow": {
+      "region": [
+        0.42291666666666666,
+        0.125,
+        0.4375,
+        0.21296296296296297
+      ],
+      "selected_glow": 0.08
+    },
+    "s12_jiang_glow": {
+      "region": [
+        0.8536458333333333,
+        0.3175925925925926,
+        0.8682291666666667,
+        0.4046296296296296
+      ],
+      "selected_glow": 0.08
+    }
+  },
+  "actions": [
+    {
+      "label": "第12关 · 确认第一次观星",
+      "expect": [
+        "s12_objective",
+        "s12_stars_question",
+        "battle_active_confirm"
+      ],
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "第12关 · 借刀杀人从顶2插到顶1",
+      "expect": [
+        "s12_stars_window",
+        "card_chain_spade_j_t1",
+        "card_borrow_club_q_t2",
+        "s12_dismantle_club_3_t3",
+        "s12_fire_heart_2_t4"
+      ],
+      "swipe": {
+        "start": [
+          0.4401041666666667,
+          0.2861111111111111
+        ],
+        "end": [
+          0.315625,
+          0.2861111111111111
+        ],
+        "milliseconds": 640
+      },
+      "settle": 0.35
+    },
+    {
+      "label": "第12关 · 过河拆桥从顶3移到底1",
+      "expect": [
+        "s12_stars_window",
+        "card_borrow_club_q_t1",
+        "card_chain_spade_j_t2",
+        "s12_dismantle_club_3_t3",
+        "s12_fire_heart_2_t4"
+      ],
+      "swipe": {
+        "start": [
+          0.5494791666666666,
+          0.2861111111111111
+        ],
+        "end": [
+          0.3307291666666667,
+          0.5398148148148149
+        ],
+        "milliseconds": 640
+      },
+      "settle": 0.35
+    },
+    {
+      "label": "第12关 · 确认第一次观星牌序",
+      "expect": [
+        "s12_stars_window",
+        "card_borrow_club_q_t1",
+        "card_chain_spade_j_t2",
+        "s12_fire_heart_2_t3",
+        "s12_dismantle_club_3_b1",
+        "s12_stars_confirm"
+      ],
+      "tap": [
+        0.49895833333333334,
+        0.7462962962962963
+      ]
+    },
+    {
+      "label": "第12关 · 兵粮寸断失效后用黑桃4雷杀 · 选牌",
+      "tap": "card_slash_thunder_spade_4_ready",
+      "expect": [
+        "battle_idle",
+        "card_slash_thunder_spade_4_ready",
+        "card_chain_spade_j_ready",
+        "s12_fire_heart_2_ready"
+      ],
+      "timeout": 18
+    },
+    {
+      "label": "第12关 · 兵粮寸断失效后用黑桃4雷杀 · 指定目标",
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "card_slash_thunder_spade_4_raised",
+        "battle_disabled_confirm",
+        "s12_jiang_name"
+      ]
+    },
+    {
+      "label": "第12关 · 兵粮寸断失效后用黑桃4雷杀 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_thunder_spade_4_raised",
+        "s12_jiang_glow"
+      ],
+      "settle": 0.75
+    },
+    {
+      "label": "第12关 · 雷杀结算后结束第一次出牌",
+      "expect": [
+        "battle_idle",
+        "card_chain_spade_j_ready",
+        "s12_fire_heart_2_ready",
+        "s12_jiang_name"
+      ],
+      "timeout": 18,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ]
+    },
+    {
+      "label": "第12关 · 确认第二次观星",
+      "expect": [
+        "s12_stars_question",
+        "battle_active_confirm",
+        "s12_preparation_chain"
+      ],
+      "tap": "battle_active_confirm",
+      "timeout": 22
+    },
+    {
+      "label": "第12关 · 五谷丰登从顶1移至末端",
+      "expect": [
+        "s12_stars_window",
+        "s12_harvest_heart_3_t1",
+        "s12_snatch_diamond_3_t2",
+        "card_wine_diamond_9_t3",
+        "s12_indulgence_heart_6_t4"
+      ],
+      "swipe": {
+        "start": [
+          0.3307291666666667,
+          0.2861111111111111
+        ],
+        "end": [
+          0.6770833333333334,
+          0.2861111111111111
+        ],
+        "milliseconds": 640
+      },
+      "settle": 0.35
+    },
+    {
+      "label": "第12关 · 五谷丰登从末端插到顶3",
+      "expect": [
+        "s12_stars_window",
+        "s12_snatch_diamond_3_t1",
+        "card_wine_diamond_9_t2",
+        "s12_indulgence_heart_6_t3",
+        "s12_harvest_heart_3_t4"
+      ],
+      "swipe": {
+        "start": [
+          0.6588541666666666,
+          0.2861111111111111
+        ],
+        "end": [
+          0.5348958333333333,
+          0.2861111111111111
+        ],
+        "milliseconds": 640
+      },
+      "settle": 0.35
+    },
+    {
+      "label": "第12关 · 确认第二次观星牌序",
+      "expect": [
+        "s12_stars_window",
+        "s12_snatch_diamond_3_t1",
+        "card_wine_diamond_9_t2",
+        "s12_harvest_heart_3_t3",
+        "s12_indulgence_heart_6_t4",
+        "s12_stars_confirm"
+      ],
+      "tap": [
+        0.49895833333333334,
+        0.7462962962962963
+      ]
+    },
+    {
+      "label": "第12关 · 用方块3顺手牵羊拿姜维的火杀 · 选牌",
+      "tap": "s12_snatch_diamond_3_ready",
+      "expect": [
+        "battle_idle",
+        "s12_snatch_diamond_3_ready"
+      ],
+      "timeout": 18
+    },
+    {
+      "label": "第12关 · 用方块3顺手牵羊拿姜维的火杀 · 指定目标",
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "s12_snatch_diamond_3_raised",
+        "battle_disabled_confirm",
+        "s12_jiang_name"
+      ]
+    },
+    {
+      "label": "第12关 · 用方块3顺手牵羊拿姜维的火杀 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s12_snatch_diamond_3_raised",
+        "s12_jiang_glow"
+      ],
+      "settle": 0.45
+    },
+    {
+      "label": "第12关 · 选择顺手牵羊面板左张红桃4火杀",
+      "expect": [
+        "s12_snatch_window",
+        "s12_snatch_fire"
+      ],
+      "tap": [
+        0.1640625,
+        0.3675925925925926
+      ]
+    },
+    {
+      "label": "第12关 · 选择黑桃J铁索连环",
+      "expect": [
+        "battle_idle",
+        "card_chain_spade_j_ready",
+        "card_slash_fire_heart_4_ready"
+      ],
+      "tap": "card_chain_spade_j_ready"
+    },
+    {
+      "label": "第12关 · 先选正上方钟会",
+      "expect": [
+        "card_chain_spade_j_raised",
+        "battle_disabled_confirm",
+        "s12_zhong_name"
+      ],
+      "tap": [
+        0.5,
+        0.1527777777777778
+      ]
+    },
+    {
+      "label": "第12关 · 再选右侧SP姜维",
+      "expect": [
+        "card_chain_spade_j_raised",
+        "s12_zhong_glow",
+        "s12_jiang_name",
+        "battle_active_confirm"
+      ],
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ]
+    },
+    {
+      "label": "第12关 · 确认连锁两名反贼",
+      "expect": [
+        "card_chain_spade_j_raised",
+        "s12_zhong_glow",
+        "s12_jiang_glow",
+        "battle_active_confirm"
+      ],
+      "settle": 0.65,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "第12关 · 连锁后喝方块9酒 · 选牌",
+      "tap": "card_wine_diamond_9_ready",
+      "expect": [
+        "battle_idle",
+        "card_wine_diamond_9_ready",
+        "s12_zhong_linked",
+        "s12_jiang_linked"
+      ],
+      "timeout": 18
+    },
+    {
+      "label": "第12关 · 连锁后喝方块9酒 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_wine_diamond_9_raised"
+      ],
+      "settle": 0.45
+    },
+    {
+      "label": "第12关 · 用红桃4火杀攻击钟会 · 选牌",
+      "tap": "card_slash_fire_heart_4_ready",
+      "expect": [
+        "battle_idle",
+        "card_slash_fire_heart_4_ready",
+        "s12_zhong_linked",
+        "s12_jiang_linked"
+      ],
+      "timeout": 18
+    },
+    {
+      "label": "第12关 · 用红桃4火杀攻击钟会 · 指定目标",
+      "tap": [
+        0.5,
+        0.1527777777777778
+      ],
+      "expect": [
+        "card_slash_fire_heart_4_raised",
+        "battle_disabled_confirm",
+        "s12_zhong_name"
+      ]
+    },
+    {
+      "label": "第12关 · 用红桃4火杀攻击钟会 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_slash_fire_heart_4_raised",
+        "s12_zhong_glow"
+      ],
+      "settle": 0.85
+    },
+    {
+      "label": "第12关 · 钟会濒死时取消救援",
+      "expect": [
+        "s12_zhong_dying",
+        "s12_cancel_rescue"
+      ],
+      "timeout": 22,
+      "settle": 0.85,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ]
+    },
+    {
+      "label": "第12关 · 等逢亮结算后出红桃3五谷丰登 · 选牌",
+      "tap": "s12_harvest_heart_3_ready",
+      "expect": [
+        "battle_idle",
+        "s12_harvest_heart_3_ready",
+        "s12_zhong_defeated",
+        "s12_jiang_fengliang"
+      ],
+      "timeout": 29
+    },
+    {
+      "label": "第12关 · 等逢亮结算后出红桃3五谷丰登 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s12_harvest_heart_3_raised"
+      ],
+      "settle": 0.45
+    },
+    {
+      "label": "第12关 · 在五谷面板领取中间的方块3闪",
+      "expect": [
+        "s12_harvest_window",
+        "s12_harvest_dodge"
+      ],
+      "timeout": 18,
+      "tap": [
+        0.5,
+        0.33240740740740743
+      ]
+    },
+    {
+      "label": "第12关 · 用红桃2火攻SP姜维 · 选牌",
+      "tap": "s12_fire_heart_2_ready",
+      "expect": [
+        "battle_idle",
+        "s12_fire_heart_2_ready",
+        "s12_zhong_defeated",
+        "s12_jiang_fengliang",
+        "s12_holding_dodge"
+      ],
+      "timeout": 18
+    },
+    {
+      "label": "第12关 · 用红桃2火攻SP姜维 · 指定目标",
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "s12_fire_heart_2_raised",
+        "battle_disabled_confirm",
+        "s12_jiang_name"
+      ]
+    },
+    {
+      "label": "第12关 · 用红桃2火攻SP姜维 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s12_fire_heart_2_raised",
+        "s12_jiang_glow"
+      ],
+      "settle": 0.45
+    },
+    {
+      "label": "第12关 · 展示方块闪后选择同花色的方块3闪",
+      "expect": [
+        "s12_fire_discard_prompt",
+        "s12_dodge_diamond_3_ready",
+        "battle_disabled_confirm",
+        "s12_fire_revealed_diamond"
+      ],
+      "timeout": 14,
+      "tap": "s12_dodge_diamond_3_ready"
+    },
+    {
+      "label": "第12关 · 确定弃置方块3闪",
+      "expect": [
+        "s12_fire_discard_prompt",
+        "s12_dodge_diamond_3_raised",
+        "battle_active_confirm"
+      ],
+      "settle": 0.7,
+      "tap": "battle_active_confirm"
+    },
+    {
+      "label": "第12关 · 火攻伤害后以方块A决斗补刀 · 选牌",
+      "tap": "card_duel_diamond_a_ready",
+      "expect": [
+        "battle_idle",
+        "card_duel_diamond_a_ready",
+        "s12_zhong_defeated",
+        "s12_jiang_fengliang"
+      ],
+      "timeout": 18
+    },
+    {
+      "label": "第12关 · 火攻伤害后以方块A决斗补刀 · 指定目标",
+      "tap": [
+        0.9296875,
+        0.3611111111111111
+      ],
+      "expect": [
+        "card_duel_diamond_a_raised",
+        "battle_disabled_confirm",
+        "s12_jiang_name"
+      ]
+    },
+    {
+      "label": "第12关 · 火攻伤害后以方块A决斗补刀 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_duel_diamond_a_raised",
+        "s12_jiang_glow"
+      ],
+      "settle": 0.8
+    },
+    {
+      "label": "第12关 · SP姜维最后一次濒死时取消救援",
+      "expect": [
+        "s12_zhong_defeated",
+        "s12_jiang_dying",
+        "s12_cancel_rescue"
+      ],
+      "timeout": 22,
+      "settle": 0.7,
+      "tap": [
+        0.6770833333333334,
+        0.6620370370370371
+      ]
+    }
+  ]
+}

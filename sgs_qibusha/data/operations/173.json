@@ -1,0 +1,191 @@
+{
+  "stage": 173,
+  "source": "https://www.bilibili.com/video/BV1YUX5BhEDs/?p=3",
+  "stage_name": "法不容情",
+  "difficulty": "噩梦",
+  "objective": "一轮内击杀所有反贼",
+  "player": "满宠",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "用♠4雷杀打最左反贼SP姜维，等他的逢亮结算。",
+      "source_seconds": [
+        1,
+        5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠4雷杀",
+            "intent": "用",
+            "instruction": "用♠4雷杀打最左反贼SP姜维",
+            "target": "最左反贼SP姜维"
+          },
+          "evidence": "用♠4雷杀打最左反贼SP姜维"
+        },
+        {
+          "op": "wait",
+          "value": "等他的逢亮结算",
+          "evidence": "等他的逢亮结算"
+        }
+      ],
+      "postcondition": "等他的逢亮结算"
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♣Q借刀杀人，首先指定右上持贯石斧的忠臣界许褚，再指定最右穿藤甲的反贼张郃。让界许褚用♥4火杀打张郃。",
+      "source_seconds": [
+        5,
+        9
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣Q借刀杀人",
+            "intent": "用",
+            "instruction": "用♣Q借刀杀人"
+          },
+          "evidence": "用♣Q借刀杀人"
+        },
+        {
+          "op": "select_target",
+          "value": "最右穿藤甲的反贼张郃",
+          "evidence": "再指定最右穿藤甲的反贼张郃"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "首先指定右上持贯石斧的忠臣界许褚",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "让界许褚用♥4火杀打张郃",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "用♠J铁索连环横置最左SP姜维和最右张郃。使用♥7无中生有，等摸到♠6乐不思蜀和♥3桃。实录中途查牌堆可省略。",
+      "source_seconds": [
+        9,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环横置最左SP姜维和最右张郃"
+          },
+          "evidence": "用♠J铁索连环横置最左SP姜维和最右张郃"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7无中生有",
+            "intent": "使用",
+            "instruction": "使用♥7无中生有"
+          },
+          "evidence": "使用♥7无中生有"
+        },
+        {
+          "op": "wait",
+          "value": "等摸到♠6乐不思蜀和♥3桃",
+          "evidence": "等摸到♠6乐不思蜀和♥3桃"
+        }
+      ],
+      "postcondition": "等摸到♠6乐不思蜀和♥3桃"
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "发动峻刑指定张郃，选♦A朱雀羽扇、♣5雷杀、♠6乐不思蜀三张，保留♥3桃。确认张郃翻面且被迫摸三张牌后，点结束出牌。",
+      "source_seconds": [
+        15,
+        19
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "峻刑",
+          "evidence": "发动峻刑指定张郃"
+        },
+        {
+          "op": "select_target",
+          "value": "张郃",
+          "evidence": "指定张郃"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦A朱雀羽扇",
+              "♣5雷杀",
+              "♠6乐不思蜀"
+            ],
+            "instruction": "选♦A朱雀羽扇、♣5雷杀、♠6乐不思蜀三张"
+          },
+          "evidence": "选♦A朱雀羽扇、♣5雷杀、♠6乐不思蜀三张"
+        },
+        {
+          "op": "confirm",
+          "value": "确认张郃翻面且被迫摸三张牌后",
+          "evidence": "确认张郃翻面且被迫摸三张牌后"
+        },
+        {
+          "op": "end_play",
+          "value": "点结束出牌",
+          "evidence": "点结束出牌"
+        }
+      ],
+      "postcondition": "保留♥3桃"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "等界许褚的裸衣及出牌。他用♥7火杀打张郃后，以贯石斧强制命中并叠藤甲火伤。出现张郃、SP姜维的求桃时均取消，保留♥3桃并等待二人相继阵亡。",
+      "source_seconds": [
+        19,
+        54
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等界许褚的裸衣及出牌",
+          "evidence": "等界许褚的裸衣及出牌"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "贯石斧",
+            "intent": "以",
+            "instruction": "以贯石斧强制命中并叠藤甲火伤"
+          },
+          "evidence": "以贯石斧强制命中并叠藤甲火伤"
+        },
+        {
+          "op": "cancel",
+          "value": "出现张郃、SP姜维的求桃时均取消",
+          "evidence": "出现张郃、SP姜维的求桃时均取消"
+        }
+      ],
+      "postcondition": "等界许褚的裸衣及出牌。保留♥3桃并等待二人相继阵亡",
+      "unresolved": [
+        {
+          "source_text": "他用♥7火杀打张郃后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

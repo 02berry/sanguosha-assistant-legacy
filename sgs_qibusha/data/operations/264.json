@@ -1,0 +1,237 @@
+{
+  "stage": 264,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=64",
+  "stage_name": "百骑劫营",
+  "difficulty": "困难",
+  "objective": "一轮内击杀所有虎方角色",
+  "player": "神甘宁",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "发动【魄袭】选左上方敌将诸葛诞。选他的♥3桃和♠5青龙偃月刀，以及自己的♦A朱雀羽扇和♣5的卢。凑齐四花色后确认。",
+      "source_seconds": [
+        12.2,
+        20.6
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "魄袭",
+          "evidence": "发动【魄袭】选左上方敌将诸葛诞"
+        },
+        {
+          "op": "select_target",
+          "value": "左上方敌将诸葛诞",
+          "evidence": "选左上方敌将诸葛诞"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♥3桃",
+              "♠5青龙偃月刀"
+            ],
+            "instruction": "选他的♥3桃和♠5青龙偃月刀"
+          },
+          "evidence": "选他的♥3桃和♠5青龙偃月刀"
+        },
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "凑齐四花色后确认",
+          "when": "凑齐四花色"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "以及自己的♦A朱雀羽扇和♣5的卢",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "装备♠A古锭刀，留♣5雷杀在手里。",
+      "source_seconds": [
+        26.9,
+        29.2
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "装备",
+            "instruction": "装备♠A古锭刀"
+          },
+          "evidence": "装备♠A古锭刀"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "留♣5雷杀在手里",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "对最左侧队友全琮使用♠7杀。让古锭刀造成2点伤害，触发全琮的【邀名】弃掉右上方曹丕的唯一手牌♥2闪。",
+      "source_seconds": [
+        29.2,
+        35.5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠7杀",
+            "target": "最左侧队友全琮",
+            "instruction": "对最左侧队友全琮使用♠7杀"
+          },
+          "evidence": "对最左侧队友全琮使用♠7杀"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "让古锭刀造成2点伤害",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "触发全琮的【邀名】弃掉右上方曹丕的唯一手牌♥2闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♦4火杀指定穿藤甲且空手的曹丕，等古锭刀和藤甲叠加伤害。求桃时取消，待曹丕阵亡、诸葛诞的【功獒】结算。",
+      "source_seconds": [
+        35.8,
+        49.8
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦4火杀",
+            "intent": "用",
+            "instruction": "用♦4火杀指定穿藤甲且空手的曹丕",
+            "target": "穿藤甲且空手的曹丕"
+          },
+          "evidence": "用♦4火杀指定穿藤甲且空手的曹丕"
+        },
+        {
+          "op": "wait",
+          "value": "等古锭刀和藤甲叠加伤害",
+          "evidence": "等古锭刀和藤甲叠加伤害"
+        },
+        {
+          "op": "cancel",
+          "value": "取消",
+          "evidence": "求桃时取消",
+          "when": "求桃"
+        }
+      ],
+      "postcondition": "等古锭刀和藤甲叠加伤害。待曹丕阵亡、诸葛诞的【功獒】结算"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "点【结束出牌】。结束阶段出现【劫营】选人提示后，选存活的敌将诸葛诞并确认把「营」交给他。",
+      "source_seconds": [
+        51.1,
+        54
+      ],
+      "phase": "end",
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "点【结束出牌】",
+          "evidence": "点【结束出牌】"
+        },
+        {
+          "op": "choose_option",
+          "value": {
+            "label": "营",
+            "instruction": "选存活的敌将诸葛诞并确认把「营」交给他"
+          },
+          "evidence": "选存活的敌将诸葛诞并确认把「营」交给他"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "结束阶段出现【劫营】选人提示后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "cancel",
+      "source_text": "诸葛诞出杀要求响应闪时取消，等他行动完毕。劫营让他的手牌交给神甘宁。",
+      "source_seconds": [
+        54.8,
+        62
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消",
+          "evidence": "诸葛诞出杀要求响应闪时取消",
+          "when": "诸葛诞出杀要求响应闪"
+        },
+        {
+          "op": "wait",
+          "value": "等他行动完毕",
+          "evidence": "等他行动完毕"
+        }
+      ],
+      "postcondition": "等他行动完毕",
+      "unresolved": [
+        {
+          "source_text": "劫营让他的手牌交给神甘宁",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 7,
+      "pattern": "cancel",
+      "source_text": "让最左侧的队友全琮继续自动出牌。求桃提示出现时取消，直到全琮击杀诸葛诞并通关。",
+      "source_seconds": [
+        62,
+        91
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消",
+          "evidence": "求桃提示出现时取消",
+          "when": "求桃提示"
+        },
+        {
+          "op": "wait",
+          "value": "直到全琮击杀诸葛诞并通关",
+          "evidence": "直到全琮击杀诸葛诞并通关"
+        }
+      ],
+      "postcondition": "直到全琮击杀诸葛诞并通关",
+      "unresolved": [
+        {
+          "source_text": "让最左侧的队友全琮继续自动出牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

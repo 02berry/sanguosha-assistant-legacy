@@ -1,0 +1,868 @@
+{
+  "stage": 14,
+  "title": "单骑救主",
+  "status": "replay_ready",
+  "source": "https://www.bilibili.com/video/BV1xiQUBCE7g/?p=4",
+  "locators": {
+    "s14_objective": {
+      "region": [
+        0.034375,
+        0.06851851851851852,
+        0.1734375,
+        0.13425925925925927
+      ],
+      "template": "ui/stage14/s14_objective.png",
+      "max_distance": 0.075
+    },
+    "s14_call_right": {
+      "region": [
+        0.5989583333333334,
+        0.712037037037037,
+        0.671875,
+        0.7444444444444445
+      ],
+      "template": "ui/stage14/s14_call_right.png",
+      "max_distance": 0.13
+    },
+    "s14_call_left": {
+      "region": [
+        0.5697916666666667,
+        0.7101851851851851,
+        0.6666666666666666,
+        0.7444444444444445
+      ],
+      "template": "ui/stage14/s14_call_left.png",
+      "max_distance": 0.131
+    },
+    "s14_convert_response": {
+      "region": [
+        0.39947916666666666,
+        0.7092592592592593,
+        0.5723958333333333,
+        0.7453703703703703
+      ],
+      "template": "ui/stage14/s14_convert_response.png",
+      "max_distance": 0.125
+    },
+    "s14_convert_attack": {
+      "region": [
+        0.4,
+        0.7101851851851851,
+        0.5911458333333334,
+        0.7462962962962963
+      ],
+      "template": "ui/stage14/s14_convert_attack.png",
+      "max_distance": 0.125
+    },
+    "s14_slash_target": {
+      "region": [
+        0.36041666666666666,
+        0.712037037037037,
+        0.6364583333333333,
+        0.7462962962962963
+      ],
+      "template": "ui/stage14/s14_slash_target.png",
+      "max_distance": 0.115
+    },
+    "s14_lord_weapon": {
+      "region": [
+        0.46458333333333335,
+        0.23981481481481481,
+        0.553125,
+        0.26851851851851855
+      ],
+      "template": "ui/stage14/s14_lord_weapon.png",
+      "max_distance": 0.16
+    },
+    "s14_left_name": {
+      "region": [
+        0.0484375,
+        0.2537037037037037,
+        0.06614583333333333,
+        0.3712962962962963
+      ],
+      "template": "ui/stage14/s14_left_name.png",
+      "max_distance": 0.155
+    },
+    "s14_right_name": {
+      "region": [
+        0.8677083333333333,
+        0.25833333333333336,
+        0.8833333333333333,
+        0.3148148148148148
+      ],
+      "template": "ui/stage14/s14_right_name.png",
+      "max_distance": 0.145
+    },
+    "s14_right_empty": {
+      "region": [
+        0.8645833333333334,
+        0.48703703703703705,
+        0.8890625,
+        0.525
+      ],
+      "template": "ui/stage14/s14_right_empty.png",
+      "max_distance": 0.12
+    },
+    "s14_steal_panel": {
+      "region": [
+        0.4197916666666667,
+        0.1537037037037037,
+        0.578125,
+        0.2101851851851852
+      ],
+      "template": "ui/stage14/s14_steal_panel.png",
+      "max_distance": 0.1
+    },
+    "s14_steal_diamond2": {
+      "region": [
+        0.13020833333333334,
+        0.2564814814814815,
+        0.19895833333333332,
+        0.33796296296296297
+      ],
+      "template": "ui/stage14/s14_steal_diamond2.png",
+      "max_distance": 0.1
+    },
+    "s14_equipped_bow": {
+      "region": [
+        0.9244791666666666,
+        0.887962962962963,
+        0.9817708333333334,
+        0.9185185185185185
+      ],
+      "template": "ui/stage14/s14_equipped_bow.png",
+      "max_distance": 0.17
+    },
+    "s14_dragon_enable": {
+      "region": [
+        0.7723958333333333,
+        0.8685185185185185,
+        0.8427083333333333,
+        0.9175925925925926
+      ],
+      "template": "ui/stage14/s14_dragon_enable.png",
+      "max_distance": 0.11
+    },
+    "s14_right_dying": {
+      "region": [
+        0.36666666666666664,
+        0.712037037037037,
+        0.6239583333333333,
+        0.7462962962962963
+      ],
+      "template": "ui/stage14/s14_right_dying.png",
+      "max_distance": 0.12
+    },
+    "s14_left_dying": {
+      "region": [
+        0.3385416666666667,
+        0.712037037037037,
+        0.6604166666666667,
+        0.7481481481481481
+      ],
+      "template": "ui/stage14/s14_left_dying.png",
+      "max_distance": 0.12
+    },
+    "s14_cancel_rescue": {
+      "region": [
+        0.640625,
+        0.6416666666666667,
+        0.7083333333333334,
+        0.687962962962963
+      ],
+      "template": "ui/stage14/s14_cancel_rescue.png",
+      "max_distance": 0.155
+    },
+    "s14_left6_dim": {
+      "region": [
+        0.171875,
+        0.7675925925925926,
+        0.1875,
+        0.8222222222222222
+      ],
+      "template": "ui/stage14/s14_left6_dim.png",
+      "max_distance": 0.09
+    },
+    "s14_left7_dim": {
+      "region": [
+        0.171875,
+        0.7675925925925926,
+        0.1875,
+        0.8222222222222222
+      ],
+      "template": "ui/stage14/s14_left7_dim.png",
+      "max_distance": 0.09
+    },
+    "s14_left8_dim": {
+      "region": [
+        0.171875,
+        0.7675925925925926,
+        0.1875,
+        0.8222222222222222
+      ],
+      "template": "ui/stage14/s14_left8_dim.png",
+      "max_distance": 0.09
+    },
+    "s14_right_diamond2_dim": {
+      "region": [
+        0.3692708333333333,
+        0.7657407407407407,
+        0.38645833333333335,
+        0.825
+      ],
+      "template": "ui/stage14/s14_right_diamond2_dim.png",
+      "max_distance": 0.1
+    },
+    "s14_right_heart2_dim": {
+      "region": [
+        0.07447916666666667,
+        0.7657407407407407,
+        0.09166666666666666,
+        0.825
+      ],
+      "template": "ui/stage14/s14_right_heart2_dim.png",
+      "max_distance": 0.1
+    },
+    "s14_diamond_j_dodge_ready": {
+      "hand_template": "ui/stage14/s14_diamond_j_dodge_label.png",
+      "hand_state": "ready"
+    },
+    "s14_diamond_j_dodge_raised": {
+      "hand_template": "ui/stage14/s14_diamond_j_dodge_label.png",
+      "hand_state": "raised"
+    },
+    "s14_diamond_2_dodge_ready": {
+      "hand_template": "ui/stage14/s14_diamond_2_dodge_label.png",
+      "hand_state": "ready"
+    },
+    "s14_diamond_2_dodge_raised": {
+      "hand_template": "ui/stage14/s14_diamond_2_dodge_label.png",
+      "hand_state": "raised"
+    },
+    "s14_diamond_4_dodge_ready": {
+      "hand_template": "ui/stage14/s14_diamond_4_dodge_label.png",
+      "hand_state": "ready"
+    },
+    "s14_diamond_4_dodge_raised": {
+      "hand_template": "ui/stage14/s14_diamond_4_dodge_label.png",
+      "hand_state": "raised"
+    },
+    "s14_heart_2_dodge_ready": {
+      "hand_template": "ui/stage14/s14_heart_2_dodge_label.png",
+      "hand_state": "ready"
+    },
+    "s14_heart_2_dodge_raised": {
+      "hand_template": "ui/stage14/s14_heart_2_dodge_label.png",
+      "hand_state": "raised"
+    },
+    "s14_diamond_6_dodge_ready": {
+      "hand_template": "ui/stage14/s14_diamond_6_dodge_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.019
+    },
+    "s14_diamond_6_dodge_raised": {
+      "hand_template": "ui/stage14/s14_diamond_6_dodge_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.019
+    },
+    "s14_diamond_7_dodge_ready": {
+      "hand_template": "ui/stage14/s14_diamond_7_dodge_label.png",
+      "hand_state": "ready"
+    },
+    "s14_diamond_7_dodge_raised": {
+      "hand_template": "ui/stage14/s14_diamond_7_dodge_label.png",
+      "hand_state": "raised"
+    },
+    "s14_diamond_8_dodge_ready": {
+      "hand_template": "ui/stage14/s14_diamond_8_dodge_label.png",
+      "hand_state": "ready",
+      "rank_distance": 0.019
+    },
+    "s14_diamond_8_dodge_raised": {
+      "hand_template": "ui/stage14/s14_diamond_8_dodge_label.png",
+      "hand_state": "raised",
+      "rank_distance": 0.019
+    },
+    "s14_diamond_3_steal_ready": {
+      "hand_template": "ui/stage14/s14_diamond_3_steal_label.png",
+      "hand_state": "ready"
+    },
+    "s14_diamond_3_steal_raised": {
+      "hand_template": "ui/stage14/s14_diamond_3_steal_label.png",
+      "hand_state": "raised"
+    },
+    "s14_diamond_a_bow_ready": {
+      "hand_template": "ui/stage14/s14_diamond_a_bow_label.png",
+      "hand_state": "ready"
+    },
+    "s14_diamond_a_bow_raised": {
+      "hand_template": "ui/stage14/s14_diamond_a_bow_label.png",
+      "hand_state": "raised"
+    },
+    "s14_left_selected": {
+      "region": [
+        0.17291666666666666,
+        0.36574074074074076,
+        0.1796875,
+        0.4777777777777778
+      ],
+      "selected_glow": 0.1
+    },
+    "s14_right_selected": {
+      "region": [
+        0.9895833333333334,
+        0.36944444444444446,
+        0.9958333333333333,
+        0.48148148148148145
+      ],
+      "selected_glow": 0.1
+    },
+    "s14_top_selected": {
+      "region": [
+        0.5604166666666667,
+        0.19722222222222222,
+        0.5682291666666667,
+        0.3194444444444444
+      ],
+      "selected_glow": 0.1
+    }
+  },
+  "actions": [
+    {
+      "label": "首次激将对荀谌 · ♦6杀",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s14_objective",
+        "s14_call_right",
+        "card_slash_diamond_6_raised"
+      ],
+      "timeout": 25,
+      "settle": 0.85
+    },
+    {
+      "label": "第一次决斗激将 · ♦J闪 · 龙胆",
+      "tap": [
+        0.8088541666666667,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_call_left",
+        "s14_objective",
+        "s14_dragon_enable"
+      ],
+      "timeout": 30,
+      "settle": 0.47
+    },
+    {
+      "label": "第一次决斗激将 · ♦J闪 · 选闪",
+      "tap": "s14_diamond_j_dodge_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_convert_response",
+        "s14_diamond_j_dodge_ready"
+      ],
+      "timeout": 12,
+      "settle": 0.47
+    },
+    {
+      "label": "第一次决斗激将 · ♦J闪 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s14_convert_response",
+        "s14_diamond_j_dodge_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.85
+    },
+    {
+      "label": "第二次决斗激将 · ♦2闪 · 龙胆",
+      "tap": [
+        0.8088541666666667,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_call_left",
+        "s14_objective",
+        "s14_dragon_enable"
+      ],
+      "timeout": 30,
+      "settle": 0.47
+    },
+    {
+      "label": "第二次决斗激将 · ♦2闪 · 选闪",
+      "tap": "s14_diamond_2_dodge_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_convert_response",
+        "s14_diamond_2_dodge_ready"
+      ],
+      "timeout": 12,
+      "settle": 0.47
+    },
+    {
+      "label": "第二次决斗激将 · ♦2闪 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s14_convert_response",
+        "s14_diamond_2_dodge_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.85
+    },
+    {
+      "label": "借刀杀人 · 选♣Q借刀",
+      "tap": "card_borrow_club_q_ready",
+      "expect": [
+        "battle_idle",
+        "card_borrow_club_q_ready"
+      ],
+      "timeout": 28,
+      "settle": 0.47
+    },
+    {
+      "label": "借刀杀人 · 指定持寒冰剑的刘备",
+      "tap": [
+        0.5,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "card_borrow_club_q_raised",
+        "s14_lord_weapon"
+      ],
+      "timeout": 12,
+      "settle": 0.47
+    },
+    {
+      "label": "借刀杀人 · 指定荀谌",
+      "tap": [
+        0.9270833333333334,
+        0.3685185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "card_borrow_club_q_raised",
+        "s14_top_selected",
+        "s14_right_name"
+      ],
+      "timeout": 12,
+      "settle": 0.47
+    },
+    {
+      "label": "借刀杀人 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_borrow_club_q_raised",
+        "s14_top_selected",
+        "s14_right_selected"
+      ],
+      "timeout": 12,
+      "settle": 1.1
+    },
+    {
+      "label": "借刀后激将 · ♦4闪 · 龙胆",
+      "tap": [
+        0.8088541666666667,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_call_right",
+        "s14_objective",
+        "s14_dragon_enable"
+      ],
+      "timeout": 30,
+      "settle": 0.47
+    },
+    {
+      "label": "借刀后激将 · ♦4闪 · 选闪",
+      "tap": "s14_diamond_4_dodge_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_convert_response",
+        "s14_diamond_4_dodge_ready"
+      ],
+      "timeout": 12,
+      "settle": 0.47
+    },
+    {
+      "label": "借刀后激将 · ♦4闪 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s14_convert_response",
+        "s14_diamond_4_dodge_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.85
+    },
+    {
+      "label": "界颜良文丑 · ♦3顺手牵羊 · 选牌",
+      "tap": "s14_diamond_3_steal_ready",
+      "expect": [
+        "battle_idle",
+        "s14_diamond_3_steal_ready",
+        "s14_right_empty"
+      ],
+      "timeout": 22
+    },
+    {
+      "label": "界颜良文丑 · ♦3顺手牵羊 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s14_diamond_3_steal_raised",
+        "s14_left_selected"
+      ],
+      "settle": 0.45
+    },
+    {
+      "label": "顺手牵羊 · 取左边第一张♦2闪",
+      "tap": [
+        0.1734375,
+        0.3574074074074074
+      ],
+      "expect": [
+        "s14_steal_panel",
+        "s14_steal_diamond2"
+      ],
+      "timeout": 12,
+      "settle": 0.6
+    },
+    {
+      "label": "装备♦A诸葛连弩 · 选牌",
+      "tap": "s14_diamond_a_bow_ready",
+      "expect": [
+        "battle_idle",
+        "s14_diamond_a_bow_ready"
+      ],
+      "timeout": 8
+    },
+    {
+      "label": "装备♦A诸葛连弩 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s14_diamond_a_bow_raised"
+      ],
+      "settle": 0.63
+    },
+    {
+      "label": "荀谌首次 · ♦2闪 · 龙胆",
+      "tap": [
+        0.8088541666666667,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_idle",
+        "s14_right_diamond2_dim",
+        "s14_dragon_enable"
+      ],
+      "timeout": 25,
+      "settle": 0.47
+    },
+    {
+      "label": "荀谌首次 · ♦2闪 · 选闪",
+      "tap": "s14_diamond_2_dodge_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_convert_attack",
+        "s14_diamond_2_dodge_ready"
+      ],
+      "timeout": 12,
+      "settle": 0.47
+    },
+    {
+      "label": "荀谌首次 · ♦2闪 · 指定目标",
+      "tap": [
+        0.9270833333333334,
+        0.3685185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_slash_target",
+        "s14_right_name",
+        "s14_diamond_2_dodge_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.47
+    },
+    {
+      "label": "荀谌首次 · ♦2闪 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s14_slash_target",
+        "s14_right_selected",
+        "s14_diamond_2_dodge_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.72
+    },
+    {
+      "label": "使用♦9酒 · 选牌",
+      "tap": "card_wine_diamond_9_ready",
+      "expect": [
+        "battle_idle",
+        "card_wine_diamond_9_ready"
+      ],
+      "timeout": 8
+    },
+    {
+      "label": "使用♦9酒 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "card_wine_diamond_9_raised"
+      ],
+      "settle": 0.65
+    },
+    {
+      "label": "荀谌酒杀 · ♥2闪 · 龙胆",
+      "tap": [
+        0.8088541666666667,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_idle",
+        "s14_right_heart2_dim",
+        "s14_dragon_enable",
+        "s14_equipped_bow"
+      ],
+      "timeout": 25,
+      "settle": 0.47
+    },
+    {
+      "label": "荀谌酒杀 · ♥2闪 · 选闪",
+      "tap": "s14_heart_2_dodge_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_convert_attack",
+        "s14_heart_2_dodge_ready"
+      ],
+      "timeout": 12,
+      "settle": 0.47
+    },
+    {
+      "label": "荀谌酒杀 · ♥2闪 · 指定目标",
+      "tap": [
+        0.9270833333333334,
+        0.3685185185185185
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_slash_target",
+        "s14_right_name",
+        "s14_heart_2_dodge_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.47
+    },
+    {
+      "label": "荀谌酒杀 · ♥2闪 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s14_slash_target",
+        "s14_right_selected",
+        "s14_heart_2_dodge_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.72
+    },
+    {
+      "label": "荀谌求桃 · 取消",
+      "tap": [
+        0.6770833333333334,
+        0.6611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_right_dying",
+        "s14_cancel_rescue"
+      ],
+      "timeout": 21,
+      "settle": 0.85
+    },
+    {
+      "label": "界颜良文丑 · ♦6闪 · 龙胆",
+      "tap": [
+        0.8088541666666667,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_idle",
+        "s14_left6_dim",
+        "s14_dragon_enable",
+        "s14_equipped_bow"
+      ],
+      "timeout": 25,
+      "settle": 0.47
+    },
+    {
+      "label": "界颜良文丑 · ♦6闪 · 选闪",
+      "tap": "s14_diamond_6_dodge_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_convert_attack",
+        "s14_diamond_6_dodge_ready"
+      ],
+      "timeout": 12,
+      "settle": 0.47
+    },
+    {
+      "label": "界颜良文丑 · ♦6闪 · 指定目标",
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_slash_target",
+        "s14_left_name",
+        "s14_diamond_6_dodge_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.47
+    },
+    {
+      "label": "界颜良文丑 · ♦6闪 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s14_slash_target",
+        "s14_left_selected",
+        "s14_diamond_6_dodge_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.72
+    },
+    {
+      "label": "界颜良文丑 · ♦7闪 · 龙胆",
+      "tap": [
+        0.8088541666666667,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_idle",
+        "s14_left7_dim",
+        "s14_dragon_enable",
+        "s14_equipped_bow"
+      ],
+      "timeout": 25,
+      "settle": 0.47
+    },
+    {
+      "label": "界颜良文丑 · ♦7闪 · 选闪",
+      "tap": "s14_diamond_7_dodge_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_convert_attack",
+        "s14_diamond_7_dodge_ready"
+      ],
+      "timeout": 12,
+      "settle": 0.47
+    },
+    {
+      "label": "界颜良文丑 · ♦7闪 · 指定目标",
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_slash_target",
+        "s14_left_name",
+        "s14_diamond_7_dodge_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.47
+    },
+    {
+      "label": "界颜良文丑 · ♦7闪 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s14_slash_target",
+        "s14_left_selected",
+        "s14_diamond_7_dodge_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.72
+    },
+    {
+      "label": "界颜良文丑 · ♦8闪 · 龙胆",
+      "tap": [
+        0.8088541666666667,
+        0.8916666666666667
+      ],
+      "expect": [
+        "battle_idle",
+        "s14_left8_dim",
+        "s14_dragon_enable",
+        "s14_equipped_bow"
+      ],
+      "timeout": 25,
+      "settle": 0.47
+    },
+    {
+      "label": "界颜良文丑 · ♦8闪 · 选闪",
+      "tap": "s14_diamond_8_dodge_ready",
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_convert_attack",
+        "s14_diamond_8_dodge_ready"
+      ],
+      "timeout": 12,
+      "settle": 0.47
+    },
+    {
+      "label": "界颜良文丑 · ♦8闪 · 指定目标",
+      "tap": [
+        0.109375,
+        0.3675925925925926
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_slash_target",
+        "s14_left_name",
+        "s14_diamond_8_dodge_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.47
+    },
+    {
+      "label": "界颜良文丑 · ♦8闪 · 确定",
+      "tap": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "s14_slash_target",
+        "s14_left_selected",
+        "s14_diamond_8_dodge_raised"
+      ],
+      "timeout": 12,
+      "settle": 0.72
+    },
+    {
+      "label": "界颜良文丑求桃 · 取消",
+      "tap": [
+        0.6770833333333334,
+        0.6611111111111111
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "s14_left_dying",
+        "s14_cancel_rescue"
+      ],
+      "timeout": 21,
+      "settle": 0.88
+    }
+  ]
+}

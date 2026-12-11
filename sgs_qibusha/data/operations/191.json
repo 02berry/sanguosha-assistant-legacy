@@ -1,0 +1,311 @@
+{
+  "stage": 191,
+  "source": "https://www.bilibili.com/video/BV1UTXhBYEM6/?p=1",
+  "stage_name": "决意求援",
+  "difficulty": "噩梦",
+  "objective": "一回合内击杀所有反贼",
+  "player": "伏皇后",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "source_sequence",
+      "source_text": "右上忠臣SP曹仁的回合开始时确认惴恐，以♠A古锭刀拼点，输给他的♥9闪。",
+      "source_seconds": [
+        1,
+        8
+      ],
+      "phase": "prepare",
+      "inputs": [
+        {
+          "op": "confirm",
+          "value": "确认惴恐",
+          "evidence": "右上忠臣SP曹仁的回合开始时确认惴恐",
+          "when": "右上忠臣SP曹仁的回合开始"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠A古锭刀",
+            "intent": "以",
+            "instruction": "以♠A古锭刀拼点"
+          },
+          "evidence": "以♠A古锭刀拼点"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "输给他的♥9闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "cancel",
+      "source_text": "SP曹仁用♠K南蛮入侵，到伏皇后响应时取消出杀，留下♠5雷杀。等待南蛮、桃、伪溃和励战接续结算。",
+      "source_seconds": [
+        8,
+        23
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消出杀",
+          "evidence": "到伏皇后响应时取消出杀",
+          "when": "到伏皇后响应"
+        },
+        {
+          "op": "wait",
+          "value": "等待南蛮、桃、伪溃和励战接续结算",
+          "evidence": "等待南蛮、桃、伪溃和励战接续结算"
+        }
+      ],
+      "postcondition": "留下♠5雷杀。等待南蛮、桃、伪溃和励战接续结算",
+      "unresolved": [
+        {
+          "source_text": "SP曹仁用♠K南蛮入侵",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "source_sequence",
+      "source_text": "左上玄甲兵俑回合使用万箭齐发。伏皇后没有闪，取消响应；自己濒死时用♥7桃，保留♠3酒。",
+      "source_seconds": [
+        23,
+        35
+      ],
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消响应",
+          "evidence": "取消响应"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7桃",
+            "intent": "用",
+            "instruction": "用♥7桃"
+          },
+          "evidence": "自己濒死时用♥7桃",
+          "when": "自己濒死"
+        }
+      ],
+      "postcondition": "保留♠3酒",
+      "unresolved": [
+        {
+          "source_text": "左上玄甲兵俑回合使用万箭齐发",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "伏皇后没有闪",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "cancel",
+      "source_text": "最左反贼回合开始时取消惴恐，等待其回合结束和伏皇后摸牌。",
+      "source_seconds": [
+        34,
+        42
+      ],
+      "phase": "prepare",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消惴恐",
+          "evidence": "最左反贼回合开始时取消惴恐",
+          "when": "最左反贼回合开始"
+        },
+        {
+          "op": "wait",
+          "value": "等待其回合结束和伏皇后摸牌",
+          "evidence": "等待其回合结束和伏皇后摸牌"
+        }
+      ],
+      "postcondition": "等待其回合结束和伏皇后摸牌"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "用♠J铁索连环，选最左和最右两名反贼，确认。",
+      "source_seconds": [
+        42,
+        46
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠J铁索连环",
+            "intent": "用",
+            "instruction": "用♠J铁索连环"
+          },
+          "evidence": "用♠J铁索连环"
+        },
+        {
+          "op": "select_target",
+          "value": "最左和最右两名反贼",
+          "evidence": "选最左和最右两名反贼"
+        },
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "确认"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "喝♠3酒，用♠5雷杀攻击最右反贼。先取消最右反贼求桃，等雷伤传导后再取消最左反贼求桃。等两名反贼阵亡。",
+      "source_seconds": [
+        45,
+        64
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠3酒",
+            "intent": "喝",
+            "instruction": "喝♠3酒"
+          },
+          "evidence": "喝♠3酒"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠5雷杀",
+            "intent": "用",
+            "instruction": "用♠5雷杀攻击最右反贼",
+            "target": "最右反贼"
+          },
+          "evidence": "用♠5雷杀攻击最右反贼"
+        },
+        {
+          "op": "cancel",
+          "value": "取消最右反贼求桃",
+          "evidence": "先取消最右反贼求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等雷伤传导后",
+          "evidence": "等雷伤传导后再取消最左反贼求桃"
+        },
+        {
+          "op": "cancel",
+          "value": "取消最左反贼求桃",
+          "evidence": "等雷伤传导后再取消最左反贼求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等两名反贼阵亡",
+          "evidence": "等两名反贼阵亡"
+        }
+      ],
+      "postcondition": "等雷伤传导后。等两名反贼阵亡"
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "装备♠2藤甲。使用♣Q借刀杀人，先指定右上忠臣SP曹仁，再指定伏皇后本人。",
+      "source_seconds": [
+        66,
+        72
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠2藤甲",
+            "intent": "装备",
+            "instruction": "装备♠2藤甲"
+          },
+          "evidence": "装备♠2藤甲"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣Q借刀杀人",
+            "intent": "使用",
+            "instruction": "使用♣Q借刀杀人"
+          },
+          "evidence": "使用♣Q借刀杀人"
+        },
+        {
+          "op": "select_target",
+          "value": "右上忠臣SP曹仁",
+          "evidence": "先指定右上忠臣SP曹仁"
+        },
+        {
+          "op": "select_target",
+          "value": "伏皇后本人",
+          "evidence": "再指定伏皇后本人"
+        }
+      ],
+      "postcondition": null
+    },
+    {
+      "source_step": 8,
+      "pattern": "source_sequence",
+      "source_text": "SP曹仁用♠10杀攻击伏皇后时，发动求援，选择左上剩余的玄甲兵俑，使他成为额外目标。雌雄双股剑触发时选右边“让SP曹仁摸1张牌”。",
+      "source_seconds": [
+        72,
+        77
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "求援",
+          "evidence": "发动求援",
+          "when": "SP曹仁用♠10杀攻击伏皇后时"
+        },
+        {
+          "op": "select_target",
+          "value": "左上剩余的玄甲兵俑",
+          "evidence": "选择左上剩余的玄甲兵俑"
+        },
+        {
+          "op": "choose_option",
+          "value": {
+            "label": "让SP曹仁摸1张牌",
+            "instruction": "选右边“让SP曹仁摸1张牌”"
+          },
+          "evidence": "雌雄双股剑触发时选右边“让SP曹仁摸1张牌”",
+          "when": "雌雄双股剑触发"
+        }
+      ],
+      "postcondition": "使他成为额外目标"
+    },
+    {
+      "source_step": 9,
+      "pattern": "observe",
+      "source_text": "等玄甲兵俑的八卦阵翻出♠3杀判定失败。自身的藤甲挡下普通杀。等待左上反贼阵亡及胜利。",
+      "source_seconds": [
+        77,
+        86
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等玄甲兵俑的八卦阵翻出♠3杀判定失败",
+          "evidence": "等玄甲兵俑的八卦阵翻出♠3杀判定失败"
+        },
+        {
+          "op": "wait",
+          "value": "等待左上反贼阵亡及胜利",
+          "evidence": "等待左上反贼阵亡及胜利"
+        }
+      ],
+      "postcondition": "等玄甲兵俑的八卦阵翻出♠3杀判定失败。自身的藤甲挡下普通杀。等待左上反贼阵亡及胜利"
+    }
+  ]
+}

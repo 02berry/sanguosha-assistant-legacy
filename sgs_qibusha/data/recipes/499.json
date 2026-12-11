@@ -1,0 +1,706 @@
+{
+  "stage": 499,
+  "title": "鬼使神差",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=99",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g499_black_cards_blocked_by_jiyu": {
+      "region": [
+        0.090625,
+        0.8009259259259259,
+        0.10989583333333333,
+        0.9703703703703703
+      ],
+      "template": "ui/stage499/g499_black_cards_blocked_by_jiyu.png",
+      "max_distance": 0.116
+    },
+    "g499_c2_slash_after_jiyu": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage499/g499_c2_slash_after_jiyu.png",
+      "max_distance": 0.075
+    },
+    "g499_c2_slash_before_jiyu": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4479166666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage499/g499_c2_slash_before_jiyu.png",
+      "max_distance": 0.075
+    },
+    "g499_c2_slash_selected": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage499/g499_c2_slash_selected.png",
+      "max_distance": 0.075
+    },
+    "g499_caorui_available": {
+      "region": [
+        0.44427083333333334,
+        0.10185185185185185,
+        0.5510416666666667,
+        0.31296296296296294
+      ],
+      "template": "ui/stage499/g499_caorui_available.png",
+      "max_distance": 0.102
+    },
+    "g499_caorui_dead": {
+      "region": [
+        0.46458333333333335,
+        0.049074074074074076,
+        0.55,
+        0.30185185185185187
+      ],
+      "template": "ui/stage499/g499_caorui_dead.png",
+      "max_distance": 0.107
+    },
+    "g499_caorui_dying": {
+      "region": [
+        0.4734375,
+        0.13240740740740742,
+        0.5338541666666666,
+        0.22685185185185186
+      ],
+      "template": "ui/stage499/g499_caorui_dying.png",
+      "max_distance": 0.104
+    },
+    "g499_caorui_needs_three_peaches": {
+      "region": [
+        0.35052083333333334,
+        0.7138888888888889,
+        0.6510416666666666,
+        0.7472222222222222
+      ],
+      "template": "ui/stage499/g499_caorui_needs_three_peaches.png",
+      "max_distance": 0.081
+    },
+    "g499_caorui_orange_border": {
+      "region": [
+        0.4296875,
+        0.1925925925925926,
+        0.44583333333333336,
+        0.32314814814814813
+      ],
+      "selected_glow": 0.044
+    },
+    "g499_caorui_spade8_discarded": {
+      "region": [
+        0.4546875,
+        0.39351851851851855,
+        0.5421875,
+        0.5990740740740741
+      ],
+      "template": "ui/stage499/g499_caorui_spade8_discarded.png",
+      "max_distance": 0.115
+    },
+    "g499_club5_dilu_after_guizao": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage499/g499_club5_dilu_after_guizao.png",
+      "max_distance": 0.075
+    },
+    "g499_discard_disabled": {
+      "region": [
+        0.39010416666666664,
+        0.6222222222222222,
+        0.546875,
+        0.6981481481481482
+      ],
+      "template": "ui/stage499/g499_discard_disabled.png",
+      "max_distance": 0.078
+    },
+    "g499_discard_enabled": {
+      "region": [
+        0.39010416666666664,
+        0.6222222222222222,
+        0.546875,
+        0.6981481481481482
+      ],
+      "template": "ui/stage499/g499_discard_enabled.png",
+      "max_distance": 0.083
+    },
+    "g499_discard_two_prompt": {
+      "region": [
+        0.334375,
+        0.7055555555555556,
+        0.6828125,
+        0.7472222222222222
+      ],
+      "template": "ui/stage499/g499_discard_two_prompt.png",
+      "max_distance": 0.091
+    },
+    "g499_guizao_draw_one": {
+      "region": [
+        0.43125,
+        0.612037037037037,
+        0.5953125,
+        0.6851851851851852
+      ],
+      "template": "ui/stage499/g499_guizao_draw_one.png",
+      "max_distance": 0.074
+    },
+    "g499_guizao_heal_option": {
+      "region": [
+        0.2171875,
+        0.612037037037037,
+        0.38697916666666665,
+        0.6851851851851852
+      ],
+      "template": "ui/stage499/g499_guizao_heal_option.png",
+      "max_distance": 0.08
+    },
+    "g499_guizao_option_prompt": {
+      "region": [
+        0.43697916666666664,
+        0.7027777777777777,
+        0.5890625,
+        0.7444444444444445
+      ],
+      "template": "ui/stage499/g499_guizao_option_prompt.png",
+      "max_distance": 0.085
+    },
+    "g499_h3_harvest": {
+      "region": [
+        0.3692708333333333,
+        0.7638888888888888,
+        0.4630208333333333,
+        0.8333333333333334
+      ],
+      "template": "ui/stage499/g499_h3_harvest_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g499_h3_harvest_selected": {
+      "region": [
+        0.3692708333333333,
+        0.7481481481481481,
+        0.4479166666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage499/g499_h3_harvest_selected.png",
+      "max_distance": 0.075
+    },
+    "g499_harvest_choosing_self": {
+      "region": [
+        0.4515625,
+        0.48703703703703705,
+        0.546875,
+        0.5546296296296296
+      ],
+      "template": "ui/stage499/g499_harvest_choosing_self.png",
+      "max_distance": 0.095
+    },
+    "g499_harvest_title": {
+      "region": [
+        0.42239583333333336,
+        0.14629629629629629,
+        0.6010416666666667,
+        0.20092592592592592
+      ],
+      "template": "ui/stage499/g499_harvest_title.png",
+      "max_distance": 0.09
+    },
+    "g499_heart2_fire_attack_discard_raised": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage499/g499_heart2_fire_attack_discard_raised.png",
+      "max_distance": 0.075
+    },
+    "g499_heart2_fire_attack_discard_ready": {
+      "region": [
+        0.2708333333333333,
+        0.7638888888888888,
+        0.3494791666666667,
+        0.8398148148148148
+      ],
+      "template": "ui/stage499/g499_heart2_fire_attack_discard_ready.png",
+      "max_distance": 0.075
+    },
+    "g499_jiyu_is_active": {
+      "region": [
+        0.7776041666666667,
+        0.8314814814814815,
+        0.8630208333333333,
+        0.8916666666666667
+      ],
+      "template": "ui/stage499/g499_jiyu_is_active.png",
+      "max_distance": 0.088
+    },
+    "g499_jiyu_skill": {
+      "region": [
+        0.7776041666666667,
+        0.8314814814814815,
+        0.8630208333333333,
+        0.8916666666666667
+      ],
+      "template": "ui/stage499/g499_jiyu_skill.png",
+      "max_distance": 0.095
+    },
+    "g499_jiyu_target_prompt": {
+      "region": [
+        0.2833333333333333,
+        0.7083333333333334,
+        0.7182291666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage499/g499_jiyu_target_prompt.png",
+      "max_distance": 0.087
+    },
+    "g499_left_club_2_slash": {
+      "region": [
+        0.40625,
+        0.2111111111111111,
+        0.4895833333333333,
+        0.4398148148148148
+      ],
+      "template": "ui/stage499/g499_left_club_2_slash.png",
+      "max_distance": 0.09
+    },
+    "g499_right_spade_8_slash": {
+      "region": [
+        0.5,
+        0.2111111111111111,
+        0.59375,
+        0.4398148148148148
+      ],
+      "template": "ui/stage499/g499_right_spade_8_slash.png",
+      "max_distance": 0.084
+    },
+    "g499_slash_target_prompt": {
+      "region": [
+        0.34739583333333335,
+        0.7111111111111111,
+        0.6567708333333333,
+        0.7472222222222222
+      ],
+      "template": "ui/stage499/g499_slash_target_prompt.png",
+      "max_distance": 0.097
+    },
+    "g499_spade2_ice_sword_stays": {
+      "region": [
+        0.07447916666666667,
+        0.7638888888888888,
+        0.153125,
+        0.8398148148148148
+      ],
+      "template": "ui/stage499/g499_spade2_ice_sword_stays.png",
+      "max_distance": 0.075
+    },
+    "g499_spade7_slash_discard_raised": {
+      "region": [
+        0.17291666666666666,
+        0.7481481481481481,
+        0.2515625,
+        0.8240740740740741
+      ],
+      "template": "ui/stage499/g499_spade7_slash_discard_raised.png",
+      "max_distance": 0.075
+    },
+    "g499_spade7_slash_discard_ready": {
+      "region": [
+        0.17291666666666666,
+        0.7638888888888888,
+        0.2515625,
+        0.8398148148148148
+      ],
+      "template": "ui/stage499/g499_spade7_slash_discard_ready.png",
+      "max_distance": 0.075
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "g499_hand_slot_ready_4_4": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g499_raised_slot_4_of_4": {
+      "hand_slot_selected": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "g499_hand_slot_ready_3_3": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g499_raised_slot_3_of_3": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g499_hand_slot_ready_2_3": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g499_raised_slot_2_of_3": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    "g499_discard_active": {
+      "region": [
+        0.39010416666666664,
+        0.6222222222222222,
+        0.546875,
+        0.6981481481481482
+      ],
+      "green_button": 0.28
+    },
+    "g499_heart2_fire_attack_discard_raised__raised_slot_standard_3_3": {
+      "region": [
+        0.2708333333333333,
+        0.7481481481481481,
+        0.3494791666666667,
+        0.8240740740740741
+      ],
+      "template": "ui/stage499/g499_heart2_fire_attack_discard_raised.png",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 3,
+        "count": 3
+      },
+      "recorded_slot_selected": true,
+      "slot_hint": 516
+    },
+    "fixed_hand_ready_standard_4_4": {
+      "hand_slot_ready": {
+        "slot": 4,
+        "count": 4
+      }
+    },
+    "fixed_hand_ready_standard_3_3": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "g499_heart2_fire_attack_discard_raised__raised_slot_standard_3_3__native_pose": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    "fixed_hand_ready_standard_2_3": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 3
+      }
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选第4槽红桃3五谷丰登",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g499_h3_harvest",
+        "g499_hand_slot_ready_4_4"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g499_h3_harvest",
+          "g499_hand_slot_ready_4_4"
+        ]
+      ],
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "skip_if": [
+        [
+          "g499_raised_slot_4_of_4",
+          "battle_active_confirm"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定使用五谷丰登",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g499_raised_slot_4_of_4",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g499_h3_harvest_selected"
+      ]
+    },
+    {
+      "label": "选五谷左边亮起的梅花2杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g499_left_club_2_slash",
+      "expect": [
+        "g499_harvest_title",
+        "g499_right_spade_8_slash",
+        "g499_harvest_choosing_self",
+        "g499_left_club_2_slash"
+      ]
+    },
+    {
+      "label": "点右下讥谀，保留梅花2杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g499_jiyu_skill",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g499_c2_slash_before_jiyu",
+        "g499_jiyu_skill"
+      ]
+    },
+    {
+      "label": "讥谀选正上方曹叡",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.17407407407407408
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g499_jiyu_is_active",
+        "g499_jiyu_target_prompt",
+        "g499_caorui_available"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g499_jiyu_is_active",
+          "g499_jiyu_target_prompt",
+          "g499_caorui_orange_border"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹叡出现橙框后确定讥谀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g499_jiyu_is_active",
+        "g499_jiyu_target_prompt",
+        "g499_caorui_orange_border",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "曹叡弃掉黑桃8杀后选择手中梅花2杀",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g499_caorui_spade8_discarded",
+        "g499_black_cards_blocked_by_jiyu",
+        "g499_c2_slash_after_jiyu",
+        "g499_hand_slot_ready_4_4"
+      ],
+      "hand_slot": {
+        "slot": 4,
+        "count": 4
+      },
+      "skip_if": [
+        [
+          "g499_raised_slot_4_of_4",
+          "battle_active_confirm",
+          "g499_caorui_orange_border"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "曹叡自动选中后确认梅花2杀",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g499_raised_slot_4_of_4",
+        "g499_caorui_orange_border",
+        "battle_active_confirm"
+      ],
+      "auxiliary": [
+        "g499_slash_target_prompt",
+        "g499_c2_slash_selected"
+      ]
+    },
+    {
+      "label": "恢拓黑判后结束出牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6770833333333334,
+        0.6564814814814814
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g499_black_cards_blocked_by_jiyu",
+        "battle_idle"
+      ]
+    },
+    {
+      "label": "弃牌阶段先选第3槽红桃2火攻",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "g499_discard_two_prompt",
+        "g499_discard_disabled",
+        "g499_spade7_slash_discard_ready",
+        "g499_heart2_fire_attack_discard_ready",
+        "g499_hand_slot_ready_3_3",
+        "battle_countdown"
+      ],
+      "hand_slot": {
+        "slot": 3,
+        "count": 3
+      }
+    },
+    {
+      "label": "再选第2槽黑桃7杀，保留黑桃2寒冰剑",
+      "timeout": 18,
+      "settle": 0,
+      "expect": [
+        "g499_discard_two_prompt",
+        "g499_heart2_fire_attack_discard_raised",
+        "g499_spade7_slash_discard_ready",
+        "g499_hand_slot_ready_2_3",
+        "battle_countdown",
+        "g499_raised_slot_3_of_3"
+      ],
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      }
+    },
+    {
+      "label": "核对火攻和黑桃7杀均抬起，提交弃牌",
+      "timeout": 18,
+      "settle": 0,
+      "tap": "g499_discard_active",
+      "expect": [
+        "g499_discard_two_prompt",
+        "g499_raised_slot_3_of_3",
+        "g499_raised_slot_2_of_3",
+        "g499_discard_enabled",
+        "g499_discard_active"
+      ],
+      "auxiliary": [
+        "g499_heart2_fire_attack_discard_raised",
+        "g499_spade7_slash_discard_raised"
+      ]
+    },
+    {
+      "label": "瑰藻选中间摸1张牌",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": "g499_guizao_draw_one",
+      "expect": [
+        "g499_guizao_heal_option",
+        "g499_guizao_option_prompt",
+        "g499_spade2_ice_sword_stays",
+        "g499_guizao_draw_one"
+      ]
+    },
+    {
+      "label": "无可用桃时取消曹叡求桃",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g499_caorui_needs_three_peaches",
+        "g499_caorui_dying",
+        "g499_club5_dilu_after_guizao",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "g499_caorui_dead"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

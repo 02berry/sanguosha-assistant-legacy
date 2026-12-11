@@ -1,0 +1,447 @@
+{
+  "stage": 233,
+  "title": "河北辅翼",
+  "source": "https://www.bilibili.com/video/BV1rtXvBvE4u/?p=3",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g233_barbarians": {
+      "region": [
+        0.07604166666666666,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/stage233/barbarians.png",
+      "max_distance": 0.095
+    },
+    "g233_barbarians_table": {
+      "region": [
+        0.4635416666666667,
+        0.3962962962962963,
+        0.5348958333333333,
+        0.4740740740740741
+      ],
+      "template": "ui/stage233/barbarians_table.png",
+      "max_distance": 0.09
+    },
+    "g233_barbarians_up": {
+      "region": [
+        0.07604166666666666,
+        0.7527777777777778,
+        0.15052083333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage233/barbarians_up.png",
+      "max_distance": 0.095
+    },
+    "g233_duel": {
+      "region": [
+        0.07604166666666666,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/stage233/duel.png",
+      "max_distance": 0.095
+    },
+    "g233_duel_up": {
+      "region": [
+        0.07604166666666666,
+        0.7527777777777778,
+        0.15052083333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage233/duel_up.png",
+      "max_distance": 0.095
+    },
+    "g233_duel_up_aimed": {
+      "region": [
+        0.07604166666666666,
+        0.7527777777777778,
+        0.15052083333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage233/duel_up_aimed.png",
+      "max_distance": 0.095
+    },
+    "g233_gongsun_available": {
+      "region": [
+        0.6067708333333334,
+        0.03611111111111111,
+        0.6494791666666667,
+        0.33611111111111114
+      ],
+      "template": "ui/stage233/gongsun_available.png",
+      "max_distance": 0.11
+    },
+    "g233_gongsun_available_live0614e": {
+      "region": [
+        0.5776041666666667,
+        0.03888888888888889,
+        0.709375,
+        0.33240740740740743
+      ],
+      "template": "ui/stage233/g233_gongsun_available_live0614e.png",
+      "max_distance": 0.084
+    },
+    "g233_gongsun_dead": {
+      "region": [
+        0.6286458333333333,
+        0.06759259259259259,
+        0.684375,
+        0.2657407407407407
+      ],
+      "template": "ui/stage233/gongsun_dead.png",
+      "max_distance": 0.1
+    },
+    "g233_gongsun_dying": {
+      "region": [
+        0.6510416666666666,
+        0.10925925925925926,
+        0.684375,
+        0.20555555555555555
+      ],
+      "template": "ui/stage233/gongsun_dying.png",
+      "max_distance": 0.085
+    },
+    "g233_gongsun_selected": {
+      "region": [
+        0.7140625,
+        0.22407407407407406,
+        0.73125,
+        0.2972222222222222
+      ],
+      "template": "ui/stage233/gongsun_selected.png",
+      "max_distance": 0.12
+    },
+    "g233_jigong": {
+      "region": [
+        0.18802083333333333,
+        0.7166666666666667,
+        0.4557291666666667,
+        0.7444444444444445
+      ],
+      "template": "ui/stage233/g233_jigong_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g233_slash": {
+      "region": [
+        0.07604166666666666,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/stage233/slash.png",
+      "max_distance": 0.095
+    },
+    "g233_slash_up": {
+      "region": [
+        0.07604166666666666,
+        0.7527777777777778,
+        0.15052083333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage233/slash_up.png",
+      "max_distance": 0.095
+    },
+    "g233_slash_up_aimed": {
+      "region": [
+        0.07604166666666666,
+        0.7527777777777778,
+        0.15052083333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage233/slash_up_aimed.png",
+      "max_distance": 0.095
+    },
+    "g233_slash_up_live0614e": {
+      "region": [
+        0.07291666666666667,
+        0.7444444444444445,
+        0.1671875,
+        0.837037037037037
+      ],
+      "template": "ui/stage233/g233_slash_up_live0614e.png",
+      "max_distance": 0.084
+    },
+    "g233_wine": {
+      "region": [
+        0.07604166666666666,
+        0.7685185185185185,
+        0.15052083333333333,
+        0.8305555555555556
+      ],
+      "template": "ui/stage233/wine.png",
+      "max_distance": 0.095
+    },
+    "g233_wine_up": {
+      "region": [
+        0.07604166666666666,
+        0.7527777777777778,
+        0.15052083333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage233/wine_up.png",
+      "max_distance": 0.095
+    },
+    "g233_wine_up_step2_0231": {
+      "region": [
+        0.071875,
+        0.7435185185185185,
+        0.16614583333333333,
+        0.825
+      ],
+      "template": "ui/stage233/g233_wine_up_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "确认急攻",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g233_jigong"
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g233_wine"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择方片9酒",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g233_wine",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g233_wine"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g233_wine_up"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "使用方片9酒",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g233_wine_up"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g233_wine_up_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "选择方片6杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g233_slash",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g233_slash"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g233_slash_up_aimed",
+        "g233_gongsun_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择右上公孙瓒为杀目标",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g233_slash_up",
+        "g233_gongsun_available"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g233_slash_up_live0614e",
+          "g233_gongsun_available_live0614e"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g233_slash_up_aimed",
+        "g233_gongsun_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认杀指定公孙瓒",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g233_slash_up_aimed",
+        "g233_gongsun_selected"
+      ]
+    },
+    {
+      "label": "选择方片A决斗",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g233_duel",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g233_duel"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g233_duel_up_aimed",
+        "g233_gongsun_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择右上公孙瓒为决斗目标",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6432291666666666,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g233_duel_up"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g233_duel_up_aimed",
+        "g233_gongsun_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认决斗指定公孙瓒",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g233_duel_up_aimed",
+        "g233_gongsun_selected"
+      ]
+    },
+    {
+      "label": "选择梅花7南蛮入侵",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g233_barbarians",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g233_barbarians"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g233_barbarians_up"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "提交南蛮入侵",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g233_barbarians_up"
+      ]
+    },
+    {
+      "label": "取消公孙瓒求桃",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g233_gongsun_dying",
+        "g233_barbarians_table"
+      ],
+      "skip_if": [
+        "g233_gongsun_dead"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

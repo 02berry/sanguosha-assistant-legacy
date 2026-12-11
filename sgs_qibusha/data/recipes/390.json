@@ -1,0 +1,280 @@
+{
+  "stage": 390,
+  "title": "奋战之躯",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=190",
+  "locators": {
+    "g390_official_c7_nm_third": {
+      "region": [
+        0.27239583333333334,
+        0.7601851851851852,
+        0.3619791666666667,
+        0.8379629629629629
+      ],
+      "template": "ui/stage390/g390_official_c7_nm_third.png",
+      "max_distance": 0.08
+    },
+    "g390_official_d2_shan_show_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7592592592592593,
+        0.16510416666666666,
+        0.8435185185185186
+      ],
+      "template": "ui/stage390/g390_official_d2_shan_show_ready.png",
+      "max_distance": 0.07
+    },
+    "g390_official_d2_shan_shown": {
+      "region": [
+        0.5041666666666667,
+        0.39814814814814814,
+        0.575,
+        0.45925925925925926
+      ],
+      "template": "ui/stage390/g390_official_d2_shan_shown.png",
+      "max_distance": 0.08
+    },
+    "g390_official_duel_drag_sunce_ready": {
+      "region": [
+        0.07552083333333333,
+        0.7601851851851852,
+        0.16510416666666666,
+        0.8379629629629629
+      ],
+      "template": "ui/stage390/g390_official_duel_drag_sunce_ready.png",
+      "max_distance": 0.08
+    },
+    "g390_official_h2_fire_third": {
+      "region": [
+        0.27291666666666664,
+        0.7583333333333333,
+        0.3619791666666667,
+        0.8379629629629629
+      ],
+      "template": "ui/stage390/g390_official_h2_fire_third.png",
+      "max_distance": 0.08
+    },
+    "g390_official_self_target_glow": {
+      "region": [
+        0.8630208333333333,
+        0.9611111111111111,
+        0.9994791666666667,
+        0.9972222222222222
+      ],
+      "selected_glow": 0.07
+    },
+    "g390_official_slash_drag_sunce_ready": {
+      "region": [
+        0.07552083333333333,
+        0.7601851851851852,
+        0.16510416666666666,
+        0.8379629629629629
+      ],
+      "template": "ui/stage390/g390_official_slash_drag_sunce_ready.png",
+      "max_distance": 0.08
+    },
+    "g390_official_sunce_dying_mark": {
+      "region": [
+        0.4822916666666667,
+        0.11018518518518519,
+        0.5177083333333333,
+        0.25925925925925924
+      ],
+      "template": "ui/stage390/g390_official_sunce_dying_mark.png",
+      "max_distance": 0.08
+    },
+    "g390_s7_nm_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7574074074074074,
+        0.37447916666666664,
+        0.8361111111111111
+      ],
+      "template": "ui/stage390/g390_s7_nm_ready.png",
+      "max_distance": 0.058
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    }
+  },
+  "actions": [
+    {
+      "label": "将第三槽红桃2火攻拖给右下界周泰自己",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": [
+          0.3171875,
+          0.8666666666666667
+        ],
+        "end": [
+          0.9244791666666666,
+          0.7898148148148149
+        ],
+        "milliseconds": 280
+      },
+      "expect": [
+        "g390_official_h2_fire_third"
+      ]
+    },
+    {
+      "label": "界周泰橙框亮起，确认火攻自己",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "g390_official_self_target_glow",
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "手选第一槽方块2闪作为展示牌",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.11822916666666666,
+        0.8685185185185185
+      ],
+      "expect": [
+        "g390_official_d2_shan_show_ready"
+      ]
+    },
+    {
+      "label": "确认展示方块2闪",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "手选同花色方块2闪作为火攻弃牌",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.11822916666666666,
+        0.862037037037037
+      ],
+      "expect": [
+        "g390_official_d2_shan_shown"
+      ]
+    },
+    {
+      "label": "确认弃方块2闪结算火攻",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "选择第三槽梅花7南蛮入侵",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.31666666666666665,
+        0.8703703703703703
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g390_s7_nm_ready"
+      ],
+      "expect_any": [
+        [
+          "g390_official_c7_nm_third"
+        ]
+      ]
+    },
+    {
+      "label": "确认使用梅花7南蛮入侵",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm"
+      ]
+    },
+    {
+      "label": "第一槽方块A决斗拖到正上方孙策",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": [
+          0.1171875,
+          0.8694444444444445
+        ],
+        "end": [
+          0.5,
+          0.16018518518518518
+        ],
+        "milliseconds": 270
+      },
+      "expect": [
+        "g390_official_duel_drag_sunce_ready"
+      ]
+    },
+    {
+      "label": "第一槽方块7杀拖到正上方孙策",
+      "timeout": 18,
+      "settle": 0,
+      "swipe": {
+        "start": [
+          0.1171875,
+          0.8694444444444445
+        ],
+        "end": [
+          0.5,
+          0.16018518518518518
+        ],
+        "milliseconds": 270
+      },
+      "expect": [
+        "g390_official_slash_drag_sunce_ready"
+      ]
+    },
+    {
+      "label": "取消救援濒死的孙策",
+      "timeout": 18,
+      "settle": 0,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "g390_official_sunce_dying_mark",
+        "guide_cancel"
+      ],
+      "skip_if": [
+        [
+          "victory"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [],
+  "calibration": "official_same_battle_segmented"
+}

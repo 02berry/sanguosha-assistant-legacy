@@ -1,0 +1,1195 @@
+{
+  "stage": 179,
+  "title": "勇斗黄须",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1YUX5BhEDs/?p=9",
+  "locators": {
+    "g179_cao_chained": {
+      "region": [
+        0.43385416666666665,
+        0.11944444444444445,
+        0.5661458333333333,
+        0.16944444444444445
+      ],
+      "template": "ui/stage179/official_f2cc9015a9156df4b9e0ef89.png",
+      "max_distance": 0.12,
+      "reference_capture": {
+        "run": "20261203_104828_343078",
+        "frame": "fire_pick.png"
+      }
+    },
+    "g179_cao_dying": {
+      "region": [
+        0.3536458333333333,
+        0.7111111111111111,
+        0.6510416666666666,
+        0.7398148148148148
+      ],
+      "template": "ui/stage179/g179_cao_dying.png",
+      "max_distance": 0.087
+    },
+    "g179_cao_hand_zero_center": {
+      "region": [
+        0.4484375,
+        0.30925925925925923,
+        0.45260416666666664,
+        0.31574074074074077
+      ],
+      "max_brightness": 0.38
+    },
+    "g179_cao_hand_zero_left": {
+      "region": [
+        0.44479166666666664,
+        0.31203703703703706,
+        0.446875,
+        0.31851851851851853
+      ],
+      "min_brightness": 0.57
+    },
+    "g179_cao_hand_zero_right": {
+      "region": [
+        0.45416666666666666,
+        0.31203703703703706,
+        0.45677083333333335,
+        0.3194444444444444
+      ],
+      "min_brightness": 0.55
+    },
+    "g179_cao_selected": {
+      "region": [
+        0.5583333333333333,
+        0.18703703703703703,
+        0.5734375,
+        0.29907407407407405
+      ],
+      "selected_glow": 0.055
+    },
+    "g179_cao_unselected": {
+      "region": [
+        0.5583333333333333,
+        0.18703703703703703,
+        0.5734375,
+        0.29907407407407405
+      ],
+      "unselected_glow": 0.055
+    },
+    "g179_chain_pick_last_card": {
+      "region": [
+        0.27395833333333336,
+        0.9629629629629629,
+        0.3026041666666667,
+        0.9768518518518519
+      ],
+      "min_brightness": 0.72
+    },
+    "g179_chain_pick_next_empty": {
+      "region": [
+        0.3723958333333333,
+        0.9629629629629629,
+        0.4010416666666667,
+        0.9768518518518519
+      ],
+      "max_brightness": 0.65
+    },
+    "g179_diamond_a_duel_raised_fixed_slot": {
+      "region": [
+        0.07604166666666666,
+        0.7472222222222222,
+        0.1609375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage179/g179_diamond_a_duel_raised_fixed_slot.png",
+      "max_distance": 0.066,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 4
+      },
+      "slot_hint": 139,
+      "recorded_slot_selected": true,
+      "tap_point": [
+        0.10885416666666667,
+        0.875
+      ]
+    },
+    "g179_diamond_a_duel_ready_fixed_slot": {
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.1609375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage179/official_42b957f86cbe63d3f41345f6.png",
+      "max_distance": 0.068,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 4
+      },
+      "slot_hint": 139,
+      "recorded_slot_selected": false,
+      "tap_point": [
+        0.10885416666666667,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_104828_343078",
+        "frame": "duel_pick.png"
+      }
+    },
+    "g179_duel_pick_last_card": {
+      "region": [
+        0.3723958333333333,
+        0.9629629629629629,
+        0.4010416666666667,
+        0.9768518518518519
+      ],
+      "min_brightness": 0.72
+    },
+    "g179_duel_pick_next_empty": {
+      "region": [
+        0.4708333333333333,
+        0.9629629629629629,
+        0.49947916666666664,
+        0.9768518518518519
+      ],
+      "max_brightness": 0.65
+    },
+    "g179_fire_discard_prompt": {
+      "region": [
+        0.26979166666666665,
+        0.7111111111111111,
+        0.7296875,
+        0.7398148148148148
+      ],
+      "template": "ui/stage179/g179_fire_discard_prompt.png",
+      "max_distance": 0.085
+    },
+    "g179_fire_pick_last_card": {
+      "region": [
+        0.17604166666666668,
+        0.9629629629629629,
+        0.2046875,
+        0.9768518518518519
+      ],
+      "min_brightness": 0.72
+    },
+    "g179_fire_pick_next_empty": {
+      "region": [
+        0.27395833333333336,
+        0.9629629629629629,
+        0.3026041666666667,
+        0.9768518518518519
+      ],
+      "max_brightness": 0.65
+    },
+    "g179_fire_show_prompt": {
+      "region": [
+        0.2640625,
+        0.7111111111111111,
+        0.7489583333333333,
+        0.7398148148148148
+      ],
+      "template": "ui/stage179/g179_fire_show_prompt.png",
+      "max_distance": 0.085
+    },
+    "g179_heart_two_fire_raised_fixed_slot": {
+      "region": [
+        0.07604166666666666,
+        0.7472222222222222,
+        0.1609375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage179/official_8569edf3b88b4b5d4c0257b3.png",
+      "max_distance": 0.073,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 2
+      },
+      "slot_hint": 139,
+      "recorded_slot_selected": true,
+      "tap_point": [
+        0.10885416666666667,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_104828_343078",
+        "frame": "fire_self_confirm.png"
+      }
+    },
+    "g179_heart_two_fire_ready_fixed_slot": {
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.1609375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage179/official_e44542530514752ef9d70b7d.png",
+      "max_distance": 0.073,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 2
+      },
+      "slot_hint": 139,
+      "recorded_slot_selected": false,
+      "tap_point": [
+        0.10885416666666667,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_104828_343078",
+        "frame": "fire_pick.png"
+      }
+    },
+    "g179_ice_hand_first_back": {
+      "region": [
+        0.14479166666666668,
+        0.24537037037037038,
+        0.20885416666666667,
+        0.2833333333333333
+      ],
+      "min_brightness": 0.54
+    },
+    "g179_ice_hand_second_back": {
+      "region": [
+        0.246875,
+        0.24537037037037038,
+        0.3109375,
+        0.2833333333333333
+      ],
+      "min_brightness": 0.54
+    },
+    "g179_ice_hand_second_gone": {
+      "region": [
+        0.246875,
+        0.24537037037037038,
+        0.3109375,
+        0.2833333333333333
+      ],
+      "max_brightness": 0.42
+    },
+    "g179_ice_sword_offer": {
+      "region": [
+        0.22760416666666666,
+        0.7111111111111111,
+        0.7739583333333333,
+        0.7398148148148148
+      ],
+      "template": "ui/stage179/g179_ice_sword_offer.png",
+      "max_distance": 0.087
+    },
+    "g179_liu_feng_chained": {
+      "region": [
+        0.865625,
+        0.7759259259259259,
+        0.9979166666666667,
+        0.8361111111111111
+      ],
+      "template": "ui/stage179/g179_liu_feng_chained.png",
+      "max_distance": 0.125
+    },
+    "g179_liu_feng_selected": {
+      "region": [
+        0.8833333333333333,
+        0.9768518518518519,
+        0.9802083333333333,
+        0.9972222222222222
+      ],
+      "selected_glow": 0.044
+    },
+    "g179_liu_feng_selected_clear_for_fire": {
+      "region": [
+        0.8833333333333333,
+        0.9768518518518519,
+        0.9802083333333333,
+        0.9972222222222222
+      ],
+      "unselected_glow": 0.044
+    },
+    "g179_liu_feng_unselected": {
+      "region": [
+        0.8833333333333333,
+        0.9768518518518519,
+        0.9802083333333333,
+        0.9972222222222222
+      ],
+      "unselected_glow": 0.044
+    },
+    "g179_mvp_win": {
+      "region": [
+        0.56875,
+        0.21574074074074073,
+        0.8927083333333333,
+        0.36944444444444446
+      ],
+      "template": "ui/stage179/g179_mvp_win.png",
+      "max_distance": 0.12
+    },
+    "g179_native_xiansi_armor_present": {
+      "region": [
+        0.22916666666666666,
+        0.5074074074074074,
+        0.3072916666666667,
+        0.5648148148148148
+      ],
+      "min_brightness": 0.53
+    },
+    "g179_native_xiansi_panel_red": {
+      "countdown_layout": "skill_card_picker"
+    },
+    "g179_showed_spade_two_dual_sword": {
+      "region": [
+        0.5015625,
+        0.4009259259259259,
+        0.5614583333333333,
+        0.4842592592592593
+      ],
+      "template": "ui/stage179/official_669d09fecc1e4a8a8b824a0d.png",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "20261203_104828_343078",
+        "frame": "fire_discard_spade_confirm.png"
+      }
+    },
+    "g179_spade_j_chain_raised_fixed_slot": {
+      "region": [
+        0.17395833333333333,
+        0.7472222222222222,
+        0.259375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage179/official_eded9bd9aef60cf83e12d9a7.png",
+      "max_distance": 0.073,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 3
+      },
+      "slot_hint": 328,
+      "recorded_slot_selected": true,
+      "tap_point": [
+        0.20729166666666668,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_104828_343078",
+        "frame": "chain_confirm.png"
+      }
+    },
+    "g179_spade_j_chain_ready_fixed_slot": {
+      "region": [
+        0.17395833333333333,
+        0.762962962962963,
+        0.259375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage179/official_423506001f18f84f1d1f2988.png",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 2,
+        "count": 3
+      },
+      "slot_hint": 328,
+      "recorded_slot_selected": false,
+      "tap_point": [
+        0.20729166666666668,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_104828_343078",
+        "frame": "chain_pick.png"
+      }
+    },
+    "g179_spade_two_dual_sword_discard_selected_fixed_slot": {
+      "region": [
+        0.07604166666666666,
+        0.7472222222222222,
+        0.1609375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage179/g179_spade_two_dual_sword_discard_selected_fixed_slot.png",
+      "max_distance": 0.067,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 1
+      },
+      "slot_hint": 139,
+      "recorded_slot_selected": true,
+      "tap_point": [
+        0.10885416666666667,
+        0.875
+      ]
+    },
+    "g179_spade_two_dual_sword_first_fixed_slot": {
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.1609375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage179/official_2055e6458165186c133d0148.png",
+      "max_distance": 0.073,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 1
+      },
+      "slot_hint": 139,
+      "recorded_slot_selected": false,
+      "tap_point": [
+        0.10885416666666667,
+        0.875
+      ],
+      "reference_capture": {
+        "run": "20261203_104828_343078",
+        "frame": "fire_show_spade_pick.png"
+      }
+    },
+    "g179_spade_two_dual_sword_first_raised_fixed_slot": {
+      "region": [
+        0.07604166666666666,
+        0.7472222222222222,
+        0.1609375,
+        0.8074074074074075
+      ],
+      "template": "ui/stage179/g179_spade_two_dual_sword_first_raised_fixed_slot.png",
+      "max_distance": 0.065,
+      "recorded_slot_geometry": {
+        "slot": 1,
+        "count": 1
+      },
+      "slot_hint": 139,
+      "recorded_slot_selected": true,
+      "tap_point": [
+        0.10885416666666667,
+        0.875
+      ]
+    },
+    "g179_spade_two_dual_sword_ready": {
+      "region": [
+        0.46875,
+        0.762962962962963,
+        0.5536458333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage179/g179_spade_two_dual_sword_ready.png",
+      "max_distance": 0.066
+    },
+    "g179_spade_two_ice_sword_raised_fixed_slot": {
+      "region": [
+        0.46875,
+        0.7472222222222222,
+        0.5536458333333333,
+        0.8074074074074075
+      ],
+      "template": "ui/stage179/g179_spade_two_ice_sword_raised_fixed_slot.png",
+      "max_distance": 0.075,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 6
+      },
+      "slot_hint": 894,
+      "recorded_slot_selected": true,
+      "tap_point": [
+        0.5020833333333333,
+        0.875
+      ]
+    },
+    "g179_spade_two_ice_sword_ready_fixed_slot": {
+      "region": [
+        0.46875,
+        0.762962962962963,
+        0.5536458333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage179/g179_spade_two_ice_sword_ready_fixed_slot.png",
+      "max_distance": 0.072,
+      "recorded_slot_geometry": {
+        "slot": 5,
+        "count": 6
+      },
+      "slot_hint": 894,
+      "recorded_slot_selected": false,
+      "tap_point": [
+        0.5020833333333333,
+        0.875
+      ]
+    },
+    "g179_spade_two_slash_raised_fixed_slot": {
+      "region": [
+        0.3703125,
+        0.7472222222222222,
+        0.4552083333333333,
+        0.8074074074074075
+      ],
+      "template": "ui/stage179/g179_spade_two_slash_raised_fixed_slot.png",
+      "max_distance": 0.068,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 5
+      },
+      "slot_hint": 705,
+      "recorded_slot_selected": true,
+      "tap_point": [
+        0.4036458333333333,
+        0.875
+      ]
+    },
+    "g179_spade_two_slash_ready_fixed_slot": {
+      "region": [
+        0.3703125,
+        0.762962962962963,
+        0.4552083333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage179/g179_spade_two_slash_ready_fixed_slot.png",
+      "max_distance": 0.071,
+      "recorded_slot_geometry": {
+        "slot": 4,
+        "count": 5
+      },
+      "slot_hint": 705,
+      "recorded_slot_selected": false,
+      "tap_point": [
+        0.4036458333333333,
+        0.875
+      ]
+    },
+    "g179_xiansi_panel": {
+      "region": [
+        0.45729166666666665,
+        0.12777777777777777,
+        0.5453125,
+        0.17962962962962964
+      ],
+      "template": "ui/stage179/g179_xiansi_panel.png",
+      "max_distance": 0.117
+    },
+    "g179_xiansi_prompt": {
+      "region": [
+        0.24479166666666666,
+        0.7166666666666667,
+        0.503125,
+        0.7444444444444445
+      ],
+      "template": "ui/stage179/g179_xiansi_prompt_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g179_xiansi_renwang_shield": {
+      "region": [
+        0.23385416666666667,
+        0.48055555555555557,
+        0.3255208333333333,
+        0.7083333333333334
+      ],
+      "template": "ui/stage179/g179_xiansi_renwang_shield_live0614c.png",
+      "max_distance": 0.084
+    },
+    "g179_xiansi_silver_lion": {
+      "region": [
+        0.23333333333333334,
+        0.4824074074074074,
+        0.3260416666666667,
+        0.5981481481481481
+      ],
+      "template": "ui/stage179/g179_xiansi_silver_lion_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g179_xiansi_third_hand_empty": {
+      "region": [
+        0.3515625,
+        0.25462962962962965,
+        0.4140625,
+        0.2916666666666667
+      ],
+      "max_brightness": 0.39
+    },
+    "g179_xiansi_third_hand_full": {
+      "region": [
+        0.3515625,
+        0.25462962962962965,
+        0.4140625,
+        0.2916666666666667
+      ],
+      "min_brightness": 0.52
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage179/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_104828_343078",
+        "frame": "cao_dying_decline.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "准备阶段陷嗣先选曹彰",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4942708333333333,
+        0.18518518518518517
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g179_xiansi_prompt",
+        "g179_cao_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g179_xiansi_prompt",
+          "g179_cao_unselected"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g179_xiansi_prompt",
+        "g179_cao_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "陷嗣再选刘封本人",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.9286458333333333,
+        0.8046296296296296
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g179_xiansi_prompt",
+        "g179_cao_selected",
+        "g179_liu_feng_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g179_xiansi_prompt",
+          "g179_cao_selected",
+          "g179_liu_feng_unselected"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g179_xiansi_prompt",
+        "g179_cao_selected",
+        "g179_liu_feng_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "两名陷嗣目标均显示选中后确认",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g179_xiansi_prompt",
+        "g179_cao_selected",
+        "g179_liu_feng_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g179_xiansi_prompt",
+          "g179_cao_selected",
+          "g179_liu_feng_selected"
+        ]
+      ]
+    },
+    {
+      "label": "从本人装备区放入梅花A白银狮子",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.2734375,
+        0.5935185185185186
+      ],
+      "expect": [
+        "g179_xiansi_panel",
+        "g179_native_xiansi_panel_red",
+        "g179_native_xiansi_armor_present",
+        "g179_xiansi_third_hand_full"
+      ],
+      "expect_any": [
+        [
+          "g179_xiansi_panel",
+          "g179_xiansi_silver_lion"
+        ]
+      ]
+    },
+    {
+      "label": "从曹彰装备区放入梅花2仁王盾",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.2734375,
+        0.5935185185185186
+      ],
+      "expect": [
+        "g179_xiansi_panel",
+        "g179_native_xiansi_panel_red",
+        "g179_native_xiansi_armor_present",
+        "g179_xiansi_third_hand_empty"
+      ],
+      "expect_any": [
+        [
+          "g179_xiansi_panel",
+          "g179_xiansi_renwang_shield"
+        ],
+        [
+          "g179_xiansi_panel",
+          "g179_xiansi_renwang_shield"
+        ]
+      ]
+    },
+    {
+      "label": "选第五格黑桃2寒冰剑装备",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 5,
+        "count": 6
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g179_spade_two_ice_sword_ready_fixed_slot"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g179_spade_two_ice_sword_raised_fixed_slot"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认装备黑桃2寒冰剑",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g179_spade_two_ice_sword_raised_fixed_slot"
+      ]
+    },
+    {
+      "label": "选黑桃2杀用于打曹彰",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 4,
+        "count": 5
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g179_spade_two_slash_ready_fixed_slot",
+        "g179_spade_two_dual_sword_ready"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g179_spade_two_slash_raised_fixed_slot",
+          "g179_cao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对曹彰出黑桃2杀",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g179_spade_two_slash_raised_fixed_slot",
+        "g179_cao_selected"
+      ]
+    },
+    {
+      "label": "确认寒冰剑，把伤害改为弃两张手牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g179_ice_sword_offer"
+      ],
+      "skip_if": [
+        [
+          "g179_native_xiansi_panel_red",
+          "g179_ice_hand_first_back"
+        ],
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g179_cao_hand_zero_left",
+          "g179_cao_hand_zero_right",
+          "g179_cao_hand_zero_center"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "寒冰剑选第一张背面手牌",
+      "timeout": 14,
+      "settle": 0,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 2
+      },
+      "expect": [
+        "g179_native_xiansi_panel_red",
+        "g179_ice_hand_first_back",
+        "g179_ice_hand_second_back"
+      ],
+      "skip_if": [
+        [
+          "g179_native_xiansi_panel_red",
+          "g179_ice_hand_first_back",
+          "g179_ice_hand_second_gone"
+        ],
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g179_cao_hand_zero_left",
+          "g179_cao_hand_zero_right",
+          "g179_cao_hand_zero_center"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "寒冰剑选最后一张背面手牌",
+      "timeout": 14,
+      "settle": 0,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "g179_native_xiansi_panel_red",
+        "g179_ice_hand_first_back",
+        "g179_ice_hand_second_gone"
+      ],
+      "skip_if": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g179_cao_hand_zero_left",
+          "g179_cao_hand_zero_right",
+          "g179_cao_hand_zero_center"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择方块A决斗打空手曹彰",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 4
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g179_diamond_a_duel_ready_fixed_slot",
+        "g179_duel_pick_last_card",
+        "g179_duel_pick_next_empty"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g179_diamond_a_duel_raised_fixed_slot",
+          "g179_cao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对已选曹彰使用方块A决斗",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g179_diamond_a_duel_raised_fixed_slot",
+        "g179_cao_selected"
+      ]
+    },
+    {
+      "label": "选择黑桃J铁索连环",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g179_spade_j_chain_ready_fixed_slot",
+        "g179_chain_pick_last_card",
+        "g179_chain_pick_next_empty"
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g179_spade_j_chain_raised_fixed_slot"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索先选曹彰",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.4942708333333333,
+        0.18518518518518517
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g179_spade_j_chain_raised_fixed_slot",
+        "g179_cao_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g179_spade_j_chain_raised_fixed_slot",
+          "g179_cao_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索再选刘封本人",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.9286458333333333,
+        0.8046296296296296
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g179_spade_j_chain_raised_fixed_slot",
+        "g179_cao_selected",
+        "g179_liu_feng_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g179_spade_j_chain_raised_fixed_slot",
+          "g179_cao_selected",
+          "g179_liu_feng_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认铁索连环选中曹彰和刘封",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g179_spade_j_chain_raised_fixed_slot",
+        "g179_cao_selected",
+        "g179_liu_feng_selected"
+      ]
+    },
+    {
+      "label": "选择首格红桃2火攻自攻",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g179_heart_two_fire_ready_fixed_slot",
+        "g179_cao_chained",
+        "g179_liu_feng_chained",
+        "g179_fire_pick_last_card",
+        "g179_fire_pick_next_empty"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g179_heart_two_fire_raised_fixed_slot",
+          "g179_liu_feng_selected",
+          "g179_cao_unselected"
+        ],
+        [
+          "battle_active_confirm",
+          "battle_countdown",
+          "guide_cancel",
+          "g179_heart_two_fire_raised_fixed_slot",
+          "g179_liu_feng_selected_clear_for_fire"
+        ],
+        [
+          "battle_disabled_confirm",
+          "battle_countdown",
+          "guide_cancel",
+          "g179_heart_two_fire_raised_fixed_slot",
+          "g179_liu_feng_selected_clear_for_fire"
+        ],
+        [
+          "battle_active_confirm",
+          "g179_heart_two_fire_raised_fixed_slot",
+          "g179_liu_feng_selected",
+          "g179_cao_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "火攻未选自己时，补点右下自己的头像",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.9302083333333333,
+        0.8166666666666667
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "battle_countdown",
+        "guide_cancel",
+        "g179_heart_two_fire_raised_fixed_slot",
+        "g179_liu_feng_selected_clear_for_fire"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "battle_countdown",
+          "guide_cancel",
+          "g179_heart_two_fire_raised_fixed_slot",
+          "g179_liu_feng_selected_clear_for_fire"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g179_heart_two_fire_raised_fixed_slot",
+          "g179_liu_feng_selected",
+          "g179_cao_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "仅当刘封本人选中时确认火攻",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g179_heart_two_fire_raised_fixed_slot",
+        "g179_liu_feng_selected",
+        "g179_cao_unselected"
+      ]
+    },
+    {
+      "label": "自火攻展示黑桃2雌雄双股剑",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g179_fire_show_prompt",
+        "g179_spade_two_dual_sword_first_fixed_slot"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g179_fire_show_prompt",
+          "g179_spade_two_dual_sword_first_raised_fixed_slot"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定展示黑桃2雌雄双股剑",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g179_fire_show_prompt",
+        "g179_spade_two_dual_sword_first_raised_fixed_slot"
+      ]
+    },
+    {
+      "label": "选择同一张黑桃2雌雄双股剑作火攻弃牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "g179_fire_discard_prompt",
+        "g179_spade_two_dual_sword_first_fixed_slot"
+      ],
+      "skip_if": [
+        [
+          "battle_active_confirm",
+          "g179_fire_discard_prompt",
+          "g179_spade_two_dual_sword_discard_selected_fixed_slot",
+          "g179_showed_spade_two_dual_sword"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃黑桃剑，使火伤传导给曹彰",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_active_confirm",
+        "g179_fire_discard_prompt",
+        "g179_spade_two_dual_sword_discard_selected_fixed_slot",
+        "g179_showed_spade_two_dual_sword"
+      ]
+    },
+    {
+      "label": "曹彰受传导火伤求桃，取消",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g179_cao_dying"
+      ],
+      "skip_if": [
+        "g179_mvp_win"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [],
+  "status": "replay_ready"
+}

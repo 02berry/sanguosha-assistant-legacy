@@ -1,0 +1,259 @@
+{
+  "stage": 254,
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=54",
+  "stage_name": "淳朴严训",
+  "difficulty": "困难",
+  "objective": "一轮内击杀地主",
+  "player": "神陆逊",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "select_target",
+      "source_text": "出牌阶段开始确认【摧克】，选右侧队友孙茹，使其连环并弃其判定区的♥6乐不思蜀，保留她的爪黄飞电和手牌。",
+      "source_seconds": [
+        0,
+        3.4
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "select_target",
+          "value": "右侧队友孙茹",
+          "evidence": "选右侧队友孙茹"
+        }
+      ],
+      "postcondition": "使其连环并弃其判定区的♥6乐不思蜀。保留她的爪黄飞电和手牌",
+      "unresolved": [
+        {
+          "source_text": "出牌阶段开始确认【摧克】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "use_card",
+      "source_text": "用♥7无中生有，摸♦2闪、♦J闪。",
+      "source_seconds": [
+        8,
+        9.6
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥7无中生有",
+            "intent": "用",
+            "instruction": "用♥7无中生有"
+          },
+          "evidence": "用♥7无中生有"
+        }
+      ],
+      "postcondition": "摸♦2闪、♦J闪"
+    },
+    {
+      "source_step": 3,
+      "pattern": "select_card",
+      "source_text": "选择♠J铁索连环，直接点【重铸】，摸♦3顺手牵羊。视频中的查看牌堆和孙茹手牌都可省略。",
+      "source_seconds": [
+        14.9,
+        18.7
+      ],
+      "inputs": [
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♠J铁索连环"
+            ],
+            "instruction": "选择♠J铁索连环"
+          },
+          "evidence": "选择♠J铁索连环"
+        }
+      ],
+      "postcondition": "摸♦3顺手牵羊",
+      "unresolved": [
+        {
+          "source_text": "直接点【重铸】",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "use_card",
+      "source_text": "对上方地主卧龙诸葛使用♦A决斗，将他打低血量。",
+      "source_seconds": [
+        18.7,
+        21.5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦A决斗",
+            "target": "上方地主卧龙诸葛",
+            "instruction": "对上方地主卧龙诸葛使用♦A决斗"
+          },
+          "evidence": "对上方地主卧龙诸葛使用♦A决斗"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "将他打低血量",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "发动【绽火】选孙茹，弃其♥K爪黄飞电，火伤也指向孙茹。等待【释衅】防止火焰伤害。",
+      "source_seconds": [
+        21.7,
+        25.2
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "绽火",
+          "evidence": "发动【绽火】选孙茹"
+        },
+        {
+          "op": "choose_option",
+          "value": "选孙茹",
+          "evidence": "选孙茹"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃其♥K爪黄飞电",
+            "cards": [
+              "♥K爪黄飞电"
+            ]
+          },
+          "evidence": "弃其♥K爪黄飞电"
+        },
+        {
+          "op": "wait",
+          "value": "等待【释衅】防止火焰伤害",
+          "evidence": "等待【释衅】防止火焰伤害"
+        }
+      ],
+      "postcondition": "等待【释衅】防止火焰伤害",
+      "unresolved": [
+        {
+          "source_text": "火伤也指向孙茹",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "source_sequence",
+      "source_text": "对孙茹用♦3顺手牵羊，取她唯一的♠Q丈八蛇矛并装备，替换自己原先的♥5麒麟弓。",
+      "source_seconds": [
+        25.5,
+        28.4
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "target": "孙茹",
+            "instruction": "对孙茹用♦3顺手牵羊"
+          },
+          "evidence": "对孙茹用♦3顺手牵羊"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "取她唯一的♠Q丈八蛇矛并装备",
+            "cards": [
+              "♠Q丈八蛇矛"
+            ]
+          },
+          "evidence": "取她唯一的♠Q丈八蛇矛并装备"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♠Q丈八蛇矛",
+            "intent": "装备"
+          },
+          "evidence": "取她唯一的♠Q丈八蛇矛并装备"
+        }
+      ],
+      "postcondition": "替换自己原先的♥5麒麟弓"
+    },
+    {
+      "source_step": 7,
+      "pattern": "source_sequence",
+      "source_text": "发动丈八蛇矛，选♦2闪和♦J闪转杀，指定卧龙诸葛。等扣血后结束出牌阶段。",
+      "source_seconds": [
+        28.7,
+        31.6
+      ],
+      "phase": "play",
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "丈八蛇矛",
+          "evidence": "发动丈八蛇矛"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦2闪",
+              "♦J闪"
+            ],
+            "instruction": "选♦2闪和♦J闪转杀"
+          },
+          "evidence": "选♦2闪和♦J闪转杀"
+        },
+        {
+          "op": "select_target",
+          "value": "卧龙诸葛",
+          "evidence": "指定卧龙诸葛"
+        },
+        {
+          "op": "wait",
+          "value": "等扣血后结束出牌阶段",
+          "evidence": "等扣血后结束出牌阶段"
+        }
+      ],
+      "postcondition": "等扣血后结束出牌阶段"
+    },
+    {
+      "source_step": 8,
+      "pattern": "observe",
+      "source_text": "孙茹回合摸到♦6杀、♠A古锭刀，她自动装备古锭刀并对空手的卧龙诸葛使用♦6杀，等古锭刀伤害结算通关。",
+      "source_seconds": [
+        31.6,
+        38.4
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等古锭刀伤害结算通关",
+          "evidence": "等古锭刀伤害结算通关"
+        }
+      ],
+      "postcondition": "等古锭刀伤害结算通关",
+      "unresolved": [
+        {
+          "source_text": "孙茹回合摸到♦6杀、♠A古锭刀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "她自动装备古锭刀并对空手的卧龙诸葛使用♦6杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

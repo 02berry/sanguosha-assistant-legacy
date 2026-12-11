@@ -1,0 +1,144 @@
+{
+  "stage": 238,
+  "source": "https://www.bilibili.com/video/BV1rtXvBvE4u/?p=8",
+  "stage_name": "以武结缘",
+  "difficulty": "普通",
+  "objective": "一回合内击杀主公",
+  "player": "神赵云",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "select_card",
+      "source_text": "等正上马云禄装备古锭刀与骅骝并打出♦7杀。点龙魂，选♣2杀和♣3杀合成闪，保留♦6杀。",
+      "source_seconds": [
+        0,
+        7
+      ],
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等正上马云禄装备古锭刀与骅骝并打出♦7杀",
+          "evidence": "等正上马云禄装备古锭刀与骅骝并打出♦7杀"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♣2杀",
+              "♣3杀"
+            ],
+            "instruction": "选♣2杀和♣3杀合成闪"
+          },
+          "evidence": "选♣2杀和♣3杀合成闪"
+        }
+      ],
+      "postcondition": "等正上马云禄装备古锭刀与骅骝并打出♦7杀。保留♦6杀",
+      "unresolved": [
+        {
+          "source_text": "点龙魂",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "observe",
+      "source_text": "龙魂两张黑牌的附加效果触发后，在马云禄装备区选♦K骅骝弃掉，保留她的古锭刀。",
+      "source_seconds": [
+        6,
+        10
+      ],
+      "inputs": [],
+      "postcondition": "保留她的古锭刀",
+      "unresolved": [
+        {
+          "source_text": "龙魂两张黑牌的附加效果触发后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "在马云禄装备区选♦K骅骝弃掉",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "use_card",
+      "source_text": "轮到自己时，使用♦3顺手牵羊指定马云禄，拿♠A古锭刀并装备，保留♦6杀和♦K紫骍。",
+      "source_seconds": [
+        9,
+        15
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♦3顺手牵羊",
+            "intent": "使用",
+            "instruction": "使用♦3顺手牵羊指定马云禄",
+            "target": "马云禄"
+          },
+          "evidence": "使用♦3顺手牵羊指定马云禄",
+          "when": "轮到自己时"
+        }
+      ],
+      "postcondition": "保留♦6杀和♦K紫骍",
+      "unresolved": [
+        {
+          "source_text": "拿♠A古锭刀并装备",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "发动龙魂，同时选♦6杀和♦K紫骍转火杀，指定正上空手马云禄。结算古锭刀和双牌龙魂加伤，取消濒死救援并等待通关。",
+      "source_seconds": [
+        14,
+        27
+      ],
+      "inputs": [
+        {
+          "op": "activate_skill",
+          "value": "龙魂",
+          "evidence": "发动龙魂"
+        },
+        {
+          "op": "select_card",
+          "value": {
+            "cards": [
+              "♦6杀",
+              "♦K紫骍"
+            ],
+            "instruction": "同时选♦6杀和♦K紫骍转火杀"
+          },
+          "evidence": "同时选♦6杀和♦K紫骍转火杀"
+        },
+        {
+          "op": "select_target",
+          "value": "正上空手马云禄",
+          "evidence": "指定正上空手马云禄"
+        },
+        {
+          "op": "cancel",
+          "value": "取消濒死救援",
+          "evidence": "取消濒死救援并等待通关"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "取消濒死救援并等待通关"
+        }
+      ],
+      "postcondition": "等待通关",
+      "unresolved": [
+        {
+          "source_text": "结算古锭刀和双牌龙魂加伤",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}

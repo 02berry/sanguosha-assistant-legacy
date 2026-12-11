@@ -1,0 +1,657 @@
+{
+  "stage": 418,
+  "title": "咆哮将军",
+  "source": "https://www.bilibili.com/video/BV18auG6GE5m/?p=18",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g418_all_targets_arrows_effect": {
+      "region": [
+        0.22447916666666667,
+        0.7138888888888889,
+        0.7739583333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage418/g418_all_targets_arrows_effect.png",
+      "max_distance": 0.082
+    },
+    "g418_cao_chain_before_thunder": {
+      "region": [
+        0.2609375,
+        0.1175925925925926,
+        0.39739583333333334,
+        0.16111111111111112
+      ],
+      "template": "ui/stage418/g418_cao_chain_before_thunder.png",
+      "max_distance": 0.096
+    },
+    "g418_cao_selected_for_diamond8_slash": {
+      "region": [
+        0.2609375,
+        0.23981481481481481,
+        0.4005208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage418/g418_cao_selected_for_diamond8_slash.png",
+      "max_distance": 0.112
+    },
+    "g418_cao_selected_for_diamond9_slash": {
+      "region": [
+        0.2609375,
+        0.23981481481481481,
+        0.4005208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage418/g418_cao_selected_for_diamond9_slash.png",
+      "max_distance": 0.112
+    },
+    "g418_cao_selected_for_dismantle": {
+      "region": [
+        0.2609375,
+        0.23981481481481481,
+        0.4005208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage418/g418_cao_selected_for_dismantle.png",
+      "max_distance": 0.112
+    },
+    "g418_cao_selected_for_thunder": {
+      "region": [
+        0.2609375,
+        0.23981481481481481,
+        0.4005208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage418/g418_cao_selected_for_thunder.png",
+      "max_distance": 0.112
+    },
+    "g418_diamond6_slash": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage418/g418_diamond6_slash.png",
+      "max_distance": 0.077
+    },
+    "g418_diamond6_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage418/g418_diamond6_slash_raised.png",
+      "max_distance": 0.077
+    },
+    "g418_diamond6_slash_step2_0231": {
+      "region": [
+        0.07239583333333334,
+        0.7638888888888888,
+        0.16614583333333333,
+        0.8324074074074074
+      ],
+      "template": "ui/stage418/g418_diamond6_slash_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g418_diamond8_slash": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage418/g418_diamond8_slash.png",
+      "max_distance": 0.077
+    },
+    "g418_diamond8_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage418/g418_diamond8_slash_raised.png",
+      "max_distance": 0.077
+    },
+    "g418_diamond9_slash": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage418/g418_diamond9_slash.png",
+      "max_distance": 0.077
+    },
+    "g418_diamond9_slash_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage418/g418_diamond9_slash_raised.png",
+      "max_distance": 0.077
+    },
+    "g418_diamond_q_peach_dismantle_item": {
+      "region": [
+        0.11927083333333334,
+        0.24722222222222223,
+        0.21875,
+        0.47962962962962963
+      ],
+      "template": "ui/stage418/g418_diamond_q_peach_dismantle_item.png",
+      "max_distance": 0.086
+    },
+    "g418_dismantle_panel_title": {
+      "region": [
+        0.41770833333333335,
+        0.14814814814814814,
+        0.5953125,
+        0.2212962962962963
+      ],
+      "template": "ui/stage418/g418_dismantle_panel_title.png",
+      "max_distance": 0.09
+    },
+    "g418_exnihilo_draw_two": {
+      "region": [
+        0.29322916666666665,
+        0.7138888888888889,
+        0.709375,
+        0.7425925925925926
+      ],
+      "template": "ui/stage418/g418_exnihilo_draw_two.png",
+      "max_distance": 0.082
+    },
+    "g418_farmer_teammate_death_reward": {
+      "region": [
+        0.29322916666666665,
+        0.7138888888888889,
+        0.709375,
+        0.7425925925925926
+      ],
+      "template": "ui/stage418/g418_farmer_teammate_death_reward.png",
+      "max_distance": 0.082
+    },
+    "g418_heart7_exnihilo": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage418/g418_heart7_exnihilo.png",
+      "max_distance": 0.077
+    },
+    "g418_heart7_exnihilo_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage418/g418_heart7_exnihilo_raised.png",
+      "max_distance": 0.077
+    },
+    "g418_heart_a_arrows": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage418/g418_heart_a_arrows.png",
+      "max_distance": 0.077
+    },
+    "g418_heart_a_arrows_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage418/g418_heart_a_arrows_raised.png",
+      "max_distance": 0.077
+    },
+    "g418_heart_k_zhuahuang_preserved": {
+      "region": [
+        0.32708333333333334,
+        0.5027777777777778,
+        0.42552083333333335,
+        0.737037037037037
+      ],
+      "template": "ui/stage418/g418_heart_k_zhuahuang_preserved.png",
+      "max_distance": 0.092
+    },
+    "g418_heart_q_dismantle": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.16666666666666666,
+        0.8361111111111111
+      ],
+      "template": "ui/stage418/g418_heart_q_dismantle.png",
+      "max_distance": 0.077
+    },
+    "g418_heart_q_dismantle_raised": {
+      "region": [
+        0.07447916666666667,
+        0.7444444444444445,
+        0.16666666666666666,
+        0.8231481481481482
+      ],
+      "template": "ui/stage418/g418_heart_q_dismantle_raised.png",
+      "max_distance": 0.077
+    },
+    "g418_lord_caocao_defeated": {
+      "region": [
+        0.2609375,
+        0.23981481481481481,
+        0.4005208333333333,
+        0.3490740740740741
+      ],
+      "template": "ui/stage418/g418_lord_caocao_defeated.png",
+      "max_distance": 0.112
+    },
+    "g418_lord_caocao_dying_peach": {
+      "region": [
+        0.334375,
+        0.7138888888888889,
+        0.6713541666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage418/g418_lord_caocao_dying_peach.png",
+      "max_distance": 0.082
+    },
+    "g418_right_yanyan_orange_target": {
+      "region": [
+        0.8541666666666666,
+        0.4425925925925926,
+        0.9947916666666666,
+        0.5518518518518518
+      ],
+      "template": "ui/stage418/g418_right_yanyan_orange_target.png",
+      "max_distance": 0.112
+    },
+    "g418_spade4_thunder_slash": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.2708333333333333,
+        0.8361111111111111
+      ],
+      "template": "ui/stage418/g418_spade4_thunder_slash.png",
+      "max_distance": 0.077
+    },
+    "g418_spade4_thunder_slash_raised": {
+      "region": [
+        0.17864583333333334,
+        0.7444444444444445,
+        0.2708333333333333,
+        0.8231481481481482
+      ],
+      "template": "ui/stage418/g418_spade4_thunder_slash_raised.png",
+      "max_distance": 0.077
+    },
+    "g418_team_reward_keep_left_recover": {
+      "region": [
+        0.25104166666666666,
+        0.6462962962962963,
+        0.3885416666666667,
+        0.7157407407407408
+      ],
+      "template": "ui/stage418/official_df92da04e24772c126f24799.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261204_101121_0b6689",
+        "frame": "stage_418_before_step_10.png"
+      }
+    },
+    "g418_team_reward_middle_draw_two": {
+      "region": [
+        0.4296875,
+        0.6462962962962963,
+        0.5671875,
+        0.7157407407407408
+      ],
+      "template": "ui/stage418/official_9c0896a2683b2fa795395c1f.png",
+      "max_distance": 0.092,
+      "reference_capture": {
+        "run": "20261204_101121_0b6689",
+        "frame": "stage_418_before_step_10.png"
+      }
+    },
+    "g418_yanyan_farmer_dead": {
+      "region": [
+        0.8703125,
+        0.24444444444444444,
+        0.9625,
+        0.5027777777777778
+      ],
+      "template": "ui/stage418/g418_yanyan_farmer_dead.png",
+      "max_distance": 0.115
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage32/s32_rescue_cancel.png",
+      "max_distance": 0.095
+    },
+    "farmer_reward_615": {
+      "region": [
+        0.2598958333333333,
+        0.6518518518518519,
+        0.3807291666666667,
+        0.7074074074074074
+      ],
+      "green_button": 0.23
+    },
+    "farmer_reward_958": {
+      "region": [
+        0.43854166666666666,
+        0.6518518518518519,
+        0.559375,
+        0.7074074074074074
+      ],
+      "green_button": 0.23
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选首槽方块6杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.11979166666666667,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g418_diamond6_slash"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g418_diamond6_slash_step2_0231"
+        ]
+      ]
+    },
+    {
+      "label": "核对最右严颜橙框，确认首杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g418_diamond6_slash_raised",
+        "g418_right_yanyan_orange_target"
+      ]
+    },
+    {
+      "label": "点严颜拒战给的第二槽红桃7无中生有",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.22395833333333334,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g418_heart7_exnihilo"
+      ]
+    },
+    {
+      "label": "确定使用红桃7无中生有",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g418_heart7_exnihilo_raised",
+        "g418_exnihilo_draw_two"
+      ]
+    },
+    {
+      "label": "选择首槽红桃Q过河拆桥",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.11979166666666667,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g418_heart_q_dismantle"
+      ]
+    },
+    {
+      "label": "核对左上界曹操橙框，确认过河拆桥",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g418_heart_q_dismantle_raised",
+        "g418_cao_selected_for_dismantle"
+      ]
+    },
+    {
+      "label": "拆手牌栏唯一方块Q桃，保留红桃K爪黄飞电",
+      "timeout": 18,
+      "settle": 0,
+      "picker_slot": {
+        "area": "hand",
+        "slot": 1,
+        "count": 1
+      },
+      "expect": [
+        "table_picker_timer",
+        "table_picker_first_hand_full"
+      ],
+      "auxiliary": [
+        "g418_dismantle_panel_title",
+        "g418_diamond_q_peach_dismantle_item",
+        "g418_heart_k_zhuahuang_preserved"
+      ]
+    },
+    {
+      "label": "点第二槽黑桃4雷杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.22395833333333334,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g418_spade4_thunder_slash"
+      ]
+    },
+    {
+      "label": "核对仍横置的左上界曹操橙框后打出雷杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g418_spade4_thunder_slash_raised",
+        "g418_cao_selected_for_thunder",
+        "g418_cao_chain_before_thunder"
+      ]
+    },
+    {
+      "skill": "农民队友阵亡奖励",
+      "option": "摸2张牌",
+      "auxiliary": [
+        "g418_farmer_teammate_death_reward",
+        "g418_team_reward_middle_draw_two",
+        "g418_team_reward_keep_left_recover",
+        "g418_yanyan_farmer_dead"
+      ]
+    },
+    {
+      "label": "摸到方块8和9杀后，点首槽红桃A万箭齐发",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.11979166666666667,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g418_heart_a_arrows",
+        "g418_yanyan_farmer_dead"
+      ]
+    },
+    {
+      "label": "确定万箭齐发",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g418_heart_a_arrows_raised",
+        "g418_all_targets_arrows_effect",
+        "g418_yanyan_farmer_dead"
+      ]
+    },
+    {
+      "label": "万箭结算后点首槽方块8杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.11979166666666667,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g418_diamond8_slash",
+        "g418_yanyan_farmer_dead"
+      ]
+    },
+    {
+      "label": "核对左上界曹操橙框并确认方块8杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g418_diamond8_slash_raised",
+        "g418_cao_selected_for_diamond8_slash",
+        "g418_yanyan_farmer_dead"
+      ]
+    },
+    {
+      "label": "点最后的首槽方块9杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.11979166666666667,
+        0.8648148148148148
+      ],
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g418_diamond9_slash",
+        "g418_yanyan_farmer_dead"
+      ]
+    },
+    {
+      "label": "核对左上界曹操橙框并确认方块9杀",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g418_diamond9_slash_raised",
+        "g418_cao_selected_for_diamond9_slash",
+        "g418_yanyan_farmer_dead"
+      ]
+    },
+    {
+      "label": "取消救援濒死的地主界曹操",
+      "timeout": 18,
+      "settle": 0.12,
+      "tap": [
+        0.6765625,
+        0.6601851851851852
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g418_lord_caocao_dying_peach"
+      ],
+      "skip_if": [
+        [
+          "g418_lord_caocao_defeated",
+          "g418_yanyan_farmer_dead"
+        ],
+        [
+          "mvp"
+        ]
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

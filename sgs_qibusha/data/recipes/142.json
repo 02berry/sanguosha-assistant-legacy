@@ -1,0 +1,536 @@
+{
+  "stage": 142,
+  "title": "攻心为上",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1JHXMBREqH/?p=2",
+  "locators": {
+    "g142_01_select_sanyao_discard_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g142_06_drink_diamond9_wine_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      }
+    },
+    "g142_08_diamond6_slash_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      }
+    },
+    "g142_dismantle_raised": {
+      "hand_template": "ui/stage17/s17_dismantle_heart_q_label.png",
+      "hand_state": "auto_raised"
+    },
+    "g142_dismantle_ready": {
+      "hand_template": "ui/stage17/s17_dismantle_heart_q_label.png",
+      "hand_state": "ready"
+    },
+    "g142_meng_dying": {
+      "region": [
+        0.46875,
+        0.11851851851851852,
+        0.49895833333333334,
+        0.20462962962962963
+      ],
+      "template": "ui/stage142/g142_meng_dying.png",
+      "max_distance": 0.105
+    },
+    "g142_meng_dying_phase_prompt": {
+      "region": [
+        0.46875,
+        0.11851851851851852,
+        0.49895833333333334,
+        0.20462962962962963
+      ],
+      "template": "ui/stage142/g142_meng_dying_phase_prompt.png",
+      "max_distance": 0.105
+    },
+    "g142_meng_selected": {
+      "region": [
+        0.4328125,
+        0.10740740740740741,
+        0.440625,
+        0.25555555555555554
+      ],
+      "selected_glow": 0.13
+    },
+    "g142_meng_unselected": {
+      "region": [
+        0.4328125,
+        0.10740740740740741,
+        0.440625,
+        0.25555555555555554
+      ],
+      "unselected_glow": 0.13
+    },
+    "g142_menghuo_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.4791666666666667,
+          0.10740740740740741,
+          0.5208333333333334,
+          0.23703703703703705
+        ]
+      }
+    },
+    "g142_native_menghuo_seat_dying_prompt": {
+      "region": [
+        0.484375,
+        0.11296296296296296,
+        0.5145833333333333,
+        0.1962962962962963
+      ],
+      "template": "ui/stage142/official_048838737e794a5478bd8db5.png",
+      "max_distance": 0.1,
+      "reference_capture": {
+        "run": "20261203_042612_a35740",
+        "frame": "12_decline_menghuo_rescue.png"
+      }
+    },
+    "g142_native_sanyao_target_prompt": {
+      "region": [
+        0.2682291666666667,
+        0.7175925925925926,
+        0.41458333333333336,
+        0.7444444444444445
+      ],
+      "template": "ui/stage142/g142_native_sanyao_target_prompt.png",
+      "max_distance": 0.08
+    },
+    "g142_native_zhiman_short_prompt": {
+      "region": [
+        0.284375,
+        0.7148148148148148,
+        0.33697916666666666,
+        0.7435185185185185
+      ],
+      "template": "ui/stage142/g142_native_zhiman_short_prompt.png",
+      "cyan_text": true,
+      "max_distance": 0.21
+    },
+    "g142_sanyao_enabled": {
+      "region": [
+        0.7760416666666666,
+        0.8546296296296296,
+        0.8359375,
+        0.9083333333333333
+      ],
+      "template": "ui/stage142/g142_sanyao_enabled_native_0026.png",
+      "max_distance": 0.08
+    },
+    "g142_sanyao_enabled_prompt": {
+      "region": [
+        0.7760416666666666,
+        0.8546296296296296,
+        0.8359375,
+        0.9083333333333333
+      ],
+      "template": "ui/stage142/g142_sanyao_enabled_prompt.png",
+      "max_distance": 0.08
+    },
+    "g142_sanyao_prompt": {
+      "region": [
+        0.3645833333333333,
+        0.712037037037037,
+        0.53125,
+        0.7416666666666667
+      ],
+      "template": "ui/stage142/g142_sanyao_prompt.png",
+      "max_distance": 0.14
+    },
+    "g142_sanyao_prompt_native_0231": {
+      "region": [
+        0.2609375,
+        0.7166666666666667,
+        0.5494791666666666,
+        0.7453703703703703
+      ],
+      "template": "ui/stage142/g142_sanyao_prompt_native_0231.png",
+      "max_distance": 0.084
+    },
+    "g142_slash_confirm": {
+      "region": [
+        0.40572916666666664,
+        0.6333333333333333,
+        0.5359375,
+        0.6851851851851852
+      ],
+      "template": "ui/battle_active_confirm.png",
+      "max_distance": 0.045
+    },
+    "g142_slash_disabled_phase_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage142/g142_slash_disabled_phase_prompt.png",
+      "hand_state": "disabled"
+    },
+    "g142_vine_disabled": {
+      "hand_template": "ui/stage37/s37_vine_s2_label.png",
+      "hand_state": "disabled"
+    },
+    "g142_vine_disabled_phase_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage142/g142_vine_disabled_phase_prompt.png",
+      "hand_state": "disabled"
+    },
+    "g142_vine_ready": {
+      "hand_template": "ui/stage37/s37_vine_s2_label.png",
+      "hand_state": "ready"
+    },
+    "g142_vine_slot_in_panel": {
+      "region": [
+        0.42291666666666666,
+        0.22685185185185186,
+        0.46145833333333336,
+        0.2851851851851852
+      ],
+      "template": "ui/stage142/g142_vine_slot_in_panel.png",
+      "max_distance": 0.11
+    },
+    "g142_wine_disabled_phase_prompt": {
+      "video_compatible": true,
+      "hand_template": "ui/stage142/g142_wine_disabled_phase_prompt.png",
+      "hand_state": "disabled"
+    },
+    "g142_zhiman_offer_phase_prompt": {
+      "region": [
+        0.2140625,
+        0.7148148148148148,
+        0.3416666666666667,
+        0.7435185185185185
+      ],
+      "template": "ui/stage142/g142_zhiman_offer_phase_prompt.png",
+      "max_distance": 0.13
+    },
+    "g142_zhiman_panel": {
+      "region": [
+        0.4635416666666667,
+        0.13425925925925927,
+        0.5359375,
+        0.17962962962962964
+      ],
+      "template": "ui/g142_zhiman_panel.png",
+      "max_distance": 0.093
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage142/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_042612_a35740",
+        "frame": "12_decline_menghuo_rescue.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "开启散谣",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.8057291666666667,
+        0.887962962962963
+      ],
+      "expect": [
+        "battle_idle",
+        "g142_sanyao_enabled",
+        "g142_dismantle_ready",
+        "card_slash_diamond_6_ready",
+        "card_wine_diamond_9_ready",
+        "g142_sanyao_enabled_prompt"
+      ]
+    },
+    {
+      "label": "选红桃Q过河拆桥作为散谣弃牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g142_sanyao_prompt",
+        "g142_dismantle_ready"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g142_sanyao_prompt_native_0231",
+          "g142_dismantle_ready"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g142_01_select_sanyao_discard_selected",
+          "g142_meng_unselected",
+          "g142_native_sanyao_target_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g142_01_select_sanyao_discard_selected",
+          "g142_meng_unselected",
+          "g142_sanyao_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g142_01_select_sanyao_discard_selected",
+          "g142_meng_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "只选正上孟获",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.1574074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g142_01_select_sanyao_discard_selected",
+        "g142_meng_unselected",
+        "g142_native_sanyao_target_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g142_01_select_sanyao_discard_selected",
+          "g142_meng_unselected",
+          "g142_sanyao_prompt"
+        ]
+      ],
+      "skip_if": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g142_01_select_sanyao_discard_selected",
+        "g142_meng_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认散谣指定孟获",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g142_01_select_sanyao_discard_selected",
+        "g142_meng_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "g142_dismantle_raised",
+          "g142_meng_selected"
+        ]
+      ]
+    },
+    {
+      "label": "第一次制蛮同意无伤并取装备",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g142_native_zhiman_short_prompt",
+        "g142_slash_disabled_phase_prompt",
+        "g142_wine_disabled_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g142_zhiman_offer_phase_prompt",
+          "g142_slash_disabled_phase_prompt",
+          "g142_wine_disabled_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "g142_zhiman_panel",
+        "g142_vine_slot_in_panel"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "在制蛮装备区取走孟获唯一的黑桃2藤甲",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": [
+        0.46770833333333334,
+        0.34444444444444444
+      ],
+      "expect": [
+        "g142_zhiman_panel",
+        "g142_vine_slot_in_panel"
+      ]
+    },
+    {
+      "label": "手里收到孟获的藤甲后选择方块9酒",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 2,
+        "count": 3,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "card_wine_diamond_9_ready",
+        "g142_vine_ready"
+      ]
+    },
+    {
+      "label": "先确认喝酒",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g142_06_drink_diamond9_wine_selected"
+      ],
+      "expect_any": [
+        [
+          "battle_active_confirm",
+          "card_wine_diamond_9_raised"
+        ]
+      ]
+    },
+    {
+      "label": "选择方块6杀孟获所需手牌",
+      "timeout": 14,
+      "settle": 0.12,
+      "hand_slot": {
+        "slot": 1,
+        "count": 2,
+        "layout": "standard"
+      },
+      "expect": [
+        "battle_idle",
+        "card_slash_diamond_6_ready",
+        "g142_vine_ready"
+      ]
+    },
+    {
+      "label": "确认方块6杀孟获",
+      "timeout": 14,
+      "settle": 0.12,
+      "tap": "g142_slash_confirm",
+      "expect": [
+        "battle_countdown",
+        "g142_slash_confirm",
+        "g142_08_diamond6_slash_selected",
+        "g142_meng_selected"
+      ],
+      "expect_any": [
+        [
+          "g142_slash_confirm",
+          "card_slash_diamond_6_raised",
+          "g142_meng_selected"
+        ]
+      ]
+    },
+    {
+      "label": "必须拒绝第二次制蛮，保留酒杀伤害",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "guide_cancel",
+        "g142_vine_disabled_phase_prompt",
+        "g142_native_zhiman_short_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g142_vine_disabled_phase_prompt",
+          "g142_zhiman_offer_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g142_vine_disabled",
+        "g142_meng_dying"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "出现孟获求桃时取消，若客户端自动推进则等待胜利",
+      "timeout": 14,
+      "settle": 0.12,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g142_vine_disabled_phase_prompt",
+        "g142_meng_dying_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g142_menghuo_seat_dying"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g142_native_menghuo_seat_dying_prompt"
+        ]
+      ]
+    }
+  ],
+  "status": "replay_ready",
+  "compatible_hand": [
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready",
+    "g142_dismantle_raised",
+    "g142_dismantle_ready",
+    "g142_slash_disabled_phase_prompt",
+    "g142_vine_disabled",
+    "g142_vine_disabled_phase_prompt",
+    "g142_vine_ready",
+    "g142_wine_disabled_phase_prompt"
+  ]
+}

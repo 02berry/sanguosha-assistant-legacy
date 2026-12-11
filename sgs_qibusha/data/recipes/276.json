@@ -1,0 +1,1154 @@
+{
+  "stage": 276,
+  "title": "赴汤蹈火",
+  "source": "https://www.bilibili.com/video/BV1SfSDBUEh2/?p=76",
+  "status": "replay_ready",
+  "requires_manual": false,
+  "locators": {
+    "g276_axe_confirm_active": {
+      "region": [
+        0.4078125,
+        0.6324074074074074,
+        0.5104166666666666,
+        0.6851851851851852
+      ],
+      "template": "ui/stage276/g276_axe_confirm_active.png",
+      "max_distance": 0.073
+    },
+    "g276_battle_cancel": {
+      "region": [
+        0.6276041666666666,
+        0.6351851851851852,
+        0.7166666666666667,
+        0.687037037037037
+      ],
+      "template": "ui/stage276/g276_battle_cancel.png",
+      "max_distance": 0.08
+    },
+    "g276_caocao_chain_overlay": {
+      "region": [
+        0.875,
+        0.7972222222222223,
+        0.990625,
+        0.8435185185185186
+      ],
+      "template": "ui/stage276/g276_caocao_chain_overlay.png",
+      "max_distance": 0.085
+    },
+    "g276_caocao_identity": {
+      "region": [
+        0.9026041666666667,
+        0.7083333333333334,
+        0.9703125,
+        0.7787037037037037
+      ],
+      "template": "ui/stage276/g276_caocao_identity.png",
+      "max_distance": 0.098
+    },
+    "g276_caocao_selected": {
+      "region": [
+        0.8661458333333333,
+        0.9740740740740741,
+        0.99375,
+        0.9944444444444445
+      ],
+      "selected_glow": 0.055
+    },
+    "g276_draw_two_prompt": {
+      "region": [
+        0.3859375,
+        0.7185185185185186,
+        0.571875,
+        0.7425925925925926
+      ],
+      "template": "ui/stage276/g276_draw_two_prompt.png",
+      "max_distance": 0.057
+    },
+    "g276_enemy_first_discard_ready": {
+      "region": [
+        0.38645833333333335,
+        0.7574074074074074,
+        0.465625,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_enemy_first_discard_ready.png",
+      "max_distance": 0.057
+    },
+    "g276_enemy_first_discard_selected": {
+      "region": [
+        0.38645833333333335,
+        0.7398148148148148,
+        0.465625,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_enemy_first_discard_selected.png",
+      "max_distance": 0.057
+    },
+    "g276_enemy_second_discard_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7574074074074074,
+        0.3614583333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_enemy_second_discard_ready.png",
+      "max_distance": 0.057
+    },
+    "g276_enemy_second_discard_selected": {
+      "region": [
+        0.28229166666666666,
+        0.7398148148148148,
+        0.3614583333333333,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_enemy_second_discard_selected.png",
+      "max_distance": 0.057
+    },
+    "g276_enemy_third_discard_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.15364583333333334,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_enemy_third_discard_ready.png",
+      "max_distance": 0.057
+    },
+    "g276_enemy_third_discard_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7398148148148148,
+        0.15364583333333334,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_enemy_third_discard_selected.png",
+      "max_distance": 0.057
+    },
+    "g276_fire1_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7574074074074074,
+        0.3614583333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_fire1_ready.png",
+      "max_distance": 0.057
+    },
+    "g276_fire1_selected": {
+      "region": [
+        0.28229166666666666,
+        0.7398148148148148,
+        0.3614583333333333,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_fire1_selected.png",
+      "max_distance": 0.057
+    },
+    "g276_fire1_selected_self": {
+      "region": [
+        0.28229166666666666,
+        0.7398148148148148,
+        0.3614583333333333,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_fire1_selected_self.png",
+      "max_distance": 0.057
+    },
+    "g276_fire2_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.25729166666666664,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_fire2_ready.png",
+      "max_distance": 0.057
+    },
+    "g276_fire2_selected": {
+      "region": [
+        0.17864583333333334,
+        0.7398148148148148,
+        0.25729166666666664,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_fire2_selected.png",
+      "max_distance": 0.057
+    },
+    "g276_fire3_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.25729166666666664,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_fire3_ready.png",
+      "max_distance": 0.057
+    },
+    "g276_fire3_selected": {
+      "region": [
+        0.17864583333333334,
+        0.7398148148148148,
+        0.25729166666666664,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_fire3_selected.png",
+      "max_distance": 0.057
+    },
+    "g276_fire3_selected_self": {
+      "region": [
+        0.17864583333333334,
+        0.7398148148148148,
+        0.25729166666666664,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_fire3_selected_self.png",
+      "max_distance": 0.057
+    },
+    "g276_fire4_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.25729166666666664,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_fire4_ready.png",
+      "max_distance": 0.057
+    },
+    "g276_fire4_selected": {
+      "region": [
+        0.17864583333333334,
+        0.7398148148148148,
+        0.25729166666666664,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_fire4_selected.png",
+      "max_distance": 0.057
+    },
+    "g276_fire5_ready": {
+      "region": [
+        0.07447916666666667,
+        0.7574074074074074,
+        0.15364583333333334,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_fire5_ready.png",
+      "max_distance": 0.057
+    },
+    "g276_fire5_selected": {
+      "region": [
+        0.07447916666666667,
+        0.7398148148148148,
+        0.15364583333333334,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_fire5_selected.png",
+      "max_distance": 0.057
+    },
+    "g276_fire_attack_target_prompt": {
+      "region": [
+        0.22604166666666667,
+        0.7185185185185186,
+        0.7052083333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage276/g276_fire_attack_target_prompt.png",
+      "max_distance": 0.055
+    },
+    "g276_first_discard_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7574074074074074,
+        0.3614583333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_first_discard_ready.png",
+      "max_distance": 0.057
+    },
+    "g276_first_discard_selected": {
+      "region": [
+        0.28229166666666666,
+        0.7398148148148148,
+        0.3614583333333333,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_first_discard_selected.png",
+      "max_distance": 0.057
+    },
+    "g276_first_draw_ready": {
+      "region": [
+        0.38645833333333335,
+        0.7574074074074074,
+        0.465625,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_first_draw_ready.png",
+      "max_distance": 0.057
+    },
+    "g276_first_draw_selected": {
+      "region": [
+        0.38645833333333335,
+        0.7398148148148148,
+        0.465625,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_first_draw_selected.png",
+      "max_distance": 0.057
+    },
+    "g276_first_show_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7574074074074074,
+        0.3614583333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_first_show_ready.png",
+      "max_distance": 0.057
+    },
+    "g276_first_show_selected": {
+      "region": [
+        0.28229166666666666,
+        0.7398148148148148,
+        0.3614583333333333,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_first_show_selected.png",
+      "max_distance": 0.057
+    },
+    "g276_iron_chain_prompt": {
+      "region": [
+        0.36666666666666664,
+        0.7185185185185186,
+        0.7020833333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage276/g276_iron_chain_prompt.png",
+      "max_distance": 0.055
+    },
+    "g276_iron_chain_prompt_live0614g": {
+      "region": [
+        0.28020833333333334,
+        0.7148148148148148,
+        0.7348958333333333,
+        0.7462962962962963
+      ],
+      "template": "ui/stage276/g276_iron_chain_prompt_live0614g.png",
+      "max_distance": 0.084
+    },
+    "g276_jianxiong_offer": {
+      "region": [
+        0.4192708333333333,
+        0.7185185185185186,
+        0.5776041666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage276/g276_jianxiong_offer.png",
+      "max_distance": 0.06
+    },
+    "g276_jushou_chain_overlay": {
+      "region": [
+        0.4354166666666667,
+        0.14629629629629629,
+        0.5661458333333333,
+        0.19537037037037036
+      ],
+      "template": "ui/stage276/g276_jushou_chain_overlay.png",
+      "max_distance": 0.09
+    },
+    "g276_jushou_dead": {
+      "region": [
+        0.46770833333333334,
+        0.10185185185185185,
+        0.5411458333333333,
+        0.28888888888888886
+      ],
+      "template": "ui/stage276/g276_jushou_dead.png",
+      "max_distance": 0.082
+    },
+    "g276_jushou_dying": {
+      "region": [
+        0.334375,
+        0.7185185185185186,
+        0.6348958333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage276/g276_jushou_dying.png",
+      "max_distance": 0.052
+    },
+    "g276_jushou_identity": {
+      "region": [
+        0.4401041666666667,
+        0.07777777777777778,
+        0.45625,
+        0.14629629629629629
+      ],
+      "template": "ui/stage276/g276_jushou_identity.png",
+      "max_distance": 0.1
+    },
+    "g276_jushou_jink_fire_discard": {
+      "region": [
+        0.30520833333333336,
+        0.7185185185185186,
+        0.6510416666666666,
+        0.7425925925925926
+      ],
+      "template": "ui/stage276/g276_jushou_jink_fire_discard.png",
+      "max_distance": 0.06
+    },
+    "g276_jushou_selected": {
+      "region": [
+        0.4328125,
+        0.12777777777777777,
+        0.44427083333333334,
+        0.32037037037037036
+      ],
+      "selected_glow": 0.035
+    },
+    "g276_keep_diamond6_slash": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.25729166666666664,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_keep_diamond6_slash.png",
+      "max_distance": 0.057
+    },
+    "g276_post_h7_diamond2_jink": {
+      "region": [
+        0.490625,
+        0.7574074074074074,
+        0.5692708333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_post_h7_diamond2_jink.png",
+      "max_distance": 0.057
+    },
+    "g276_ready_diamond5_axe": {
+      "region": [
+        0.38645833333333335,
+        0.7574074074074074,
+        0.465625,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_ready_diamond5_axe.png",
+      "max_distance": 0.057
+    },
+    "g276_second_discard_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.25729166666666664,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_second_discard_ready.png",
+      "max_distance": 0.057
+    },
+    "g276_second_discard_selected": {
+      "region": [
+        0.17864583333333334,
+        0.7398148148148148,
+        0.25729166666666664,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_second_discard_selected.png",
+      "max_distance": 0.057
+    },
+    "g276_second_draw_ready": {
+      "region": [
+        0.28229166666666666,
+        0.7574074074074074,
+        0.3614583333333333,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_second_draw_ready.png",
+      "max_distance": 0.057
+    },
+    "g276_second_draw_selected": {
+      "region": [
+        0.28229166666666666,
+        0.7398148148148148,
+        0.3614583333333333,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_second_draw_selected.png",
+      "max_distance": 0.057
+    },
+    "g276_second_self_keeps_heart10": {
+      "region": [
+        0.278125,
+        0.7555555555555555,
+        0.3072916666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage276/g276_second_self_keeps_heart10.png",
+      "max_distance": 0.043
+    },
+    "g276_second_show_ready": {
+      "region": [
+        0.17864583333333334,
+        0.7574074074074074,
+        0.25729166666666664,
+        0.8148148148148148
+      ],
+      "template": "ui/stage276/g276_second_show_ready.png",
+      "max_distance": 0.057
+    },
+    "g276_second_show_selected": {
+      "region": [
+        0.17864583333333334,
+        0.7398148148148148,
+        0.25729166666666664,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_second_show_selected.png",
+      "max_distance": 0.057
+    },
+    "g276_self_shows_slash_fire_discard": {
+      "region": [
+        0.3078125,
+        0.7185185185185186,
+        0.6755208333333333,
+        0.7425925925925926
+      ],
+      "template": "ui/stage276/g276_self_shows_slash_fire_discard.png",
+      "max_distance": 0.055
+    },
+    "g276_show_your_card_for_fire": {
+      "region": [
+        0.2640625,
+        0.7185185185185186,
+        0.7385416666666667,
+        0.7425925925925926
+      ],
+      "template": "ui/stage276/g276_show_your_card_for_fire.png",
+      "max_distance": 0.058
+    },
+    "g276_spade_j_chain": {
+      "region": [
+        0.46875,
+        0.7648148148148148,
+        0.55625,
+        0.8277777777777777
+      ],
+      "template": "ui/stage276/g276_spade_j_chain_native_0026.png",
+      "max_distance": 0.084
+    },
+    "g276_spade_j_chain_selected": {
+      "region": [
+        0.490625,
+        0.7398148148148148,
+        0.5692708333333333,
+        0.7972222222222223
+      ],
+      "template": "ui/stage276/g276_spade_j_chain_selected.png",
+      "max_distance": 0.057
+    },
+    "g276_spade_j_chain_selected_live0614g": {
+      "region": [
+        0.46822916666666664,
+        0.7425925925925926,
+        0.5671875,
+        0.8407407407407408
+      ],
+      "template": "ui/stage276/g276_spade_j_chain_selected_live0614g.png",
+      "max_distance": 0.084
+    }
+  },
+  "compatible_hand": [
+    "card_ancient_blade_spade_a_raised",
+    "card_ancient_blade_spade_a_ready",
+    "card_archers_heart_a_raised",
+    "card_archers_heart_a_ready",
+    "card_borrow_club_q_raised",
+    "card_borrow_club_q_ready",
+    "card_chain_spade_j_raised",
+    "card_chain_spade_j_ready",
+    "card_duel_club_a_raised",
+    "card_duel_club_a_ready",
+    "card_duel_diamond_a_raised",
+    "card_duel_diamond_a_ready",
+    "card_slash_club_2_disabled",
+    "card_slash_club_2_raised",
+    "card_slash_club_2_ready",
+    "card_slash_club_3_raised",
+    "card_slash_club_3_ready",
+    "card_slash_diamond_6_raised",
+    "card_slash_diamond_6_ready",
+    "card_slash_fire_heart_4_raised",
+    "card_slash_fire_heart_4_ready",
+    "card_slash_thunder_spade_4_raised",
+    "card_slash_thunder_spade_4_ready",
+    "card_wine_diamond_9_raised",
+    "card_wine_diamond_9_ready"
+  ],
+  "actions": [
+    {
+      "label": "选黑桃J铁索连环",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_spade_j_chain",
+      "expect": [
+        "g276_spade_j_chain",
+        "battle_idle",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "铁索第一目标指定正上沮授",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.5,
+        0.16111111111111112
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g276_spade_j_chain_selected",
+        "g276_iron_chain_prompt",
+        "g276_jushou_identity"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g276_spade_j_chain_selected_live0614g",
+          "g276_iron_chain_prompt_live0614g",
+          "g276_jushou_identity"
+        ]
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g276_spade_j_chain_selected",
+        "g276_iron_chain_prompt",
+        "g276_jushou_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "铁索第二目标指定右下界曹操",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.9322916666666666,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_spade_j_chain_selected",
+        "g276_iron_chain_prompt",
+        "g276_jushou_selected",
+        "g276_caocao_identity"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g276_spade_j_chain_selected",
+        "g276_iron_chain_prompt",
+        "g276_jushou_selected",
+        "g276_caocao_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确定铁索连环，沮授和界曹操都横置",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_spade_j_chain_selected",
+        "g276_iron_chain_prompt",
+        "g276_jushou_selected",
+        "g276_caocao_selected"
+      ]
+    },
+    {
+      "label": "选择方块Q火攻",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_fire1_ready",
+      "expect": [
+        "g276_fire1_ready",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g276_caocao_chain_overlay",
+        "g276_jushou_chain_overlay"
+      ]
+    },
+    {
+      "label": "将自动预选改为右下界曹操",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.9322916666666666,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_fire1_selected",
+        "g276_fire_attack_target_prompt",
+        "g276_jushou_selected",
+        "g276_caocao_identity"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g276_fire1_selected_self",
+        "g276_fire_attack_target_prompt",
+        "g276_caocao_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认首次对自己火攻，目标为右下界曹操",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_fire1_selected_self",
+        "g276_fire_attack_target_prompt",
+        "g276_caocao_selected"
+      ]
+    },
+    {
+      "label": "选择展示红桃10杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_first_show_ready",
+      "expect": [
+        "g276_first_show_ready",
+        "battle_disabled_confirm",
+        "g276_show_your_card_for_fire"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g276_show_your_card_for_fire",
+        "g276_first_show_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认展示红桃10杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_first_show_selected",
+        "g276_show_your_card_for_fire"
+      ]
+    },
+    {
+      "label": "选择弃同色红桃10杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_first_discard_ready",
+      "expect": [
+        "g276_first_discard_ready",
+        "battle_disabled_confirm",
+        "g276_self_shows_slash_fire_discard"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g276_self_shows_slash_fire_discard",
+        "g276_first_discard_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃同色红桃10杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_first_discard_selected",
+        "g276_self_shows_slash_fire_discard"
+      ]
+    },
+    {
+      "label": "启动奸雄取回方块Q火攻和红桃7无中生有",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_jianxiong_offer"
+      ]
+    },
+    {
+      "label": "选择红桃7无中生有",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_first_draw_ready",
+      "expect": [
+        "g276_first_draw_ready",
+        "battle_idle",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "确认红桃7无中生有并摸两张牌",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_first_draw_selected",
+        "g276_draw_two_prompt"
+      ]
+    },
+    {
+      "label": "选择红桃3火攻",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_fire2_ready",
+      "expect": [
+        "g276_fire2_ready",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g276_post_h7_diamond2_jink"
+      ]
+    },
+    {
+      "label": "确认本轮对沮授火攻，目标为正上沮授",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_fire2_selected",
+        "g276_fire_attack_target_prompt",
+        "g276_jushou_selected"
+      ]
+    },
+    {
+      "label": "选择弃方块2闪",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_enemy_first_discard_ready",
+      "expect": [
+        "g276_enemy_first_discard_ready",
+        "battle_disabled_confirm",
+        "g276_jushou_jink_fire_discard"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g276_jushou_jink_fire_discard",
+        "g276_enemy_first_discard_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃方块2闪",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_enemy_first_discard_selected",
+        "g276_jushou_jink_fire_discard"
+      ]
+    },
+    {
+      "label": "选择方块Q火攻",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_fire3_ready",
+      "expect": [
+        "g276_fire3_ready",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g276_second_self_keeps_heart10"
+      ]
+    },
+    {
+      "label": "将自动预选改为右下界曹操",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.9322916666666666,
+        0.8564814814814815
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_fire3_selected",
+        "g276_fire_attack_target_prompt",
+        "g276_jushou_selected",
+        "g276_caocao_identity"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g276_fire3_selected_self",
+        "g276_fire_attack_target_prompt",
+        "g276_caocao_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认第二次对自己火攻，目标为右下界曹操",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_fire3_selected_self",
+        "g276_fire_attack_target_prompt",
+        "g276_caocao_selected"
+      ]
+    },
+    {
+      "label": "选择再展示红桃10杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_second_show_ready",
+      "expect": [
+        "g276_second_show_ready",
+        "battle_disabled_confirm",
+        "g276_show_your_card_for_fire"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g276_show_your_card_for_fire",
+        "g276_second_show_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认再展示红桃10杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_second_show_selected",
+        "g276_show_your_card_for_fire"
+      ]
+    },
+    {
+      "label": "选择再弃红桃10杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_second_discard_ready",
+      "expect": [
+        "g276_second_discard_ready",
+        "battle_disabled_confirm",
+        "g276_self_shows_slash_fire_discard"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g276_self_shows_slash_fire_discard",
+        "g276_second_discard_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认再弃红桃10杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_second_discard_selected",
+        "g276_self_shows_slash_fire_discard"
+      ]
+    },
+    {
+      "label": "启动奸雄取回方块Q火攻和红桃8无中生有",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_jianxiong_offer"
+      ]
+    },
+    {
+      "label": "选择红桃8无中生有",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_second_draw_ready",
+      "expect": [
+        "g276_second_draw_ready",
+        "battle_idle",
+        "battle_disabled_confirm"
+      ]
+    },
+    {
+      "label": "确认红桃8无中生有并摸两张牌",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_second_draw_selected",
+        "g276_draw_two_prompt"
+      ]
+    },
+    {
+      "label": "选择方块Q火攻",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_fire4_ready",
+      "expect": [
+        "g276_fire4_ready",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g276_ready_diamond5_axe"
+      ]
+    },
+    {
+      "label": "确认再对沮授火攻，目标为正上沮授",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_fire4_selected",
+        "g276_fire_attack_target_prompt",
+        "g276_jushou_selected"
+      ]
+    },
+    {
+      "label": "选择弃方块5贯石斧并保留方块6杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_enemy_second_discard_ready",
+      "expect": [
+        "g276_enemy_second_discard_ready",
+        "battle_disabled_confirm",
+        "g276_jushou_jink_fire_discard"
+      ],
+      "skip_if": [
+        "g276_axe_confirm_active",
+        "g276_jushou_jink_fire_discard",
+        "g276_enemy_second_discard_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃方块5贯石斧并保留方块6杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_axe_confirm_active",
+      "expect": [
+        "g276_axe_confirm_active",
+        "g276_enemy_second_discard_selected",
+        "g276_jushou_jink_fire_discard"
+      ]
+    },
+    {
+      "label": "选择红桃2火攻",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_fire5_ready",
+      "expect": [
+        "g276_fire5_ready",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g276_keep_diamond6_slash"
+      ]
+    },
+    {
+      "label": "确认向沮授打出最后一张火攻，目标为正上沮授",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_fire5_selected",
+        "g276_fire_attack_target_prompt",
+        "g276_jushou_selected"
+      ]
+    },
+    {
+      "label": "选择弃方块6杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_enemy_third_discard_ready",
+      "expect": [
+        "g276_enemy_third_discard_ready",
+        "battle_disabled_confirm",
+        "g276_jushou_jink_fire_discard"
+      ],
+      "skip_if": [
+        "battle_active_confirm",
+        "g276_jushou_jink_fire_discard",
+        "g276_enemy_third_discard_selected"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认弃方块6杀",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": [
+        0.4708333333333333,
+        0.6592592592592592
+      ],
+      "expect": [
+        "battle_active_confirm",
+        "g276_enemy_third_discard_selected",
+        "g276_jushou_jink_fire_discard"
+      ]
+    },
+    {
+      "label": "取消沮授求桃",
+      "timeout": 20,
+      "settle": 0.12,
+      "tap": "g276_battle_cancel",
+      "expect": [
+        "g276_battle_cancel",
+        "battle_disabled_confirm",
+        "g276_jushou_dying"
+      ],
+      "skip_if": [
+        "g276_jushou_dead"
+      ],
+      "prefer_skip": true
+    }
+  ]
+}

@@ -1,0 +1,765 @@
+{
+  "stage": 172,
+  "title": "驻守新城",
+  "requires_manual": false,
+  "source": "https://www.bilibili.com/video/BV1YUX5BhEDs/?p=2",
+  "locators": {
+    "g172_barbarian_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 3,
+        "count": 5
+      }
+    },
+    "g172_barbarian_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 3,
+        "count": 5
+      }
+    },
+    "g172_diamond_k_hualiu": {
+      "region": [
+        0.17395833333333333,
+        0.762962962962963,
+        0.259375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage172/g172_diamond_k_hualiu.png",
+      "max_distance": 0.072
+    },
+    "g172_diamond_k_hualiu_phase_prompt": {
+      "region": [
+        0.17395833333333333,
+        0.762962962962963,
+        0.259375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage172/g172_diamond_k_hualiu_phase_prompt.png",
+      "max_distance": 0.072
+    },
+    "g172_fire_discard_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g172_fire_discard_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 1,
+        "count": 1
+      }
+    },
+    "g172_fire_discard_prompt": {
+      "region": [
+        0.3140625,
+        0.7111111111111111,
+        0.6875,
+        0.7398148148148148
+      ],
+      "template": "ui/stage172/g172_fire_discard_prompt.png",
+      "max_distance": 0.085
+    },
+    "g172_fire_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g172_fire_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 2
+      }
+    },
+    "g172_fourth_slot_heart2_before_junxing_native_phase_prompt": {
+      "region": [
+        0.3703125,
+        0.7657407407407407,
+        0.3890625,
+        0.8175925925925925
+      ],
+      "template": "ui/stage172/g172_fourth_slot_heart2_before_junxing_native_phase_prompt.png",
+      "max_distance": 0.095
+    },
+    "g172_fourth_slot_heart2_before_junxing_video_phase_prompt": {
+      "region": [
+        0.3703125,
+        0.7657407407407407,
+        0.3890625,
+        0.8175925925925925
+      ],
+      "template": "ui/stage172/g172_fourth_slot_heart2_before_junxing_video_phase_prompt.png",
+      "max_distance": 0.095
+    },
+    "g172_heart_seven_draw_ready_phase_prompt": {
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.1609375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage172/official_25077bb5f39460912d32df58.png",
+      "max_distance": 0.066,
+      "reference_capture": {
+        "run": "20261203_100734_6b6695",
+        "frame": "fire_discard_pick.png"
+      }
+    },
+    "g172_heart_two_fire": {
+      "region": [
+        0.17395833333333333,
+        0.762962962962963,
+        0.259375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage172/g172_heart_two_fire.png",
+      "max_distance": 0.067
+    },
+    "g172_heart_two_fire_phase_prompt": {
+      "region": [
+        0.17395833333333333,
+        0.762962962962963,
+        0.259375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage172/g172_heart_two_fire_phase_prompt.png",
+      "max_distance": 0.067
+    },
+    "g172_junxing_button": {
+      "region": [
+        0.7604166666666666,
+        0.8277777777777777,
+        0.8526041666666667,
+        0.8962962962962963
+      ],
+      "template": "ui/stage172/g172_junxing_button.png",
+      "max_distance": 0.105
+    },
+    "g172_junxing_button_selected": {
+      "region": [
+        0.7604166666666666,
+        0.825925925925926,
+        0.8526041666666667,
+        0.9009259259259259
+      ],
+      "template": "ui/stage172/g172_junxing_button_selected.png",
+      "max_distance": 0.101
+    },
+    "g172_junxing_hualiu_pick_slot_available": {
+      "hand_slot_ready": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g172_junxing_hualiu_pick_slot_selected": {
+      "hand_slot_selected": {
+        "slot": 2,
+        "count": 4
+      }
+    },
+    "g172_junxing_prompt": {
+      "region": [
+        0.2526041666666667,
+        0.7157407407407408,
+        0.6244791666666667,
+        0.737037037037037
+      ],
+      "template": "ui/stage172/g172_junxing_prompt.png",
+      "max_distance": 0.107
+    },
+    "g172_junxing_prompt_step2_0231": {
+      "region": [
+        0.22760416666666666,
+        0.7166666666666667,
+        0.5135416666666667,
+        0.7453703703703703
+      ],
+      "template": "ui/stage172/g172_junxing_prompt_step2_0231.png",
+      "max_distance": 0.084
+    },
+    "g172_man_chong_selected": {
+      "region": [
+        0.8833333333333333,
+        0.9768518518518519,
+        0.9802083333333333,
+        0.9972222222222222
+      ],
+      "selected_glow": 0.045
+    },
+    "g172_man_chong_unselected": {
+      "region": [
+        0.8833333333333333,
+        0.9768518518518519,
+        0.9802083333333333,
+        0.9972222222222222
+      ],
+      "unselected_glow": 0.045
+    },
+    "g172_mvp_win": {
+      "region": [
+        0.56875,
+        0.21574074074074073,
+        0.8927083333333333,
+        0.36944444444444446
+      ],
+      "template": "ui/stage172/g172_mvp_win.png",
+      "max_distance": 0.107
+    },
+    "g172_spade_k_barbarian_phase_prompt": {
+      "region": [
+        0.27239583333333334,
+        0.762962962962963,
+        0.3572916666666667,
+        0.8231481481481482
+      ],
+      "template": "ui/stage172/g172_spade_k_barbarian_phase_prompt.png",
+      "max_distance": 0.066
+    },
+    "g172_spade_seven_slash_phase_prompt": {
+      "region": [
+        0.07604166666666666,
+        0.762962962962963,
+        0.1609375,
+        0.8231481481481482
+      ],
+      "template": "ui/stage172/g172_spade_seven_slash_phase_prompt.png",
+      "max_distance": 0.066
+    },
+    "g172_sun_quan_dying_phase_prompt": {
+      "region": [
+        0.3375,
+        0.7111111111111111,
+        0.6671875,
+        0.7398148148148148
+      ],
+      "template": "ui/stage172/g172_sun_quan_dying_phase_prompt.png",
+      "max_distance": 0.087
+    },
+    "g172_sun_quan_heart_two_jink_phase_prompt": {
+      "region": [
+        0.503125,
+        0.4009259259259259,
+        0.5630208333333333,
+        0.4842592592592593
+      ],
+      "template": "ui/stage172/official_259d020334a641106f363a1b.png",
+      "max_distance": 0.09,
+      "reference_capture": {
+        "run": "20261203_100734_6b6695",
+        "frame": "fire_discard_confirm.png"
+      }
+    },
+    "g172_sun_quan_hearts_three_peach": {
+      "region": [
+        0.503125,
+        0.4009259259259259,
+        0.5630208333333333,
+        0.4842592592592593
+      ],
+      "template": "ui/stage172/g172_sun_quan_hearts_three_peach.png",
+      "max_distance": 0.096
+    },
+    "g172_sun_quan_hearts_three_peach_phase_prompt": {
+      "region": [
+        0.503125,
+        0.4009259259259259,
+        0.5630208333333333,
+        0.4842592592592593
+      ],
+      "template": "ui/stage172/g172_sun_quan_hearts_three_peach_phase_prompt.png",
+      "max_distance": 0.096
+    },
+    "g172_sun_quan_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.6083333333333333,
+          0.11018518518518519,
+          0.6598958333333333,
+          0.23148148148148148
+        ]
+      }
+    },
+    "g172_sun_quan_selected": {
+      "region": [
+        0.5885416666666666,
+        0.33425925925925926,
+        0.7005208333333334,
+        0.362962962962963
+      ],
+      "selected_glow": 0.09
+    },
+    "g172_sun_quan_unselected": {
+      "region": [
+        0.5885416666666666,
+        0.33425925925925926,
+        0.7005208333333334,
+        0.362962962962963
+      ],
+      "unselected_glow": 0.09
+    },
+    "g172_zhou_tai_discarded_diamond_q_peach_phase_prompt": {
+      "region": [
+        0.503125,
+        0.4009259259259259,
+        0.5630208333333333,
+        0.4842592592592593
+      ],
+      "template": "ui/stage172/g172_zhou_tai_discarded_diamond_q_peach_phase_prompt.png",
+      "max_distance": 0.088
+    },
+    "g172_zhou_tai_dying_phase_prompt": {
+      "region": [
+        0.32395833333333335,
+        0.7111111111111111,
+        0.6802083333333333,
+        0.7398148148148148
+      ],
+      "template": "ui/stage172/g172_zhou_tai_dying_phase_prompt.png",
+      "max_distance": 0.085
+    },
+    "g172_zhou_tai_seat_dying": {
+      "dying_response": {
+        "seat_roi": [
+          0.3104166666666667,
+          0.11018518518518519,
+          0.36302083333333335,
+          0.23148148148148148
+        ]
+      }
+    },
+    "g172_zhou_tai_selected": {
+      "region": [
+        0.296875,
+        0.33611111111111114,
+        0.4192708333333333,
+        0.362962962962963
+      ],
+      "selected_glow": 0.09
+    },
+    "g172_zhou_tai_unselected": {
+      "region": [
+        0.296875,
+        0.33611111111111114,
+        0.4192708333333333,
+        0.362962962962963
+      ],
+      "unselected_glow": 0.09
+    },
+    "guide_cancel": {
+      "region": [
+        0.6338541666666667,
+        0.6314814814814815,
+        0.7197916666666667,
+        0.6898148148148148
+      ],
+      "template": "ui/stage172/official_55f7b1a5b74aaedb2276a81e.png",
+      "max_distance": 0.095,
+      "reference_capture": {
+        "run": "20261203_100734_6b6695",
+        "frame": "sun_quan_dying_decline.png"
+      }
+    }
+  },
+  "actions": [
+    {
+      "label": "选择第3格黑桃K南蛮入侵",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.30520833333333336,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g172_barbarian_pick_slot_available",
+        "g172_spade_k_barbarian_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g172_spade_k_barbarian_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g172_barbarian_pick_slot_selected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认使用南蛮入侵，等待孙权与界周泰结算",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g172_barbarian_pick_slot_selected"
+      ]
+    },
+    {
+      "label": "点击右下峻刑按钮",
+      "timeout": 14,
+      "settle": 0,
+      "unless": [
+        "g172_spade_k_barbarian_phase_prompt"
+      ],
+      "tap": "g172_junxing_button",
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g172_junxing_button",
+        "g172_diamond_k_hualiu",
+        "g172_fourth_slot_heart2_before_junxing_native_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g172_junxing_button",
+          "g172_diamond_k_hualiu",
+          "g172_fourth_slot_heart2_before_junxing_video_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_disabled_confirm",
+          "g172_junxing_hualiu_pick_slot_available",
+          "g172_junxing_prompt",
+          "g172_junxing_button_selected",
+          "g172_diamond_k_hualiu_phase_prompt"
+        ],
+        [
+          "battle_disabled_confirm",
+          "g172_junxing_hualiu_pick_slot_available",
+          "g172_junxing_prompt_step2_0231",
+          "g172_junxing_button_selected",
+          "g172_diamond_k_hualiu_phase_prompt"
+        ],
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g172_junxing_hualiu_pick_slot_selected",
+          "g172_zhou_tai_unselected",
+          "g172_sun_quan_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g172_junxing_hualiu_pick_slot_selected",
+          "g172_zhou_tai_selected",
+          "g172_sun_quan_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择第2格方块K骅骝作为弃置材料",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_disabled_confirm",
+        "g172_junxing_hualiu_pick_slot_available",
+        "g172_junxing_prompt",
+        "g172_junxing_button_selected",
+        "g172_diamond_k_hualiu_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g172_junxing_hualiu_pick_slot_available",
+          "g172_junxing_prompt_step2_0231",
+          "g172_junxing_button_selected",
+          "g172_diamond_k_hualiu_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g172_junxing_hualiu_pick_slot_selected",
+          "g172_zhou_tai_unselected",
+          "g172_sun_quan_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g172_junxing_hualiu_pick_slot_selected",
+          "g172_zhou_tai_selected",
+          "g172_sun_quan_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选左上界周泰，保留右上孙权未选",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.334375,
+        0.1824074074074074
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g172_junxing_hualiu_pick_slot_selected",
+        "g172_zhou_tai_unselected",
+        "g172_sun_quan_unselected"
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g172_junxing_hualiu_pick_slot_selected",
+          "g172_zhou_tai_selected",
+          "g172_sun_quan_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认峻刑弃骅骝并作用于界周泰",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g172_junxing_hualiu_pick_slot_selected",
+        "g172_zhou_tai_selected",
+        "g172_sun_quan_unselected"
+      ]
+    },
+    {
+      "label": "将首槽黑桃7杀拖到左上界周泰",
+      "timeout": 14,
+      "settle": 0.12,
+      "swipe": {
+        "start": [
+          0.10885416666666667,
+          0.875
+        ],
+        "end": [
+          0.334375,
+          0.1824074074074074
+        ],
+        "milliseconds": 375
+      },
+      "expect": [
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g172_spade_seven_slash_phase_prompt",
+        "g172_zhou_tai_discarded_diamond_q_peach_phase_prompt"
+      ]
+    },
+    {
+      "label": "界周泰求桃时取消，待孙权救起",
+      "timeout": 14,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g172_zhou_tai_seat_dying"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g172_zhou_tai_dying_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "battle_idle",
+        "g172_sun_quan_hearts_three_peach",
+        "g172_heart_two_fire"
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选择红桃2火攻",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.20729166666666668,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "g172_fire_pick_slot_available",
+        "battle_idle",
+        "battle_disabled_confirm",
+        "g172_sun_quan_hearts_three_peach_phase_prompt",
+        "g172_heart_two_fire_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_idle",
+          "battle_disabled_confirm",
+          "g172_sun_quan_hearts_three_peach_phase_prompt",
+          "g172_heart_two_fire_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g172_fire_pick_slot_selected",
+          "g172_sun_quan_unselected",
+          "g172_man_chong_unselected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g172_fire_pick_slot_selected",
+          "g172_sun_quan_unselected",
+          "g172_man_chong_selected"
+        ],
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g172_fire_pick_slot_selected",
+          "g172_sun_quan_selected",
+          "g172_man_chong_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "选中右上孙权作为火攻目标",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.6390625,
+        0.1638888888888889
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g172_fire_pick_slot_selected",
+        "g172_sun_quan_unselected",
+        "g172_man_chong_unselected"
+      ],
+      "expect_any": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "guide_cancel",
+          "g172_fire_pick_slot_selected",
+          "g172_sun_quan_unselected",
+          "g172_man_chong_selected"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g172_fire_pick_slot_selected",
+          "g172_sun_quan_selected",
+          "g172_man_chong_unselected"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认对右上已选的孙权火攻",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g172_fire_pick_slot_selected",
+        "g172_sun_quan_selected",
+        "g172_man_chong_unselected"
+      ]
+    },
+    {
+      "label": "选择红桃7无中生有作同花色弃牌",
+      "timeout": 14,
+      "settle": 0,
+      "tap": [
+        0.10885416666666667,
+        0.875
+      ],
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "g172_fire_discard_pick_slot_available",
+        "g172_fire_discard_prompt",
+        "g172_heart_seven_draw_ready_phase_prompt"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "g172_fire_discard_prompt",
+          "g172_heart_seven_draw_ready_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        [
+          "battle_countdown",
+          "battle_active_confirm",
+          "g172_fire_discard_pick_slot_selected",
+          "g172_fire_discard_prompt",
+          "g172_sun_quan_heart_two_jink_phase_prompt"
+        ]
+      ],
+      "prefer_skip": true
+    },
+    {
+      "label": "确认无中生有作为火攻弃置牌",
+      "timeout": 14,
+      "settle": 0,
+      "control": "battle_active_confirm",
+      "expect": [
+        "battle_countdown",
+        "battle_active_confirm",
+        "g172_fire_discard_pick_slot_selected",
+        "g172_fire_discard_prompt",
+        "g172_sun_quan_heart_two_jink_phase_prompt"
+      ]
+    },
+    {
+      "label": "孙权求桃时取消并等待通关",
+      "timeout": 14,
+      "settle": 0,
+      "control": "guide_cancel",
+      "expect": [
+        "battle_countdown",
+        "battle_disabled_confirm",
+        "guide_cancel",
+        "g172_sun_quan_seat_dying"
+      ],
+      "expect_any": [
+        [
+          "battle_disabled_confirm",
+          "guide_cancel",
+          "g172_sun_quan_dying_phase_prompt"
+        ]
+      ],
+      "skip_if": [
+        "g172_mvp_win"
+      ],
+      "prefer_skip": true
+    }
+  ],
+  "compatible_hand": [],
+  "status": "replay_ready"
+}

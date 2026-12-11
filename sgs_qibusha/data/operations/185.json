@@ -1,0 +1,228 @@
+{
+  "stage": 185,
+  "source": "https://www.bilibili.com/video/BV1vTXDBNEUe/?p=5",
+  "stage_name": "规劝直言",
+  "difficulty": "噩梦",
+  "objective": "一轮内击杀所有反贼和内奸",
+  "player": "虞翻",
+  "evidence_status": "video_transcribed",
+  "actions": [
+    {
+      "source_step": 1,
+      "pattern": "use_card",
+      "source_text": "正常摸牌后，用♣5雷杀攻击最左反贼SP诸葛瑾。",
+      "source_seconds": [
+        1,
+        5
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣5雷杀",
+            "intent": "用",
+            "instruction": "用♣5雷杀攻击最左反贼SP诸葛瑾",
+            "target": "最左反贼SP诸葛瑾"
+          },
+          "evidence": "用♣5雷杀攻击最左反贼SP诸葛瑾"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "正常摸牌后",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 2,
+      "pattern": "source_sequence",
+      "source_text": "用♥2火攻指定同一名SP诸葛瑾。他展示♥5麒麟弓后，弃♥2闪响应火攻；纵玄提示出现时确认，把该♥2闪从弃牌移到牌堆顶并确认。",
+      "source_seconds": [
+        4,
+        13
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥2火攻",
+            "intent": "用",
+            "instruction": "用♥2火攻指定同一名SP诸葛瑾",
+            "target": "同一名SP诸葛瑾"
+          },
+          "evidence": "用♥2火攻指定同一名SP诸葛瑾"
+        },
+        {
+          "op": "pick_from_zone",
+          "value": {
+            "instruction": "弃♥2闪响应火攻",
+            "cards": [
+              "♥2闪"
+            ]
+          },
+          "evidence": "弃♥2闪响应火攻"
+        },
+        {
+          "op": "confirm",
+          "value": "确认",
+          "evidence": "纵玄提示出现时确认",
+          "when": "纵玄提示"
+        }
+      ],
+      "postcondition": "他展示♥5麒麟弓后",
+      "unresolved": [
+        {
+          "source_text": "把该♥2闪从弃牌移到牌堆顶并确认",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 3,
+      "pattern": "cancel",
+      "source_text": "取消SP诸葛瑾的求桃，等待他阵亡和补牌。补回♥2闪，同时拿到♣7南蛮入侵和♠4雷杀。",
+      "source_seconds": [
+        11,
+        21
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "cancel",
+          "value": "取消SP诸葛瑾的求桃",
+          "evidence": "取消SP诸葛瑾的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待他阵亡和补牌",
+          "evidence": "等待他阵亡和补牌"
+        }
+      ],
+      "postcondition": "等待他阵亡和补牌。补回♥2闪",
+      "unresolved": [
+        {
+          "source_text": "同时拿到♣7南蛮入侵和♠4雷杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 4,
+      "pattern": "source_sequence",
+      "source_text": "用♣7南蛮入侵，取消右上内奸嵇康的求桃。等待嵇康阵亡并结算绝响；左上主公界孙权濒死时按提示使用♥3桃救他。",
+      "source_seconds": [
+        20,
+        35
+      ],
+      "inputs": [
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♣7南蛮入侵",
+            "intent": "用",
+            "instruction": "用♣7南蛮入侵"
+          },
+          "evidence": "用♣7南蛮入侵"
+        },
+        {
+          "op": "cancel",
+          "value": "取消右上内奸嵇康的求桃",
+          "evidence": "取消右上内奸嵇康的求桃"
+        },
+        {
+          "op": "wait",
+          "value": "等待嵇康阵亡并结算绝响",
+          "evidence": "等待嵇康阵亡并结算绝响"
+        },
+        {
+          "op": "use_card",
+          "value": {
+            "card": "♥3桃",
+            "intent": "使用",
+            "instruction": "使用♥3桃救他",
+            "target": "他"
+          },
+          "evidence": "左上主公界孙权濒死时按提示使用♥3桃救他",
+          "when": "左上主公界孙权濒死"
+        }
+      ],
+      "postcondition": "等待嵇康阵亡并结算绝响"
+    },
+    {
+      "source_step": 5,
+      "pattern": "source_sequence",
+      "source_text": "点结束出牌，在弃牌阶段丢掉♠4雷杀。确认发动纵玄，把该雷杀置于牌堆顶；结束阶段的直言提示直接取消。",
+      "source_seconds": [
+        34,
+        41
+      ],
+      "inputs": [
+        {
+          "op": "end_play",
+          "value": "点结束出牌",
+          "evidence": "点结束出牌"
+        },
+        {
+          "op": "confirm",
+          "value": "确认发动纵玄",
+          "evidence": "确认发动纵玄"
+        }
+      ],
+      "postcondition": null,
+      "unresolved": [
+        {
+          "source_text": "在弃牌阶段丢掉♠4雷杀",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "把该雷杀置于牌堆顶",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "结束阶段的直言提示直接取消",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    },
+    {
+      "source_step": 6,
+      "pattern": "cancel",
+      "source_text": "等右侧反贼界朱然发动胆守，然后依次判定乐不思蜀和闪电。♠4雷杀使其跳过出牌，下一张♠2藤甲让闪电判中。取消界朱然求桃并等待通关。",
+      "source_seconds": [
+        40,
+        50
+      ],
+      "phase": "rescue",
+      "inputs": [
+        {
+          "op": "wait",
+          "value": "等右侧反贼界朱然发动胆守",
+          "evidence": "等右侧反贼界朱然发动胆守"
+        },
+        {
+          "op": "cancel",
+          "value": "取消界朱然求桃",
+          "evidence": "取消界朱然求桃并等待通关"
+        },
+        {
+          "op": "wait",
+          "value": "等待通关",
+          "evidence": "取消界朱然求桃并等待通关"
+        }
+      ],
+      "postcondition": "等右侧反贼界朱然发动胆守。下一张♠2藤甲让闪电判中。等待通关",
+      "unresolved": [
+        {
+          "source_text": "然后依次判定乐不思蜀和闪电",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        },
+        {
+          "source_text": "♠4雷杀使其跳过出牌",
+          "reason": "操作主体、控件或输入顺序需另行核对"
+        }
+      ]
+    }
+  ]
+}
